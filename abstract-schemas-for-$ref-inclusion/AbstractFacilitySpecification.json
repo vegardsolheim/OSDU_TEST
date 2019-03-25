@@ -1,0 +1,57 @@
+{
+  "$id": "https://schema.shell.com/json/smds/reference-data/AbstractFacilitySpecification/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractFacilitySpecification",
+  "type": "object",
+  "properties": {
+    "EffectiveDateTime": {
+      "description": "The date and time at which a entity instance becomes effective.",
+      "type": "string",
+      "format": "date-time",
+      "maxLength": 10
+    },
+    "TerminationDateTime": {
+      "description": "The first point in time when a FACILITY_SPECIFICATION is no longer in effect.",
+      "format": "date-time",
+      "type": "string"
+    },
+    "FacilitySpecificationQuantity": {
+      "description": "The value for the specified parameter type.",
+      "type": "number"
+    },
+    "FacilitySpecificationDate": {
+      "description": "The actual date value of the parameter.",
+      "type": "string",
+      "format": "date"
+    },
+    "FacilitySpecificationDateTime": {
+      "description": "The actual date and time value of the parameter.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "FacilitySpecificationIndicator": {
+      "description": "The actual indicator value of the parameter.",
+      "type": "boolean"
+    },
+    "FacilitySpecificationText": {
+      "description": "The actual text value of the parameter.",
+      "type": "string",
+      "maxLength": 4000
+    },
+    "FacilitySpecificationTime": {
+      "description": "The actual time value of the parameter.",
+      "type": "string",
+      "format": "time"
+    },
+    "UnitOfMeasureID": {
+      "description": "The unit for the quantity parameter, like metre (m in SI units system) for quantity Length.",
+      "type": "string",
+      "pattern": "srn:reference-data/UnitOfMeasure:[A-Za-z0-9]+:[0-9]*"
+    },
+    "ParameterTypeID": {
+      "description": "Parameter type of property or characteristic.",
+      "type": "string",
+      "pattern": "srn:reference-data/ParameterType:[A-Za-z0-9]+:[0-9]*"
+    }
+  }
+}

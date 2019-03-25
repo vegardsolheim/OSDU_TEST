@@ -1,0 +1,25 @@
+{
+  "$id": "https://schema.shell.com/json/smds/reference-data/AbstractFacilityOperator/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractFacilityOperator",
+  "type": "object",
+  "properties": {
+    "FacilityOperatorOrganisationID": {
+      "description": "The company that currently operates, or previously operated the facility",
+      "type": "string",
+      "pattern": "srn:reference-data/Organisation:[A-Za-z0-9]+:[0-9]*"
+    },
+    "EffectiveDateTime": {
+      "description": "Effective date of the event.",
+      "type": "string",
+      "format": "date-time",
+      "maxLength": 100
+    },
+    "TerminationDateTime": {
+      "description": "The first point in time when the instance is no longer in effect.",
+      "type": "string",
+      "format": "date-time",
+      "maxLength": 4000
+    }
+  }
+}
