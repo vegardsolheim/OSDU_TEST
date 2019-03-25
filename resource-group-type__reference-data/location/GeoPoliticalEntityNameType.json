@@ -1,0 +1,106 @@
+{
+  "$id": "https://schema.shell.com/json/smds/reference-data/GeoPoliticalEntityNameType/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GeoPoliticalEntityNameType",
+  "type": "object",
+  "properties": {
+    "ResourceTypeID": {
+      "description": "The SRN of the resource's resource type.",
+      "type": "string",
+      "pattern": "srn:type:reference-data/GeoPoliticalEntityNameType:[0-9]+"
+    },
+    "ResourceID": {
+      "description": "The SRN which identifies this SDU resource object at the version level.",
+      "type": "string",
+      "pattern": "srn:reference-data/GeoPoliticalEntityNameType:[A-Za-z0-9]+:[0-9]*"
+    },
+    "ResourceHomeRegionID": {
+      "description": "The name of the home [cloud environment] region for this SDU resource object.",
+      "type": "string",
+      "pattern": "srn:reference-data/SDURegion:[A-Za-z0-9-]+:[0-9]*"
+    },
+    "ResourceHostRegionIDs": {
+      "description": "The name of the host [cloud environment] region(s) for this SDU resource object.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "srn:reference-data/SDURegion:[A-Za-z0-9-]+:[0-9]*"
+      }
+    },
+    "ResourceObjectCreationDateTime": {
+      "description": "Timestamp of the time at which Version 1 of this SDU resource object was originated.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "ResourceVersionCreationDateTime": {
+      "description": "Timestamp of the time when the current version of this resource entered the SDU.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "ResourceCurationStatus": {
+      "description": "Describes the current Curation status. Possible values - CREATED, CURATING, CURATED.",
+      "type": "string",
+      "pattern": "srn:reference-data/ResourceCurationStatus:CREATED|CURATING|CURATED:[0-9]*"
+    },
+    "ResourceLifecycleStatus": {
+      "description": "Describes the current Resource Lifecycle status. Possible values - LOADING, RECIEVED, ACCEPTED, RESCINDED, DELETED,",
+      "type": "string",
+      "pattern": "srn:reference-data/ResourceLifecycleStatus:LOADING|RECEIVED|ACCEPTED|RESCINDED|DELETED:[0-9]*"
+    },
+    "ResourceSecurityClassification": {
+      "description": "Classifies the security level of the resourcse. Possible values = RESTRICTED, CLASSIFIED, CONFIDENTIAL, MOST CONFIDENTIAL  ",
+      "type": "string",
+      "pattern": "srn:reference-data/ResourceSecurityClassification:RESTRICTED|CLASSIFIED|CONFIDENTIAL|MOST-CONFIDENTIAL:[0-9]*"
+    },
+    "Data": {
+      "GroupTypeProperties": {
+        "type": "object",
+        "properties": {
+        }
+      },
+      "IndividualTypeProperties": {
+        "GeopoliticalEntityNameTypeID": {
+          "description": "Unique identifyer for the TYPE of name.",
+          "type": "string",
+          "maxLength": 36
+        },
+        "GeopoliticalEntityNameTypeCode": {
+          "description": "An abbreviation used for the TYPE of Name.",
+          "type": "string",
+          "maxLength": 50
+        },
+        "GeopoliticalEntityNameTypeName": {
+          "description": "The name of the TYPE.",
+          "type": "string",
+          "maxLength": 100
+        },
+        "GeopoliticalEntityNameTypeDescription": {
+          "description": "A description for the TYPE of Name.",
+          "type": "string",
+          "maxLength": 4000
+        },
+        "InactiveIndicator": {
+          "description": "This is set to T (True) if the instance is no longer in use.",
+          "type": "boolean"
+        }
+      },
+      "ExtensionProperties": {
+        "type": "object",
+        "properties": {
+        }
+      }
+    }
+  },
+  "required": [
+    "ResourceTypeID",
+    "ResourceID",
+    "ResourceHomeRegionID",
+    "ResourceHostRegionIDs",
+    "ResourceObjectCreationDateTime",
+    "ResourceVersionCreationDateTime",
+    "ResourceCurationStatus",
+    "ResourceLifecycleStatus",
+    "ResourceSecurityClassification"
+  ],
+  "additionalProperties": false
+}
