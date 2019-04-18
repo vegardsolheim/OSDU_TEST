@@ -1,0 +1,27 @@
+{
+  "$id": "https://schema.operator.com/json/smds/reference-data/AbstractZeroDepthPoint/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractZeroDepthPoint",
+  "type": "object",
+  "properties": {
+    "WellDatumTypeID": {
+      "description": "The default datum reference point used to determine other points in a WELL.",
+      "type": "string",
+      "pattern": "srn:reference-data/WellDatumType:[^:/]+:[0-9]*$"
+    },
+    "VerticalCRSID": {
+      "description": "Vertical CRS.",
+      "type": "string",
+      "pattern": "srn:reference-data/VerticalCRS:[^:/]+:[0-9]*$"
+    },
+    "OffsetHeight": {
+      "description": "Offset Height.",
+      "type": "number"
+    },
+    "OffsetHeightUOMID": {
+      "description": "Unit of Measure for Offset Height.",
+      "type": "string",
+      "pattern": "srn:reference-data/UnitOfMeasure:[^:/]+:[0-9]*$"
+    }
+  }
+}
