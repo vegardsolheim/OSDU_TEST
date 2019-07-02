@@ -65,7 +65,7 @@
           "type": "string"
         },
         "TerminationDate": {
-          "description": "The first point in time when the instance is no longer in effect.",
+          "description": "The date and time at which a given geopolitical entity is no longer in effect.",
           "type": "string",
           "format": "date-time"
         },
@@ -74,7 +74,7 @@
           "type": "boolean"
         },
         "EffectiveDate": {
-          "description": "Effective date.",
+          "description": "The date and time at which a given geopolitical entity becomes effective.",
           "type": "string",
           "format": "date-time"
         },
