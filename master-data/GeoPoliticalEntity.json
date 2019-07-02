@@ -2,6 +2,7 @@
   "$id": "https://schema.operator.com/json/smds/master-data/GeopoliticalEntity/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "GeopoliticalEntity",
+  "description": "description TBD",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
@@ -61,22 +62,21 @@
       "IndividualTypeProperties": {
         "GeopoliticalEntityID": {
           "description": "A system generated unique identifier.",
-          "type": "string",
-          "maxLength": 36
+          "type": "string"
         },
         "TerminationDate": {
           "description": "The first point in time when the instance is no longer in effect.",
           "type": "string",
-          "format": "date"
+          "format": "date-time"
         },
         "DisputedIndicator": {
-          "description": "A boolean attribute that indicates whether something is or is not applicable.",
+          "description": "Indicates whether the GeoPolitical entity has a disputed status.",
           "type": "boolean"
         },
         "EffectiveDate": {
           "description": "Effective date.",
           "type": "string",
-          "format": "date"
+          "format": "date-time"
         },
         "DaylightSavingTimeStartDate": {
           "description": "Day light saving start date.",
