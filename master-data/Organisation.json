@@ -2,6 +2,7 @@
   "$id": "https://schema.operator.com/json/smds/master-data/Organisation/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Organisation",
+  "description": "description TBD",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
@@ -61,18 +62,15 @@
       "IndividualTypeProperties": {
         "OrganisationID": {
           "description": "A system generated unique identifier.",
-          "type": "string",
-          "maxLength": 36
+          "type": "string"
         },
         "OrganisationName": {
-          "description": "Text which identifies an ORGANISATION.",
-          "type": "string",
-          "maxLength": 300
+          "description": "Text which identifies an organisation.",
+          "type": "string"
         },
         "OrganisationShortName": {
           "description": "An abbreviated name by which the organisation is known.",
-          "type": "string",
-          "maxLength": 100
+          "type": "string"
         },
         "InternalOrganisationIndicator": {
           "description": "Indicates if the organisation is internal to the enterprise.",
@@ -80,26 +78,24 @@
         },
         "OrganisationPurposeDescription": {
           "description": "The reason why the organization was formed.",
-          "type": "string",
-          "maxLength": 4000
+          "type": "string"
         },
         "OrganisationDescription": {
-          "description": "Text that stringizes the nature of the organisation.",
-          "type": "string",
-          "maxLength": 4000
+          "description": "Textual description of the nature of the organisation.",
+          "type": "string"
         },
-        "EffectiveDateTime": {
+        "EffectiveDate": {
           "description": "The date and time at which a given organisation becomes effective.",
           "type": "string",
           "format": "date-time"
         },
-        "TerminationDateTime": {
-          "description": "The first point in time when a organisation is no longer in effect.",
+        "TerminationDate": {
+          "description": "The date and time at which a given organisation is no longer in effect.",
           "type": "string",
           "format": "date-time"
         },
         "OrganisationTypeID": {
-          "description": "Operating Unit, Operating sub Unit, A Business, A Department, Government Agency, etc.",
+          "description": "Category the organisational structure fits into. Possible values - Operating Unit, Operating sub Unit, A Business, A Department, Government Agency, etc.",
           "type": "string",
           "pattern": "srn:reference-data/OrganisationType:[A-Za-z0-9]+:[0-9]*"
         }
