@@ -2,6 +2,7 @@
   "$ID": "https://schema.operator.com/json/smds/master-data/Well/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Well",
+  "description": "description TBD",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
@@ -79,7 +80,7 @@
                 "description": "List of all depths and elevations pertaining to the well, like, water depth, mud line elevation, etc.",
                 "type": "array",
                 "items": {
-                  "$ref": "https://schema.shell.com/json/smds/reference-data/AbstractFacilityVerticalMeasurement.json"
+                  "$ref": "https://schema.operator.com/json/smds/reference-data/AbstractFacilityVerticalMeasurement.json"
                 }
               },
               "InterestTypeID": {
