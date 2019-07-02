@@ -2,6 +2,7 @@
   "$id": "https://schema.operator.com/json/smds/master-data/Wellbore/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Wellbore",
+  "description": "description TBD",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
