@@ -2,6 +2,7 @@
   "$id": "https://schema.operator.com/json/smds/master-data/Field/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Field",
+  "description": "description TBD",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
@@ -61,28 +62,25 @@
       "IndividualTypeProperties": {
         "FieldID": {
           "description": "A system generated unique identifier.",
-          "type": "string",
-          "maxLength": 36
+          "type": "string"
         },
         "FieldName": {
-          "description": "The name of the field, which many or may not coincide with a hydrocarbon field.",
-          "type": "string",
-          "maxLength": 50
+          "description": "The name of the field, which may or may not coincide with a hydrocarbon field.",
+          "type": "string"
         },
         "FieldDescription": {
           "description": "A textual description of the field.",
-          "type": "string",
-          "maxLength": 4000
+          "type": "string"
         },
         "EffectiveDate": {
           "description": "The date and time at which a given field becomes effective.",
           "type": "string",
-          "format": "date"
+          "format": "date-time"
         },
         "TerminationDate": {
-          "description": "The first point in time when a field is no longer in effect.",
+          "description": "The date and time at which a given field is no longer in effect.",
           "type": "string",
-          "format": "date"
+          "format": "date-time"
         }
       },
       "ExtensionProperties": {
