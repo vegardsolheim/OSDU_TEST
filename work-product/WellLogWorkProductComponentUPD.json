@@ -1,0 +1,375 @@
+{\rtf1\ansi\deff0\nouicompat{\fonttbl{\f0\fnil\fcharset0 Courier New;}}
+{\colortbl ;\red0\green0\blue255;}
+{\*\generator Riched20 10.0.15063}\viewkind4\uc1 
+\pard\f0\fs22\lang1036\{\par
+  "$id": "{{\field{\*\fldinst{HYPERLINK https://schema.operator.com/json/swps/common/WellLogWorkProductComponent/1 }}{\fldrslt{https://schema.operator.com/json/swps/common/WellLogWorkProductComponent/1\ul0\cf0}}}}\f0\fs22 ",\par
+  "$schema": "{{\field{\*\fldinst{HYPERLINK http://json-schema.org/draft-07/schema# }}{\fldrslt{http://json-schema.org/draft-07/schema#\ul0\cf0}}}}\f0\fs22 ",\par
+  "title": "WellLogWorkProductComponent",\par
+  "type": "object",\par
+  "properties": \{\par
+    "ResourceTypeID": \{\par
+      "description": "The SRN of the resource's resource type.",\par
+      "type": "string",\par
+      "pattern": "srn:type:work-product-component/WellLog:[0-9]*$"\par
+    \},\par
+    "ResourceID": \{\par
+      "description": "The SRN which identifies this OSDU resource object at the version level.",\par
+      "type": "string",\par
+      "pattern": "srn:work-product-component/WellLog:[^/:]+:[0-9]+$"\par
+    \},\par
+    "ResourceHomeRegionID": \{\par
+      "description": "The name of the home [cloud environment] region for this OSDU resource object.",\par
+      "type": "string",\par
+      "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*$"\par
+    \},\par
+    "ResourceHostRegionIDs": \{\par
+      "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",\par
+      "type": "array",\par
+      "items": \{\par
+        "type": "string",\par
+        "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*$"\par
+      \}\par
+    \},\par
+    "ResourceObjectCreationDateTime": \{\par
+      "description": "Timestamp of the time at which Version 1 of this OSDU resource object was originated.",\par
+      "type": "string",\par
+      "format": "date-time"\par
+    \},\par
+    "ResourceVersionCreationDateTime": \{\par
+      "description": "Timestamp of the time when the current version of this resource entered the OSDU.",\par
+      "type": "string",\par
+      "format": "date-time"\par
+    \},\par
+    "ResourceCurationStatus": \{\par
+      "description": "Describes the current Curation status. Possible values - CREATED, CURATING, CURATED.",\par
+      "type": "string",\par
+      "pattern": "srn:reference-data/ResourceCurationStatus:[^/:]+:[0-9]*$"\par
+    \},\par
+    "ResourceLifecycleStatus": \{\par
+      "description": "Describes the current Resource Lifecycle status. Possible values - LOADING, RECIEVED, ACCEPTED, RESCINDED, DELETED,",\par
+      "type": "string",\par
+      "pattern": "srn:reference-data/ResourceLifecycleStatus:[^/:]+:[0-9]*$"\par
+    \},\par
+    "ResourceSecurityClassification": \{\par
+      "description": "Classifies the security level of the resourcse. Possible values = RESTRICTED, CLASSIFIED, CONFIDENTIAL, MOST-CONFIDENTIAL  ",\par
+      "type": "string",\par
+      "pattern": "srn:reference-data/ResourceSecurityClassification:[^/:]+:[0-9]*$"\par
+    \},\par
+    "Data": \{\par
+      "type": "object",\par
+      "properties": \{\par
+        "GroupTypeProperties": \{\par
+          "type": "object",\par
+          "properties": \{\par
+            "Files": \{\par
+              "type": "array",\par
+              "items": \{\par
+                "description": "The SRN which identifies this OSDU File resource.",\par
+                "type": "string",\par
+                "pattern": "srn:file/[A-Za-z0-9-]+:[^/:]+:[0-9]*$"\par
+              \}\par
+            \},\par
+            "Artefacts": \{\par
+              "type": "array",\par
+              "items": \{\par
+                "type": "object",\par
+                "properties": \{\par
+                  "RoleID": \{\par
+                    "description": "The SRN of this artefact's role.",\par
+                    "type": "string",\par
+                    "pattern": "srn:reference-data/ArtefactRole:[^/:]+:[0-9]*$"\par
+                  \},\par
+                  "ResourceTypeID": \{\par
+                    "description": "The SRN of the artefact's resource type.",\par
+                    "type": "string",\par
+                    "pattern": "srn:type:file/[A-Za-z0-9-]+:[0-9]*$"\par
+                  \},\par
+                  "ResourceID": \{\par
+                    "description": "The SRN which identifies this OSDU Artefact resource.",\par
+                    "type": "string",\par
+                    "pattern": "srn:artefact/[A-Za-z]+:[^/:]+:[0-9]*$"\par
+                  \}\par
+                \}\par
+              \}\par
+            \}\par
+          \}\par
+        \},\par
+        "IndividualTypeProperties": \{\par
+          "type": "object",\par
+          "properties": \{\par
+            "Name": \{\par
+              "type": "string",\par
+              "description": "Name"\par
+            \},\par
+            "Description": \{\par
+              "type": "string",\par
+              "description": "Description"\par
+            \},\par
+            "CreationDateTime": \{\par
+              "type": "string",\par
+              "format": "date-time",\par
+              "description": "Creation DateTime"\par
+            \},\par
+            "Tags": \{\par
+              "type": "array",\par
+              "description": "Array of Tag Names",\par
+              "items": \{\par
+                "type": "string"\par
+              \}\par
+            \},\par
+            "SubmitterName": \{\par
+              "type": "string",\par
+              "description": "Submitter Name"\par
+            \},\par
+            "BusinessActivites": \{\par
+              "type": "array",\par
+              "description": "Array of Business Activities",\par
+              "items": \{\par
+                "type": "string",\par
+                "description": "Business Activity"\par
+              \}\par
+            \},\par
+            "AuthorIDs": \{\par
+              "type": "array",\par
+              "description": "Array of Author IDs",\par
+              "items": \{\par
+                "type": "string"\par
+              \}\par
+            \},\par
+            "LineageAssertions": \{\par
+              "type": "array",\par
+              "description": "Array of Lineage Assertions",\par
+              "items": \{\par
+                "type": "object",\par
+                "properties": \{\par
+                  "ID": \{\par
+                    "type": "string",\par
+                    "pattern": "srn:work-product/[A-Za-z]+:[^/:]+:[0-9]*$|srn:work-product-component/[A-Za-z]+:[^/:]+:[0-9]*$"\par
+                  \},\par
+                  "RelationshipType": \{\par
+                    "type": "string",\par
+                    "pattern": "PREDECESSOR|SOURCE|REFERENCE"\par
+                  \}\par
+\par
+                \}\par
+              \}\par
+            \},\par
+            "Annotations": \{\par
+              "type": "array",\par
+              "description": "Array of Annotations",\par
+              "items": \{\par
+                "type": "string"\par
+              \}\par
+            \},\par
+            "WellboreID": \{\par
+              "type": "string",\par
+              "pattern": "srn:master-data/Wellbore:[^/:]+:[0-9]*$",\par
+              "description": "The Wellbore where the Well Log Work Product Component was recorded"\par
+            \},\par
+            "WellLogTypeID": \{\par
+              "description": "Well Log Type short Description such as Raw; Evaluated; Composite;....",\par
+              "type": "string",\par
+              "pattern": "srn:reference-data/LogType:[^:/]+:[0-9]*$"\par
+            \},\par
+            "TopMeasuredDepth": \{\par
+              "description": "SDU Native Top Measured Depth of the Well Log - will be updated",\par
+              "type": "object",\par
+              "properties": \{\par
+                "Depth": \{ "type": "number" \},\par
+                "UnitsOfMeasure": \{\par
+                  "type": "string",\par
+                  "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"\par
+                \}\par
+              \}\par
+            \},\par
+            "BottomMeasuredDepth": \{\par
+              "description": "SDU Native Bottom Measured Depth of the Well Log- will be updated",\par
+              "type": "object",\par
+              "properties": \{\par
+                "Depth": \{ "type": "number" \},\par
+                "UnitsOfMeasure": \{\par
+                  "type": "string",\par
+                  "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"\par
+                \}\par
+              \}\par
+            \},\par
+            "ServiceCompanyID": \{\par
+              "description": "Service Company ID",\par
+              "type": "string",\par
+              "pattern": "srn:master-data/Organisation:[^/:]+:[0-9]*$"\par
+            \},\par
+            "LogSource": \{\par
+              "description": "SDU Native Log Source - will be updated for later releases - not to be used yet ",\par
+              "type": "string"\par
+            \},\par
+            "LogActivity": \{\par
+              "description": "Log Activity, used to describe the type of pass such as Calibration Pass - Main Pass - Repeated Pass",\par
+              "type": "string"\par
+            \},\par
+            "LogRun": \{\par
+              "description": "Log Run - describe the run of the log - can be a number, but may be also a alphanumeric description such as a version name",\par
+              "type": "string"\par
+            \},\par
+            "LogVersion": \{\par
+              "description": "Log Version",\par
+              "type": "string"\par
+            \},\par
+            "LoggingService": \{\par
+              "description": "Logging Service - mainly a short concatenation of the names of the tools",\par
+              "type": "string"\par
+            \},\par
+            "LogServiceDateInterval": \{\par
+              "description": "An interval built from two nasted values : StartDate and EndDate. It applies to the whole log services and may apply to composite logs as [start of the first run job] and [end of the last run job]Log Service Date",\par
+
+\pard               "properties": \{\par
+                "StartDate": \{ "type": "string", "format": "date-time"\},\par
+                "EndDate": \{ "type": "string", "format": "date-time"\},\par
+              \}\par
+
+\pard             \},\par
+            "ToolStringDescription": \{\par
+              "description": "Tool String Description - a long concatenation of the tools used for logging services such as GammaRay+NeutronPorosity",\par
+              "type": "string"\par
+
+\pard             \},\par
+            "Logging Direction": \{\par
+              "description": "Specifies whether curves were collected downward or upward",\par
+              "type": "string"\par
+            \},\par
+            "Pass Number": \{\par
+              "description": "Indicates if the Pass is the Main one (1) or a repeated one - and it's level repetition",\par
+              "type": "integer"\par
+            \},\par
+            "Activity Type": \{\par
+              "description": "General method or circumstance of logging - MWD, completion, ...",\par
+              "type": "string"\par
+            \},\par
+            "Drilling Fluid Property": \{\par
+              "description": "Type of mud at time of logging (oil, water based,...)",\par
+              "type": "string"\par
+            \},\par
+            "Hole Type Logging": \{\par
+              "description": "Description of the hole related type of logging - POSSIBLE VALUE : OpenHole / CasedHole / CementedHole",\par
+              "pattern": "OPENHOLE|CASEDHOLE|CEMENTEDHOLE"\par
+              "type": "string"\par
+            \},\par
+
+\pard             "Curves": \{\par
+              "type": "array",\par
+              "items": \{\par
+                "type": "object",\par
+                "properties": \{\par
+                  "CurveID": \{\par
+                    "description": "The ID of the Well Log Curve",\par
+                    "type": "string"\par
+
+\pard                   \},\par
+                  "DateStamp": \{\par
+                    "description": "Date curve was created in the database",\par
+                    "type": "string"\par
+                    "format": "date-time"\par
+                  \},\par
+
+\pard\par
+                  "CurveVersion": \{\par
+                    "description": "The Version of the Log Curve.",\par
+                    "type": "string"\par
+                  \},\par
+                  "CurveQuality": \{\par
+                    "description": "The Quality of the Log Curve.",\par
+                    "type": "string"\par
+                  \},\par
+                  "InterpreterName": \{\par
+                    "description": "The name of person who interpreted this Log Curve.",\par
+                    "type": "string"\par
+
+\pard                   \},\par
+                  "IsProcessed": \{\par
+                    "description": "Indicates if the curve has been (pre)processed or if it is a raw recording",\par
+                    "type": "boolean"\par
+                  \},\par
+                  "NullValue": \{\par
+                    "description": "Indicates that there is no measurement within the curve",\par
+                    "type": "boolean"\par
+                  \},\par
+
+\pard                   "DepthCoding": \{\par
+                    "description": "The Coding of the depth.",\par
+                    "type": "string",\par
+                    "pattern": "REGULAR|DISCRETE"\par
+                  \},\par
+                  "Interpolate": \{\par
+                    "description": "Whether curve can be interpolated or not",\par
+                    "type": "boolean"\par
+                  \},\par
+                  "TopDepth": \{\par
+                    "type": "number",\par
+                    "description": "Top Depth"\par
+                  \},\par
+                  "BaseDepth": \{\par
+                    "type": "number",\par
+                    "description": "Base Depth"\par
+                  \},\par
+                  "DepthUnit": \{\par
+                    "description": "Unit of Measure for Top and Base depth",\par
+                    "type": "string",\par
+                    "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"\par
+                  \},\par
+                  "CurveUnit": \{\par
+                    "description": "Unit of Measure for the Log Curve",\par
+                    "type": "string",\par
+                    "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"\par
+                  \},\par
+                  "Mnemonic": \{\par
+                    "description": "The Mnemonic of the Log Curve.",\par
+                    "type": "string"\par
+                  \},\par
+                  "LogCurveTypeID": \{\par
+                    "description": "The SRN of the Log Curve Type.",\par
+                    "type": "string",\par
+                    "pattern": "srn:reference-data/LogCurveType:[^/:]+:[0-9]*$"\par
+                  \},\par
+                  "LogCurveBusinessValueID": \{\par
+                    "description": "The SRN of the Log Curve Business Value Type.",\par
+                    "type": "string",\par
+                    "pattern": "srn:reference-data/LogCurveBusinessValue:[^/:]+:[0-9]*$"\par
+                  \},\par
+                  "LogCurveMainFamilyID": \{\par
+                    "description": "The SRN of the Log Curve Main Family Type.",\par
+                    "type": "string",\par
+                    "pattern": "srn:reference-data/LogCurveMainFamily:[^/:]+:[0-9]*$"\par
+                  \},\par
+                  "LogCurveFamilyID": \{\par
+                    "description": "The SRN of the Log Curve Family.",\par
+                    "type": "string",\par
+                    "pattern": "srn:reference-data/LogCurveFamily:[^/:]+:[0-9]*$"\par
+                  \}\par
+                \}\par
+              \}\par
+            \}\par
+          \}\par
+        \},\par
+        "ExtensionProperties": \{\par
+          "type": "object",\par
+          "properties": \{\par
+          \}\par
+        \}\par
+      \}\par
+    \}\par
+  \},\par
+  "required": [\par
+    "ResourceID",\par
+    "ResourceTypeID",\par
+    "ResourceHomeRegionID",\par
+    "ResourceHostRegionIDs",\par
+    "ResourceObjectCreationDateTime",\par
+    "ResourceVersionCreationDateTime",\par
+    "ResourceCurationStatus",\par
+    "ResourceLifecycleStatus",\par
+    "ResourceSecurityClassification"\par
+  ],\par
+  "additionalProperties": false\par
+\}\par
+\par
+}
+ 
