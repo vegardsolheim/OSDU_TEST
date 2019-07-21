@@ -99,6 +99,11 @@
                 "type": "string",
                 "pattern": "srn:reference-data/WellboreTrajectoryType:[A-Za-z0-9]+:[0-9]*"
               },
+              "DefinitiveTrajectoryID": {
+                "description": "SRN of Wellbore Trajectory which is considered the authoritative or preferred version.",
+                "type": "string",
+                "pattern": "srn:work-product-component/WellboreTrajectory:[^/:]+:[0-9]+$"
+              },
               "TargetFormation": {
 				"description": "The Formation of interest for which the Wellbore is drilled to interact with. The Wellbore may terminate in a lower formation if the requirement is to drill through the entirety of the target formation, therefore this is not necessarily the Formation at TD.",
                 "type": "string",
