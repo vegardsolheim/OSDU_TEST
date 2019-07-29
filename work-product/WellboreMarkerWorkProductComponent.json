@@ -111,7 +111,7 @@
 							"allOf":
 								[
 									{
-									"$ref": "https://schema.operator.com/json/smds/reference-data/AbstractWorkProduct/1"
+									"$ref": "https://schema.operator.com/json/smds/reference-data/AbstractWorkProductComponent/1"
 									},
 									{
 									"properties":
