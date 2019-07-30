@@ -1,0 +1,347 @@
+{
+    "$id": "https://schema.shell.com/json/swps/common/SeismicTraceDataWorkProductComponent/1",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "SeismicTraceDataWorkProductComponent",
+    "type": "object",
+    "properties": 
+    {
+        "ResourceTypeID": 
+        {
+            "description": "The SRN of the resource's resource type.",
+            "type": "string",
+            "pattern": "srn:type:work-product-component/SeismicTraceData:[0-9]*$"
+        },
+        "ResourceID": 
+        {
+            "description": "The SRN which identifies this SDU resource object at the version level.",
+            "type": "string",
+            "pattern": "srn:work-product-component/SeismicTraceData:[^/:]+:[0-9]+$"
+        },
+        "ResourceHomeRegionID": 
+        {
+            "description": "The name of the home [cloud environment] region for this SDU resource object.",
+            "type": "string",
+            "pattern": "srn:reference-data/SDURegion:[^/:]+:[0-9]*$"
+        },
+        "ResourceHostRegionIDs": 
+        {
+            "description": "The name of the host [cloud environment] region(s) for this SDU resource object.",
+            "type": "array",
+            "items": 
+            {
+                "type": "string",
+                "pattern": "srn:reference-data/SDURegion:[^/:]+:[0-9]*$"
+            }
+        },  
+        "ResourceObjectCreationDateTime": 
+        {
+            "description": "Timestamp of the time at which Version 1 of this SDU resource object was originated.",
+            "type": "string",
+            "format": "date-time"
+        },
+        "ResourceVersionCreationDateTime": 
+        {
+            "description": "Timestamp of the time when the current version of this resource entered the SDU.",
+            "type": "string",
+            "format": "date-time"
+        },
+        "ResourceCurationStatus": 
+        {
+            "description": "Describes the current Curation status. Possible values - CREATED, CURATING, CURATED.",
+            "type": "string",
+            "pattern": "srn:reference-data/ResourceCurationStatus:[^/:]+:[0-9]*$"
+        },
+        "ResourceLifecycleStatus": 
+        {
+            "description": "Describes the current Resource Lifecycle status. Possible values - LOADING, RECIEVED, ACCEPTED, RESCINDED, DELETED",
+            "type": "string",
+            "pattern": "srn:reference-data/ResourceLifecycleStatus:[^/:]+:[0-9]*$"
+        },  
+        "ResourceSecurityClassification":
+        {
+            "description": "Classifies the security level of the resourcse. Possible values = RESTRICTED, CLASSIFIED, CONFIDENTIAL, MOST-CONFIDENTIAL  ",
+            "type": "string",
+            "pattern": "srn:reference-data/ResourceSecurityClassification:[^/:]+:[0-9]*$"
+        },
+        "Data": 
+        {
+            "type": "object",
+            "properties": 
+            {
+                "GroupTypeProperties": 
+                {
+                    "allOf": 
+                    [
+                        {
+                            "$ref": "https://schema.shell.com/json/swps/common/UniversalWorkProductComponentProperties/"
+                        },
+                        {
+                            "type": "object",
+                            "properties": 
+                            {
+                            }
+                        }
+                    ]
+                },
+                "IndividualTypeProperties": 
+                    {
+                        "allOf": 
+                        [
+                            {
+                                "$ref": "https://schema.shell.com/json/swps/common/UniversalIndividualTypeProperties/"
+                            },
+                            {
+                                "type": "object",
+                                "properties": 
+                                {
+                                    "LiveTraceOutline":
+                                    {
+                                        "description": "Live Trace Outline Data provided by SDU Load Agent",
+                                        "$ref": "https://schema.shell.com/json/smds/reference-data/AbstractSpatialLocation/" 
+                                    },
+                                    "BinGrid":
+                                    {
+                                        "description": "the Bin Grid of the Seismic Trace Data",
+                                        "$ref": "https://schema.shell.com/json/swps/common/AbstractBinGrid/"
+                                    },
+                                    "SeismicTracDataName":
+                                    {
+                                        "type": "string",
+                                        "description": "Name of the Seismic Trace Data"
+                                    },
+                                    "SeismicTraceDataTypeID":
+                                    {
+                                        "type": "string",
+                                        "pattern": "srn:reference-data/SeismicTraceDataType:[^/:]+:[0-9]*$",
+                                        "description": "ID of the Seismic Trace Data Type"
+                                    },
+                                    "SeismicDomainTypeID":
+                                    {
+                                        "type": "string",
+                                        "pattern": "srn:reference-data/SeismicDomainType:[^/:]+:[0-9]*$",
+                                        "description": "ID of the Seismic Domain Data Type"
+                                    },
+                                    "Seismic2DName":
+                                    {
+                                        "type": "string",
+                                        "description": "2D line name or survey name for the 2D group"
+                                    },
+                                    "CountryID": 
+                                    {
+                                        "description": "The geopolitical Country where the Seismic Trace Data is located.",
+                                        "type": "string",
+                                        "pattern": "srn:reference-data/GeopoliticalEntity:[^/:]+:[0-9]*$"
+                                    },
+                                    "SeismicMigrationTypeID":
+                                    {
+                                        "type": "string",
+                                        "pattern": "srn:reference-data/SeismicMigrationType:[^/:]+:[0-9]*$",
+                                        "description": "ID of the Seismic Migration Data Type"
+                                    },
+                                    "SeismicStackingTypeID":
+                                    {
+                                        "type": "string",
+                                        "pattern": "srn:reference-data/SeismicStackingType:[^/:]+:[0-9]*$",
+                                        "description": "ID of the Seismic Stacking Type"
+                                    },
+                                    "SeismicAttributeTypeID":
+                                    {
+                                        "type": "string",
+                                        "pattern": "srn:reference-data/SeismicAttributeType:[^/:]+:[0-9]*$",
+                                        "description": "ID of the Seismic Trace Data Type"
+                                    },
+                                    "SeismicFilteringTypeID":
+                                    {
+                                        "type": "string",
+                                        "pattern": "srn:reference-data/SeismicFilteringType:[^/:]+:[0-9]*$",
+                                        "description": "ID of the Seismic Filtering Type"
+                                    },
+                                    "Phase":
+                                    {
+                                        "type": "string",
+                                        "description": "Amount of phase rotation applied to data"
+                                    },
+                                    "Polarity":
+                                    {
+                                        "type": "string",
+                                        "description": "Normal or Reverse !!Caution there are differences between SEG and Shell conventions"
+                                    },
+                                    "SeismicSourceQualifierTypeID":
+                                    {
+                                        "type": "string",
+                                        "pattern": "srn:reference-data/SeismicSourceQualifierType:[^/:]+:[0-9]*$",
+                                        "description": "It specifies if the seismic is as acquired, or has been manipulated by a process or workflow before arriving at its current state."
+                                    },
+                                    "SampleInterval":
+                                    {
+                                        "type": "integer",
+                                        "description": "Vertical sampling interval of data"
+                                    },
+                                    "SampleCount":
+                                    {
+                                        "type": "integer",
+                                        "description": "Number of cells in the vertical direction."
+                                    },
+                                    "Difference":
+                                    {
+                                        "type": "string",
+                                        "description": "Indicates if the volume is a product of the difference between 4D surveys"
+                                    },
+                                    "StartTime":
+                                    {
+                                        "type": "string",
+                                        "format": "date-time",
+                                        "description": "The sample value in the vertical dimension at which Time format data starts"
+                                    },
+                                    "EndTime":
+                                    {
+                                        "type": "string",
+                                        "format": "date-time",
+                                        "description": "The sample value in the vertical dimension at which Time format data starts"
+                                    },
+                                    "StartDepth":
+                                    {
+                                        "type": "number",
+                                        "description": "The sample value in the vertical dimension at which Depth format data starts"
+                                    },
+                                    "EndDepth":
+                                    {
+                                        "type": "number",
+                                        "description": "The sample value in the vertical dimension at which Depth format data ends"
+                                    },
+                                    "TraceCount":
+                                    {
+                                        "type": "integer",
+                                        "description": "How many traces are in the volume"
+                                    },
+                                    "TraceLength":
+                                    {
+                                        "type": "number",
+                                        "description": "Maximum trace length calculated using depth or time start and end points as appropriate"
+                                    },
+                                    "TraceDomainUOM":
+                                    {
+                                        "type": "string",
+                                        "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$",
+                                        "description": "UOM for vertical trace domain values"
+                                    },
+                                    "FirstShotPoint":
+                                    {
+                                        "type": "number",
+                                        "description": "The shotpoint that came before all others"
+                                    },
+                                    "LastShotPoint":
+                                    {
+                                        "type": "number",
+                                        "description": "The last shotpoint represented by the data"
+                                    },
+                                    "FirstCMP":
+                                    {
+                                        "type": "number",
+                                        "description": "First Common Mid Point"
+                                    },
+                                    "LastCMP":
+                                    {
+                                        "type": "number",
+                                        "description": "Last Common Mid Point"
+                                    },
+                                    "InlineMin":
+                                    {
+                                        "type": "number",
+                                        "description": "Smallest Inline/Line/Track value"
+                                    },
+                                    "InlineMax":
+                                    {
+                                        "type": "number",
+                                        "description": "Largest Inline/Line/Track value"
+                                    },
+                                    "XlineMin":
+                                    {
+                                        "type": "number",
+                                        "description": "Smallest Xline/Cross line/Bin Value"
+                                    },
+                                    "XlineMax":
+                                    {
+                                        "type": "number",
+                                        "description": "Largest Xline/Cross line/Bin Value"
+                                    },
+                                    "VerticalDatumOffset":
+                                    {
+                                        "type": "number",
+                                        "description": "Datum value, the difference between 0 measurement and the vertical reference datum used. "
+                                    },
+                                    "VerticalDatumUOM":
+                                    {
+                                        "type": "string",
+                                        "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$",
+                                        "description": "Unit of measure for vertical datum"
+                                    },
+                                    "VerticalReferenceDatumTypeID":
+                                    {
+                                        "type": "string",
+                                        "pattern": "srn:reference-data/VerticalReferenceDatumType:[^/:]+:[0-9]*$",
+                                        "description": "Identifies a vertical reference datum type. E.g. mean sea level, ground level, sea level."
+                                    },
+                                    "ReplacementVelocity":
+                                    {
+                                        "type": "number",
+                                        "description": "Value used to produce vertical static shifts in data"
+                                    },
+                                    "ReplacementVelocityUOM":
+                                    {
+                                        "type": "string",
+                                        "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$",
+                                        "description": "Replacement Velocity Unit of Measure"
+                                    },
+                                    "TimeShiftApplied":
+                                    {
+                                        "type": "string",
+                                        "description": "Indicates if the data has been shifted from the datum."
+                                    },
+                                    "Precision":
+                                    {
+                                        "type": "string",
+                                        "description": "Data format in terms of sample value precision 8bit Integer, 16bit Floating Point etc"
+                                    },
+                                    "ProcessingParameters":
+                                    {
+                                        "type": "array",
+                                        "description": "Processing Parameters",
+                                        "items":
+                                        [
+                                            {
+                                                "type": "string",
+                                                "description": "Processing Parameter Type",
+                                                "pattern": "srn:reference-data/ProcessingParameterType:[^/:]+:[0-9]*$"
+                                            }
+                                        ]
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                }
+            },
+
+        "ExtensionProperties":
+        {
+            "type": "object",
+            "properties":
+            {
+            }
+        }
+    },
+    "required":
+    [
+        "ResourceID",
+        "ResourceTypeID",
+        "ResourceHomeRegionID",
+        "ResourceHostRegionIDs",
+        "ResourceObjectCreationDateTime",
+        "ResourceVersionCreationDateTime",
+        "ResourceCurationStatus",
+        "ResourceLifecycleStatus",
+        "ResourceSecurityClassification"
+    ],
+    "additionalProperties": false
+}
