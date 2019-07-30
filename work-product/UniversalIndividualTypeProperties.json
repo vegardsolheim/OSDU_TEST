@@ -1,0 +1,90 @@
+{
+    "$id": "https://github.com/sdu-rds/sdu-json-schemas/tree/master/common/UniversalIndividualTypeProperties.json",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "UniversalIndividualTypeProperties",
+    "type": "object",
+    "properties": 
+    {
+        "Name": 
+        {
+            "type": "string",
+            "description": "The text string that identifies the resource to an end-user."
+        },
+        "Description": 
+        {
+            "type": "string",
+            "description": "The text string that provides information about the resource."
+        },
+        "CreationDateTime": 
+        {
+            "type": "string",
+            "format": "date-time",
+            "description": "The date and time at which the resource is born in SDU."
+        },
+        "Tags": 
+        {
+            "type": "array",
+            "description": "An array of labels attached to a resource, to provide the ability to (uniquely) identify it. Tags exist in many forms, e.g. a vehicle license plate, a chip (like a n implant or a RFID), a bar code, etc. ",
+            "items": 
+            {
+                "type": "string"
+            }
+        },
+        "SpatialPoint": 
+        {
+            "description": "A spatial representation--in this case a point--that will be associated with a resource.",
+            "$ref": "https://schema.shell.com/json/smds/reference-data/AbstractSpatialLocation/"
+        },
+        "SpatialArea": 
+        {
+            "description": "A spatial representation--in this case an areal extent--that will be associated with a resource.",
+            "$ref": "https://schema.shell.com/json/smds/reference-data/AbstractSpatialLocation/"
+        },
+        "SubmitterName": 
+        {
+            "type": "string",
+            "description": "The name of the person or entity (this could be a Person or Organization) that submitted the resource."
+        },
+        "BusinessActivites": 
+        {
+            "type": "array",
+            "description": "An array of tasks, processes, procedures, etc. that are associated with the resource.",
+            "items": 
+            {
+                "type": "string",
+                "description": "Business Activity"
+            }
+        },
+        "AuthorIDs": 
+        {
+            "type": "array",
+            "description": "Array of identification of authors. The array items can be strings and/or either ORGANISATION srn or PERSON srn. ",
+            "items": 
+            {
+                "type": "string"
+            }
+        },
+        "LineageAssertions": 
+        {
+            "type": "array",
+            "description": "A set of references to previously provisioned Work Product instances that have specified relationships with a Work Product instance. Each reference consists of this Work Product instance ID, the previous [related] Work Product instance ID, the type of lineage relationship: Predecessor, Source, or Reference",
+            "items": 
+            {
+                "type": "object",
+                "properties": 
+                {
+                    "ID": 
+                    {
+                        "type": "string",
+                        "pattern": "srn:work-product/[A-Za-z]+:[^/:]+:[0-9]*$|srn:work-product-component/[A-Za-z]+:[^/:]+:[0-9]*$"
+                    },
+                    "RelationshipType": 
+                    {
+                        "type": "string",
+                        "pattern": "PREDECESSOR|SOURCE|REFERENCE"
+                    }
+                }
+            }
+        }
+    }
+}
