@@ -1,8 +1,8 @@
 {
-  "$id": "https://schema.operator.com/json/smds/master-data/Field/1",
+  "$id": "https://schema.opengroup.com/json/smds/master-data/Field/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Field",
-  "description": "description TBD",
+  "description": "",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
