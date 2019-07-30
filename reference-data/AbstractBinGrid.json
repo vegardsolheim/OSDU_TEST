@@ -1,0 +1,104 @@
+{
+  "$id": "https://schema.shell.com/json/swps/common/AbstractBinGrid/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractBinGrid",
+  "type": "object",
+  "properties": 
+  {
+    "BinGridName": 
+    {
+      "description": "Name of bin grid - e.g. PGS_TRITION_PHII_2016_[CRSCODE] - follow naming convention of Geomatics",
+      "type": "string"
+    },
+    "BinGridTypeID": 
+    {
+      "description": "Type of bin grid (Acquisition, Processing, Velocity, Maggrav, GeologicModel, Transformed, etc.)",
+      "type": "string",
+      "pattern": "srn:reference-data/SeismicBinGridType:[^/:]+:[0-9]*$"
+    },
+    "SourceBinGridID": 
+    {
+      "description": "ID in Geomatics corporate database (Talus EA, Bin Grid Manager)",
+      "type": "integer"
+    },
+    "SourceBinGridAppID": 
+    {
+      "description": "Apex application ID for the datastore (e.g., combine system and OU: Talus EA HOU, BGMNGR EUR, BGMNGR, RIJ, etc)",
+      "type": "string"
+    },
+    "CountryID":
+    {
+      "description": "Country where the Seismic Bin Grid is located",
+      "type": "string",
+      "pattern": "srn:reference-data/GeopoliticalEntity:[^/:]+:[0-9]*$"
+    },
+    "PointAInlineCrosslineCoordinates":
+    {
+      "description":"Point A (min Inline, min Xline) Coordinates",
+      "$ref": "https://schema.shell.com/json/smds/reference-data/AbstractCoordinates/"
+    },
+    "PointBInlineCrosslineCoordinates":
+    {
+      "description":"Point B (min Inline, max Xline) Coordinates",
+      "$ref": "https://schema.shell.com/json/smds/reference-data/AbstractCoordinates/"
+    },
+    "PointCInlineCrosslineCoordinates":
+    {
+      "description":"Point C (max Inline, min Xline) Coordinates",
+      "$ref": "https://schema.shell.com/json/smds/reference-data/AbstractCoordinates/"
+    },
+    "PointDInlineCrosslineCoordinates":
+    {
+      "description":"Point D (max Inline, max Xline) Coordinates",
+      "$ref": "https://schema.shell.com/json/smds/reference-data/AbstractCoordinates/"
+    },
+    "ABCDProjectedCRSSpatialArea":
+    {
+      "description":"Spatial area for projected CRS.",
+      "$ref": "https://schema.shell.com/json/smds/reference-data/AbstractSpatialLocation/"
+    },
+    "GeometryQCDate":
+    {
+      "description": "The date that QC was performed.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "GeometryQCStatusTypeID":
+    {
+      "description": "Level of QC performed on the positional reliability.  Pick from UNCHECKED, CHECKED: CAUTION, CHECKED: APPROVED",
+      "type": "string",
+      "pattern": "srn:reference-data/GeometryQCStatusType:[^/:]+:[0-9]*$"
+    },
+    "GeometryQCUserID":
+    {
+      "description": "Name of the person who performed the QC.",
+      "type": "string",
+      "pattern": "srn:reference-data/GeometryQCStatusType:[^/:]+:[0-9]*$"
+    },
+    "Inline2InlineIncr1Distance":
+    {
+        "description": "Distance between two inlines, e.g., 30m.  Unit from projected CRS",
+        "type": "number"
+    },
+    "Crossline2CrosslineIncr1Distance":
+    {
+        "description": "Distance between two crosslines, e.g., 6.25m.  Unit from projected CRS",
+        "type": "number"
+    },
+    "ConstantInlineBearingAngle":
+    {
+        "description": "Clockwise angle from grid north (in projCRS) in degrees from 0 to 360 of direction of increasing crosslines (constant inline) ",
+        "type": "number"
+    },
+    "ConstantCrosslineBearingAngle":
+    {
+        "description": "Clockwise angle from grid north (in projCRS) in degrees from 0 to 360 of direction of increasing inlines (constant crossline) ",
+        "type": "number"
+    },
+    "RemarkText": 
+    {
+      "description": "General remark, either on grid origin or QC details.  Important.   It is assumed this will contain details on eg., squaring error after reprojection or if original definition was not square and this is not put in a separate variable (like we'd have accuracy for well coordinates).",
+      "type": "string"
+    }
+  }
+}
