@@ -1,0 +1,19 @@
+{
+    "$id": "https://github.com/sdu-rds/sdu-json-schemas/tree/master/common/UniversalWorkProductProperties.json",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "UniversalWorkProductProperties",
+    "type": "object",
+    "properties": 
+    {
+        "Components": 
+        {
+            "type": "array",
+            "items": 
+            {
+                "description": "The SRN which identifies this SDU Work Product Component resource.",
+                "type": "string",
+                "pattern": "srn:work-product-component/[A-Za-z]+:[^/:]+:[0-9]*$"                        
+            }
+        }
+    }
+}
