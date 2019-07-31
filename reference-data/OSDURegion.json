@@ -1,39 +1,39 @@
 {
-  "$id": "https://schema.shell.com/json/smds/reference-data/SDURegion/1",
+  "$id": "https://schema.shell.com/json/smds/reference-data/OSDURegion/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "SDURegion",
+  "title": "OSDURegion",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
       "description": "The SRN of the resource's resource type.",
       "type": "string",
-      "pattern": "srn:type:reference-data/SDURegion:[0-9]+"
+      "pattern": "srn:type:reference-data/OSDURegion:[0-9]+"
     },
     "ResourceID": {
-      "description": "The SRN which identifies this SDU resource object at the version level.",
+      "description": "The SRN which identifies this OSDU resource object at the version level.",
       "type": "string",
-      "pattern": "srn:reference-data/SDURegion:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
     },
     "ResourceHomeRegionID": {
-      "description": "The name of the home [cloud environment] region for this SDU resource object.",
+      "description": "The name of the home [cloud environment] region for this OSDU resource object.",
       "type": "string",
-      "pattern": "srn:reference-data/SDURegion:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
     },
     "ResourceHostRegionIDs": {
-      "description": "The name of the host [cloud environment] region(s) for this SDU resource object.",
+      "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "srn:reference-data/SDURegion:[A-Za-z0-9-]+:[0-9]*"
+        "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
       }
     },
     "ResourceObjectCreationDateTime": {
-      "description": "Timestamp of the time at which Version 1 of this SDU resource object was originated.",
+      "description": "Timestamp of the time at which Version 1 of this OSDU resource object was originated.",
       "type": "string",
       "format": "date-time"
     },
     "ResourceVersionCreationDateTime": {
-      "description": "Timestamp of the time when the current version of this resource entered the SDU.",
+      "description": "Timestamp of the time when the current version of this resource entered the OSDU.",
       "type": "string",
       "format": "date-time"
     },
@@ -59,24 +59,21 @@
         }
       },
       "IndividualTypeProperties": {
-        "SDURegionID": {
+        "OSDURegionID": {
           "description": "The unique identifier of an Item Type.",
           "type": "number"
         },
-        "SDURegionCode": {
+        "OSDURegionCode": {
           "description": "Abbreviated or mnemonic.",
-          "type": "string",
-          "maxLength": 10
+          "type": "string"
         },
-        "SDURegionName": {
+        "OSDURegionName": {
           "description": "Textual name , could be abbreviated or a mnemonic if a fully spelled name is not present or needed , mandatory.",
-          "type": "string",
-          "maxLength": 100
+          "type": "string"
         },
-        "SDURegionDescription": {
+        "OSDURegionDescription": {
           "description": "Plain English text description of the TYPE instance.",
-          "type": "string",
-          "maxLength": 4000
+          "type": "string"
         },
         "InactiveIndicator": {
           "description": "This is set to T (True) if the instance is no longer in use.",
