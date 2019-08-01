@@ -2,6 +2,7 @@
   "$id": "https://schema.opengroup.com/json/smds/reference-data/AbstractFacilityVerticalMeasurement/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractFacilityVerticalMeasurement",
+  "description": "",
   "type": "object",
   "properties": {
     "VerticalMeasurementID": {
