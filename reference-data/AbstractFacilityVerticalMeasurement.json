@@ -1,5 +1,5 @@
 {
-  "$id": "https://schema.shell.com/json/smds/reference-data/AbstractFacilityVerticalMeasurement/1",
+  "$id": "https://schema.opengroup.com/json/smds/reference-data/AbstractFacilityVerticalMeasurement/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractFacilityVerticalMeasurement",
   "type": "object",
@@ -11,8 +11,7 @@
 	"EffectiveDateTime": {
       "description": "The date and time at which a vertical measurement instance becomes effective.",
       "type": "string",
-      "format": "date-time",
-      "maxLength": 10
+      "format": "date-time"
     },
     "VerticalMeasurement": {
       "description": "The value of the elevation or depth. Depth is positive downwards from a vertical reference or geodetic datum along a path, which can be vertical; elevation is positive upwards from a geodetic datum along a vertical path. Either can be negative.",
@@ -21,8 +20,7 @@
     "TerminationDateTime": {
       "description": "The date and time at which a vertical measurement instance is no longer in effect.",
       "type": "string",
-      "format": "date-time",
-      "maxLength": 10
+      "format": "date-time"
     },
     "VerticalMeasurementTypeID": {
       "description": "Specifies the type of vertical measurement (TD, Plugback, Kickoff, Drill Floor, Rotary Table...).",
@@ -42,7 +40,7 @@
     "WellboreTVDTrajectoryID": {
       "description": "Specifies what directional survey or wellpath was used to calculate the TVD.",
       "type": "string",
-      "pattern": "srn:work-product/TrajectoryWorkProduct:[A-Za-z0-9]*"
+      "pattern": "srn:work-product/WellboreTrajectoryWorkProductComponent:[A-Za-z0-9]*"
     },
     "VerticalMeasurementUnitOfMeasureID": {
       "description": "The unit of measure for the vertical measurement. If a unit of measure and a vertical CRS are provided, the unit of measure provided is taken over the unit of measure from the CRS.",
@@ -57,12 +55,11 @@
     "VerticalReferenceID": {
     "description": "The reference point from which the vertical measurement is made. Must resolve ultimately to a vertical CRS. It is expected that a Vertical CRS or a Vertical Reference is provided, but not both.",
     "type": "string",
-    "$ref": "https://schema.shell.com/json/smds/reference-data/AbstractFacilityVerticalMeasurement/1"
+    "$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractFacilityVerticalMeasurement/1"
     },
     "VerticalMeasurementDescription": {
         "description": "Text which describes a vertical measurement in detail.",
-        "type": "string",
-        "maxLength": 4000
+        "type": "string"
     }
   }
 }
