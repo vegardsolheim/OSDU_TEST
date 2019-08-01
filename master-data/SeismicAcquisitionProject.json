@@ -80,29 +80,10 @@
                       "LineName": {
                         "description": "The common or preferred name of a 2D seismic line.",
                         "type": "string"
-                      }
+                      },
                       "LineNames": {
-                        "description": "The history of alternative names for a seismic line.  Should be abstracted for generalized Aliases.",
-                        "type": "array",
-                        "items": {
-                           "type": "object",
-                           "properties": {
-                              "EffectiveDateTime": {
-                                 "description": "The date and time when the Line Name becomes effective.",
-                                 "type": "string",
-                                 "format": "date-time"
-                              },
-                              "TerminationDateTime": {
-                                 "description": "The date and time when the Line Name is no longer in effect.",
-                                 "type": "string",
-                                 "format": "date-time"
-                              },
-                              "LineAlias": {
-                                 "description": "A variation of common name or code of a seismic acquisition line.",
-                                 "type": "string"
-                              }
-                           }
-                        }
+                        "description": "The history of alternative names for a seismic line.",
+                        "$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractAliasNames"
                       },
                       "LineBeginDateTime": {
                          "description": "The date and time when recording began on the line.",
