@@ -1,7 +1,8 @@
 {
-  "$id": "https://schema.shell.com/json/smds/reference-data/AbstractSpatialLocation/1",
+  "$id": "https://schema.opengroup.com/json/smds/reference-data/AbstractSpatialLocation/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractSpatialLocation",
+  "description": "",
   "type": "object",
   "properties": {
     "SpatialLocationCoordinatesDate": {
@@ -20,9 +21,8 @@
       "pattern": "srn:reference-data/QualitativeSpatialAccuracyType:[A-Za-z0-9]+:[0-9]*"
     },
     "CoordinateQualityCheckPerformedBy": {
-      "description": "The shell user who performed the Quality Check.",
-      "type": "string",
-      "maxLength": 100
+      "description": "The user who performed the Quality Check.",
+      "type": "string"
     },
     "CoordinateQualityCheckDateTime": {
       "description": "The date of the Quality Check.",
@@ -31,14 +31,13 @@
     },
     "CoordinateQualityCheckRemark": {
       "description": "Freetext remark on Quality Check.",
-      "type": "string",
-      "maxLength": 1000
+      "type": "string"
     },
     "Coordinates": {
       "description": "Projected or geographic coordinates.",
       "type": "array",
       "items": {
-        "$ref": "https://schema.shell.com/json/smds/reference-data/AbstractCoordinates.json"
+        "$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractCoordinates.json"
       }
     },
     "SpatialParameterTypeID": {
