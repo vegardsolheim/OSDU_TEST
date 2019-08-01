@@ -15,7 +15,7 @@
     },
     "ProjectNames": {
       "description": "The history of Project names, codes, and other business identifiers.",
-      "$ref": "https://schema.osdu.com/json/smds/reference-data/AbstractAliasNames"
+      "$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractAliasNames"
     },
     "ProjectTypeID": {
       "description": "The identifier of a reference value for a kind of business project, such as Seismic Acquisition, Seismic Processing, Seismic Interpretation.",
@@ -24,7 +24,7 @@
     },
     "Purpose": {
       "description": "Description of the objectives of a Project.",
-      "type": "string",
+      "type": "string"
     },
     "ProjectBeginDate": {
        "description": "The date and time when the Project was initiated.",
@@ -141,7 +141,7 @@
        "type": "array",
        "items": {
           "type": "string",
-          "pattern": "srn:reference-data/GeoPoliticalEntity:[A-Za-z0-9-]+:[0-9]*"
+          "pattern": "srn:master-data/GeoPoliticalEntity:[A-Za-z0-9-]+:[0-9]*"
        }
     },
     "ProjectSpecification": {
@@ -151,12 +151,12 @@
           "type": "object",
           "properties": {
             "EffectiveDateTime": {
-              "description": "The point in time when a ProjectSpecification is first goes into effect.",
+              "description": "The date and time at which a ProjectSpecification becomes effective.",
               "type": "string",
               "format": "date-time"
             },
             "TerminationDateTime": {
-              "description": "The first point in time when a ProjectSpecification is no longer in effect.",
+              "description": "The date and time at which a ProjectSpecification is no longer in effect.",
               "format": "date-time",
               "type": "string"
             },
@@ -198,7 +198,7 @@
          "properties": {
             "EffectiveDateTime": {
                "description": "The date and time at which the state becomes effective.",
-               "type": "string".
+               "type": "string",
                "format": "date-time"
             },
             "TerminationDateTime": {
