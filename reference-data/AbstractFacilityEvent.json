@@ -1,7 +1,8 @@
 {
-  "$id": "https://schema.shell.com/json/smds/reference-data/AbstractFacilityEvent/1",
+  "$id": "https://schema.opengroup.com/json/smds/reference-data/AbstractFacilityEvent/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractFacilityEvent",
+  "description": "",
   "type": "object",
   "properties": {
     "FacilityEventTypeID": {
@@ -10,16 +11,14 @@
       "pattern": "srn:reference-data/FacilityEventType:[A-Za-z0-9]+:[0-9]*"
     },
     "EffectiveDateTime": {
-      "description": "Effective date of the event.",
+      "description": "The date and time at which the event becomes effective.",
       "type": "string",
-      "format": "date-time",
-      "maxLength": 100
+      "format": "date-time"
     },
     "TerminationDateTime": {
-      "description": "The first point in time when the instance is no longer in effect.",
+      "description": "The date and time at which the event is no longer in effect.",
       "type": "string",
-      "format": "date-time",
-      "maxLength": 4000
+      "format": "date-time"
     }
   }
 }
