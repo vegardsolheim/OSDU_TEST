@@ -11,30 +11,11 @@
     },
     "ProjectName": {
       "description": "The common or preferred name of a Project.",
-      "type": "string",
+      "type": "string"
     },
     "ProjectNames": {
-      "description": "The history of Project names, codes, and other business identifiers.  Should be abstracted for generalized Aliases.",
-      "type": "array",
-      "items": {
-         "type": "object",
-         "properties": {
-            "EffectiveDateTime": {
-               "description": "The date and time when the Project Name becomes effective.",
-               "type": "string",
-               "format": "date-time"
-            },
-            "TerminationDateTime": {
-               "description": "The date and time when the Project Name is no longer in effect.",
-               "type": "string",
-               "format": "date-time"
-            },
-            "ProjectName": {
-               "description": "The common name or code of a business project.",
-               "type": "string"
-            }
-         }
-      }
+      "description": "The history of Project names, codes, and other business identifiers.",
+      "$ref": "https://schema.osdu.com/json/smds/reference-data/AbstractAliasNames"
     },
     "ProjectTypeID": {
       "description": "The identifier of a reference value for a kind of business project, such as Seismic Acquisition, Seismic Processing, Seismic Interpretation.",
@@ -183,13 +164,8 @@
               "description": "The value for the specified parameter type.",
               "type": "number"
             },
-            "ProjectSpecificationDate": {
-              "description": "The actual date value of the parameter.",
-              "type": "string",
-              "format": "date"
-            },
             "ProjectSpecificationDateTime": {
-              "description": "The actual date and time value of the parameter.",
+              "description": "The actual date and time value of the parameter.  ISO format permits specification of time or date only.",
               "type": "string",
               "format": "date-time"
             },
@@ -201,13 +177,8 @@
               "description": "The actual text value of the parameter.",
               "type": "string"
             },
-            "ProjectSpecificationTime": {
-              "description": "The actual time value of the parameter.",
-              "type": "string",
-              "format": "time"
-            },
             "UnitOfMeasureID": {
-              "description": "The unit for the quantity parameter, like metre (m in SI units system) for quantity Length.",
+              "description": "The unit for the quantity parameter if overriding the default for this ParameterType, like metre (m in SI units system) for quantity Length.",
               "type": "string",
               "pattern": "srn:reference-data/UnitOfMeasure:[A-Za-z0-9]+:[0-9]*"
             },
