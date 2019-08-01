@@ -70,8 +70,8 @@
         },
 		"BasinNameAlias": {
           "description": "Alternative names, including historical, by which this basin is/has been known.",
-          "type": "array",
-		  "items": {
+          "type": "object",
+		  "properties": {
                 "$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractAliasNames.json"
 		  }
 		},
