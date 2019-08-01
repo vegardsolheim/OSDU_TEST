@@ -1,16 +1,17 @@
 {
-  "$id": "https://schema.shell.com/json/smds/reference-data/AbstractFacilityState/1",
+  "$id": "https://schema.opengroup.com/json/smds/reference-data/AbstractFacilityState/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractFacilityState",
+  "description": "",
   "type": "object",
   "properties": {
     "EffectiveDateTime": {
-      "description": "The date and time at which a entity instance becomes effective.",
+      "description": "The date and time at which the facility state becomes effective.",
       "type": "string",
       "format": "date-time"
     },
     "TerminationDateTime": {
-      "description": "The first point in time when a FACILITY_STATE is no longer in effect.",
+      "description": "The date and time at which the facility state is no longer in effect.",
       "type": "string",
       "format": "date-time"
     },
