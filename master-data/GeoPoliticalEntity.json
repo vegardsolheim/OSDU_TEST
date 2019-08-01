@@ -99,10 +99,7 @@
         },
         "GeopoliticalEntityNameAlias": {
             "description": "Alternative names, including historical, by which this geopolitical entity is/has been known.",
-            "type": "object",
-            "properties": {
-                "$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractAliasNames.json"
-            }
+            "$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractAliasNames.json"
         }
       },
       "ExtensionProperties": {
