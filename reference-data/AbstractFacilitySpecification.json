@@ -1,28 +1,23 @@
 {
-  "$id": "https://schema.shell.com/json/smds/reference-data/AbstractFacilitySpecification/1",
+  "$id": "https://schema.opengroup.com/json/smds/reference-data/AbstractFacilitySpecification/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractFacilitySpecification",
+  "description": "",
   "type": "object",
   "properties": {
     "EffectiveDateTime": {
-      "description": "The date and time at which a entity instance becomes effective.",
+      "description": "The date and time at which the facility specification instance becomes effective.",
       "type": "string",
-      "format": "date-time",
-      "maxLength": 10
+      "format": "date-time"
     },
     "TerminationDateTime": {
-      "description": "The first point in time when a FACILITY_SPECIFICATION is no longer in effect.",
+      "description": "The date and time at which the facility specification instance is no longer in effect.",
       "format": "date-time",
       "type": "string"
     },
     "FacilitySpecificationQuantity": {
       "description": "The value for the specified parameter type.",
       "type": "number"
-    },
-    "FacilitySpecificationDate": {
-      "description": "The actual date value of the parameter.",
-      "type": "string",
-      "format": "date"
     },
     "FacilitySpecificationDateTime": {
       "description": "The actual date and time value of the parameter.",
@@ -35,13 +30,7 @@
     },
     "FacilitySpecificationText": {
       "description": "The actual text value of the parameter.",
-      "type": "string",
-      "maxLength": 4000
-    },
-    "FacilitySpecificationTime": {
-      "description": "The actual time value of the parameter.",
-      "type": "string",
-      "format": "time"
+      "type": "string"
     },
     "UnitOfMeasureID": {
       "description": "The unit for the quantity parameter, like metre (m in SI units system) for quantity Length.",
