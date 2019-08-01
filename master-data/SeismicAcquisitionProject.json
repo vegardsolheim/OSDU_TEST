@@ -11,30 +11,30 @@
       "pattern": "srn:type:master-data/SeismicAcquisitionProject:[0-9]+"
     },
     "ResourceID": {
-      "description": "The SRN which identifies this SDU resource object at the version level.",
+      "description": "The SRN which identifies this OSDU resource object at the version level.",
       "type": "string",
       "pattern": "srn:master-data/SeismicAcquisitionProject:[A-Za-z0-9]+:[0-9]+"
     },
     "ResourceHomeRegionID": {
-      "description": "The name of the home [cloud environment] region for this SDU resource object.",
+      "description": "The name of the home [cloud environment] region for this OSDU resource object.",
       "type": "string",
-      "pattern": "srn:reference-data/SDURegion:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
     },
     "ResourceHostRegionIDs": {
-      "description": "The name of the host [cloud environment] region(s) for this SDU resource object.",
+      "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "srn:reference-data/SDURegion:[A-Za-z0-9-]+:[0-9]*"
+        "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
       }
     },
     "ResourceObjectCreationDateTime": {
-      "description": "Timestamp of the time at which Version 1 of this SDU resource object was originated.",
+      "description": "Timestamp of the time at which Version 1 of this OSDU resource object was originated.",
       "type": "string",
       "format": "date-time"
     },
     "ResourceVersionCreationDateTime": {
-      "description": "Timestamp of the time when the current version of this resource entered the SDU.",
+      "description": "Timestamp of the time when the current version of this resource entered the OSDU.",
       "type": "string",
       "format": "date-time"
     },
