@@ -1,0 +1,17 @@
+{
+  "$id": "https://schema.opengroup.com/json/smds/reference-data/AbstractCoordinates/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractCoordinates",
+  "type": "object",
+  "description": "",
+  "properties": {
+    "x": {
+      "description": "x is Easting or Latitude.",
+      "type": "number"
+    },
+    "y": {
+      "description": "y is Northing or Longitude.",
+      "type": "number"
+    }
+  }
+}
