@@ -2,6 +2,7 @@
     "$id": "https://schema.opengroup.com/json/swps/work-product/WellboreMarkerWorkProductComponent/1",
     "$schema": "http://json-schema.org/draft-07/schema#",
     "title": "WellboreMarkerWorkProductComponent",
+    "description": "",
     "type": "object",
     "properties": {
       "ResourceTypeID": {
@@ -168,17 +169,17 @@
 															"type": "string",
 															"description": "The name of the Marker interpreter (could be a person or vendor)."
 														},
-														"MarkerType":
+														"MarkerTypeID":
 														{
 															"type": "string",
 															"description": "Marker Type Reference Type. Possible values - Biostratigraphy, Lithostratigraphy, seismic, depth of well, sequence, flow unit",
 															"pattern": "srn:reference-data/MarkerType:[^/:]+:[0-9]*$"
 														},
-														"FeatureType":
+														"FeatureTypeID":
 														{
 															"type": "string",
 															"description": "Feature Type Reference Type. Possible values - Base, top, fault, salt, reef, sea floor",
-															"pattern": "srn:reference-data/GeologicFeatureType:[^/:]+:[0-9]*$"
+															"pattern": "srn:reference-data/FeatureType:[^/:]+:[0-9]*$"
 														},
 														"FeatureName":
 														{
