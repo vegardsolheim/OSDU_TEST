@@ -2,6 +2,7 @@
   "$id": "https://schema.opengroup.com/json/swps/work-product/WellLogWorkProductComponent/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "WellLogWorkProductComponent",
+  "description": "",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
@@ -91,73 +92,19 @@
             }
           }
         },
-        "IndividualTypeProperties": {
+        "IndividualTypeProperties":
+        {
           "type": "object",
-          "properties": {
-            "Name": {
-              "type": "string",
-              "description": "Name"
-            },
-            "Description": {
-              "type": "string",
-              "description": "Description"
-            },
-            "CreationDateTime": {
-              "type": "string",
-              "format": "date-time",
-              "description": "Creation DateTime"
-            },
-            "Tags": {
-              "type": "array",
-              "description": "Array of Tag Names",
-              "items": {
-                "type": "string"
-              }
-            },
-            "SubmitterName": {
-              "type": "string",
-              "description": "Submitter Name"
-            },
-            "BusinessActivites": {
-              "type": "array",
-              "description": "Array of Business Activities",
-              "items": {
-                "type": "string",
-                "description": "Business Activity"
-              }
-            },
-            "AuthorIDs": {
-              "type": "array",
-              "description": "Array of Author IDs",
-              "items": {
-                "type": "string"
-              }
-            },
-            "LineageAssertions": {
-              "type": "array",
-              "description": "Array of Lineage Assertions",
-              "items": {
-                "type": "object",
-                "properties": {
-                  "ID": {
-                    "type": "string",
-                    "pattern": "srn:work-product/[A-Za-z]+:[^/:]+:[0-9]*$|srn:work-product/[A-Za-z]+:[^/:]+:[0-9]*$"
+          "properties":
+          {
+              "allOf":
+              [
+                  {
+                      "$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractWorkProductComponent/1"
                   },
-                  "RelationshipType": {
-                    "type": "string",
-                    "pattern": "PREDECESSOR|SOURCE|REFERENCE"
-                  }
-
-                }
-              }
-            },
-            "Annotations": {
-              "type": "array",
-              "description": "Array of Annotations",
-              "items": {
-                "type": "string"
-              }
-            },
+                  {
+                  "properties":
+            {
             "WellboreID": {
               "type": "string",
               "pattern": "srn:master-data/Wellbore:[^/:]+:[0-9]*$",
@@ -173,7 +120,7 @@
               "type": "object",
               "properties": {
                 "Depth": { "type": "number" },
-                "UnitsOfMeasure": {
+                "UnitOfMeasure": {
                   "type": "string",
                   "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
                 }
@@ -184,7 +131,7 @@
               "type": "object",
               "properties": {
                 "Depth": { "type": "number" },
-                "UnitsOfMeasure": {
+                "UnitOfMeasure": {
                   "type": "string",
                   "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
                 }
@@ -261,7 +208,6 @@
                     "type": "string",
                     "format": "date-time"
                   },
-
                   "CurveVersion": {
                     "description": "The Version of the Log Curve.",
                     "type": "string"
@@ -337,6 +283,9 @@
               }
             }
           }
+        }
+        ]
+        }
         },
         "ExtensionProperties": {
           "type": "object",
