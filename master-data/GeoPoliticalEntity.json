@@ -2,7 +2,7 @@
   "$id": "https://schema.opengroup.com/json/smds/master-data/GeopoliticalEntity/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "GeopoliticalEntity",
-  "description": "",
+  "description": "A named geographical area which is defined and administered by an official entity.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
