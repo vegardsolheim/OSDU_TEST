@@ -2,7 +2,7 @@
   "$id": "https://schema.opengroup.com/json/smds/reference-data/AbstractFacilityVerticalMeasurement/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractFacilityVerticalMeasurement",
-  "description": "",
+  "description": "A location along a wellbore, _usually_ associated with some aspect of the drilling of the wellbore, but not with any intersecting _subsurface_ natural surfaces.",
   "type": "object",
   "properties": {
     "VerticalMeasurementID": {
