@@ -2,7 +2,7 @@
   "$id": "https://schema.opengroup.com/json/smds/master-data/Organisation/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Organisation",
-  "description": "",
+  "description": "A legal or administrative body, institution, or company, or any of its divisions.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
