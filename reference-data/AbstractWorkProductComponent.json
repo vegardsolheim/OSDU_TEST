@@ -1,5 +1,5 @@
 {
-    "$id": "https://schema.operator.com/json/swps/common/AbstractWorkProductComponent/1",
+    "$id": "https://schema.opengroup.com/json/swps/common/AbstractWorkProductComponent/1",
     "$schema": "http://json-schema.org/draft-07/schema#",
     "title": "AbstractWorkProductComponent",
 	"description": "Generic reference object containing the universal properties of a Work Product Component for inclusion in data type specific Work Product Component objets",
@@ -33,12 +33,12 @@
                     "SpatialPoint":
                     {
                         "description": "Spatial Point of the Work Product Component",
-                        "$ref": "https://schema.operator.com/json/smds/reference-data/AbstractSpatialLocation/"
+                        "$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractSpatialLocation/"
                     },
                     "SpatialArea":
                     {
                         "description": "Spatial Area of the Work Product Component",
-                        "$ref": "https://schema.operator.com/json/smds/reference-data/AbstractSpatialLocation/"
+                        "$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractSpatialLocation/"
                     },
                     "SubmitterName":
                     {
