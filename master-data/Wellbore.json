@@ -2,7 +2,7 @@
   "$id": "https://schema.opengroup.com/json/smds/master-data/Wellbore/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Wellbore",
-  "description": "",
+  "description": "A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
