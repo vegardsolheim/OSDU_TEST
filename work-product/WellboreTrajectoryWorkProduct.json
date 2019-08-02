@@ -2,6 +2,7 @@
     "$id": "https://schema.opengroup.com/json/swps/work-product/WellboreTrajectoryWorkProduct/1",
     "$schema": "http://json-schema.org/draft-07/schema#",
     "title": "WellboreTrajectoryWorkProduct",
+    "description": "",
     "type": "object",
     "properties": {
       "ResourceTypeID": {
@@ -79,98 +80,15 @@
                     "type": "object",
                     "properties": 
                     {
-                        "Name":
-                        {
-                            "type": "string",
-                            "description": "Name"
-                        },
-                        "Description":
-                        {
-                            "type": "string",
-                            "description": "Description"
-                        },
-                        "CreationDateTime":
-                        {
-                            "type": "string",
-                            "format": "date-time",
-                            "description": "Creation DateTime"
-                        },
-                        "Tags":
-                        {
-                            "type": "array",
-                            "description": "Array of Tag Names. [to extend to namespace qualified pre-defined sets of keywords]",
-                            "items":
+                        "allOf": [
                             {
-                                "type": "string"
-                            }
-                        },
-                        "SpatialPoint":
-                        {
-                            "description": "Spatial Point of the resource",
-                            "$ref": "https://github.com/sdu-rds/sdu-json-schemas/tree/master/reference-data/AbstractSpatialLocation.json"
-                        },
-                        "SpatialArea":
-                        {
-                            "description": "Spatial Area of the resource",
-                            "$ref": "https://github.com/sdu-rds/sdu-json-schemas/tree/master/reference-data/AbstractSpatialLocation.json"
-                        },
-                        "SubmitterName":
-                        {
-                            "type": "string",
-                            "description": "Submitter Name [to extend to either string or reference-data person srn"
-                        },
-                        "BusinessActivities":
-                        {
-                            "type": "array",
-                            "description": "Array of Business Activities",
-                            "items":
+                                "$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractWorkProduct/1"
+                            },
                             {
-                                "type": "string",
-                                "description": "Business Activity [to extend to string or reference-data business activity (or project or etc.) srn"
-                            }
-                        },
-                        "AuthorIDs":
-                        {
-                            "type": "array",
-                            "description": "Array of Author IDs. [to extend to string or reference-data person or organisaton srn plus authorship type reference-data srn]",
-                            "items":
-                            {
-                                "type": "string"
-                            }
-                        },
-                        "LineageAssertions":
-                        {
-                            "type": "array",
-                            "description": "Array of Lineage Assertions",
-                            "items":
-                            {
-                                "type": "object",
-                                "properties":
-                                {
-                                    "ID": 
-                                    {
-                                        "type": "string",
-                                        "pattern": "srn:work-product/[A-Za-z]+:[A-Za-z0-9]+:[0-9]+"
-                                    },
-                                    "RelationshipType":
-                                    {
-                                        "type": "string",
-                                        "pattern": "PREDECESOR|SOURCE|REFERENCE"
-                                    }
-                                 
+                                "properties":{
                                 }
                             }
-                        },
-                        "Annotations":
-                        {
-                            "type": "array",
-                            "description": "Array of Annotations [to remove and make a separate resource type with its own API to post, search or access. Data to be types, dated, etc.]",
-                            "items":
-                            {
-                                "type": "string"
-                            }
-                        }
-
+                            ]
                     }
                 },
                 "ExtensionProperties":
