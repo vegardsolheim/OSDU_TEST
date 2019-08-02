@@ -2,7 +2,7 @@
   "$ID": "https://schema.opengroup.com/json/smds/master-data/Well/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Well",
-  "description": "",
+  "description": "The origin of a set of wellbores.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
