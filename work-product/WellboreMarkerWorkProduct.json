@@ -1,129 +1,106 @@
 {
-	"$id": "https://schema.operator.com/json/swps/common/WellboreMarkerWorkProduct/1",
+	"$id": "https://schema.opengroup.com/json/swps/work-product/WellboreMarkerWorkProduct/1",
 	"$schema": "http://json-schema.org/draft-07/schema#",
 	"title": "WellboreMarkerWorkProduct",
 	"description": "description TBD",
 	"type": "object",
-	"properties":
-		{
-		"ResourceTypeID":
-			{
+	"properties": {
+		"ResourceTypeID": {
 			"description": "The SRN of the resource's resource type.",
 			"type": "string",
-			"pattern": "srn:type:work-product/WellboreMarker:[0-9]*$"
-			},
-		"ResourceID":
-			{
+			"pattern": "srn:type:work-product/WellboreMarkerWorkProduct:[0-9]*$"
+		},
+		"ResourceID": {
 			"description": "The SRN which identifies this OSDU resource object at the version level.",
 			"type": "string",
-			"pattern": "srn:work-product/WellboreMarker:[^/:]+:[0-9]+$"
-			},
-		"ResourceHomeRegionID":
-			{
+			"pattern": "srn:work-product/WellboreMarkerWorkProduct:[^/:]+:[0-9]+$"
+		},
+		"ResourceHomeRegionID": {
 			"description": "The name of the home [cloud environment] region for this OSDU resource object.",
 			"type": "string",
 			"pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*$"
-			},
-		"ResourceHostRegionIDs":
-			{
+		},
+		"ResourceHostRegionIDs": {
 			"description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
 			"type": "array",
-			"items":
-				{
+			"items": {
 				"type": "string",
 				"pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*$"
-				}
-			},  
-		"ResourceObjectCreationDateTime":
-			{
+			}
+		},
+		"ResourceObjectCreationDateTime": {
 			"description": "Timestamp of the time at which Version 1 of this OSDU resource object was originated.",
 			"type": "string",
 			"format": "date-time"
-			},
-		"ResourceVersionCreationDateTime":
-			{
+		},
+		"ResourceVersionCreationDateTime": {
 			"description": "Timestamp of the time when the current version of this resource entered the OSDU.",
 			"type": "string",
 			"format": "date-time"
-			},
-		"ResourceCurationStatus":
-			{
+		},
+		"ResourceCurationStatus": {
 			"description": "Describes the current Curation status. Possible values - CREATED, CURATING, CURATED.",
 			"type": "string",
 			"pattern": "srn:reference-data/ResourceCurationStatus:[^/:]+:[0-9]*$"
-			},
-		"ResourceLifecycleStatus":
-			{
-			"description": "Describes the current Resource Lifecycle status. Possible values - LOADING, RECIEVED, ACCEPTED, RESCINDED, DELETED",
+		},
+		"ResourceLifecycleStatus": {
+			"description": "Describes the current Resource Lifecycle status. Possible values - LOADING, RECEIVED, ACCEPTED, RESCINDED, DELETED",
 			"type": "string",
 			"pattern": "srn:reference-data/ResourceLifecycleStatus:[^/:]+:[0-9]*$"
-			},  
-		"ResourceSecurityClassification":
-			{
-			"description": "Classifies the security level of the resourcse. Possible values = RESTRICTED, CLASSIFIED, CONFIDENTIAL, MOST-CONFIDENTIAL  ",
+		},
+		"ResourceSecurityClassification": {
+			"description": "Classifies the security level of the resources. Possible values = RESTRICTED, CLASSIFIED, CONFIDENTIAL, MOST-CONFIDENTIAL  ",
 			"type": "string",
 			"pattern": "srn:reference-data/ResourceSecurityClassification:[^/:]+:[0-9]*$"
-			},  
-		"Data": 
-			{
+		},
+		"Data": {
 			"type": "object",
-			"properties":
-				{
-				"GroupTypeProperties":
-					{
+			"properties": {
+				"GroupTypeProperties": {
 					"type": "object",
-					"properties": 
-						{
-						"Components": 
-							{
+					"properties": {
+						"Components": {
 							"type": "array",
-							"items": 
-								{
+							"items": {
 								"description": "The SRN which identifies this OSDU Work Product Component resource.",
 								"type": "string",
-								"pattern": "srn:work-product-component/[A-Za-z]+:[^/:]+:[0-9]*$"                        
+								"pattern": "srn:work-product/[A-Za-z]+:[^/:]+:[0-9]*$"
+							}
+						}
+					}
+				},
+				"IndividualTypeProperties": {
+					"type": "object",
+					"properties": {
+						"allOf": [
+							{
+								"$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractWorkProduct/1"
+							},
+							{
+								"properties": {
 								}
 							}
-						}
-					},
-					"IndividualTypeProperties":
-						{
-						"type": "object",
-						"properties":
-							{
-							"allOf":
-								[
-									{
-									"$ref": "https://schema.operator.com/json/smds/reference-data/AbstractWorkProduct/1"
-									},
-									{
-									"properties":
-										{
-										}
-									}
-								]
-							}
-						},
-					"ExtensionProperties":
-						{
-						"type": "object",
-						"properties":
-							{
-							}
-						}
+						]
+					}
+				},
+				"ExtensionProperties": {
+					"type": "object",
+					"properties": {
+					}
 				}
-			},
-	"required": 
-		[
-		"ResourceID",
-		"ResourceTypeID",
-		"ResourceHomeRegionID",
-		"ResourceHostRegionIDs",
-		"ResourceObjectCreationDateTime",
-		"ResourceVersionCreationDateTime",
-		"ResourceCurationStatus",
-		"ResourceLifecycleStatus",
-		"ResourceSecurityClassification"
+			}
+		},
+		"required": [
+			"ResourceID",
+			"ResourceTypeID",
+			"ResourceHomeRegionID",
+			"ResourceHostRegionIDs",
+			"ResourceObjectCreationDateTime",
+			"ResourceVersionCreationDateTime",
+			"ResourceCurationStatus",
+			"ResourceLifecycleStatus",
+			"ResourceSecurityClassification"
 		],
-	"additionalProperties": false
+		"additionalProperties": false
+	}
 }

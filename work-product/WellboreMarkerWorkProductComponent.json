@@ -1,5 +1,5 @@
 {
-    "$id": "https://schema.operator.com/json/swps/common/WellboreMarkerWorkProductComponent/1",
+    "$id": "https://schema.opengroup.com/json/swps/work-product/WellboreMarkerWorkProductComponent/1",
     "$schema": "http://json-schema.org/draft-07/schema#",
     "title": "WellboreMarkerWorkProductComponent",
     "type": "object",
@@ -7,12 +7,12 @@
       "ResourceTypeID": {
         "description": "The SRN of the resource's resource type.",
         "type": "string",
-        "pattern": "srn:type:work-product-component/WellboreMarker:[0-9]*$"
+        "pattern": "srn:type:work-product/WellboreMarkerWorkProductComponent:[0-9]*$"
       },
       "ResourceID": {
         "description": "The SRN which identifies this OSDU resource object at the version level.",
         "type": "string",
-        "pattern": "srn:work-product-component/WellboreMarker:[^/:]+:[0-9]+$"
+        "pattern": "srn:work-product/WellboreMarkerWorkProductComponent:[^/:]+:[0-9]+$"
       },
       "ResourceHomeRegionID": {
         "description": "The name of the home [cloud environment] region for this OSDU resource object.",
@@ -43,12 +43,12 @@
         "pattern": "srn:reference-data/ResourceCurationStatus:[^/:]+:[0-9]*$"
       },
       "ResourceLifecycleStatus": {
-        "description": "Describes the current Resource Lifecycle status. Possible values - LOADING, RECIEVED, ACCEPTED, RESCINDED, DELETED,",
+        "description": "Describes the current Resource Lifecycle status. Possible values - LOADING, RECEIVED, ACCEPTED, RESCINDED, DELETED,",
         "type": "string",
         "pattern": "srn:reference-data/ResourceLifecycleStatus:[^/:]+:[0-9]*$"
       },
       "ResourceSecurityClassification": {
-        "description": "Classifies the security level of the resourcse. Possible values = RESTRICTED, CLASSIFIED, CONFIDENTIAL, MOST-CONFIDENTIAL  ",
+        "description": "Classifies the security level of the resources. Possible values = RESTRICTED, CLASSIFIED, CONFIDENTIAL, MOST-CONFIDENTIAL  ",
         "type": "string",
         "pattern": "srn:reference-data/ResourceSecurityClassification:[^/:]+:[0-9]*$"
       },    
@@ -111,7 +111,7 @@
 							"allOf":
 								[
 									{
-									"$ref": "https://schema.operator.com/json/smds/reference-data/AbstractWorkProductComponent/1"
+									"$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractWorkProductComponent/1"
 									},
 									{
 									"properties":
@@ -183,7 +183,7 @@
 														"FeatureName":
 														{
 															"type": "string",
-															"description": "Name of the feature the marker is characterizing",
+															"description": "Name of the feature the marker is characterizing"
 														},
 														"PositiveVerticalDelta":
 														{
