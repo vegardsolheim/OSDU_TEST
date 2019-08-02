@@ -2,7 +2,7 @@
   "$id": "https://schema.opengroup.com/json/smds/master-data/Basin/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Basin",
-  "description": "",
+  "description": "A natural geographic area covering a single depositional system.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
