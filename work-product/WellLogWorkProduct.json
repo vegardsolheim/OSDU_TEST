@@ -79,87 +79,15 @@
                     "type": "object",
                     "properties": 
                     {
-                        "Name":
-                        {
-                            "type": "string",
-                            "description": "Name"
-                        },
-                        "Description":
-                        {
-                            "type": "string",
-                            "description": "Description"
-                        },
-                        "CreationDateTime":
-                        {
-                            "type": "string",
-                            "format": "date-time",
-                            "description": "Creation DateTime"
-                        },
-                        "Tags":
-                        {
-                            "type": "array",
-                            "description": "Array of Tag Names",
-                            "items":
+                        "allOf": [
                             {
-                                "type": "string"
-                            }
-                        },
-                        "SubmitterName":
-                        {
-                            "type": "string",
-                            "description": "Submitter Name"
-                        },
-                        "BusinessActivites":
-                        {
-                            "type": "array",
-                            "description": "Array of Business Activities",
-                            "items":
+                                "$ref": "https://schems.opengroup.com/json/smds/reference-data/AbstractWorkroduct/1"
+                            },
                             {
-                                "type": "string",
-                                "description": "Business Activity"
-                            }
-                        },
-                        "AuthorIDs":
-                        {
-                            "type": "array",
-                            "description": "Array of Author IDs",
-                            "items":
-                            {
-                                "type": "string"
-                            }
-                        },
-                        "LineageAssertions":
-                        {
-                            "type": "array",
-                            "description": "Array of Lineage Assertions",
-                            "items":
-                            {
-                                "type": "object",
-                                "properties":
-                                {
-                                    "ID": 
-                                    {
-                                        "type": "string",
-                                        "pattern": "srn:work-product/[A-Za-z]+:[^/:]+:[0-9]*$|srn:work-product/[A-Za-z]+:[^/:]+:[0-9]*$"
-                                    },
-                                    "RelationshipType":
-                                    {
-                                        "type": "string",
-                                        "pattern": "PREDECESSOR|SOURCE|REFERENCE"
-                                    }
-                                 
+                                "properties": {
                                 }
                             }
-                        },
-                        "Annotations":
-                        {
-                            "type": "array",
-                            "description": "Array of Annotations",
-                            "items":
-                            {
-                                "type": "string"
-                            }
-                        }
+                            ]
                     }
                 },
                 "ExtensionProperties":
