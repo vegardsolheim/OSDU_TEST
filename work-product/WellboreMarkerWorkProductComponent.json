@@ -132,8 +132,7 @@
 											"VerticalMeasurementID":
 											{
 												"type": "string",
-												"description": "References an entry in the Vertical Measurement array for the Wellbore, which defines the vertical reference datum for all marker measured depths of the wellbore marker Markers array.",
-												"pattern": "srn:master-data/Wellbore:[^/:]+:[0-9]*$"
+												"description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all marker measured depths of the wellbore marker Markers array."
 											},
 											"Markers":
 											{
