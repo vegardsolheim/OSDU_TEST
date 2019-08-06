@@ -68,6 +68,10 @@
           "description": "The name of the field, which may or may not coincide with a hydrocarbon field.",
           "type": "string"
         },
+        "FieldNameAlias": {
+            "description": "Alternative names, including historical, by which this field entity is/has been known",
+            "$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractAliasNames.json"
+        },
         "FieldDescription": {
           "description": "A textual description of the field.",
           "type": "string"
