@@ -101,11 +101,10 @@
             "description": "Alternative names, including historical, by which this geopolitical entity is/has been known.",
             "$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractAliasNames.json"
         },
-        {
         "ParentGeopoliticalEntityID": {
             "description": "The identifier of the parent GeopoliticalEntity, for example the GeopoliticalEntity Texas has parent ID representing the GeopoliticalEntity USA",
+            "type": "string",
             "$ref": "https://schema.opengroup.com/json/smds/master-data/GeopoliticalEntity.json"
-        }
         }
       },
       "ExtensionProperties": {
