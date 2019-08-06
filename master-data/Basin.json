@@ -75,6 +75,20 @@
         "BasinDescription": {
           "description": "A textual description of the Basin.",
           "type": "string"
+        },
+        "ProspectFlag": {
+            "description": "Indicator showing whether the basin is considered prospective for hydrocarbons",
+            "type": "boolean"
+        },
+        "BasinTypeID": {
+            "description": "High level classification of the geological characteristics of the Basin; for example, Foothills, Active Margin, Passive Margin, etc.",
+            "type": "string",
+            "$ref": "https://schema.opengroup.com/json/smds/reference-data/BasinType.json"
+        },
+        "ParentBasinID": {
+            "description": "Identifier of the parent Basin",
+            "type": "string",
+            "$ref": "https://schema.opengroup.com/json/smds/master-data/Basin.json"
         }
       },
       "ExtensionProperties": {
