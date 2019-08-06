@@ -110,7 +110,7 @@
                             {
                                 "Properties":
                                 {
-                    "ServiceCompanyName": {
+                    "ServiceCompanyID": {
                       "type": "string",
                       "description": "Name of the Survey Company",
                       "pattern": "srn:master-data/Organisation:[^/:]+:[0-9]*$"
