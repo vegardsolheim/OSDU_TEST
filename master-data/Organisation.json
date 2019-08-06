@@ -68,9 +68,9 @@
           "description": "Text which identifies an organisation.",
           "type": "string"
         },
-        "OrganisationShortName": {
-          "description": "An abbreviated name by which the organisation is known.",
-          "type": "string"
+        "OrganisationNameAlias": {
+          "description": "Slternative names, including historical, by which this organisation entity is/has been known.",
+          "$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractAliasNames.json"
         },
         "InternalOrganisationIndicator": {
           "description": "Indicates if the organisation is internal to the enterprise.",
