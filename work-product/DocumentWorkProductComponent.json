@@ -129,11 +129,6 @@
                                     "type": "string",
                                     "format": "date-time"
                                 },
-                                "DatePublished": {
-                                    "description": "The UTC date time and date of the document publication",
-                                    "type": "string",
-                                    "format": "date-time"
-                                },
                                 "DocumentLanguage": {
                                     "description": "Document language as listed in the ISO 639-3 https://en.wikipedia.org/wiki/ISO_639, https://en.wikipedia.org/wiki/List_of_ISO_639-3_codes",
                                     "type": "string"
