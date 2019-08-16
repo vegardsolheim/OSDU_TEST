@@ -108,7 +108,7 @@
                                     "description": "A description of the document such as abstract text, further qualifying the document that are relevent for search",
                                     "type": "string"
                                 },
-                                "Type": {
+                                "DocumentType": {
                                     "description": "The kind of document--from a business standpoint, e.g., seismic processing report, etc.",
                                     "type": "string"
                                 },
