@@ -100,14 +100,6 @@
                         },
                         {
                             "properties": {
-                                "Name": {
-                                    "type": "string",
-                                    "description": "Name of the document"
-                                },
-                                "Description": {
-                                    "description": "A description of the document such as abstract text, further qualifying the document that are relevent for search",
-                                    "type": "string"
-                                },
                                 "DocumentType": {
                                     "description": "The kind of document--from a business standpoint, e.g., seismic processing report, etc.",
                                     "type": "string"
@@ -123,6 +115,11 @@
                                 "DocumentSubject": {
                                     "description": "A description text or an array of subjects covered by the document. If present this information must compliment the Tag and SubTitle",
                                     "type": "integer"
+                                },
+                                "DatePublished": {
+                                    "description": "The UTC date time and date of the document publication",
+                                    "type": "string",
+                                    "format": "date-time"
                                 },
                                 "DateModified": {
                                     "description": "The UTC date time and date of the document when it was last modified",
