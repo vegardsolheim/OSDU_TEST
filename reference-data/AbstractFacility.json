@@ -53,6 +53,7 @@
     "type": "array",
     "items": {
         "$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractFacilityEvent.json"
+      }
     },
     "FacilitySpecification": {
       "description": "facilitySpecification maintains the specification like slot name, wellbore drilling permit number, rig name etc.",
