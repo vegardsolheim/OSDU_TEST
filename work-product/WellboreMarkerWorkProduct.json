@@ -70,37 +70,33 @@
 					}
 				},
 				"IndividualTypeProperties": {
-					"type": "object",
-					"properties": {
-						"allOf": [
-							{
-								"$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractWorkProduct/1"
-							},
-							{
-								"properties": {
-								}
-							}
-						]
-					}
+					"allOf": [
+						{
+							"$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractWorkProduct/1"
+						},
+						{
+							"type": "object",
+							"properties": {}
+						}
+					]
 				},
 				"ExtensionProperties": {
 					"type": "object",
-					"properties": {
-					}
+					"properties": {}
 				}
 			}
-		},
-		"required": [
-			"ResourceID",
-			"ResourceTypeID",
-			"ResourceHomeRegionID",
-			"ResourceHostRegionIDs",
-			"ResourceObjectCreationDateTime",
-			"ResourceVersionCreationDateTime",
-			"ResourceCurationStatus",
-			"ResourceLifecycleStatus",
-			"ResourceSecurityClassification"
-		],
-		"additionalProperties": false
-	}
+		}
+	},
+	"required": [
+		"ResourceID",
+		"ResourceTypeID",
+		"ResourceHomeRegionID",
+		"ResourceHostRegionIDs",
+		"ResourceObjectCreationDateTime",
+		"ResourceVersionCreationDateTime",
+		"ResourceCurationStatus",
+		"ResourceLifecycleStatus",
+		"ResourceSecurityClassification"
+	],
+	"additionalProperties": false
 }
