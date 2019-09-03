@@ -1,5 +1,5 @@
 {
-  "$id": "https://schema.osdu.opengroup.com/json/smds/master-data/Agreement/1",
+  "$id": "https://schema.osdu.opengroup.org/json/smds/master-data/Agreement/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Agreement",
   "description": "A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data.",
