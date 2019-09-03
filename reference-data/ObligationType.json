@@ -1,5 +1,5 @@
 {
-  "$id": "https://schema.osdu.opengroup.com/json/smds/reference-data/ObligationType/1",
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/ObligationType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ObligationType",
   "type": "object",
