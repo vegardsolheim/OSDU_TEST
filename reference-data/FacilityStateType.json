@@ -1,5 +1,5 @@
 {
-  "$id": "https://schema.opengroup.com/json/smds/reference-data/FacilityStateType/1",
+  "$id": "https://schema.osdu.opengroup.com/json/smds/reference-data/FacilityStateType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "FacilityStateType",
   "type": "object",
@@ -62,6 +62,10 @@
         "FacilityStateTypeName": {
           "description": "The name of the entity instance.",
           "type": "string"
+        },
+        "FacilityStateTypeNameAlias": {
+            "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+            "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames.json"
         },
         "FacilityStateTypeID": {
           "description": "A system generated unique identifier for a state type.",
