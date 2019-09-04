@@ -1,5 +1,5 @@
 {
-  "$id": "https://schema.opengroup.com/json/smds/reference-data/FacilityEventType/1",
+  "$id": "https://schema.opengroup.org/json/smds/reference-data/FacilityEventType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "FacilityEventType",
   "type": "object",
@@ -78,6 +78,10 @@
         "FacilityEventTypeCode": {
           "description": "Abbreviated or mnemonic.",
           "type": "string"
+        },
+        "FacilityEventTypeNameAlias": {
+          "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+          "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames.json"
         }
       },
       "ExtensionProperties": {
