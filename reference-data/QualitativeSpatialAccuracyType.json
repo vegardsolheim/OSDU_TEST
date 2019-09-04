@@ -59,6 +59,10 @@
         }
       },
       "IndividualTypeProperties": {
+        "QualitativeSpatialAccuracyTypeNameAlias": {
+          "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+          "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames.json"
+        },
         "QualitativeSpatialAccuracyTypeName": {
           "description": "Textual name , could be abbreviated or a mnemonic if a fully spelled name is not present or needed, mandatory.",
           "type": "string"

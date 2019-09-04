@@ -63,6 +63,10 @@
         "IndividualTypeProperties": {
           "type": "object",
           "properties": {
+            "ProjectTypeNameAlias": {
+              "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+              "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames.json"
+            },
             "ProjectTypeName": {
               "description": "Textual name of the reason.",
               "type": "string"
