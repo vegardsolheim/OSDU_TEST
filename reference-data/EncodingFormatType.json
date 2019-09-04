@@ -1,5 +1,5 @@
 {
-  "$id": "https://schema.operator.com/json/smds/reference-data/EncodingFormatType/1",
+  "$id": "https://schema.operator.org/json/smds/reference-data/EncodingFormatType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "EncodingFormatType",
   "type": "object",
@@ -65,8 +65,7 @@
           "properties": {
             "EncodingFormatTypeName": {
               "description": "The name of the entity instance.",
-              "type": "string",
-              "maxLength": 100
+              "type": "string"
             },
             "InactiveIndicator": {
               "description": "This is set to T (True) if the instance is no longer in use.",
@@ -74,18 +73,19 @@
             },
             "EncodingFormatTypeDescription": {
               "description": "Text that characterises the nature of an entity.",
-              "type": "string",
-              "maxLength": 4000
+              "type": "string"
             },
             "EncodingFormatTypeCode": {
               "description": "User defined piece of alphanumeric text that uniquely identifies an instance of an entity.",
-              "type": "string",
-              "maxLength": 50
+              "type": "string"
             },
             "EncodingFormatTypeID": {
               "description": "A system generated unique identifier.",
-              "type": "string",
-              "maxLength": 36
+              "type": "string"
+            },
+            "EncodingFormatTypeNameAlias": {
+              "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+              "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames.json"
             }
           }
         },
