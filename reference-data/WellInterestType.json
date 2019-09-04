@@ -1,5 +1,5 @@
 {
-  "$id": "https://schema.opengroup.com/json/smds/reference-data/WellInterestType/1",
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/WellInterestType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "WellInterestType",
   "type": "object",
@@ -62,6 +62,10 @@
         "WellInterestTypeName": {
           "description": "Well intrest type name - could be abbreviated or a mnemonic if a fully spelled name is not present or needed.",
           "type": "string"
+        },
+        "WellInterestTypeNameAlias": {
+            "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+            "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames.json"
         },
         "WellInterestTypeID": {
           "description": "Surrogate key to uniquely identify an instance in a domain list.",
