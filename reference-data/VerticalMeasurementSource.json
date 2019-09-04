@@ -64,8 +64,8 @@
           "type": "string"
         },
         "FacilityVerticalMeasurementSourceNameAlias": {
-            "description": "Alternative names, including historical, by which this entity instance is/has been known.",
-            "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames.json"
+          "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+          "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames.json"
         },
         "FacilityVerticalMeasurementSourceID": {
           "description": "Unique identifier of the source.",
