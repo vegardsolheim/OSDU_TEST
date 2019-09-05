@@ -59,6 +59,8 @@
         }
       },
       "IndividualTypeProperties": {
+         "type": "object",
+         "properties": {
         "OSDURegionNameAlias": {
             "description": "Alternative names, including historical, by which this entity instance is/has been known.",
             "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames.json"
@@ -82,7 +84,8 @@
         "OSDURegionCode": {
           "description": "Abbreviated or mnemonic.",
           "type": "string"
-        }
+           }
+         }
       },
       "ExtensionProperties": {
         "type": "object",
