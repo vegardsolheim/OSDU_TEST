@@ -1,0 +1,378 @@
+{
+    "$id": "https://schema.shell.com/json/swps/common/VelocityModelingWorkProductComponent/1",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "VelocityModelingWorkProductComponent",
+    "type": "object",
+    "properties": {
+    "ResourceTypeID": {
+        "description": "The SRN of the resource's resource type.",
+        "type": "string",
+        "pattern": "srn:type:work-product-component/VelocityModeling:[0-9]+$"
+    },
+    "ResourceID": {
+        "description": "The SRN which identifies this SDU resource object at the version level.",
+        "type": "string",
+        "pattern": "srn:work-product-component/VelocityModeling:[^/:]+:[0-9]+$"
+    },
+    "ResourceHomeRegionID": {
+        "description": "The name of the home [cloud environment] region for this SDU resource object.",
+        "type": "string",
+        "pattern": "srn:reference-data/SDURegion:[A-Za-z0-9-]+:[0-9]*$"
+    },
+    "ResourceHostRegionIDs": {
+        "description": "The name of the host [cloud environment] region(s) for this SDU resource object.",
+        "type": "array",
+        "items": {
+        "type": "string",
+        "pattern": "srn:reference-data/SDURegion:[A-Za-z0-9-]+:[0-9]*$"
+        }
+    },
+    "ResourceObjectCreationDateTime": {
+        "description": "Timestamp of the time at which Version 1 of this SDU resource object was originated.",
+        "type": "string",
+        "format": "date-time"
+    },
+    "ResourceVersionCreationDateTime": {
+        "description": "Timestamp of the time when the current version of this resource entered the SDU.",
+        "type": "string",
+        "format": "date-time"
+    },
+    "ResourceCurationStatus": {
+        "description": "Describes the current Curation status. Possible values - CREATED, CURATING, CURATED.",
+        "type": "string",
+        "pattern": "srn:reference-data/ResourceCurationStatus:[^/:]+:[0-9]*$"
+    },
+    "ResourceLifecycleStatus": {
+        "description": "Describes the current Resource Lifecycle status. Possible values - LOADING, RECIEVED, ACCEPTED, RESCINDED, DELETED,",
+        "type": "string",
+        "pattern": "srn:reference-data/ResourceLifecycleStatus:[^/:]+:[0-9]*$"
+    },
+    "ResourceSecurityClassification": {
+        "description": "Classifies the security level of the resourcse. Possible values = RESTRICTED, CLASSIFIED, CONFIDENTIAL, MOST-CONFIDENTIAL  ",
+        "type": "string",
+        "pattern": "srn:reference-data/ResourceSecurityClassification:[^/:]+:[0-9]*$"
+    },
+    "DataEntitlementContracts":
+    {
+        "description": "The Contracts that determine the entitlements of the data",
+        "type": "array",
+        "items":
+        {
+            "description": "element of the Contracts array, i.e., a single contract",
+            "type": "string",
+            "pattern": "srn:master-data/DataEntitlementContract:[^/:]+:[0-9]*$"
+        }
+    },
+        "Data":
+        {
+            "type": "object",
+            "properties":
+            {
+                "GroupTypeProperties":
+                {
+                    "type": "object",
+                    "properties":
+                    {
+                        "Files":
+                        {
+                            "type": "array",
+                            "items":
+                            {
+                                "description": "The SRN which identifies this SDU File resource.",
+                                "type": "string",
+                                "pattern": "srn:file/[A-Za-z0-9-]+:[^/:]+:[0-9]*$"
+                            }
+                        },
+                        "Artefacts":
+                        {
+                            "type": "array",
+                            "items":
+                            {
+                                "type": "object",
+                                "properties":
+                                {
+                                    "RoleID":
+                                    {
+                                        "description": "The SRN of this artefact's role.",
+                                        "type": "string",
+                                        "pattern": "srn:reference-data/ArtefactRole:[^/:]+:[0-9]*$"
+                                    },
+                                    "ResourceTypeID":
+                                    {
+                                        "description": "The SRN of the artefact's resource type.",
+                                        "type": "string",
+                                        "pattern": "srn:type:file/[A-Za-z0-9-]+:[0-9]*$"
+                                    },
+                                    "ResourceID":
+                                    {
+                                        "description": "The SRN which identifies this SDU Artefact resource.",
+                                        "type": "string",
+                                        "pattern": "srn:artefact/[A-Za-z]+:[^/:]+:[0-9]*$"
+                                    }
+                                }
+                            }
+                        },
+                        "IsExtendedLoad":
+                        {
+                            "type": "boolean",
+                            "description": "a flag that determines if the work product is extended load"
+                        },
+                        "IsDiscoverable":
+                        {
+                            "type": "boolean",
+                            "description": "a flag that determines if the work product is discoverable"
+                        }
+                    }
+                },
+                "IndividualTypeProperties":
+                {
+                    "type": "object",
+                    "properties":
+                    {
+                        "Name":
+                        {
+                            "type": "string",
+                            "description": "Name"
+                        },
+                        "Description":
+                        {
+                            "type": "string",
+                            "description": "Description"
+                        },
+                        "CreationDateTime":
+                        {
+                            "type": "string",
+                            "format": "date-time",
+                            "description": "Creation DateTime"
+                        },
+                        "Tags":
+                        {
+                            "type": "array",
+                            "description": "Array of Tag Names",
+                            "items":
+                            {
+                                "type": "string"
+                            }
+                        },
+                        "SpatialPoint":
+                        {
+                            "description": "Spatial Point of the Velocity field components",
+                            "$ref": "https://schema.shell.com/json/smds/reference-data/AbstractSpatialLocation/"
+                        },
+                        "SpatialArea":
+                        {
+                            "description": "Spatial Area of the Velocity field components",
+                            "$ref": "https://schema.shell.com/json/smds/reference-data/AbstractSpatialLocation/"
+                        },
+                        "SubmitterName":
+                        {
+                            "type": "string",
+                            "description": "Submitter Name"
+                        },
+                        "BusinessActivites":
+                        {
+                            "type": "array",
+                            "description": "Array of Business Activities",
+                            "items":
+                            {
+                                "type": "string",
+                                "description": "Business Activity"
+                            }
+                        },
+                        "AuthorIDs":
+                        {
+                            "type": "array",
+                            "description": "Array of Author IDs",
+                            "items":
+                            {
+                                "type": "string"
+                            }
+                        },
+                        "LineageAssertions":
+                        {
+                            "type": "array",
+                            "description": "Array of Lineage Assertions",
+                            "items":
+                            {
+                                "type": "object",
+                                "properties":
+                                {
+                                    "ID":
+                                    {
+                                        "type": "string",
+                                        "pattern": "srn:work-product/[A-Za-z]+:[^/:]+:[0-9]*$|srn:work-product-component/[A-Za-z]+:[^/:]+:[0-9]*$"
+                                    },
+                                    "RelationshipType":
+                                    {
+                                        "type": "string",
+                                        "pattern": "PREDECESSOR|SOURCE|REFERENCE"
+                                    }
+
+                                }
+                            }
+                        },
+                        "Comment":
+                        {
+                             "description": "Comments about the velocity model",
+                             "type":"string"
+                        },
+                        "ObjectiveType":
+                        {
+                            "description": "The purpose of the velocity model",
+                            "type":"string",
+                            "pattern": "srn:reference-data/ObjectiveType:[^/:]+:[0-9]*$"
+                        },
+                        "VelocityType":
+
+                        {
+                            "description": "Name of the Velocity Type",
+                             "type": "string",
+                             "pattern": "srn:reference-data/VelocityType:[^/:]+:[0-9]*$"
+                        },
+                        "VelocityDirectionType":
+                        {
+                            "type": "string",
+                            "pattern": "srn:reference-data/VelocityDirectionType:[^/:]+:[0-9]*$",
+                            "description": "Direction associated with the velocity"
+                        },
+                        "AnisotropyType":
+                        {
+                            "type": "string",
+                            "pattern": "srn:reference-data/AnisotropyType:[^/:]+:[0-9]*$",
+                            "description": "Type of anisotropy used in the velocity model"
+                        },
+                        "DimensionType":
+                        {
+                            "type": "string",
+                            "pattern": "srn:reference-data/DimensionType:[^/:]+:[0-9]*$",
+                            "description": "Is this model defined along a line, on a surface, for a volume, for a time series?"
+                        },
+                        "PropertyFieldRepresentationType":
+                        {
+                            "type": "string",
+                            "description": "Is the velocity field represented as a grid or mesh or..",
+                            "pattern": "srn:reference-data/PropertyFieldRepresentationType:[^/:]+:[0-9]*$"
+                        },
+                        "DimensionNodeCount":
+                        {
+                            "type": "array",
+                            "description": "The number of grid nodes in  each direction, (i,j,k)",
+                            "items":
+                            {
+                                "type": "integer"
+                            }
+                        },
+                        "GridCellIncrementOneDistance":
+                        {
+                            "type": "array",
+                            "description": "The distance between grid nodes in  each direction, (i,j,k)",
+                            "items":
+                            {
+                                "type": "number"
+                            }
+                        },
+                        "MeshVerticesCount":
+                        {
+                            "type": "array",
+                            "description": "The number of mesh vertices in  each direction, (i,j,k)",
+                            "items":
+                            {
+                                "type": "integer"
+                            }
+                        },
+                        "MeshEdgesCount":
+                        {
+                            "type": "array",
+                            "description": "The number of mesh edges in  each direction, (i,j,k)",
+                            "items":
+                            {
+                                "type": "integer"
+                            }
+                        },
+                        "MeshSimplexesCount":
+                        {
+                            "type": "array",
+                            "description": "The number of mesh simplexes in  each direction, (i,j,k)",
+                            "items":
+                            {
+                                "type": "integer"
+                            }
+                        },
+                        "PropertyNameType":
+                        {
+                            "type": "string",
+                            "pattern": "srn:reference-data/PropertyNameType:[^/:]+:[0-9]*$",
+                            "description": "Property represented, eg. Vp, Vs, ..."
+                        },
+                        "ValuesPerNodeOrCell":
+                        {
+                            "type": "integer",
+                            "description": "The number of numerical values stored at each node or cell "
+                        },
+                        "CellValueType":
+                        {
+                            "type": "array",
+                            "description": "The type of numerical value(s) stored in each grid cell",
+                            "items":
+                            {
+                                "type": "string"
+                            }
+                        },
+                        "DiscretizationSchemeType":
+                        {
+                            "type": "string",
+                            "description": "Given a discretization of a property field (e.g. a  mesh), the value of a property may refer to a vertex, the center of a cell, or the region covered by a cell.",
+                            "pattern": "srn:reference-data/DiscretizationSchemeType:[^/:]+:[0-9]*$"
+                        },
+                        "DataSourceReferenceKey":
+                        {
+                            "type": "array",
+                            "description": "Reference to history in source system, for example Jobpro jobset id, dataset id, workflow id",
+                            "items":
+                            {
+                                "type": "integer"
+                            }
+                        },
+                        "DataSourceSystem":
+                        {
+                            "type": "string",
+                            "description": "System providing data source history, eg. Jobpro, etc."
+                        },
+                        "SampleInterval":
+                        {
+                            "type": "integer",
+                            "description": "The sample interval in the vertical direction"
+                        },
+                        "VelocityModelFormatType":
+                        {
+                            "type": "string",
+                            "description": "Format of the model",
+                            "pattern": "srn:reference-data/VelocityModelFormatType:[^/:]+:[0-9]*$"
+                        }
+                    }
+                },
+                "ExtensionProperties":
+                {
+                    "type": "object",
+                    "properties":
+                    {
+                    }
+                }
+            }
+        }
+    },
+    "required":
+    [
+        "ResourceID",
+        "ResourceTypeID",
+        "ResourceHomeRegionID",
+        "ResourceHostRegionIDs",
+        "ResourceObjectCreationDateTime",
+        "ResourceVersionCreationDateTime",
+        "ResourceCurationStatus",
+        "ResourceLifecycleStatus",
+        "ResourceSecurityClassification"
+    ],
+    "additionalProperties": false
+}
+
