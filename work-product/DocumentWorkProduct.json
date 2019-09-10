@@ -72,7 +72,7 @@
         "IndividualTypeProperties": {
           "allOf": [
             {
-              "$ref": "https://schems.opengroup.com/json/smds/reference-data/AbstractWorkroduct/1"
+              "$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractWorkProduct/1"
             },
             {
               "type": "object",
