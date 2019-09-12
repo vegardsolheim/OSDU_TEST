@@ -63,11 +63,11 @@
         "IndividualTypeProperties": {
           "type": "object",
           "properties": {
-            "AliasNameTypeClassTypeName": {
+            "AliasNameTypeClassName": {
               "description": "Textual name of the reason.",
               "type": "string"
             },
-            "AliasNameTypeClassTypeID": {
+            "AliasNameTypeClassID": {
               "description": "Unique identifier of the type.",
               "type": "string"
             },
@@ -79,7 +79,7 @@
               "description": "Plain English text description of the reason.",
               "type": "string"
             },
-            "AliasNameTypeClassTypeCode": {
+            "AliasNameTypeClassCode": {
               "description": "Abbreviated or mnemonic reason.",
               "type": "string"
             },
