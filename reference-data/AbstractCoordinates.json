@@ -1,5 +1,5 @@
 {
-  "$id": "https://schema.opengroup.com/json/smds/reference-data/AbstractCoordinates/1",
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractCoordinates/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractCoordinates",
   "description": "A geographic position on the surface of the earth.",
