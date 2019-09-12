@@ -1,5 +1,5 @@
 {
-  "$id": "https://schema.opengroup.org/json/smds/reference-data/AgreementType/1",
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/AgreementType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AgreementType",
   "type": "object",
@@ -85,7 +85,7 @@
             },
             "AgreementTypeNameAlias": {
               "description": "Alternative names, including historical, by which this entity instance is/has been known.",
-              "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames.json"
+              "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
             }
           }
         },
