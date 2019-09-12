@@ -86,7 +86,16 @@
             "AliasNameTypeNameAlias": {
               "description": "Alternative names, including historical, by which this entity instance is/has been known.",
               "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames.json"
-            }
+            },
+            "AliasNameUniqueValueIndicator": {
+              "description": "Indicates whether the value for alias names of a given alias name type must be universally unique. 'Y' indicates that there is a requirement for unique values. 'N' indicates that there is no requirement for unique values.",
+              "type": "boolean"
+            },
+            "AliasNameTypeClassID": {
+              "description": "This supports the type of AliasName (such as Standard Identifier, System Identifier,…).",
+              "type": "string",
+              "pattern": "srn:reference-data/AliasNameTypeClass:[^:/]+:[0-9]*$"
+            },
           }
         },
         "ExtensionProperties": {
