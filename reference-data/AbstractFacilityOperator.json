@@ -1,5 +1,5 @@
 {
-  "$id": "https://schema.opengroup.com/json/smds/reference-data/AbstractFacilityOperator/1",
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractFacilityOperator/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractFacilityOperator",
   "description": "The organisation that was responsible for a facility at some point in time.",
@@ -8,7 +8,7 @@
     "FacilityOperatorOrganisationID": {
       "description": "The company that currently operates, or previously operated the facility",
       "type": "string",
-      "pattern": "srn:master-data/Organisation:[A-Za-z0-9]+:[0-9]*"
+      "pattern": "srn:master-data/Organisation:[^:]+:[0-9]*"
     },
     "EffectiveDateTime": {
       "description": "The date and time at which the facility operator becomes effective.",
