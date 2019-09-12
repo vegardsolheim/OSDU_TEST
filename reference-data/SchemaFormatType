@@ -1,5 +1,5 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/DocumentType/1",
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/SchemaFormatType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "DocumentType",
   "type": "object",
@@ -63,11 +63,11 @@
         "IndividualTypeProperties": {
           "type": "object",
           "properties": {
-            "DocumentTypeName": {
+            "SchemaFormatTypeName": {
               "description": "Textual name of the reason.",
               "type": "string"
             },
-            "DocumentTypeID": {
+            "SchemaFormatTypeID": {
               "description": "Unique identifier of the type.",
               "type": "string"
             },
@@ -75,15 +75,15 @@
               "description": "This is set to T (True) if the drilling reason is no longer in use.",
               "type": "boolean"
             },
-            "DocumentTypeDescription": {
+            "SchemaFormatTypeDescription": {
               "description": "Plain English text description of the reason.",
               "type": "string"
             },
-            "DocumentTypeCode": {
+            "SchemaFormatTypeCode": {
               "description": "Abbreviated or mnemonic reason.",
               "type": "string"
             },
-            "DocumentTypeNameAlias": {
+            "SchemaFormatTypeNameAlias": {
               "description": "Alternative names, including historical, by which this entity instance is/has been known.",
               "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames.json"
             }
