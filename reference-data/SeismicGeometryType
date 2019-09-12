@@ -1,5 +1,5 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/AgreementType/1",
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/SeismicGeometryType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "SeismicGeometryType",
   "type": "object",
