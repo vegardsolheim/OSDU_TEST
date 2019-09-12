@@ -83,6 +83,14 @@
               "description": "Abbreviated or mnemonic reason.",
               "type": "string"
             },
+            "CurrencySymbolText": {
+              "description": "The symbol for the currency.",
+              "type": "string"
+            },
+            "CurrencyCodeNumericNumber": {
+              "description": "Standard numeric number assigned to a currency",
+              "type": "integer"
+            },
             "CurrencyNameAlias": {
               "description": "Alternative names, including historical, by which this entity instance is/has been known.",
               "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames.json"
