@@ -1,5 +1,5 @@
 {
-  "$id": "https://schema.opengroup.com/json/swps/work-product/WellboreTrajectoryWorkProductComponent/1",
+  "$id": "https://schema.osdu.opengroup.org/json/swps/work-product/WellboreTrajectoryWorkProductComponent/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "WellboreTrajectoryWorkProductComponent",
   "description": "",
@@ -90,7 +90,7 @@
         "IndividualTypeProperties": {
           "allOf": [
             {
-              "$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractWormProductComponent/1"
+              "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractWorkProductComponent/1"
             },
             {
               "type": "object",
