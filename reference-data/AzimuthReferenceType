@@ -1,7 +1,7 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/ArtefactRole/1",
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/AzimuthReferenceType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "ArtefactRole",
+  "title": "AzimuthReferenceType",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
@@ -63,11 +63,11 @@
         "IndividualTypeProperties": {
           "type": "object",
           "properties": {
-            "ArtefactRoleName": {
+            "AzimuthReferenceTypeName": {
               "description": "Textual name of the reason.",
               "type": "string"
             },
-            "ArtefactRoleID": {
+            "AzimuthReferenceTypeID": {
               "description": "Unique identifier of the type.",
               "type": "string"
             },
@@ -75,15 +75,15 @@
               "description": "This is set to T (True) if the drilling reason is no longer in use.",
               "type": "boolean"
             },
-            "ArtefactRoleDescription": {
+            "AzimuthReferenceTypeDescription": {
               "description": "Plain English text description of the reason.",
               "type": "string"
             },
-            "ArtefactRoleCode": {
+            "AzimuthReferenceTypeCode": {
               "description": "Abbreviated or mnemonic reason.",
               "type": "string"
             },
-            "ArtefactRoleNameAlias": {
+            "AzimuthReferenceTypeNameAlias": {
               "description": "Alternative names, including historical, by which this entity instance is/has been known.",
               "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames.json"
             }
