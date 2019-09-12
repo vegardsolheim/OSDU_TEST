@@ -63,11 +63,11 @@
         "IndividualTypeProperties": {
           "type": "object",
           "properties": {
-            "AgreementTypeName": {
+            "SeismicGeometryTypeName": {
               "description": "Textual name of the reason.",
               "type": "string"
             },
-            "AgreementTypeID": {
+            "SeismicGeometryTypeID": {
               "description": "Unique identifier of the type.",
               "type": "string"
             },
@@ -75,15 +75,15 @@
               "description": "This is set to T (True) if the drilling reason is no longer in use.",
               "type": "boolean"
             },
-            "AgreementTypeDescription": {
+            "SeismicGeometryTypeDescription": {
               "description": "Plain English text description of the reason.",
               "type": "string"
             },
-            "AgreementTypeCode": {
+            "SeismicGeometryTypeCode": {
               "description": "Abbreviated or mnemonic reason.",
               "type": "string"
             },
-            "AgreementTypeNameAlias": {
+            "SeismicGeometryTypeNameAlias": {
               "description": "Alternative names, including historical, by which this entity instance is/has been known.",
               "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames.json"
             }
