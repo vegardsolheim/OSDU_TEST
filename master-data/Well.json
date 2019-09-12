@@ -66,13 +66,12 @@
           },
           {
             "properties": {
-              "DefaultDatumTypeID": {
-                "description": "The default datum reference point used to determine other points in a well.",
-                "type": "string",
-                "pattern": "srn:reference-data/WellDatumType:[A-Za-z0-9]+:[0-9]*"
+              "DefaultVerticalMeasurementID": {
+                "description": "The default datum reference point, or zero depth point, used to determine other points vertically in a well.  References an entry in the VerticalMeasurements array.",
+                "type": "string"
               },
               "DefaultVerticalCRSID": {
-                "description": "The default vertical coordinate reference system used in the vertical starting reference point for a well's vertical measurements and elevation distance with UoM (at the time of spud). Vertical CRS like mean sea level.",
+                "description": "The default vertical coordinate reference system used in the vertical measurements for a well or wellbore if absent from input vertical measurements and there is no other recourse for obtaining a valid CRS.",
                 "type": "string",
 				"pattern": "srn:reference-data/VerticalCRS:[A-Za-z0-9]+:[0-9]*"
               },
