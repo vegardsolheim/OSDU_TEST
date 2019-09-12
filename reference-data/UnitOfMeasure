@@ -91,9 +91,14 @@
               "description": "QuantityType is a semantic description of the quantity the UoM is describing ("Length" for instance)",
             "type": "string"
             },
+            "UnitOfMeasureSymbolCode": {
+              "description": "The url encoded value of the unit symbol which is the unique id for the specified unit.",
+              "type": "string",
+            },
             "UnitOfMeasureType": {
              "description": "",
             "type": "string"
+            },
             "UnitOfMeasureSourceReferenceID": {
              "description": "The source reference is the data authority where this value was defined.A source reference can refer to standards body such as NIST, EPSG or a published standard such Energistics.",
             "type": "string"
