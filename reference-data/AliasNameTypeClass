@@ -85,7 +85,7 @@
             },
             "AliasNameTypeClassNameAlias": {
               "description": "Alternative names, including historical, by which this entity instance is/has been known.",
-              "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames.json"
+              "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
             }
           }
         },

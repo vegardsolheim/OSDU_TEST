@@ -1,5 +1,5 @@
 {
-  "$id": "https://schema.opengroup.com/json/swps/work-product/DocumentWorkProduct/1",
+  "$id": "https://schema.osdu.opengroup.org/json/swps/work-product/DocumentWorkProduct/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "DocumentWorkProduct",
   "description": "",
@@ -72,7 +72,7 @@
         "IndividualTypeProperties": {
           "allOf": [
             {
-              "$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractWorkProduct/1"
+              "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractWorkProduct/1"
             },
             {
               "type": "object",
