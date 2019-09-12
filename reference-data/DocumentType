@@ -1,7 +1,7 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/CalculationMethodType/1",
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/DocumentType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "CalculationMethodType",
+  "title": "DocumentType",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
@@ -63,11 +63,11 @@
         "IndividualTypeProperties": {
           "type": "object",
           "properties": {
-            "CalculationMethodTypeName": {
+            "DocumentTypeName": {
               "description": "Textual name of the reason.",
               "type": "string"
             },
-            "CalculationMethodTypeID": {
+            "DocumentTypeID": {
               "description": "Unique identifier of the type.",
               "type": "string"
             },
@@ -75,15 +75,15 @@
               "description": "This is set to T (True) if the drilling reason is no longer in use.",
               "type": "boolean"
             },
-            "CalculationMethodTypeDescription": {
+            "DocumentTypeDescription": {
               "description": "Plain English text description of the reason.",
               "type": "string"
             },
-            "CalculationMethodTypeCode": {
+            "DocumentTypeCode": {
               "description": "Abbreviated or mnemonic reason.",
               "type": "string"
             },
-            "CalculationMethodTypeNameAlias": {
+            "DocumentTypeNameAlias": {
               "description": "Alternative names, including historical, by which this entity instance is/has been known.",
               "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames.json"
             }
