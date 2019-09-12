@@ -1,7 +1,7 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/ArtefactRole/1",
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/AliasNameType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "ArtefactRole",
+  "title": "AliasNameType",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
@@ -63,11 +63,11 @@
         "IndividualTypeProperties": {
           "type": "object",
           "properties": {
-            "ArtefactRoleName": {
+            "AliasNameTypeName": {
               "description": "Textual name of the reason.",
               "type": "string"
             },
-            "ArtefactRoleID": {
+            "AliasNameTypeID": {
               "description": "Unique identifier of the type.",
               "type": "string"
             },
@@ -75,15 +75,15 @@
               "description": "This is set to T (True) if the drilling reason is no longer in use.",
               "type": "boolean"
             },
-            "ArtefactRoleDescription": {
+            "AliasNameTypeDescription": {
               "description": "Plain English text description of the reason.",
               "type": "string"
             },
-            "ArtefactRoleCode": {
+            "AliasNameTypeCode": {
               "description": "Abbreviated or mnemonic reason.",
               "type": "string"
             },
-            "ArtefactRoleNameAlias": {
+            "AliasNameTypeNameAlias": {
               "description": "Alternative names, including historical, by which this entity instance is/has been known.",
               "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames.json"
             }
