@@ -86,6 +86,17 @@
             "UnitOfMeasureNameAlias": {
               "description": "Alternative names, including historical, by which this entity instance is/has been known.",
               "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames.json"
+            },
+            "QuantityTypeID": {
+              "description": "QuantityType is a semantic description of the quantity the UoM is describing ("Length" for instance)",
+            "type": "string"
+            },
+            "UnitOfMeasureType": {
+             "description": "",
+            "type": "string"
+            "UnitOfMeasureSourceReferenceID": {
+             "description": "The source reference is the data authority where this value was defined.A source reference can refer to standards body such as NIST, EPSG or a published standard such Energistics.",
+            "type": "string"
             }
           }
         },
