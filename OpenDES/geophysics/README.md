@@ -8,7 +8,7 @@ This site collects the well-known schema for the geophysics domain entities:
 * SeismicHorizon
 
 ## Seismic Domain E-R
-![Seismic domain E-R](../../doc/diagrams/seismic_e_r.png)
+![Seismic domain E-R](seismic_e_r.png)
 
 ## Structure of the `geophysics` area:
 * `template` contains the templates for the well-known entities. ***These***
