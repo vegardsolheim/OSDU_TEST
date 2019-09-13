@@ -1,0 +1,109 @@
+{
+  "kind": "slb:wke:binGrid:1.0.0", 
+  "schema": [
+    {
+      "kind": "double", 
+      "path": "binGridOperation.binGridOriginEasting"
+    }, 
+    {
+      "kind": "double", 
+      "path": "binGridOperation.binGridOriginI"
+    }, 
+    {
+      "kind": "double", 
+      "path": "binGridOperation.binGridOriginJ"
+    }, 
+    {
+      "kind": "double", 
+      "path": "binGridOperation.binGridOriginNorthing"
+    }, 
+    {
+      "kind": "double", 
+      "path": "binGridOperation.binGridScaleFactor"
+    }, 
+    {
+      "kind": "double", 
+      "path": "binGridOperation.binNodeIncrementI"
+    }, 
+    {
+      "kind": "double", 
+      "path": "binGridOperation.binNodeIncrementJ"
+    }, 
+    {
+      "kind": "double", 
+      "path": "binGridOperation.binWidthI"
+    }, 
+    {
+      "kind": "double", 
+      "path": "binGridOperation.binWidthJ"
+    }, 
+    {
+      "kind": "string", 
+      "path": "binGridOperation.crsKey"
+    }, 
+    {
+      "kind": "double", 
+      "path": "binGridOperation.mapGridBearingJ"
+    }, 
+    {
+      "kind": "double", 
+      "path": "binGridOperation.transformationMethodNumber"
+    }, 
+    {
+      "kind": "string", 
+      "path": "binGridOperation.unitKeyBearing"
+    }, 
+    {
+      "kind": "datetime", 
+      "path": "dateCreated"
+    }, 
+    {
+      "kind": "datetime", 
+      "path": "dateModified"
+    }, 
+    {
+      "kind": "[]double", 
+      "path": "locationWGS84.bbox"
+    }, 
+    {
+      "kind": "string", 
+      "path": "locationWGS84.type"
+    }, 
+    {
+      "kind": "string", 
+      "path": "name"
+    }, 
+    {
+      "kind": "double", 
+      "path": "relationships.parentEntity.confidence"
+    }, 
+    {
+      "kind": "link", 
+      "path": "relationships.parentEntity.id"
+    }, 
+    {
+      "kind": "string", 
+      "path": "relationships.parentEntity.name"
+    }, 
+    {
+      "kind": "long", 
+      "path": "relationships.parentEntity.version"
+    }, 
+    {
+      "kind": "double", 
+      "path": "relationships.seismicSurvey.confidence"
+    }, 
+    {
+      "kind": "link", 
+      "path": "relationships.seismicSurvey.id"
+    }, 
+    {
+      "kind": "string", 
+      "path": "relationships.seismicSurvey.name"
+    }, 
+    {
+      "kind": "long", 
+      "path": "relationships.seismicSurvey.version"
+    }
+  ]
+}

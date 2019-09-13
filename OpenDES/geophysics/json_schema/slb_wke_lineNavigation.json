@@ -1,0 +1,1247 @@
+{
+  "$id": "https://slb-swt.visualstudio.com/data-management/_git/wke-schema?path=%2Fdomains%2Fgeophysics%2Fjson_schema%2Fslb_wke_lineNavigation.json&version=GBmaster", 
+  "$license": "Copyright 2017-2019, Schlumberger\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\nhttp://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agreed to in writing, software\ndistributed under the License is distributed on an \"AS IS\" BASIS,\nWITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\nSee the License for the specific language governing permissions and\nlimitations under the License.\n", 
+  "$schema": "http://json-schema.org/draft-07/schema#", 
+  "definitions": {
+    "additionalMetaItem": {
+      "description": "A named value providing additional meta data to the data set.", 
+      "properties": {
+        "name": {
+          "description": "The name of the property.", 
+          "example": "SOURCE_MEDIA_NUMBER", 
+          "title": "Property Name", 
+          "type": "string"
+        }, 
+        "value": {
+          "description": "The value for the given property name, can be any type or null", 
+          "example": "XX376856277", 
+          "oneOf": [
+            {
+              "type": "null"
+            }, 
+            {
+              "type": "object"
+            }, 
+            {
+              "type": "string"
+            }, 
+            {
+              "type": "number"
+            }, 
+            {
+              "type": "boolean"
+            }, 
+            {
+              "type": "integer"
+            }, 
+            {
+              "type": "array"
+            }
+          ], 
+          "title": "Property Value"
+        }, 
+        "valueAsString": {
+          "description": "The value represented as a string for indexing purposes.", 
+          "example": "XX376856277", 
+          "title": "Property Value as String", 
+          "type": "string"
+        }
+      }, 
+      "title": "Additional Metadata"
+    }, 
+    "anyCrsGeoJsonFeature": {
+      "$schema": "http://json-schema.org/draft-07/schema#", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "geometry": {
+          "$ref": "#/definitions/anyCrsGeoJsonFeatureGeometry"
+        }, 
+        "properties": {
+          "type": "object"
+        }, 
+        "type": {
+          "enum": [
+            "AnyCrsFeature"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "geometry"
+      ], 
+      "title": "AnyCrsGeoJSON Feature", 
+      "type": "object"
+    }, 
+    "anyCrsGeoJsonFeatureCollection": {
+      "$schema": "http://json-schema.org/draft-07/schema#", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "features": {
+          "items": {
+            "$ref": "#/definitions/anyCrsGeoJsonFeature"
+          }, 
+          "type": "array"
+        }, 
+        "persistableReferenceCrs": {
+          "description": "Source CRS as persistable reference string", 
+          "example": "{\"lateBoundCRS\":{\"wkt\":\"GEOGCS[\\\"GCS_Provisional_S_American_1956\\\",DATUM[\\\"D_Provisional_S_American_1956\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433],AUTHORITY[\\\"EPSG\\\",4248]]\",\"ver\":\"PE_10_3_1\",\"name\":\"GCS_Provisional_S_American_1956\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4248\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"GEOGTRAN[\\\"PSAD_1956_To_WGS_1984_9\\\",GEOGCS[\\\"GCS_Provisional_S_American_1956\\\",DATUM[\\\"D_Provisional_S_American_1956\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-295.0],PARAMETER[\\\"Y_Axis_Translation\\\",173.0],PARAMETER[\\\"Z_Axis_Translation\\\",-371.0],AUTHORITY[\\\"EPSG\\\",1209]]\",\"ver\":\"PE_10_3_1\",\"name\":\"PSAD_1956_To_WGS_1984_9\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1209\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"PSAD56 * DMA-Ven [4248,1209]\",\"authCode\":{\"auth\":\"SLB\",\"code\":\"4248009\"},\"type\":\"EBC\"}", 
+          "type": "string"
+        }, 
+        "persistableReferenceUnitZ": {
+          "description": "Vertical axis unit (unitZ) as persistable reference string; optional except for 3D coordinates defined with 2D CRS.", 
+          "example": "{\"scaleOffset\":{\"scale\":0.3048,\"offset\":0.0},\"symbol\":\"ft\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+          "type": "string"
+        }, 
+        "properties": {
+          "type": "object"
+        }, 
+        "type": {
+          "enum": [
+            "AnyCrsFeatureCollection"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "features", 
+        "persistableReferenceCrs"
+      ], 
+      "title": "AnyCrsGeoJSON Feature", 
+      "type": "object"
+    }, 
+    "anyCrsGeoJsonFeatureGeometry": {
+      "$schema": "http://json-schema.org/draft-07/schema#", 
+      "description": "AnyCrsGeoJson feature geometry - oneOf workaround in OAS2.", 
+      "discriminator": "type", 
+      "properties": {
+        "type": {
+          "description": "The geometry type", 
+          "enum": [
+            "AnyCrsPoint", 
+            "AnyCrsLineString", 
+            "AnyCrsPolygon", 
+            "AnyCrsMultiPoint", 
+            "AnyCrsMultiLineString", 
+            "AnyCrsMultiPolygon", 
+            "AnyCrsGeometryCollection"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type"
+      ], 
+      "type": "object"
+    }, 
+    "anyCrsGeoJsonGeometry": {
+      "$schema": "http://json-schema.org/draft-07/schema#", 
+      "description": "AnyCrsGeoJson geometry", 
+      "discriminator": "type", 
+      "properties": {
+        "type": {
+          "description": "the geometry type", 
+          "enum": [
+            "AnyCrsPoint", 
+            "AnyCrsLineString", 
+            "AnyCrsPolygon", 
+            "AnyCrsMultiPoint", 
+            "AnyCrsMultiLineString", 
+            "AnyCrsMultiPolygon"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type"
+      ], 
+      "title": "AnyCrsGeoJson gemoetry", 
+      "type": "object"
+    }, 
+    "anyCrsGeoJsonGeometryCollection": {
+      "$schema": "http://json-schema.org/draft-07/schema#", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "geometries": {
+          "items": {
+            "$ref": "#/definitions/anyCrsGeoJsonGeometry"
+          }, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "AnyCrsGeometryCollection"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "geometries"
+      ], 
+      "title": "AnyCrsGeoJSON GeometryCollection", 
+      "type": "object"
+    }, 
+    "anyCrsGeoJsonLineString": {
+      "$schema": "http://json-schema.org/draft-07/schema#", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "items": {
+              "type": "number"
+            }, 
+            "minItems": 2, 
+            "type": "array"
+          }, 
+          "minItems": 2, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "AnyCrsLineString"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "AnyCrsGeoJSON LineString", 
+      "type": "object"
+    }, 
+    "anyCrsGeoJsonMultiLineString": {
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "items": {
+              "items": {
+                "type": "number"
+              }, 
+              "minItems": 2, 
+              "type": "array"
+            }, 
+            "minItems": 2, 
+            "type": "array"
+          }, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "AnyCrsMultiLineString"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "AnyCrsGeoJSON MultiLineString", 
+      "type": "object"
+    }, 
+    "anyCrsGeoJsonMultiPoint": {
+      "$schema": "http://json-schema.org/draft-07/schema#", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "items": {
+              "type": "number"
+            }, 
+            "minItems": 2, 
+            "type": "array"
+          }, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "AnyCrsMultiPoint"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "AnyCrsGeoJSON MultiPoint", 
+      "type": "object"
+    }, 
+    "anyCrsGeoJsonMultiPolygon": {
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "items": {
+              "items": {
+                "items": {
+                  "type": "number"
+                }, 
+                "minItems": 2, 
+                "type": "array"
+              }, 
+              "minItems": 4, 
+              "type": "array"
+            }, 
+            "type": "array"
+          }, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "AnyCrsMultiPolygon"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "AnyCrsGeoJSON MultiPolygon", 
+      "type": "object"
+    }, 
+    "anyCrsGeoJsonPoint": {
+      "$schema": "http://json-schema.org/draft-07/schema#", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 2, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "AnyCrsPoint"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "AnyCrsGeoJSON Point", 
+      "type": "object"
+    }, 
+    "anyCrsGeoJsonPolygon": {
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "items": {
+              "items": {
+                "type": "number"
+              }, 
+              "minItems": 2, 
+              "type": "array"
+            }, 
+            "minItems": 4, 
+            "type": "array"
+          }, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "AnyCrsPolygon"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "AnyCrsGeoJSON Polygon", 
+      "type": "object"
+    }, 
+    "elevationReference": {
+      "description": "The entity's elevation reference, the elevation above MSL where vertical property is 0. Examples: MD==0, Elevation_Depth==0, TVD==0.", 
+      "oneOf": [
+        {
+          "$ref": "#/definitions/simpleElevationReference"
+        }, 
+        {
+          "$ref": "#/definitions/timeElevationReference"
+        }
+      ], 
+      "title": "Elevation Reference", 
+      "type": "object"
+    }, 
+    "geoJsonFeature": {
+      "$id": "http://geojson.org/schema/Feature.json", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "geometry": {
+          "oneOf": [
+            {
+              "$ref": "#/definitions/geoJsonPoint", 
+              "title": "GeoJSON Point"
+            }, 
+            {
+              "$ref": "#/definitions/geoJsonMultiPoint", 
+              "title": "GeoJSON MultiPoint"
+            }, 
+            {
+              "$ref": "#/definitions/geoJsonLineString", 
+              "title": "GeoJSON LineString"
+            }, 
+            {
+              "$ref": "#/definitions/geoJsonMultiLineString", 
+              "title": "GeoJSON MultiLineString"
+            }, 
+            {
+              "$ref": "#/definitions/polygon", 
+              "title": "GeoJSON Polygon"
+            }, 
+            {
+              "$ref": "#/definitions/geoJsonMultiPolygon", 
+              "title": "GeoJSON MultiPolygon"
+            }, 
+            {
+              "properties": {
+                "bbox": {
+                  "items": {
+                    "type": "number"
+                  }, 
+                  "minItems": 4, 
+                  "type": "array"
+                }, 
+                "geometries": {
+                  "items": {
+                    "oneOf": [
+                      {
+                        "$ref": "#/definitions/geoJsonPoint", 
+                        "title": "GeoJSON Point"
+                      }, 
+                      {
+                        "$ref": "#/definitions/geoJsonMultiPoint", 
+                        "title": "GeoJSON MultiPoint"
+                      }, 
+                      {
+                        "$ref": "#/definitions/geoJsonLineString", 
+                        "title": "GeoJSON LineString"
+                      }, 
+                      {
+                        "$ref": "#/definitions/geoJsonMultiLineString", 
+                        "title": "GeoJSON MultiLineString"
+                      }, 
+                      {
+                        "$ref": "#/definitions/polygon", 
+                        "title": "GeoJSON Polygon"
+                      }, 
+                      {
+                        "$ref": "#/definitions/geoJsonMultiPolygon", 
+                        "title": "GeoJSON MultiPolygon"
+                      }
+                    ]
+                  }, 
+                  "type": "array"
+                }, 
+                "type": {
+                  "enum": [
+                    "GeometryCollection"
+                  ], 
+                  "type": "string"
+                }
+              }, 
+              "required": [
+                "type", 
+                "geometries"
+              ], 
+              "title": "GeoJSON GeometryCollection", 
+              "type": "object"
+            }
+          ]
+        }, 
+        "properties": {
+          "oneOf": [
+            {
+              "type": "null"
+            }, 
+            {
+              "type": "object"
+            }
+          ]
+        }, 
+        "type": {
+          "enum": [
+            "Feature"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "properties", 
+        "geometry"
+      ], 
+      "title": "GeoJSON Feature", 
+      "type": "object"
+    }, 
+    "geoJsonFeatureCollection": {
+      "$id": "http://geojson.org/schema/FeatureCollection.json", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "features": {
+          "items": {
+            "$ref": "#/definitions/geoJsonFeature", 
+            "title": "GeoJSON Feature"
+          }, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "FeatureCollection"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "features"
+      ], 
+      "title": "GeoJSON FeatureCollection", 
+      "type": "object"
+    }, 
+    "geoJsonLineString": {
+      "$id": "definitions/lineString", 
+      "description": "GeoJSON LineString as defined in http://geojson.org/schema/LineString.json.", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "items": {
+              "type": "number"
+            }, 
+            "minItems": 2, 
+            "type": "array"
+          }, 
+          "minItems": 2, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "LineString"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "GeoJSON LineString", 
+      "type": "object"
+    }, 
+    "geoJsonMultiLineString": {
+      "$id": "https://geojson.org/schema/MultiLineString.json", 
+      "$schema": "http://json-schema.org/draft-07/schema#", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "items": {
+              "items": {
+                "type": "number"
+              }, 
+              "minItems": 2, 
+              "type": "array"
+            }, 
+            "minItems": 2, 
+            "type": "array"
+          }, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "MultiLineString"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "GeoJSON MultiLineString", 
+      "type": "object"
+    }, 
+    "geoJsonMultiPoint": {
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "items": {
+              "type": "number"
+            }, 
+            "minItems": 2, 
+            "type": "array"
+          }, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "MultiPoint"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "GeoJSON Point", 
+      "type": "object"
+    }, 
+    "geoJsonMultiPolygon": {
+      "description": "GeoJSON MultiPolygon derived from http://geojson.org/schema/MultiPolygon.json", 
+      "properties": {
+        "bbox": {
+          "description": "Bounding box in longitude, latitude WGS 84.", 
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "description": "Array of polygons (minimum 2D), containing an array of point coordinates (longitude, latitude, (optionally elevation and other properties).", 
+          "items": {
+            "items": {
+              "items": {
+                "items": {
+                  "type": "number"
+                }, 
+                "minItems": 2, 
+                "type": "array"
+              }, 
+              "minItems": 4, 
+              "type": "array"
+            }, 
+            "type": "array"
+          }, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "MultiPolygon"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "MultiPolygon", 
+      "type": "object"
+    }, 
+    "geoJsonPoint": {
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 2, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "Point"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "GeoJSON Point", 
+      "type": "object"
+    }, 
+    "legal": {
+      "$id": "definitions/legal", 
+      "description": "Legal meta data like legal tags, relevant other countries, legal status.", 
+      "properties": {
+        "legaltags": {
+          "description": "The list of legal tags, see compliance API.", 
+          "items": {
+            "$id": "/definitions/legal/legaltags", 
+            "type": "string"
+          }, 
+          "title": "Legal Tags", 
+          "type": "array"
+        }, 
+        "otherRelevantDataCountries": {
+          "description": "The list of other relevant data countries using the ISO 2-letter codes, see compliance API.", 
+          "items": {
+            "$id": "/definitions/legal/otherRelevantDataCountries", 
+            "type": "string"
+          }, 
+          "title": "Other Relevant Data Countries", 
+          "type": "array"
+        }, 
+        "status": {
+          "description": "The legal status.", 
+          "title": "Legal Status", 
+          "type": "string"
+        }
+      }, 
+      "title": "Legal Meta Data", 
+      "type": "object"
+    }, 
+    "lineNavigationData": {
+      "$id": "definitions/lineNavigationData", 
+      "description": "The line navigation data container.", 
+      "properties": {
+        "additionalMetaData": {
+          "description": "An array of additional meta data.", 
+          "format": "core:dl:nested:1.0.0", 
+          "items": {
+            "$ref": "#/definitions/additionalMetaItem"
+          }, 
+          "title": "Additional Metadata", 
+          "type": "array"
+        }, 
+        "classification": {
+          "description": "The well-known entity classification code.", 
+          "example": [
+            "Curated Line Navigation", 
+            "Raw Line Navigation"
+          ], 
+          "title": "Line Navigation Classification", 
+          "type": "string"
+        }, 
+        "dateCreated": {
+          "description": "The UTC date time of the entity record creation", 
+          "example": "2013-03-22T11:16:03Z", 
+          "format": "date-time", 
+          "title": "Creation Date and Time", 
+          "type": "string"
+        }, 
+        "dateModified": {
+          "description": "The UTC date time of the last entity record modification", 
+          "example": "2013-03-22T11:16:03Z", 
+          "format": "date-time", 
+          "title": "Last Modification Date and Time", 
+          "type": "string"
+        }, 
+        "description": {
+          "description": "A text describing the entity.", 
+          "example": "An example further describing this line navigation example.", 
+          "title": "Entity Description", 
+          "type": "string"
+        }, 
+        "elevationReferenceDepth": {
+          "$ref": "#/definitions/simpleElevationReference", 
+          "description": "The vertical (elevation) reference for Z==0.", 
+          "title": "Elevation Reference"
+        }, 
+        "elevationReferenceTime": {
+          "$ref": "#/definitions/timeElevationReference", 
+          "description": "The vertical (elevation) reference for travel-time (TWT==0).", 
+          "title": "Elevation Reference"
+        }, 
+        "externalIds": {
+          "description": "An array of identities (e.g. some kind if URL to be resolved in an external data store), which links to external realizations of the same entity.", 
+          "format": "link", 
+          "items": {
+            "type": "string"
+          }, 
+          "title": "Array of External IDs", 
+          "type": "array"
+        }, 
+        "locationWGS84": {
+          "$ref": "#/definitions/geoJsonFeatureCollection", 
+          "description": "The simplified, linearized line navigation in WGS 84 latitude and longitude.", 
+          "title": "WGS 84 Line Navigation", 
+          "type": "object"
+        }, 
+        "name": {
+          "description": "The name of the line navigation.", 
+          "example": "Line Navigation", 
+          "title": "Line Navigation Name", 
+          "type": "string"
+        }, 
+        "originalGeometry": {
+          "$ref": "#/definitions/anyCrsGeoJsonFeatureCollection", 
+          "description": "The full line navigation as multi-linestring geometry as a AnyCrsGeoJSON FeatureCollection. It is expected to contain one or more AnyCrsGeoJSON AnyCrsLineString/AnyCrsMultiLineString Features with the original spatial context. The 'properties' contain additional information like shot point and cdp numbers.", 
+          "title": "Original Line Navigation Geometry", 
+          "type": "object"
+        }, 
+        "relationships": {
+          "$ref": "#/definitions/relationships", 
+          "description": "The related entities.", 
+          "title": "Relationships"
+        }
+      }, 
+      "title": "Line Navigation Data", 
+      "type": "object"
+    }, 
+    "linkList": {
+      "$id": "definitions/linkList", 
+      "additionalProperties": {
+        "description": "An array of one or more entity references in the data lake.", 
+        "items": {
+          "$id": "/definitions/linkList/entityReference", 
+          "type": "string"
+        }, 
+        "title": "Link List", 
+        "type": "array"
+      }, 
+      "description": "A named list of entities in the data lake as a dictionary item.", 
+      "title": "Link List", 
+      "type": "object"
+    }, 
+    "metaItem": {
+      "$id": "definitions/metaItem", 
+      "description": "A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context.", 
+      "properties": {
+        "kind": {
+          "description": "The kind of reference, unit, measurement, CRS or azimuth reference.", 
+          "enum": [
+            "CRS", 
+            "Unit", 
+            "Measurement", 
+            "AzimuthReference", 
+            "DateTime"
+          ], 
+          "title": "Reference Kind", 
+          "type": "string"
+        }, 
+        "name": {
+          "description": "The name of the CRS or the symbol/name of the unit", 
+          "example": [
+            "NAD27 * OGP-Usa Conus / North Dakota South [32021,15851]", 
+            "ft"
+          ], 
+          "title": "Name or Symbol", 
+          "type": "string"
+        }, 
+        "persistableReference": {
+          "description": "The persistable reference string uniquely identifying the CRS or Unit", 
+          "example": "{\"scaleOffset\":{\"scale\":0.3048006096012192,\"offset\":0.0},\"symbol\":\"ftUS\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+          "title": "Persistable Reference", 
+          "type": "string"
+        }, 
+        "propertyNames": {
+          "description": "The list of property names, to which this meta data item provides Unit/CRS context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like \"data.structureA.propertyB\" to define a unique context.", 
+          "example": [
+            "\"elevationFromMsl\"", 
+            "\"totalDepthMdDriller\"", 
+            "\"wellHeadProjected\""
+          ], 
+          "items": {
+            "$id": "/definitions/metaItem/propertyNames", 
+            "type": "string"
+          }, 
+          "title": "Attribute Names", 
+          "type": "array"
+        }, 
+        "propertyValues": {
+          "description": "The list of property values, to which this meta data item provides Unit/CRS context to. Typically a unit symbol is a value to a data structure; this symbol is then registered in this propertyValues array and the persistableReference provides the absolute reference.", 
+          "example": [
+            "\"F\"", 
+            "\"ftUS\"", 
+            "\"deg\""
+          ], 
+          "items": {
+            "$id": "/definitions/metaItem/propertyValues", 
+            "type": "string"
+          }, 
+          "title": "Attribute Names", 
+          "type": "array"
+        }, 
+        "uncertainty": {
+          "description": "The uncertainty of the values measured given the unit or CRS unit.", 
+          "title": "Uncertainty", 
+          "type": "number"
+        }
+      }, 
+      "required": [
+        "kind", 
+        "persistableReference"
+      ], 
+      "title": "Frame of Reference Meta Data Item", 
+      "type": "object"
+    }, 
+    "polygon": {
+      "$id": "https://geojson.org/schema/Polygon.json", 
+      "$schema": "http://json-schema.org/draft-07/schema#", 
+      "description": "GeoJSON Polygon derived from http://geojson.org/schema/Polygon.json", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "items": {
+              "items": {
+                "type": "number"
+              }, 
+              "minItems": 2, 
+              "type": "array"
+            }, 
+            "minItems": 4, 
+            "type": "array"
+          }, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "Polygon"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "GeoJSON Polygon", 
+      "type": "object"
+    }, 
+    "relationships": {
+      "$id": "definitions/relationships", 
+      "description": "All relationships from this entity.", 
+      "properties": {
+        "parentEntity": {
+          "$ref": "#/definitions/toOneRelationship", 
+          "description": "The optional relationship to a container, e.g. a collection (folder concept).", 
+          "title": "Parent Entity", 
+          "x-slb-targetEntity": "collection"
+        }, 
+        "seismicSurvey": {
+          "$ref": "#/definitions/toOneRelationship", 
+          "description": "The seismic survey to which this seismic2d line geometry belongs.", 
+          "title": "Seismic Survey", 
+          "x-slb-targetEntity": "seismicSurvey2d"
+        }
+      }, 
+      "title": "Relationships", 
+      "type": "object"
+    }, 
+    "simpleElevationReference": {
+      "description": "The entity's elevation reference, the elevation above MSL where vertical property is 0. Examples: MD==0, Elevation_Depth==0, TVD==0.", 
+      "properties": {
+        "elevationFromMsl": {
+          "$ref": "#/definitions/valueWithUnit", 
+          "description": "The elevation above mean sea level (MSL), at which the vertical origin is 0.0. The 'unitKey' is further defined in 'frameOfReference.units'.", 
+          "example": 123.45, 
+          "title": "Elevation from MSL", 
+          "x-slb-measurement": "Standard_Depth_Index"
+        }, 
+        "name": {
+          "description": "The name of the Elevation Reference.", 
+          "example": [
+            "MSL", 
+            "MD", 
+            "GL", 
+            "KB"
+          ], 
+          "title": "Elevation Reference Name", 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "elevationFromMsl"
+      ], 
+      "title": "Simple Elevation Reference", 
+      "type": "object"
+    }, 
+    "tagDictionary": {
+      "$id": "definitions/tagDictionary", 
+      "additionalProperties": {
+        "description": "An array of one or more tag items, e.g. access control list tags, legal tags, etc.", 
+        "items": {
+          "$id": "/definitions/tagDictionary/tagItem", 
+          "type": "string"
+        }, 
+        "title": "Tag Dictionary", 
+        "type": "array"
+      }, 
+      "description": "A tagged list of string arrays, e.g. access control list tags, legal tags, etc.", 
+      "title": "Tag Dictionary", 
+      "type": "object"
+    }, 
+    "timeElevationReference": {
+      "description": "The entity's elevation reference, the elevation above MSL where z-property is 0 if the property isGeometry is true.", 
+      "properties": {
+        "elevationFromMsl": {
+          "$ref": "#/definitions/valueWithUnit", 
+          "description": "The elevation above mean sea level (MSL), at which z=0.0. The 'unitKey' is defined in the sub-structure and found in 'frameOfReference.units'.", 
+          "example": 123.45, 
+          "title": "Elevation from MSL", 
+          "x-slb-measurement": "Standard_Depth_Index"
+        }, 
+        "name": {
+          "description": "The name of the Elevation Reference.", 
+          "example": [
+            "MSL", 
+            "SRD"
+          ], 
+          "title": "Elevation Reference Name", 
+          "type": "string"
+        }, 
+        "replacementVelocity": {
+          "$ref": "#/definitions/valueWithUnit", 
+          "description": "Only used for time reference elevations to set the level for t=0, also known as Seismic Reference Datum (SRD). The replacement velocity can be used to estimate shifts between different SRDs. The 'unitKey' is defined in the sub-structure and found in 'frameOfReference.units'.", 
+          "example": 1480, 
+          "title": "Replacement Velocity", 
+          "x-slb-measurement": "Velocity"
+        }
+      }, 
+      "required": [
+        "elevationFromMsl"
+      ], 
+      "title": "Time Elevation Reference", 
+      "type": "object"
+    }, 
+    "toOneRelationship": {
+      "$id": "definitions/toOneRelationship", 
+      "description": "A relationship from this entity to one other entity either by natural key (name) or id, optionally classified by confidence level", 
+      "properties": {
+        "confidence": {
+          "description": "The confidence of the relationship. If the property is absent a well-known relation is implied.", 
+          "example": 1, 
+          "title": "Relationship Confidence", 
+          "type": "number"
+        }, 
+        "id": {
+          "description": "The id of the related object in the Data Ecosystem. If set, the id has priority over the natural key in the name property.", 
+          "example": "data_partition:namespace:entity_845934c40e8d922bc57b678990d55722", 
+          "format": "link", 
+          "title": "Related Object Id", 
+          "type": "string"
+        }, 
+        "name": {
+          "description": "The name or natural key of the related object. This property is required if the target object id could not (yet) be identified.", 
+          "example": "Survey ST2016", 
+          "title": "Related Object Name", 
+          "type": "string"
+        }, 
+        "version": {
+          "description": "The version number of the related entity. If no version number is specified, the last version is implied.", 
+          "format": "int64", 
+          "title": "Entity Version Number", 
+          "type": "number"
+        }
+      }, 
+      "title": "To One Relationship", 
+      "type": "object"
+    }, 
+    "valueArrayWithUnit": {
+      "$id": "valueArrayWithUnit", 
+      "description": "Array of values associated with unit context. The 'unitKey' can be looked up in the 'frameOfReference.units'.", 
+      "properties": {
+        "unitKey": {
+          "description": "Unit for array value of the corresponding attribute for the domain object in question. The key can be looked up in the 'frameOfReference.units' for further details.", 
+          "example": "ft", 
+          "title": "Unit Key", 
+          "type": "string"
+        }, 
+        "values": {
+          "description": "Value of the corresponding attribute for the domain object in question.", 
+          "example": [
+            30.2, 
+            23.8
+          ], 
+          "items": {
+            "type": "number"
+          }, 
+          "title": "Value", 
+          "type": "array"
+        }
+      }, 
+      "required": [
+        "values", 
+        "unitKey"
+      ], 
+      "title": "Values with unitKey", 
+      "type": "object"
+    }, 
+    "valueWithUnit": {
+      "$id": "valueWithUnit", 
+      "description": "Number value associated with unit context. The 'unitKey' can be looked up in the 'frameOfReference.units'.", 
+      "properties": {
+        "unitKey": {
+          "description": "Unit for value of the corresponding attribute for the domain object in question. The key can be looked up in the 'frameOfReference.units' for further details.", 
+          "example": "ft", 
+          "title": "Unit Key", 
+          "type": "string"
+        }, 
+        "value": {
+          "description": "Value of the corresponding attribute for the domain object in question.", 
+          "example": 30.2, 
+          "title": "Value", 
+          "type": "number"
+        }
+      }, 
+      "required": [
+        "value", 
+        "unitKey"
+      ], 
+      "title": "Value with unitKey", 
+      "type": "object"
+    }
+  }, 
+  "description": "An description of this line navigation as template schema.", 
+  "properties": {
+    "acl": {
+      "$ref": "#/definitions/tagDictionary", 
+      "description": "The access control tags associated with this entity.", 
+      "title": "Access Control List"
+    }, 
+    "ancestry": {
+      "$ref": "#/definitions/linkList", 
+      "description": "The links to data, which constitute the inputs.", 
+      "title": "Ancestry"
+    }, 
+    "data": {
+      "$ref": "#/definitions/lineNavigationData", 
+      "description": "Empty entity data container", 
+      "title": "Line Navigation Data"
+    }, 
+    "id": {
+      "description": "The unique identifier of the entity", 
+      "example": "slb:wke:lineNavigation-8a31a74a-b27e-5380-9da2-e65c07344636", 
+      "title": "Entity ID", 
+      "type": "string"
+    }, 
+    "kind": {
+      "default": "slb:wke:lineNavigation:1.0.0", 
+      "description": "Well-known lineNavigation kind specification", 
+      "title": "Line Navigation Kind", 
+      "type": "string"
+    }, 
+    "legal": {
+      "$ref": "#/definitions/legal", 
+      "description": "The entity's legal tags.", 
+      "title": "Legal Tags"
+    }, 
+    "meta": {
+      "description": "The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions (persistableReference)", 
+      "items": {
+        "$ref": "#/definitions/metaItem"
+      }, 
+      "title": "Frame of Reference Meta Data", 
+      "type": "array"
+    }, 
+    "type": {
+      "description": "The reference entity type as declared in common:metadata:entity:*.", 
+      "title": "Entity Type", 
+      "type": "string"
+    }, 
+    "version": {
+      "description": "The version number of this lineNavigation; set by the framework.", 
+      "example": "1040831213916585", 
+      "format": "int64", 
+      "title": "Version Number", 
+      "type": "number"
+    }
+  }, 
+  "title": "Line Navigation", 
+  "type": "object"
+}

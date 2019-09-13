@@ -1,0 +1,206 @@
+{
+  "$id": "https://slb-swt.visualstudio.com/data-management/_git/wke-schema?path=%2Fdomains%2Fgeophysics%2Fjson_schema%2Fslb_wke_binGrid.json&version=GBmaster",
+  "$schema": "http://json-schema.org/draft-07/schema#", 
+  "definitions": {
+    "binGridData": {
+      "$id": "definitions/binGridData", 
+      "description": "The bin grid (regular lattice) data container.", 
+      "properties": {
+        "binGridOperation": {
+          "$ref": "#/definitions/binGridOperation", 
+          "description": "The affine bin grid operation transform between annotation (I,J) and projected CRS (X,Y).", 
+          "title": "Bin Grid Operation", 
+          "type": "object"
+        }, 
+        "dateCreated": {
+          "description": "The UTC date time of the chart creation", 
+          "example": "2013-03-22T11:16:03Z", 
+          "format": "date-time", 
+          "title": "Creation Date and Time", 
+          "type": "string"
+        }, 
+        "dateModified": {
+          "description": "The UTC date time of the last chart modification", 
+          "example": "2013-03-22T11:16:03Z", 
+          "format": "date-time", 
+          "title": "Last Modification Date and Time", 
+          "type": "string"
+        }, 
+        "binNodePositions": {
+          "description": "2D or 3D bin node positions or example points as an array of AnyCrsGeoJsonFeatureCollections (with CRS context). The feature 'properties' contain the expected [I,J] numbers as defined by the binGridOperation. This information could come from IOGP P6/11 data sets, specifically the B6 records with meta information in header H6,1,0,0.",
+          "items": {
+            "$ref": "#/definitions/anyCrsGeoJsonFeatureCollection"
+          },
+          "title": "2D Example Points with CRS context",
+          "type": "array"
+        }, 
+        "locationWGS84": {
+          "$ref": "#/definitions/geoJsonFeatureCollection",
+          "description": "A 2D GeoJSON FeatureCollection defining the outline of the data or bin grid area in WGS 84 CRS.",
+          "title": "Bin Grid Perimeter WGS84",
+          "type": "object"
+        },
+        "name": {
+          "description": "The name of the bin grid.", 
+          "example": "Survey 4 INLINE_1_67_Srv3D_1_8_Original", 
+          "title": "Bin Grid Name", 
+          "type": "string"
+        }, 
+        "perimeters": {
+          "description": "An array of 2D perimeter definitions with CRS context. This information could come from IOGP P6/11 data sets, specifically the M6 records with meta information in header H6,2,0,0.",
+          "items": {
+            "$ref": "#/definitions/anyCrsGeoJsonFeatureCollection"
+          }, 
+          "title": "2D Perimeter(s) with CRS context", 
+          "type": "array"
+        },
+        "additionalMetaData": {
+          "description": "An array of additional meta data.",
+          "items": {
+            "$ref": "#/definitions/additionalMetaItem"
+          },
+          "title": "Additional Metadata",
+          "type": "array",
+          "format": "core:dl:nested:1.0.0"
+        },
+        "relationships": {
+          "description": "The related entities.",
+          "$ref": "#/definitions/relationships",
+          "title": "Relationships"
+        }
+      },
+      "title": "Bin Grid Data", 
+      "type": "object"
+    }, 
+    "relationships": {
+      "$id": "definitions/relationships",
+      "description": "All relationships from this entity.",
+      "properties": {
+        "parentEntity": {
+          "description": "The optional relationship to a container, e.g. a collection (folder concept).",
+          "$ref": "#/definitions/toOneRelationship",
+          "title": "Parent Entity",
+          "x-slb-targetEntity": "collection"
+        },
+        "seismicSurvey": {
+          "description": "The seismic survey to which this bin grid geometry belongs.",
+          "$ref": "#/definitions/toOneRelationship",
+          "x-slb-targetEntity": "seismicSurvey3d",
+          "title": "Seismic Survey"
+        }
+      },
+      "title": "Relationships",
+      "type": "object"
+    },
+    "additionalMetaItem": {
+      "description": "A named value providing additional meta data to the data set.",
+      "title": "Additional Metadata",
+      "properties": {
+        "name": {
+          "description": "The name of the property.",
+          "title": "Property Name",
+          "type": "string",
+          "example": "SOURCE_MEDIA_NUMBER"
+        },
+        "valueAsString": {
+          "description": "The value represented as a string for indexing purposes.",
+          "example": "XX376856277",
+          "type": "string",
+          "title": "Property Value as String"
+        },
+        "value": {
+          "description": "The value for the given property name, can be any type or null",
+          "example": "marker.md.value",
+          "title": "Property Value",
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "integer"
+            },
+            {
+              "type": "array"
+            }
+          ]
+        }
+      }
+    },
+    "binGridOperation": {"$ref": "../definitions/binGridOperation.json"},
+    "defaultDefinitions": {"$ref": "../definitions/defaultDefinitions.json"},
+    "geoJson": {"$ref": "../definitions/geoJson.json"},
+    "anyCrsGeoJson": {"$ref": "../definitions/anyCrsGeoJson.json"},
+    "elevationReferenceDefs": {"$ref": "../definitions/elevationReferenceDefinitions.json"},
+    "elevationReference": {"$ref": "../definitions/elevationReference.json"},
+    "toOneRelationship": {"$ref": "../definitions/toOneRelationship.json"}
+  },
+  "description": "A bin grid definition, i.e. a regular lattice defined on a projected coordinate reference system.", 
+  "properties": {
+    "acl": {
+      "$ref": "#/definitions/tagDictionary", 
+      "description": "The access control tags associated with this entity.", 
+      "title": "Access Control List"
+    }, 
+    "ancestry": {
+      "$ref": "#/definitions/linkList", 
+      "description": "The links to data, which constitute the inputs.", 
+      "title": "Ancestry"
+    }, 
+    "data": {
+      "$ref": "#/definitions/binGridData", 
+      "description": "Bin grid data container", 
+      "title": "Bin Grid Data"
+    }, 
+    "id": {
+      "description": "The unique identifier of the entity", 
+      "example": "slb:wke:binGrid-5067af51fe6542968ce8868c01af6cb7",
+      "title": "Entity ID", 
+      "type": "string"
+    }, 
+    "kind": {
+      "default": "slb:wke:binGrid:1.0.0",
+      "description": "Well-known bin grid kind specification", 
+      "title": "Bin Grid Kind", 
+      "type": "string"
+    }, 
+    "legal": {
+      "$ref": "#/definitions/legal", 
+      "description": "The entity's legal tags.",
+      "title": "Legal Tags"
+    }, 
+    "meta": {
+      "description": "The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions (persistableReference)",
+      "items": {
+        "$ref": "#/definitions/metaItem"
+      },
+      "title": "Frame of Reference Meta Data",
+      "type": "array"
+    },
+    "type": {
+      "description": "The reference entity type as declared in common:metadata:entity:*.",
+      "title": "Entity Type", 
+      "type": "string"
+    }, 
+    "version": {
+      "description": "The version number of this bin grid; set by the framework.", 
+      "example": "1610408315391285", 
+      "format": "int64", 
+      "title": "Bin Grid Version Number", 
+      "type": "number"
+    }
+  }, 
+  "title": "Bin Grid", 
+  "type": "object"
+}

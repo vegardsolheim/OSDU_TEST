@@ -1,0 +1,155 @@
+{
+  "acl": {
+    "owners": [
+      "data.default.owners@slb.p4d.cloud.slb-ds.com"
+    ], 
+    "viewers": [
+      "data.default.viewers@slb.p4d.cloud.slb-ds.com"
+    ]
+  }, 
+  "ancestry": {
+    "parents": []
+  }, 
+  "data": {
+    "areaCalculated": {
+      "unitKey": "m2", 
+      "value": 80089955.4586
+    }, 
+    "areaName": "Norwegian Sea", 
+    "areaNominal": {
+      "unitKey": "m2", 
+      "value": 80000000.0
+    }, 
+    "classification": "Seismic Survey 2D", 
+    "countryName": "Norway", 
+    "dateCreated": "2013-03-22T11:16:03Z", 
+    "dateModified": "2013-03-22T11:16:03Z", 
+    "description": "ST2009 Survey 2D, Norwegian Sea.", 
+    "locationWGS84": {
+      "features": [
+        {
+          "geometry": {
+            "coordinates": [
+              [
+                [
+                  1.42822265625, 
+                  66.44639938386396
+                ], 
+                [
+                  1.5147399902343748, 
+                  66.4238894129363
+                ], 
+                [
+                  1.6204833984374998, 
+                  66.46614752423213
+                ], 
+                [
+                  1.671295166015625, 
+                  66.53131502527631
+                ], 
+                [
+                  1.564178466796875, 
+                  66.54717036321048
+                ], 
+                [
+                  1.4694213867187498, 
+                  66.49081074019841
+                ], 
+                [
+                  1.42822265625, 
+                  66.44639938386396
+                ]
+              ]
+            ], 
+            "type": "Polygon"
+          }, 
+          "properties": {
+            "name": "ST2009-2D"
+          }, 
+          "type": "Feature"
+        }
+      ], 
+      "type": "FeatureCollection"
+    }, 
+    "name": "ST2009-2D", 
+    "originalGeometry": {
+      "features": [
+        {
+          "geometry": {
+            "coordinates": [
+              [
+                [
+                  163107.73922475567, 
+                  7390326.626817262
+                ], 
+                [
+                  166642.5554462563, 
+                  7387367.437127024
+                ], 
+                [
+                  171891.0897407767, 
+                  7391490.227071961
+                ], 
+                [
+                  174994.32551868883, 
+                  7398447.450486506
+                ], 
+                [
+                  170471.44240535848, 
+                  7400767.180407752
+                ], 
+                [
+                  165530.4453558902, 
+                  7395026.027741219
+                ], 
+                [
+                  163107.73922475567, 
+                  7390326.626817262
+                ]
+              ]
+            ], 
+            "type": "AnyCrsPolygon"
+          }, 
+          "properties": {
+            "name": "ST2009-2D"
+          }, 
+          "type": "AnyCrsFeature"
+        }
+      ], 
+      "persistableReferenceCrs": "{\"lateBoundCRS\":{\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_32N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",9.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23032]]\",\"ver\":\"PE_10_3_1\",\"name\":\"ED_1950_UTM_Zone_32N\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23032\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_23\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-116.641],PARAMETER[\\\"Y_Axis_Translation\\\",-56.931],PARAMETER[\\\"Z_Axis_Translation\\\",-110.559],PARAMETER[\\\"X_Axis_Rotation\\\",0.893],PARAMETER[\\\"Y_Axis_Rotation\\\",0.921],PARAMETER[\\\"Z_Axis_Rotation\\\",-0.917],PARAMETER[\\\"Scale_Difference\\\",-3.52],AUTHORITY[\\\"EPSG\\\",1612]]\",\"ver\":\"PE_10_3_1\",\"name\":\"ED_1950_To_WGS_1984_23\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1612\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"ED50 * EPSG-Nor N62 2001 / UTM zone 32N [23032,1612]\",\"authCode\":{\"auth\":\"SLB\",\"code\":\"23032023\"},\"type\":\"EBC\"}", 
+      "type": "AnyCrsFeatureCollection"
+    }, 
+    "projectName": "NOR-ST2009", 
+    "prospectName": "NOR-2009", 
+    "relationships": {
+      "parentEntity": {
+        "id": "slb:slb_wke:collection-e3006a87-0a6a-56ef-9908-7362b18c6863"
+      }
+    }
+  }, 
+  "id": "slb:wke:seismicSurvey2d-c30ed58b-5596-5e5b-8eaf-40a76c7cefab", 
+  "kind": "slb:wke:seismicSurvey2d:1.0.0", 
+  "legal": {
+    "legaltags": [
+      "slb-NO-Testdata"
+    ], 
+    "otherRelevantDataCountries": [
+      "US", 
+      "BE", 
+      "NO", 
+      "IN"
+    ]
+  }, 
+  "meta": [
+    {
+      "kind": "Unit", 
+      "name": "m2", 
+      "persistableReference": "{\"scaleOffset\":{\"scale\":2589988.110336,\"offset\":0.0},\"symbol\":\"mi2\",\"baseMeasurement\":{\"ancestry\":\"Area\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+      "propertyNames": [
+        "areaNominal.value", 
+        "areaCalculated.value"
+      ]
+    }
+  ], 
+  "version": 1040831213916585
+}

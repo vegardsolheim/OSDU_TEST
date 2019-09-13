@@ -1,0 +1,1765 @@
+{
+  "$id": "https://slb-swt.visualstudio.com/data-management/_git/wke-schema?path=%2Fdomains%2Fgeophysics%2Fjson_schema%2Fslb_wke_seismic3d.json&version=GBmaster", 
+  "$license": "Copyright 2017-2019, Schlumberger\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\nhttp://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agreed to in writing, software\ndistributed under the License is distributed on an \"AS IS\" BASIS,\nWITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\nSee the License for the specific language governing permissions and\nlimitations under the License.\n", 
+  "$schema": "http://json-schema.org/draft-07/schema#", 
+  "definitions": {
+    "additionalMetaItem": {
+      "description": "A named value providing additional meta data to the data set.", 
+      "properties": {
+        "name": {
+          "description": "The name of the property.", 
+          "example": "SOURCE_MEDIA_NUMBER", 
+          "title": "Property Name", 
+          "type": "string"
+        }, 
+        "value": {
+          "description": "The value for the given property name, can be any type or null", 
+          "example": "XX376856277", 
+          "oneOf": [
+            {
+              "type": "null"
+            }, 
+            {
+              "type": "object"
+            }, 
+            {
+              "type": "string"
+            }, 
+            {
+              "type": "number"
+            }, 
+            {
+              "type": "boolean"
+            }, 
+            {
+              "type": "integer"
+            }, 
+            {
+              "type": "array"
+            }
+          ], 
+          "title": "Property Value"
+        }, 
+        "valueAsString": {
+          "description": "The value represented as a string for indexing purposes.", 
+          "example": "XX376856277", 
+          "title": "Property Value as String", 
+          "type": "string"
+        }
+      }, 
+      "title": "Additional Metadata"
+    }, 
+    "anyCrsGeoJsonFeature": {
+      "$schema": "http://json-schema.org/draft-07/schema#", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "geometry": {
+          "$ref": "#/definitions/anyCrsGeoJsonFeatureGeometry"
+        }, 
+        "properties": {
+          "type": "object"
+        }, 
+        "type": {
+          "enum": [
+            "AnyCrsFeature"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "geometry"
+      ], 
+      "title": "AnyCrsGeoJSON Feature", 
+      "type": "object"
+    }, 
+    "anyCrsGeoJsonFeatureCollection": {
+      "$schema": "http://json-schema.org/draft-07/schema#", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "features": {
+          "items": {
+            "$ref": "#/definitions/anyCrsGeoJsonFeature"
+          }, 
+          "type": "array"
+        }, 
+        "persistableReferenceCrs": {
+          "description": "Source CRS as persistable reference string", 
+          "example": "{\"lateBoundCRS\":{\"wkt\":\"GEOGCS[\\\"GCS_Provisional_S_American_1956\\\",DATUM[\\\"D_Provisional_S_American_1956\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433],AUTHORITY[\\\"EPSG\\\",4248]]\",\"ver\":\"PE_10_3_1\",\"name\":\"GCS_Provisional_S_American_1956\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4248\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"GEOGTRAN[\\\"PSAD_1956_To_WGS_1984_9\\\",GEOGCS[\\\"GCS_Provisional_S_American_1956\\\",DATUM[\\\"D_Provisional_S_American_1956\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-295.0],PARAMETER[\\\"Y_Axis_Translation\\\",173.0],PARAMETER[\\\"Z_Axis_Translation\\\",-371.0],AUTHORITY[\\\"EPSG\\\",1209]]\",\"ver\":\"PE_10_3_1\",\"name\":\"PSAD_1956_To_WGS_1984_9\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1209\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"PSAD56 * DMA-Ven [4248,1209]\",\"authCode\":{\"auth\":\"SLB\",\"code\":\"4248009\"},\"type\":\"EBC\"}", 
+          "type": "string"
+        }, 
+        "persistableReferenceUnitZ": {
+          "description": "Vertical axis unit (unitZ) as persistable reference string; optional except for 3D coordinates defined with 2D CRS.", 
+          "example": "{\"scaleOffset\":{\"scale\":0.3048,\"offset\":0.0},\"symbol\":\"ft\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+          "type": "string"
+        }, 
+        "properties": {
+          "type": "object"
+        }, 
+        "type": {
+          "enum": [
+            "AnyCrsFeatureCollection"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "features", 
+        "persistableReferenceCrs"
+      ], 
+      "title": "AnyCrsGeoJSON Feature", 
+      "type": "object"
+    }, 
+    "anyCrsGeoJsonFeatureGeometry": {
+      "$schema": "http://json-schema.org/draft-07/schema#", 
+      "description": "AnyCrsGeoJson feature geometry - oneOf workaround in OAS2.", 
+      "discriminator": "type", 
+      "properties": {
+        "type": {
+          "description": "The geometry type", 
+          "enum": [
+            "AnyCrsPoint", 
+            "AnyCrsLineString", 
+            "AnyCrsPolygon", 
+            "AnyCrsMultiPoint", 
+            "AnyCrsMultiLineString", 
+            "AnyCrsMultiPolygon", 
+            "AnyCrsGeometryCollection"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type"
+      ], 
+      "type": "object"
+    }, 
+    "anyCrsGeoJsonGeometry": {
+      "$schema": "http://json-schema.org/draft-07/schema#", 
+      "description": "AnyCrsGeoJson geometry", 
+      "discriminator": "type", 
+      "properties": {
+        "type": {
+          "description": "the geometry type", 
+          "enum": [
+            "AnyCrsPoint", 
+            "AnyCrsLineString", 
+            "AnyCrsPolygon", 
+            "AnyCrsMultiPoint", 
+            "AnyCrsMultiLineString", 
+            "AnyCrsMultiPolygon"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type"
+      ], 
+      "title": "AnyCrsGeoJson gemoetry", 
+      "type": "object"
+    }, 
+    "anyCrsGeoJsonGeometryCollection": {
+      "$schema": "http://json-schema.org/draft-07/schema#", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "geometries": {
+          "items": {
+            "$ref": "#/definitions/anyCrsGeoJsonGeometry"
+          }, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "AnyCrsGeometryCollection"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "geometries"
+      ], 
+      "title": "AnyCrsGeoJSON GeometryCollection", 
+      "type": "object"
+    }, 
+    "anyCrsGeoJsonLineString": {
+      "$schema": "http://json-schema.org/draft-07/schema#", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "items": {
+              "type": "number"
+            }, 
+            "minItems": 2, 
+            "type": "array"
+          }, 
+          "minItems": 2, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "AnyCrsLineString"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "AnyCrsGeoJSON LineString", 
+      "type": "object"
+    }, 
+    "anyCrsGeoJsonMultiLineString": {
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "items": {
+              "items": {
+                "type": "number"
+              }, 
+              "minItems": 2, 
+              "type": "array"
+            }, 
+            "minItems": 2, 
+            "type": "array"
+          }, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "AnyCrsMultiLineString"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "AnyCrsGeoJSON MultiLineString", 
+      "type": "object"
+    }, 
+    "anyCrsGeoJsonMultiPoint": {
+      "$schema": "http://json-schema.org/draft-07/schema#", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "items": {
+              "type": "number"
+            }, 
+            "minItems": 2, 
+            "type": "array"
+          }, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "AnyCrsMultiPoint"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "AnyCrsGeoJSON MultiPoint", 
+      "type": "object"
+    }, 
+    "anyCrsGeoJsonMultiPolygon": {
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "items": {
+              "items": {
+                "items": {
+                  "type": "number"
+                }, 
+                "minItems": 2, 
+                "type": "array"
+              }, 
+              "minItems": 4, 
+              "type": "array"
+            }, 
+            "type": "array"
+          }, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "AnyCrsMultiPolygon"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "AnyCrsGeoJSON MultiPolygon", 
+      "type": "object"
+    }, 
+    "anyCrsGeoJsonPoint": {
+      "$schema": "http://json-schema.org/draft-07/schema#", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 2, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "AnyCrsPoint"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "AnyCrsGeoJSON Point", 
+      "type": "object"
+    }, 
+    "anyCrsGeoJsonPolygon": {
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "items": {
+              "items": {
+                "type": "number"
+              }, 
+              "minItems": 2, 
+              "type": "array"
+            }, 
+            "minItems": 4, 
+            "type": "array"
+          }, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "AnyCrsPolygon"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "AnyCrsGeoJSON Polygon", 
+      "type": "object"
+    }, 
+    "binGridOperation": {
+      "description": "Affine transform (EPSG 1049, 9666) from a projected coordinate reference system 'NativeProjectCrs' to a bin grid (aka grid lattice).", 
+      "properties": {
+        "binGridOriginEasting": {
+          "description": "The value of the map grid Easting at the bin grid definition point. The unit is derived from from the CRS; look up via 'frameOfReference.crs'.", 
+          "example": 1276435.303276529, 
+          "title": "Bin Grid Origin Easting", 
+          "type": "number", 
+          "x-slb-measurement": "Length"
+        }, 
+        "binGridOriginI": {
+          "description": "The value of the I-axis coordinate at the bin grid definition point. The I-axis is rotated 90 degrees clockwise from the J-axis for transformationMethodNumber=9666 or rotated counter-clockwise from the J-axis for transformationMethodNumber=1049.", 
+          "example": 1, 
+          "title": "Bin Grid Origin I", 
+          "type": "number"
+        }, 
+        "binGridOriginJ": {
+          "description": "The value of the J-axis coordinate at the bin grid definition point.", 
+          "example": 1, 
+          "title": "Bin Grid Origin J", 
+          "type": "number"
+        }, 
+        "binGridOriginNorthing": {
+          "description": "The value of the map grid Northing at the bin grid definition point. The unit is derived from from the CRS; look up via 'frameOfReference.crs'.", 
+          "example": 242030.60606052607, 
+          "title": "Bin Grid Origin Northing", 
+          "type": "number", 
+          "x-slb-measurement": "Length"
+        }, 
+        "binGridScaleFactor": {
+          "description": "The point scale factor of the map grid coordinate reference system at a point within the bin grid. Generally either the bin grid origin or the centre of the bin grid will be the chosen point.", 
+          "example": 1, 
+          "title": "Bin Grid Scale Factor", 
+          "type": "number"
+        }, 
+        "binNodeIncrementI": {
+          "description": "The numerical increment between successive bin nodes on the I-axis.", 
+          "example": 1, 
+          "title": "Bin Node Increment I-Axis", 
+          "type": "number"
+        }, 
+        "binNodeIncrementJ": {
+          "description": "The numerical increment between successive bin nodes on the J-axis.", 
+          "example": 1, 
+          "title": "Bin Node Increment J-Axis", 
+          "type": "number"
+        }, 
+        "binWidthI": {
+          "description": "The nominal separation of bin nodes on the bin grid I-axis. (Note: the actual bin node separation is the product of the nominal separation and the scale factor of the bin grid). The unit is derived from from the CRS; look up via 'frameOfReference.crs'.", 
+          "example": 60, 
+          "title": "Bin Width I-Axis", 
+          "type": "number", 
+          "x-slb-measurement": "Length"
+        }, 
+        "binWidthJ": {
+          "description": "The nominal separation of bin nodes on the bin grid J-axis. (Note: the actual bin node separation is the product of the nominal separation and the scale factor of the bin grid). The unit is derived from from the CRS; look up via 'frameOfReference.crs'.", 
+          "example": 120, 
+          "title": "Bin Width J-Axis", 
+          "type": "number", 
+          "x-slb-measurement": "Length"
+        }, 
+        "crsKey": {
+          "default": "NativeProjectedCrs", 
+          "description": "The 'NativeProjectCrs' (found in frameOfReferences.crs.crsKey) defining the target projected CRS.", 
+          "enum": [
+            "NativeProjectedCrs"
+          ], 
+          "title": "Target NativeProjectCrs", 
+          "type": "string"
+        }, 
+        "mapGridBearingJ": {
+          "description": "The orientation of the bin grid J-axis measured clockwise from map grid north.", 
+          "example": 206.58367335226012, 
+          "title": "Map Bearing J-Axis", 
+          "type": "number", 
+          "x-slb-measurement": "Plane_Angle"
+        }, 
+        "transformationMethodNumber": {
+          "description": "The EPSG code number for the transformation method. Code=9666: bin grid I-axis is rotated 90 degrees clockwise from the J-axis when viewed from above the plane containing the two axes; Code=1049: bin grid I-axis is rotated 90 degrees counter-clockwise from the J-axis when viewed from above the plane containing the two axes.", 
+          "enum": [
+            1049, 
+            9666
+          ], 
+          "example": 9666, 
+          "title": "Transformation Method Number", 
+          "type": "number"
+        }, 
+        "unitKeyBearing": {
+          "default": "dega", 
+          "description": "The unitKey (found in frameOfReferences.units.unitKey) defining the length unit for 'mapGridBearingJ'.", 
+          "title": "Unit Key Bearing", 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "binGridOriginI", 
+        "binGridOriginJ", 
+        "binGridOriginEasting", 
+        "binGridOriginNorthing", 
+        "binGridScaleFactor", 
+        "binWidthI", 
+        "binWidthJ", 
+        "mapGridBearingJ", 
+        "binNodeIncrementI", 
+        "binNodeIncrementJ", 
+        "transformationMethodNumber", 
+        "crsKey"
+      ], 
+      "title": "Bin Grid Operation (1049, 9666)", 
+      "type": "object"
+    }, 
+    "bulkReference": {
+      "description": "", 
+      "properties": {
+        "size": {
+          "description": "The size of the dataset in bytes.", 
+          "example": 1024, 
+          "format": "int64", 
+          "title": "Dataset Size", 
+          "type": "number"
+        }, 
+        "type": {
+          "description": "The bulk representation type.", 
+          "example": "ZGY", 
+          "title": "Type", 
+          "type": "string", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Seismic_Format"
+          ]
+        }, 
+        "url": {
+          "description": "A URL to the bulk data. The protocol part of the URL does not have to be https, it could be gs:// for GCS or sd:// for seismic store. However file:// should not be used as they are not global.", 
+          "example": "sd://SNTC/colors/test.zgy", 
+          "title": "Bulk URL", 
+          "type": "string"
+        }
+      }, 
+      "title": "", 
+      "type": "object"
+    }, 
+    "elevationReference": {
+      "description": "The entity's elevation reference, the elevation above MSL where vertical property is 0. Examples: MD==0, Elevation_Depth==0, TVD==0.", 
+      "oneOf": [
+        {
+          "$ref": "#/definitions/simpleElevationReference"
+        }, 
+        {
+          "$ref": "#/definitions/timeElevationReference"
+        }
+      ], 
+      "title": "Elevation Reference", 
+      "type": "object"
+    }, 
+    "geoJsonFeature": {
+      "$id": "http://geojson.org/schema/Feature.json", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "geometry": {
+          "oneOf": [
+            {
+              "$ref": "#/definitions/geoJsonPoint", 
+              "title": "GeoJSON Point"
+            }, 
+            {
+              "$ref": "#/definitions/geoJsonMultiPoint", 
+              "title": "GeoJSON MultiPoint"
+            }, 
+            {
+              "$ref": "#/definitions/geoJsonLineString", 
+              "title": "GeoJSON LineString"
+            }, 
+            {
+              "$ref": "#/definitions/geoJsonMultiLineString", 
+              "title": "GeoJSON MultiLineString"
+            }, 
+            {
+              "$ref": "#/definitions/polygon", 
+              "title": "GeoJSON Polygon"
+            }, 
+            {
+              "$ref": "#/definitions/geoJsonMultiPolygon", 
+              "title": "GeoJSON MultiPolygon"
+            }, 
+            {
+              "properties": {
+                "bbox": {
+                  "items": {
+                    "type": "number"
+                  }, 
+                  "minItems": 4, 
+                  "type": "array"
+                }, 
+                "geometries": {
+                  "items": {
+                    "oneOf": [
+                      {
+                        "$ref": "#/definitions/geoJsonPoint", 
+                        "title": "GeoJSON Point"
+                      }, 
+                      {
+                        "$ref": "#/definitions/geoJsonMultiPoint", 
+                        "title": "GeoJSON MultiPoint"
+                      }, 
+                      {
+                        "$ref": "#/definitions/geoJsonLineString", 
+                        "title": "GeoJSON LineString"
+                      }, 
+                      {
+                        "$ref": "#/definitions/geoJsonMultiLineString", 
+                        "title": "GeoJSON MultiLineString"
+                      }, 
+                      {
+                        "$ref": "#/definitions/polygon", 
+                        "title": "GeoJSON Polygon"
+                      }, 
+                      {
+                        "$ref": "#/definitions/geoJsonMultiPolygon", 
+                        "title": "GeoJSON MultiPolygon"
+                      }
+                    ]
+                  }, 
+                  "type": "array"
+                }, 
+                "type": {
+                  "enum": [
+                    "GeometryCollection"
+                  ], 
+                  "type": "string"
+                }
+              }, 
+              "required": [
+                "type", 
+                "geometries"
+              ], 
+              "title": "GeoJSON GeometryCollection", 
+              "type": "object"
+            }
+          ]
+        }, 
+        "properties": {
+          "oneOf": [
+            {
+              "type": "null"
+            }, 
+            {
+              "type": "object"
+            }
+          ]
+        }, 
+        "type": {
+          "enum": [
+            "Feature"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "properties", 
+        "geometry"
+      ], 
+      "title": "GeoJSON Feature", 
+      "type": "object"
+    }, 
+    "geoJsonFeatureCollection": {
+      "$id": "http://geojson.org/schema/FeatureCollection.json", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "features": {
+          "items": {
+            "$ref": "#/definitions/geoJsonFeature", 
+            "title": "GeoJSON Feature"
+          }, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "FeatureCollection"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "features"
+      ], 
+      "title": "GeoJSON FeatureCollection", 
+      "type": "object"
+    }, 
+    "geoJsonLineString": {
+      "$id": "definitions/lineString", 
+      "description": "GeoJSON LineString as defined in http://geojson.org/schema/LineString.json.", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "items": {
+              "type": "number"
+            }, 
+            "minItems": 2, 
+            "type": "array"
+          }, 
+          "minItems": 2, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "LineString"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "GeoJSON LineString", 
+      "type": "object"
+    }, 
+    "geoJsonMultiLineString": {
+      "$id": "https://geojson.org/schema/MultiLineString.json", 
+      "$schema": "http://json-schema.org/draft-07/schema#", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "items": {
+              "items": {
+                "type": "number"
+              }, 
+              "minItems": 2, 
+              "type": "array"
+            }, 
+            "minItems": 2, 
+            "type": "array"
+          }, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "MultiLineString"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "GeoJSON MultiLineString", 
+      "type": "object"
+    }, 
+    "geoJsonMultiPoint": {
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "items": {
+              "type": "number"
+            }, 
+            "minItems": 2, 
+            "type": "array"
+          }, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "MultiPoint"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "GeoJSON Point", 
+      "type": "object"
+    }, 
+    "geoJsonMultiPolygon": {
+      "description": "GeoJSON MultiPolygon derived from http://geojson.org/schema/MultiPolygon.json", 
+      "properties": {
+        "bbox": {
+          "description": "Bounding box in longitude, latitude WGS 84.", 
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "description": "Array of polygons (minimum 2D), containing an array of point coordinates (longitude, latitude, (optionally elevation and other properties).", 
+          "items": {
+            "items": {
+              "items": {
+                "items": {
+                  "type": "number"
+                }, 
+                "minItems": 2, 
+                "type": "array"
+              }, 
+              "minItems": 4, 
+              "type": "array"
+            }, 
+            "type": "array"
+          }, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "MultiPolygon"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "MultiPolygon", 
+      "type": "object"
+    }, 
+    "geoJsonPoint": {
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 2, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "Point"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "GeoJSON Point", 
+      "type": "object"
+    }, 
+    "legal": {
+      "$id": "definitions/legal", 
+      "description": "Legal meta data like legal tags, relevant other countries, legal status.", 
+      "properties": {
+        "legaltags": {
+          "description": "The list of legal tags, see compliance API.", 
+          "items": {
+            "$id": "/definitions/legal/legaltags", 
+            "type": "string"
+          }, 
+          "title": "Legal Tags", 
+          "type": "array"
+        }, 
+        "otherRelevantDataCountries": {
+          "description": "The list of other relevant data countries using the ISO 2-letter codes, see compliance API.", 
+          "items": {
+            "$id": "/definitions/legal/otherRelevantDataCountries", 
+            "type": "string"
+          }, 
+          "title": "Other Relevant Data Countries", 
+          "type": "array"
+        }, 
+        "status": {
+          "description": "The legal status.", 
+          "title": "Legal Status", 
+          "type": "string"
+        }
+      }, 
+      "title": "Legal Meta Data", 
+      "type": "object"
+    }, 
+    "linkList": {
+      "$id": "definitions/linkList", 
+      "additionalProperties": {
+        "description": "An array of one or more entity references in the data lake.", 
+        "items": {
+          "$id": "/definitions/linkList/entityReference", 
+          "type": "string"
+        }, 
+        "title": "Link List", 
+        "type": "array"
+      }, 
+      "description": "A named list of entities in the data lake as a dictionary item.", 
+      "title": "Link List", 
+      "type": "object"
+    }, 
+    "metaItem": {
+      "$id": "definitions/metaItem", 
+      "description": "A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context.", 
+      "properties": {
+        "kind": {
+          "description": "The kind of reference, unit, measurement, CRS or azimuth reference.", 
+          "enum": [
+            "CRS", 
+            "Unit", 
+            "Measurement", 
+            "AzimuthReference", 
+            "DateTime"
+          ], 
+          "title": "Reference Kind", 
+          "type": "string"
+        }, 
+        "name": {
+          "description": "The name of the CRS or the symbol/name of the unit", 
+          "example": [
+            "NAD27 * OGP-Usa Conus / North Dakota South [32021,15851]", 
+            "ft"
+          ], 
+          "title": "Name or Symbol", 
+          "type": "string"
+        }, 
+        "persistableReference": {
+          "description": "The persistable reference string uniquely identifying the CRS or Unit", 
+          "example": "{\"scaleOffset\":{\"scale\":0.3048006096012192,\"offset\":0.0},\"symbol\":\"ftUS\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+          "title": "Persistable Reference", 
+          "type": "string"
+        }, 
+        "propertyNames": {
+          "description": "The list of property names, to which this meta data item provides Unit/CRS context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like \"data.structureA.propertyB\" to define a unique context.", 
+          "example": [
+            "\"elevationFromMsl\"", 
+            "\"totalDepthMdDriller\"", 
+            "\"wellHeadProjected\""
+          ], 
+          "items": {
+            "$id": "/definitions/metaItem/propertyNames", 
+            "type": "string"
+          }, 
+          "title": "Attribute Names", 
+          "type": "array"
+        }, 
+        "propertyValues": {
+          "description": "The list of property values, to which this meta data item provides Unit/CRS context to. Typically a unit symbol is a value to a data structure; this symbol is then registered in this propertyValues array and the persistableReference provides the absolute reference.", 
+          "example": [
+            "\"F\"", 
+            "\"ftUS\"", 
+            "\"deg\""
+          ], 
+          "items": {
+            "$id": "/definitions/metaItem/propertyValues", 
+            "type": "string"
+          }, 
+          "title": "Attribute Names", 
+          "type": "array"
+        }, 
+        "uncertainty": {
+          "description": "The uncertainty of the values measured given the unit or CRS unit.", 
+          "title": "Uncertainty", 
+          "type": "number"
+        }
+      }, 
+      "required": [
+        "kind", 
+        "persistableReference"
+      ], 
+      "title": "Frame of Reference Meta Data Item", 
+      "type": "object"
+    }, 
+    "polygon": {
+      "$id": "https://geojson.org/schema/Polygon.json", 
+      "$schema": "http://json-schema.org/draft-07/schema#", 
+      "description": "GeoJSON Polygon derived from http://geojson.org/schema/Polygon.json", 
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          }, 
+          "minItems": 4, 
+          "type": "array"
+        }, 
+        "coordinates": {
+          "items": {
+            "items": {
+              "items": {
+                "type": "number"
+              }, 
+              "minItems": 2, 
+              "type": "array"
+            }, 
+            "minItems": 4, 
+            "type": "array"
+          }, 
+          "type": "array"
+        }, 
+        "type": {
+          "enum": [
+            "Polygon"
+          ], 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "type", 
+        "coordinates"
+      ], 
+      "title": "GeoJSON Polygon", 
+      "type": "object"
+    }, 
+    "relationships": {
+      "$id": "definitions/relationships", 
+      "description": "All relationships from this entity.", 
+      "properties": {
+        "binGrid": {
+          "$ref": "#/definitions/toOneRelationship", 
+          "description": "The related reference lattice if this entity is a part.", 
+          "title": "Reference BinGrid", 
+          "x-slb-targetEntity": "binGrid"
+        }, 
+        "parentEntity": {
+          "$ref": "#/definitions/toOneRelationship", 
+          "description": "The optional relationship to a container, e.g. a collection (folder concept).", 
+          "title": "Parent Entity", 
+          "x-slb-targetEntity": "collection"
+        }, 
+        "seismicSurvey": {
+          "$ref": "#/definitions/toOneRelationship", 
+          "description": "The seismic survey to which this seismic3d cube belongs.", 
+          "title": "Seismic Survey", 
+          "x-slb-targetEntity": "seismicSurvey3d"
+        }, 
+        "usesAssociations": {
+          "default": true, 
+          "description": "Flag indicating that this entity uses associations to define relationships (potentially large cardinality).", 
+          "type": "boolean", 
+          "x-slb-association": {
+            "input": {
+              "description": "The input seismic3d data set.", 
+              "involvementType": "input", 
+              "relatedItemEntityType": [
+                "activity", 
+                "seismic3d"
+              ], 
+              "type": "association"
+            }, 
+            "output": {
+              "description": "The output seismic3d data set produced by the activity.", 
+              "involvementType": "output", 
+              "relatedItemEntityType": [
+                "activity", 
+                "seismic3d"
+              ], 
+              "type": "association"
+            }, 
+            "parameter": {
+              "description": "The loading parameter set used during initial parsing.", 
+              "involvementType": "parameter", 
+              "relatedItemEntityType": [
+                "activity", 
+                "seismicLoadingParameters"
+              ], 
+              "type": "association"
+            }
+          }
+        }
+      }, 
+      "title": "Relationships", 
+      "type": "object"
+    }, 
+    "seismic3dData": {
+      "$id": "definitions/seismic3dData", 
+      "description": "The seismic3d data set container, including references to bulk data and bin-grid definition.", 
+      "properties": {
+        "additionalMetaData": {
+          "description": "An array of additional meta data.", 
+          "format": "core:dl:nested:1.0.0", 
+          "items": {
+            "$ref": "#/definitions/additionalMetaItem"
+          }, 
+          "title": "Additional Metadata", 
+          "type": "array"
+        }, 
+        "binGridOperation": {
+          "$ref": "#/definitions/binGridOperation", 
+          "description": "The affine bin grid operation transform between annotation (I,J) and projected CRS (X,Y).", 
+          "title": "Bin Grid Operation", 
+          "type": "object"
+        }, 
+        "binNodePositions": {
+          "description": "2D or 3D bin node positions or example points as an array of AnyCrsGeoJsonFeatureCollections (with CRS context). The feature 'properties' contain the expected [I,J] numbers as defined by the binGridOperation. This information could come from IOGP P6/11 data sets, specifically the B6 records with meta information in header H6,1,0,0.", 
+          "items": {
+            "$ref": "#/definitions/anyCrsGeoJsonFeatureCollection"
+          }, 
+          "title": "2D Example Points with CRS context", 
+          "type": "array"
+        }, 
+        "classification": {
+          "description": "The seismic3d classification.", 
+          "example": [
+            "Post-stack, time-migrated", 
+            "post-stack, depth-migrated"
+          ], 
+          "title": "Seismic 3D Classification", 
+          "type": "string", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Seismic_Data_Type"
+          ]
+        }, 
+        "dateCreated": {
+          "description": "The UTC date time of the seismic3d creation", 
+          "example": "2013-03-22T11:16:03Z", 
+          "format": "date-time", 
+          "title": "Creation Date and Time", 
+          "type": "string", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Insert_Date"
+          ]
+        }, 
+        "dateModified": {
+          "description": "The UTC date time of the last chart modification", 
+          "example": "2013-03-22T11:16:03Z", 
+          "format": "date-time", 
+          "title": "Last Modification Date and Time", 
+          "type": "string", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Update_Date"
+          ]
+        }, 
+        "derivedBulk": {
+          "description": "Derived, optimized bulk data sets, e.g. ZGY.", 
+          "items": {
+            "$ref": "#/definitions/bulkReference"
+          }, 
+          "title": "Derived Bulk References", 
+          "type": "array"
+        }, 
+        "description": {
+          "description": "The comments/remarks about the seismic3d data set.", 
+          "example": "A comment or a remark.", 
+          "title": "Seismic 3D Comment", 
+          "type": "string", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Remarks", 
+            "ocean:SeismicCube.Description"
+          ]
+        }, 
+        "elevationReferenceDepth": {
+          "$ref": "#/definitions/simpleElevationReference", 
+          "description": "The vertical (elevation) reference for Z==0.", 
+          "title": "Elevation Reference", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Time_Vertical_Reference.Z_Offset", 
+            "ocean:0"
+          ]
+        }, 
+        "elevationReferenceTime": {
+          "$ref": "#/definitions/timeElevationReference", 
+          "description": "The vertical (elevation) reference for travel-time (TWT==0).", 
+          "title": "Elevation Reference", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Time_Vertical_Reference.Z_Offset", 
+            "ocean:SeismicCube.OriginalSRD"
+          ]
+        }, 
+        "externalIds": {
+          "description": "An array of identities (e.g. some kind if URL to be resolved in an external data store), which links to external realizations of the same entity.", 
+          "format": "link", 
+          "items": {
+            "type": "string"
+          }, 
+          "title": "Array of External IDs", 
+          "type": "array"
+        }, 
+        "locationAtIndexZero": {
+          "$ref": "#/definitions/anyCrsGeoJsonFeatureCollection", 
+          "description": "The location for the index [0,0,0].", 
+          "title": "Cube [0,0,0] Location"
+        }, 
+        "locationWGS84": {
+          "$ref": "#/definitions/geoJsonFeatureCollection", 
+          "description": "A 2D GeoJSON FeatureCollection defining the outline of the data or bin grid area in WGS 84 CRS.", 
+          "title": "Cube Outline WGS84", 
+          "type": "object"
+        }, 
+        "name": {
+          "description": "The name of the seismic3d data set.", 
+          "example": "Survey 4 INLINE_1_67_Srv3D_1_8_Original", 
+          "title": "Seismic 3D Name", 
+          "type": "string", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Name", 
+            "ocean:SeismicCube.Name"
+          ]
+        }, 
+        "originalBulk": {
+          "$ref": "#/definitions/bulkReference", 
+          "description": "The original seismic 3d bulk dataset, e.g. the original SEG-Y data set.", 
+          "title": "Original Bulk Reference", 
+          "type": "object"
+        }, 
+        "perimeters": {
+          "description": "An array of 2D perimeter definitions with CRS context. This information could come from IOGP P6/11 data sets, specifically the M6 records with meta information in header H6,2,0,0.", 
+          "items": {
+            "$ref": "#/definitions/anyCrsGeoJsonFeatureCollection"
+          }, 
+          "title": "2D Perimeter(s) with CRS context", 
+          "type": "array"
+        }, 
+        "rangeAmplitudeMax": {
+          "$ref": "#/definitions/valueWithUnit", 
+          "description": "The actual maximum amplitude value found in the dataset.", 
+          "example": [
+            232467.8, 
+            "amplitude"
+          ], 
+          "title": "Actual Amplitude Maximum", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_2D.Maximum_Amplitude", 
+            "ocean:SeismicLine2DCollection.ActualRange.Max"
+          ]
+        }, 
+        "rangeAmplitudeMin": {
+          "$ref": "#/definitions/valueWithUnit", 
+          "description": "The actual minimum amplitude value found in the dataset.", 
+          "example": [
+            -226153.4, 
+            "amplitude"
+          ], 
+          "title": "Actual Amplitude Minimum", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_2D.Minimum_Amplitude", 
+            "ocean:SeismicLine2DCollection.ActualRange.Min"
+          ]
+        }, 
+        "rangeCrosslineStart": {
+          "description": "First crossline number", 
+          "example": 1, 
+          "title": "First Crossline Number", 
+          "type": "number", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.First_J_Line", 
+            "ocean:SeismicCube.SpatialLattice.OriginalLattice.Corners.AnnotCrossline[0]"
+          ]
+        }, 
+        "rangeCrosslineStop": {
+          "description": "Last crossline number", 
+          "example": 34, 
+          "title": "Last Crossline Number", 
+          "type": "number", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Last_J_Line", 
+            "ocean:SeismicCube.SpatialLattice.OriginalLattice.Corners.AnnotCrossline[2]"
+          ]
+        }, 
+        "rangeInlineStart": {
+          "description": "First inline number", 
+          "example": 1, 
+          "title": "First Inline Number", 
+          "type": "number", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.First_I_Line", 
+            "ocean:SeismicCube.SpatialLattice.OriginalLattice.Corners.AnnotInline[0]"
+          ]
+        }, 
+        "rangeInlineStop": {
+          "description": "Last inline number", 
+          "example": 67, 
+          "title": "Last Inline Number", 
+          "type": "number", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Last_I_Line", 
+            "ocean:SeismicCube.SpatialLattice.OriginalLattice.Corners.AnnotInline[2]"
+          ]
+        }, 
+        "relationships": {
+          "$ref": "#/definitions/relationships", 
+          "description": "The related entities.", 
+          "title": "Relationships"
+        }, 
+        "seismicProperty": {
+          "description": "The name of the seismic property, e.g. 'Seismic Amplitude'. The actual reference is given in the meta[] block by a metaItem with kind='Measurement'.", 
+          "example": "Instantaneous Amplitude", 
+          "title": "Seismic Property", 
+          "type": "string", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Dataset_Property_Name", 
+            "ocean:SeismicCube.Template.PetrelMeasurement"
+          ]
+        }, 
+        "stackAngleRangeMax": {
+          "$ref": "#/definitions/valueWithUnit", 
+          "description": "The stacking angle range maximum used during processing of this seismic3d data set.", 
+          "example": [
+            10, 
+            "deg"
+          ], 
+          "title": "Stack Angle Range Maximum", 
+          "x-slb-aliasProperties": [
+            "ocean:SeismicCube.MetaTags.AngleRange.Max"
+          ]
+        }, 
+        "stackAngleRangeMin": {
+          "$ref": "#/definitions/valueWithUnit", 
+          "description": "The stacking angle range minimum used during processing of this seismic3d data set.", 
+          "example": [
+            0, 
+            "deg"
+          ], 
+          "title": "Stack Angle Range Minimum", 
+          "x-slb-aliasProperties": [
+            "ocean:SeismicCube.MetaTags.AngleRange.Min"
+          ]
+        }, 
+        "stackAzimuthRangeMax": {
+          "$ref": "#/definitions/valueWithUnit", 
+          "description": "The stacking azimuth range maximum used during processing of this seismic3d data set.", 
+          "example": [
+            20, 
+            "deg"
+          ], 
+          "title": "Stack Azimuth Range Maximum", 
+          "x-slb-aliasProperties": [
+            "ocean:SeismicCube.MetaTags.AzimuthRange.Max"
+          ]
+        }, 
+        "stackAzimuthRangeMin": {
+          "$ref": "#/definitions/valueWithUnit", 
+          "description": "The stacking azimuth range minimum used during processing of this seismic3d data set.", 
+          "example": [
+            -20, 
+            "deg"
+          ], 
+          "title": "Stack Azimuth Range Minimum", 
+          "x-slb-aliasProperties": [
+            "ocean:SeismicCube.MetaTags.AzimuthRange.Min"
+          ]
+        }, 
+        "stackOffsetRangeMax": {
+          "$ref": "#/definitions/valueWithUnit", 
+          "description": "The stacking offset range maximum used during processing of this seismic3d data set.", 
+          "example": [
+            3000, 
+            "ftUS"
+          ], 
+          "title": "Stack Offset Range Maximum", 
+          "x-slb-aliasProperties": [
+            "ocean:SeismicCube.MetaTags.OffsetRange.Max"
+          ]
+        }, 
+        "stackOffsetRangeMin": {
+          "$ref": "#/definitions/valueWithUnit", 
+          "description": "The stacking offset range minimum used during processing of this seismic3d data set.", 
+          "example": [
+            0, 
+            "ftUS"
+          ], 
+          "title": "Stack Offset Range Minimum", 
+          "x-slb-aliasProperties": [
+            "ocean:SeismicCube.MetaTags.OffsetRange.Min"
+          ]
+        }, 
+        "stackSubType": {
+          "description": "The stacking sub-type used during processing of this seismic3d data set.", 
+          "example": [
+            "Full", 
+            "Partial angle", 
+            "Partial offset"
+          ], 
+          "title": "Stack Sub-Type", 
+          "type": "string", 
+          "x-slb-aliasProperties": [
+            "ocean:SeismicCube.MetaTags.StackType"
+          ]
+        }, 
+        "stackType": {
+          "description": "The stacking type used during processing of this seismic3d data set.", 
+          "example": [
+            "Full", 
+            "Near", 
+            "Near-mid", 
+            "Mid", 
+            "Mid-far", 
+            "Far"
+          ], 
+          "title": "Stack Type", 
+          "type": "string", 
+          "x-slb-aliasProperties": [
+            "ocean:SeismicCube.MetaTags.Stack"
+          ]
+        }, 
+        "storageType": {
+          "description": "The numeric representation of the seismic amplitude samples.", 
+          "example": [
+            "32-BIT", 
+            "16-BIT", 
+            "8-BIT", 
+            "32-BIT FLOAT IBM", 
+            "32-BIT FLOAT IEEE"
+          ], 
+          "title": "Storage Type", 
+          "type": "string", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Seismic_Sample_Format", 
+            "ocean:SeismicCube.StorageType~"
+          ]
+        }, 
+        "textualFileHeader": {
+          "description": "The textual file header(s), originally the single SEG-Y EBCDIC header (rev 0), or the potentially multiple textual file readers of younger SEG-Y revisions of the original seismic3d data set.", 
+          "example": [
+            "A long string representing the EDCDIC header."
+          ], 
+          "items": {
+            "type": "string"
+          }, 
+          "title": "Textual File Header", 
+          "type": "array"
+        }, 
+        "verticalDomain": {
+          "description": "The vertical domain of this seismic3d data set.", 
+          "example": "Elevation time (two-way travel time)", 
+          "title": "Vertical Domain", 
+          "type": "string", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Domain_Type", 
+            "ocean:SeismicCube.Domain"
+          ]
+        }, 
+        "verticalIncrement": {
+          "$ref": "#/definitions/valueWithUnit", 
+          "description": "The vertical sampling interval of the seismic3d data set.", 
+          "example": [
+            -4, 
+            "ms"
+          ], 
+          "title": "Vertical Increment", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Sample_Interval", 
+            "ocean:SeismicCube.SampleSpacingIJK.Z"
+          ]
+        }, 
+        "verticalSampleCount": {
+          "description": "The number of sample in a vertical trace of a seismic3d data set.", 
+          "example": 1000, 
+          "title": "Vertical Sample Count", 
+          "type": "integer", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Number_Of_Samples", 
+            "ocean:SeismicCube.NumSamplesJK.J"
+          ]
+        }, 
+        "verticalStart": {
+          "$ref": "#/definitions/valueWithUnit", 
+          "description": "The vertical value of the first sample of the seismic3d data set.", 
+          "example": [
+            0, 
+            "ms"
+          ], 
+          "title": "Vertical Start", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.First_Sample_Offset", 
+            "ocean:SeismicCube.Origin.Z"
+          ]
+        }, 
+        "verticalStop": {
+          "$ref": "#/definitions/valueWithUnit", 
+          "description": "The vertical value of the last sample of the seismic3d data set.", 
+          "example": [
+            -3996, 
+            "ms"
+          ], 
+          "title": "Vertical Stop", 
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.First_Sample_Offset + (Seismic_Dataset_3D.Number_Of_Samples-1)*Seismic_Dataset_3D.Sample_Interval", 
+            "ocean:SeismicCube.Origin.Z + SeismicCube.SampleSpacingIJK.Z*(SeismicCube.NumSamplesIJK.K-1)"
+          ]
+        }, 
+        "vintage": {
+          "description": "A reference to the 'vintage' of the seismic dataset. This can be a reference to the acquisition or more specific a vintage and seismicProperty combination.", 
+          "example": "ST2013-InstantaneousAmplitude", 
+          "title": "Vintage", 
+          "type": "string"
+        }, 
+        "waveType": {
+          "description": "The observed wave type in this seismic3d data set.", 
+          "example": "PP", 
+          "title": "Wave Type", 
+          "type": "string", 
+          "x-slb-aliasProperties": [
+            "ocean:SeismicCube.MetaTags.WaveType"
+          ]
+        }
+      }, 
+      "title": "Seismic 3D Data", 
+      "type": "object"
+    }, 
+    "simpleElevationReference": {
+      "description": "The entity's elevation reference, the elevation above MSL where vertical property is 0. Examples: MD==0, Elevation_Depth==0, TVD==0.", 
+      "properties": {
+        "elevationFromMsl": {
+          "$ref": "#/definitions/valueWithUnit", 
+          "description": "The elevation above mean sea level (MSL), at which the vertical origin is 0.0. The 'unitKey' is further defined in 'frameOfReference.units'.", 
+          "example": 123.45, 
+          "title": "Elevation from MSL", 
+          "x-slb-measurement": "Standard_Depth_Index"
+        }, 
+        "name": {
+          "description": "The name of the Elevation Reference.", 
+          "example": [
+            "MSL", 
+            "MD", 
+            "GL", 
+            "KB"
+          ], 
+          "title": "Elevation Reference Name", 
+          "type": "string"
+        }
+      }, 
+      "required": [
+        "elevationFromMsl"
+      ], 
+      "title": "Simple Elevation Reference", 
+      "type": "object"
+    }, 
+    "tagDictionary": {
+      "$id": "definitions/tagDictionary", 
+      "additionalProperties": {
+        "description": "An array of one or more tag items, e.g. access control list tags, legal tags, etc.", 
+        "items": {
+          "$id": "/definitions/tagDictionary/tagItem", 
+          "type": "string"
+        }, 
+        "title": "Tag Dictionary", 
+        "type": "array"
+      }, 
+      "description": "A tagged list of string arrays, e.g. access control list tags, legal tags, etc.", 
+      "title": "Tag Dictionary", 
+      "type": "object"
+    }, 
+    "timeElevationReference": {
+      "description": "The entity's elevation reference, the elevation above MSL where z-property is 0 if the property isGeometry is true.", 
+      "properties": {
+        "elevationFromMsl": {
+          "$ref": "#/definitions/valueWithUnit", 
+          "description": "The elevation above mean sea level (MSL), at which z=0.0. The 'unitKey' is defined in the sub-structure and found in 'frameOfReference.units'.", 
+          "example": 123.45, 
+          "title": "Elevation from MSL", 
+          "x-slb-measurement": "Standard_Depth_Index"
+        }, 
+        "name": {
+          "description": "The name of the Elevation Reference.", 
+          "example": [
+            "MSL", 
+            "SRD"
+          ], 
+          "title": "Elevation Reference Name", 
+          "type": "string"
+        }, 
+        "replacementVelocity": {
+          "$ref": "#/definitions/valueWithUnit", 
+          "description": "Only used for time reference elevations to set the level for t=0, also known as Seismic Reference Datum (SRD). The replacement velocity can be used to estimate shifts between different SRDs. The 'unitKey' is defined in the sub-structure and found in 'frameOfReference.units'.", 
+          "example": 1480, 
+          "title": "Replacement Velocity", 
+          "x-slb-measurement": "Velocity"
+        }
+      }, 
+      "required": [
+        "elevationFromMsl"
+      ], 
+      "title": "Time Elevation Reference", 
+      "type": "object"
+    }, 
+    "toOneRelationship": {
+      "$id": "definitions/toOneRelationship", 
+      "description": "A relationship from this entity to one other entity either by natural key (name) or id, optionally classified by confidence level", 
+      "properties": {
+        "confidence": {
+          "description": "The confidence of the relationship. If the property is absent a well-known relation is implied.", 
+          "example": 1, 
+          "title": "Relationship Confidence", 
+          "type": "number"
+        }, 
+        "id": {
+          "description": "The id of the related object in the Data Ecosystem. If set, the id has priority over the natural key in the name property.", 
+          "example": "data_partition:namespace:entity_845934c40e8d922bc57b678990d55722", 
+          "format": "link", 
+          "title": "Related Object Id", 
+          "type": "string"
+        }, 
+        "name": {
+          "description": "The name or natural key of the related object. This property is required if the target object id could not (yet) be identified.", 
+          "example": "Survey ST2016", 
+          "title": "Related Object Name", 
+          "type": "string"
+        }, 
+        "version": {
+          "description": "The version number of the related entity. If no version number is specified, the last version is implied.", 
+          "format": "int64", 
+          "title": "Entity Version Number", 
+          "type": "number"
+        }
+      }, 
+      "title": "To One Relationship", 
+      "type": "object"
+    }, 
+    "valueArrayWithUnit": {
+      "$id": "valueArrayWithUnit", 
+      "description": "Array of values associated with unit context. The 'unitKey' can be looked up in the 'frameOfReference.units'.", 
+      "properties": {
+        "unitKey": {
+          "description": "Unit for array value of the corresponding attribute for the domain object in question. The key can be looked up in the 'frameOfReference.units' for further details.", 
+          "example": "ft", 
+          "title": "Unit Key", 
+          "type": "string"
+        }, 
+        "values": {
+          "description": "Value of the corresponding attribute for the domain object in question.", 
+          "example": [
+            30.2, 
+            23.8
+          ], 
+          "items": {
+            "type": "number"
+          }, 
+          "title": "Value", 
+          "type": "array"
+        }
+      }, 
+      "required": [
+        "values", 
+        "unitKey"
+      ], 
+      "title": "Values with unitKey", 
+      "type": "object"
+    }, 
+    "valueWithUnit": {
+      "$id": "valueWithUnit", 
+      "description": "Number value associated with unit context. The 'unitKey' can be looked up in the 'frameOfReference.units'.", 
+      "properties": {
+        "unitKey": {
+          "description": "Unit for value of the corresponding attribute for the domain object in question. The key can be looked up in the 'frameOfReference.units' for further details.", 
+          "example": "ft", 
+          "title": "Unit Key", 
+          "type": "string"
+        }, 
+        "value": {
+          "description": "Value of the corresponding attribute for the domain object in question.", 
+          "example": 30.2, 
+          "title": "Value", 
+          "type": "number"
+        }
+      }, 
+      "required": [
+        "value", 
+        "unitKey"
+      ], 
+      "title": "Value with unitKey", 
+      "type": "object"
+    }
+  }, 
+  "description": "A Seismic 3D cube with a bulk data reference and bin grid definition, i.e. a regular lattice defined on a projected coordinate reference system.", 
+  "properties": {
+    "acl": {
+      "$ref": "#/definitions/tagDictionary", 
+      "description": "The access control tags associated with this entity.", 
+      "title": "Access Control List"
+    }, 
+    "ancestry": {
+      "$ref": "#/definitions/linkList", 
+      "description": "The links to data, which constitute the inputs.", 
+      "title": "Ancestry"
+    }, 
+    "data": {
+      "$ref": "#/definitions/seismic3dData", 
+      "description": "Seismic 3D data container", 
+      "title": "Seismic 3D Data"
+    }, 
+    "id": {
+      "description": "The unique identifier of the entity", 
+      "example": "slb:wke:seismic3d-941e4b31b03e423698b78c4e205864fc", 
+      "title": "Entity ID", 
+      "type": "string"
+    }, 
+    "kind": {
+      "default": "slb:wke:seismic3d:1.0.4", 
+      "description": "Well-known seismic3d kind specification", 
+      "title": "Seismic 3D Kind", 
+      "type": "string"
+    }, 
+    "legal": {
+      "$ref": "#/definitions/legal", 
+      "description": "The entity's legal tags.", 
+      "title": "Legal Tags"
+    }, 
+    "meta": {
+      "description": "The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions (persistableReference)", 
+      "items": {
+        "$ref": "#/definitions/metaItem"
+      }, 
+      "title": "Frame of Reference Meta Data", 
+      "type": "array"
+    }, 
+    "type": {
+      "description": "The reference entity type as declared in common:metadata:entity:*.", 
+      "title": "Entity Type", 
+      "type": "string"
+    }, 
+    "version": {
+      "description": "The version number of this seismic3d data set; set by the framework.", 
+      "example": 1040891613125385, 
+      "format": "int64", 
+      "title": "Seismic 3D Version Number", 
+      "type": "number"
+    }
+  }, 
+  "title": "Seismic 3D", 
+  "type": "object"
+}

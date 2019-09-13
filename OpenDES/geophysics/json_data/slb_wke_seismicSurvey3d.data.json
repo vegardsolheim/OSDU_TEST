@@ -1,0 +1,143 @@
+{
+  "acl": {
+    "owners": [
+      "data.default.owners@slb.p4d.cloud.slb-ds.com"
+    ], 
+    "viewers": [
+      "data.default.viewers@slb.p4d.cloud.slb-ds.com"
+    ]
+  }, 
+  "ancestry": {
+    "parents": []
+  }, 
+  "data": {
+    "areaCalculated": {
+      "unitKey": "mi2", 
+      "value": 0.60005876385
+    }, 
+    "areaName": "Offshore West Louisiana", 
+    "areaNominal": {
+      "unitKey": "mi2", 
+      "value": 0.6
+    }, 
+    "classification": "Seismic Survey 3D", 
+    "countryName": "United States of America", 
+    "dateCreated": "2013-03-22T11:16:03Z", 
+    "dateModified": "2013-03-22T11:16:03Z", 
+    "description": "An example further describing this seismic survey 3d example.", 
+    "locationWGS84": {
+      "features": [
+        {
+          "geometry": {
+            "coordinates": [
+              [
+                [
+                  -93.6038651382314, 
+                  29.312752098181
+                ], 
+                [
+                  -93.5882713360104, 
+                  29.3062471749063
+                ], 
+                [
+                  -93.5923550518139, 
+                  29.2987274982437
+                ], 
+                [
+                  -93.6079479522651, 
+                  29.3052319347273
+                ], 
+                [
+                  -93.6038651382314, 
+                  29.312752098181
+                ]
+              ]
+            ], 
+            "type": "Polygon"
+          }, 
+          "properties": {
+            "name": "ST2013-L"
+          }, 
+          "type": "Feature"
+        }
+      ], 
+      "type": "FeatureCollection"
+    }, 
+    "name": "ST2013-L", 
+    "originalGeometry": {
+      "features": [
+        {
+          "geometry": {
+            "coordinates": [
+              [
+                [
+                  1276435.30327653, 
+                  242030.606060526
+                ], 
+                [
+                  1281357.78308799, 
+                  239567.365959832
+                ], 
+                [
+                  1280002.52085561, 
+                  236859.042489362
+                ], 
+                [
+                  1275080.04104415, 
+                  239322.282590056
+                ], 
+                [
+                  1276435.30327653, 
+                  242030.606060526
+                ]
+              ]
+            ], 
+            "type": "AnyCrsPolygon"
+          }, 
+          "properties": {
+            "name": "ST2013-L"
+          }, 
+          "type": "AnyCrsFeature"
+        }
+      ], 
+      "persistableReferenceCrs": "{\"lateBoundCRS\":{\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_Louisiana_South_FIPS_1702\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Lambert_Conformal_Conic\\\"],PARAMETER[\\\"False_Easting\\\",2000000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-91.3333333333333],PARAMETER[\\\"Standard_Parallel_1\\\",29.3],PARAMETER[\\\"Standard_Parallel_2\\\",30.7],PARAMETER[\\\"Latitude_Of_Origin\\\",28.6666666666667],UNIT[\\\"Foot_US\\\",0.304800609601219],AUTHORITY[\\\"EPSG\\\",26782]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD_1927_StatePlane_Louisiana_South_FIPS_1702\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"26782\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],AUTHORITY[\\\"EPSG\\\",15851]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"NAD27 * OGP-Usa Conus / Louisiana South [26782,15851]\",\"authCode\":{\"auth\":\"SLB\",\"code\":\"26782079\"},\"type\":\"EBC\"}", 
+      "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":0.3048,\"offset\":0.0},\"symbol\":\"ft\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+      "type": "AnyCrsFeatureCollection"
+    }, 
+    "projectName": "LA-W-ST2018", 
+    "prospectName": "LA-W", 
+    "relationships": {
+      "binGrid": {
+        "id": "slb:wke:binGrid-5067af51fe6542968ce8868c01af6cb7"
+      }, 
+      "parentEntity": {
+        "id": "slb:slb_wke:collection-e3006a87-0a6a-56ef-9908-7362b18c6863"
+      }
+    }
+  }, 
+  "id": "slb:wke:seismicSurvey3d-62d8fe58-c044-537a-b354-7f3f8e860421", 
+  "kind": "slb:wke:seismicSurvey3d:1.0.0", 
+  "legal": {
+    "legaltags": [
+      "slb-NO-Testdata"
+    ], 
+    "otherRelevantDataCountries": [
+      "US", 
+      "BE", 
+      "NO", 
+      "IN"
+    ]
+  }, 
+  "meta": [
+    {
+      "kind": "Unit", 
+      "name": "mi2", 
+      "persistableReference": "{\"scaleOffset\":{\"scale\":2589988.110336,\"offset\":0.0},\"symbol\":\"mi2\",\"baseMeasurement\":{\"ancestry\":\"Area\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+      "propertyNames": [
+        "areaNominal.value", 
+        "areaCalculated.value"
+      ]
+    }
+  ], 
+  "version": 1040831213916585
+}

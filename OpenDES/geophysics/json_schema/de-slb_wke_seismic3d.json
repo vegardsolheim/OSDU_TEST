@@ -1,0 +1,341 @@
+{
+  "kind": "slb:wke:seismic3d:1.0.4", 
+  "schema": [
+    {
+      "kind": "double", 
+      "path": "binGridOperation.binGridOriginEasting"
+    }, 
+    {
+      "kind": "double", 
+      "path": "binGridOperation.binGridOriginI"
+    }, 
+    {
+      "kind": "double", 
+      "path": "binGridOperation.binGridOriginJ"
+    }, 
+    {
+      "kind": "double", 
+      "path": "binGridOperation.binGridOriginNorthing"
+    }, 
+    {
+      "kind": "double", 
+      "path": "binGridOperation.binGridScaleFactor"
+    }, 
+    {
+      "kind": "double", 
+      "path": "binGridOperation.binNodeIncrementI"
+    }, 
+    {
+      "kind": "double", 
+      "path": "binGridOperation.binNodeIncrementJ"
+    }, 
+    {
+      "kind": "double", 
+      "path": "binGridOperation.binWidthI"
+    }, 
+    {
+      "kind": "double", 
+      "path": "binGridOperation.binWidthJ"
+    }, 
+    {
+      "kind": "string", 
+      "path": "binGridOperation.crsKey"
+    }, 
+    {
+      "kind": "double", 
+      "path": "binGridOperation.mapGridBearingJ"
+    }, 
+    {
+      "kind": "double", 
+      "path": "binGridOperation.transformationMethodNumber"
+    }, 
+    {
+      "kind": "string", 
+      "path": "binGridOperation.unitKeyBearing"
+    }, 
+    {
+      "kind": "string", 
+      "path": "classification"
+    }, 
+    {
+      "kind": "datetime", 
+      "path": "dateCreated"
+    }, 
+    {
+      "kind": "datetime", 
+      "path": "dateModified"
+    }, 
+    {
+      "kind": "string", 
+      "path": "description"
+    }, 
+    {
+      "kind": "string", 
+      "path": "elevationReferenceDepth.elevationFromMsl.unitKey"
+    }, 
+    {
+      "kind": "double", 
+      "path": "elevationReferenceDepth.elevationFromMsl.value"
+    }, 
+    {
+      "kind": "string", 
+      "path": "elevationReferenceDepth.name"
+    }, 
+    {
+      "kind": "string", 
+      "path": "elevationReferenceTime.elevationFromMsl.unitKey"
+    }, 
+    {
+      "kind": "double", 
+      "path": "elevationReferenceTime.elevationFromMsl.value"
+    }, 
+    {
+      "kind": "string", 
+      "path": "elevationReferenceTime.name"
+    }, 
+    {
+      "kind": "string", 
+      "path": "elevationReferenceTime.replacementVelocity.unitKey"
+    }, 
+    {
+      "kind": "double", 
+      "path": "elevationReferenceTime.replacementVelocity.value"
+    }, 
+    {
+      "kind": "[]link", 
+      "path": "externalIds"
+    }, 
+    {
+      "kind": "[]double", 
+      "path": "locationAtIndexZero.bbox"
+    }, 
+    {
+      "kind": "string", 
+      "path": "locationAtIndexZero.persistableReferenceCrs"
+    }, 
+    {
+      "kind": "string", 
+      "path": "locationAtIndexZero.persistableReferenceUnitZ"
+    }, 
+    {
+      "kind": "string", 
+      "path": "locationAtIndexZero.type"
+    }, 
+    {
+      "kind": "[]double", 
+      "path": "locationWGS84.bbox"
+    }, 
+    {
+      "kind": "string", 
+      "path": "locationWGS84.type"
+    }, 
+    {
+      "kind": "string", 
+      "path": "name"
+    }, 
+    {
+      "kind": "long", 
+      "path": "originalBulk.size"
+    }, 
+    {
+      "kind": "string", 
+      "path": "originalBulk.type"
+    }, 
+    {
+      "kind": "string", 
+      "path": "originalBulk.url"
+    }, 
+    {
+      "kind": "string", 
+      "path": "rangeAmplitudeMax.unitKey"
+    }, 
+    {
+      "kind": "double", 
+      "path": "rangeAmplitudeMax.value"
+    }, 
+    {
+      "kind": "string", 
+      "path": "rangeAmplitudeMin.unitKey"
+    }, 
+    {
+      "kind": "double", 
+      "path": "rangeAmplitudeMin.value"
+    }, 
+    {
+      "kind": "double", 
+      "path": "rangeCrosslineStart"
+    }, 
+    {
+      "kind": "double", 
+      "path": "rangeCrosslineStop"
+    }, 
+    {
+      "kind": "double", 
+      "path": "rangeInlineStart"
+    }, 
+    {
+      "kind": "double", 
+      "path": "rangeInlineStop"
+    }, 
+    {
+      "kind": "double", 
+      "path": "relationships.binGrid.confidence"
+    }, 
+    {
+      "kind": "link", 
+      "path": "relationships.binGrid.id"
+    }, 
+    {
+      "kind": "string", 
+      "path": "relationships.binGrid.name"
+    }, 
+    {
+      "kind": "long", 
+      "path": "relationships.binGrid.version"
+    }, 
+    {
+      "kind": "double", 
+      "path": "relationships.parentEntity.confidence"
+    }, 
+    {
+      "kind": "link", 
+      "path": "relationships.parentEntity.id"
+    }, 
+    {
+      "kind": "string", 
+      "path": "relationships.parentEntity.name"
+    }, 
+    {
+      "kind": "long", 
+      "path": "relationships.parentEntity.version"
+    }, 
+    {
+      "kind": "double", 
+      "path": "relationships.seismicSurvey.confidence"
+    }, 
+    {
+      "kind": "link", 
+      "path": "relationships.seismicSurvey.id"
+    }, 
+    {
+      "kind": "string", 
+      "path": "relationships.seismicSurvey.name"
+    }, 
+    {
+      "kind": "long", 
+      "path": "relationships.seismicSurvey.version"
+    }, 
+    {
+      "kind": "bool", 
+      "path": "relationships.usesAssociations"
+    }, 
+    {
+      "kind": "string", 
+      "path": "seismicProperty"
+    }, 
+    {
+      "kind": "string", 
+      "path": "stackAngleRangeMax.unitKey"
+    }, 
+    {
+      "kind": "double", 
+      "path": "stackAngleRangeMax.value"
+    }, 
+    {
+      "kind": "string", 
+      "path": "stackAngleRangeMin.unitKey"
+    }, 
+    {
+      "kind": "double", 
+      "path": "stackAngleRangeMin.value"
+    }, 
+    {
+      "kind": "string", 
+      "path": "stackAzimuthRangeMax.unitKey"
+    }, 
+    {
+      "kind": "double", 
+      "path": "stackAzimuthRangeMax.value"
+    }, 
+    {
+      "kind": "string", 
+      "path": "stackAzimuthRangeMin.unitKey"
+    }, 
+    {
+      "kind": "double", 
+      "path": "stackAzimuthRangeMin.value"
+    }, 
+    {
+      "kind": "string", 
+      "path": "stackOffsetRangeMax.unitKey"
+    }, 
+    {
+      "kind": "double", 
+      "path": "stackOffsetRangeMax.value"
+    }, 
+    {
+      "kind": "string", 
+      "path": "stackOffsetRangeMin.unitKey"
+    }, 
+    {
+      "kind": "double", 
+      "path": "stackOffsetRangeMin.value"
+    }, 
+    {
+      "kind": "string", 
+      "path": "stackSubType"
+    }, 
+    {
+      "kind": "string", 
+      "path": "stackType"
+    }, 
+    {
+      "kind": "string", 
+      "path": "storageType"
+    }, 
+    {
+      "kind": "[]string", 
+      "path": "textualFileHeader"
+    }, 
+    {
+      "kind": "string", 
+      "path": "verticalDomain"
+    }, 
+    {
+      "kind": "string", 
+      "path": "verticalIncrement.unitKey"
+    }, 
+    {
+      "kind": "double", 
+      "path": "verticalIncrement.value"
+    }, 
+    {
+      "kind": "int", 
+      "path": "verticalSampleCount"
+    }, 
+    {
+      "kind": "string", 
+      "path": "verticalStart.unitKey"
+    }, 
+    {
+      "kind": "double", 
+      "path": "verticalStart.value"
+    }, 
+    {
+      "kind": "string", 
+      "path": "verticalStop.unitKey"
+    }, 
+    {
+      "kind": "double", 
+      "path": "verticalStop.value"
+    }, 
+    {
+      "kind": "string", 
+      "path": "vintage"
+    }, 
+    {
+      "kind": "string", 
+      "path": "waveType"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "$id": "https://slb-swt.visualstudio.com/data-management/_git/wke-schema?path=%2Fdomains%2Fgeophysics%2Fjson_schema%2Fslb_wke_seismicLoadingParameters.json&version=GBmaster",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "seismicLoadingParametersData": {
+      "$id": "definitions/seismicLoadingParametersData",
+      "description": "The seismic loading parameters data container.",
+      "properties": {
+        "classification": {
+          "description": "The well-known entity classification code.",
+          "example": [
+            "3D SEG-Y Seismic Loading Parameters WesternGeco",
+            "2D SEG-Y Seismic Loading Parameters CGG"
+          ],
+          "title": "Seismic Loading Parameters Classification",
+          "type": "string"
+        },
+        "dateCreated": {
+          "description": "The UTC date time of the entity record creation",
+          "example": "2013-03-22T11:16:03Z",
+          "format": "date-time",
+          "title": "Creation Date and Time",
+          "type": "string"
+        },
+        "dateModified": {
+          "description": "The UTC date time of the last entity record modification",
+          "example": "2013-03-22T11:16:03Z",
+          "format": "date-time",
+          "title": "Last Modification Date and Time",
+          "type": "string"
+        },
+        "name": {
+          "description": "The name of the seismic loading parameters.",
+          "example": "WesternGeco Multi-Client",
+          "title": "Seismic Loading Parameters Name",
+          "type": "string"
+        },
+        "description": {
+          "description": "Seismic loading parameter description.",
+          "example": "SEG-Y loading parameters for WesternGeco 3D multi-client surveys.",
+          "title": "Entity Description",
+          "type": "string"
+        },
+        "externalIds": {
+          "description": "An array of identities (e.g. some kind if URL to be resolved in an external data store), which links to external realizations of the same entity.",
+          "format": "link",
+          "items": {
+            "type": "string"
+          },
+          "title": "Array of External IDs",
+          "type": "array"
+        }
+      },
+      "title": "Seismic Loading Parameters Data",
+      "type": "object"
+    },
+    "defaultDefinitions": {"$ref": "../definitions/defaultDefinitions.json"}
+  },
+  "description": "An description of this seismic loading parameters as template schema.",
+  "properties": {
+    "acl": {
+      "$ref": "#/definitions/tagDictionary",
+      "description": "The access control tags associated with this entity.",
+      "title": "Access Control List"
+    },
+    "ancestry": {
+      "$ref": "#/definitions/linkList",
+      "description": "The links to data, which constitute the inputs.",
+      "title": "Ancestry"
+    },
+    "data": {
+      "$ref": "#/definitions/seismicLoadingParametersData",
+      "description": "Empty entity data container",
+      "title": "Seismic Loading Parameters Data"
+    },
+    "id": {
+      "description": "The unique identifier of the entity",
+      "example": "slb:wke:seismicLoadingParameters-a583a201-6d96-5007-be4d-142fc920340d",
+      "title": "Entity ID",
+      "type": "string"
+    },
+    "kind": {
+      "default": "slb:wke:seismicLoadingParameters:1.0.0",
+      "description": "Well-known seismicLoadingParameters kind specification",
+      "title": "Seismic Loading Parameters Kind",
+      "type": "string"
+    },
+    "legal": {
+      "$ref": "#/definitions/legal",
+      "description": "The entity's legal tags.",
+      "title": "Legal Tags"
+    },
+    "meta": {
+      "description": "The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions (persistableReference)",
+      "items": {
+        "$ref": "#/definitions/metaItem"
+      },
+      "title": "Frame of Reference Meta Data",
+      "type": "array"
+    },
+    "type": {
+      "description": "The reference entity type as declared in common:metadata:entity:*.",
+      "title": "Entity Type",
+      "type": "string",
+      "default": "seismicLoadingParameters"
+    },
+    "version": {
+      "description": "The version number of this seismicLoadingParameters; set by the framework.",
+      "example": "1040831213916585",
+      "format": "int64",
+      "title": "Version Number",
+      "type": "number"
+    }
+  },
+  "title": "Seismic Loading Parameters",
+  "type": "object"
+}

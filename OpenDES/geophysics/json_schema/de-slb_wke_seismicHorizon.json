@@ -1,0 +1,73 @@
+{
+  "kind": "slb:wke:seismicHorizon:1.0.2", 
+  "schema": [
+    {
+      "kind": "[]link", 
+      "path": "actualInputs"
+    }, 
+    {
+      "kind": "string", 
+      "path": "classification"
+    }, 
+    {
+      "kind": "datetime", 
+      "path": "dateCreated"
+    }, 
+    {
+      "kind": "datetime", 
+      "path": "dateModified"
+    }, 
+    {
+      "kind": "string", 
+      "path": "description"
+    }, 
+    {
+      "kind": "[]link", 
+      "path": "externalIds"
+    }, 
+    {
+      "kind": "[]double", 
+      "path": "locationWGS84.bbox"
+    }, 
+    {
+      "kind": "string", 
+      "path": "locationWGS84.type"
+    }, 
+    {
+      "kind": "string", 
+      "path": "name"
+    }, 
+    {
+      "kind": "double", 
+      "path": "relationships.parentSeismicHorizon.confidence"
+    }, 
+    {
+      "kind": "link", 
+      "path": "relationships.parentSeismicHorizon.id"
+    }, 
+    {
+      "kind": "string", 
+      "path": "relationships.parentSeismicHorizon.name"
+    }, 
+    {
+      "kind": "long", 
+      "path": "relationships.parentSeismicHorizon.version"
+    }, 
+    {
+      "kind": "double", 
+      "path": "relationships.stratigraphicHorizon.confidence"
+    }, 
+    {
+      "kind": "link", 
+      "path": "relationships.stratigraphicHorizon.id"
+    }, 
+    {
+      "kind": "string", 
+      "path": "relationships.stratigraphicHorizon.name"
+    }, 
+    {
+      "kind": "long", 
+      "path": "relationships.stratigraphicHorizon.version"
+    }
+  ]
+}
