@@ -1,0 +1,35 @@
+{
+  "description": "A sequence of 3D points in context of a CRS by CRS key and vertical unit by unitKey.",
+  "properties": {
+    "crsKey": {
+      "description": "The CRS, in which the horizontal coordinates are defined; the value is further described in the the 'frameOfReference.crs' array. 2D CRSs require 'unitKey' definition for the 3rd coordinate, while 3D CRSs define fully describe the unit context.",
+      "title": "CRS Key",
+      "type": "string"
+    },
+    "points": {
+      "description": "An array of 3-dimensional points; the first coordinate is typically pointing east (easting or longitude), the second coordinate typically points north (northing or latitude). The third coordinate is an elevation (upwards positive, downwards negative). The point's CRS is given by the container.",
+      "items": {
+        "maxItems": 3,
+        "minItems": 3,
+        "items": {
+          "type": "number"
+        },
+        "title": "3D Point",
+        "type": "array"
+      },
+      "title": "3D Point Sequence",
+      "type": "array"
+    },
+    "unitKey": {
+      "description": "The vertical unit, in which the vertical coordinates are defined; the value is further described in the the 'frameOfReference.units' array.",
+      "title": "CRS Key",
+      "type": "string"
+    }
+  },
+  "required": [
+    "crsKey",
+    "points"
+  ],
+  "title": "3D Point Sequence with Reference",
+  "type": "object"
+}

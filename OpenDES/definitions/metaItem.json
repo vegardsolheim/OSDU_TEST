@@ -1,0 +1,66 @@
+{
+  "$id": "definitions/metaItem",
+  "description": "A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context.",
+  "properties": {
+    "kind": {
+      "description": "The kind of reference, unit, measurement, CRS or azimuth reference.",
+      "enum": ["CRS", "Unit", "Measurement", "AzimuthReference", "DateTime"],
+      "title": "Reference Kind",
+      "type": "string"
+    },
+    "name": {
+      "description": "The name of the CRS or the symbol/name of the unit",
+      "example": [
+        "NAD27 * OGP-Usa Conus / North Dakota South [32021,15851]",
+        "ft"
+      ],
+      "title": "Name or Symbol",
+      "type": "string"
+    },
+    "persistableReference": {
+      "description": "The persistable reference string uniquely identifying the CRS or Unit",
+      "example": "{\"scaleOffset\":{\"scale\":0.3048006096012192,\"offset\":0.0},\"symbol\":\"ftUS\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
+      "title": "Persistable Reference",
+      "type": "string"
+    },
+    "propertyNames": {
+      "description": "The list of property names, to which this meta data item provides Unit/CRS context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like \"data.structureA.propertyB\" to define a unique context.",
+      "example": [
+        "\"elevationFromMsl\"",
+        "\"totalDepthMdDriller\"",
+        "\"wellHeadProjected\""
+      ],
+      "items": {
+        "$id": "/definitions/metaItem/propertyNames",
+        "type": "string"
+      },
+      "title": "Attribute Names",
+      "type": "array"
+    },
+    "propertyValues": {
+      "description": "The list of property values, to which this meta data item provides Unit/CRS context to. Typically a unit symbol is a value to a data structure; this symbol is then registered in this propertyValues array and the persistableReference provides the absolute reference.",
+      "example": [
+        "\"F\"",
+        "\"ftUS\"",
+        "\"deg\""
+      ],
+      "items": {
+        "$id": "/definitions/metaItem/propertyValues",
+        "type": "string"
+      },
+      "title": "Attribute Names",
+      "type": "array"
+    },
+    "uncertainty": {
+      "description": "The uncertainty of the values measured given the unit or CRS unit.",
+      "title": "Uncertainty",
+      "type": "number"
+    }
+  },
+  "required": [
+    "kind",
+    "persistableReference"
+  ],
+  "title": "Frame of Reference Meta Data Item",
+  "type": "object"
+}

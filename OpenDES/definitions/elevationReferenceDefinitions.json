@@ -1,0 +1,12 @@
+{
+  "x-slb-removeParent": "This is a tag property to post-process the JSON schema after merging.",
+  "elevationReference": {
+    "$ref": "../definitions/oneOfElevationReference.json"
+  },
+  "simpleElevationReference": {
+    "$ref": "../definitions/simpleElevationReference.json"
+  },
+  "timeElevationReference": {
+    "$ref": "../definitions/timeElevationReference.json"
+  }
+}

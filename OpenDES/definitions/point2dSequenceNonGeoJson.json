@@ -1,0 +1,27 @@
+{
+  "description": "A sequence of points in context of a CRS by CRS key.",
+  "properties": {
+    "crsKey": {
+      "description": "The CRS, in which the points are defined; the value is further described in the the 'frameOfReference.crs' array. The unit for the coordinates is given by the CRS.",
+      "title": "CRS Key",
+      "type": "string"
+    },
+    "points": {
+      "description": "An array of 2-dimensional points; the first coordinate is typically pointing east (easting or longitude), the second coordinate typically points north (northing or latitude).",
+      "items": {
+        "maxItems": 2,
+        "minItems": 2,
+        "items": {
+          "type": "number"
+        },
+        "title": "2D Point",
+        "type": "array"
+      },
+      "title": "2D Point Sequence",
+      "type": "array"
+    }
+  },
+  "required": ["crsKey", "points"],
+  "title": "2D Point Sequence",
+  "type": "object"
+}

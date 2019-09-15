@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AnyCrsGeoJSON GeometryCollection",
+  "type": "object",
+  "required": [
+    "type",
+    "geometries"
+  ],
+  "properties": {
+    "type": {
+      "type": "string",
+      "enum": [
+        "AnyCrsGeometryCollection"
+      ]
+    },
+    "geometries": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/anyCrsGeoJsonGeometry"
+      }
+    },
+    "bbox": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "number"
+      }
+    }
+  }
+}

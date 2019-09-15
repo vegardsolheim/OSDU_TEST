@@ -1,0 +1,25 @@
+{
+  "description": "A 2D point location in latitude and longitude referenced to WGS 84 if not specified otherwise.",
+  "properties": {
+    "latitude": {
+      "description": "The latitude value in degrees of arc (dega). Value range [-90, 90].",
+      "title": "Latitude",
+      "type": "number",
+      "minimum": -90,
+      "maximum": 90
+    },
+    "longitude": {
+      "description": "The longitude value in degrees of arc (dega). Value range [-180, 180]",
+      "title": "Longitude",
+      "type": "number",
+      "minimum": -180,
+      "maximum": 180
+    }
+  },
+  "required": [
+    "latitude",
+    "longitude"
+  ],
+  "title": "2D Map Location",
+  "type": "object"
+}

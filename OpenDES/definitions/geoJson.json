@@ -1,0 +1,27 @@
+{
+  "x-slb-removeParent": "This is a tag property to post-process the JSON schema after merging.",
+  "geoJsonFeatureCollection": {
+    "$ref": "../definitions/GeoJsonFeatureCollection.json"
+  },
+  "geoJsonFeature": {
+    "$ref": "../definitions/geoJsonFeature.json"
+  },
+  "geoJsonPoint": {
+    "$ref": "../definitions/geoJsonPoint.json"
+  },
+  "geoJsonMultiPoint": {
+    "$ref": "../definitions/geoJsonMultiPoint.json"
+  },
+  "geoJsonLineString": {
+    "$ref": "../definitions/geoJsonLineString.json"
+  },
+  "geoJsonMultiLineString": {
+    "$ref": "../definitions/geoJsonMultiLineString.json"
+  },
+  "polygon": {
+    "$ref": "../definitions/geoJsonPolygon.json"
+  },
+  "geoJsonMultiPolygon": {
+    "$ref": "../definitions/geoJsonMultiPolygon.json"
+  }
+}
