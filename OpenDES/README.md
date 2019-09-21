@@ -11,5 +11,7 @@ reduce the number of entities per folder.
 Current folders:
 
 * [geophysics](./geophysics) - seismic entities
+* Reusable schema fragments are located in [definitions](./definitions).
+* General descriptions about Frame of Reference definitions are found in
+  this [README](./persistableReference/README.md) .
 
-Reusable schema fragments are located in [definitions](./definitions).
