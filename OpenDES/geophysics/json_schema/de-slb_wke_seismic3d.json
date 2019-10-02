@@ -163,11 +163,19 @@
     }, 
     {
       "kind": "double", 
+      "path": "rangeCrosslineIncrement"
+    }, 
+    {
+      "kind": "double", 
       "path": "rangeCrosslineStart"
     }, 
     {
       "kind": "double", 
       "path": "rangeCrosslineStop"
+    }, 
+    {
+      "kind": "double", 
+      "path": "rangeInlineIncrement"
     }, 
     {
       "kind": "double", 

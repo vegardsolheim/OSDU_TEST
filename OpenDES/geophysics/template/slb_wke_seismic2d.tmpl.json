@@ -1,9 +1,7 @@
 {
-  "$id": "https://slb-swt.visualstudio.com/data-management/_git/wke-schema?path=%2Fdomains%2Fgeophysics%2Fjson_schema%2Fslb_wke_seismic2d.json&version=GBmaster",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "definitions": {
     "seismic2dData": {
-      "$id": "definitions/seismic2dData",
       "description": "The seismic 2d data container.",
       "properties": {
         "additionalMetaData": {
@@ -416,7 +414,6 @@
       }
     },
     "relationships": {
-      "$id": "definitions/relationships",
       "description": "All relationships from this entity.",
       "properties": {
         "parentEntity": {
@@ -502,9 +499,6 @@
             },
             {
               "type": "boolean"
-            },
-            {
-              "type": "integer"
             },
             {
               "type": "array"

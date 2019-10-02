@@ -2,7 +2,7 @@
 <a name="line-navigation"></a>
 # Line Navigation
 **Line Navigation  (Main Definition)**
-*An description of this line navigation as template schema.*
+*The line navigation schema; it contains bulk data as AnCrsFeatureCollection, which needs to be handled in a separate bulk store.*
 
 Property|Type|Title|Description|Req?|Enumeration or Examples|Default|Format
 ---|---|---|---|---|---|---|---

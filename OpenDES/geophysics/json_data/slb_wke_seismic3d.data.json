@@ -433,8 +433,10 @@
       "unitKey": "amplitude", 
       "value": -226153.4
     }, 
+    "rangeCrosslineIncrement": 1.0, 
     "rangeCrosslineStart": 1.0, 
     "rangeCrosslineStop": 34.0, 
+    "rangeInlineIncrement": 1.0, 
     "rangeInlineStart": 1.0, 
     "rangeInlineStop": 67.0, 
     "relationships": {

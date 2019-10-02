@@ -418,8 +418,10 @@ originalBulk|[bulkReference](#bulkreference)|Original Bulk Reference|The origina
 perimeters|array of [anyCrsGeoJsonFeatureCollection](#anycrsgeojsonfeaturecollection)|2D Perimeter(s) with CRS context|An array of 2D perimeter definitions with CRS context. This information could come from IOGP P6/11 data sets, specifically the M6 records with meta information in header H6,2,0,0.|No|-|-|-
 rangeAmplitudeMax|[valueWithUnit](#valuewithunit)|Actual Amplitude Maximum|The actual maximum amplitude value found in the dataset.|No|232467.8; amplitude|-|-
 rangeAmplitudeMin|[valueWithUnit](#valuewithunit)|Actual Amplitude Minimum|The actual minimum amplitude value found in the dataset.|No|-226153.4; amplitude|-|-
+rangeCrosslineIncrement|number|Crossline Increment|Crossline increment for this seismic3d instance. This value modifies the binGridOperation.binNodeIncrementJ.|No|1|-|-
 rangeCrosslineStart|number|First Crossline Number|First crossline number|No|1|-|-
 rangeCrosslineStop|number|Last Crossline Number|Last crossline number|No|34|-|-
+rangeInlineIncrement|number|Inline Increment|Inline increment for this seismic3d instance. This value modifies the binGridOperation.binNodeIncrementI.|No|1|-|-
 rangeInlineStart|number|First Inline Number|First inline number|No|1|-|-
 rangeInlineStop|number|Last Inline Number|Last inline number|No|67|-|-
 relationships|[relationships](#relationships)|Relationships|The related entities.|No|-|-|-

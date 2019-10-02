@@ -2,7 +2,7 @@
 <a name="seismic-loading-parameters"></a>
 # Seismic Loading Parameters
 **Seismic Loading Parameters  (Main Definition)**
-*An description of this seismic loading parameters as template schema.*
+*The seismic loading parameters schema.*
 
 Property|Type|Title|Description|Req?|Enumeration or Examples|Default|Format
 ---|---|---|---|---|---|---|---
