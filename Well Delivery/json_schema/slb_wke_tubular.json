@@ -1,0 +1,459 @@
+{
+  "$id": "https://slb-swt.visualstudio.com/data-management/_git/wke-schema?path=%2Fdomains%2Fdrilling%2Fjson_schema%2Fslb_wke_tubular.json&version=GBmaster", 
+  "$license": "Copyright 2017-2019, Schlumberger\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\nhttp://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agreed to in writing, software\ndistributed under the License is distributed on an \"AS IS\" BASIS,\nWITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\nSee the License for the specific language governing permissions and\nlimitations under the License.\n", 
+  "$schema": "http://json-schema.org/draft-07/schema#", 
+  "definitions": {
+    "legal": {
+      "description": "Legal meta data like legal tags, relevant other countries, legal status.", 
+      "properties": {
+        "legaltags": {
+          "description": "The list of legal tags, see compliance API.", 
+          "items": {
+            "type": "string"
+          }, 
+          "title": "Legal Tags", 
+          "type": "array"
+        }, 
+        "otherRelevantDataCountries": {
+          "description": "The list of other relevant data countries using the ISO 2-letter codes, see compliance API.", 
+          "items": {
+            "type": "string"
+          }, 
+          "title": "Other Relevant Data Countries", 
+          "type": "array"
+        }, 
+        "status": {
+          "description": "The legal status.", 
+          "title": "Legal Status", 
+          "type": "string"
+        }
+      }, 
+      "title": "Legal Meta Data", 
+      "type": "object"
+    }, 
+    "linkList": {
+      "additionalProperties": {
+        "description": "An array of one or more entity references in the data lake.", 
+        "items": {
+          "type": "string"
+        }, 
+        "title": "Link List", 
+        "type": "array"
+      }, 
+      "description": "A named list of entities in the data lake as a dictionary item.", 
+      "title": "Link List", 
+      "type": "object"
+    }, 
+    "metaItem": {
+      "description": "A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context.", 
+      "properties": {
+        "kind": {
+          "description": "The kind of reference, unit, measurement, CRS or azimuth reference.", 
+          "enum": [
+            "CRS", 
+            "Unit", 
+            "Measurement", 
+            "AzimuthReference", 
+            "DateTime"
+          ], 
+          "title": "Reference Kind", 
+          "type": "string"
+        }, 
+        "name": {
+          "description": "The name of the CRS or the symbol/name of the unit", 
+          "example": [
+            "NAD27 * OGP-Usa Conus / North Dakota South [32021,15851]", 
+            "ft"
+          ], 
+          "title": "Name or Symbol", 
+          "type": "string"
+        }, 
+        "persistableReference": {
+          "description": "The persistable reference string uniquely identifying the CRS or Unit", 
+          "example": "{\"scaleOffset\":{\"scale\":0.3048006096012192,\"offset\":0.0},\"symbol\":\"ftUS\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+          "title": "Persistable Reference", 
+          "type": "string"
+        }, 
+        "propertyNames": {
+          "description": "The list of property names, to which this meta data item provides Unit/CRS context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like \"data.structureA.propertyB\" to define a unique context.", 
+          "example": [
+            "\"elevationFromMsl\"", 
+            "\"totalDepthMdDriller\"", 
+            "\"wellHeadProjected\""
+          ], 
+          "items": {
+            "type": "string"
+          }, 
+          "title": "Attribute Names", 
+          "type": "array"
+        }, 
+        "propertyValues": {
+          "description": "The list of property values, to which this meta data item provides Unit/CRS context to. Typically a unit symbol is a value to a data structure; this symbol is then registered in this propertyValues array and the persistableReference provides the absolute reference.", 
+          "example": [
+            "\"F\"", 
+            "\"ftUS\"", 
+            "\"deg\""
+          ], 
+          "items": {
+            "type": "string"
+          }, 
+          "title": "Attribute Names", 
+          "type": "array"
+        }, 
+        "uncertainty": {
+          "description": "The uncertainty of the values measured given the unit or CRS unit.", 
+          "title": "Uncertainty", 
+          "type": "number"
+        }
+      }, 
+      "required": [
+        "kind", 
+        "persistableReference"
+      ], 
+      "title": "Frame of Reference Meta Data Item", 
+      "type": "object"
+    }, 
+    "relationships": {
+      "$id": "definitions/relationships", 
+      "description": "All relationships from this entity.", 
+      "properties": {
+        "wellbore": {
+          "$ref": "#/definitions/toOneRelationship", 
+          "description": "The wellbore, to which this tubular entity belongs.", 
+          "title": "Wellbore", 
+          "x-slb-targetEntity": "wellbore"
+        }
+      }, 
+      "title": "Relationships", 
+      "type": "object"
+    }, 
+    "tagDictionary": {
+      "additionalProperties": {
+        "description": "An array of one or more tag items, e.g. access control list tags, legal tags, etc.", 
+        "items": {
+          "type": "string"
+        }, 
+        "title": "Tag Dictionary", 
+        "type": "array"
+      }, 
+      "description": "A tagged list of string arrays, e.g. access control list tags, legal tags, etc.", 
+      "title": "Tag Dictionary", 
+      "type": "object"
+    }, 
+    "toManyRelationship": {
+      "description": "A relationship from this entity to many other entities either by natural key (name) or explicit id, optionally classified by confidence level.", 
+      "properties": {
+        "confidences": {
+          "description": "The confidences of the relationships. Keep all the arrays ordered and aligned.", 
+          "items": {
+            "type": "number"
+          }, 
+          "title": "Relationship Confidences", 
+          "type": "array"
+        }, 
+        "ids": {
+          "description": "The ids of the related objects. It is populated for an explicit relationship where the target entity is present as a record in the data ecosystem. Keep all the arrays ordered and aligned.", 
+          "format": "link", 
+          "items": {
+            "type": "string"
+          }, 
+          "title": "Related Object Id", 
+          "type": "array"
+        }, 
+        "names": {
+          "description": "The names or natural keys of the related objects. Keep all the arrays ordered and aligned.", 
+          "items": {
+            "type": "string"
+          }, 
+          "title": "Related Object Names", 
+          "type": "array"
+        }, 
+        "versions": {
+          "description": "The specific version numbers of the related instances. This is only specified if a specific version is required. If not populated the last version is implied. Keep all the arrays ordered and aligned.", 
+          "items": {
+            "format": "int64", 
+            "type": "number"
+          }, 
+          "title": "To Many Relationship", 
+          "type": "array"
+        }
+      }
+    }, 
+    "toOneRelationship": {
+      "description": "A relationship from this entity to one other entity either by natural key (name) or id, optionally classified by confidence level", 
+      "properties": {
+        "confidence": {
+          "description": "The confidence of the relationship. If the property is absent a well-known relation is implied.", 
+          "example": 1, 
+          "title": "Relationship Confidence", 
+          "type": "number"
+        }, 
+        "id": {
+          "description": "The id of the related object in the Data Ecosystem. If set, the id has priority over the natural key in the name property.", 
+          "example": "data_partition:namespace:entity_845934c40e8d922bc57b678990d55722", 
+          "format": "link", 
+          "title": "Related Object Id", 
+          "type": "string"
+        }, 
+        "name": {
+          "description": "The name or natural key of the related object. This property is required if the target object id could not (yet) be identified.", 
+          "example": "Survey ST2016", 
+          "title": "Related Object Name", 
+          "type": "string"
+        }, 
+        "version": {
+          "description": "The version number of the related entity. If no version number is specified, the last version is implied.", 
+          "format": "int64", 
+          "title": "Entity Version Number", 
+          "type": "number"
+        }
+      }, 
+      "title": "To One Relationship", 
+      "type": "object"
+    }, 
+    "tubularData": {
+      "$id": "definitions/tubularData", 
+      "description": "The tubular data container.", 
+      "properties": {
+        "classification": {
+          "description": "The well-known entity classification code.", 
+          "example": [
+            "Curated Tubular", 
+            "Raw Tubular"
+          ], 
+          "title": "Tubular Classification", 
+          "type": "string"
+        }, 
+        "dateCreated": {
+          "description": "The UTC date time of the entity record creation", 
+          "example": "2013-03-22T11:16:03Z", 
+          "format": "date-time", 
+          "title": "Creation Date and Time", 
+          "type": "string"
+        }, 
+        "dateModified": {
+          "description": "The UTC date time of the last entity record modification", 
+          "example": "2013-03-22T11:16:03Z", 
+          "format": "date-time", 
+          "title": "Last Modification Date and Time", 
+          "type": "string"
+        }, 
+        "description": {
+          "description": "A text describing the entity.", 
+          "example": "An example further describing this tubular example.", 
+          "title": "Entity Description", 
+          "type": "string"
+        }, 
+        "existenceKind": {
+          "description": "A list of lifecycle states like actual, required, planned, predicted, etc. These are used to qualify any top-level element (from Epicentre 2.1).", 
+          "enum": [
+            "actual", 
+            "planned", 
+            "predicted", 
+            "required", 
+            "simulated"
+          ], 
+          "title": "Existence Kind", 
+          "type": "string", 
+          "x-slb-aliasProperties": [
+            "eml:ExistenceKind", 
+            "seabed:Existence_Kind"
+          ]
+        }, 
+        "externalIds": {
+          "description": "An array of identities (e.g. some kind if URL to be resolved in an external data store), which links to external realizations of the same entity.", 
+          "format": "link", 
+          "items": {
+            "type": "string"
+          }, 
+          "title": "Array of External IDs", 
+          "type": "array"
+        }, 
+        "hasFloatValve": {
+          "description": "Is a float valve present?  Values are \"true\" and \"false\").", 
+          "example": "false", 
+          "title": "Float Valve Presence Flag", 
+          "type": "boolean"
+        }, 
+        "hasNuclearSource": {
+          "description": "Is a nuclear tool present?  Values are \"true\" and \"false\").", 
+          "example": "false", 
+          "title": "Nuclear Source Presence Flag", 
+          "type": "boolean"
+        }, 
+        "maxHoleDiameter": {
+          "$ref": "#/definitions/valueWithUnit", 
+          "description": "Maximum hole size generated by the assembly.", 
+          "example": [
+            12.25, 
+            "in"
+          ], 
+          "title": "Max Hole Size", 
+          "x-slb-aliasProperties": [
+            "witsml:DiaHoleAssy"
+          ], 
+          "x-slb-measurement": "Cylinder_Diameter"
+        }, 
+        "name": {
+          "description": "The name of the tubular.", 
+          "example": "Tubular", 
+          "title": "Tubular Name", 
+          "type": "string"
+        }, 
+        "relationships": {
+          "$ref": "#/definitions/relationships", 
+          "description": "The related entities.", 
+          "title": "Relationships"
+        }, 
+        "tubularAssemblyType": {
+          "description": "Type of tubular assembly.", 
+          "enum": [
+            "drilling", 
+            "directional drilling", 
+            "fishing", 
+            "condition mud", 
+            "tubing conveyed logging", 
+            "cementing", 
+            "casing", 
+            "clean out", 
+            "completion or testing", 
+            "coring", 
+            "hole opening or underreaming", 
+            "milling or dressing or cutting", 
+            "wiper or check or reaming", 
+            "unknown"
+          ], 
+          "example": [
+            "drilling", 
+            "directional drilling", 
+            "fishing", 
+            "condition mud", 
+            "tubing conveyed logging", 
+            "cementing", 
+            "casing", 
+            "clean out", 
+            "completion or testing", 
+            "coring", 
+            "hole opening or underreaming", 
+            "milling or dressing or cutting", 
+            "wiper or check or reaming", 
+            "unknown"
+          ], 
+          "title": "Tubular Assembly Type", 
+          "type": "string"
+        }
+      }, 
+      "title": "Tubular Data", 
+      "type": "object"
+    }, 
+    "valueArrayWithUnit": {
+      "description": "Array of values associated with unit context. The 'unitKey' can be looked up in the 'frameOfReference.units'.", 
+      "properties": {
+        "unitKey": {
+          "description": "Unit for array value of the corresponding attribute for the domain object in question. The key can be looked up in the 'frameOfReference.units' for further details.", 
+          "example": "ft", 
+          "title": "Unit Key", 
+          "type": "string"
+        }, 
+        "values": {
+          "description": "Value of the corresponding attribute for the domain object in question.", 
+          "example": [
+            30.2, 
+            23.8
+          ], 
+          "items": {
+            "type": "number"
+          }, 
+          "title": "Value", 
+          "type": "array"
+        }
+      }, 
+      "required": [
+        "values", 
+        "unitKey"
+      ], 
+      "title": "Values with unitKey", 
+      "type": "object"
+    }, 
+    "valueWithUnit": {
+      "description": "Number value associated with unit context. The 'unitKey' can be looked up in the 'frameOfReference.units'.", 
+      "properties": {
+        "unitKey": {
+          "description": "Unit for value of the corresponding attribute for the domain object in question. The key can be looked up in the 'frameOfReference.units' for further details.", 
+          "example": "ft", 
+          "title": "Unit Key", 
+          "type": "string"
+        }, 
+        "value": {
+          "description": "Value of the corresponding attribute for the domain object in question.", 
+          "example": 30.2, 
+          "title": "Value", 
+          "type": "number"
+        }
+      }, 
+      "required": [
+        "value", 
+        "unitKey"
+      ], 
+      "title": "Value with unitKey", 
+      "type": "object"
+    }
+  }, 
+  "description": "Used to capture information about the configuration of a drill string. This object is uniquely identified within the context of one wellbore object.", 
+  "properties": {
+    "acl": {
+      "$ref": "#/definitions/tagDictionary", 
+      "description": "The access control tags associated with this entity.", 
+      "title": "Access Control List"
+    }, 
+    "ancestry": {
+      "$ref": "#/definitions/linkList", 
+      "description": "The links to data, which constitute the inputs.", 
+      "title": "Ancestry"
+    }, 
+    "data": {
+      "$ref": "#/definitions/tubularData", 
+      "description": "Empty entity data container", 
+      "title": "Tubular Data"
+    }, 
+    "id": {
+      "description": "The unique identifier of the entity", 
+      "example": "slb:wke:tubular-b3747ed2-4152-45d5-a6a2-1d594bef4277", 
+      "title": "Entity ID", 
+      "type": "string"
+    }, 
+    "kind": {
+      "default": "slb:wks:tubular:1.0.0", 
+      "description": "Well-known tubular kind specification", 
+      "title": "Tubular Kind", 
+      "type": "string"
+    }, 
+    "legal": {
+      "$ref": "#/definitions/legal", 
+      "description": "The entity's legal tags.", 
+      "title": "Legal Tags"
+    }, 
+    "meta": {
+      "description": "The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions (persistableReference)", 
+      "items": {
+        "$ref": "#/definitions/metaItem"
+      }, 
+      "title": "Frame of Reference Meta Data", 
+      "type": "array"
+    }, 
+    "type": {
+      "description": "The reference entity type as declared in common:metadata:entity:*.", 
+      "title": "Entity Type", 
+      "type": "string"
+    }, 
+    "version": {
+      "description": "The version number of this tubular; set by the framework.", 
+      "example": "2934002408424060", 
+      "format": "int64", 
+      "title": "Version Number", 
+      "type": "number"
+    }
+  }, 
+  "title": "Tubular", 
+  "type": "object"
+}
