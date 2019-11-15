@@ -1,0 +1,596 @@
+{
+  "acl": {
+    "owners": [
+      "data.default.owners@slb.p4d.cloud.slb-ds.com"
+    ], 
+    "viewers": [
+      "data.default.viewers@slb.p4d.cloud.slb-ds.com"
+    ]
+  }, 
+  "ancestry": {
+    "parents": [
+      "slb:petrel:53ec94f2-4884-5c2a-8142-e603b0919955:1543614413503417"
+    ]
+  }, 
+  "data": {
+    "additionalMetaData": [
+      {
+        "name": "SOURCE BARCODE", 
+        "value": 3843967263, 
+        "valueAsString": "3843967263"
+      }, 
+      {
+        "name": "ORIGINAL FILE NAME", 
+        "value": "1_67_Srv3D_1_8_Original.sgy", 
+        "valueAsString": "1_67_Srv3D_1_8_Original.sgy"
+      }, 
+      {
+        "name": "BIN SPACING", 
+        "value": 90, 
+        "valueAsString": "90"
+      }
+    ], 
+    "binGridOperation": {
+      "binGridOriginEasting": 1276435.303276529, 
+      "binGridOriginI": 1.0, 
+      "binGridOriginJ": 1.0, 
+      "binGridOriginNorthing": 242030.60606052607, 
+      "binGridScaleFactor": 1.0, 
+      "binNodeIncrementI": 1.0, 
+      "binNodeIncrementJ": 1.0, 
+      "binWidthI": 83.39991732211898, 
+      "binWidthJ": 91.7724245381447, 
+      "crsKey": "NativeProjectedCrs", 
+      "mapGridBearingJ": 206.58367335226012, 
+      "transformationMethodNumber": 1049, 
+      "unitKeyBearing": "dega"
+    }, 
+    "binNodePositions": [
+      {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                [
+                  1276435.30327653, 
+                  242030.606060526
+                ], 
+                [
+                  1281357.78308799, 
+                  239567.365959832
+                ], 
+                [
+                  1280002.52085561, 
+                  236859.042489362
+                ], 
+                [
+                  1275080.04104415, 
+                  239322.282590056
+                ]
+              ], 
+              "type": "AnyCrsMultiPoint"
+            }, 
+            "properties": {
+              "ijNumbers": [
+                [
+                  1, 
+                  1
+                ], 
+                [
+                  67, 
+                  1
+                ], 
+                [
+                  67, 
+                  34
+                ], 
+                [
+                  1, 
+                  34
+                ], 
+                [
+                  1, 
+                  1
+                ]
+              ]
+            }, 
+            "type": "AnyCrsFeature"
+          }
+        ], 
+        "persistableReferenceCrs": "{\"lateBoundCRS\":{\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_Louisiana_South_FIPS_1702\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Lambert_Conformal_Conic\\\"],PARAMETER[\\\"False_Easting\\\",2000000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-91.3333333333333],PARAMETER[\\\"Standard_Parallel_1\\\",29.3],PARAMETER[\\\"Standard_Parallel_2\\\",30.7],PARAMETER[\\\"Latitude_Of_Origin\\\",28.6666666666667],UNIT[\\\"Foot_US\\\",0.304800609601219],AUTHORITY[\\\"EPSG\\\",26782]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD_1927_StatePlane_Louisiana_South_FIPS_1702\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"26782\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],AUTHORITY[\\\"EPSG\\\",15851]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"NAD27 * OGP-Usa Conus / Louisiana South [26782,15851]\",\"authCode\":{\"auth\":\"SLB\",\"code\":\"26782079\"},\"type\":\"EBC\"}", 
+        "type": "AnyCrsFeatureCollection"
+      }, 
+      {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                [
+                  -93.6037026271828, 
+                  29.3125129260562
+                ], 
+                [
+                  -93.5881090225113, 
+                  29.3060076035843
+                ], 
+                [
+                  -93.5921926370835, 
+                  29.2984877614165
+                ], 
+                [
+                  -93.6077853387376, 
+                  29.3049925939912
+                ]
+              ], 
+              "type": "AnyCrsMultiPoint"
+            }, 
+            "properties": {
+              "ijNumbers": [
+                [
+                  1, 
+                  1
+                ], 
+                [
+                  67, 
+                  1
+                ], 
+                [
+                  67, 
+                  34
+                ], 
+                [
+                  1, 
+                  34
+                ], 
+                [
+                  1, 
+                  1
+                ]
+              ]
+            }, 
+            "type": "AnyCrsFeature"
+          }
+        ], 
+        "persistableReferenceCrs": "{\"lateBoundCRS\":{\"wkt\":\"GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433],AUTHORITY[\\\"EPSG\\\",4267]]\",\"ver\":\"PE_10_3_1\",\"name\":\"GCS_North_American_1927\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4267\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],AUTHORITY[\\\"EPSG\\\",15851]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"NAD27 * OGP-Usa Conus [4267,15851]\",\"authCode\":{\"auth\":\"SLB\",\"code\":\"4267079\"},\"type\":\"EBC\"}", 
+        "type": "AnyCrsFeatureCollection"
+      }, 
+      {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                [
+                  -93.6038651382314, 
+                  29.312752098181
+                ], 
+                [
+                  -93.5882713360104, 
+                  29.3062471749063
+                ], 
+                [
+                  -93.5923550518139, 
+                  29.2987274982437
+                ], 
+                [
+                  -93.6079479522651, 
+                  29.3052319347273
+                ]
+              ], 
+              "type": "AnyCrsMultiPoint"
+            }, 
+            "properties": {
+              "ijNumbers": [
+                [
+                  1, 
+                  1
+                ], 
+                [
+                  67, 
+                  1
+                ], 
+                [
+                  67, 
+                  34
+                ], 
+                [
+                  1, 
+                  34
+                ], 
+                [
+                  1, 
+                  1
+                ]
+              ]
+            }, 
+            "type": "AnyCrsFeature"
+          }
+        ], 
+        "persistableReferenceCrs": "{\"wkt\":\"GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433],AUTHORITY[\\\"EPSG\\\",4326]]\",\"ver\":\"PE_10_3_1\",\"name\":\"GCS_WGS_1984\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4326\"},\"type\":\"LBC\"}", 
+        "type": "AnyCrsFeatureCollection"
+      }
+    ], 
+    "classification": "Post-stack, time-migrated", 
+    "dateCreated": "2013-03-22T11:16:03Z", 
+    "dateModified": "2013-03-22T11:16:03Z", 
+    "derivedBulk": [
+      {
+        "size": 1223488818, 
+        "type": "ZGY", 
+        "url": "sd://SNTC/colors/test.zgy"
+      }, 
+      {
+        "size": 2653649950, 
+        "type": "DIO", 
+        "url": "sd://SNTC/colors/test.DIO"
+      }
+    ], 
+    "description": "A comment or a remark.", 
+    "elevationReferenceTime": {
+      "elevationFromMsl": {
+        "unitKey": "ft", 
+        "value": 0.0
+      }, 
+      "name": "SRD", 
+      "replacementVelocity": {
+        "unitKey": "ft/s", 
+        "value": 4800.0
+      }
+    }, 
+    "externalIds": [
+      "Petrel:tenant1/ProjectLouisiana/3491763/a9b46fc4-1840-450a-ac01-d15bdaa086ba:aef0e55c-4fcb-4546-a7a2-9df8f27277a1"
+    ], 
+    "locationAtIndexZero": {
+      "features": [
+        {
+          "geometry": {
+            "coordinates": [
+              1276435.303276529, 
+              242030.60606052607, 
+              -1234.0
+            ], 
+            "type": "AnyCrsPoint"
+          }, 
+          "type": "AnyCrsFeature"
+        }
+      ], 
+      "persistableReferenceCrs": "{\"lateBoundCRS\":{\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_Louisiana_South_FIPS_1702\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Lambert_Conformal_Conic\\\"],PARAMETER[\\\"False_Easting\\\",2000000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-91.3333333333333],PARAMETER[\\\"Standard_Parallel_1\\\",29.3],PARAMETER[\\\"Standard_Parallel_2\\\",30.7],PARAMETER[\\\"Latitude_Of_Origin\\\",28.6666666666667],UNIT[\\\"Foot_US\\\",0.304800609601219],AUTHORITY[\\\"EPSG\\\",26782]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD_1927_StatePlane_Louisiana_South_FIPS_1702\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"26782\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],AUTHORITY[\\\"EPSG\\\",15851]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"NAD27 * OGP-Usa Conus / Louisiana South [26782,15851]\",\"authCode\":{\"auth\":\"SLB\",\"code\":\"26782079\"},\"type\":\"EBC\"}", 
+      "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":0.001,\"offset\":0.0},\"symbol\":\"ms\",\"baseMeasurement\":{\"ancestry\":\"Time\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+      "type": "AnyCrsFeatureCollection"
+    }, 
+    "locationWGS84": {
+      "features": [
+        {
+          "geometry": {
+            "coordinates": [
+              [
+                [
+                  -93.6038651382314, 
+                  29.312752098181
+                ], 
+                [
+                  -93.5882713360104, 
+                  29.3062471749063
+                ], 
+                [
+                  -93.5923550518139, 
+                  29.2987274982437
+                ], 
+                [
+                  -93.6079479522651, 
+                  29.3052319347273
+                ], 
+                [
+                  -93.6038651382314, 
+                  29.312752098181
+                ]
+              ]
+            ], 
+            "type": "Polygon"
+          }, 
+          "properties": {
+            "name": "Survey 4 INLINE_1_67_Srv3D_1_8_Original"
+          }, 
+          "type": "Feature"
+        }
+      ], 
+      "type": "FeatureCollection"
+    }, 
+    "name": "Survey 4 INLINE_1_67_Srv3D_1_8_Original", 
+    "originalBulk": {
+      "size": 2873437400, 
+      "type": "SEGY", 
+      "url": "sd://SNTC/colors/test.segy"
+    }, 
+    "perimeters": [
+      {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                [
+                  [
+                    1276435.30327653, 
+                    242030.606060526
+                  ], 
+                  [
+                    1281357.78308799, 
+                    239567.365959832
+                  ], 
+                  [
+                    1280002.52085561, 
+                    236859.042489362
+                  ], 
+                  [
+                    1275080.04104415, 
+                    239322.282590056
+                  ], 
+                  [
+                    1276435.30327653, 
+                    242030.606060526
+                  ]
+                ]
+              ], 
+              "type": "AnyCrsPolygon"
+            }, 
+            "properties": {
+              "ijNumbers": [
+                [
+                  1, 
+                  1
+                ], 
+                [
+                  67, 
+                  1
+                ], 
+                [
+                  67, 
+                  34
+                ], 
+                [
+                  1, 
+                  34
+                ], 
+                [
+                  1, 
+                  1
+                ]
+              ], 
+              "perimeterType": "Full Fold Coverage"
+            }, 
+            "type": "AnyCrsFeature"
+          }
+        ], 
+        "persistableReferenceCrs": "{\"lateBoundCRS\":{\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_Louisiana_South_FIPS_1702\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Lambert_Conformal_Conic\\\"],PARAMETER[\\\"False_Easting\\\",2000000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-91.3333333333333],PARAMETER[\\\"Standard_Parallel_1\\\",29.3],PARAMETER[\\\"Standard_Parallel_2\\\",30.7],PARAMETER[\\\"Latitude_Of_Origin\\\",28.6666666666667],UNIT[\\\"Foot_US\\\",0.304800609601219],AUTHORITY[\\\"EPSG\\\",26782]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD_1927_StatePlane_Louisiana_South_FIPS_1702\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"26782\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],AUTHORITY[\\\"EPSG\\\",15851]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"NAD27 * OGP-Usa Conus / Louisiana South [26782,15851]\",\"authCode\":{\"auth\":\"SLB\",\"code\":\"26782079\"},\"type\":\"EBC\"}", 
+        "type": "AnyCrsFeatureCollection"
+      }, 
+      {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                [
+                  [
+                    -93.6037026271828, 
+                    29.3125129260562
+                  ], 
+                  [
+                    -93.5881090225113, 
+                    29.3060076035843
+                  ], 
+                  [
+                    -93.5921926370835, 
+                    29.2984877614165
+                  ], 
+                  [
+                    -93.6077853387376, 
+                    29.3049925939912
+                  ], 
+                  [
+                    -93.6037026271828, 
+                    29.3125129260562
+                  ]
+                ]
+              ], 
+              "type": "AnyCrsPolygon"
+            }, 
+            "properties": {
+              "ijNumbers": [
+                [
+                  1, 
+                  1
+                ], 
+                [
+                  67, 
+                  1
+                ], 
+                [
+                  67, 
+                  34
+                ], 
+                [
+                  1, 
+                  34
+                ], 
+                [
+                  1, 
+                  1
+                ]
+              ], 
+              "perimeterType": "Full Fold Coverage"
+            }, 
+            "type": "AnyCrsFeature"
+          }
+        ], 
+        "persistableReferenceCrs": "{\"lateBoundCRS\":{\"wkt\":\"GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433],AUTHORITY[\\\"EPSG\\\",4267]]\",\"ver\":\"PE_10_3_1\",\"name\":\"GCS_North_American_1927\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4267\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],AUTHORITY[\\\"EPSG\\\",15851]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"NAD27 * OGP-Usa Conus [4267,15851]\",\"authCode\":{\"auth\":\"SLB\",\"code\":\"4267079\"},\"type\":\"EBC\"}", 
+        "type": "AnyCrsFeatureCollection"
+      }
+    ], 
+    "rangeAmplitudeMax": {
+      "unitKey": "amplitude", 
+      "value": 232467.8
+    }, 
+    "rangeAmplitudeMin": {
+      "unitKey": "amplitude", 
+      "value": -226153.4
+    }, 
+    "rangeCrosslineIncrement": 1.0, 
+    "rangeCrosslineStart": 1.0, 
+    "rangeCrosslineStop": 34.0, 
+    "rangeInlineIncrement": 1.0, 
+    "rangeInlineStart": 1.0, 
+    "rangeInlineStop": 67.0, 
+    "relationships": {
+      "binGrid": {
+        "id": "slb:wke:binGrid-5067af51fe6542968ce8868c01af6cb7"
+      }, 
+      "seismicSurvey": {
+        "id": "slb:wke:seismicSurvey3d-62d8fe58-c044-537a-b354-7f3f8e860421", 
+        "name": "ST2013-L"
+      }, 
+      "usesAssociations": true
+    }, 
+    "seismicProperty": "Instantaneous Amplitude", 
+    "stackAngleRangeMax": {
+      "unitKey": "deg", 
+      "value": 10.0
+    }, 
+    "stackAngleRangeMin": {
+      "unitKey": "deg", 
+      "value": 0.0
+    }, 
+    "stackAzimuthRangeMax": {
+      "unitKey": "deg", 
+      "value": 20.0
+    }, 
+    "stackAzimuthRangeMin": {
+      "unitKey": "deg", 
+      "value": -20.0
+    }, 
+    "stackOffsetRangeMax": {
+      "unitKey": "ftUS", 
+      "value": 3000.0
+    }, 
+    "stackOffsetRangeMin": {
+      "unitKey": "ftUS", 
+      "value": 0.0
+    }, 
+    "stackSubType": "Full", 
+    "stackType": "Full", 
+    "storageType": "32-BIT", 
+    "textualFileHeader": [
+      "C 1 CLIENT COMPANY CREW NO                                                      C 2 LINE line1dS AREA MAP ID                                                    C 3 REEL NO DAY-START OF REEL YEAR OBSERVER                                     C 4 INSTRUMENT: DELPH MODEL xx SERIAL NO                                        C 5 DATA TRACES/RECORD 1 AUXILIARY TRACES/RECORD 0 CDP FOLD                     C 6 SAMPLE INTERVAL 333 SAMPLES/TRACE 1496 BITS/IN 16 BYTES/SAMPLE 2            C 7 RECORDING FORMAT FORMAT THIS REEL MEASUREMENT SYSTEM                        C 8 SAMPLE CODE: FIXED PT                                                       C 9 GAIN TYPE: FIXED                                                            C10 FILTERS: ALIAS 1500HZ NOTCH HZ BAND - HZ SLOPE - DB/OCT                     C11 SOURCE: TYPE NUMBER/POINT POINT INTERVAL                                    C12 PATTERN: LENGTH WIDTH                                                       C13 SWEEP: START HZ END HZ LENGTH MS CHANEL NO TYPE                             C14 TAPER: START LENGTH MS END LENGTH MS TYPE                                   C15 SPREAD: OFFSET MAX DISTANCE GROUP INTERVAL                                  C16 GEOPHONES: PER GROUP SPACING FREQUENCY MFG MODEL                            C17 PATTERN: LENGTH WIDTH                                                       C18 TRACES SORTED BY: RECORD                                                    C19 AMPLITUDE RECOVERY: NONE                                                    C20 MAP PROJECTION ZONE ID COORDINATE UNITS                                     C21 PROCESSING:                                                                 C22 PROCESSING:                                                                 C23                                                                             C24                                                                             C25                                                                             C26                                                                             C27                                                                             C28                                                                             C29                                                                             C30                                                                             C31                                                                             C32                                                                             C33                                                                             C34                                                                             C35                                                                             C36                                                                             C37                                                                             C38                                                                             C39                                                                             C40 END EBCDIC                                                                  "
+    ], 
+    "verticalDomain": "Elevation time (two-way travel time)", 
+    "verticalIncrement": {
+      "unitKey": "ms", 
+      "value": -4.0
+    }, 
+    "verticalSampleCount": 1000, 
+    "verticalStart": {
+      "unitKey": "ms", 
+      "value": 0.0
+    }, 
+    "verticalStop": {
+      "unitKey": "ms", 
+      "value": -3996.0
+    }, 
+    "vintage": "ST2013-InstantaneousAmplitude", 
+    "waveType": "PP"
+  }, 
+  "id": "slb:wke:seismic3d-941e4b31b03e423698b78c4e205864fc", 
+  "kind": "slb:wke:seismic3d:1.0.4", 
+  "legal": {
+    "legaltags": [
+      "slb-NO-Testdata"
+    ], 
+    "otherRelevantDataCountries": [
+      "US", 
+      "BE", 
+      "NO", 
+      "IN"
+    ]
+  }, 
+  "meta": [
+    {
+      "kind": "Unit", 
+      "name": "ft/s", 
+      "persistableReference": "{\"scaleOffset\":{\"scale\":0.3048,\"offset\":0.0},\"symbol\":\"ft/s\",\"baseMeasurement\":{\"ancestry\":\"Velocity\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+      "propertyNames": [
+        "elevationReferenceTime.replacementVelocity.value"
+      ]
+    }, 
+    {
+      "kind": "Unit", 
+      "name": "ftUS", 
+      "persistableReference": "{\"scaleOffset\":{\"scale\":0.3048006096012192,\"offset\":0.0},\"symbol\":\"ftUS\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+      "propertyNames": [
+        "stackOffsetRangeMin.value", 
+        "stackOffsetRangeMax.value"
+      ]
+    }, 
+    {
+      "kind": "CRS", 
+      "name": "NativeProjectedCrs", 
+      "persistableReference": "{\"lateBoundCRS\":{\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_Louisiana_South_FIPS_1702\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Lambert_Conformal_Conic\\\"],PARAMETER[\\\"False_Easting\\\",2000000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-91.3333333333333],PARAMETER[\\\"Standard_Parallel_1\\\",29.3],PARAMETER[\\\"Standard_Parallel_2\\\",30.7],PARAMETER[\\\"Latitude_Of_Origin\\\",28.6666666666667],UNIT[\\\"Foot_US\\\",0.304800609601219],AUTHORITY[\\\"EPSG\\\",26782]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD_1927_StatePlane_Louisiana_South_FIPS_1702\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"26782\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],AUTHORITY[\\\"EPSG\\\",15851]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"NAD27 * OGP-Usa Conus / Louisiana South [26782,15851]\",\"authCode\":{\"auth\":\"SLB\",\"code\":\"26782079\"},\"type\":\"EBC\"}", 
+      "propertyNames": [
+        "binGridOperation"
+      ]
+    }, 
+    {
+      "kind": "Unit", 
+      "name": "amplitude", 
+      "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"----\",\"baseMeasurement\":{\"ancestry\":\"Dimensionless\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+      "propertyNames": [
+        "rangeAmplitudeMax.value", 
+        "rangeAmplitudeMin.value"
+      ]
+    }, 
+    {
+      "kind": "Unit", 
+      "name": "ms", 
+      "persistableReference": "{\"scaleOffset\":{\"scale\":0.001,\"offset\":0.0},\"symbol\":\"ms\",\"baseMeasurement\":{\"ancestry\":\"Time\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+      "propertyNames": [
+        "verticalStart.value", 
+        "verticalIncrement.value", 
+        "verticalStop.value"
+      ]
+    }, 
+    {
+      "kind": "Measurement", 
+      "name": "ShortTime", 
+      "persistableReference": "{\"ancestry\":\"Time.Short_Time\",\"type\":\"UM\"}", 
+      "propertyNames": [
+        "verticalDomain"
+      ]
+    }, 
+    {
+      "kind": "Unit", 
+      "name": "ft", 
+      "persistableReference": "{\"scaleOffset\":{\"scale\":0.3048,\"offset\":0.0},\"symbol\":\"ft\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+      "propertyNames": [
+        "elevationReferenceTime.elevationFromMsl.value"
+      ]
+    }, 
+    {
+      "kind": "Measurement", 
+      "name": "seismicProperty", 
+      "persistableReference": "{\"ancestry\":\"Dimensionless.Amplitude.Acoustic_Amplitude.Analytic_Trace.Instantaneous_Amplitude\",\"type\":\"UM\"}", 
+      "propertyNames": [
+        "seismicProperty"
+      ]
+    }, 
+    {
+      "kind": "Unit", 
+      "name": "deg", 
+      "persistableReference": "{\"scaleOffset\":{\"scale\":0.0174532925199433,\"offset\":0.0},\"symbol\":\"dega\",\"baseMeasurement\":{\"ancestry\":\"Plane_Angle\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+      "propertyNames": [
+        "binGridOperation.mapGridBearingJ", 
+        "stackAngleRangeMin.value", 
+        "stackAngleRangeMax.value", 
+        "stackAzimuthRangeMin.value", 
+        "stackAzimuthRangeMax.value"
+      ]
+    }
+  ], 
+  "version": 1040891613125385
+}

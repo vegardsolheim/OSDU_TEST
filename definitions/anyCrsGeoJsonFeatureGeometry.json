@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "description": "AnyCrsGeoJson feature geometry - oneOf workaround in OAS2.",
+  "discriminator": "type",
+  "required": [
+    "type"
+  ],
+  "properties": {
+    "type": {
+      "type": "string",
+      "enum": [
+        "AnyCrsPoint",
+        "AnyCrsLineString",
+        "AnyCrsPolygon",
+        "AnyCrsMultiPoint",
+        "AnyCrsMultiLineString",
+        "AnyCrsMultiPolygon",
+        "AnyCrsGeometryCollection"
+      ],
+      "description": "The geometry type"
+    }
+  }
+}

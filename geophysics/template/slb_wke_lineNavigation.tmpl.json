@@ -1,0 +1,216 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "lineNavigationData": {
+      "description": "The line navigation data container.",
+      "properties": {
+        "classification": {
+          "description": "The well-known entity classification code.",
+          "example": [
+            "Curated Line Navigation",
+            "Raw Line Navigation"
+          ],
+          "title": "Line Navigation Classification",
+          "type": "string"
+        },
+        "dateCreated": {
+          "description": "The UTC date time of the entity record creation",
+          "example": "2013-03-22T11:16:03Z",
+          "format": "date-time",
+          "title": "Creation Date and Time",
+          "type": "string"
+        },
+        "dateModified": {
+          "description": "The UTC date time of the last entity record modification",
+          "example": "2013-03-22T11:16:03Z",
+          "format": "date-time",
+          "title": "Last Modification Date and Time",
+          "type": "string"
+        },
+        "name": {
+          "description": "The name of the line navigation.",
+          "example": "Line Navigation",
+          "title": "Line Navigation Name",
+          "type": "string"
+        },
+        "description": {
+          "description": "A text describing the entity.",
+          "example": "An example further describing this line navigation example.",
+          "title": "Entity Description",
+          "type": "string"
+        },
+        "externalIds": {
+          "description": "An array of identities (e.g. some kind if URL to be resolved in an external data store), which links to external realizations of the same entity.",
+          "format": "link",
+          "items": {
+            "type": "string"
+          },
+          "title": "Array of External IDs",
+          "type": "array"
+        },
+        "elevationReferenceDepth": {
+          "description": "The vertical (elevation) reference for Z==0.",
+          "$ref": "#/definitions/simpleElevationReference",
+          "title": "Elevation Reference"
+        },
+        "elevationReferenceTime": {
+          "description": "The vertical (elevation) reference for travel-time (TWT==0).",
+          "$ref": "#/definitions/timeElevationReference",
+          "title": "Elevation Reference"
+        },
+        "originalGeometry": {
+          "$ref": "#/definitions/anyCrsGeoJsonFeatureCollection",
+          "description": "The full line navigation as multi-linestring geometry as a AnyCrsGeoJSON FeatureCollection. It is expected to contain one or more AnyCrsGeoJSON AnyCrsLineString/AnyCrsMultiLineString Features with the original spatial context. The 'properties' contain additional information like shot point and cdp numbers.",
+          "title": "Original Line Navigation Geometry",
+          "type": "object"
+        },
+        "locationWGS84": {
+          "$ref": "#/definitions/geoJsonFeatureCollection",
+          "description": "The simplified, linearized line navigation in WGS 84 latitude and longitude.",
+          "title": "WGS 84 Line Navigation",
+          "type": "object"
+        },
+        "additionalMetaData": {
+          "description": "An array of additional meta data.",
+          "items": {
+            "$ref": "#/definitions/additionalMetaItem"
+          },
+          "title": "Additional Metadata",
+          "type": "array",
+          "format": "core:dl:nested:1.0.0"
+        },
+        "relationships": {
+          "description": "The related entities.",
+          "$ref": "#/definitions/relationships",
+          "title": "Relationships"
+        }
+      },
+      "title": "Line Navigation Data",
+      "type": "object"
+    },
+    "relationships": {
+      "description": "All relationships from this entity.",
+      "properties": {
+        "parentEntity": {
+          "description": "The optional relationship to a container, e.g. a collection (folder concept).",
+          "$ref": "#/definitions/toOneRelationship",
+          "title": "Parent Entity",
+          "x-slb-targetEntity": "collection"
+        },
+        "seismicSurvey": {
+          "description": "The seismic survey to which this seismic2d line geometry belongs.",
+          "$ref": "#/definitions/toOneRelationship",
+          "x-slb-targetEntity": "seismicSurvey2d",
+          "title": "Seismic Survey"
+        }
+      },
+      "title": "Relationships",
+      "type": "object"
+    },
+    "additionalMetaItem": {
+      "description": "A named value providing additional meta data to the data set.",
+      "title": "Additional Metadata",
+      "properties": {
+        "name": {
+          "description": "The name of the property.",
+          "title": "Property Name",
+          "type": "string",
+          "example": "SOURCE_MEDIA_NUMBER"
+        },
+        "valueAsString": {
+          "description": "The value represented as a string for indexing purposes.",
+          "example": "XX376856277",
+          "type": "string",
+          "title": "Property Value as String"
+        },
+        "value": {
+          "description": "The value for the given property name, can be any type or null",
+          "example": "XX376856277",
+          "title": "Property Value",
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "array"
+            }
+          ]
+        }
+      }
+    },
+    "elevationReferenceDefs": {"$ref": "../definitions/elevationReferenceDefinitions.json"},
+    "defaultDefinitions": {"$ref": "../definitions/defaultDefinitions.json"},
+    "toOneRelationship": {"$ref": "../definitions/toOneRelationship.json"},
+    "geoJson": {"$ref": "../definitions/geoJson.json"},
+    "anyCrsGeoJson": {"$ref": "../definitions/anyCrsGeoJson.json"}
+  },
+  "description": "The line navigation schema; it contains bulk data as AnCrsFeatureCollection, which needs to be handled in a separate bulk store.",
+  "properties": {
+    "acl": {
+      "$ref": "#/definitions/tagDictionary",
+      "description": "The access control tags associated with this entity.",
+      "title": "Access Control List"
+    },
+    "ancestry": {
+      "$ref": "#/definitions/linkList",
+      "description": "The links to data, which constitute the inputs.",
+      "title": "Ancestry"
+    },
+    "data": {
+      "$ref": "#/definitions/lineNavigationData",
+      "description": "Empty entity data container",
+      "title": "Line Navigation Data"
+    },
+    "id": {
+      "description": "The unique identifier of the entity",
+      "example": "slb:wke:lineNavigation-8a31a74a-b27e-5380-9da2-e65c07344636",
+      "title": "Entity ID",
+      "type": "string"
+    },
+    "kind": {
+      "default": "slb:wke:lineNavigation:1.0.0",
+      "description": "Well-known lineNavigation kind specification",
+      "title": "Line Navigation Kind",
+      "type": "string"
+    },
+    "legal": {
+      "$ref": "#/definitions/legal",
+      "description": "The entity's legal tags.",
+      "title": "Legal Tags"
+    },
+    "meta": {
+      "description": "The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions (persistableReference)",
+      "items": {
+        "$ref": "#/definitions/metaItem"
+      },
+      "title": "Frame of Reference Meta Data",
+      "type": "array"
+    },
+    "type": {
+      "description": "The reference entity type as declared in common:metadata:entity:*.",
+      "title": "Entity Type",
+      "type": "string"
+    },
+    "version": {
+      "description": "The version number of this lineNavigation; set by the framework.",
+      "example": "1040831213916585",
+      "format": "int64",
+      "title": "Version Number",
+      "type": "number"
+    }
+  },
+  "title": "Line Navigation",
+  "type": "object"
+}

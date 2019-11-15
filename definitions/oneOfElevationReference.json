@@ -1,0 +1,13 @@
+{
+  "description": "The entity's elevation reference, the elevation above MSL where vertical property is 0. Examples: MD==0, Elevation_Depth==0, TVD==0.",
+  "oneOf": [
+    {
+      "$ref": "#/definitions/simpleElevationReference"
+    },
+    {
+      "$ref": "#/definitions/timeElevationReference"
+    }
+  ],
+  "title": "Elevation Reference",
+  "type": "object"
+}

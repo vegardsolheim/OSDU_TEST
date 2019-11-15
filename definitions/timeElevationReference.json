@@ -1,0 +1,33 @@
+{
+  "description": "The entity's elevation reference, the elevation above MSL where z-property is 0 if the property isGeometry is true.",
+  "properties": {
+    "elevationFromMsl": {
+      "description": "The elevation above mean sea level (MSL), at which z=0.0. The 'unitKey' is defined in the sub-structure and found in 'frameOfReference.units'.",
+      "title": "Elevation from MSL",
+      "example": 123.45,
+      "$ref": "#/definitions/valueWithUnit",
+      "x-slb-measurement": "Standard_Depth_Index"
+    },
+    "name": {
+      "description": "The name of the Elevation Reference.",
+      "example": [
+        "MSL",
+        "SRD"
+      ],
+      "title": "Elevation Reference Name",
+      "type": "string"
+    },
+    "replacementVelocity": {
+      "description": "Only used for time reference elevations to set the level for t=0, also known as Seismic Reference Datum (SRD). The replacement velocity can be used to estimate shifts between different SRDs. The 'unitKey' is defined in the sub-structure and found in 'frameOfReference.units'.",
+      "example": 1480.0,
+      "title": "Replacement Velocity",
+      "$ref": "#/definitions/valueWithUnit",
+      "x-slb-measurement": "Velocity"
+    }
+  },
+  "required": [
+    "elevationFromMsl"
+  ],
+  "title": "Time Elevation Reference",
+  "type": "object"
+}

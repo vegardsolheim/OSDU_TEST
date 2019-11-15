@@ -1,0 +1,54 @@
+{
+  "$id": "definitions/frameOfReference",
+  "description": "A set of frame of reference definitions for CRSs, Units, Measurements, TimeZones, Azimuth. Keys (unitKey, crsKey,...) used in the record are resolved to self-contained, catalog independent references: persistableReference. Unused properties stay empty.",
+  "properties": {
+    "azimuth": {
+      "description": "The dictionary translating an 'azimuthKey' to a self-contained Azimuth Reference definition, aka persistableReference. If an azimuthKey is missing, the isComplete flag is expected to be false.",
+      "additionalProperties": {
+        "$ref": "#/definitions/azimuthReference"
+      },
+      "title": "Azimuth References",
+      "type": "object"
+    },
+    "crs": {
+      "description": "The dictionary translating a 'crsKey' to a self-contained CRS definition, aka persistableReference. If a crsKey is missing, the isComplete flag is expected to be false; exception: the key 'WGS 84' or 'WGS84' does not require a crsReference record since the CRS is well-defined.",
+      "additionalProperties": {
+        "$ref": "#/definitions/crsReference"
+      },
+      "title": "CRS References",
+      "type": "object"
+    },
+    "isComplete": {
+      "description": "The indicator whether the record has a complete definition of the frame of reference. A record is complete if and only if all properties named azimuthKey, crsKey, measurementKey, timeZoneKey, unitKey or prefixed by any string, like 'bearingUnitKey', are found in the respective dictionaries. If the indicator is true, the record/entity is ready for consumption; if the indicator is false, the record/entity cannot be fully consumed and requires the attention of a data manager to augment the record.",
+      "title": "Complete State",
+      "type": "boolean"
+    },
+    "measurements": {
+      "description": "The dictionary translating a 'measurementKey' to a self-contained measurement definition, aka persistableReference. If a measurementKey is missing, the isComplete flag is expected to be false.",
+      "additionalProperties": {
+        "$ref": "#/definitions/measurementReference"
+      },
+      "title": "Measurement References",
+      "type": "object"
+    },
+    "timeZones": {
+      "description": "The dictionary translating a timeZoneKey to an unambiguous timeZone specification, aka persistableReference. If a timeZoneKey is missing, the isComplete flag is expected to be false; exceptions: the keys 'UTC' and 'UTC offset' do not require a timeZoneReference as they are fully described by ISO 8601/RFC 3339.",
+      "additionalProperties": {
+        "$ref": "#/definitions/timeZoneReference"
+      },
+      "title": "TimeZone References",
+      "type": "object"
+    },
+    "units": {
+      "description": "The dictionary translating a 'unitKey' to a self-contained unit definition, aka persistableReference. If a unitKey is missing, the isComplete flag is expected to be false.",
+      "additionalProperties": {
+        "$ref": "#/definitions/unitReference"
+      },
+      "title": "Unit References",
+      "type": "object"
+    }
+  },
+  "title": "Frame of Reference",
+  "type": "object"
+}
+

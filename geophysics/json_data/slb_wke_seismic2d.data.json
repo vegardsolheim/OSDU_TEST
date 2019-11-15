@@ -1,0 +1,355 @@
+{
+  "acl": {
+    "owners": [
+      "data.default.owners@slb.p4d.cloud.slb-ds.com"
+    ], 
+    "viewers": [
+      "data.default.viewers@slb.p4d.cloud.slb-ds.com"
+    ]
+  }, 
+  "ancestry": {
+    "parents": []
+  }, 
+  "data": {
+    "classification": "Post-stack, time-migrated", 
+    "dateCreated": "2013-03-22T11:16:03Z", 
+    "dateModified": "2013-03-22T11:16:03Z", 
+    "derivedBulk": [
+      {
+        "type": "OpenVDS", 
+        "url": "sd://SNTC/colors/line2d.ovds"
+      }, 
+      {
+        "type": "DIO", 
+        "url": "sd://SNTC/colors/line2d.DIO"
+      }
+    ], 
+    "description": "An example further describing this seismic 2d example.", 
+    "elevationReferenceDepth": {
+      "elevationFromMsl": {
+        "unitKey": "m", 
+        "value": 0.0
+      }, 
+      "name": "MSL"
+    }, 
+    "elevationReferenceTime": {
+      "elevationFromMsl": {
+        "unitKey": "m", 
+        "value": 0.0
+      }, 
+      "name": "SRD", 
+      "replacementVelocity": {
+        "unitKey": "m/s", 
+        "value": 4800.0
+      }
+    }, 
+    "locationWGS84": {
+      "features": [
+        {
+          "geometry": {
+            "coordinates": [
+              [
+                1.5224313018091968, 
+                66.45795639282643, 
+                59
+              ], 
+              [
+                1.516059195220321, 
+                66.45830406883344, 
+                59
+              ]
+            ], 
+            "type": "LineString"
+          }, 
+          "properties": {
+            "cdpNumbers": [
+              2597, 
+              2620
+            ], 
+            "shotPointNumbers": [
+              635.8, 
+              641.55
+            ], 
+            "traceIndexNumbers": [
+              0, 
+              23
+            ]
+          }, 
+          "type": "Feature"
+        }, 
+        {
+          "geometry": {
+            "coordinates": [
+              [
+                1.5121805765965588, 
+                66.45851564258638, 
+                59
+              ], 
+              [
+                1.5058132826697297, 
+                66.4589029364728, 
+                59
+              ]
+            ], 
+            "type": "LineString"
+          }, 
+          "properties": {
+            "cdpNumbers": [
+              2634, 
+              2657
+            ], 
+            "shotPointNumbers": [
+              645.05, 
+              650.8
+            ], 
+            "traceIndexNumbers": [
+              24, 
+              47
+            ]
+          }, 
+          "type": "Feature"
+        }
+      ], 
+      "type": "FeatureCollection"
+    }, 
+    "name": "Seismic 2D", 
+    "originalBulk": {
+      "type": "SEGY", 
+      "url": "sd://SNTC/colors/line2d.segy"
+    }, 
+    "originalGeometry": {
+      "features": [
+        {
+          "geometry": {
+            "coordinates": [
+              [
+                167438.06, 
+                7391101.72, 
+                59
+              ], 
+              [
+                167160.34, 
+                7391174.24, 
+                59
+              ]
+            ], 
+            "type": "AnyCrsLineString"
+          }, 
+          "properties": {
+            "cdpNumbers": [
+              2597, 
+              2620
+            ], 
+            "shotPointNumbers": [
+              635.8, 
+              641.55
+            ], 
+            "traceIndexNumbers": [
+              0, 
+              23
+            ]
+          }, 
+          "type": "AnyCrsFeature"
+        }, 
+        {
+          "geometry": {
+            "coordinates": [
+              [
+                166991.3, 
+                7391218.39, 
+                59
+              ], 
+              [
+                166714.34, 
+                7391295.32, 
+                59
+              ]
+            ], 
+            "type": "AnyCrsLineString"
+          }, 
+          "properties": {
+            "cdpNumbers": [
+              2634, 
+              2657
+            ], 
+            "shotPointNumbers": [
+              645.05, 
+              650.8
+            ], 
+            "traceIndexNumbers": [
+              24, 
+              47
+            ]
+          }, 
+          "type": "AnyCrsFeature"
+        }
+      ], 
+      "persistableReferenceCrs": "{\"lateBoundCRS\":{\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_32N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",9.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23032]]\",\"ver\":\"PE_10_3_1\",\"name\":\"ED_1950_UTM_Zone_32N\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23032\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_23\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-116.641],PARAMETER[\\\"Y_Axis_Translation\\\",-56.931],PARAMETER[\\\"Z_Axis_Translation\\\",-110.559],PARAMETER[\\\"X_Axis_Rotation\\\",0.893],PARAMETER[\\\"Y_Axis_Rotation\\\",0.921],PARAMETER[\\\"Z_Axis_Rotation\\\",-0.917],PARAMETER[\\\"Scale_Difference\\\",-3.52],AUTHORITY[\\\"EPSG\\\",1612]]\",\"ver\":\"PE_10_3_1\",\"name\":\"ED_1950_To_WGS_1984_23\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1612\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"ED50 * EPSG-Nor N62 2001 / UTM zone 32N [23032,1612]\",\"authCode\":{\"auth\":\"SLB\",\"code\":\"23032023\"},\"type\":\"EBC\"}", 
+      "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+      "type": "AnyCrsFeatureCollection"
+    }, 
+    "rangeAmplitudeMax": {
+      "unitKey": "amplitude", 
+      "value": 232467.8
+    }, 
+    "rangeAmplitudeMin": {
+      "unitKey": "amplitude", 
+      "value": -226153.4
+    }, 
+    "rangeCdpStart": 2597.0, 
+    "rangeCdpStop": 2657.0, 
+    "rangeShotPointStart": 635.8, 
+    "rangeShotPointStop": 650.8, 
+    "rangeTraceIndexStart": 0.0, 
+    "rangeTraceIndexStop": 47.0, 
+    "relationships": {
+      "lineNavigation": {
+        "id": "slb:wke:lineNavigation-8a31a74a-b27e-5380-9da2-e65c07344636"
+      }, 
+      "parentEntity": {
+        "id": "slb:slb_wke:collection-3e4b172b-fb0c-5ba8-b7dd-52cfb35d110a"
+      }, 
+      "seismicSurvey": {
+        "id": "slb:slb_wke:seismicSurvey2d-4368546a-4a1d-5925-939d-8f471ec8f625", 
+        "name": "ST2009-2D"
+      }, 
+      "usesAssociations": true
+    }, 
+    "seismicProperty": "Instantaneous Amplitude", 
+    "stackAngleRangeMax": {
+      "unitKey": "deg", 
+      "value": 10.0
+    }, 
+    "stackAngleRangeMin": {
+      "unitKey": "deg", 
+      "value": 0.0
+    }, 
+    "stackAzimuthRangeMax": {
+      "unitKey": "deg", 
+      "value": 20.0
+    }, 
+    "stackAzimuthRangeMin": {
+      "unitKey": "deg", 
+      "value": -20.0
+    }, 
+    "stackOffsetRangeMax": {
+      "unitKey": "ftUS", 
+      "value": 3000.0
+    }, 
+    "stackOffsetRangeMin": {
+      "unitKey": "ftUS", 
+      "value": 0.0
+    }, 
+    "stackSubType": "Full", 
+    "stackType": "Full", 
+    "storageType": "32-BIT", 
+    "textualFileHeader": [
+      "C 1 CLIENT COMPANY CREW NO                                                      C 2 LINE line1dS AREA MAP ID                                                    C 3 REEL NO DAY-START OF REEL YEAR OBSERVER                                     C 4 INSTRUMENT: DELPH MODEL xx SERIAL NO                                        C 5 DATA TRACES/RECORD 1 AUXILIARY TRACES/RECORD 0 CDP FOLD                     C 6 SAMPLE INTERVAL 333 SAMPLES/TRACE 1496 BITS/IN 16 BYTES/SAMPLE 2            C 7 RECORDING FORMAT FORMAT THIS REEL MEASUREMENT SYSTEM                        C 8 SAMPLE CODE: FIXED PT                                                       C 9 GAIN TYPE: FIXED                                                            C10 FILTERS: ALIAS 1500HZ NOTCH HZ BAND - HZ SLOPE - DB/OCT                     C11 SOURCE: TYPE NUMBER/POINT POINT INTERVAL                                    C12 PATTERN: LENGTH WIDTH                                                       C13 SWEEP: START HZ END HZ LENGTH MS CHANEL NO TYPE                             C14 TAPER: START LENGTH MS END LENGTH MS TYPE                                   C15 SPREAD: OFFSET MAX DISTANCE GROUP INTERVAL                                  C16 GEOPHONES: PER GROUP SPACING FREQUENCY MFG MODEL                            C17 PATTERN: LENGTH WIDTH                                                       C18 TRACES SORTED BY: RECORD                                                    C19 AMPLITUDE RECOVERY: NONE                                                    C20 MAP PROJECTION ZONE ID COORDINATE UNITS                                     C21 PROCESSING:                                                                 C22 PROCESSING:                                                                 C23                                                                             C24                                                                             C25                                                                             C26                                                                             C27                                                                             C28                                                                             C29                                                                             C30                                                                             C31                                                                             C32                                                                             C33                                                                             C34                                                                             C35                                                                             C36                                                                             C37                                                                             C38                                                                             C39                                                                             C40 END EBCDIC                                                                  "
+    ], 
+    "verticalDomain": "Elevation time (two-way travel time)", 
+    "verticalIncrement": {
+      "unitKey": "ms", 
+      "value": -4.0
+    }, 
+    "verticalSampleCount": 1000, 
+    "verticalStart": {
+      "unitKey": "ms", 
+      "value": 0.0
+    }, 
+    "verticalStop": {
+      "unitKey": "ms", 
+      "value": -3996.0
+    }, 
+    "vintage": "ST2009-InstantaneousAmplitude", 
+    "waveType": "PP"
+  }, 
+  "id": "slb:wke:seismic2d-263e7851-8577-5ff5-87d1-73f27282e5db", 
+  "kind": "slb:wke:seismic2d:1.0.0", 
+  "legal": {
+    "legaltags": [
+      "slb-NO-Testdata"
+    ], 
+    "otherRelevantDataCountries": [
+      "US", 
+      "BE", 
+      "NO", 
+      "IN"
+    ]
+  }, 
+  "meta": [
+    {
+      "kind": "Unit", 
+      "name": "ftUS", 
+      "persistableReference": "{\"scaleOffset\":{\"scale\":0.3048006096012192,\"offset\":0.0},\"symbol\":\"ftUS\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+      "propertyNames": [
+        "stackOffsetRangeMax.value", 
+        "stackOffsetRangeMin.value"
+      ]
+    }, 
+    {
+      "kind": "Unit", 
+      "name": "amplitude", 
+      "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"----\",\"baseMeasurement\":{\"ancestry\":\"Dimensionless\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+      "propertyNames": [
+        "rangeAmplitudeMin.value", 
+        "rangeAmplitudeMax.value"
+      ]
+    }, 
+    {
+      "kind": "Unit", 
+      "name": "m/s", 
+      "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m/s\",\"baseMeasurement\":{\"ancestry\":\"Velocity\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+      "propertyNames": [
+        "elevationReferenceTime.replacementVelocity.value"
+      ]
+    }, 
+    {
+      "kind": "Unit", 
+      "name": "m", 
+      "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+      "propertyNames": [
+        "originalGeometry.features.[].geometries.coordinates.[..][2]", 
+        "elevationReferenceTime.elevationFromMsl.value", 
+        "elevationReferenceDepth.elevationFromMsl.value"
+      ]
+    }, 
+    {
+      "kind": "Unit", 
+      "name": "ms", 
+      "persistableReference": "{\"scaleOffset\":{\"scale\":0.001,\"offset\":0.0},\"symbol\":\"ms\",\"baseMeasurement\":{\"ancestry\":\"Time\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+      "propertyNames": [
+        "verticalIncrement.value", 
+        "verticalStart.value", 
+        "verticalStop.value"
+      ]
+    }, 
+    {
+      "kind": "Measurement", 
+      "name": "ShortTime", 
+      "persistableReference": "{\"ancestry\":\"Time.Short_Time\",\"type\":\"UM\"}", 
+      "propertyNames": [
+        "ShortTime"
+      ]
+    }, 
+    {
+      "kind": "Measurement", 
+      "name": "seismicProperty", 
+      "persistableReference": "{\"ancestry\":\"Dimensionless.Amplitude.Acoustic_Amplitude.Analytic_Trace.Instantaneous_Amplitude\",\"type\":\"UM\"}", 
+      "propertyNames": [
+        "seismicProperty"
+      ]
+    }, 
+    {
+      "kind": "Unit", 
+      "name": "deg", 
+      "persistableReference": "{\"scaleOffset\":{\"scale\":0.0174532925199433,\"offset\":0.0},\"symbol\":\"dega\",\"baseMeasurement\":{\"ancestry\":\"Plane_Angle\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+      "propertyNames": [
+        "stackAngleRangeMax.value", 
+        "stackAngleRangeMin.value", 
+        "stackAzimuthRangeMin.value", 
+        "stackAzimuthRangeMax.value"
+      ]
+    }
+  ], 
+  "version": 1040831213916585
+}

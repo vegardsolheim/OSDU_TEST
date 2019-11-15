@@ -1,0 +1,290 @@
+{
+  "$license": "Copyright 2017-2019, Schlumberger\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\nhttp://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agreed to in writing, software\ndistributed under the License is distributed on an \"AS IS\" BASIS,\nWITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\nSee the License for the specific language governing permissions and\nlimitations under the License.\n", 
+  "$schema": "http://json-schema.org/draft-07/schema#", 
+  "definitions": {
+    "legal": {
+      "description": "Legal meta data like legal tags, relevant other countries, legal status.", 
+      "properties": {
+        "legaltags": {
+          "description": "The list of legal tags, see compliance API.", 
+          "items": {
+            "type": "string"
+          }, 
+          "title": "Legal Tags", 
+          "type": "array"
+        }, 
+        "otherRelevantDataCountries": {
+          "description": "The list of other relevant data countries using the ISO 2-letter codes, see compliance API.", 
+          "items": {
+            "type": "string"
+          }, 
+          "title": "Other Relevant Data Countries", 
+          "type": "array"
+        }, 
+        "status": {
+          "description": "The legal status.", 
+          "title": "Legal Status", 
+          "type": "string"
+        }
+      }, 
+      "title": "Legal Meta Data", 
+      "type": "object"
+    }, 
+    "linkList": {
+      "additionalProperties": {
+        "description": "An array of one or more entity references in the data lake.", 
+        "items": {
+          "type": "string"
+        }, 
+        "title": "Link List", 
+        "type": "array"
+      }, 
+      "description": "A named list of entities in the data lake as a dictionary item.", 
+      "title": "Link List", 
+      "type": "object"
+    }, 
+    "metaItem": {
+      "description": "A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context.", 
+      "properties": {
+        "kind": {
+          "description": "The kind of reference, unit, measurement, CRS or azimuth reference.", 
+          "enum": [
+            "CRS", 
+            "Unit", 
+            "Measurement", 
+            "AzimuthReference", 
+            "DateTime"
+          ], 
+          "title": "Reference Kind", 
+          "type": "string"
+        }, 
+        "name": {
+          "description": "The name of the CRS or the symbol/name of the unit", 
+          "example": [
+            "NAD27 * OGP-Usa Conus / North Dakota South [32021,15851]", 
+            "ft"
+          ], 
+          "title": "Name or Symbol", 
+          "type": "string"
+        }, 
+        "persistableReference": {
+          "description": "The persistable reference string uniquely identifying the CRS or Unit", 
+          "example": "{\"scaleOffset\":{\"scale\":0.3048006096012192,\"offset\":0.0},\"symbol\":\"ftUS\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+          "title": "Persistable Reference", 
+          "type": "string"
+        }, 
+        "propertyNames": {
+          "description": "The list of property names, to which this meta data item provides Unit/CRS context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like \"data.structureA.propertyB\" to define a unique context.", 
+          "example": [
+            "\"elevationFromMsl\"", 
+            "\"totalDepthMdDriller\"", 
+            "\"wellHeadProjected\""
+          ], 
+          "items": {
+            "type": "string"
+          }, 
+          "title": "Attribute Names", 
+          "type": "array"
+        }, 
+        "propertyValues": {
+          "description": "The list of property values, to which this meta data item provides Unit/CRS context to. Typically a unit symbol is a value to a data structure; this symbol is then registered in this propertyValues array and the persistableReference provides the absolute reference.", 
+          "example": [
+            "\"F\"", 
+            "\"ftUS\"", 
+            "\"deg\""
+          ], 
+          "items": {
+            "type": "string"
+          }, 
+          "title": "Attribute Names", 
+          "type": "array"
+        }, 
+        "uncertainty": {
+          "description": "The uncertainty of the values measured given the unit or CRS unit.", 
+          "title": "Uncertainty", 
+          "type": "number"
+        }
+      }, 
+      "required": [
+        "kind", 
+        "persistableReference"
+      ], 
+      "title": "Frame of Reference Meta Data Item", 
+      "type": "object"
+    }, 
+    "seismicLoadingParametersData": {
+      "description": "The seismic loading parameters data container.", 
+      "properties": {
+        "classification": {
+          "description": "The well-known entity classification code.", 
+          "example": [
+            "3D SEG-Y Seismic Loading Parameters WesternGeco", 
+            "2D SEG-Y Seismic Loading Parameters CGG"
+          ], 
+          "title": "Seismic Loading Parameters Classification", 
+          "type": "string"
+        }, 
+        "dateCreated": {
+          "description": "The UTC date time of the entity record creation", 
+          "example": "2013-03-22T11:16:03Z", 
+          "format": "date-time", 
+          "title": "Creation Date and Time", 
+          "type": "string"
+        }, 
+        "dateModified": {
+          "description": "The UTC date time of the last entity record modification", 
+          "example": "2013-03-22T11:16:03Z", 
+          "format": "date-time", 
+          "title": "Last Modification Date and Time", 
+          "type": "string"
+        }, 
+        "description": {
+          "description": "Seismic loading parameter description.", 
+          "example": "SEG-Y loading parameters for WesternGeco 3D multi-client surveys.", 
+          "title": "Entity Description", 
+          "type": "string"
+        }, 
+        "externalIds": {
+          "description": "An array of identities (e.g. some kind if URL to be resolved in an external data store), which links to external realizations of the same entity.", 
+          "format": "link", 
+          "items": {
+            "type": "string"
+          }, 
+          "title": "Array of External IDs", 
+          "type": "array"
+        }, 
+        "name": {
+          "description": "The name of the seismic loading parameters.", 
+          "example": "WesternGeco Multi-Client", 
+          "title": "Seismic Loading Parameters Name", 
+          "type": "string"
+        }
+      }, 
+      "title": "Seismic Loading Parameters Data", 
+      "type": "object"
+    }, 
+    "tagDictionary": {
+      "additionalProperties": {
+        "description": "An array of one or more tag items, e.g. access control list tags, legal tags, etc.", 
+        "items": {
+          "type": "string"
+        }, 
+        "title": "Tag Dictionary", 
+        "type": "array"
+      }, 
+      "description": "A tagged list of string arrays, e.g. access control list tags, legal tags, etc.", 
+      "title": "Tag Dictionary", 
+      "type": "object"
+    }, 
+    "valueArrayWithUnit": {
+      "description": "Array of values associated with unit context. The 'unitKey' can be looked up in the 'frameOfReference.units'.", 
+      "properties": {
+        "unitKey": {
+          "description": "Unit for array value of the corresponding attribute for the domain object in question. The key can be looked up in the 'frameOfReference.units' for further details.", 
+          "example": "ft", 
+          "title": "Unit Key", 
+          "type": "string"
+        }, 
+        "values": {
+          "description": "Value of the corresponding attribute for the domain object in question.", 
+          "example": [
+            30.2, 
+            23.8
+          ], 
+          "items": {
+            "type": "number"
+          }, 
+          "title": "Value", 
+          "type": "array"
+        }
+      }, 
+      "required": [
+        "values", 
+        "unitKey"
+      ], 
+      "title": "Values with unitKey", 
+      "type": "object"
+    }, 
+    "valueWithUnit": {
+      "description": "Number value associated with unit context. The 'unitKey' can be looked up in the 'frameOfReference.units'.", 
+      "properties": {
+        "unitKey": {
+          "description": "Unit for value of the corresponding attribute for the domain object in question. The key can be looked up in the 'frameOfReference.units' for further details.", 
+          "example": "ft", 
+          "title": "Unit Key", 
+          "type": "string"
+        }, 
+        "value": {
+          "description": "Value of the corresponding attribute for the domain object in question.", 
+          "example": 30.2, 
+          "title": "Value", 
+          "type": "number"
+        }
+      }, 
+      "required": [
+        "value", 
+        "unitKey"
+      ], 
+      "title": "Value with unitKey", 
+      "type": "object"
+    }
+  }, 
+  "description": "The seismic loading parameters schema.", 
+  "properties": {
+    "acl": {
+      "$ref": "#/definitions/tagDictionary", 
+      "description": "The access control tags associated with this entity.", 
+      "title": "Access Control List"
+    }, 
+    "ancestry": {
+      "$ref": "#/definitions/linkList", 
+      "description": "The links to data, which constitute the inputs.", 
+      "title": "Ancestry"
+    }, 
+    "data": {
+      "$ref": "#/definitions/seismicLoadingParametersData", 
+      "description": "Empty entity data container", 
+      "title": "Seismic Loading Parameters Data"
+    }, 
+    "id": {
+      "description": "The unique identifier of the entity", 
+      "example": "slb:wke:seismicLoadingParameters-a583a201-6d96-5007-be4d-142fc920340d", 
+      "title": "Entity ID", 
+      "type": "string"
+    }, 
+    "kind": {
+      "default": "slb:wke:seismicLoadingParameters:1.0.0", 
+      "description": "Well-known seismicLoadingParameters kind specification", 
+      "title": "Seismic Loading Parameters Kind", 
+      "type": "string"
+    }, 
+    "legal": {
+      "$ref": "#/definitions/legal", 
+      "description": "The entity's legal tags.", 
+      "title": "Legal Tags"
+    }, 
+    "meta": {
+      "description": "The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions (persistableReference)", 
+      "items": {
+        "$ref": "#/definitions/metaItem"
+      }, 
+      "title": "Frame of Reference Meta Data", 
+      "type": "array"
+    }, 
+    "type": {
+      "default": "seismicLoadingParameters", 
+      "description": "The reference entity type as declared in common:metadata:entity:*.", 
+      "title": "Entity Type", 
+      "type": "string"
+    }, 
+    "version": {
+      "description": "The version number of this seismicLoadingParameters; set by the framework.", 
+      "example": "1040831213916585", 
+      "format": "int64", 
+      "title": "Version Number", 
+      "type": "number"
+    }
+  }, 
+  "title": "Seismic Loading Parameters", 
+  "type": "object"
+}

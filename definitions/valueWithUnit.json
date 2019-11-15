@@ -1,0 +1,24 @@
+{
+  "$id": "valueWithUnit",
+  "description": "Number value associated with unit context. The 'unitKey' can be looked up in the 'frameOfReference.units'.",
+  "properties": {
+    "value": {
+      "description": "Value of the corresponding attribute for the domain object in question.",
+      "type": "number",
+      "title": "Value",
+      "example": 30.2
+    },
+    "unitKey": {
+      "description": "Unit for value of the corresponding attribute for the domain object in question. The key can be looked up in the 'frameOfReference.units' for further details.",
+      "example": "ft",
+      "title": "Unit Key",
+      "type": "string"
+    }
+  },
+  "required": [
+    "value",
+    "unitKey"
+  ],
+  "title": "Value with unitKey",
+  "type": "object"
+}

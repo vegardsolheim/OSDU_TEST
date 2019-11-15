@@ -1,0 +1,587 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "seismic3dData": {
+      "description": "The seismic3d data set container, including references to bulk data and bin-grid definition.",
+      "properties": {
+        "additionalMetaData": {
+          "description": "An array of additional meta data.",
+          "items": {
+            "$ref": "#/definitions/additionalMetaItem"
+          },
+          "title": "Additional Metadata",
+          "type": "array",
+          "format": "core:dl:nested:1.0.0"
+        },
+        "binGridOperation": {
+          "$ref": "#/definitions/binGridOperation",
+          "description": "The affine bin grid operation transform between annotation (I,J) and projected CRS (X,Y).",
+          "title": "Bin Grid Operation",
+          "type": "object"
+        },
+        "classification": {
+          "description": "The seismic3d classification.",
+          "example": [
+            "Post-stack, time-migrated",
+            "post-stack, depth-migrated"
+          ],
+          "title": "Seismic 3D Classification",
+          "type": "string",
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Seismic_Data_Type"
+          ]
+        },
+        "description": {
+          "description": "The comments/remarks about the seismic3d data set.",
+          "example": "A comment or a remark.",
+          "title": "Seismic 3D Comment",
+          "type": "string",
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Remarks",
+            "ocean:SeismicCube.Description"
+          ]
+        },
+        "dateCreated": {
+          "description": "The UTC date time of the seismic3d creation",
+          "example": "2013-03-22T11:16:03Z",
+          "format": "date-time",
+          "title": "Creation Date and Time",
+          "type": "string",
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Insert_Date"
+          ]
+        },
+        "dateModified": {
+          "description": "The UTC date time of the last chart modification",
+          "example": "2013-03-22T11:16:03Z",
+          "format": "date-time",
+          "title": "Last Modification Date and Time",
+          "type": "string",
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Update_Date"
+          ]
+        },
+        "name": {
+          "description": "The name of the seismic3d data set.",
+          "example": "Survey 4 INLINE_1_67_Srv3D_1_8_Original",
+          "title": "Seismic 3D Name",
+          "type": "string",
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Name",
+            "ocean:SeismicCube.Name"
+          ]
+        },
+        "textualFileHeader": {
+          "description": "The textual file header(s), originally the single SEG-Y EBCDIC header (rev 0), or the potentially multiple textual file readers of younger SEG-Y revisions of the original seismic3d data set.",
+          "example": ["A long string representing the EDCDIC header."],
+          "title": "Textual File Header",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "elevationReferenceDepth": {
+          "description": "The vertical (elevation) reference for Z==0.",
+          "$ref": "#/definitions/simpleElevationReference",
+          "title": "Elevation Reference",
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Time_Vertical_Reference.Z_Offset",
+            "ocean:0"
+          ]
+        },
+        "elevationReferenceTime": {
+          "description": "The vertical (elevation) reference for travel-time (TWT==0).",
+          "$ref": "#/definitions/timeElevationReference",
+          "title": "Elevation Reference",
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Time_Vertical_Reference.Z_Offset",
+            "ocean:SeismicCube.OriginalSRD"
+          ]
+        },
+        "binNodePositions": {
+          "description": "2D or 3D bin node positions or example points as an array of AnyCrsGeoJsonFeatureCollections (with CRS context). The feature 'properties' contain the expected [I,J] numbers as defined by the binGridOperation. This information could come from IOGP P6/11 data sets, specifically the B6 records with meta information in header H6,1,0,0.",
+          "items": {
+            "$ref": "#/definitions/anyCrsGeoJsonFeatureCollection"
+          },
+          "title": "2D Example Points with CRS context",
+          "type": "array"
+        },
+        "externalIds": {
+          "description": "An array of identities (e.g. some kind if URL to be resolved in an external data store), which links to external realizations of the same entity.",
+          "format": "link",
+          "items": {
+            "type": "string"
+          },
+          "title": "Array of External IDs",
+          "type": "array"
+        },
+        "originalBulk": {
+          "$ref": "#/definitions/bulkReference",
+          "description": "The original seismic 3d bulk dataset, e.g. the original SEG-Y data set.",
+          "title": "Original Bulk Reference",
+          "type": "object"
+        },
+        "derivedBulk": {
+          "description": "Derived, optimized bulk data sets, e.g. ZGY.",
+          "title": "Derived Bulk References",
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/bulkReference"
+          }
+        },
+        "locationAtIndexZero": {
+          "description": "The location for the index [0,0,0].",
+          "$ref": "#/definitions/anyCrsGeoJsonFeatureCollection",
+          "title": "Cube [0,0,0] Location"
+        },
+        "locationWGS84": {
+          "$ref": "#/definitions/geoJsonFeatureCollection",
+          "description": "A 2D GeoJSON FeatureCollection defining the outline of the data or bin grid area in WGS 84 CRS.",
+          "title": "Cube Outline WGS84",
+          "type": "object"
+        },
+        "perimeters": {
+          "description": "An array of 2D perimeter definitions with CRS context. This information could come from IOGP P6/11 data sets, specifically the M6 records with meta information in header H6,2,0,0.",
+          "items": {
+            "$ref": "#/definitions/anyCrsGeoJsonFeatureCollection"
+          },
+          "title": "2D Perimeter(s) with CRS context",
+          "type": "array"
+        },
+        "rangeAmplitudeMin": {
+          "description": "The actual minimum amplitude value found in the dataset.",
+          "example": [-226153.4, "amplitude"],
+          "title": "Actual Amplitude Minimum",
+          "$ref": "#/definitions/valueWithUnit",
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_2D.Minimum_Amplitude",
+            "ocean:SeismicLine2DCollection.ActualRange.Min"
+          ]
+        },
+        "rangeAmplitudeMax": {
+          "description": "The actual maximum amplitude value found in the dataset.",
+          "example": [232467.8, "amplitude"],
+          "title": "Actual Amplitude Maximum",
+          "$ref": "#/definitions/valueWithUnit",
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_2D.Maximum_Amplitude",
+            "ocean:SeismicLine2DCollection.ActualRange.Max"
+          ]
+        },
+        "rangeInlineIncrement" : {
+          "description": "Inline increment for this seismic3d instance. This value modifies the binGridOperation.binNodeIncrementI.",
+          "example": 1,
+          "title": "Inline Increment",
+          "type": "number"
+        },
+        "rangeInlineStart" : {
+          "description": "First inline number",
+          "example": 1,
+          "title": "First Inline Number",
+          "type": "number",
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.First_I_Line",
+            "ocean:SeismicCube.SpatialLattice.OriginalLattice.Corners.AnnotInline[0]"
+          ]
+        },
+        "rangeInlineStop" : {
+          "description": "Last inline number",
+          "example": 67,
+          "title": "Last Inline Number",
+          "type": "number",
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Last_I_Line",
+            "ocean:SeismicCube.SpatialLattice.OriginalLattice.Corners.AnnotInline[2]"
+          ]
+        },
+        "rangeCrosslineIncrement" : {
+          "description": "Crossline increment for this seismic3d instance. This value modifies the binGridOperation.binNodeIncrementJ.",
+          "example": 1,
+          "title": "Crossline Increment",
+          "type": "number"
+        },
+        "rangeCrosslineStart" : {
+          "description": "First crossline number",
+          "example": 1,
+          "title": "First Crossline Number",
+          "type": "number",
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.First_J_Line",
+            "ocean:SeismicCube.SpatialLattice.OriginalLattice.Corners.AnnotCrossline[0]"
+          ]
+        },
+        "rangeCrosslineStop" : {
+          "description": "Last crossline number",
+          "example": 34,
+          "title": "Last Crossline Number",
+          "type": "number",
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Last_J_Line",
+            "ocean:SeismicCube.SpatialLattice.OriginalLattice.Corners.AnnotCrossline[2]"
+          ]
+        },
+        "seismicProperty": {
+          "description": "The name of the seismic property, e.g. 'Seismic Amplitude'. The actual reference is given in the meta[] block by a metaItem with kind='Measurement'.",
+          "example": "Instantaneous Amplitude",
+          "title": "Seismic Property",
+          "type": "string",
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Dataset_Property_Name",
+            "ocean:SeismicCube.Template.PetrelMeasurement"
+          ]
+        },
+        "storageType": {
+          "description": "The numeric representation of the seismic amplitude samples.",
+          "title": "Storage Type",
+          "type": "string",
+          "example": ["32-BIT", "16-BIT", "8-BIT", "32-BIT FLOAT IBM", "32-BIT FLOAT IEEE"],
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Seismic_Sample_Format",
+            "ocean:SeismicCube.StorageType~"
+          ]
+        },
+        "stackAngleRangeMax": {
+          "description": "The stacking angle range maximum used during processing of this seismic3d data set.",
+          "example": [10.0, "deg"],
+          "title": "Stack Angle Range Maximum",
+          "$ref": "#/definitions/valueWithUnit",
+          "x-slb-aliasProperties": [
+            "ocean:SeismicCube.MetaTags.AngleRange.Max"
+          ]
+        },
+        "stackAngleRangeMin": {
+          "description": "The stacking angle range minimum used during processing of this seismic3d data set.",
+          "example": [0.0, "deg"],
+          "title": "Stack Angle Range Minimum",
+          "$ref": "#/definitions/valueWithUnit",
+          "x-slb-aliasProperties": [
+            "ocean:SeismicCube.MetaTags.AngleRange.Min"
+          ]
+        },
+        "stackAzimuthRangeMax": {
+          "description": "The stacking azimuth range maximum used during processing of this seismic3d data set.",
+          "example": [20.0, "deg"],
+          "title": "Stack Azimuth Range Maximum",
+          "$ref": "#/definitions/valueWithUnit",
+          "x-slb-aliasProperties": [
+            "ocean:SeismicCube.MetaTags.AzimuthRange.Max"
+          ]
+        },
+        "stackAzimuthRangeMin": {
+          "description": "The stacking azimuth range minimum used during processing of this seismic3d data set.",
+          "example": [-20.0, "deg"],
+          "title": "Stack Azimuth Range Minimum",
+          "$ref": "#/definitions/valueWithUnit",
+          "x-slb-aliasProperties": [
+            "ocean:SeismicCube.MetaTags.AzimuthRange.Min"
+          ]
+        },
+        "stackOffsetRangeMax": {
+          "description": "The stacking offset range maximum used during processing of this seismic3d data set.",
+          "example": [3000.0, "ftUS"],
+          "title": "Stack Offset Range Maximum",
+          "$ref": "#/definitions/valueWithUnit",
+          "x-slb-aliasProperties": [
+            "ocean:SeismicCube.MetaTags.OffsetRange.Max"
+          ]
+        },
+        "stackOffsetRangeMin": {
+          "description": "The stacking offset range minimum used during processing of this seismic3d data set.",
+          "example": [0.0, "ftUS"],
+          "title": "Stack Offset Range Minimum",
+          "$ref": "#/definitions/valueWithUnit",
+          "x-slb-aliasProperties": [
+            "ocean:SeismicCube.MetaTags.OffsetRange.Min"
+          ]
+        },
+        "stackSubType": {
+          "description": "The stacking sub-type used during processing of this seismic3d data set.",
+          "example": [
+            "Full",
+            "Partial angle",
+            "Partial offset"
+          ],
+          "title": "Stack Sub-Type",
+          "type": "string",
+          "x-slb-aliasProperties": [
+            "ocean:SeismicCube.MetaTags.StackType"
+          ]
+        },
+        "stackType": {
+          "description": "The stacking type used during processing of this seismic3d data set.",
+          "example": [
+            "Full",
+            "Near",
+            "Near-mid",
+            "Mid",
+            "Mid-far",
+            "Far"
+          ],
+          "title": "Stack Type",
+          "type": "string",
+          "x-slb-aliasProperties": [
+            "ocean:SeismicCube.MetaTags.Stack"
+          ]
+        },
+        "verticalDomain": {
+          "description": "The vertical domain of this seismic3d data set.",
+          "example": "Elevation time (two-way travel time)",
+          "title": "Vertical Domain",
+          "type": "string",
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Domain_Type",
+            "ocean:SeismicCube.Domain"
+          ]
+        },
+        "verticalIncrement": {
+          "description": "The vertical sampling interval of the seismic3d data set.",
+          "example": [-4.0, "ms"],
+          "title": "Vertical Increment",
+          "$ref": "#/definitions/valueWithUnit",
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Sample_Interval",
+            "ocean:SeismicCube.SampleSpacingIJK.Z"
+          ]
+        },
+        "verticalStart": {
+          "description": "The vertical value of the first sample of the seismic3d data set.",
+          "example": [0.0, "ms"],
+          "title": "Vertical Start",
+          "$ref": "#/definitions/valueWithUnit",
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.First_Sample_Offset",
+            "ocean:SeismicCube.Origin.Z"
+          ]
+        },
+        "verticalStop": {
+          "description": "The vertical value of the last sample of the seismic3d data set.",
+          "example": [-3996.0, "ms"],
+          "title": "Vertical Stop",
+          "$ref": "#/definitions/valueWithUnit",
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.First_Sample_Offset + (Seismic_Dataset_3D.Number_Of_Samples-1)*Seismic_Dataset_3D.Sample_Interval",
+            "ocean:SeismicCube.Origin.Z + SeismicCube.SampleSpacingIJK.Z*(SeismicCube.NumSamplesIJK.K-1)"
+          ]
+        },
+        "verticalSampleCount": {
+          "description": "The number of sample in a vertical trace of a seismic3d data set.",
+          "example": 1000,
+          "title": "Vertical Sample Count",
+          "type": "integer",
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Number_Of_Samples",
+            "ocean:SeismicCube.NumSamplesJK.J"
+          ]
+        },
+        "waveType": {
+          "description": "The observed wave type in this seismic3d data set.",
+          "example": "PP",
+          "title": "Wave Type",
+          "type": "string",
+          "x-slb-aliasProperties": [
+            "ocean:SeismicCube.MetaTags.WaveType"
+          ]
+        },
+        "vintage": {
+          "description": "A reference to the 'vintage' of the seismic dataset. This can be a reference to the acquisition or more specific a vintage and seismicProperty combination.",
+          "example": "ST2013-InstantaneousAmplitude",
+          "title": "Vintage",
+          "type": "string"
+        },
+        "relationships": {
+          "description": "The related entities.",
+          "$ref": "#/definitions/relationships",
+          "title": "Relationships"
+        }
+      },
+      "title": "Seismic 3D Data",
+      "type": "object"
+    },
+    "bulkReference": {
+      "description": "",
+      "title": "",
+      "type": "object",
+      "properties": {
+        "type": {
+          "description": "The bulk representation type.",
+          "example": "ZGY",
+          "title": "Type",
+          "type": "string",
+          "x-slb-aliasProperties": [
+            "seabed:Seismic_Dataset_3D.Seismic_Format"
+          ]
+        },
+        "url": {
+          "description": "A URL to the bulk data. The protocol part of the URL does not have to be https, it could be gs:// for GCS or sd:// for seismic store. However file:// should not be used as they are not global.",
+          "example": "sd://SNTC/colors/test.zgy",
+          "title": "Bulk URL",
+          "type": "string"
+        },
+        "size": {
+          "description": "The size of the dataset in bytes.",
+          "example": 1024,
+          "format": "int64",
+          "title": "Dataset Size",
+          "type": "number"
+        }
+      }
+    },
+    "relationships": {
+      "description": "All relationships from this entity.",
+      "properties": {
+        "parentEntity": {
+          "description": "The optional relationship to a container, e.g. a collection (folder concept).",
+          "$ref": "#/definitions/toOneRelationship",
+          "title": "Parent Entity",
+          "x-slb-targetEntity": "collection"
+        },
+        "binGrid": {
+          "description": "The related reference lattice if this entity is a part.",
+          "$ref": "#/definitions/toOneRelationship",
+          "x-slb-targetEntity": "binGrid",
+          "title": "Reference BinGrid"
+        },
+        "seismicSurvey": {
+          "description": "The seismic survey to which this seismic3d cube belongs.",
+          "$ref": "#/definitions/toOneRelationship",
+          "x-slb-targetEntity": "seismicSurvey3d",
+          "title": "Seismic Survey"
+        },
+        "usesAssociations": {
+          "description": "Flag indicating that this entity uses associations to define relationships (potentially large cardinality).",
+          "default": true,
+          "type": "boolean",
+          "x-slb-association": {
+            "parameter": {
+              "type": "association",
+              "relatedItemEntityType": ["activity","seismicLoadingParameters"],
+              "involvementType": "parameter",
+              "description": "The loading parameter set used during initial parsing."
+            },
+            "input": {
+              "type": "association",
+              "relatedItemEntityType": ["activity","seismic3d"],
+              "involvementType": "input",
+              "description": "The input seismic3d data set."
+            },
+            "output": {
+              "type": "association",
+              "relatedItemEntityType": ["activity","seismic3d"],
+              "involvementType": "output",
+              "description": "The output seismic3d data set produced by the activity."
+            }
+          }
+        }
+      },
+      "title": "Relationships",
+      "type": "object"
+    },
+    "additionalMetaItem": {
+      "description": "A named value providing additional meta data to the data set.",
+      "title": "Additional Metadata",
+      "properties": {
+        "name": {
+          "description": "The name of the property.",
+          "title": "Property Name",
+          "type": "string",
+          "example": "SOURCE_MEDIA_NUMBER"
+        },
+        "valueAsString": {
+          "description": "The value represented as a string for indexing purposes.",
+          "example": "XX376856277",
+          "type": "string",
+          "title": "Property Value as String"
+        },
+        "value": {
+          "description": "The value for the given property name, can be any type or null",
+          "example": "XX376856277",
+          "title": "Property Value",
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "array"
+            }
+          ]
+        }
+      }
+    },
+    "binGridOperation": {"$ref": "../definitions/binGridOperation.json"},
+    "defaultDefinitions": {"$ref": "../definitions/defaultDefinitions.json"},
+    "geoJson": {"$ref": "../definitions/geoJson.json"},
+    "anyCrsGeoJson": {"$ref": "../definitions/anyCrsGeoJson.json"},
+    "elevationReferenceDefs": {"$ref": "../definitions/elevationReferenceDefinitions.json"},
+    "elevationReference": {"$ref": "../definitions/elevationReference.json"},
+    "toOneRelationship": {"$ref": "../definitions/toOneRelationship.json"}
+  },
+  "description": "A Seismic 3D cube with a bulk data reference and bin grid definition, i.e. a regular lattice defined on a projected coordinate reference system.", 
+  "properties": {
+    "acl": {
+      "$ref": "#/definitions/tagDictionary", 
+      "description": "The access control tags associated with this entity.", 
+      "title": "Access Control List"
+    }, 
+    "ancestry": {
+      "$ref": "#/definitions/linkList", 
+      "description": "The links to data, which constitute the inputs.", 
+      "title": "Ancestry"
+    }, 
+    "data": {
+      "$ref": "#/definitions/seismic3dData", 
+      "description": "Seismic 3D data container", 
+      "title": "Seismic 3D Data"
+    }, 
+    "id": {
+      "description": "The unique identifier of the entity", 
+      "example": "slb:wke:seismic3d-941e4b31b03e423698b78c4e205864fc",
+      "title": "Entity ID", 
+      "type": "string"
+    }, 
+    "kind": {
+      "default": "slb:wke:seismic3d:1.0.4",
+      "description": "Well-known seismic3d kind specification",
+      "title": "Seismic 3D Kind", 
+      "type": "string"
+    }, 
+    "legal": {
+      "$ref": "#/definitions/legal", 
+      "description": "The entity's legal tags.",
+      "title": "Legal Tags"
+    }, 
+    "meta": {
+      "description": "The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions (persistableReference)",
+      "items": {
+        "$ref": "#/definitions/metaItem"
+      },
+      "title": "Frame of Reference Meta Data",
+      "type": "array"
+    },
+    "type": {
+      "description": "The reference entity type as declared in common:metadata:entity:*.",
+      "title": "Entity Type", 
+      "type": "string"
+    }, 
+    "version": {
+      "description": "The version number of this seismic3d data set; set by the framework.",
+      "example": 1040891613125385,
+      "format": "int64",
+      "title": "Seismic 3D Version Number", 
+      "type": "number"
+    }
+  }, 
+  "title": "Seismic 3D", 
+  "type": "object"
+}

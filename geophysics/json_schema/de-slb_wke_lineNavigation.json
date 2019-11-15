@@ -1,0 +1,117 @@
+{
+  "kind": "slb:wke:lineNavigation:1.0.0", 
+  "schema": [
+    {
+      "kind": "string", 
+      "path": "classification"
+    }, 
+    {
+      "kind": "datetime", 
+      "path": "dateCreated"
+    }, 
+    {
+      "kind": "datetime", 
+      "path": "dateModified"
+    }, 
+    {
+      "kind": "string", 
+      "path": "description"
+    }, 
+    {
+      "kind": "string", 
+      "path": "elevationReferenceDepth.elevationFromMsl.unitKey"
+    }, 
+    {
+      "kind": "double", 
+      "path": "elevationReferenceDepth.elevationFromMsl.value"
+    }, 
+    {
+      "kind": "string", 
+      "path": "elevationReferenceDepth.name"
+    }, 
+    {
+      "kind": "string", 
+      "path": "elevationReferenceTime.elevationFromMsl.unitKey"
+    }, 
+    {
+      "kind": "double", 
+      "path": "elevationReferenceTime.elevationFromMsl.value"
+    }, 
+    {
+      "kind": "string", 
+      "path": "elevationReferenceTime.name"
+    }, 
+    {
+      "kind": "string", 
+      "path": "elevationReferenceTime.replacementVelocity.unitKey"
+    }, 
+    {
+      "kind": "double", 
+      "path": "elevationReferenceTime.replacementVelocity.value"
+    }, 
+    {
+      "kind": "[]link", 
+      "path": "externalIds"
+    }, 
+    {
+      "kind": "[]double", 
+      "path": "locationWGS84.bbox"
+    }, 
+    {
+      "kind": "string", 
+      "path": "locationWGS84.type"
+    }, 
+    {
+      "kind": "string", 
+      "path": "name"
+    }, 
+    {
+      "kind": "[]double", 
+      "path": "originalGeometry.bbox"
+    }, 
+    {
+      "kind": "string", 
+      "path": "originalGeometry.persistableReferenceCrs"
+    }, 
+    {
+      "kind": "string", 
+      "path": "originalGeometry.persistableReferenceUnitZ"
+    }, 
+    {
+      "kind": "string", 
+      "path": "originalGeometry.type"
+    }, 
+    {
+      "kind": "double", 
+      "path": "relationships.parentEntity.confidence"
+    }, 
+    {
+      "kind": "link", 
+      "path": "relationships.parentEntity.id"
+    }, 
+    {
+      "kind": "string", 
+      "path": "relationships.parentEntity.name"
+    }, 
+    {
+      "kind": "long", 
+      "path": "relationships.parentEntity.version"
+    }, 
+    {
+      "kind": "double", 
+      "path": "relationships.seismicSurvey.confidence"
+    }, 
+    {
+      "kind": "link", 
+      "path": "relationships.seismicSurvey.id"
+    }, 
+    {
+      "kind": "string", 
+      "path": "relationships.seismicSurvey.name"
+    }, 
+    {
+      "kind": "long", 
+      "path": "relationships.seismicSurvey.version"
+    }
+  ]
+}

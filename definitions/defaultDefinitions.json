@@ -1,0 +1,21 @@
+{
+  "x-slb-removeParent": "This is a tag property to post-process the JSON schema after merging.",
+  "tagDictionary": {
+    "$ref": "../definitions/tagDictionary.json"
+  },
+  "legal": {
+    "$ref": "../definitions/legal.json"
+  },
+  "linkList": {
+    "$ref": "../definitions/linkList.json"
+  },
+  "metaItem": {
+    "$ref": "../definitions/metaItem.json"
+  },
+  "valueWithUnit": {
+    "$ref": "../definitions/valueWithUnit.json"
+  },
+  "valueArrayWithUnit": {
+    "$ref": "../definitions/valueArrayWithUnit.json"
+  }
+}

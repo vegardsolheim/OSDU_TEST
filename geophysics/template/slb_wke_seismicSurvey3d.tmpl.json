@@ -1,0 +1,189 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "seismicSurvey3dData": {
+      "description": "The seismic survey 3d data container.",
+      "properties": {
+        "areaCalculated": {
+          "description": "The calculated are covered by the survey. This value is calculated during the loading of the survey.",
+          "example": [0.60005876385, "mi2"],
+          "title": "Nominal Area",
+          "$ref": "#/definitions/valueWithUnit"
+        },
+        "areaNominal": {
+          "description": "The nominal area covered by the survey. This value is usually entered by the end user.",
+          "example": [0.6, "mi2"],
+          "title": "Nominal Area",
+          "$ref": "#/definitions/valueWithUnit"
+        },
+        "areaName": {
+          "description": "Area where the survey has been conducted. Examples: \"Gulf of MEXICO\", \"North Sea\" , \"Western Australia\" etc.",
+          "example": "Offshore West Louisiana",
+          "title": "Area Name",
+          "type": "string"
+        },
+        "countryName": {
+          "description": "Name of the Country associated with this survey.",
+          "example": "United States of America",
+          "title": "Country Name",
+          "type": "string"
+        },
+        "prospectName": {
+          "description": "Prospect name for the survey. This further identifies the survey region.",
+          "example": "LA-W",
+          "title": "Prospect Name",
+          "type": "string"
+        },
+        "projectName": {
+          "description": "Project name given for the seismic survey at the time of acquisition.",
+          "example": "LA-W-ST2018",
+          "title": "Project Name",
+          "type": "string"
+        },
+        "classification": {
+          "description": "The well-known entity classification code.",
+          "example": [
+            "Seismic Survey 3D",
+            "Raw Seismic Survey 3D"
+          ],
+          "title": "Seismic Survey 3D Classification",
+          "type": "string"
+        },
+        "dateCreated": {
+          "description": "The UTC date time of the entity record creation",
+          "example": "2013-03-22T11:16:03Z",
+          "format": "date-time",
+          "title": "Creation Date and Time",
+          "type": "string"
+        },
+        "dateModified": {
+          "description": "The UTC date time of the last entity record modification",
+          "example": "2013-03-22T11:16:03Z",
+          "format": "date-time",
+          "title": "Last Modification Date and Time",
+          "type": "string"
+        },
+        "name": {
+          "description": "The name of the seismic survey 3d.",
+          "example": "ST2013-L",
+          "title": "Seismic Survey 3D Name",
+          "type": "string"
+        },
+        "description": {
+          "description": "A text describing the entity.",
+          "example": "An example further describing this seismic survey 3d example.",
+          "title": "Entity Description",
+          "type": "string"
+        },
+        "externalIds": {
+          "description": "An array of identities (e.g. some kind if URL to be resolved in an external data store), which links to external realizations of the same entity.",
+          "format": "link",
+          "items": {
+            "type": "string"
+          },
+          "title": "Array of External IDs",
+          "type": "array"
+        },
+        "locationWGS84": {
+          "$ref": "#/definitions/geoJsonFeatureCollection",
+          "description": "The survey's outline in WGS 84 latitude and longitude.",
+          "title": "WGS 84 Entity Location",
+          "type": "object"
+        },
+        "originalGeometry": {
+          "$ref": "#/definitions/anyCrsGeoJsonFeatureCollection",
+          "description": "The potentially simplified line navigation as multi-linestring geometry in a AnyCrsGeoJSON FeatureCollection. It is expected to contain one or more AnyCrsGeoJSON AnyCrsLineString/AnyCrsMultiLineString Features with the original spatial context. The 'properties' contain additional information like shot point and cdp numbers.",
+          "title": "Original Line Navigation Geometry",
+          "type": "object"
+        },
+        "relationships": {
+          "description": "The related entities.",
+          "$ref": "#/definitions/relationships",
+          "title": "Relationships"
+        }
+      },
+      "title": "Seismic Survey 3D Data",
+      "type": "object"
+    },
+    "relationships": {
+      "description": "All relationships from this entity.",
+      "properties": {
+        "binGrid": {
+          "description": "The related reference lattice for this seismic survey. All related seismic3d must be lattice-node compatible.",
+          "$ref": "#/definitions/toOneRelationship",
+          "x-slb-targetEntity": "binGrid",
+          "title": "Reference BinGrid"
+        },
+        "parentEntity": {
+          "description": "The optional relationship to a container, e.g. a collection (folder concept).",
+          "$ref": "#/definitions/toOneRelationship",
+          "title": "Parent Entity",
+          "x-slb-targetEntity": "collection"
+        }
+      },
+      "title": "Relationships",
+      "type": "object"
+    },
+    "defaultDefinitions": {"$ref": "../definitions/defaultDefinitions.json"},
+    "toOneRelationship": {"$ref": "../definitions/toOneRelationship.json"},
+    "geoJson": {"$ref": "../definitions/geoJson.json"},
+    "anyCrsGeoJson": {"$ref": "../definitions/anyCrsGeoJson.json"}
+  },
+  "description": "A seismic 3D survey is a way of collecting data at regularly spaced intervals. It defines the geometry of the locations representing equally spaced intervals of an area.",
+  "properties": {
+    "acl": {
+      "$ref": "#/definitions/tagDictionary",
+      "description": "The access control tags associated with this entity.",
+      "title": "Access Control List"
+    },
+    "ancestry": {
+      "$ref": "#/definitions/linkList",
+      "description": "The links to data, which constitute the inputs.",
+      "title": "Ancestry"
+    },
+    "data": {
+      "$ref": "#/definitions/seismicSurvey3dData",
+      "description": "Empty entity data container",
+      "title": "Seismic Survey 3D Data"
+    },
+    "id": {
+      "description": "The unique identifier of the entity",
+      "example": "slb:wke:seismicSurvey3d-62d8fe58-c044-537a-b354-7f3f8e860421",
+      "title": "Entity ID",
+      "type": "string"
+    },
+    "kind": {
+      "default": "slb:wke:seismicSurvey3d:1.0.0",
+      "description": "Well-known seismicSurvey3d kind specification",
+      "title": "Seismic Survey 3D Kind",
+      "type": "string"
+    },
+    "legal": {
+      "$ref": "#/definitions/legal",
+      "description": "The entity's legal tags.",
+      "title": "Legal Tags"
+    },
+    "meta": {
+      "description": "The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions (persistableReference)",
+      "items": {
+        "$ref": "#/definitions/metaItem"
+      },
+      "title": "Frame of Reference Meta Data",
+      "type": "array"
+    },
+    "type": {
+      "description": "The reference entity type as declared in common:metadata:entity:*.",
+      "title": "Entity Type",
+      "type": "string"
+    },
+    "version": {
+      "description": "The version number of this seismicSurvey3d; set by the framework.",
+      "example": "1040831213916585",
+      "format": "int64",
+      "title": "Version Number",
+      "type": "number"
+    }
+  },
+  "title": "Seismic Survey 3D",
+  "type": "object"
+}

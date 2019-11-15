@@ -1,0 +1,36 @@
+{
+  "acl": {
+    "owners": [
+      "data.default.owners@slb.p4d.cloud.slb-ds.com"
+    ], 
+    "viewers": [
+      "data.default.viewers@slb.p4d.cloud.slb-ds.com"
+    ]
+  }, 
+  "ancestry": {
+    "parents": []
+  }, 
+  "data": {
+    "classification": "3D SEG-Y Seismic Loading Parameters WesternGeco", 
+    "dateCreated": "2013-03-22T11:16:03Z", 
+    "dateModified": "2013-03-22T11:16:03Z", 
+    "description": "SEG-Y loading parameters for WesternGeco 3D multi-client surveys.", 
+    "name": "WesternGeco Multi-Client"
+  }, 
+  "id": "slb:wke:seismicLoadingParameters-a583a201-6d96-5007-be4d-142fc920340d", 
+  "kind": "slb:wke:seismicLoadingParameters:1.0.0", 
+  "legal": {
+    "legaltags": [
+      "slb-NO-Testdata"
+    ], 
+    "otherRelevantDataCountries": [
+      "US", 
+      "BE", 
+      "NO", 
+      "IN"
+    ]
+  }, 
+  "meta": [], 
+  "type": "seismicLoadingParameters", 
+  "version": 1040831213916585
+}

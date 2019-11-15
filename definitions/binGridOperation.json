@@ -1,0 +1,108 @@
+{
+  "description": "Affine transform (EPSG 1049, 9666) from a projected coordinate reference system 'NativeProjectCrs' to a bin grid (aka grid lattice).",
+  "properties": {
+    "binGridOriginEasting": {
+      "description": "The value of the map grid Easting at the bin grid definition point. The unit is derived from from the CRS; look up via 'frameOfReference.crs'.",
+      "example": 1276435.303276529,
+      "title": "Bin Grid Origin Easting",
+      "type": "number",
+      "x-slb-measurement": "Length"
+    },
+    "binGridOriginI": {
+      "description": "The value of the I-axis coordinate at the bin grid definition point. The I-axis is rotated 90 degrees clockwise from the J-axis for transformationMethodNumber=9666 or rotated counter-clockwise from the J-axis for transformationMethodNumber=1049.",
+      "example": 1.0,
+      "title": "Bin Grid Origin I",
+      "type": "number"
+    },
+    "binGridOriginJ": {
+      "description": "The value of the J-axis coordinate at the bin grid definition point.",
+      "example": 1.0,
+      "title": "Bin Grid Origin J",
+      "type": "number"
+    },
+    "binGridOriginNorthing": {
+      "description": "The value of the map grid Northing at the bin grid definition point. The unit is derived from from the CRS; look up via 'frameOfReference.crs'.",
+      "example": 242030.60606052607,
+      "title": "Bin Grid Origin Northing",
+      "type": "number",
+      "x-slb-measurement": "Length"
+    },
+    "binGridScaleFactor": {
+      "description": "The point scale factor of the map grid coordinate reference system at a point within the bin grid. Generally either the bin grid origin or the centre of the bin grid will be the chosen point.",
+      "example": 1.0,
+      "title": "Bin Grid Scale Factor",
+      "type": "number"
+    },
+    "binNodeIncrementI": {
+      "description": "The numerical increment between successive bin nodes on the I-axis.",
+      "example": 1.0,
+      "title": "Bin Node Increment I-Axis",
+      "type": "number"
+    },
+    "binNodeIncrementJ": {
+      "description": "The numerical increment between successive bin nodes on the J-axis.",
+      "example": 1.0,
+      "title": "Bin Node Increment J-Axis",
+      "type": "number"
+    },
+    "binWidthI": {
+      "description": "The nominal separation of bin nodes on the bin grid I-axis. (Note: the actual bin node separation is the product of the nominal separation and the scale factor of the bin grid). The unit is derived from from the CRS; look up via 'frameOfReference.crs'.",
+      "example": 60.0,
+      "title": "Bin Width I-Axis",
+      "type": "number",
+      "x-slb-measurement": "Length"
+    },
+    "binWidthJ": {
+      "description": "The nominal separation of bin nodes on the bin grid J-axis. (Note: the actual bin node separation is the product of the nominal separation and the scale factor of the bin grid). The unit is derived from from the CRS; look up via 'frameOfReference.crs'.",
+      "example": 120.0,
+      "title": "Bin Width J-Axis",
+      "type": "number",
+      "x-slb-measurement": "Length"
+    },
+    "crsKey": {
+      "default": "NativeProjectedCrs",
+      "description": "The 'NativeProjectCrs' (found in frameOfReferences.crs.crsKey) defining the target projected CRS.",
+      "enum": [
+        "NativeProjectedCrs"
+      ],
+      "title": "Target NativeProjectCrs",
+      "type": "string"
+    },
+    "unitKeyBearing": {
+      "description": "The unitKey (found in frameOfReferences.units.unitKey) defining the length unit for 'mapGridBearingJ'.",
+      "default": "dega",
+      "title": "Unit Key Bearing",
+      "type": "string"
+    },
+    "mapGridBearingJ": {
+      "description": "The orientation of the bin grid J-axis measured clockwise from map grid north.",
+      "example": 206.58367335226012,
+      "title": "Map Bearing J-Axis",
+      "type": "number",
+      "x-slb-measurement": "Plane_Angle"
+    },
+    "transformationMethodNumber": {
+      "description": "The EPSG code number for the transformation method. Code=9666: bin grid I-axis is rotated 90 degrees clockwise from the J-axis when viewed from above the plane containing the two axes; Code=1049: bin grid I-axis is rotated 90 degrees counter-clockwise from the J-axis when viewed from above the plane containing the two axes.",
+      "example": 9666,
+      "enum": [1049, 9666],
+      "title": "Transformation Method Number",
+      "type": "number"
+    }
+  },
+  "required": [
+    "binGridOriginI",
+    "binGridOriginJ",
+    "binGridOriginEasting",
+    "binGridOriginNorthing",
+    "binGridScaleFactor",
+    "binWidthI",
+    "binWidthJ",
+    "mapGridBearingJ",
+    "binNodeIncrementI",
+    "binNodeIncrementJ",
+    "transformationMethodNumber",
+    "crsKey"
+  ],
+  "title": "Bin Grid Operation (1049, 9666)",
+  "type": "object"
+}
