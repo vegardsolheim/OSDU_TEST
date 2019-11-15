@@ -1,6 +1,6 @@
 ## Initial Entities for Well Delivery
 These files constitue the initial work for Tubulars for Well Delivery. Other objects being worked on include, but are not limited to
-    Well, Rig, WellheadAndBOP, Risk, DrillingActivity, Section, BHA_Run
+    Well, Rig, WellheadAndBOP, Risk, DrillingActivity, Section, BHA_Run ...
 
 ## Structure of the Drilling area:
 * `template` contains the templates for the well-known entities. ***These***
