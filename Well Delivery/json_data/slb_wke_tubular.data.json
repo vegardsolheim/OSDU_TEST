@@ -1,0 +1,66 @@
+{
+  "acl": {
+    "owners": [
+      "data.default.owners@slb.p4d.cloud.slb-ds.com"
+    ], 
+    "viewers": [
+      "data.default.viewers@slb.p4d.cloud.slb-ds.com"
+    ]
+  }, 
+  "ancestry": {
+    "parents": []
+  }, 
+  "data": {
+    "classification": "Curated Tubular", 
+    "dateCreated": "2013-03-22T11:16:03Z", 
+    "dateModified": "2013-03-22T11:16:03Z", 
+    "description": "An example further describing this tubular example.", 
+    "existenceKind": "actual", 
+    "hasFloatValve": false, 
+    "hasNuclearSource": false, 
+    "maxHoleDiameter": {
+      "unitKey": "in", 
+      "value": 12.25
+    }, 
+    "name": "Tubular", 
+    "relationships": {
+      "wellbore": {
+        "id": "slb:wke:wellbore-d15547ba-9809-5cf2-b3b2-79d6ef40c41c"
+      }
+    }, 
+    "tubularAssemblyType": "drilling"
+  }, 
+  "id": "slb:wke:tubular-b3747ed2-4152-45d5-a6a2-1d594bef4277", 
+  "kind": "slb:wks:tubular:1.0.0", 
+  "legal": {
+    "legaltags": [
+      "slb-NO-Testdata"
+    ], 
+    "otherRelevantDataCountries": [
+      "US", 
+      "BE", 
+      "NO", 
+      "IN"
+    ]
+  }, 
+  "meta": [
+    {
+      "kind": "Unit", 
+      "name": "in", 
+      "persistableReference": "{\"scaleOffset\":{\"scale\":0.0254,\"offset\":0.0},\"symbol\":\"in\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+      "propertyNames": [
+        "maxHoleDiameter.value"
+      ]
+    }, 
+    {
+      "kind": "DateTime", 
+      "name": "datetime", 
+      "persistableReference": "{\"format\":\"yyyy-MM-ddThh:mm:ssZ\",\"timeZone\":\"UTC\",\"type\":\"DTM\"}", 
+      "propertyNames": [
+        "dateCreated", 
+        "dateModified"
+      ]
+    }
+  ], 
+  "version": 2934002408424060
+}
