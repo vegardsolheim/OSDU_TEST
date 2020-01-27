@@ -15,7 +15,10 @@
     },
     "ProjectNames": {
       "description": "The history of Project names, codes, and other business identifiers.",
-      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames"
+      "type": "array",
+      "items": {
+         "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames"
+         }
     },
     "ProjectTypeID": {
       "description": "The identifier of a reference value for a kind of business project, such as Seismic Acquisition, Seismic Processing, Seismic Interpretation.",
@@ -64,22 +67,13 @@
          }
       }
     },
-    "Contracts": {
+    "ContractIDs": {
       "description": "References to applicable agreements in external contract database system of record.",
       "type": "array",
       "items": {
-         "type": "object",
-         "properties": {
-            "ContractID": {
-               "description": "Identifier of an agreement in outside system.",
-               "type": "string"
-            },
-            "ContractSystem": {
-               "description": "Name of outside contract database.",
-               "type": "string"
-            }
+         "type": "string",
+         "pattern": "srn:master-data/Agreement:[^:]+:[0-9]*"
          }
-      }
     },
     "Operator": {
       "description": "The organisation which controlled the conduct of the project.",
@@ -136,13 +130,24 @@
       "description": "A spatial geometry object that indicates the area of operation or interest for a Project.",
       "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractSpatialLocation/1"
     },
-    "GeopoliticalAreas": {
+    "GeoContext": {
        "description": "List of named areas applicable to the area of interest of the Project.",
        "type": "array",
-       "items": {
-          "type": "string",
-          "pattern": "srn:master-data/GeopoliticalEntity:[A-Za-z0-9-]+:[0-9]*"
-       }
+        "items": {
+           "type": "object",
+           "properties": {
+              "GeoPoliticalEntityID": {
+                 "type": "string",
+                 "description": "Reference to GeopoliticalEntity.",
+                 "pattern": "srn:master-data/GeoPoliticalEntity:[^/:]+:[0-9]*$"
+                 },
+               "GeoPoliticalEntityTypeID": {
+                  "type": "string",
+                  "description": "The kind of area such as Country or Block, duplicated here from GeoPoliticalEntity object for application convenience.",
+                  "pattern": "srn:reference-data/GeopoliticalEntityType:[^/:]+:[0-9]*$"
+                  }
+              }
+           }
     },
     "ProjectSpecification": {
       "description": "General parameters defining the configuration of the Project.  In the case of a seismic acquisition project it is like receiver interval, source depth, source type.  In the case of a processing project, it is like replacement velocity, reference datum above mean sea level.",
