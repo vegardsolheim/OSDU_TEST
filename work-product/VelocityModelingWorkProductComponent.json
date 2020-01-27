@@ -53,17 +53,6 @@
         "type": "string",
         "pattern": "srn:reference-data/ResourceSecurityClassification:[^/:]+:[0-9]*$"
     },
-    "DataEntitlementContracts":
-    {
-        "description": "The Contracts that determine the entitlements of the data",
-        "type": "array",
-        "items":
-        {
-            "description": "element of the Contracts array, i.e., a single contract",
-            "type": "string",
-            "pattern": "srn:master-data/DataEntitlementContract:[^/:]+:[0-9]*$"
-        }
-    },
         "Data":
         {
             "type": "object",
@@ -221,7 +210,7 @@
                         {
                             "type": "string",
                             "pattern": "srn:reference-data/SeismicDomainType:[^/:]+:[0-9]*$",
-                            "description": "Vertical domain of faults.  E.g. Time, Depth."
+                            "description": "Vertical domain of velocities.  E.g. Time, Depth."
                         },                        
                         "SeismicDomainUOM":
                         {
