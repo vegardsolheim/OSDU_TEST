@@ -35,6 +35,14 @@
                                     }
                                 }
                             }
+                        },
+                        "IsExtendedLoad":{
+                            "type": "boolean",
+                            "description": "A flag that indicates if the work product comnponent is undergoing an extended load.  It reflects the fact that the work product component is in an early stage and may be updated before finalization."
+                        },
+                        "IsDiscoverable":{
+                            "type": "boolean",
+                            "description": "A flag that indicates if the work product component is searchable, which means covered in the search index."
                         }
                     }
                 }
