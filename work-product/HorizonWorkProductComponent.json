@@ -64,17 +64,6 @@
             "type": "string",
             "pattern": "srn:reference-data/ResourceSecurityClassification:[^/:]+:[0-9]*$"
         },
-        "DataEntitlementContracts": 
-        {
-            "description": "The Contracts that determine the entitlements of the data",
-            "type": "array",
-            "items":
-            {
-                "description": "element of the Contracts array, i.e., a single contract",
-                "type": "string",
-                "pattern": "srn:master-data/DataEntitlementContract:[^/:]+:[0-9]*$"
-            }
-        },    
         "Data": 
         {
             "type": "object",
@@ -126,29 +115,29 @@
                                 "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$",
                                 "description": "Unit of measurement for vertical domain"
                             },                        
-                            "StorageDatumNumber":
+                            "VerticalDatumOffset":
                             {
                                 "type": "number",
                                 "description": "Vertical reference datum points are stored in"
                             },
-                            "StorageDatumUOM":
+                            "VerticalDatumUOM":
                             {
                                 "type": "string",
                                 "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$",
                                 "description": "Unit of Measurement for vertical reference datum points are stored in"
                             },
-                            "VerticalReferenceStorageDatumTypeID":
+                            "VerticalReferenceDatumTypeID":
                             {
                                 "type": "string",
                                 "pattern": "srn:reference-data/VerticalReferenceDatumType:[^/:]+:[0-9]*$",
                                 "description": "Identifies a vertical reference datum type. E.g. mean sea level, ground level, sea level."
                             },
-                            "StorageReplacementVelocity":
+                            "ReplacementVelocity":
                             {
                                 "type": "number",
                                 "description": "Value used to produce vertical static shifts in data"
                             },
-                            "StorageReplacementVelocityUOM":
+                            "ReplacementVelocityUOM":
                             {
                                 "type": "string",
                                 "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$",
@@ -168,7 +157,7 @@
                             "GeologicalUnitAgeYear":
                             {
                                 "type": "string",
-                                "description": "Age of Geologic unit (geochronological)"
+                                "description": "Age of Geologic unit (geochronological).  Number expected but is a string type to be consistent with wellbore marker."
                             },
                             "GeologicalUnitAgePeriod":
                             {
@@ -234,22 +223,22 @@
                                 "pattern": "srn:work-product-component/SeismicBinGrid:[^/:]+:[0-9]*$",
                                 "description": "the Bin Grid of the Horizon when coordinates are specified in seismic bin inline/crossline."
                             },
-                            "MinInline":
+                            "InlineMin":
                             {
                                 "type": "number",
                                 "description": "Smallest inline picked in surface."
                             },
-                            "MaxInline":
+                            "InlineMax":
                             {
                                 "type": "number",
                                 "description": "Largest inline picked in surface."
                             },
-                            "MinCrossline":
+                            "CrosslineMin":
                             {
                                 "type": "number",
                                 "description": "Smallest crossline picked in surface."
                             },
-                            "MaxCrossline":
+                            "CrosslineMax":
                             {
                                 "type": "number",
                                 "description": "Largest crossline picked in surface."
