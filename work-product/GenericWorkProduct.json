@@ -66,19 +66,105 @@
                 "type": "string",
                 "pattern": "srn:work-product-component/[A-Za-z]+:[^/:]+:[0-9]*$"
               }
-            }
+            },
+            "IsExtendedLoad":
+            {
+                "type": "boolean",
+                "description": "A flag that indicates if the work product is undergoing an extended load.  It reflects the fact that the work product is in an early stage and may be updated before finalization."
+            },
+            "IsDiscoverable":
+            {
+                "type": "boolean",
+                "description": "A flag that indicates if the work product is searchable, which means covered in the search index."
+            }            
           }
         },
         "IndividualTypeProperties": {
-          "allOf": [
-            {
-              "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractWorkProduct/1"
-            },
-            {
               "type": "object",
-              "properties": {}
-            }
-          ]
+              "properties": {
+                    "Name":
+                    {
+                        "type": "string",
+                        "description": "Name of the instance of Work Product - could be a shipment number."
+                    },
+                    "Description":
+                    {
+                        "type": "string",
+                        "description": "Description of the purpose of the work product."
+                    },
+                    "CreationDateTime":
+                    {
+                        "type": "string",
+                        "format": "date-time",
+                        "description": "Date that a resource (work  product here) is formed outside of OSDU before loading (e.g. publication date, work product delivery package assembly date)."
+                    },
+                    "Tags":
+                    {
+                        "type": "array",
+                        "description": "Array of key words to identify the work product, especially to help in search.",
+                        "items":
+                        {
+                            "type": "string"
+                        }
+                    }, 
+                    "SpatialPoint":
+                    {
+                        "description": "A centroid point that reflects the locale of the content of the work product (location of the subject matter).",
+                        "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractSpatialLocation/1"
+                    },
+                    "SpatialArea":
+                    {
+                        "description": "A polygon boundary that reflects the locale of the content of the work product (location of the subject matter).",
+                        "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractSpatialLocation/1"
+                    },
+                    "SubmitterName":
+                    {
+                        "type": "string",
+                        "description": "Name of the person that first submitted the work product package to OSDU."
+                    },
+                    "BusinessActivities":
+                    {
+                        "type": "array",
+                        "description": "Array of business processes/workflows that the work product has been through (ex. well planning, exploration).",
+                        "items":
+                        {
+                            "type": "string",
+                            "description": "Business Activity"
+                        }
+                    },
+                    "AuthorIDs":
+                    {
+                        "type": "array",
+                        "description": "Array of Authors' names of the work product.  Could be a person or company entity.",
+                        "items":
+                        {
+                            "type": "string"
+                        }
+                    },
+                    "LineageAssertions":
+                    {
+                        "type": "array",
+                        "description": "Defines relationships with other objects upon which the work product depends.",
+                        "items":
+                        {
+                            "type": "object",
+                            "properties":
+                            {
+                                "ID": 
+                                {
+                                    "type": "string",
+                                    "pattern": "srn:[-A-Za-z]/[A-Za-z]+:[^/:]+:[0-9]*$"
+                                },
+                                "RelationshipType":
+                                {
+                                    "type": "string",
+                                    "pattern": "PREDECESSOR|SOURCE|REFERENCE"
+                                }
+                            
+                            }
+                        }
+                    }
+              }
         },
         "ExtensionProperties": {
           "type": "object",
