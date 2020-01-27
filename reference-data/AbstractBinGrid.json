@@ -7,7 +7,7 @@
   {
     "BinGridName": 
     {
-      "description": "Name of bin grid (e.g., PGS_TRITION_PHII_2016)",
+      "description": "Name of bin grid (e.g., GEOCO_GREENCYN_PHV_2012).  Probably the name as it exists in a separate corporate store if OSDU is not main system.",
       "type": "string"
     },
     "BinGridTypeID": 
@@ -18,12 +18,12 @@
     },
     "SourceBinGridID": 
     {
-      "description": "Identifier of the source bin grid as stored in a corporate database/application",
+      "description": "Identifier of the source bin grid as stored in a corporate database/application if OSDU is not main system.",
       "type": "integer"
     },
     "SourceBinGridAppID": 
     {
-      "description": "Identifier (name) of the corporate database/application that stores the source bin grid definitions",
+      "description": "Identifier (name) of the corporate database/application that stores the source bin grid definitions if OSDU is not main system.",
       "type": "string"
     },
     "GeoContext": 
@@ -64,7 +64,7 @@
       {
         "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractCoordinates/1"
       },
-      "description":"Array of 4 corner points bin grid local coordinates: Point A (min inline, min crossline); Point B (min inline, max crossline); Point C (max inline, min crossline); Point D (max inline, max crossline).  If Point D is not given and BinGridDefinitionMethodTypeID=4, it must be supplied, with its spatial location, before ingestion to create a parallelogram in map coordinate space.  Note correspondence of inline=x, crossline=y."
+      "description":"Array of 4 corner points for bin grid in local coordinates: Point A (min inline, min crossline); Point B (min inline, max crossline); Point C (max inline, min crossline); Point D (max inline, max crossline).  If Point D is not given and BinGridDefinitionMethodTypeID=4, it must be supplied, with its spatial location, before ingestion to create a parallelogram in map coordinate space.  Note correspondence of inline=x, crossline=y."
     },
     "ABCDBinGridSpatialLocation":
     {
