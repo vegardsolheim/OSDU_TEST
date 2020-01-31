@@ -237,7 +237,6 @@
                         "FloatingDatumIndicator":
                         {
                             "type": "boolean",
-                            "pattern": "srn:reference-data/VelocityAnalysisMethod:[^/:]+:[0-9]*$",
                             "description": "Boolean to show that datum reference is not a constant.  Any description or horizon information must be described in model file(s)."
                         },                           
                         "VerticalDatumOffset":
