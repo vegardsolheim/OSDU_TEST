@@ -428,7 +428,7 @@
                                     {
                                         "type": "string",
                                         "description": "The observed wave mode type in this trace data set (P, Sv, etc)."
-                                        "pattern": "srn:reference-data/StackSubType:[^/:]+:[0-9]*$"
+                                        "pattern": "srn:reference-data/SeismicWaveType:[^/:]+:[0-9]*$"
                                     }
                                 }
                             }
