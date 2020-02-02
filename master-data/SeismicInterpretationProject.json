@@ -58,8 +58,7 @@
       "properties": {
         "GroupTypeProperties": {
           "type": "object",
-          "properties": {
-          }
+          "properties": {}
         },
         "IndividualTypeProperties": {
           "allOf": [
@@ -80,8 +79,7 @@
         },
         "ExtensionProperties": {
           "type": "object",
-          "properties": {
-          }
+          "properties": {}
         }
       }
     }

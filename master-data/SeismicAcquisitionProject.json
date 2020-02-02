@@ -58,8 +58,7 @@
       "properties": {
         "GroupTypeProperties": {
           "type": "object",
-          "properties": {
-          }
+          "properties": {}
         },
         "IndividualTypeProperties": {
           "allOf": [
@@ -75,105 +74,105 @@
                   "pattern": "srn:reference-data/SeismicGeometryType:[^:]+:[0-9]*"
                 },
                 "AreaCalculated": {
-                   "description": "The calculated are covered by the survey. This value is calculated during the loading of the survey.",
-                   "type": "number"
-                   },
+                  "description": "The calculated are covered by the survey. This value is calculated during the loading of the survey.",
+                  "type": "number"
+                },
                 "AreaNominal": {
-                   "description": "The nominal area covered by the survey. This value is usually entered by the end user.",
-                   "type": "number"
-                   },
+                  "description": "The nominal area covered by the survey. This value is usually entered by the end user.",
+                  "type": "number"
+                },
                 "ShotpointIncrementDistance": {
-                    "type": "number",
-                    "description": "Horizontal distance between shotpoint locations"
+                  "type": "number",
+                  "description": "Horizontal distance between shotpoint locations"
                 },
                 "ShotpointIncrementDistanceUOM": {
-                    "type": "string",
-                    "description": "Unit of measure for shotpoint increment",
-                    "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
+                  "type": "string",
+                  "description": "Unit of measure for shotpoint increment",
+                  "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
                 },
                 "SourceTypeID": {
-                    "type": "string",
-                    "description": "Seismic Source type. E.g.: Airgun, Vibroseis, Dynamite,Watergun",
-                    "pattern": "srn:reference-data/SeismicSourceType:[^/:]+:[0-9]*$"
+                  "type": "string",
+                  "description": "Seismic Source type. E.g.: Airgun, Vibroseis, Dynamite,Watergun",
+                  "pattern": "srn:reference-data/SeismicSourceType:[^/:]+:[0-9]*$"
                 },
                 "SourceArrayCount": {
-                    "type": "integer",
-                    "description": "Number of sources"
+                  "type": "integer",
+                  "description": "Number of sources"
                 },
                 "SourceArraySeparationDistance": {
-                    "type": "number",
-                    "description": "Distance between Sources"
+                  "type": "number",
+                  "description": "Distance between Sources"
                 },
                 "SourceArraySeparationDistanceUOM": {
-                    "type": "string",
-                    "description": "Unit of measure for source array seperation",
-                    "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
+                  "type": "string",
+                  "description": "Unit of measure for source array seperation",
+                  "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
                 },
                 "SampleInterval": {
-                    "type": "number",
-                    "description": "Vertical sampling interval of data at time of acquisition"
+                  "type": "number",
+                  "description": "Vertical sampling interval of data at time of acquisition"
                 },
                 "RecordLength": {
-                    "type": "number",
-                    "description": "Length of record at time of acquisition"
+                  "type": "number",
+                  "description": "Length of record at time of acquisition"
                 },
                 "RecordLengthUOM": {
-                    "type": "string",
-                    "description": "Unit of measure for record length",
-                    "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
+                  "type": "string",
+                  "description": "Unit of measure for record length",
+                  "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
                 },
                 "ShootingAzimuthAngle": {
-                    "type": "number",
-                    "description": "Orientation of plane between source and recievers."
+                  "type": "number",
+                  "description": "Orientation of plane between source and recievers."
                 },
                 "ShootingAzimuthAngleUOM": {
-                    "type": "string",
-                    "description": "Unit of measure for shooting azimuth",
-                    "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
+                  "type": "string",
+                  "description": "Unit of measure for shooting azimuth",
+                  "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
                 },
                 "CableCount": {
-                    "type": "integer",
-                    "description": "Number of receiver arrays (lines)"
+                  "type": "integer",
+                  "description": "Number of receiver arrays (lines)"
                 },
                 "CableLength": {
-                    "type": "number",
-                    "description": "Total length of reciever array"
+                  "type": "number",
+                  "description": "Total length of reciever array"
                 },
                 "CableLengthUOM": {
-                    "type": "string",
-                    "description": "Unit of measure for cable length",
-                    "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
+                  "type": "string",
+                  "description": "Unit of measure for cable length",
+                  "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
                 },
                 "CableSpacingDistance": {
-                    "type": "number",
-                    "description": "Horizontal distance between reciever arrays"
+                  "type": "number",
+                  "description": "Horizontal distance between reciever arrays"
                 },
                 "CableSpacingDistanceUOM": {
-                    "type": "string",
-                    "description": "Unit of measure for cable spacing",
-                    "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
+                  "type": "string",
+                  "description": "Unit of measure for cable spacing",
+                  "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
                 },
                 "MinOffsetDistance": {
-                    "type": "number",
-                    "description": "Horizontal distance between source and first reciever"
+                  "type": "number",
+                  "description": "Horizontal distance between source and first reciever"
                 },
                 "MinOffsetDistanceUOM": {
-                    "type": "string",
-                    "description": "Unit of measure for min offset",
-                    "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
+                  "type": "string",
+                  "description": "Unit of measure for min offset",
+                  "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
                 },
                 "MaxOffsetDistance": {
-                    "type": "number",
-                    "description": "Horizontal distance between source and last reciever"
+                  "type": "number",
+                  "description": "Horizontal distance between source and last reciever"
                 },
                 "MaxOffsetDistanceUOM": {
-                    "type": "string",
-                    "description": "Unit of measure for max offset",
-                    "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
+                  "type": "string",
+                  "description": "Unit of measure for max offset",
+                  "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
                 },
                 "FoldCount": {
-                    "type": "integer",
-                    "description": "The number of times a point in the subsurface is sampled.  It measures of the redundancy of common midpoint seismic data"
+                  "type": "integer",
+                  "description": "The number of times a point in the subsurface is sampled.  It measures of the redundancy of common midpoint seismic data"
                 }
               }
             }
@@ -181,8 +180,7 @@
         },
         "ExtensionProperties": {
           "type": "object",
-          "properties": {
-          }
+          "properties": {}
         }
       }
     }
