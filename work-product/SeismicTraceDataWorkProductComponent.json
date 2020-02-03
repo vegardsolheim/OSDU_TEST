@@ -257,10 +257,10 @@
                                     "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$",
                                     "description": "Unit of measure for vertical datum"
                                 },
-                                "VerticalReferenceDatumTypeID": {
+                                "VerticalMeasurementTypeID": {
                                     "type": "string",
-                                    "pattern": "srn:reference-data/VerticalReferenceDatumType:[^/:]+:[0-9]*$",
-                                    "description": "Identifies a vertical reference datum type. E.g. mean sea level, ground level, sea level."
+                                    "pattern": "srn:reference-data/VerticalMeasurementType:[^/:]+:[0-9]*$",
+                                    "description": "Identifies a vertical reference datum type. E.g. mean sea level, ground level, mudline."
                                 },
                                 "ReplacementVelocity": {
                                     "type": "number",
