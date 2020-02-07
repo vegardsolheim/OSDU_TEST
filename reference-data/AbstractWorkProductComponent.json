@@ -11,35 +11,35 @@
         },
         "Description": {
             "type": "string",
-            "description": "Description"
+            "description": "Description.  Summary of the work product component.  Not the same as Remark which captures thoughts of creator about the wpc."
         },
         "CreationDateTime": {
             "type": "string",
             "format": "date-time",
-            "description": "Creation DateTime"
+            "description": "Date that a resource (work  product component here) is formed outside of OSDU before loading (e.g. publication date)."
         },
         "Tags": {
             "type": "array",
-            "description": "Array of Tag Names",
+            "description": "Array of key words to identify the work product, especially to help in search.",
             "items": {
                 "type": "string"
             }
         },
         "SpatialPoint": {
-            "description": "Spatial Point of the Work Product Component",
+            "description": "A centroid point that reflects the locale of the content of the work product component (location of the subject matter).",
             "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractSpatialLocation/1"
         },
         "SpatialArea": {
-            "description": "Spatial Area of the Work Product Component",
+            "description": "A polygon boundary that reflects the locale of the content of the work product component (location of the subject matter).",
             "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractSpatialLocation/1"
         },
         "SubmitterName": {
             "type": "string",
-            "description": "Submitter Name"
+            "description": "me of the person that first submitted the work product component to OSDU"
         },
         "BusinessActivites": {
             "type": "array",
-            "description": "Array of Business Activities",
+            "description": "Array of business processes/workflows that the work product component has been through (ex. well planning, exploration).",
             "items": {
                 "type": "string",
                 "description": "Business Activity"
@@ -47,20 +47,20 @@
         },
         "AuthorIDs": {
             "type": "array",
-            "description": "Array of Author IDs",
+            "description": "Array of Authors' names of the work product component.  Could be a person or company entity.",
             "items": {
                 "type": "string"
             }
         },
         "LineageAssertions": {
             "type": "array",
-            "description": "Array of Lineage Assertions",
+            "description": "Defines relationships with other objects upon which the work product compnent depends.",
             "items": {
                 "type": "object",
                 "properties": {
                     "ID": {
                         "type": "string",
-                        "pattern": "srn:work-product/[A-Za-z]+:[^/:]+:[0-9]*$|srn:work-product-component/[A-Za-z]+:[^/:]+:[0-9]*$"
+                        "pattern": "srn:[-A-Za-z]/[A-Za-z]+:[^/:]+:[0-9]*$|"
                     },
                     "RelationshipType": {
                         "type": "string",
@@ -70,12 +70,5 @@
                 }
             }
         },
-        "Annotations": {
-            "type": "array",
-            "description": "Array of Annotations",
-            "items": {
-                "type": "string"
-            }
-        }
     }
 }

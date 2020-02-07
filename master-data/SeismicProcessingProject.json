@@ -70,7 +70,7 @@
               "type": "object",
               "properties": {
                 "SeismicAcquisitionProjects": {
-                  "description": "List of seismic acquisition projects (surveys) that originated the underlying data used in Processing Project.  Specific work product components used should be reflected in lineage of processing project output.",
+                  "description": "List of seismic acquisition projects (surveys) that originated the underlying data used in Processing Project.  Trace data work product components have an explicit child relationship.  Other affiliated objects may use Lineage.",
                   "type": "array",
                   "items": {
                     "type": "string",
