@@ -1,5 +1,5 @@
 {
-  "$id": "https://schema.opengroup.com/json/smds/master-data/Field/1",
+  "$id": "https://schema.osdu.opengroup.org/json/smds/master-data/Field/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Field",
   "description": "A mineral deposit that has been exploited for commercial purposes.",
@@ -13,7 +13,7 @@
     "ResourceID": {
       "description": "The SRN which identifies this OSDU resource object at the version level.",
       "type": "string",
-      "pattern": "srn:master-data/Field:[A-Za-z0-9]+:[0-9]*"
+      "pattern": "srn:master-data/Field:[^:]+:[0-9]+"
     },
     "ResourceHomeRegionID": {
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
@@ -54,42 +54,51 @@
       "pattern": "srn:reference-data/ResourceSecurityClassification:RESTRICTED|CLASSIFIED|CONFIDENTIAL|MOST-CONFIDENTIAL:[0-9]*"
     },
     "Data": {
-      "GroupTypeProperties": {
-        "type": "object",
-        "properties": {
-        }
-      },
-      "IndividualTypeProperties": {
-        "FieldID": {
-          "description": "A system generated unique identifier.",
-          "type": "string"
+      "type": "object",
+      "properties": {
+        "GroupTypeProperties": {
+          "type": "object",
+          "properties": {
+          }
         },
-        "FieldName": {
-          "description": "The name of the field, which may or may not coincide with a hydrocarbon field.",
-          "type": "string"
+        "IndividualTypeProperties": {
+          "type": "object",
+          "properties": {
+            "FieldID": {
+              "description": "A system generated unique identifier.",
+              "type": "string"
+            },
+            "FieldName": {
+              "description": "The name of the field, which may or may not coincide with a hydrocarbon field.",
+              "type": "string"
+            },
+            "FieldNameAlias": {
+              "description": "Alternative names, including historical, by which this field entity is/has been known",
+              "type": "array",
+              "items": {
+                "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+              }
+            },
+            "FieldDescription": {
+              "description": "A textual description of the field.",
+              "type": "string"
+            },
+            "EffectiveDate": {
+              "description": "The date and time at which a given field becomes effective.",
+              "type": "string",
+              "format": "date-time"
+            },
+            "TerminationDate": {
+              "description": "The date and time at which a given field is no longer in effect.",
+              "type": "string",
+              "format": "date-time"
+            }
+          }
         },
-        "FieldNameAlias": {
-            "description": "Alternative names, including historical, by which this field entity is/has been known",
-            "$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractAliasNames.json"
-        },
-        "FieldDescription": {
-          "description": "A textual description of the field.",
-          "type": "string"
-        },
-        "EffectiveDate": {
-          "description": "The date and time at which a given field becomes effective.",
-          "type": "string",
-          "format": "date-time"
-        },
-        "TerminationDate": {
-          "description": "The date and time at which a given field is no longer in effect.",
-          "type": "string",
-          "format": "date-time"
-        }
-      },
-      "ExtensionProperties": {
-        "type": "object",
-        "properties": {
+        "ExtensionProperties": {
+          "type": "object",
+          "properties": {
+          }
         }
       }
     }

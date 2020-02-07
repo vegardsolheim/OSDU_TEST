@@ -1,5 +1,5 @@
 {
-    "$id": "https://schema.opengroup.com/json/swps/work-product/DocumentWorkProductComponent/1",
+    "$id": "https://schema.osdu.opengroup.org/json/swps/work-product/DocumentWorkProductComponent/1",
     "$schema": "http://json-schema.org/draft-07/schema#",
     "title": "DocumentWorkProductComponent",
     "description": "",
@@ -8,12 +8,12 @@
         "ResourceTypeID": {
             "description": "The SRN of the resource's resource type.",
             "type": "string",
-            "pattern": "srn:type:work-product/DocumentWorkProductComponent:[0-9]*$"
+            "pattern": "srn:type:work-product-component/Document:[0-9]+$"
         },
         "ResourceID": {
             "description": "The SRN which identifies this OSDU resource object at the version level.",
             "type": "string",
-            "pattern": "srn:work-product/DocumentWorkProductComponent:[^/:]+:[0-9]+$"
+            "pattern": "srn:work-product-component/Document:[^/:]+:[0-9]+$"
         },
         "ResourceHomeRegionID": {
             "description": "The name of the home [cloud environment] region for this OSDU resource object.",
@@ -96,12 +96,14 @@
                 "IndividualTypeProperties": {
                     "allOf": [
                         {
-                            "$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractWorkProductComponent/1"
+                            "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractWorkProductComponent/1"
                         },
                         {
+                            "type": "object",
                             "properties": {
-                                "DocumentType": {
+                                "DocumentTypeID": {
                                     "description": "The kind of document--from a business standpoint, e.g., seismic processing report, etc.",
+                                    "pattern": "srn:reference-data/DocumentType:[^/:]+:[0-9]*$",
                                     "type": "string"
                                 },
                                 "NumberOfPages": {
@@ -110,11 +112,11 @@
                                 },
                                 "SubTitle": {
                                     "description": "The sub-title of the document.",
-                                    "type": "integer"
+                                    "type": "string"
                                 },
                                 "DocumentSubject": {
                                     "description": "A description text or an array of subjects covered by the document. If present this information must compliment the Tag and SubTitle",
-                                    "type": "integer"
+                                    "type": "string"
                                 },
                                 "DatePublished": {
                                     "description": "The UTC date time and date of the document publication",

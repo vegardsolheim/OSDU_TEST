@@ -1,5 +1,5 @@
 {
-  "$id": "https://schema.opengroup.com/json/smds/reference-data/DrillingReasonType/1",
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/DrillingReasonType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "DrillingReasonType",
   "type": "object",
@@ -12,7 +12,7 @@
     "ResourceID": {
       "description": "The SRN which identifies this OSDU resource object at the version level.",
       "type": "string",
-      "pattern": "srn:reference-data/DrillingReasonType:[A-Za-z0-9]+:[0-9]*"
+      "pattern": "srn:reference-data/DrillingReasonType:[^:]+:[0-9]+"
     },
     "ResourceHomeRegionID": {
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
@@ -53,36 +53,49 @@
       "pattern": "srn:reference-data/ResourceSecurityClassification:RESTRICTED|CLASSIFIED|CONFIDENTIAL|MOST-CONFIDENTIAL:[0-9]*"
     },
     "Data": {
-      "GroupTypeProperties": {
-        "type": "object",
-        "properties": {
-        }
-      },
-      "IndividualTypeProperties": {
-        "DrillingReasonTypeName": {
-          "description": "Textual name of the reason.",
-          "type": "string"
+      "type": "object",
+      "properties": {
+        "GroupTypeProperties": {
+          "type": "object",
+          "properties": {
+          }
         },
-        "DrillingReasonTypeID": {
-          "description": "Unique identifier of the type.",
-          "type": "string"
+        "IndividualTypeProperties": {
+          "type": "object",
+          "properties": {
+            "DrillingReasonTypeName": {
+              "description": "Textual name of the reason.",
+              "type": "string"
+            },
+            "DrillingReasonTypeID": {
+              "description": "Unique identifier of the type.",
+              "type": "string"
+            },
+            "InactiveIndicator": {
+              "description": "This is set to T (True) if the drilling reason is no longer in use.",
+              "type": "boolean"
+            },
+            "DrillingReasonTypeDescription": {
+              "description": "Plain English text description of the reason.",
+              "type": "string"
+            },
+            "DrillingReasonTypeCode": {
+              "description": "Abbreviated or mnemonic reason.",
+              "type": "string"
+            },
+            "DrillingReasonTypeNameAlias": {
+              "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+              "type": "array",
+              "items": {
+                "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+              }
+            }
+          }
         },
-        "InactiveIndicator": {
-          "description": "This is set to T (True) if the drilling reason is no longer in use.",
-          "type": "boolean"
-        },
-        "DrillingReasonTypeDescription": {
-          "description": "Plain English text description of the reason.",
-          "type": "string"
-        },
-        "DrillingReasonTypeCode": {
-          "description": "Abbreviated or mnemonic reason.",
-          "type": "string"
-        }
-      },
-      "ExtensionProperties": {
-        "type": "object",
-        "properties": {
+        "ExtensionProperties": {
+          "type": "object",
+          "properties": {
+          }
         }
       }
     }

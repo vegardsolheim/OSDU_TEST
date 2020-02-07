@@ -1,5 +1,5 @@
 {
-	"$id": "https://schema.opengroup.com/json/swps/work-product/WellboreMarkerWorkProduct/1",
+	"$id": "https://schema.osdu.opengroup.org/json/swps/work-product/WellboreMarkerWorkProduct/1",
 	"$schema": "http://json-schema.org/draft-07/schema#",
 	"title": "WellboreMarkerWorkProduct",
 	"description": "description TBD",
@@ -8,12 +8,12 @@
 		"ResourceTypeID": {
 			"description": "The SRN of the resource's resource type.",
 			"type": "string",
-			"pattern": "srn:type:work-product/WellboreMarkerWorkProduct:[0-9]*$"
+			"pattern": "srn:type:work-product/WellboreMarker:[0-9]+$"
 		},
 		"ResourceID": {
 			"description": "The SRN which identifies this OSDU resource object at the version level.",
 			"type": "string",
-			"pattern": "srn:work-product/WellboreMarkerWorkProduct:[^/:]+:[0-9]+$"
+			"pattern": "srn:work-product/WellboreMarker:[^/:]+:[0-9]+$"
 		},
 		"ResourceHomeRegionID": {
 			"description": "The name of the home [cloud environment] region for this OSDU resource object.",
@@ -64,43 +64,39 @@
 							"items": {
 								"description": "The SRN which identifies this OSDU Work Product Component resource.",
 								"type": "string",
-								"pattern": "srn:work-product/[A-Za-z]+:[^/:]+:[0-9]*$"
+								"pattern": "srn:work-product-component/[A-Za-z]+:[^/:]+:[0-9]*$"
 							}
 						}
 					}
 				},
 				"IndividualTypeProperties": {
-					"type": "object",
-					"properties": {
-						"allOf": [
-							{
-								"$ref": "https://schema.opengroup.com/json/smds/reference-data/AbstractWorkProduct/1"
-							},
-							{
-								"properties": {
-								}
-							}
-						]
-					}
+					"allOf": [
+						{
+							"$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractWorkProduct/1"
+						},
+						{
+							"type": "object",
+							"properties": {}
+						}
+					]
 				},
 				"ExtensionProperties": {
 					"type": "object",
-					"properties": {
-					}
+					"properties": {}
 				}
 			}
-		},
-		"required": [
-			"ResourceID",
-			"ResourceTypeID",
-			"ResourceHomeRegionID",
-			"ResourceHostRegionIDs",
-			"ResourceObjectCreationDateTime",
-			"ResourceVersionCreationDateTime",
-			"ResourceCurationStatus",
-			"ResourceLifecycleStatus",
-			"ResourceSecurityClassification"
-		],
-		"additionalProperties": false
-	}
+		}
+	},
+	"required": [
+		"ResourceID",
+		"ResourceTypeID",
+		"ResourceHomeRegionID",
+		"ResourceHostRegionIDs",
+		"ResourceObjectCreationDateTime",
+		"ResourceVersionCreationDateTime",
+		"ResourceCurationStatus",
+		"ResourceLifecycleStatus",
+		"ResourceSecurityClassification"
+	],
+	"additionalProperties": false
 }

@@ -1,5 +1,5 @@
 {
-  "$id": "https://schema.opengroup.com/json/swps/work-product/DocumentWorkProduct/1",
+  "$id": "https://schema.osdu.opengroup.org/json/swps/work-product/DocumentWorkProduct/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "DocumentWorkProduct",
   "description": "",
@@ -8,12 +8,12 @@
     "ResourceTypeID": {
       "description": "The SRN of the resource's resource type.",
       "type": "string",
-      "pattern": "srn:type:work-product/DocumentWorkProduct:[0-9]*$"
+      "pattern": "srn:type:work-product/Document:[0-9]+$"
     },
     "ResourceID": {
       "description": "The SRN which identifies this OSDU resource object at the version level.",
       "type": "string",
-      "pattern": "srn:work-product/DocumentWorkProduct:[^/:]+:[0-9]+$"
+      "pattern": "srn:work-product/Document:[^/:]+:[0-9]+$"
     },
     "ResourceHomeRegionID": {
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
@@ -64,7 +64,7 @@
               "items": {
                 "description": "The SRN which identifies this OSDU Work Product Component resource.",
                 "type": "string",
-                "pattern": "srn:work-product/[A-Za-z]+:[^/:]+:[0-9]*$"
+                "pattern": "srn:work-product-component/[A-Za-z]+:[^/:]+:[0-9]*$"
               }
             }
           }
@@ -72,9 +72,10 @@
         "IndividualTypeProperties": {
           "allOf": [
             {
-              "$ref": "https://schems.opengroup.com/json/smds/reference-data/AbstractWorkroduct/1"
+              "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractWorkProduct/1"
             },
             {
+              "type": "object",
               "properties": {}
             }
           ]

@@ -1,5 +1,5 @@
 {
-  "$id": "https://schema.opengroup.com/json/smds/reference-data/VerticalCRS/1",
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/VerticalCRS/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "VerticalCRS",
   "type": "object",
@@ -7,24 +7,24 @@
     "ResourceTypeID": {
       "description": "The SRN of the resource's resource type.",
       "type": "string",
-      "pattern": "srn:type:reference-data/VerticalCRS:[0-9]+"
+      "pattern": "srn:type:reference-data/VerticalCRS:[0-9]+$"
     },
     "ResourceID": {
       "description": "The SRN which identifies this OSDU resource object at the version level.",
       "type": "string",
-      "pattern": "srn:reference-data/VerticalCRS:[A-Za-z0-9]+:[0-9]*"
+      "pattern": "srn:reference-data/VerticalCRS:[^:]+:[0-9]+$"
     },
     "ResourceHomeRegionID": {
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
       "type": "string",
-      "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "srn:reference-data/OSDURegion:[^:/]+:[0-9]*$"
     },
     "ResourceHostRegionIDs": {
       "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
+        "pattern": "srn:reference-data/OSDURegion:[^:/]+:[0-9]*$"
       }
     },
     "ResourceObjectCreationDateTime": {
@@ -40,61 +40,62 @@
     "ResourceCurationStatus": {
       "description": "Describes the current Curation status. Possible values - CREATED, CURATING, CURATED.",
       "type": "string",
-      "pattern": "srn:reference-data/ResourceCurationStatus:CREATED|CURATING|CURATED:[0-9]*"
+      "pattern": "srn:reference-data/ResourceCurationStatus:[^:/]+:[0-9]*$"
     },
     "ResourceLifecycleStatus": {
       "description": "Describes the current Resource Lifecycle status. Possible values - LOADING, RECIEVED, ACCEPTED, RESCINDED, DELETED,",
       "type": "string",
-      "pattern": "srn:reference-data/ResourceLifecycleStatus:LOADING|RECEIVED|ACCEPTED|RESCINDED|DELETED:[0-9]*"
+      "pattern": "srn:reference-data/ResourceLifecycleStatus:[^:/]+:[0-9]*$"
     },
     "ResourceSecurityClassification": {
       "description": "Classifies the security level of the resourcse. Possible values = RESTRICTED, CLASSIFIED, CONFIDENTIAL, MOST CONFIDENTIAL  ",
       "type": "string",
-      "pattern": "srn:reference-data/ResourceSecurityClassification:RESTRICTED|CLASSIFIED|CONFIDENTIAL|MOST-CONFIDENTIAL:[0-9]*"
+      "pattern": "srn:reference-data/ResourceSecurityClassification:[^:/]+:[0-9]*$"
     },
     "Data": {
-      "GroupTypeProperties": {
-        "type": "object",
-        "properties": {
-        }
-      },
-      "IndividualTypeProperties": {
-        "VerticalCRSName": {
-          "description": "Textual name, could be abbreviated or a mnemonic if a fully spelled name is not present or needed , mandatory.",
-          "type": "string"
+      "type": "object",
+      "properties": {
+        "GroupTypeProperties": {
+          "type": "object",
+          "properties": {
+          }
         },
-        "VerticalCRSID": {
-          "description": "Surrogate key to uniquely identify an instance in a domain list.",
-          "type": "number"
+        "IndividualTypeProperties": {
+          "type": "object",
+          "properties": {
+            "VerticalCRSName": {
+              "description": "Textual name of the reason.",
+              "type": "string"
+            },
+            "VerticalCRSID": {
+              "description": "Unique identifier of the type.",
+              "type": "string"
+            },
+            "InactiveIndicator": {
+              "description": "This is set to T (True) if the drilling reason is no longer in use.",
+              "type": "boolean"
+            },
+            "VerticalCRSDescription": {
+              "description": "Plain English text description of the reason.",
+              "type": "string"
+            },
+            "VerticalCRSCode": {
+              "description": "Abbreviated or mnemonic reason.",
+              "type": "string"
+            },
+            "VerticalCRSNameAlias": {
+              "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+              "type": "array",
+              "items": {
+                "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+              }
+            }
+          }
         },
-        "InactiveIndicator": {
-          "description": "This is set to T (True) if the instance is no longer in use.",
-          "type": "boolean"
-        },
-        "VerticalCRSDescription": {
-          "description": "A description of the Vertical CRS , may also serve to capture aliases.",
-          "type": "string"
-        },
-        "VerticalCRSCode": {
-          "description": "The REFERENCE CODE NUMBER for the Vertical Coordinate Reference System , it could be ESPG but it could also be of OSDU instance owner origin.",
-          "type": "string"
-        },
-        "ESPGCodeIndicator": {
-          "description": "Indicates whether the code was sourced from ESPG (Y) or from the OSDU instance owner (N).",
-          "type": "boolean"
-        },
-        "ZeroReferenceLevel": {
-          "description": "Plain English text for notes , comments , reasons , articles , not being a description.",
-          "type": "string"
-        },
-        "CoordinateAccessSystem": {
-          "description": "Defines if the CRS is a height system , where positive is up or a depth system where positive is down.",
-          "type": "string"
-        }
-      },
-      "ExtensionProperties": {
-        "type": "object",
-        "properties": {
+        "ExtensionProperties": {
+          "type": "object",
+          "properties": {
+          }
         }
       }
     }

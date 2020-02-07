@@ -17,8 +17,8 @@
       "description": "The history of Project names, codes, and other business identifiers.",
       "type": "array",
       "items": {
-         "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames"
-         }
+        "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+      }
     },
     "ProjectTypeID": {
       "description": "The identifier of a reference value for a kind of business project, such as Seismic Acquisition, Seismic Processing, Seismic Interpretation.",
