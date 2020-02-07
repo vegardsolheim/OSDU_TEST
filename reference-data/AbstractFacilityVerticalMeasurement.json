@@ -9,7 +9,7 @@
       "description": "The ID for a distinct vertical measurement within the Facility array so that it may be referenced by other vertical measurements if necessary.",
       "type": "string"
     },
-	"EffectiveDateTime": {
+	  "EffectiveDateTime": {
       "description": "The date and time at which a vertical measurement instance becomes effective.",
       "type": "string",
       "format": "date-time"
@@ -41,7 +41,7 @@
     "WellboreTVDTrajectoryID": {
       "description": "Specifies what directional survey or wellpath was used to calculate the TVD.",
       "type": "string",
-      "pattern": "srn:work-product/WellboreTrajectoryWorkProductComponent:[^:]*"
+      "pattern": "srn:work-product-component/WellboreTrajectory:[^:]+:[0-9]*"
     },
     "VerticalMeasurementUnitOfMeasureID": {
       "description": "The unit of measure for the vertical measurement. If a unit of measure and a vertical CRS are provided, the unit of measure provided is taken over the unit of measure from the CRS.",
@@ -54,13 +54,13 @@
       "pattern": "srn:reference-data/VerticalCRS:[^:]+:[0-9]*"
     },
     "VerticalReferenceID": {
-    "description": "The reference point from which the vertical measurement is made. Must resolve ultimately to a vertical CRS. It is expected that a Vertical CRS or a Vertical Reference is provided, but not both.",
-    "type": "string",
-    "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractFacilityVerticalMeasurement/1"
+      "description": "The reference point from which the vertical measurement is made. Must resolve ultimately to a vertical CRS. It is expected that a Vertical CRS or a Vertical Reference is provided, but not both.",
+      "type": "string",
+      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractFacilityVerticalMeasurement/1"
     },
     "VerticalMeasurementDescription": {
-        "description": "Text which describes a vertical measurement in detail.",
-        "type": "string"
+      "description": "Text which describes a vertical measurement in detail.",
+      "type": "string"
     }
   }
 }

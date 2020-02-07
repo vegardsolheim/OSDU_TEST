@@ -104,7 +104,7 @@
                 "DefinitiveTrajectoryID": {
                   "description": "SRN of Wellbore Trajectory which is considered the authoritative or preferred version.",
                   "type": "string",
-                  "pattern": "srn:work-product/WellboreTrajectoryWorkProductComponent:[^/:]+:[0-9]+$"
+                  "pattern": "srn:work-product-component/WellboreTrajectory:[^/:]+:[0-9]+$"
                 },
                 "TargetFormation": {
                   "description": "The Formation of interest for which the Wellbore is drilled to interact with. The Wellbore may terminate in a lower formation if the requirement is to drill through the entirety of the target formation, therefore this is not necessarily the Formation at TD.",
@@ -121,10 +121,10 @@
                   "type": "string",
                   "pattern": "srn:reference-data/MaterialType:[^:]+:[0-9]*"
                 },
-				"DefaultVerticalMeasurementID": {
+                "DefaultVerticalMeasurementID": {
                   "description": "The default datum reference point, or zero depth point, used to determine other points vertically in a wellbore.  References an entry in the Vertical Measurements array of this wellbore.",
                   "type": "string"
-				},
+                },
                 "ProjectedBottomHoleLocation": {
                   "description": "Projected location at total depth.",
                   "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractSpatialLocation/1"

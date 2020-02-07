@@ -7,7 +7,7 @@
       "ResourceTypeID": {
         "description": "The SRN of the resource's resource type.",
         "type": "string",
-        "pattern": "srn:type:master-data|reference-data|work-product|work-product-component|workspace|artefact|file|data-collection:[0-9]*$"
+        "pattern": "srn:type:master-data|reference-data|work-product|work-product-component|workspace|artefact|file|data-collection:[0-9]+$"
       },
       "ResourceID": {
         "description": "The SRN which identifies this OSDU resource object at the version level.",

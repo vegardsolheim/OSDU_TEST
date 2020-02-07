@@ -8,12 +8,12 @@
         "ResourceTypeID": {
             "description": "The SRN of the resource's resource type.",
             "type": "string",
-            "pattern": "srn:type:work-product/DocumentWorkProductComponent:[0-9]*$"
+            "pattern": "srn:type:work-product-component/Document:[0-9]+$"
         },
         "ResourceID": {
             "description": "The SRN which identifies this OSDU resource object at the version level.",
             "type": "string",
-            "pattern": "srn:work-product/DocumentWorkProductComponent:[^/:]+:[0-9]+$"
+            "pattern": "srn:work-product-component/Document:[^/:]+:[0-9]+$"
         },
         "ResourceHomeRegionID": {
             "description": "The name of the home [cloud environment] region for this OSDU resource object.",
@@ -112,11 +112,11 @@
                                 },
                                 "SubTitle": {
                                     "description": "The sub-title of the document.",
-                                    "type": "integer"
+                                    "type": "string"
                                 },
                                 "DocumentSubject": {
                                     "description": "A description text or an array of subjects covered by the document. If present this information must compliment the Tag and SubTitle",
-                                    "type": "integer"
+                                    "type": "string"
                                 },
                                 "DatePublished": {
                                     "description": "The UTC date time and date of the document publication",

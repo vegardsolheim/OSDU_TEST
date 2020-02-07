@@ -17,9 +17,9 @@
     "FacilityOperator": {
       "description": "The history of operator organizations of the facility.",
       "type": "array",
-	  "items": {
-	    "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractFacilityOperator/1"
-		}
+	    "items": {
+	      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractFacilityOperator/1"
+		  }
     },
     "DataSourceOrganisationID": {
       "description": "The main source of the header information.",
@@ -28,18 +28,21 @@
     },
     "SpatialLocation": {
       "description": "The spatial location information such as cordinates,CRS information.",
-	  "type": "array",
-	  "items": {
-	    "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractSpatialLocation/1"
-		}
+	    "type": "array",
+	    "items": {
+	      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractSpatialLocation/1"
+		  }
     },
     "FacilityName": {
-        "description": "Name of the Facility.",
-        "type": "string"
+      "description": "Name of the Facility.",
+      "type": "string"
     },
     "FacilityNameAlias": {
       "description": "Alternative names, including historical, by which this facility is/has been known.",
-      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+      "type": "array",
+      "items": {
+        "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+      }
     },
     "FacilityState": {
       "description": "The history of life cycle states the facility has been through.",
@@ -49,9 +52,9 @@
       }
     },
     "FacilityEvent": {
-    "description": "A list of key facility events.",
-    "type": "array",
-    "items": {
+      "description": "A list of key facility events.",
+      "type": "array",
+      "items": {
         "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractFacilityEvent/1"
       }
     },

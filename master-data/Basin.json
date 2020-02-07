@@ -13,7 +13,7 @@
     "ResourceID": {
       "description": "The SRN which identifies this OSDU resource object at the version level.",
       "type": "string",
-      "pattern": "srn:master-data/Basin:[^:]+:[0-9]*"
+      "pattern": "srn:master-data/Basin:[^:]+:[0-9]+"
     },
     "ResourceHomeRegionID": {
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
@@ -74,7 +74,10 @@
             },
             "BasinNameAlias": {
               "description": "Alternative names, including historical, by which this basin is/has been known.",
-              "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+              "type": "array",
+              "items": {
+                "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+              }
             },
             "BasinDescription": {
               "description": "A textual description of the Basin.",

@@ -12,7 +12,7 @@
     "ResourceID": {
       "description": "The SRN which identifies this OSDU resource object at the version level.",
       "type": "string",
-      "pattern": "srn:reference-data/SpatialGeometryType:[A-Za-z0-9]+:[0-9]*"
+      "pattern": "srn:reference-data/SpatialGeometryType:[^:]+:[0-9]+"
     },
     "ResourceHomeRegionID": {
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
@@ -53,40 +53,49 @@
       "pattern": "srn:reference-data/ResourceSecurityClassification:RESTRICTED|CLASSIFIED|CONFIDENTIAL|MOST-CONFIDENTIAL:[0-9]*"
     },
     "Data": {
-      "GroupTypeProperties": {
-        "type": "object",
-        "properties": {
-        }
-      },
-      "IndividualTypeProperties": {
-        "SpatialGeometryTypeName": {
-          "description": "The name of the entity instance.",
-          "type": "string"
+      "type": "object",
+      "properties": {
+        "GroupTypeProperties": {
+          "type": "object",
+          "properties": {
+          }
         },
-        "SpatialGeometryTypeNameAlias": {
-            "description": "Alternative names, including historical, by which this entity instance is/has been known.",
-            "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames.json"
+        "IndividualTypeProperties": {
+          "type": "object",
+          "properties": {
+            "SpatialGeometryTypeName": {
+              "description": "The name of the entity instance.",
+              "type": "string"
+            },
+            "SpatialGeometryTypeNameAlias": {
+              "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+              "type": "array",
+              "items": {
+                "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+              }
+            },
+            "SpatialGeometryTypeID": {
+              "description": "A system generated unique identifier.",
+              "type": "string"
+            },
+            "InactiveIndicator": {
+              "description": "This is set to T (True) if the instance is no longer in use.",
+              "type": "boolean"
+            },
+            "SpatialGeometryTypeDescription": {
+              "description": "Text that characterises the nature of an entity.",
+              "type": "string"
+            },
+            "SpatialGeometryTypeCode": {
+              "description": "User defined piece of alphanumeric text that uniquely identifies an instance of an entity.",
+              "type": "string"
+            }
+          }
         },
-        "SpatialGeometryTypeID": {
-          "description": "A system generated unique identifier.",
-          "type": "string"
-        },
-        "InactiveIndicator": {
-          "description": "This is set to T (True) if the instance is no longer in use.",
-          "type": "boolean"
-        },
-        "SpatialGeometryTypeDescription": {
-          "description": "Text that characterises the nature of an entity.",
-          "type": "string"
-        },
-        "SpatialGeometryTypeCode": {
-          "description": "User defined piece of alphanumeric text that uniquely identifies an instance of an entity.",
-          "type": "string"
-        }
-      },
-      "ExtensionProperties": {
-        "type": "object",
-        "properties": {
+        "ExtensionProperties": {
+          "type": "object",
+          "properties": {
+          }
         }
       }
     }

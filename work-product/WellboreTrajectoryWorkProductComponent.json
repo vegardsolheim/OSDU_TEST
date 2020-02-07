@@ -8,12 +8,12 @@
     "ResourceTypeID": {
       "description": "The SRN of the resource's resource type.",
       "type": "string",
-      "pattern": "srn:type:work-product/WellboreTrajectoryWorkProductComponent:[0-9]*$"
+      "pattern": "srn:type:work-product-component/WellboreTrajectory:[0-9]+$"
     },
     "ResourceID": {
       "description": "The SRN which identifies this OSDU resource object at the version level.",
       "type": "string",
-      "pattern": "srn:work-product/WellboreTrajectoryWorkProductComponent:[^/:]+:[0-9]+$"
+      "pattern": "srn:work-product-component/WellboreTrajectory:[^/:]+:[0-9]+$"
     },
     "ResourceHomeRegionID": {
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
@@ -94,7 +94,7 @@
             },
             {
               "type": "object",
-              "Properties": {
+              "properties": {
                 "ServiceCompanyID": {
                   "type": "string",
                   "description": "Name of the Survey Company",
@@ -112,7 +112,7 @@
                 "TopDepthMDUnitID": {
                   "type": "string",
                   "description": "Unit of Measure of the Top Measured Depth",
-                  "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
+                  "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                 },
                 "AzimuthReferenceType": {
                   "type": "string",

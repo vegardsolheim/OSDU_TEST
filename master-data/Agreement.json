@@ -15,7 +15,7 @@
       "type": "string",
       "pattern": "srn:master-data/Agreement:[^:]+:[0-9]+"
     },
-     "ResourceHomeRegionID": {
+    "ResourceHomeRegionID": {
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
       "type": "string",
       "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
@@ -107,6 +107,7 @@
               "description": "A list of obligations or allowed activities specified by the agreement that apply to stored resources.  These are translated into rules wich the Entitlement Rulebase enforces.  Each rule should reference the agreement it codifies.",
               "type": "array",
               "items": {
+                "type": "object",
                 "properties": {
                   "ObligationTypeID": {
                     "description": "Reference to the general class of obligation, such as nondisclosure, termination of use, nonassignment, export restriction, limitation on derivatives.",
@@ -134,11 +135,12 @@
               "description": "A list of Resources that are governed by the agreement.  Note that different terms may apply to different resources, but that granularity is handled by the Entitlements Rulebase.",
               "type": "array",
               "items": {
+                "type": "object",
                 "properties": {
                   "ResourceID": {
                     "description": "Reference to an information Resource which is governed by the agreement.",
                     "type": "string",
-                    "pattern": "srn:[A-Za-z0-9\/:]+"
+                    "pattern": "srn:[^:]+:[^:]+:[0-9]*"
                   }
                 }
               }

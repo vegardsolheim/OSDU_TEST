@@ -8,12 +8,12 @@
 		"ResourceTypeID": {
 			"description": "The SRN of the resource's resource type.",
 			"type": "string",
-			"pattern": "srn:type:work-product/WellboreMarkerWorkProductComponent:[0-9]*$"
+			"pattern": "srn:type:work-product-component/WellboreMarker:[0-9]+$"
 		},
 		"ResourceID": {
 			"description": "The SRN which identifies this OSDU resource object at the version level.",
 			"type": "string",
-			"pattern": "srn:work-product/WellboreMarkerWorkProductComponent:[^/:]+:[0-9]+$"
+			"pattern": "srn:work-product-component/WellboreMarker:[^/:]+:[0-9]+$"
 		},
 		"ResourceHomeRegionID": {
 			"description": "The name of the home [cloud environment] region for this OSDU resource object.",
@@ -108,7 +108,7 @@
 								"DepthUnit": {
 									"type": "string",
 									"description": "Unit of Measure of the Depth",
-									"pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
+									"pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
 								},
 								"VerticalMeasurementID": {
 									"type": "string",

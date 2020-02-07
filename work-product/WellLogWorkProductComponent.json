@@ -8,12 +8,12 @@
     "ResourceTypeID": {
       "description": "The SRN of the resource's resource type.",
       "type": "string",
-      "pattern": "srn:type:work-product/WellLogWorkProductComponent:[0-9]*$"
+      "pattern": "srn:type:work-product-component/WellLog:[0-9]+$"
     },
     "ResourceID": {
       "description": "The SRN which identifies this OSDU resource object at the version level.",
       "type": "string",
-      "pattern": "srn:work-product/WellLogWorkProductComponent:[^/:]+:[0-9]+$"
+      "pattern": "srn:work-product-component/WellLog:[^/:]+:[0-9]+$"
     },
     "ResourceHomeRegionID": {
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
@@ -119,7 +119,7 @@
                     },
                     "UnitOfMeasure": {
                       "type": "string",
-                      "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
+                      "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                     }
                   }
                 },
@@ -132,7 +132,7 @@
                     },
                     "UnitOfMeasure": {
                       "type": "string",
-                      "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
+                      "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                     }
                   }
                 },
@@ -163,6 +163,7 @@
                 },
                 "LogServiceDateInterval": {
                   "description": "An interval built from two nasted values : StartDate and EndDate. It applies to the whole log services and may apply to composite logs as [start of the first run job] and [end of the last run job]Log Service Date",
+                  "type": "object",
                   "properties": {
                     "StartDate": {
                       "type": "string",
@@ -178,23 +179,23 @@
                   "description": "Tool String Description - a long concatenation of the tools used for logging services such as GammaRay+NeutronPorosity",
                   "type": "string"
                 },
-                "Logging Direction": {
+                "LoggingDirection": {
                   "description": "Specifies whether curves were collected downward or upward",
                   "type": "string"
                 },
-                "Pass Number": {
+                "PassNumber": {
                   "description": "Indicates if the Pass is the Main one (1) or a repeated one - and it's level repetition",
                   "type": "integer"
                 },
-                "Activity Type": {
+                "ActivityType": {
                   "description": "General method or circumstance of logging - MWD, completion, ...",
                   "type": "string"
                 },
-                "Drilling Fluid Property": {
+                "DrillingFluidProperty": {
                   "description": "Type of mud at time of logging (oil, water based,...)",
                   "type": "string"
                 },
-                "Hole Type Logging": {
+                "HoleTypeLogging": {
                   "description": "Description of the hole related type of logging - POSSIBLE VALUE : OpenHole / CasedHole / CementedHole",
                   "pattern": "OPENHOLE|CASEDHOLE|CEMENTEDHOLE",
                   "type": "string"
@@ -253,12 +254,12 @@
                       "DepthUnit": {
                         "description": "Unit of Measure for Top and Base depth",
                         "type": "string",
-                        "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
+                        "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                       },
                       "CurveUnit": {
                         "description": "Unit of Measure for the Log Curve",
                         "type": "string",
-                        "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$"
+                        "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                       },
                       "Mnemonic": {
                         "description": "The Mnemonic of the Log Curve.",
