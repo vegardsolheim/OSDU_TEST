@@ -2,7 +2,7 @@
     "$id": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractWorkProduct/1",
     "$schema": "http://json-schema.org/draft-07/schema#",
     "title": "AbstractWorkProduct",
-	"description": "Generic reference object containing the universal properties of a Work Product for inclusion in data type specific Work Product objets",
+	"description": "Generic reference object containing the universal properties of a Work Product for inclusion in data type specific Work Product objects",
     "type": "object",
     "properties": {
         "Name": {
@@ -37,7 +37,7 @@
             "type": "string",
             "description": "Submitter Name"
         },
-        "BusinessActivites": {
+        "BusinessActivities": {
             "type": "array",
             "description": "Array of Business Activities",
             "items": {
