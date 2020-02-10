@@ -2,7 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractFacilityEvent/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractFacilityEvent",
-  "description": "A significant occurence in the life of a facility, which often changes its state, or the state of one of its components.",
+  "description": "A significant occurrence in the life of a facility, which often changes its state, or the state of one of its components.",
   "type": "object",
   "properties": {
     "FacilityEventTypeID": {

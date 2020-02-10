@@ -27,7 +27,7 @@
       "pattern": "srn:master-data/Organisation:[^:]+:[0-9]*"
     },
     "SpatialLocation": {
-      "description": "The spatial location information such as cordinates,CRS information.",
+      "description": "The spatial location information such as coordinates,CRS information.",
 	    "type": "array",
 	    "items": {
 	      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractSpatialLocation/1"
