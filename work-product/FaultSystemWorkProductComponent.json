@@ -75,9 +75,9 @@
                         {
                             "type": "object",
                             "properties": {
-                                "SeismicFaultSystemPickingTypeID": {
+                                "SeismicPickingTypeID": {
                                     "type": "string",
-                                    "pattern": "srn:reference-data/SeismicFaultPickingType:[^/:]+:[0-9]*$",
+                                    "pattern": "srn:reference-data/SeismicPickingType:[^/:]+:[0-9]*$",
                                     "description": "Method used to pick faults. E.g.Autotracked, Grid, Manual Picked, Mixed."
                                 },
                                 "Remark": {
