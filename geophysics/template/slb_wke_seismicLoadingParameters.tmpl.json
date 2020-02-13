@@ -78,7 +78,7 @@
       "type": "string"
     },
     "kind": {
-      "default": "slb:wke:seismicLoadingParameters:1.0.0",
+      "default": "slb:wks:seismicLoadingParameters:1.0.0",
       "description": "Well-known seismicLoadingParameters kind specification",
       "title": "Seismic Loading Parameters Kind",
       "type": "string"

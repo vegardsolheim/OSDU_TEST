@@ -40,9 +40,10 @@
       "binNodeIncrementJ": 1.0, 
       "binWidthI": 83.39991732211898, 
       "binWidthJ": 91.7724245381447, 
-      "crsKey": "NativeProjectedCrs", 
+      "crsKey": "NAD27 * OGP-Usa Conus / Louisiana South [26782,15851]",
       "mapGridBearingJ": 206.58367335226012, 
-      "transformationMethodNumber": 1049, 
+      "persistableReferenceCrs": "{\"lateBoundCRS\":{\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_Louisiana_South_FIPS_1702\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Lambert_Conformal_Conic\\\"],PARAMETER[\\\"False_Easting\\\",2000000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-91.3333333333333],PARAMETER[\\\"Standard_Parallel_1\\\",29.3],PARAMETER[\\\"Standard_Parallel_2\\\",30.7],PARAMETER[\\\"Latitude_Of_Origin\\\",28.6666666666667],UNIT[\\\"Foot_US\\\",0.304800609601219],AUTHORITY[\\\"EPSG\\\",26782]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD_1927_StatePlane_Louisiana_South_FIPS_1702\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"26782\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],AUTHORITY[\\\"EPSG\\\",15851]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"NAD27 * OGP-Usa Conus / Louisiana South [26782,15851]\",\"authCode\":{\"auth\":\"SLB\",\"code\":\"26782079\"},\"type\":\"EBC\"}",
+      "transformationMethodNumber": 1049,
       "unitKeyBearing": "dega"
     }, 
     "binNodePositions": [
@@ -498,7 +499,7 @@
     "waveType": "PP"
   }, 
   "id": "slb:wke:seismic3d-941e4b31b03e423698b78c4e205864fc", 
-  "kind": "slb:wke:seismic3d:1.0.4", 
+  "kind": "slb:wks:seismic3d:1.0.5",
   "legal": {
     "legaltags": [
       "slb-NO-Testdata"
@@ -529,20 +530,20 @@
       ]
     }, 
     {
-      "kind": "CRS", 
-      "name": "NativeProjectedCrs", 
-      "persistableReference": "{\"lateBoundCRS\":{\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_Louisiana_South_FIPS_1702\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Lambert_Conformal_Conic\\\"],PARAMETER[\\\"False_Easting\\\",2000000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-91.3333333333333],PARAMETER[\\\"Standard_Parallel_1\\\",29.3],PARAMETER[\\\"Standard_Parallel_2\\\",30.7],PARAMETER[\\\"Latitude_Of_Origin\\\",28.6666666666667],UNIT[\\\"Foot_US\\\",0.304800609601219],AUTHORITY[\\\"EPSG\\\",26782]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD_1927_StatePlane_Louisiana_South_FIPS_1702\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"26782\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],AUTHORITY[\\\"EPSG\\\",15851]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"NAD27 * OGP-Usa Conus / Louisiana South [26782,15851]\",\"authCode\":{\"auth\":\"SLB\",\"code\":\"26782079\"},\"type\":\"EBC\"}", 
+      "kind": "DateTime",
+      "name": "datetime",
+      "persistableReference": "{\"format\":\"yyyy-MM-ddTHH:mm:ssZ\",\"timeZone\":\"UTC\",\"type\":\"DTM\"}",
       "propertyNames": [
-        "binGridOperation"
+        "dateCreated",
+        "dateModified"
       ]
     }, 
     {
-      "kind": "Unit", 
-      "name": "amplitude", 
-      "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"----\",\"baseMeasurement\":{\"ancestry\":\"Dimensionless\",\"type\":\"UM\"},\"type\":\"USO\"}", 
+      "kind": "Measurement",
+      "name": "ShortTime",
+      "persistableReference": "{\"ancestry\":\"Time.Short_Time\",\"type\":\"UM\"}",
       "propertyNames": [
-        "rangeAmplitudeMax.value", 
-        "rangeAmplitudeMin.value"
+        "verticalDomain"
       ]
     }, 
     {
@@ -556,11 +557,12 @@
       ]
     }, 
     {
-      "kind": "Measurement", 
-      "name": "ShortTime", 
-      "persistableReference": "{\"ancestry\":\"Time.Short_Time\",\"type\":\"UM\"}", 
+      "kind": "Unit",
+      "name": "amplitude",
+      "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"----\",\"baseMeasurement\":{\"ancestry\":\"Dimensionless\",\"type\":\"UM\"},\"type\":\"USO\"}",
       "propertyNames": [
-        "verticalDomain"
+        "rangeAmplitudeMax.value",
+        "rangeAmplitudeMin.value"
       ]
     }, 
     {
@@ -584,7 +586,6 @@
       "name": "deg", 
       "persistableReference": "{\"scaleOffset\":{\"scale\":0.0174532925199433,\"offset\":0.0},\"symbol\":\"dega\",\"baseMeasurement\":{\"ancestry\":\"Plane_Angle\",\"type\":\"UM\"},\"type\":\"USO\"}", 
       "propertyNames": [
-        "binGridOperation.mapGridBearingJ", 
         "stackAngleRangeMin.value", 
         "stackAngleRangeMax.value", 
         "stackAzimuthRangeMin.value", 

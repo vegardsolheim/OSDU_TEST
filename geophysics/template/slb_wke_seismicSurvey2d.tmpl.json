@@ -147,7 +147,7 @@
       "type": "string"
     },
     "kind": {
-      "default": "slb:wke:seismicSurvey2d:1.0.0",
+      "default": "slb:wks:seismicSurvey2d:1.0.0",
       "description": "Well-known seismicSurvey2d kind specification",
       "title": "Seismic Survey 2D Kind",
       "type": "string"

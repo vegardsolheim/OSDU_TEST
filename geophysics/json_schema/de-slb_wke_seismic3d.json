@@ -1,5 +1,5 @@
 {
-  "kind": "slb:wke:seismic3d:1.0.4", 
+  "kind": "slb:wks:seismic3d:1.0.5",
   "schema": [
     {
       "kind": "double", 
@@ -46,7 +46,11 @@
       "path": "binGridOperation.mapGridBearingJ"
     }, 
     {
-      "kind": "double", 
+      "kind": "string",
+      "path": "binGridOperation.persistableReferenceCrs"
+    },
+    {
+      "kind": "int",
       "path": "binGridOperation.transformationMethodNumber"
     }, 
     {
@@ -106,28 +110,8 @@
       "path": "externalIds"
     }, 
     {
-      "kind": "[]double", 
-      "path": "locationAtIndexZero.bbox"
-    }, 
-    {
-      "kind": "string", 
-      "path": "locationAtIndexZero.persistableReferenceCrs"
-    }, 
-    {
-      "kind": "string", 
-      "path": "locationAtIndexZero.persistableReferenceUnitZ"
-    }, 
-    {
-      "kind": "string", 
-      "path": "locationAtIndexZero.type"
-    }, 
-    {
-      "kind": "[]double", 
-      "path": "locationWGS84.bbox"
-    }, 
-    {
-      "kind": "string", 
-      "path": "locationWGS84.type"
+      "kind": "core:dl:geoshape:1.0.0",
+      "path": "locationWGS84"
     }, 
     {
       "kind": "string", 

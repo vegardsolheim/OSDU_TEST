@@ -1,5 +1,5 @@
 {
-  "kind": "slb:wke:lineNavigation:1.0.0", 
+  "kind": "slb:wks:lineNavigation:1.0.0",
   "schema": [
     {
       "kind": "string", 
@@ -54,32 +54,12 @@
       "path": "externalIds"
     }, 
     {
-      "kind": "[]double", 
-      "path": "locationWGS84.bbox"
-    }, 
-    {
-      "kind": "string", 
-      "path": "locationWGS84.type"
+      "kind": "core:dl:geoshape:1.0.0",
+      "path": "locationWGS84"
     }, 
     {
       "kind": "string", 
       "path": "name"
-    }, 
-    {
-      "kind": "[]double", 
-      "path": "originalGeometry.bbox"
-    }, 
-    {
-      "kind": "string", 
-      "path": "originalGeometry.persistableReferenceCrs"
-    }, 
-    {
-      "kind": "string", 
-      "path": "originalGeometry.persistableReferenceUnitZ"
-    }, 
-    {
-      "kind": "string", 
-      "path": "originalGeometry.type"
     }, 
     {
       "kind": "double", 

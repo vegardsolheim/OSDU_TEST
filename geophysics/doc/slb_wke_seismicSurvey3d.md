@@ -10,7 +10,7 @@ acl|[tagDictionary](#tagdictionary)|Access Control List|The access control tags 
 ancestry|[linkList](#linklist)|Ancestry|The links to data, which constitute the inputs.|No|-|-|-
 data|[seismicSurvey3dData](#seismicsurvey3ddata)|Seismic Survey 3D Data|Empty entity data container|No|-|-|-
 id|string|Entity ID|The unique identifier of the entity|No|slb:wke:seismicSurvey3d-62d8fe58-c044-5 7a-b354-7f3f8e860421|-|-
-kind|string|Seismic Survey 3D Kind|Well-known seismicSurvey3d kind specification|No|-|slb:wke:seismicSurvey3d:1.0.0|-
+kind|string|Seismic Survey 3D Kind|Well-known seismicSurvey3d kind specification|No|-|slb:wks:seismicSurvey3d:1.0.0|-
 legal|[legal](#legal)|Legal Tags|The entity's legal tags.|No|-|-|-
 meta|array of [metaItem](#metaitem)|Frame of Reference Meta Data|The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions (persistableReference)|No|-|-|-
 type|string|Entity Type|The reference entity type as declared in common:metadata:entity:*.|No|-|-|-
@@ -405,7 +405,7 @@ unitKey|string|Unit Key|Unit for value of the corresponding attribute for the do
 value|number|Value|Value of the corresponding attribute for the domain object in question.|Yes|30.2|-|-
 
 # Copyright Notice
-*Copyright 2017-2019, Schlumberger*
+*Copyright 2017-2020, Schlumberger*
 
 *Licensed under the Apache License, Version 2.0 (the "License");*
 *you may not use this file except in compliance with the License.*

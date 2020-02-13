@@ -18,7 +18,7 @@
     "name": "WesternGeco Multi-Client"
   }, 
   "id": "slb:wke:seismicLoadingParameters-a583a201-6d96-5007-be4d-142fc920340d", 
-  "kind": "slb:wke:seismicLoadingParameters:1.0.0", 
+  "kind": "slb:wks:seismicLoadingParameters:1.0.0",
   "legal": {
     "legaltags": [
       "slb-NO-Testdata"
@@ -30,7 +30,17 @@
       "IN"
     ]
   }, 
-  "meta": [], 
+  "meta": [
+    {
+      "kind": "DateTime",
+      "name": "datetime",
+      "persistableReference": "{\"format\":\"yyyy-MM-ddTHH:mm:ssZ\",\"timeZone\":\"UTC\",\"type\":\"DTM\"}",
+      "propertyNames": [
+        "dateModified",
+        "dateCreated"
+      ]
+    }
+  ],
   "type": "seismicLoadingParameters", 
   "version": 1040831213916585
 }

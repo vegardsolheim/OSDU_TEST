@@ -551,7 +551,7 @@
       "type": "string"
     }, 
     "kind": {
-      "default": "slb:wke:seismic3d:1.0.4",
+      "default": "slb:wks:seismic3d:1.0.5",
       "description": "Well-known seismic3d kind specification",
       "title": "Seismic 3D Kind", 
       "type": "string"

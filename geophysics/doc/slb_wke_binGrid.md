@@ -10,7 +10,7 @@ acl|[tagDictionary](#tagdictionary)|Access Control List|The access control tags 
 ancestry|[linkList](#linklist)|Ancestry|The links to data, which constitute the inputs.|No|-|-|-
 data|[binGridData](#bingriddata)|Bin Grid Data|Bin grid data container|No|-|-|-
 id|string|Entity ID|The unique identifier of the entity|No|slb:wke:binGrid-5067af51fe6542968ce8868 01af6cb7|-|-
-kind|string|Bin Grid Kind|Well-known bin grid kind specification|No|-|slb:wke:binGrid:1.0.0|-
+kind|string|Bin Grid Kind|Well-known bin grid kind specification|No|-|slb:wks:binGrid:1.0.1|-
 legal|[legal](#legal)|Legal Tags|The entity's legal tags.|No|-|-|-
 meta|array of [metaItem](#metaitem)|Frame of Reference Meta Data|The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions (persistableReference)|No|-|-|-
 type|string|Entity Type|The reference entity type as declared in common:metadata:entity:*.|No|-|-|-
@@ -214,10 +214,11 @@ binNodeIncrementI|number|Bin Node Increment I-Axis|The numerical increment betwe
 binNodeIncrementJ|number|Bin Node Increment J-Axis|The numerical increment between successive bin nodes on the J-axis.|Yes|1|-|-
 binWidthI|number|Bin Width I-Axis|The nominal separation of bin nodes on the bin grid I-axis. (Note: the actual bin node separation is the product of the nominal separation and the scale factor of the bin grid). The unit is derived from from the CRS; look up via 'frameOfReference.crs'.|Yes|60|-|-
 binWidthJ|number|Bin Width J-Axis|The nominal separation of bin nodes on the bin grid J-axis. (Note: the actual bin node separation is the product of the nominal separation and the scale factor of the bin grid). The unit is derived from from the CRS; look up via 'frameOfReference.crs'.|Yes|120|-|-
-crsKey|string|Target NativeProjectCrs|The 'NativeProjectCrs' (found in frameOfReferences.crs.crsKey) defining the target projected CRS.|Yes|Enumeration: NativeProjectedCrs|NativeProjectedCrs|-
+crsKey|string|Target NativeProjectCrs Name|Deprecated: The key, e.g. name of the target projected CRS.|No|NativeProjectedCrs|-|-
 mapGridBearingJ|number|Map Bearing J-Axis|The orientation of the bin grid J-axis measured clockwise from map grid north.|Yes|206.583673352|-|-
-transformationMethodNumber|number|Transformation Method Number|The EPSG code number for the transformation method. Code=9666: bin grid I-axis is rotated 90 degrees clockwise from the J-axis when viewed from above the plane containing the two axes; Code=1049: bin grid I-axis is rotated 90 degrees counter-clockwise from the J-axis when viewed from above the plane containing the two axes.|Yes|Enumeration: 1049; 9666|-|-
-unitKeyBearing|string|Unit Key Bearing|The unitKey (found in frameOfReferences.units.unitKey) defining the length unit for 'mapGridBearingJ'.|No|-|dega|-
+persistableReferenceCrs|string|CRS Reference|The self-contained CRS description; the persistableReference string contains the full CRS definition, potentially including a transformation to WGS 84.|Yes|{"lateBoundCRS":{"wkt":"PROJCS[\"NAD_1927_StatePlane_Louisiana_South_FIPS_1702\",GEOGCS[\"GCS_North_American_1927\",DATUM[\"D_North_American_1927\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Lambert_Conformal_Conic\"],PARAMETER[\"False_Easting\",2000000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-91.3333333333333],PARAMETER[\"Standard_Parallel_1\",29.3],PARAMETER[\"Standard_Parallel_2\",30.7],PARAMETER[\"Latitude_Of_Origin\",28.6666666666667],UNIT[\"Foot_US\",0.304800609601219],AUTHORITY[\"EPSG\",26782]]","ver":"PE_10_3_1","name":"NAD_1927_StatePlane_Louisiana_South_FIPS_1702","authCode":{"auth":"EPSG","code":"26782"},"type":"LBC"},"singleCT":{"wkt":"GEOGTRAN[\"NAD_1927_To_WGS_1984_79_CONUS\",GEOGCS[\"GCS_North_American_1927\",DATUM[\"D_North_American_1927\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON\"],PARAMETER[\"Dataset_conus\",0.0],AUTHORITY[\"EPSG\",15851]]","ver":"PE_10_3_1","name":"NAD_1927_To_WGS_1984_79_CONUS","authCode":{"auth":"EPSG","code":"15851"},"type":"ST"},"ver":"PE_10_3_1","name":"NAD27 * OGP-Usa Conus / Louisiana South [26782,15851]","authCode":{"auth":"SLB","code":"26782079"},"type":"EBC"}|-|-
+transformationMethodNumber|integer|Transformation Method Number|The EPSG code number for the transformation method. Code=9666: bin grid I-axis is rotated 90 degrees clockwise from the J-axis when viewed from above the plane containing the two axes; Code=1049: bin grid I-axis is rotated 90 degrees counter-clockwise from the J-axis when viewed from above the plane containing the two axes.|Yes|Enumeration: 1049; 9666|-|-
+unitKeyBearing|string|Unit Key Bearing|The unitKey, i.e. the name of the corresponding meta array item, example: meta[i]["name"] == "dega".|No|-|dega|-
 
 <a name="elevationreference"></a>
 
@@ -476,7 +477,7 @@ unitKey|string|Unit Key|Unit for value of the corresponding attribute for the do
 value|number|Value|Value of the corresponding attribute for the domain object in question.|Yes|30.2|-|-
 
 # Copyright Notice
-*Copyright 2017-2019, Schlumberger*
+*Copyright 2017-2020, Schlumberger*
 
 *Licensed under the Apache License, Version 2.0 (the "License");*
 *you may not use this file except in compliance with the License.*

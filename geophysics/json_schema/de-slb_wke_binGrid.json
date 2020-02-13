@@ -1,5 +1,5 @@
 {
-  "kind": "slb:wke:binGrid:1.0.0", 
+  "kind": "slb:wks:binGrid:1.0.1",
   "schema": [
     {
       "kind": "double", 
@@ -46,7 +46,11 @@
       "path": "binGridOperation.mapGridBearingJ"
     }, 
     {
-      "kind": "double", 
+      "kind": "string",
+      "path": "binGridOperation.persistableReferenceCrs"
+    },
+    {
+      "kind": "int",
       "path": "binGridOperation.transformationMethodNumber"
     }, 
     {
@@ -62,12 +66,8 @@
       "path": "dateModified"
     }, 
     {
-      "kind": "[]double", 
-      "path": "locationWGS84.bbox"
-    }, 
-    {
-      "kind": "string", 
-      "path": "locationWGS84.type"
+      "kind": "core:dl:geoshape:1.0.0",
+      "path": "locationWGS84"
     }, 
     {
       "kind": "string", 

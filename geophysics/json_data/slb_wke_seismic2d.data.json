@@ -264,7 +264,7 @@
     "waveType": "PP"
   }, 
   "id": "slb:wke:seismic2d-263e7851-8577-5ff5-87d1-73f27282e5db", 
-  "kind": "slb:wke:seismic2d:1.0.0", 
+  "kind": "slb:wks:seismic2d:1.0.0",
   "legal": {
     "legaltags": [
       "slb-NO-Testdata"
@@ -314,21 +314,30 @@
       ]
     }, 
     {
-      "kind": "Unit", 
+      "kind": "DateTime",
+      "name": "datetime",
+      "persistableReference": "{\"format\":\"yyyy-MM-ddTHH:mm:ssZ\",\"timeZone\":\"UTC\",\"type\":\"DTM\"}",
+      "propertyNames": [
+        "dateModified",
+        "dateCreated"
+      ]
+    },
+    {
+      "kind": "Measurement",
+      "name": "ShortTime",
+      "persistableReference": "{\"ancestry\":\"Time.Short_Time\",\"type\":\"UM\"}",
+      "propertyNames": [
+        "ShortTime"
+      ]
+    },
+    {
+      "kind": "Unit",
       "name": "ms", 
       "persistableReference": "{\"scaleOffset\":{\"scale\":0.001,\"offset\":0.0},\"symbol\":\"ms\",\"baseMeasurement\":{\"ancestry\":\"Time\",\"type\":\"UM\"},\"type\":\"USO\"}", 
       "propertyNames": [
         "verticalIncrement.value", 
         "verticalStart.value", 
         "verticalStop.value"
-      ]
-    }, 
-    {
-      "kind": "Measurement", 
-      "name": "ShortTime", 
-      "persistableReference": "{\"ancestry\":\"Time.Short_Time\",\"type\":\"UM\"}", 
-      "propertyNames": [
-        "ShortTime"
       ]
     }, 
     {

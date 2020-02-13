@@ -180,7 +180,7 @@
       "type": "string"
     },
     "kind": {
-      "default": "slb:wke:lineNavigation:1.0.0",
+      "default": "slb:wks:lineNavigation:1.0.0",
       "description": "Well-known lineNavigation kind specification",
       "title": "Line Navigation Kind",
       "type": "string"

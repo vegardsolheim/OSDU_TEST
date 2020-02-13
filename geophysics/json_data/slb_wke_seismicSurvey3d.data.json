@@ -116,7 +116,7 @@
     }
   }, 
   "id": "slb:wke:seismicSurvey3d-62d8fe58-c044-537a-b354-7f3f8e860421", 
-  "kind": "slb:wke:seismicSurvey3d:1.0.0", 
+  "kind": "slb:wks:seismicSurvey3d:1.0.0",
   "legal": {
     "legaltags": [
       "slb-NO-Testdata"
@@ -136,6 +136,15 @@
       "propertyNames": [
         "areaNominal.value", 
         "areaCalculated.value"
+      ]
+    },
+    {
+      "kind": "DateTime",
+      "name": "datetime",
+      "persistableReference": "{\"format\":\"yyyy-MM-ddTHH:mm:ssZ\",\"timeZone\":\"UTC\",\"type\":\"DTM\"}",
+      "propertyNames": [
+        "dateCreated",
+        "dateModified"
       ]
     }
   ], 

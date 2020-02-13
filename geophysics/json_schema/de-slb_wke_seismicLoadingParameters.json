@@ -1,5 +1,5 @@
 {
-  "kind": "slb:wke:seismicLoadingParameters:1.0.0", 
+  "kind": "slb:wks:seismicLoadingParameters:1.0.0",
   "schema": [
     {
       "kind": "string", 

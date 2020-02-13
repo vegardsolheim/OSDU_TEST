@@ -164,7 +164,7 @@
       "type": "string"
     }, 
     "kind": {
-      "default": "slb:wke:binGrid:1.0.0",
+      "default": "slb:wks:binGrid:1.0.1",
       "description": "Well-known bin grid kind specification", 
       "title": "Bin Grid Kind", 
       "type": "string"

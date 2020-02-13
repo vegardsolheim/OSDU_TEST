@@ -10,7 +10,7 @@ acl|[tagDictionary](#tagdictionary)|Access Control List|The access control tags 
 ancestry|[linkList](#linklist)|Ancestry|The links to data, which constitute the inputs.|No|-|-|-
 data|[seismic2dData](#seismic2ddata)|Seismic 2D Data|Empty entity data container|No|-|-|-
 id|string|Entity ID|The unique identifier of the entity|No|slb:wke:seismic2d-263e7851-8577-5ff5-87 1-73f27282e5db|-|-
-kind|string|Seismic 2D Kind|Well-known seismic2d kind specification|No|-|slb:wke:seismic2d:1.0.0|-
+kind|string|Seismic 2D Kind|Well-known seismic2d kind specification|No|-|slb:wks:seismic2d:1.0.0|-
 legal|[legal](#legal)|Legal Tags|The entity's legal tags.|No|-|-|-
 meta|array of [metaItem](#metaitem)|Frame of Reference Meta Data|The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions (persistableReference)|No|-|-|-
 type|string|Entity Type|The reference entity type as declared in common:metadata:entity:*.|No|-|-|-
@@ -498,7 +498,7 @@ unitKey|string|Unit Key|Unit for value of the corresponding attribute for the do
 value|number|Value|Value of the corresponding attribute for the domain object in question.|Yes|30.2|-|-
 
 # Copyright Notice
-*Copyright 2017-2019, Schlumberger*
+*Copyright 2017-2020, Schlumberger*
 
 *Licensed under the Apache License, Version 2.0 (the "License");*
 *you may not use this file except in compliance with the License.*

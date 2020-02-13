@@ -533,7 +533,7 @@
     }
   }, 
   "id": "slb:wke:lineNavigation-8a31a74a-b27e-5380-9da2-e65c07344636", 
-  "kind": "slb:wke:lineNavigation:1.0.0", 
+  "kind": "slb:wks:lineNavigation:1.0.0",
   "legal": {
     "legaltags": [
       "slb-NO-Testdata"
@@ -561,6 +561,15 @@
       "propertyNames": [
         "elevationReferenceTime.elevationFromMsl.value", 
         "elevationReferenceDepth.elevationFromMsl.value"
+      ]
+    },
+    {
+      "kind": "DateTime",
+      "name": "datetime",
+      "persistableReference": "{\"format\":\"yyyy-MM-ddTHH:mm:ssZ\",\"timeZone\":\"UTC\",\"type\":\"DTM\"}",
+      "propertyNames": [
+        "dateModified",
+        "dateCreated"
       ]
     }
   ], 
