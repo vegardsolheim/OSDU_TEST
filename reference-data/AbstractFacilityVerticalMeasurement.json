@@ -55,8 +55,7 @@
     },
     "VerticalReferenceID": {
       "description": "The reference point from which the vertical measurement is made. Must resolve ultimately to a vertical CRS. It is expected that a Vertical CRS or a Vertical Reference is provided, but not both.",
-      "type": "string",
-      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractFacilityVerticalMeasurement/1"
+      "type": "string"
     },
     "VerticalMeasurementDescription": {
       "description": "Text which describes a vertical measurement in detail.",
