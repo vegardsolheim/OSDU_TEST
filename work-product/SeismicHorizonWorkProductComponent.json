@@ -73,8 +73,6 @@
                             "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractWorkProductComponent/1"
                         },
                         {
-                            "type": "array",
-                            "items": {
                                 "type": "object",
                                 "properties": {
                                     "SeismicPickingTypeID": {
@@ -235,7 +233,6 @@
                                         }
                                     }
                                 }
-                            }
                         }
                     ]
                 },
