@@ -99,10 +99,10 @@
                                     "description": "SRN of the Interpretation Project which can be considered the master for the area and of which this trace dataset is a privileged member.  It defines the set of trace datasets of a particular bin grid that form the best set for interpretation.",
                                     "pattern": "srn:master-data/SeismicInterpretationProject:[A-Za-z0-9-]+:[0-9]*"
                                 },
-                                "SeismicTraceDataTypeID": {
+                                "SeismicTraceDataDimensionalityTypeID": {
                                     "type": "string",
-                                    "pattern": "srn:reference-data/SeismicTraceDataType:[^/:]+:[0-9]*$",
-                                    "description": "ID of the highest level of classification of trace data sets."
+                                    "pattern": "srn:reference-data/SeismicTraceDataDimensionalityType:[^/:]+:[0-9]*$",
+                                    "description": "The dimensionality of trace data sets (not as acquired but as in the dataset), such as 2D, 3D, 4D."
                                 },
                                 "SeismicDomainTypeID": {
                                     "type": "string",
@@ -343,11 +343,6 @@
                                 "StackOffsetRangeMin": {
                                     "type": "number",
                                     "description": "The stacking offset range minimum used during processing of this trace data set."
-                                },
-                                "StackSubTypeID": {
-                                    "type": "string",
-                                    "description": "The stacking sub-type used during processing of this trace data set.  Includes qualitative descriptors like Near, Mid, Far.",
-                                    "pattern": "srn:reference-data/StackSubType:[^/:]+:[0-9]*$"
                                 },
                                 "SeismicWaveTypeID": {
                                     "type": "string",
