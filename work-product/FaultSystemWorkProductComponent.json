@@ -201,9 +201,9 @@
                                                 "pattern": "srn:reference-data/SeismicFaultType:[^/:]+:[0-9]*$",
                                                 "description": "Geological type of fault geometry. E.g. Thrust (thr), Reverse (rev), Normal(norm)"
                                             },
-                                            "SeismicFaultPickingTypeID": {
+                                            "SeismicPickingTypeID": {
                                                 "type": "string",
-                                                "pattern": "srn:reference-data/SeismicFaultPickingType:[^/:]+:[0-9]*$",
+                                                "pattern": "srn:reference-data/SeismicPickingType:[^/:]+:[0-9]*$",
                                                 "description": "Method used to pick faults. E.g.Autotracked, Grid, Manual Picked"
                                             },
                                             "SeismicFaultLength": {
@@ -259,11 +259,6 @@
                                                 "type": "string",
                                                 "pattern": "srn:reference-data/UnitOfMeasure:[^/:]+:[0-9]*$",
                                                 "description": "ID of the Unit of Measure of the StratigraphicFaultOffset"
-                                            },
-                                            "SeismicFaultStatusTypeID": {
-                                                "type": "string",
-                                                "pattern": "srn:reference-data/SeismicInterpretationStatusType:[^/:]+:[0-9]*$",
-                                                "description": "Fault status such as fault is still being picked (Working), the final version (Final), signed off by Technical Authority (Approved), etc"
                                             },
                                             "Remark": {
                                                 "type": "string",
