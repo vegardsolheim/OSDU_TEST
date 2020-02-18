@@ -69,7 +69,7 @@
     "ABCDBinGridSpatialLocation":
     {
       "description":"Bin Grid ABCD points containing the projected coordinates, projected CRS and quality metadata.  This attribute is required also for the P6 definition method to define the projected CRS, even if the ABCD coordinates would be optional (recommended to be always calculated).",
-      "$ref": "https://schema.shell.com/json/smds/reference-data/AbstractSpatialLocation/"
+      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractSpatialLocation/"
     },
     "P6TransformationMethod":
     {
