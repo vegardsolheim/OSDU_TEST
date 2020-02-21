@@ -139,12 +139,12 @@
               "GeoPoliticalEntityID": {
                  "type": "string",
                  "description": "Reference to GeopoliticalEntity.",
-                 "pattern": "srn:master-data/GeoPoliticalEntity:[^/:]+:[0-9]*$"
+                 "pattern": "srn:master-data/GeoPoliticalEntity:[^:]+:[0-9]*$"
                  },
                "GeoPoliticalEntityTypeID": {
                   "type": "string",
                   "description": "The kind of area such as Country or Block, duplicated here from GeoPoliticalEntity object for application convenience.",
-                  "pattern": "srn:reference-data/GeopoliticalEntityType:[^/:]+:[0-9]*$"
+                  "pattern": "srn:reference-data/GeopoliticalEntityType:[^:]+:[0-9]*$"
                   }
               }
            }
