@@ -60,7 +60,7 @@
                 "properties": {
                     "ID": {
                         "type": "string",
-                        "pattern": "srn:work-product/[A-Za-z]+:[^/:]+:[0-9]*$|srn:work-product-component/[A-Za-z]+:[^/:]+:[0-9]*$"
+                        "pattern": "srn:[-A-Za-z]/[A-Za-z]+:[^:]+:[0-9]*$"
                     },
                     "RelationshipType": {
                         "type": "string",
