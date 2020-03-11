@@ -2,7 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/SeismicHorizonType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "SeismicHorizonType",
-  "description": "Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plus to Minus Zero Crossing, Minus to Plus Zero Crossing, Envelope (env), Not Applicable (na).",
+  "description": "Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plus to Minus Zero Crossing, Minus to Plus Zero Crossing, Envelope (env).",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
