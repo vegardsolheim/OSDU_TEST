@@ -2,7 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/InterpolationMethod/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "InterpolationMethod",
-  "description": "Mathematical form of interpolation between discretely sample nodes, such as linear in space, bicubic spline, linear in time, trilinear, horizon-based, constant vertically.",
+  "description": "Mathematical form of velocity interpolation between discretely sample nodes, such as linear in space, bicubic spline, linear in time, trilinear, horizon-based, constant vertically up, constant vertically down, constant vertically both ways.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {

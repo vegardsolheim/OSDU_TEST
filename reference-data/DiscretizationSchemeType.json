@@ -2,7 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/DiscretizationSchemeType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "DiscretizationSchemeType",
-  "description": "Describes geometrically where in a discretized cell representation of a number field the value applies, such as vertex, cell center, average across cell, or, for vertically constant interpolation, top, center, or bottom.",
+  "description": "Describes geometrically where in a discretized cell representation of a velocity number field the value applies, such as vertex, cell center, average across cell.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {

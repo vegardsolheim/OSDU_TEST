@@ -91,22 +91,22 @@
                   "description": "Unit of measure for shotpoint increment",
                   "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                 },
-                "SourceTypeID": {
+                "EnergySourceTypeID": {
                   "type": "string",
                   "description": "Seismic Source type. E.g.: Airgun, Vibroseis, Dynamite,Watergun",
-                  "pattern": "srn:reference-data/SeismicSourceType:[^:]+:[0-9]*$"
+                  "pattern": "srn:reference-data/SeismicEnergySourceType:[^:]+:[0-9]*$"
                 },
                 "SourceArrayCount": {
                   "type": "integer",
-                  "description": "Number of sources"
+                  "description": "Number of energy sources"
                 },
                 "SourceArraySeparationDistance": {
                   "type": "number",
-                  "description": "Distance between Sources"
+                  "description": "Distance between energy Sources"
                 },
                 "SourceArraySeparationDistanceUOM": {
                   "type": "string",
-                  "description": "Unit of measure for source array seperation",
+                  "description": "Unit of measure for energy source array seperation",
                   "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                 },
                 "SampleInterval": {

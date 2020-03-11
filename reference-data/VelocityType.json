@@ -2,7 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/VelocityType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "VelocityType",
-  "description": "Name describing the statistic represented by the velocity model such as RMS, Average, Interval, Instantaneous, Stacking, Migration.",
+  "description": "Name describing the statistic represented by the velocity model such as RMS, Average, Interval, Instantaneous.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {

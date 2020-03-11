@@ -1,19 +1,19 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/SeismicSourceQualifierType/1",
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/SeismicProcessingStageType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "SeismicSourceQualifierType",
+  "title": "SeismicProcessingStageType",
   "description": "Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired, such as partial processing, raw migration, modeling result, synthetic model, inversion, phase rotation.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
       "description": "The SRN of the resource's resource type.",
       "type": "string",
-      "pattern": "srn:type:reference-data/SeismicSourceQualifierType:[0-9]+$"
+      "pattern": "srn:type:reference-data/SeismicProcessingStageType:[0-9]+$"
     },
     "ResourceID": {
       "description": "The SRN which identifies this OSDU resource object at the version level.",
       "type": "string",
-      "pattern": "srn:reference-data/SeismicSourceQualifierType:[^:]+:[0-9]+$"
+      "pattern": "srn:reference-data/SeismicProcessingStageType:[^:]+:[0-9]+$"
     },
     "ResourceHomeRegionID": {
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
