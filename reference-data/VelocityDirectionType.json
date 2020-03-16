@@ -2,7 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/VelocityDirectionType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "VelocityDirectionType",
-  "description": "Direction or orientation associated with the velocity model such as vertical, dip, or azimuth.",
+  "description": "Direction or orientation associated with the velocity model such as vertical, dip-azimuth.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
