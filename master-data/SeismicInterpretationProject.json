@@ -71,7 +71,7 @@
                 "SeismicBinGridID": {
                   "description": "A reference to the Bin Grid that all the associated traces and horizons are based on.",
                   "type": "string",
-                  "pattern": "srn:work-product-component/SeismicBinGrid:[^:]+:[0-9]+$"
+                  "pattern": "srn:work-product-component/SeismicBinGrid:[^:]+:[0-9]*$"
                 }
               }
             }
