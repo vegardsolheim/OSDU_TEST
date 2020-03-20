@@ -2,7 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/SeismicFaultType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "SeismicFaultType",
-  "description": "Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(norm), Transverse.",
+  "description": "Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(norm), Strke-slip.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {

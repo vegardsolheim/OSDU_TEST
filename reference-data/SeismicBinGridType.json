@@ -2,7 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/SeismicBinGridType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "SeismicBinGridType",
-  "description": "Activity responsible for creating node list such as Acquisition, Processing, Velocity, GravMag, Magnetics, Gravity, GeologicModel, Reprojected.  Usually Processing.",
+  "description": "Activity responsible for creating node list such as Acquisition, Processing, Velocity.  Usually Processing.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
