@@ -2,6 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/ArtificialLiftType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ArtificialLiftType",
+  "description": "Used to reflect the type of Artificia Lift the data went out - 'Surface Pum', 'Submersible Pump',...",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
