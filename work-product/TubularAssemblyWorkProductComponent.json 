@@ -122,7 +122,7 @@
                                     "pattern": "srn:reference-data/LinerType:[^/:]+:[0-9]*$
                                 },
                                 "MixedStringIndicator": {
-                                    "description": "A YES or NO flag indicating the casing is a mixed string. The length of the casing may be made up of joints with different tensile strengths, or collapse resistance and yield strengths.",
+                                    "description": "A YES or NO flag indicating the assembly is a mixed string. The length of the assembly may be made up of joints with different tensile strengths, or collapse resistance and yield strengths.",
                                     "type": "string"
                                     "pattern": "YES|NO"
                                 },
