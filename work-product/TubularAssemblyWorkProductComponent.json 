@@ -173,11 +173,11 @@
                                     "type": "number"
                                 },
                                 "AssemblyTopReportedTVD"
-                                    "description": "The measured depth of the top from the whole assembly",
+                                    "description": "Depth of the top of the Assembly measured from the Well-Head",
                                     "type": "number"
                                 },
                                 "AssemblyBaseReportedTVD": {
-                                    "description": "The measured depth of the base from the whole assembly",
+                                    "description": "Depth of the base of the Assembly measured from the Well-Head",
                                     "type": "number"
                                 },
                             }
