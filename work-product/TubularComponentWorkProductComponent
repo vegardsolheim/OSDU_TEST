@@ -84,6 +84,10 @@
                                     "type": "string",
                                     "format": "date-time"
                                 },
+                                "DesignLife": {
+                                    "description": "TO BE CLARIFIED",
+                                    "type": "string"
+                                },
                                 "TubularComponentSequence": {
                                     "description": "The sequence within which the components entered the hole. That is, a sequence number of 1 entered first, 2 entered next, etc.",
                                     "type": "integer"
@@ -100,6 +104,31 @@
                                     "description": "Total Length of the component",
                                     "type": "number"
                                 },
+                                "ManufacturerId": {
+                                    "type": "string",
+                                    "description": "Unique identifier for the manufacturer of this equipment.",
+                                    "pattern": "srn:master-data/Organisation:[^/:]+:[0-9]*$"
+                                },
+                                "SectionTypeId": {
+                                    "description": "Identifier of the Section Type.",
+                                    "type": "string",
+                                    "pattern": "srn:reference-data/SectionType:[^/:]+:[0-9]*$
+                                },                              
+                                "TubularComponentTypeID": {
+                                    "description": "Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular).",
+                                    "type": "string",
+                                    "pattern": "srn:reference-data/TubularComponentType:[^/:]+:[0-9]*$
+                                },  
+                                "TubularComponentMaterialTypeID": {
+                                    "description": "Specifies the material type constituting the component.",
+                                    "type": "string",
+                                    "pattern": "srn:reference-data/TubularComponentMaterialType:[^/:]+:[0-9]*$
+                                },  
+                                "TubularComponentGradeId": {
+                                    "description": "Id of tubing grade - eg. the tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing.",
+                                    "type": "string",
+                                    "pattern": "srn:reference-data/TubularComponentGrade:[^/:]+:[0-9]*$
+                                },  
                                 "PilotHoleSize": {
                                     "description": "Size of the Pilot Hole",
                                     "type": "number"
@@ -120,85 +149,14 @@
                                     "description": "Depth of the base of the component measured from the Well-Head",
                                     "type": "number"
                                 },                            
-                            
-                            
-                            
-                            
-                            
-                            
-                            
-                            
-                            
-
-
-                                "PeriodObsNb": {
-                                    "description": "Unique identifier for a reporting period for well operations. Internationally, there may be 1, 2 or 3 periods each 24 hours. In some jurisdictions, reporting may occur for more than one period, such as for an 8 hour tour shift and a 24 daily summary.",
-                                    "type": "integer"
-                                },
-                                "TubularAssemblyTypeID": {
-                                    "description": "Type of tubular assembly.",
-                                    "type": "string",
-                                    "pattern": "srn:reference-data/TubularAssemblyType:[^/:]+:[0-9]*$
-                                },
-                                "StringClassID": {
-                                    "description": "Class of String.",
-                                    "type": "string",
-                                    "pattern": "srn:reference-data/StringClass:[^/:]+:[0-9]*$
-                                },                                
-                                "ActivityTypeID": {
-                                    "description": "Used to describe if it belongs to a RunActivity or to a PullActivity",
-                                    "type": "string",
-                                    "pattern": "srn:reference-data/ActivityType:[^/:]+:[0-9]*$
-                                },
-                                "ActivityTypeReasonDescription": {
-                                    "description": "Used to describe the reason of Activity - such as cut/pull, pulling,…",
-                                    "type": "string"
-                                },
-                                "ArtificialLiftTypeID": {
-                                    "description": "Type of Articial Lift used (could be "Surface Pump" / "Submersible Pump" / "Gas Lift"….)",
-                                    "type": "string",
-                                    "pattern": "srn:reference-data/ArtificialLiftType:[^/:]+:[0-9]*$
-                                },
-                                "LinerTypeID": {
-                                    "description": "This reference table describes the type of liner used in the borehole. For example, slotted, gravel packed or pre-perforated etc.",
-                                    "type": "string",
-                                    "pattern": "srn:reference-data/LinerType:[^/:]+:[0-9]*$
-                                },
-                                "MixedStringIndicator": {
-                                    "description": "A YES or NO flag indicating the assembly is a mixed string. The length of the assembly may be made up of joints with different tensile strengths, or collapse resistance and yield strengths.",
-                                    "type": "string"
-                                    "pattern": "YES|NO"
-                                },
-                                "IsActive": {
-                                    "description": "Indicates if the Assembly is activated or not",
-                                    "type": "boolean"
-                                },
-                                "ActualIndicator": {
-                                    "description": "Indicates if the Assembly is planned or concrete."
-                                    "type": "string",
-                                    "pattern": "PLANNED|ACTUAL"
-                                },
-                                "TubularDirection": {
-                                    "description": "Indicates the direction of tubular component sequence."
-                                    "type": "string",
-                                    "pattern": "TOPDOWN|BOTTOMUP"
-                                },
-
-
-                                "DriftDiameter": {
-                                    "description": "The drift diameter is the inside diameter (ID) that the pipe manufacturer guarantees per specifications. Note that the nominal inside diameter is not the same as the drift diameter but is always slightly larger. The drift diameter is used by the well planner to determine what size tools or casing strings can later be run through the casing, whereas the nominal inside diameter is used for fluid volume calculations such as mud circulating times and cement slurry placement calculations.",
+                                "PackerSetDepthTVD": {
+                                    "description": "The depth the packer equipment was set to seal the casing or tubing.",
                                     "type": "number"
-                                },
-                                "MinimumInnerDiameter": {
-                                    "description": "This is the minimum inner diameter of the whole assembly.",
+                                },  
+                                "ShoeDepthTVD": {
+                                    "description": " Depth of the tubing shoe measured from the surface.",
                                     "type": "number"
-                                },
-
-                                "SeaFloorPenetrationLength": {
-                                    "description": "the distance that the assembly has penetrated below the surface of the sea floor.",
-                                    "type": "number"
-                                },
-
+                                },  
                             }
                         }
                     ]
