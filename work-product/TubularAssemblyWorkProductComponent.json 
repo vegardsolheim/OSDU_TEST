@@ -164,6 +164,22 @@
                                     "description": "the distance that the assembly has penetrated below the surface of the sea floor.",
                                     "type": "number"
                                 },
+                                "AssemblyTopMD": {
+                                    "description": "The measured depth of the top from the whole assembly",
+                                    "type": "number"
+                                },
+                                "AssemblyBaseMD": {
+                                    "description": "The measured depth of the base from the whole assembly",
+                                    "type": "number"
+                                },
+                                "AssemblyTopReportedTVD"
+                                    "description": "The measured depth of the top from the whole assembly",
+                                    "type": "number"
+                                },
+                                "AssemblyBaseReportedTVD": {
+                                    "description": "The measured depth of the base from the whole assembly",
+                                    "type": "number"
+                                },
                             }
                         }
                     ]
