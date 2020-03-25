@@ -75,6 +75,16 @@
                         {
                             "type": "object",
                             "properties": {
+                                "ParentWellboreId": {
+                                    "type": "string",
+                                    "description": "Identifier of the wellbore the Component is standing in.",
+                                    "pattern": "srn:master-data/Wellbore:[^/:]+:[0-9]*$"
+                                },
+                                "ParentAssemblyId": {
+                                    "type": "string",
+                                    "description": "Identifier of the Assembly the component is taking part on.",
+                                    "pattern": "srn:work-product/TubularAssemblyWorkProductComponent:[^/:]+:[0-9]*$"
+                                },
                                 "Source": {
                                     "description": "The individual, company, state, or government agency designated as the source of information for this row.",
                                     "type": "string"
@@ -104,6 +114,18 @@
                                     "description": "Total Length of the component",
                                     "type": "number"
                                 },
+                                "MaximumOutterDiameter": {
+                                    "description": "This is the maximum outter diameter of the component.",
+                                    "type": "number"
+                                },
+                                "DriftDiameter": {
+                                    "description": "The drift diameter is the inside diameter (ID) that the pipe manufacturer guarantees per specifications. Note that the nominal inside diameter is not the same as the drift diameter but is always slightly larger. The drift diameter is used by the well planner to determine what size tools or casing strings can later be run through the casing, whereas the nominal inside diameter is used for fluid volume calculations such as mud circulating times and cement slurry placement calculations.",
+                                    "type": "number"
+                                },
+                                "InnerDiameter": {
+                                    "description": "Nominal inner diameter of the component.",
+                                    "type": "number"
+                                },
                                 "ManufacturerId": {
                                     "type": "string",
                                     "description": "Unique identifier for the manufacturer of this equipment.",
@@ -129,23 +151,37 @@
                                     "type": "string",
                                     "pattern": "srn:reference-data/TubularComponentGrade:[^/:]+:[0-9]*$
                                 },  
+                                "TubularComponentTubingStrength": {
+                                    "description": "The axial load required to yield the pipe.",
+                                    "type": "number"
+                                },
                                 "PilotHoleSize": {
                                     "description": "Size of the Pilot Hole",
                                     "type": "number"
                                 },
-                                "ComponentTopMD": {
+                                "TubularComponentTopConnectionTypeID": {
+                                    "description": "Id of the Top Connection Typr",
+                                    "type": "number"
+                                    "pattern": "srn:reference-data/TubularComponentConnectionType:[^/:]+:[0-9]*$
+                                },
+                                "TubularComponentBottomConnectionTypeID": {
+                                    "description": "Id of the Bottom Connection Typr",
+                                    "type": "number"
+                                    "pattern": "srn:reference-data/TubularComponentConnectionType:[^/:]+:[0-9]*$
+                                },
+                                "TubularComponentTopMD": {
                                     "description": "The measured depth of the top from the specific component",
                                     "type": "number"
                                 },
-                                "ComponentBaseMD": {
+                                "TubularComponentBaseMD": {
                                     "description": "The measured depth of the base from the specific component",
                                     "type": "number"
                                 },
-                                "ComponentTopReportedTVD"
+                                "TubularComponentTopReportedTVD"
                                     "description": "Depth of the top of the component measured from the Well-Head",
                                     "type": "number"
                                 },
-                                "ComponentBaseReportedTVD": {
+                                "TubularComponentBaseReportedTVD": {
                                     "description": "Depth of the base of the component measured from the Well-Head",
                                     "type": "number"
                                 },                            
