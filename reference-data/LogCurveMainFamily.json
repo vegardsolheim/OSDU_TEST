@@ -2,6 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/LogCurveMainFamily/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "LogCurveMainFamily",
+  "description": "LogCurveMainFamily is the Geological Physical Quantity Measured - such as porosity",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
