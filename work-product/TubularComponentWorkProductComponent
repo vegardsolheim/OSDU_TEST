@@ -144,7 +144,7 @@
                                 "TubularComponentMaterialTypeID": {
                                     "description": "Specifies the material type constituting the component.",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/TubularComponentMaterialType:[^/:]+:[0-9]*$
+                                    "pattern": "srn:reference-data/MaterialType:[^/:]+:[0-9]*$
                                 },  
                                 "TubularComponentGradeId": {
                                     "description": "Id of tubing grade - eg. the tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing.",
