@@ -106,25 +106,55 @@
                                     "description": "Nominal size of the component.",
                                     "type": "number"
                                 },
+                                "TubularComponentNominalSizeUOM": {
+                                    "description": "UOM for Tubular Component Nominal Size"
+                                    "type": "string",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                },
                                 "TubularComponentNominalWeight": {
                                     "description": "Nominal weight of the component.",
                                     "type": "number"
+                                },
+                                "TubularComponentNominalWeightUOM": {
+                                    "description": "UOM for Tubular Component Nominal Weight"
+                                    "type": "string",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
                                 },
                                 "TubularComponentLength": {
                                     "description": "Total Length of the component",
                                     "type": "number"
                                 },
+                                "TubularComponentLengthUOM": {
+                                    "description": "UOM for Tubular Component Length"
+                                    "type": "string",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                },
                                 "MaximumOutterDiameter": {
                                     "description": "This is the maximum outter diameter of the component.",
                                     "type": "number"
+                                },
+                                "MaximumOutterDiameterUOM": {
+                                    "description": "UOM for Maximum Outter Diameter"
+                                    "type": "string",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
                                 },
                                 "DriftDiameter": {
                                     "description": "The drift diameter is the inside diameter (ID) that the pipe manufacturer guarantees per specifications. Note that the nominal inside diameter is not the same as the drift diameter but is always slightly larger. The drift diameter is used by the well planner to determine what size tools or casing strings can later be run through the casing, whereas the nominal inside diameter is used for fluid volume calculations such as mud circulating times and cement slurry placement calculations.",
                                     "type": "number"
                                 },
+                                "DriftDiameterUOM": {
+                                    "description": "UOM for Drift Diameter"
+                                    "type": "string",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                },
                                 "InnerDiameter": {
                                     "description": "Nominal inner diameter of the component.",
                                     "type": "number"
+                                },
+                                "InnerDiameterUOM": {
+                                    "description": "UOM for Inner Diameter"
+                                    "type": "string",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
                                 },
                                 "ManufacturerId": {
                                     "type": "string",
@@ -155,9 +185,19 @@
                                     "description": "The axial load required to yield the pipe.",
                                     "type": "number"
                                 },
+                                "TubularComponentTubingStrengthUOM": {
+                                    "description": "UOM for Tubing Strength of the Tubular Component"
+                                    "type": "string",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                },
                                 "PilotHoleSize": {
                                     "description": "Size of the Pilot Hole",
                                     "type": "number"
+                                },
+                                "PilotHoleSizeUOM": {
+                                    "description": "UOM for Pilot Hole Size"
+                                    "type": "string",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
                                 },
                                 "TubularComponentTopConnectionTypeID": {
                                     "description": "Id of the Top Connection Typr",
@@ -177,6 +217,11 @@
                                     "description": "The measured depth of the base from the specific component",
                                     "type": "number"
                                 },
+                                "MeasuredDepthUOM": {
+                                    "description": "UOM for Top and Base MDs"
+                                    "type": "string",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                },
                                 "TubularComponentTopReportedTVD"
                                     "description": "Depth of the top of the component measured from the Well-Head",
                                     "type": "number"
@@ -192,7 +237,12 @@
                                 "ShoeDepthTVD": {
                                     "description": " Depth of the tubing shoe measured from the surface.",
                                     "type": "number"
-                                },  
+                                },
+                                "TrueVerticalDepthUOM": {
+                                    "description": "UOM for Top, Base, Packer and Shoe Reported TVDs"
+                                    "type": "string",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                },
                             }
                         }
                     ]
