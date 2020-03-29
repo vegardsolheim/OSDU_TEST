@@ -1,0 +1,31 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/$$group-type-folder$$/$$EntityType$$/$$version$$",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OSDU $$EntityType$$",
+  "description": "To be replaced by the EntityData description.",
+  "type": "object",
+  "properties": {
+    "Data": {
+      "type": "object",
+      "properties": {
+        "GroupTypeProperties": {
+          "type": "object",
+          "properties": {
+          }
+        },
+        "IndividualTypeProperties": {
+          "type": "object",
+          "properties": {
+          }
+        },
+        "ExtensionProperties": {
+          "type": "object",
+          "properties": {
+          }
+        }
+      }
+    }
+  },
+  "required": [],
+  "additionalProperties": false
+}
