@@ -176,11 +176,20 @@
                                     "type": "string",
                                     "pattern": "srn:reference-data/MaterialType:[^/:]+:[0-9]*$
                                 },  
-                                "TubularComponentGradeId": {
+                                "TubularComponentTubingGradeId": {
                                     "description": "Id of tubing grade - eg. the tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing.",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/TubularComponentGrade:[^/:]+:[0-9]*$
+                                    "pattern": "srn:reference-data/TubularComponentTubingGrade:[^/:]+:[0-9]*$
                                 },  
+                                "TubularComponentTubingGradeStrength": {
+                                    "description": "The tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing.",
+                                    "type": "number"
+                                },
+                                "TubularComponentTubingGradeStrengthUOM": {
+                                    "description": "UOM for Tubing Grade Strength of the Tubular Component"
+                                    "type": "string",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                },
                                 "TubularComponentTubingStrength": {
                                     "description": "The axial load required to yield the pipe.",
                                     "type": "number"
