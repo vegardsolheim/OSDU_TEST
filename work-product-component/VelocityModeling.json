@@ -1,7 +1,7 @@
 {
-    "$id": "https://schema.osdu.opengroup.org/json/swps/work-product/VelocityModelingWorkProductComponent/1",
+    "$id": "https://schema.osdu.opengroup.org/json/swps/work-product-component/VelocityModeling/1",
     "$schema": "http://json-schema.org/draft-07/schema#",
-    "title": "VelocityModelingWorkProductComponent",
+    "title": "VelocityModeling",
     "description": "An earth model describing seismic velocities.",
     "type": "object",
     "properties": {
