@@ -1,19 +1,19 @@
 {
-    "$id": "https://schema.opengroup.com/json/swps/work-product/WoodchuckWorkProductComponent/1",
+    "$id": "https://schema.opengroup.com/json/swps/work-product-component/Woodchuck/1",
     "$schema": "http://json-schema.org/draft-07/schema#",
-    "title": "WoodchuckWorkProductComponent",
+    "title": "Woodchuck",
     "description": "the resulting work product components of a distinct round of (theoretical) woodchucking work activity, assuming that said woodchuck could indeed chuck wood",
     "type": "object",
     "properties": {
       "ResourceTypeID": {
         "description": "The SRN of the resource's resource type.",
         "type": "string",
-        "pattern": "srn:type:work-product/WoodchuckWorkProductComponent:[0-9]*$"
+        "pattern": "srn:type:work-product-component/Woodchuck:[0-9]*$"
       },
       "ResourceID": {
         "description": "The SRN which identifies this OSDU resource object at the version level.",
         "type": "string",
-        "pattern": "srn:work-product/WoodchuckWorkProductComponent:[^/:]+:[0-9]+$"
+        "pattern": "srn:work-product-component/Woodchuck:[^/:]+:[0-9]+$"
       },
       "ResourceHomeRegionID": {
         "description": "The name of the home [cloud environment] region for this OSDU resource object.",
