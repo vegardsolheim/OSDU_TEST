@@ -1,19 +1,19 @@
 {
-    "$id": "https://schema.osdu.opengroup.org/json/swps/work-product/TubularComponentWorkProductComponent/1",
+    "$id": "https://schema.osdu.opengroup.org/json/swps/work-product-component/TubularComponent/1",
     "$schema": "http://json-schema.org/draft-07/schema#",
-    "title": "TubularComponentWorkProductComponent",
+    "title": "TubularComponent",
     "description": "Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out.",
     "type": "object",
     "properties": {
         "ResourceTypeID": {
             "description": "The SRN of the resource's resource type.",
             "type": "string",
-            "pattern": "srn:type:work-product-component/TubularComponentWorkProductComponent:[0-9]+$"
+            "pattern": "srn:type:work-product-component/TubularComponent:[0-9]+$"
         },
         "ResourceID": {
             "description": "The SRN which identifies this SDU resource object at the version level.",
             "type": "string",
-            "pattern": "srn:work-product-component/TubularComponentWorkProductComponent:[^:]+:[0-9]+$"
+            "pattern": "srn:work-product-component/TubularComponent:[^:]+:[0-9]+$"
         },
         "ResourceHomeRegionID": {
             "description": "The name of the home [cloud environment] region for this SDU resource object.",
@@ -83,7 +83,7 @@
                                 "ParentAssemblyId": {
                                     "type": "string",
                                     "description": "Identifier of the Assembly the component is taking part on.",
-                                    "pattern": "srn:work-product/TubularAssemblyWorkProductComponent:[^/:]+:[0-9]*$"
+                                    "pattern": "srn:work-product-component/TubularAssembly:[^/:]+:[0-9]*$"
                                 },
                                 "Source": {
                                     "description": "The individual, company, state, or government agency designated as the source of information for this row.",
