@@ -1,7 +1,7 @@
 {
-    "$id": "https://schema.osdu.opengroup.org/json/swps/work-product/DocumentWorkProductComponent/1",
+    "$id": "https://schema.osdu.opengroup.org/json/swps/work-product-component/Document/1",
     "$schema": "http://json-schema.org/draft-07/schema#",
-    "title": "DocumentWorkProductComponent",
+    "title": "Document",
     "description": "",
     "type": "object",
     "properties": {
