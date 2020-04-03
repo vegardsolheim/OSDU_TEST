@@ -209,7 +209,7 @@
                                     "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
                                 },
                                  "TubularComponentColarTypeID": {
-                                    "description": "The type of collar used to couple the tubular with another tubing string.",
+                                    "description": "ID of Reference Object for type of collar used to couple the tubular with another tubing string.",
                                     "type": "number"
                                     "pattern": "srn:reference-data/TubularComponentColarType:[^/:]+:[0-9]*$
                                 },                               
