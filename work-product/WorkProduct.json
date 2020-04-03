@@ -163,6 +163,13 @@
                             
                             }
                         }
+                    },
+                    "Annotations": {
+                        "type": "array",
+                        "description": "Array of Annotations",
+                        "items": {
+                            "type": "string"
+                            }
                     }
               }
         },
