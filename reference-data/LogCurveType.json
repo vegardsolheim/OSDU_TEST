@@ -2,6 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/LogCurveType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "LogCurveType",
+  "description": "LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
@@ -64,11 +65,11 @@
           "type": "object",
           "properties": {
             "LogCurveTypeName": {
-              "description": "Textual name , could be abbreviated or a mnemonic if a fully spelled name is not present or needed , mandatory.",
+              "description": "Textual name , corresponding to the standard mnemonic chosen by the company",
               "type": "string"
             },
             "LogCurveTypeNameAlias": {
-              "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+              "description": "Alternative names - used with service company to identify vendor’s equivalent mnemonic - OSDU provides an initial list",
               "type": "array",
               "items": {
                 "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"

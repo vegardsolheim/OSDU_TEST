@@ -237,11 +237,11 @@
                         "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                       },
                       "Mnemonic": {
-                        "description": "The Mnemonic of the Log Curve.",
+                        "description": "The Mnemonic of the Log Curve is the value as received either from Raw Providers or from Internal Processing team ",
                         "type": "string"
                       },
                       "LogCurveTypeID": {
-                        "description": "The SRN of the Log Curve Type.",
+                        "description": "The SRN of the Log Curve Type - which is the standard mnemonic chosen by the company - OSDU provides an initial list",
                         "type": "string",
                         "pattern": "srn:reference-data/LogCurveType:[^/:]+:[0-9]*$"
                       },
@@ -251,12 +251,12 @@
                         "pattern": "srn:reference-data/LogCurveBusinessValue:[^/:]+:[0-9]*$"
                       },
                       "LogCurveMainFamilyID": {
-                        "description": "The SRN of the Log Curve Main Family Type.",
+                        "description": "The SRN of the Log Curve Main Family Type - which is the Geological Physical Quantity measured - such as porosity.",
                         "type": "string",
                         "pattern": "srn:reference-data/LogCurveMainFamily:[^/:]+:[0-9]*$"
                       },
                       "LogCurveFamilyID": {
-                        "description": "The SRN of the Log Curve Family.",
+                        "description": "The SRN of the Log Curve Family - which is the detailed Geological Physical Quantity Measured - such as neutron porosity",
                         "type": "string",
                         "pattern": "srn:reference-data/LogCurveFamily:[^/:]+:[0-9]*$"
                       }
