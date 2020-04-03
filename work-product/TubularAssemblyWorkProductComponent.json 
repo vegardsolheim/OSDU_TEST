@@ -112,7 +112,7 @@
                                     "pattern": "srn:reference-data/TubularAssemblyType:[^/:]+:[0-9]*$
                                 },
                                 "StringClassID": {
-                                    "description": "Class of String.",
+                                    "description": "Descriptor for Assembly, e.g. Production, Surface, Conductor, Intermediate, Drilling",
                                     "type": "string",
                                     "pattern": "srn:reference-data/StringClass:[^/:]+:[0-9]*$
                                 },                                
@@ -150,12 +150,12 @@
                                     "pattern": "PLANNED|ACTUAL"
                                 },
                                 "TubularDirection": {
-                                    "description": "Indicates the direction of tubular component sequence."
+                                    "description": "Defines whether the sequence of child tubular components runs either top to bottom, or bottom to top."
                                     "type": "string",
                                     "pattern": "TOPDOWN|BOTTOMUP"
                                 },
                                 "TubularAssemblyNominalSize": {
-                                    "description": "Nominal size of the whole assembly.",
+                                    "description": "Nominal size (diameter) describing the whole assembly, e.g. 9.625", 12.25",
                                     "type": "number"
                                 },
                                 "TubularAssemblyNominalSizeUOM": {
@@ -191,7 +191,7 @@
                                     "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
                                 },
                                 "PilotHoleSize": {
-                                    "description": "Size of the Pilot Hole",
+                                    "description": "Diameter of the Pilot Hole",
                                     "type": "number"
                                 },
                                 "PilotHoleSizeUOM": {
