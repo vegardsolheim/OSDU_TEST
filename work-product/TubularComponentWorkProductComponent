@@ -103,7 +103,7 @@
                                     "type": "integer"
                                 },
                                 "TubularComponentNominalSize": {
-                                    "description": "Nominal size of the component.",
+                                    "description": "Nominal size (diameter) of the component, e.g. 9.625", 12.25",
                                     "type": "number"
                                 },
                                 "TubularComponentNominalSizeUOM": {
@@ -208,13 +208,18 @@
                                     "type": "string",
                                     "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
                                 },
+                                 "TubularComponentColarTypeID": {
+                                    "description": "The type of collar used to couple the tubular with another tubing string.",
+                                    "type": "number"
+                                    "pattern": "srn:reference-data/TubularComponentColarType:[^/:]+:[0-9]*$
+                                },                               
                                 "TubularComponentTopConnectionTypeID": {
-                                    "description": "Id of the Top Connection Typr",
+                                    "description": "Id of the Top Connection Type",
                                     "type": "number"
                                     "pattern": "srn:reference-data/TubularComponentConnectionType:[^/:]+:[0-9]*$
                                 },
                                 "TubularComponentBottomConnectionTypeID": {
-                                    "description": "Id of the Bottom Connection Typr",
+                                    "description": "Id of the Bottom Connection Type",
                                     "type": "number"
                                     "pattern": "srn:reference-data/TubularComponentConnectionType:[^/:]+:[0-9]*$
                                 },
