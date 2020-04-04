@@ -76,9 +76,12 @@ class Utility(object):
     @staticmethod
     def load_json(path):
         """Load a JSON file given as path"""
-        with open(path, "r", encoding='utf-8') as text_file:
-            j_obj = json.load(text_file)
-        return j_obj
+        try:
+            with open(path, "r", encoding='utf-8') as text_file:
+                j_obj = json.load(text_file)
+            return j_obj
+        except json.decoder.JSONDecodeError as err:
+            exit('Error loading JSON {}: {}'.format(path, str(err)))
 
     @staticmethod
     def save_json(schema, path):
@@ -90,6 +93,14 @@ class Utility(object):
     def get_relative_path(path, base_path=Constants.SCHEMA_ROOT):
         """Given a base_path, obtain a relative path"""
         return os.path.relpath(path, base_path)
+
+    @staticmethod
+    def get_target_path(path, top_path):
+        rel_path = Utility.get_relative_path(path)
+        parts = rel_path.split(os.sep)
+        parts[0] = os.path.abspath(top_path)
+        target = os.path.join(*parts)
+        return target
 
 
 class EntityInfo(object):
@@ -133,26 +144,18 @@ class OsduSchemaComposer(object):
 
         for path in all_files:
             self.raw_schema = Utility.load_json(path)
-            self.entity_info = self.__get_entity_info(self.raw_schema)
+            self.entity_info = self.__get_entity_info(self.raw_schema, path)
             if not self.entity_info.is_ok():
                 exit('Essential properties are missing in the schema.')
             self.__customize()
             self.__add_resources()
             self.__merge_data()
 
-            target = self.__get_target_path(path)
+            target = Utility.get_target_path(path, Constants.GENERATED_FOLDER[0])
+            os.makedirs(os.path.dirname(target), exist_ok=True)
             Utility.save_json(self.schema, target)
             print('Generated: {}'.format(Utility.get_relative_path(target)))
         pass
-
-    @staticmethod
-    def __get_target_path(path):
-        rel_path = Utility.get_relative_path(path)
-        parts = rel_path.split(os.sep)
-        parts[0] = os.path.abspath(Constants.GENERATED_FOLDER[0])
-        target = os.path.join(*parts)
-        target = target.replace('.json', '.final.json')
-        return target
 
     def __customize(self):
         schema_as_string = json.dumps(self.schema)
@@ -210,7 +213,7 @@ class OsduSchemaComposer(object):
         return path
 
     @staticmethod
-    def __get_entity_info(schema):
+    def __get_entity_info(schema, path):
         if isinstance(schema, dict) and '$id' in schema:
             ei = EntityInfo()
             did = schema['$id']
@@ -226,24 +229,24 @@ class OsduSchemaComposer(object):
             try:
                 ei.version = int(version)
                 if ei.group_type not in Constants.GROUP_TYPES:
-                    exit('Invalid group-type {}.'.format(ei.group_type))
-                if 'WorkProductComponent' in ei.entity_type:
-                    ei.group_type = 'work-product-component'  # override
+                    exit('Invalid group-type {} for {}.'.format(ei.group_type, ei.entity_type))
             except ValueError as err:
-                exit('Invalid version {}.'.format(parts[l-1]))
+                exit('Invalid version {} for {}.'.format(parts[l-1], ei.entity_type))
             # title
             if 'title' in schema:
                 ei.title = schema['title']
             else:
-                exit('The title property is missing in the schema.')
+                ei.title = ei.entity_type
+                print('The title property is missing in the schema: {}'.format(ei.entity_type))
             # description
             if 'description' in schema:
                 ei.description = schema['description']
             else:
-                exit("The entity's description is missing.")
+                ei.description = 'The {} entity. TODO: improve.'.format(ei.entity_type)
+                print("The entity's description is missing: {}".format(ei.entity_type))
             return ei
         else:
-            exit('Invalid entity type schema.')
+            exit('Invalid entity type schema in {}'.format(path))
 
 
 if __name__ == '__main__':
