@@ -2,6 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/TubularAssemblyType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "TubularAssemblyType",
+  "description": "Used to describe the type of tubular assemblies.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {

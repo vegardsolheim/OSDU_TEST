@@ -2,6 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/ResourceCurationStatus/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ResourceCurationStatus",
+  "description": "Used to describe the resource curation statuses.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {

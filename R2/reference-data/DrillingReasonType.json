@@ -2,6 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/DrillingReasonType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "DrillingReasonType",
+  "description": "Used to describe the type of drilling reasons.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {

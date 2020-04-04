@@ -2,6 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/VerticalMeasurementPath/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "VerticalMeasurementPath",
+  "description": "Used to describe the vertical measurement paths.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {

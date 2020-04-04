@@ -2,6 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/SectionType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "SectionType",
+  "description": "Used to describe the type of sections.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {

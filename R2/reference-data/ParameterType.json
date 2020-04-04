@@ -2,6 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/ParameterType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ParameterType",
+  "description": "Used to describe the type of parameters.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {

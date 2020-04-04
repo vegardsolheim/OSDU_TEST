@@ -2,6 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/FacilityStateType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "FacilityStateType",
+  "description": "Used to describe the type of facility states.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {

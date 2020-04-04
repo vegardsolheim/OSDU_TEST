@@ -2,6 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/UnitOfMeasure/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "UnitOfMeasure",
+  "description": "Used to describe the unit of measures.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {

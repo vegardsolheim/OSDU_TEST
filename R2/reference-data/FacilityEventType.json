@@ -2,6 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/FacilityEventType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "FacilityEventType",
+  "description": "Used to describe the type of facility events.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {

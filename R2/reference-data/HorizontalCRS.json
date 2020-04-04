@@ -2,6 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/HorizontalCRS/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "HorizontalCRS",
+  "description": "Used to describe horizontal coordinate reference systems.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {

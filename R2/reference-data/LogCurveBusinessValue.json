@@ -2,6 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/LogCurveBusinessValue/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "LogCurveBusinessValue",
+  "description": "Used to describe the log curve business values.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {

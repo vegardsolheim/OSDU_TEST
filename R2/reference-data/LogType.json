@@ -2,6 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/LogType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "LogType",
+  "description": "Used to describe the type of logs.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {

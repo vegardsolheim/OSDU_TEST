@@ -2,6 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/ArtefactRole/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ArtefactRole",
+  "description": "Used to describe the type of artefact roles.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {

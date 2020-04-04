@@ -2,7 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/ActivityType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ActivityType",
-  "description": "Used to describe the type of activity the data results - suche RunActivity, PullActivity,...",
+  "description": "Used to describe the type of activity the data results - such as RunActivity, PullActivity,...",
   "type": "object",
   "properties": {
     "ResourceTypeID": {

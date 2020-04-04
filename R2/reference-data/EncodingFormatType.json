@@ -2,6 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/EncodingFormatType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "EncodingFormatType",
+  "description": "Used to describe the type of encoding formats.",
   "type": "object",
   "properties": {
     "ResourceTypeID": {
