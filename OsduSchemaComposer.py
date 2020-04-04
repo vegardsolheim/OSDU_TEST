@@ -5,8 +5,35 @@ import fnmatch
 import argparse
 
 
+class Constants(object):
+
+    SCHEMA_ROOT = os.path.abspath(os.path.dirname(__file__))
+    TEMPLATE = 'Template.json'
+    TEMPLATES_FOLDER = ['Templates']
+    GENERATED_FOLDER = ['Generated']
+    AUTHORING_FOLDER = ['Authoring']
+    RESOURCES = 'AbstractResource.json'
+    GROUP_TYPES = [
+        "master-data",
+        "work-product",
+        "work-product-component",
+        "reference-data",
+        "data-collection",
+        "file",
+        "type"
+      ]
+    EMPTY_OBJECT = {"type": "object",
+                    "properties": {
+                    }
+                    }
+
+    def __init__(self):
+        pass
+
+
 class Utility(object):
     """Utility methods find, load and write JSON files."""
+
     def __init__(self):
         pass
 
@@ -15,13 +42,36 @@ class Utility(object):
         """Find a file with a given name in optional sub-path components and root"""
         if directory_parts is None:
             directory_parts = []
-        path = os.path.join(os.path.dirname(root))
+        path = Utility.__get_root_path(root)
         for part in directory_parts:
             path = os.path.join(path, part)
         for root, dirs, files in os.walk(path):
             for one_file in fnmatch.filter(files, file_name):
                 return os.path.join(root, one_file)
         return None
+
+    @staticmethod
+    def find_files(directory_parts=None, root=os.path.abspath(__file__)):
+        """Find all JSON files in optional sub-path components and root"""
+        wildcard = '*.json'
+        found = list()
+        if directory_parts is None:
+            directory_parts = []
+        path = Utility.__get_root_path(root)
+        for part in directory_parts:
+            path = os.path.join(path, part)
+        for root, dirs, files in os.walk(path):
+            for one_file in fnmatch.filter(files, wildcard):
+                found.append(os.path.join(root, one_file))
+        return found
+
+    @staticmethod
+    def __get_root_path(root):
+        if os.path.isfile(root):
+            path = os.path.abspath(os.path.dirname(root))
+        else:
+            path = root
+        return path
 
     @staticmethod
     def load_json(path):
@@ -35,6 +85,11 @@ class Utility(object):
         "Save a JSON schema to a file given as path"
         with open(path, "w") as text_file:
             json.dump(schema, text_file, sort_keys=False, indent=2)
+
+    @staticmethod
+    def get_relative_path(base_path, path):
+        """Given a base_path, obtain a relative path"""
+        return os.path.relpath(path, base_path)
 
 
 class EntityInfo(object):
@@ -57,21 +112,6 @@ class EntityInfo(object):
 
 class OsduSchemaComposer(object):
     """Given an entity name, compose a complete OSDU compliant production schema."""
-    TEMPLATE = 'Template.json'
-    RESOURCES = 'AbstractResource.json'
-    GROUP_TYPES = [
-        "master-data",
-        "work-product",
-        "work-product-component",
-        "reference-data",
-        "data-collection",
-        "file",
-        "type"
-      ]
-    EMPTY_OBJECT = {"type": "object",
-                    "properties": {
-                    }
-                    }
 
     def __init__(self):
         parser = argparse.ArgumentParser(
@@ -80,19 +120,31 @@ class OsduSchemaComposer(object):
                             help='The entity name to compose (must match a file name with the same name)',
                             default='DataCollectionThomas')
         arguments = parser.parse_args()
+        # load template and abstract resources
+        self.schema = Utility.load_json(self.__get_template_path(Constants.TEMPLATE))
+        self.resources = Utility.load_json(self.__get_template_path(Constants.RESOURCES))
+
         path = self.__get_path(arguments.e)
         self.raw_schema = Utility.load_json(path)
-        self.schema = Utility.load_json(self.__get_path(self.TEMPLATE))
-        self.resources = Utility.load_json(self.__get_path(self.RESOURCES))
         self.entity_info = self.__get_entity_info(self.raw_schema)
         if not self.entity_info.is_ok():
             exit('Essential properties are missing in the schema.')
         self.__customize()
         self.__add_resources()
         self.__merge_data()
-        path = path.replace('.json', '.final.json')
-        Utility.save_json(self.schema, path)
+
+        target = self.__get_target_path(path)
+        Utility.save_json(self.schema, target)
         pass
+
+    @staticmethod
+    def __get_target_path(path):
+        rel_path = Utility.get_relative_path(Constants.SCHEMA_ROOT, path)
+        parts = rel_path.split(os.sep)
+        parts[0] = os.path.abspath(Constants.GENERATED_FOLDER[0])
+        target = os.path.join(*parts)
+        target = target.replace('.json', '.final.json')
+        return target
 
     def __customize(self):
         schema_as_string = json.dumps(self.schema)
@@ -126,7 +178,7 @@ class OsduSchemaComposer(object):
                     self.schema['properties']['Data']['properties'][group] = self.raw_schema['properties'][group]
                     required_properties.append(group)
                 else:
-                    self.schema['properties']['Data']['properties'][group] = self.EMPTY_OBJECT
+                    self.schema['properties']['Data']['properties'][group] = Constants.EMPTY_OBJECT
             self.schema['properties']['Data']['required'] = required_properties
         except KeyError as err:
             exit('Unexpected schema error: {}'.format(str(err)))
@@ -141,11 +193,20 @@ class OsduSchemaComposer(object):
         return path
 
     @staticmethod
+    def __get_template_path(name):
+        if not name.endswith('.json'):
+            name += '.json'
+        path = Utility.find_file(name, directory_parts=Constants.TEMPLATES_FOLDER, root=Constants.SCHEMA_ROOT)
+        if path is None:
+            exit('Error no file for entity with name {} found.'.format(name))
+        return path
+
+    @staticmethod
     def __get_entity_info(schema):
         if isinstance(schema, dict) and '$id' in schema:
             ei = EntityInfo()
             did = schema['$id']
-            #   "$id": "https://schema.osdu.opengroup.org/json/smds/master-data/WellboreThomas/1",
+            #   "$id": "https://schema.osdu.opengroup.org/json/smds/master-data/Wellbore/1",
             parts = did.split('/')
             l = len(parts)
             if l < 3:
@@ -156,7 +217,7 @@ class OsduSchemaComposer(object):
             version = parts[l-1]
             try:
                 ei.version = int(version)
-                if ei.group_type not in OsduSchemaComposer.GROUP_TYPES:
+                if ei.group_type not in Constants.GROUP_TYPES:
                     exit('Invalid group-type {}.'.format(ei.group_type))
                 if 'WorkProductComponent' in ei.entity_type:
                     ei.group_type = 'work-product-component'  # override
