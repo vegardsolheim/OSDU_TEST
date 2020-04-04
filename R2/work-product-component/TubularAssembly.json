@@ -82,7 +82,7 @@
                                 },
                                 "ParentAssemblyId": {
                                     "type": "string",
-                                    "description": "Optional - Identifier of the parent assembly (in case of side-track, multinesting,…) - The Concentric Tubular model is used to identify the Assembly that an Assembly sits inside e.g. Surface Casing set inside Conductor, Tubing set inside Production Casing, a Bumper Spring set inside a Production Tubing Profile Nipple, Liner set inside Casing, etc. This is needed to enable a Digital Well Sketch application to understand relationships between Assemblies and their parent Wellbores.",
+                                    "description": "Optional - Identifier of the parent assembly (in case of side-track, multi-nesting,…) - The Concentric Tubular model is used to identify the Assembly that an Assembly sits inside e.g. Surface Casing set inside Conductor, Tubing set inside Production Casing, a Bumper Spring set inside a Production Tubing Profile Nipple, Liner set inside Casing, etc. This is needed to enable a Digital Well Sketch application to understand relationships between Assemblies and their parent Wellbores.",
                                     "pattern": "srn:work-product-component/TubularAssembly:[^/:]+:[0-9]*$"
                                 },
                                 "SuspensionPointMD": {
@@ -126,7 +126,7 @@
                                     "type": "string"
                                 },
                                 "ArtificialLiftTypeID": {
-                                    "description": "Type of Articial Lift used (could be \"Surface Pump\" / \"Submersible Pump\" / \"Gas Lift\"….)",
+                                    "description": "Type of Artificial Lift used (could be \"Surface Pump\" / \"Submersible Pump\" / \"Gas Lift\"….)",
                                     "type": "string",
                                     "pattern": "srn:reference-data/ArtificialLiftType:[^/:]+:[0-9]*$"
                                 },
