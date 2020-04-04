@@ -103,58 +103,58 @@
                                     "type": "integer"
                                 },
                                 "TubularComponentNominalSize": {
-                                    "description": "Nominal size (diameter) of the component, e.g. 9.625", 12.25",
+                                    "description": "Nominal size (diameter) of the component, e.g. 9.625\", 12.25",
                                     "type": "number"
                                 },
                                 "TubularComponentNominalSizeUOM": {
-                                    "description": "UOM for Tubular Component Nominal Size"
+                                    "description": "UOM for Tubular Component Nominal Size",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                                 },
                                 "TubularComponentNominalWeight": {
                                     "description": "Nominal weight of the component.",
                                     "type": "number"
                                 },
                                 "TubularComponentNominalWeightUOM": {
-                                    "description": "UOM for Tubular Component Nominal Weight"
+                                    "description": "UOM for Tubular Component Nominal Weight",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                                 },
                                 "TubularComponentLength": {
                                     "description": "Total Length of the component",
                                     "type": "number"
                                 },
                                 "TubularComponentLengthUOM": {
-                                    "description": "UOM for Tubular Component Length"
+                                    "description": "UOM for Tubular Component Length",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                                 },
                                 "MaximumOutterDiameter": {
                                     "description": "This is the maximum outter diameter of the component.",
                                     "type": "number"
                                 },
                                 "MaximumOutterDiameterUOM": {
-                                    "description": "UOM for Maximum Outter Diameter"
+                                    "description": "UOM for Maximum Outter Diameter",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                                 },
                                 "DriftDiameter": {
                                     "description": "The drift diameter is the inside diameter (ID) that the pipe manufacturer guarantees per specifications. Note that the nominal inside diameter is not the same as the drift diameter but is always slightly larger. The drift diameter is used by the well planner to determine what size tools or casing strings can later be run through the casing, whereas the nominal inside diameter is used for fluid volume calculations such as mud circulating times and cement slurry placement calculations.",
                                     "type": "number"
                                 },
                                 "DriftDiameterUOM": {
-                                    "description": "UOM for Drift Diameter"
+                                    "description": "UOM for Drift Diameter",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                                 },
                                 "InnerDiameter": {
                                     "description": "Nominal inner diameter of the component.",
                                     "type": "number"
                                 },
                                 "InnerDiameterUOM": {
-                                    "description": "UOM for Inner Diameter"
+                                    "description": "UOM for Inner Diameter",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                                 },
                                 "ManufacturerId": {
                                     "type": "string",
@@ -164,64 +164,64 @@
                                 "SectionTypeId": {
                                     "description": "Identifier of the Section Type.",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/SectionType:[^/:]+:[0-9]*$
+                                    "pattern": "srn:reference-data/SectionType:[^/:]+:[0-9]*$"
                                 },                              
                                 "TubularComponentTypeID": {
                                     "description": "Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular).",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/TubularComponentType:[^/:]+:[0-9]*$
+                                    "pattern": "srn:reference-data/TubularComponentType:[^/:]+:[0-9]*$"
                                 },  
                                 "TubularComponentMaterialTypeID": {
                                     "description": "Specifies the material type constituting the component.",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/MaterialType:[^/:]+:[0-9]*$
+                                    "pattern": "srn:reference-data/MaterialType:[^/:]+:[0-9]*$"
                                 },  
                                 "TubularComponentTubingGradeId": {
                                     "description": "Id of tubing grade - eg. the tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing.",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/TubularComponentGrade:[^/:]+:[0-9]*$
+                                    "pattern": "srn:reference-data/TubularComponentGrade:[^/:]+:[0-9]*$"
                                 },  
                                 "TubularComponentTubingGradeStrength": {
                                     "description": "The tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing.",
                                     "type": "number"
                                 },
                                 "TubularComponentTubingGradeStrengthUOM": {
-                                    "description": "UOM for Tubing Grade Strength of the Tubular Component"
+                                    "description": "UOM for Tubing Grade Strength of the Tubular Component",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                                 },
                                 "TubularComponentTubingStrength": {
                                     "description": "The axial load required to yield the pipe.",
                                     "type": "number"
                                 },
                                 "TubularComponentTubingStrengthUOM": {
-                                    "description": "UOM for Tubing Strength of the Tubular Component"
+                                    "description": "UOM for Tubing Strength of the Tubular Component",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                                 },
                                 "PilotHoleSize": {
                                     "description": "Size of the Pilot Hole",
                                     "type": "number"
                                 },
                                 "PilotHoleSizeUOM": {
-                                    "description": "UOM for Pilot Hole Size"
+                                    "description": "UOM for Pilot Hole Size",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                                 },
                                  "TubularComponentColarTypeID": {
                                     "description": "ID of Reference Object for type of collar used to couple the tubular with another tubing string.",
-                                    "type": "number"
-                                    "pattern": "srn:reference-data/TubularComponentColarType:[^/:]+:[0-9]*$
+                                    "type": "number",
+                                    "pattern": "srn:reference-data/TubularComponentColarType:[^/:]+:[0-9]*$"
                                 },                               
                                 "TubularComponentTopConnectionTypeID": {
                                     "description": "Id of the Top Connection Type",
-                                    "type": "number"
-                                    "pattern": "srn:reference-data/TubularComponentConnectionType:[^/:]+:[0-9]*$
+                                    "type": "number",
+                                    "pattern": "srn:reference-data/TubularComponentConnectionType:[^/:]+:[0-9]*$"
                                 },
                                 "TubularComponentBottomConnectionTypeID": {
                                     "description": "Id of the Bottom Connection Type",
-                                    "type": "number"
-                                    "pattern": "srn:reference-data/TubularComponentConnectionType:[^/:]+:[0-9]*$
+                                    "type": "number",
+                                    "pattern": "srn:reference-data/TubularComponentConnectionType:[^/:]+:[0-9]*$"
                                 },
                                 "TubularComponentTopMD": {
                                     "description": "The measured depth of the top from the specific component",
@@ -232,11 +232,11 @@
                                     "type": "number"
                                 },
                                 "MeasuredDepthUOM": {
-                                    "description": "UOM for Top and Base MDs"
+                                    "description": "UOM for Top and Base MDs",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                                 },
-                                "TubularComponentTopReportedTVD"
+                                "TubularComponentTopReportedTVD": {
                                     "description": "Depth of the top of the component measured from the Well-Head",
                                     "type": "number"
                                 },
@@ -253,10 +253,10 @@
                                     "type": "number"
                                 },
                                 "TrueVerticalDepthUOM": {
-                                    "description": "UOM for Top, Base, Packer and Shoe Reported TVDs"
+                                    "description": "UOM for Top, Base, Packer and Shoe Reported TVDs",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
-                                },
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
+                                }
                             }
                         }
                     ]

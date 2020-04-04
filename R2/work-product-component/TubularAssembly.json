@@ -109,35 +109,35 @@
                                 "TubularAssemblyTypeID": {
                                     "description": "Type of tubular assembly.",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/TubularAssemblyType:[^/:]+:[0-9]*$
+                                    "pattern": "srn:reference-data/TubularAssemblyType:[^/:]+:[0-9]*$"
                                 },
                                 "StringClassID": {
                                     "description": "Descriptor for Assembly, e.g. Production, Surface, Conductor, Intermediate, Drilling",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/StringClass:[^/:]+:[0-9]*$
+                                    "pattern": "srn:reference-data/StringClass:[^/:]+:[0-9]*$"
                                 },                                
                                 "ActivityTypeID": {
                                     "description": "Used to describe if it belongs to a RunActivity or to a PullActivity",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/ActivityType:[^/:]+:[0-9]*$
+                                    "pattern": "srn:reference-data/ActivityType:[^/:]+:[0-9]*$"
                                 },
                                 "ActivityTypeReasonDescription": {
                                     "description": "Used to describe the reason of Activity - such as cut/pull, pulling,…",
                                     "type": "string"
                                 },
                                 "ArtificialLiftTypeID": {
-                                    "description": "Type of Articial Lift used (could be "Surface Pump" / "Submersible Pump" / "Gas Lift"….)",
+                                    "description": "Type of Articial Lift used (could be \"Surface Pump\" / \"Submersible Pump\" / \"Gas Lift\"….)",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/ArtificialLiftType:[^/:]+:[0-9]*$
+                                    "pattern": "srn:reference-data/ArtificialLiftType:[^/:]+:[0-9]*$"
                                 },
                                 "LinerTypeID": {
                                     "description": "This reference table describes the type of liner used in the borehole. For example, slotted, gravel packed or pre-perforated etc.",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/LinerType:[^/:]+:[0-9]*$
+                                    "pattern": "srn:reference-data/LinerType:[^/:]+:[0-9]*$"
                                 },
                                 "MixedStringIndicator": {
                                     "description": "A YES or NO flag indicating the assembly is a mixed string. The length of the assembly may be made up of joints with different tensile strengths, or collapse resistance and yield strengths.",
-                                    "type": "string"
+                                    "type": "string",
                                     "pattern": "YES|NO"
                                 },
                                 "IsActive": {
@@ -145,68 +145,68 @@
                                     "type": "boolean"
                                 },
                                 "ActualIndicator": {
-                                    "description": "Indicates if the Assembly is planned or concrete."
+                                    "description": "Indicates if the Assembly is planned or concrete.",
                                     "type": "string",
                                     "pattern": "PLANNED|ACTUAL"
                                 },
                                 "TubularDirection": {
-                                    "description": "Defines whether the sequence of child tubular components runs either top to bottom, or bottom to top."
+                                    "description": "Defines whether the sequence of child tubular components runs either top to bottom, or bottom to top.",
                                     "type": "string",
                                     "pattern": "TOPDOWN|BOTTOMUP"
                                 },
                                 "TubularAssemblyNominalSize": {
-                                    "description": "Nominal size (diameter) describing the whole assembly, e.g. 9.625", 12.25",
+                                    "description": "Nominal size (diameter) describing the whole assembly, e.g. 9.625\", 12.25",
                                     "type": "number"
                                 },
                                 "TubularAssemblyNominalSizeUOM": {
-                                    "description": "UOM for Tubular Assembly Nominal Size"
+                                    "description": "UOM for Tubular Assembly Nominal Size",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                                 },
                                 "TubularAssemblyTotalLength": {
                                     "description": "Total Length of the whole assembly.",
                                     "type": "number"
                                 },
                                 "TubularAssemblyTotalLengthUOM": {
-                                    "description": "UOM for Tubular Assembly Total Length"
+                                    "description": "UOM for Tubular Assembly Total Length",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                                 },
                                 "DriftDiameter": {
                                     "description": "The drift diameter is the inside diameter (ID) that the pipe manufacturer guarantees per specifications. Note that the nominal inside diameter is not the same as the drift diameter but is always slightly larger. The drift diameter is used by the well planner to determine what size tools or casing strings can later be run through the casing, whereas the nominal inside diameter is used for fluid volume calculations such as mud circulating times and cement slurry placement calculations.",
                                     "type": "number"
                                 },
                                 "DriftDiameterUOM": {
-                                    "description": "UOM for Drift Diameter"
+                                    "description": "UOM for Drift Diameter",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                                 },
                                 "MinimumInnerDiameter": {
                                     "description": "This is the minimum inner diameter of the whole assembly.",
                                     "type": "number"
                                 },
                                 "MinimumInnerDiameterUOM": {
-                                    "description": "UOM for Minimum Inner Diameter"
+                                    "description": "UOM for Minimum Inner Diameter",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                                 },
                                 "PilotHoleSize": {
                                     "description": "Diameter of the Pilot Hole",
                                     "type": "number"
                                 },
                                 "PilotHoleSizeUOM": {
-                                    "description": "UOM for Pilot Hole Size"
+                                    "description": "UOM for Pilot Hole Size",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                                 },
                                 "SeaFloorPenetrationLength": {
                                     "description": "the distance that the assembly has penetrated below the surface of the sea floor.",
                                     "type": "number"
                                 },
                                 "SeaFloorPenetrationLengthUOM": {
-                                    "description": "UOM for Length of Sea Floor Penetration"
+                                    "description": "UOM for Length of Sea Floor Penetration",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                                 },
                                 "AssemblyTopMD": {
                                     "description": "The measured depth of the top from the whole assembly",
@@ -217,11 +217,11 @@
                                     "type": "number"
                                 },
                                 "MeasuredDepthUOM": {
-                                    "description": "UOM for Top and Base MDs"
+                                    "description": "UOM for Top and Base MDs",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
                                 },
-                                "AssemblyTopReportedTVD"
+                                "AssemblyTopReportedTVD": {
                                     "description": "Depth of the top of the Assembly measured from the Well-Head",
                                     "type": "number"
                                 },
@@ -230,10 +230,10 @@
                                     "type": "number"
                                 },
                                 "TrueVerticalDepthUOM": {
-                                    "description": "UOM for Top and Base Reported TVDs"
+                                    "description": "UOM for Top and Base Reported TVDs",
                                     "type": "string",
-                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
-                                },
+                                    "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
+                                }
                             }
                         }
                     ]
