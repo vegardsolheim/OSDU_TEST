@@ -1,0 +1,45 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/WellboreTrajectoryType/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WellboreTrajectoryType",
+  "description": "Used to describe the type of wellbore trajectories.",
+  "type": "object",
+  "properties": {
+    "GroupTypeProperties": {
+      "type": "object",
+      "properties": {}
+    },
+    "IndividualTypeProperties": {
+      "type": "object",
+      "properties": {
+        "WellboreTrajectoryTypeName": {
+          "description": "Textual name - abbreviated or a mnemonic if a fully spelled name is not present or needed.",
+          "type": "string"
+        },
+        "WellboreTrajectoryTypeNameAlias": {
+          "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+          "type": "array",
+          "items": {
+            "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+          }
+        },
+        "WellboreTrajectoryTypeID": {
+          "description": "Unique identifier of the type.",
+          "type": "string"
+        },
+        "InactiveIndicator": {
+          "description": "This is set to T (True) if the instance is no longer in use.",
+          "type": "boolean"
+        },
+        "WellboreTrajectoryTypeDescription": {
+          "description": "Textual description of the type.",
+          "type": "string"
+        },
+        "WellboreTrajectoryTypeCode": {
+          "description": "Abbreviated or mnemonic code.",
+          "type": "string"
+        }
+      }
+    }
+  }
+}

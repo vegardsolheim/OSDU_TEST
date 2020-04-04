@@ -1,0 +1,24 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/PropertyFieldRepresentationType/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PropertyFieldRepresentationType",
+  "description": "The type of topology used to represent the discrete velocity observations, such as Grid or Mesh.",
+  "type": "object",
+  "properties": {
+    "GroupTypeProperties": {
+      "type": "object",
+      "properties": {}
+    },
+    "IndividualTypeProperties": {
+      "allOf": [
+        {
+          "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractReferenceType/1"
+        },
+        {
+          "type": "object",
+          "properties": {}
+        }
+      ]
+    }
+  }
+}

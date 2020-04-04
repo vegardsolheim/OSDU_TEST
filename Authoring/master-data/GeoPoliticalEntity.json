@@ -1,0 +1,67 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/master-data/GeopoliticalEntity/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GeopoliticalEntity",
+  "description": "A named geographical area which is defined and administered by an official entity.",
+  "type": "object",
+  "properties": {
+    "GroupTypeProperties": {
+      "type": "object",
+      "properties": {}
+    },
+    "IndividualTypeProperties": {
+      "type": "object",
+      "properties": {
+        "GeopoliticalEntityID": {
+          "description": "A system generated unique identifier.",
+          "type": "string"
+        },
+        "TerminationDate": {
+          "description": "The date and time at which a given geopolitical entity is no longer in effect.",
+          "type": "string",
+          "format": "date-time"
+        },
+        "DisputedIndicator": {
+          "description": "Indicates whether the GeoPolitical entity has a disputed status.",
+          "type": "boolean"
+        },
+        "EffectiveDate": {
+          "description": "The date and time at which a given geopolitical entity becomes effective.",
+          "type": "string",
+          "format": "date-time"
+        },
+        "DaylightSavingTimeStartDate": {
+          "description": "Day light saving start date.",
+          "type": "string",
+          "format": "date-time"
+        },
+        "DaylightSavingTimeEndDate": {
+          "description": "Day light saving end date.",
+          "type": "string",
+          "format": "date-time"
+        },
+        "GeopoliticalEntityTypeID": {
+          "description": "Type of geopolitical entity.",
+          "type": "string",
+          "pattern": "srn:reference-data/GeopoliticalEntityType:[^:]+:[0-9]*"
+        },
+        "GeopoliticalEntityName": {
+          "description": "Name of the geopolitical entity.",
+          "type": "string"
+        },
+        "GeopoliticalEntityNameAlias": {
+          "description": "Alternative names, including historical, by which this geopolitical entity is/has been known.",
+          "type": "array",
+          "items": {
+            "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+          }
+        },
+        "ParentGeopoliticalEntityID": {
+          "description": "The identifier of the parent GeopoliticalEntity, for example the GeopoliticalEntity Texas has parent ID representing the GeopoliticalEntity USA",
+          "type": "string",
+          "pattern": "srn:master-data/GeopoliticalEntity:[^:]+:[0-9]*"
+        }
+      }
+    }
+  }
+}

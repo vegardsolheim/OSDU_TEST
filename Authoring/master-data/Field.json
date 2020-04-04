@@ -1,0 +1,47 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/master-data/Field/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Field",
+  "description": "A mineral deposit that has been exploited for commercial purposes.",
+  "type": "object",
+  "properties": {
+    "GroupTypeProperties": {
+      "type": "object",
+      "properties": {}
+    },
+    "IndividualTypeProperties": {
+      "type": "object",
+      "properties": {
+        "FieldID": {
+          "description": "A system generated unique identifier.",
+          "type": "string"
+        },
+        "FieldName": {
+          "description": "The name of the field, which may or may not coincide with a hydrocarbon field.",
+          "type": "string"
+        },
+        "FieldNameAlias": {
+          "description": "Alternative names, including historical, by which this field entity is/has been known",
+          "type": "array",
+          "items": {
+            "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+          }
+        },
+        "FieldDescription": {
+          "description": "A textual description of the field.",
+          "type": "string"
+        },
+        "EffectiveDate": {
+          "description": "The date and time at which a given field becomes effective.",
+          "type": "string",
+          "format": "date-time"
+        },
+        "TerminationDate": {
+          "description": "The date and time at which a given field is no longer in effect.",
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$id": "https://schema.opengroup.com/json/smds/reference-data/WellDatumType/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WellDatumType",
+  "description": "Used to describe the type of well datums.",
+  "type": "object",
+  "properties": {
+    "GroupTypeProperties": {
+      "type": "object",
+      "properties": {}
+    },
+    "IndividualTypeProperties": {
+      "WellDatumTypeName": {
+        "description": "well datum type name.",
+        "type": "string"
+      },
+      "WellDatumTypeID": {
+        "description": "Surrogate key to uniquely identify an instance in a domain list.",
+        "type": "string"
+      },
+      "InactiveIndicator": {
+        "description": "This is set to T (True) if the instance is no longer in use.",
+        "type": "boolean"
+      },
+      "WellDatumTypeDescription": {
+        "description": "Text which describes a well datum TYPE in detail.",
+        "type": "string"
+      },
+      "WellDatumTypeCode": {
+        "description": "A user-specified abbreviation or other text uniquely identifying a WELL_DATUM_TYPE.",
+        "type": "string"
+      }
+    }
+  }
+}

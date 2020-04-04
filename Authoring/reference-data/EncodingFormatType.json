@@ -1,0 +1,45 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/EncodingFormatType/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "EncodingFormatType",
+  "description": "Used to describe the type of encoding formats.",
+  "type": "object",
+  "properties": {
+    "GroupTypeProperties": {
+      "type": "object",
+      "properties": {}
+    },
+    "IndividualTypeProperties": {
+      "type": "object",
+      "properties": {
+        "EncodingFormatTypeName": {
+          "description": "The name of the entity instance.",
+          "type": "string"
+        },
+        "InactiveIndicator": {
+          "description": "This is set to T (True) if the instance is no longer in use.",
+          "type": "boolean"
+        },
+        "EncodingFormatTypeDescription": {
+          "description": "Text that characterises the nature of an entity.",
+          "type": "string"
+        },
+        "EncodingFormatTypeCode": {
+          "description": "User defined piece of alphanumeric text that uniquely identifies an instance of an entity.",
+          "type": "string"
+        },
+        "EncodingFormatTypeID": {
+          "description": "A system generated unique identifier.",
+          "type": "string"
+        },
+        "EncodingFormatTypeNameAlias": {
+          "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+          "type": "array",
+          "items": {
+            "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+          }
+        }
+      }
+    }
+  }
+}

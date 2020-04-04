@@ -1,0 +1,45 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/WellInterestType/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WellInterestType",
+  "description": "Used to describe the type of well interests.",
+  "type": "object",
+  "properties": {
+    "GroupTypeProperties": {
+      "type": "object",
+      "properties": {}
+    },
+    "IndividualTypeProperties": {
+      "type": "object",
+      "properties": {
+        "WellInterestTypeName": {
+          "description": "Well intrest type name - could be abbreviated or a mnemonic if a fully spelled name is not present or needed.",
+          "type": "string"
+        },
+        "WellInterestTypeNameAlias": {
+          "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+          "type": "array",
+          "items": {
+            "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+          }
+        },
+        "WellInterestTypeID": {
+          "description": "Surrogate key to uniquely identify an instance in a domain list.",
+          "type": "string"
+        },
+        "InactiveIndicator": {
+          "description": "This is set to T (True) if the instance is no longer in use.",
+          "type": "boolean"
+        },
+        "WellInterestTypeDescription": {
+          "description": "Description that describes a well interest type in detail.",
+          "type": "string"
+        },
+        "WellInterestTypeCode": {
+          "description": "A user-specified abbreviation or other text uniquely identifying a well interest type.",
+          "type": "string"
+        }
+      }
+    }
+  }
+}

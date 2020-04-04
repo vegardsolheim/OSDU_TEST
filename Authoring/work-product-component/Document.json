@@ -1,0 +1,63 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/swps/work-product-component/Document/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Document",
+  "description": "",
+  "type": "object",
+  "properties": {
+    "GroupTypeProperties": {
+      "allOf": [
+        {
+          "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractWPCGroupType/1"
+        },
+        {
+          "type": "object",
+          "properties": {}
+        }
+      ]
+    },
+    "IndividualTypeProperties": {
+      "allOf": [
+        {
+          "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractWorkProductComponent/1"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "DocumentTypeID": {
+              "description": "The kind of document--from a business standpoint, e.g., seismic processing report, etc.",
+              "pattern": "srn:reference-data/DocumentType:[^/:]+:[0-9]*$",
+              "type": "string"
+            },
+            "NumberOfPages": {
+              "description": "Number of pages in the document, useful in cases where if it was described in the acquired manifest as opposed to a derived/calcualted value",
+              "type": "integer"
+            },
+            "SubTitle": {
+              "description": "The sub-title of the document.",
+              "type": "string"
+            },
+            "DocumentSubject": {
+              "description": "A description text or an array of subjects covered by the document. If present this information must compliment the Tag and SubTitle",
+              "type": "string"
+            },
+            "DatePublished": {
+              "description": "The UTC date time and date of the document publication",
+              "type": "string",
+              "format": "date-time"
+            },
+            "DateModified": {
+              "description": "The UTC date time and date of the document when it was last modified",
+              "type": "string",
+              "format": "date-time"
+            },
+            "DocumentLanguage": {
+              "description": "Document language as listed in the ISO 639-3 https://en.wikipedia.org/wiki/ISO_639, https://en.wikipedia.org/wiki/List_of_ISO_639-3_codes",
+              "type": "string"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

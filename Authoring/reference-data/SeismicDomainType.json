@@ -1,0 +1,24 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/SeismicDomainType/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SeismicDomainType",
+  "description": "Nature of the vertical axis in the trace data set, usually Depth or Time.  Indicates which pair of start/end values in trace data is the reliable, precise pair.",
+  "type": "object",
+  "properties": {
+    "GroupTypeProperties": {
+      "type": "object",
+      "properties": {}
+    },
+    "IndividualTypeProperties": {
+      "allOf": [
+        {
+          "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractReferenceType/1"
+        },
+        {
+          "type": "object",
+          "properties": {}
+        }
+      ]
+    }
+  }
+}

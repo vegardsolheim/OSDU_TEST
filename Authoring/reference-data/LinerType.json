@@ -1,0 +1,45 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/LinerType/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LinerType",
+  "description": "This reference table describes the type of liner used in the borehole. For example, slotted, gravel packed or pre-perforated etc.",
+  "type": "object",
+  "properties": {
+    "GroupTypeProperties": {
+      "type": "object",
+      "properties": {}
+    },
+    "IndividualTypeProperties": {
+      "type": "object",
+      "properties": {
+        "LinerTypeName": {
+          "description": "Textual name of the reason.",
+          "type": "string"
+        },
+        "LinerTypeID": {
+          "description": "Unique identifier of the type.",
+          "type": "string"
+        },
+        "InactiveIndicator": {
+          "description": "This is set to T (True) if the drilling reason is no longer in use.",
+          "type": "boolean"
+        },
+        "LinerTypeDescription": {
+          "description": "Plain English text description of the reason.",
+          "type": "string"
+        },
+        "LinerTypeCode": {
+          "description": "Abbreviated or mnemonic reason.",
+          "type": "string"
+        },
+        "LinerTypeNameAlias": {
+          "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+          "type": "array",
+          "items": {
+            "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+          }
+        }
+      }
+    }
+  }
+}

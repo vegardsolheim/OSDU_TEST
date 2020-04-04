@@ -1,0 +1,45 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/OrganisationType/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OrganisationType",
+  "description": "Used to describe the type of organisations.",
+  "type": "object",
+  "properties": {
+    "GroupTypeProperties": {
+      "type": "object",
+      "properties": {}
+    },
+    "IndividualTypeProperties": {
+      "type": "object",
+      "properties": {
+        "OrganisationTypeNameAlias": {
+          "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+          "type": "array",
+          "items": {
+            "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+          }
+        },
+        "OrganisationTypeName": {
+          "description": "Textual name , could be abbreviated or a mnemonic if a fully spelled name is not present or needed , mandatory.",
+          "type": "string"
+        },
+        "OrganisationTypeID": {
+          "description": "Surrogate key to uniquely identify an instance of this entity.",
+          "type": "string"
+        },
+        "InactiveIndicator": {
+          "description": "This is set to T (True) if the instance is no longer in use.",
+          "type": "boolean"
+        },
+        "OrganisationTypeDescription": {
+          "description": "Text which describes an organisation type in detail.",
+          "type": "string"
+        },
+        "OrganisationTypeCode": {
+          "description": "A code which uniquely identifies an Organisation Type.",
+          "type": "string"
+        }
+      }
+    }
+  }
+}
