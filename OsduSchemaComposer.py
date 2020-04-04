@@ -87,7 +87,7 @@ class Utility(object):
             json.dump(schema, text_file, sort_keys=False, indent=2)
 
     @staticmethod
-    def get_relative_path(base_path, path):
+    def get_relative_path(path, base_path=Constants.SCHEMA_ROOT):
         """Given a base_path, obtain a relative path"""
         return os.path.relpath(path, base_path)
 
@@ -115,31 +115,39 @@ class OsduSchemaComposer(object):
 
     def __init__(self):
         parser = argparse.ArgumentParser(
-            description="Given an entity name, compose a complete OSDU compliant production schema.")
+            description="Compose a complete OSDU compliant production schema(s).")
         parser.add_argument('-e', type=str,
-                            help='The entity name to compose (must match a file name with the same name)',
-                            default='DataCollectionThomas')
+                            help='The entity name to compose (must match a file name with the same name); '
+                                 'no argument: generate all schemas',
+                            default=None)
         arguments = parser.parse_args()
         # load template and abstract resources
         self.schema = Utility.load_json(self.__get_template_path(Constants.TEMPLATE))
         self.resources = Utility.load_json(self.__get_template_path(Constants.RESOURCES))
 
-        path = self.__get_path(arguments.e)
-        self.raw_schema = Utility.load_json(path)
-        self.entity_info = self.__get_entity_info(self.raw_schema)
-        if not self.entity_info.is_ok():
-            exit('Essential properties are missing in the schema.')
-        self.__customize()
-        self.__add_resources()
-        self.__merge_data()
+        if arguments.e is not None:
+            path = self.__get_path(arguments.e)
+            all_files = [path]
+        else:
+            all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
 
-        target = self.__get_target_path(path)
-        Utility.save_json(self.schema, target)
+        for path in all_files:
+            self.raw_schema = Utility.load_json(path)
+            self.entity_info = self.__get_entity_info(self.raw_schema)
+            if not self.entity_info.is_ok():
+                exit('Essential properties are missing in the schema.')
+            self.__customize()
+            self.__add_resources()
+            self.__merge_data()
+
+            target = self.__get_target_path(path)
+            Utility.save_json(self.schema, target)
+            print('Generated: {}'.format(Utility.get_relative_path(target)))
         pass
 
     @staticmethod
     def __get_target_path(path):
-        rel_path = Utility.get_relative_path(Constants.SCHEMA_ROOT, path)
+        rel_path = Utility.get_relative_path(path)
         parts = rel_path.split(os.sep)
         parts[0] = os.path.abspath(Constants.GENERATED_FOLDER[0])
         target = os.path.join(*parts)
@@ -187,7 +195,7 @@ class OsduSchemaComposer(object):
     def __get_path(name):
         if not name.endswith('.json'):
             name += '.json'
-        path = Utility.find_file(name)
+        path = Utility.find_file(name, Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
         if path is None:
             exit('Error no file for entity with name {} found.'.format(name))
         return path
