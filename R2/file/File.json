@@ -1,8 +1,9 @@
 {
-    "$id": "https://schema.osdu.opengroup.org/json/swps/common/File/1",
+    "$id": "https://schema.osdu.opengroup.org/json/swps/file/File/1",
     "$schema": "http://json-schema.org/draft-07/schema#",
     "title": "File",
     "type": "object",
+    "description": "The generic file entity.",
     "properties": {
         "ResourceTypeID": {
           "description": "The SRN of the resource's resource type.",
