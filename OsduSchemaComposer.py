@@ -172,9 +172,7 @@ class OsduSchemaComposer(object):
         for key, resource in self.resources['properties'].items():
             self.schema['properties'][key] = resource
         # take care of the required properties
-        for required in self.resources['required']:
-            self.schema['required'].append(required)
-
+        self.schema['required'] = self.resources['required']
         # adjust group type and fix it
         self.schema['properties']['GroupType']['enum'] = [self.entity_info.group_type]
         self.schema['properties']['GroupType']['default'] = self.entity_info.group_type

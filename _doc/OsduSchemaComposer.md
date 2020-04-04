@@ -9,18 +9,19 @@ Goals:
 * Enable a standardized schema structure via a template.
 * Let the schema author focus on the core properties of the domain object in question.
 
-These goals are achieved by running the [OsduSchemaComposer.py](OsduSchemaComposer.py) script.
+These goals are achieved by running the [OsduSchemaComposer.py](../OsduSchemaComposer.py) 
+script.
 
 ```shell script
 python OsduSchemaComposer.py -h
 usage: OsduSchemaComposer.py [-h] [-e E]
 
-Given an entity name, compose a complete OSDU compliant production schema.
+Compose a complete OSDU compliant production schema(s).
 
 optional arguments:
   -h, --help  show this help message and exit
   -e E        The entity name to compose (must match a file name with the same
-              name)
+              name); no argument: generate all schemas
 
 ```
 # Schema Composition Sequence
