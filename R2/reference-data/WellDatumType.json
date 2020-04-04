@@ -53,36 +53,38 @@
       "pattern": "srn:reference-data/ResourceSecurityClassification:RESTRICTED|CLASSIFIED|CONFIDENTIAL|MOST-CONFIDENTIAL:[0-9]*"
     },
     "Data": {
-      "GroupTypeProperties": {
-        "type": "object",
-        "properties": {
-        }
-      },
-      "IndividualTypeProperties": {
-        "WellDatumTypeName": {
-          "description": "well datum type name.",
-          "type": "string"
+      "properties": {
+        "GroupTypeProperties": {
+          "type": "object",
+          "properties": {
+          }
         },
-        "WellDatumTypeID": {
-          "description": "Surrogate key to uniquely identify an instance in a domain list.",
-          "type": "string"
+        "IndividualTypeProperties": {
+          "WellDatumTypeName": {
+            "description": "well datum type name.",
+            "type": "string"
+          },
+          "WellDatumTypeID": {
+            "description": "Surrogate key to uniquely identify an instance in a domain list.",
+            "type": "string"
+          },
+          "InactiveIndicator": {
+            "description": "This is set to T (True) if the instance is no longer in use.",
+            "type": "boolean"
+          },
+          "WellDatumTypeDescription": {
+            "description": "Text which describes a well datum TYPE in detail.",
+            "type": "string"
+          },
+          "WellDatumTypeCode": {
+            "description": "A user-specified abbreviation or other text uniquely identifying a WELL_DATUM_TYPE.",
+            "type": "string"
+          }
         },
-        "InactiveIndicator": {
-          "description": "This is set to T (True) if the instance is no longer in use.",
-          "type": "boolean"
-        },
-        "WellDatumTypeDescription": {
-          "description": "Text which describes a well datum TYPE in detail.",
-          "type": "string"
-        },
-        "WellDatumTypeCode": {
-          "description": "A user-specified abbreviation or other text uniquely identifying a WELL_DATUM_TYPE.",
-          "type": "string"
-        }
-      },
-      "ExtensionProperties": {
-        "type": "object",
-        "properties": {
+        "ExtensionProperties": {
+          "type": "object",
+          "properties": {
+          }
         }
       }
     }
