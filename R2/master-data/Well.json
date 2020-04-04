@@ -1,5 +1,5 @@
 {
-  "$ID": "https://schema.osdu.opengroup.org/json/smds/master-data/Well/1",
+  "$id": "https://schema.osdu.opengroup.org/json/smds/master-data/Well/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Well",
   "description": "The origin of a set of wellbores.",

@@ -1,5 +1,5 @@
 {
-  "$ID": "https://schema.osdu.opengroup.org/json/smds/master-data/SeismicProcessingProject/1",
+  "$id": "https://schema.osdu.opengroup.org/json/smds/master-data/SeismicProcessingProject/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "SeismicProcessingProject",
   "description": "A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (bin grid), which is a work product component.",
