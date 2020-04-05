@@ -26,6 +26,7 @@ class Constants(object):
                     "properties": {
                     }
                     }
+    DEPENDENCIES = 'DependenciesAndRelationships.json'
 
     def __init__(self):
         pass
@@ -132,11 +133,14 @@ class OsduSchemaComposer(object):
                                  'no argument: generate all schemas',
                             default=None)
         arguments = parser.parse_args()
+        self.entity_dependencies = dict()
         # load template and abstract resources
-        self.schema = Utility.load_json(self.__get_template_path(Constants.TEMPLATE))
+        self.schema = dict()
+        self.template_schema = Utility.load_json(self.__get_template_path(Constants.TEMPLATE))
         self.resources = Utility.load_json(self.__get_template_path(Constants.RESOURCES))
 
-        if arguments.e is not None:
+        self.do_one = arguments.e is not None
+        if self.do_one:
             path = self.__get_path(arguments.e)
             all_files = [path]
         else:
@@ -144,18 +148,93 @@ class OsduSchemaComposer(object):
 
         for path in all_files:
             self.raw_schema = Utility.load_json(path)
+            self.schema = copy.deepcopy(self.template_schema)
             self.entity_info = self.__get_entity_info(self.raw_schema, path)
+            target = Utility.get_target_path(path, Constants.GENERATED_FOLDER[0])
             if not self.entity_info.is_ok():
                 exit('Essential properties are missing in the schema.')
-            self.__customize()
-            self.__add_resources()
-            self.__merge_data()
+            if self.__chase_dependencies():
+                self.__customize()
+                self.__add_resources()
+                self.__merge_data()
 
-            target = Utility.get_target_path(path, Constants.GENERATED_FOLDER[0])
-            os.makedirs(os.path.dirname(target), exist_ok=True)
-            Utility.save_json(self.schema, target)
-            print('Generated: {}'.format(Utility.get_relative_path(target)))
+                os.makedirs(os.path.dirname(target), exist_ok=True)
+                status = 'Generated'
+                Utility.save_json(self.schema, target)
+            else:
+                status = 'Failed:  '
+            print('{} {}'.format(status, Utility.get_relative_path(target)))
+        self.__save_dependencies()
         pass
+
+    def __save_dependencies(self):
+        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, Constants.DEPENDENCIES)
+        if self.do_one:
+            if os.path.exists(path):  # file exists, merge
+                dependencies = self.entity_dependencies  # park
+                self.entity_dependencies = Utility.load_json(path)  # load all
+                for key, value in dependencies.items():
+                    self.entity_dependencies[key] = value  # merge freshly processed
+            pass
+        Utility.save_json(self.entity_dependencies, path)  # save
+
+    @staticmethod
+    def __entity_from_pattern(pattern):
+        parts = pattern.replace('srn:', '').split('/')
+        if len(parts) >= 2:
+            group = parts[0]
+            entity = parts[1]
+            if entity.startswith('['):  # this is the start of a regex expression
+                entity = group
+                group = 'unknown'
+            elif ':' in entity:
+                entity = entity.split(':')[0]
+            return group, entity
+        return None, None
+
+    def __chase_dependencies(self):
+        my_dependencies = list()
+        my_relations = list()
+        self.__process(self.raw_schema, my_dependencies, my_relations)
+        self.entity_dependencies[self.entity_info.entity_type] = {'dependencies': my_dependencies,
+                                                                  'relations': my_relations}
+        for dep in my_dependencies:
+            path = self.__get_path(dep)
+            if not os.path.isfile(path):
+                print('Error: referencing a non existing schema fragment: {}'.format(dep))
+                return False
+        return True
+
+    def __process(self, raw, my_dependencies, my_relations, root='root', array=False):
+        if isinstance(raw, dict):
+            if '$ref' in raw:
+                value = raw['$ref']
+                if not value.startswith('#/definitions/'):  # ignore internal references
+                    parts = value.split('/')
+                    if len(parts) >= 2:  # roll up from the back
+                        entity = parts[-2].replace('.json', '')   # should not happen
+                        if entity not in my_dependencies:
+                            my_dependencies.append(entity)
+            elif 'pattern' in raw and root.endswith('ID'):
+                group, entity = self.__entity_from_pattern(raw['pattern'])
+                my_relations.append({'name': root, 'targetGroup': group, 'targetEntity': entity})
+                pass
+            else:
+                for key, value in raw.items():
+                    if array:
+                        k = root
+                    else:
+                        k = key
+                    self.__process(value, my_dependencies, my_relations, k, self.__is_array(value))
+        elif isinstance(raw, list):
+            for item in raw:
+                self.__process(item, my_dependencies, my_relations, root)
+
+    @staticmethod
+    def __is_array(value):
+        if isinstance(value, dict):
+            return 'type' in value and value['type'] == 'array'
+        return False
 
     def __customize(self):
         schema_as_string = json.dumps(self.schema)

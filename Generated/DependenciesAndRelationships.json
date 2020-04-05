@@ -1,0 +1,1571 @@
+{
+  "DataCollection": {
+    "dependencies": [],
+    "relations": [
+      {
+        "name": "WorkSpaceID",
+        "targetGroup": "unknown",
+        "targetEntity": ":workspace"
+      }
+    ]
+  },
+  "File": {
+    "dependencies": [],
+    "relations": [
+      {
+        "name": "SchemaFormatTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SchemaFormatType"
+      },
+      {
+        "name": "EncodingFormatTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "EncodingFormatType"
+      }
+    ]
+  },
+  "Agreement": {
+    "dependencies": [],
+    "relations": [
+      {
+        "name": "AgreementParentID",
+        "targetGroup": "master-data",
+        "targetEntity": "Agreement"
+      },
+      {
+        "name": "AgreementTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "AgreementType"
+      },
+      {
+        "name": "ObligationTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "ObligationType"
+      },
+      {
+        "name": "ResourceID",
+        "targetGroup": null,
+        "targetEntity": null
+      }
+    ]
+  },
+  "Basin": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": [
+      {
+        "name": "BasinTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "BasinType"
+      },
+      {
+        "name": "ParentBasinID",
+        "targetGroup": "master-data",
+        "targetEntity": "Basin"
+      }
+    ]
+  },
+  "Field": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "GeopoliticalEntity": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": [
+      {
+        "name": "GeopoliticalEntityTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "GeopoliticalEntityType"
+      },
+      {
+        "name": "ParentGeopoliticalEntityID",
+        "targetGroup": "master-data",
+        "targetEntity": "GeopoliticalEntity"
+      }
+    ]
+  },
+  "Organisation": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": [
+      {
+        "name": "OrganisationTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "OrganisationType"
+      }
+    ]
+  },
+  "SeismicAcquisitionProject": {
+    "dependencies": [
+      "AbstractProject"
+    ],
+    "relations": [
+      {
+        "name": "SeismicGeometryTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicGeometryType"
+      },
+      {
+        "name": "EnergySourceTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicEnergySourceType"
+      }
+    ]
+  },
+  "SeismicInterpretationProject": {
+    "dependencies": [
+      "AbstractProject"
+    ],
+    "relations": [
+      {
+        "name": "SeismicBinGridID",
+        "targetGroup": "work-product-component",
+        "targetEntity": "SeismicBinGrid"
+      }
+    ]
+  },
+  "SeismicProcessingProject": {
+    "dependencies": [
+      "AbstractProject"
+    ],
+    "relations": []
+  },
+  "Well": {
+    "dependencies": [
+      "AbstractFacility",
+      "AbstractFacilityVerticalMeasurement"
+    ],
+    "relations": [
+      {
+        "name": "DefaultVerticalCRSID",
+        "targetGroup": "reference-data",
+        "targetEntity": "VerticalCRS"
+      },
+      {
+        "name": "InterestTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "WellInterestType"
+      },
+      {
+        "name": "OperatingEnvironmentID",
+        "targetGroup": "reference-data",
+        "targetEntity": "WellOperatingEnvironment"
+      },
+      {
+        "name": "CountryID",
+        "targetGroup": "master-data",
+        "targetEntity": "GeopoliticalEntity"
+      },
+      {
+        "name": "StateProvinceID",
+        "targetGroup": "master-data",
+        "targetEntity": "GeopoliticalEntity"
+      },
+      {
+        "name": "QuadrantID",
+        "targetGroup": "master-data",
+        "targetEntity": "GeopoliticalEntity"
+      },
+      {
+        "name": "BlockID",
+        "targetGroup": "master-data",
+        "targetEntity": "GeopoliticalEntity"
+      },
+      {
+        "name": "CountyID",
+        "targetGroup": "master-data",
+        "targetEntity": "GeopoliticalEntity"
+      },
+      {
+        "name": "BasinID",
+        "targetGroup": "master-data",
+        "targetEntity": "Basin"
+      }
+    ]
+  },
+  "Wellbore": {
+    "dependencies": [
+      "AbstractFacility",
+      "AbstractFacilityVerticalMeasurement",
+      "AbstractWellboreDrillingReason",
+      "AbstractSpatialLocation"
+    ],
+    "relations": [
+      {
+        "name": "WellID",
+        "targetGroup": "master-data",
+        "targetEntity": "Well"
+      },
+      {
+        "name": "TrajectoryTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "WellboreTrajectoryType"
+      },
+      {
+        "name": "DefinitiveTrajectoryID",
+        "targetGroup": "work-product-component",
+        "targetEntity": "WellboreTrajectory"
+      },
+      {
+        "name": "FieldID",
+        "targetGroup": "master-data",
+        "targetEntity": "Field"
+      },
+      {
+        "name": "PrimaryMaterialID",
+        "targetGroup": "reference-data",
+        "targetEntity": "MaterialType"
+      }
+    ]
+  },
+  "AbstractAccessControlList": {
+    "dependencies": [],
+    "relations": []
+  },
+  "AbstractAliasNames": {
+    "dependencies": [],
+    "relations": [
+      {
+        "name": "AliasNameTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "AliasNameType"
+      },
+      {
+        "name": "DefinitionOrganisationID",
+        "targetGroup": "master-data",
+        "targetEntity": "Organisation"
+      }
+    ]
+  },
+  "AbstractBinGrid": {
+    "dependencies": [
+      "AbstractCoordinates",
+      "AbstractSpatialLocation"
+    ],
+    "relations": [
+      {
+        "name": "BinGridTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicBinGridType"
+      },
+      {
+        "name": "GeoPoliticalEntityID",
+        "targetGroup": "master-data",
+        "targetEntity": "GeoPoliticalEntity"
+      },
+      {
+        "name": "GeoPoliticalEntityTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "GeopoliticalEntityType"
+      },
+      {
+        "name": "BinGridDefinitionMethodTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "BinGridDefinitionMethodType"
+      }
+    ]
+  },
+  "AbstractCoordinates": {
+    "dependencies": [],
+    "relations": []
+  },
+  "AbstractFacility": {
+    "dependencies": [
+      "AbstractFacilityOperator",
+      "AbstractSpatialLocation",
+      "AbstractAliasNames",
+      "AbstractFacilityState",
+      "AbstractFacilityEvent",
+      "AbstractFacilitySpecification"
+    ],
+    "relations": [
+      {
+        "name": "FacilityTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "FacilityType"
+      },
+      {
+        "name": "DataSourceOrganisationID",
+        "targetGroup": "master-data",
+        "targetEntity": "Organisation"
+      }
+    ]
+  },
+  "AbstractFacilityEvent": {
+    "dependencies": [],
+    "relations": [
+      {
+        "name": "FacilityEventTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "FacilityEventType"
+      }
+    ]
+  },
+  "AbstractFacilityOperator": {
+    "dependencies": [],
+    "relations": [
+      {
+        "name": "FacilityOperatorOrganisationID",
+        "targetGroup": "master-data",
+        "targetEntity": "Organisation"
+      }
+    ]
+  },
+  "AbstractFacilitySpecification": {
+    "dependencies": [],
+    "relations": [
+      {
+        "name": "UnitOfMeasureID",
+        "targetGroup": "reference-data",
+        "targetEntity": "UnitOfMeasure"
+      },
+      {
+        "name": "ParameterTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "ParameterType"
+      }
+    ]
+  },
+  "AbstractFacilityState": {
+    "dependencies": [],
+    "relations": [
+      {
+        "name": "FacilityStateTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "FacilityStateType"
+      }
+    ]
+  },
+  "AbstractFacilityVerticalMeasurement": {
+    "dependencies": [],
+    "relations": [
+      {
+        "name": "VerticalMeasurementTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "VerticalMeasurementType"
+      },
+      {
+        "name": "VerticalMeasurementPathID",
+        "targetGroup": "reference-data",
+        "targetEntity": "VerticalMeasurementPath"
+      },
+      {
+        "name": "VerticalMeasurementSourceID",
+        "targetGroup": "reference-data",
+        "targetEntity": "VerticalMeasurementSource"
+      },
+      {
+        "name": "WellboreTVDTrajectoryID",
+        "targetGroup": "work-product-component",
+        "targetEntity": "WellboreTrajectory"
+      },
+      {
+        "name": "VerticalMeasurementUnitOfMeasureID",
+        "targetGroup": "reference-data",
+        "targetEntity": "UnitOfMeasure"
+      },
+      {
+        "name": "VerticalCRSID",
+        "targetGroup": "reference-data",
+        "targetEntity": "VerticalCRS"
+      }
+    ]
+  },
+  "AbstractLegalParentList": {
+    "dependencies": [],
+    "relations": []
+  },
+  "AbstractLegalTags": {
+    "dependencies": [],
+    "relations": []
+  },
+  "AbstractMetaItem": {
+    "dependencies": [],
+    "relations": []
+  },
+  "AbstractProject": {
+    "dependencies": [
+      "AbstractAliasNames",
+      "AbstractSpatialLocation"
+    ],
+    "relations": [
+      {
+        "name": "ProjectTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "ProjectType"
+      },
+      {
+        "name": "CurrencyID",
+        "targetGroup": "reference-data",
+        "targetEntity": "Currency"
+      },
+      {
+        "name": "ContractorOrganisationID",
+        "targetGroup": "master-data",
+        "targetEntity": "Organisation"
+      },
+      {
+        "name": "ContractorTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "ContractorType"
+      },
+      {
+        "name": "CompanyOrganisationID",
+        "targetGroup": "master-data",
+        "targetEntity": "Organisation"
+      },
+      {
+        "name": "ProjectRoleID",
+        "targetGroup": "reference-data",
+        "targetEntity": "ProjectRole"
+      },
+      {
+        "name": "GeoPoliticalEntityID",
+        "targetGroup": "master-data",
+        "targetEntity": "GeoPoliticalEntity"
+      },
+      {
+        "name": "GeoPoliticalEntityTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "GeopoliticalEntityType"
+      },
+      {
+        "name": "UnitOfMeasureID",
+        "targetGroup": "reference-data",
+        "targetEntity": "UnitOfMeasure"
+      },
+      {
+        "name": "ParameterTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "ParameterType"
+      },
+      {
+        "name": "ProjectStateTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "ProjectStateType"
+      }
+    ]
+  },
+  "AbstractReferenceType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "AbstractSpatialLocation": {
+    "dependencies": [
+      "AbstractCoordinates"
+    ],
+    "relations": [
+      {
+        "name": "QuantitativeAccuracyBandID",
+        "targetGroup": "reference-data",
+        "targetEntity": "QuantitativeAccuracyBand"
+      },
+      {
+        "name": "QualitativeSpatialAccuracyTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "QualitativeSpatialAccuracyType"
+      },
+      {
+        "name": "SpatialParameterTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SpatialParameterType"
+      },
+      {
+        "name": "SpatialGeometryTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SpatialGeometryType"
+      },
+      {
+        "name": "VerticalCRSID",
+        "targetGroup": "reference-data",
+        "targetEntity": "VerticalCRS"
+      },
+      {
+        "name": "HorizontalCRSID",
+        "targetGroup": "reference-data",
+        "targetEntity": "HorizontalCRS"
+      },
+      {
+        "name": "HeightAboveGroundLevelUOMID",
+        "targetGroup": "reference-data",
+        "targetEntity": "UnitOfMeasure"
+      }
+    ]
+  },
+  "AbstractWellboreDrillingReason": {
+    "dependencies": [],
+    "relations": [
+      {
+        "name": "DrillingReasonTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "DrillingReasonType"
+      }
+    ]
+  },
+  "AbstractWorkProductComponent": {
+    "dependencies": [
+      "AbstractSpatialLocation"
+    ],
+    "relations": [
+      {
+        "name": "ID",
+        "targetGroup": "unknown",
+        "targetEntity": "[-A-Za-z]"
+      }
+    ]
+  },
+  "AbstractWPCGroupType": {
+    "dependencies": [],
+    "relations": [
+      {
+        "name": "RoleID",
+        "targetGroup": "reference-data",
+        "targetEntity": "ArtefactRole"
+      },
+      {
+        "name": "ResourceTypeID",
+        "targetGroup": "unknown",
+        "targetEntity": "type:file"
+      },
+      {
+        "name": "ResourceID",
+        "targetGroup": "unknown",
+        "targetEntity": "artefact"
+      }
+    ]
+  },
+  "ActivityType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "AgreementType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "AliasNameType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": [
+      {
+        "name": "AliasNameTypeClassID",
+        "targetGroup": "reference-data",
+        "targetEntity": "AliasNameTypeClass"
+      }
+    ]
+  },
+  "AliasNameTypeClass": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "AnisotropyType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "ArtefactRole": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "ArtificialLiftType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "AzimuthReferenceType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "BasinType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "BinGridDefinitionMethodType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "CalculationMethodType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "ContractorType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "Currency": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "DimensionType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "DiscretizationSchemeType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "DocumentType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "DrillingReasonType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "EncodingFormatType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "FacilityEventType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "FacilityStateType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "FacilityType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "FeatureType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "GeologicalFormation": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "GeopoliticalEntityType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "HorizontalCRS": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "InterpolationMethod": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "LinerType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "LogCurveBusinessValue": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "LogCurveFamily": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "LogCurveMainFamily": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "LogCurveType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "LogType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "MarkerType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "MaterialType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "ObjectiveType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "ObligationType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "OrganisationType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "OSDURegion": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "ParameterType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": [
+      {
+        "name": "DefaultUnitOfMeasureID",
+        "targetGroup": "reference-data",
+        "targetEntity": "UnitOfMeasure"
+      }
+    ]
+  },
+  "PetroleumSystemElementType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "ProcessingParameterType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "ProjectRole": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "ProjectStateType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "ProjectType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "PropertyFieldRepresentationType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "PropertyNameType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "QualitativeSpatialAccuracyType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "QuantitativeAccuracyBand": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "ResourceCurationStatus": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "ResourceLifecycleStatus": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "ResourceSecurityClassification": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "SchemaFormatType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "SectionType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "SeismicAttributeType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "SeismicBinGridType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "SeismicDomainType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "SeismicEnergySourceType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "SeismicFaultType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "SeismicFilteringType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "SeismicGeometryType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": [
+      {
+        "name": "ParentID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicGeometryType"
+      }
+    ]
+  },
+  "SeismicHorizonType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "SeismicMigrationType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "SeismicPickingType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "SeismicProcessingStageType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "SeismicStackingType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "SeismicTraceDataDimensionalityType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "SeismicWaveType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "SpatialGeometryType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "SpatialParameterType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "StringClass": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "TubularAssemblyType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "TubularComponentCollarType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "TubularComponentConnectionType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "TubularComponentGrade": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "TubularComponentType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "UnitOfMeasure": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "VelocityAnalysisMethod": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "VelocityDirectionType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "VelocityType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "VerticalCRS": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "VerticalMeasurementPath": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "VerticalMeasurementSource": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "VerticalMeasurementType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": []
+  },
+  "WellboreTrajectoryType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "WellDatumType": {
+    "dependencies": [],
+    "relations": []
+  },
+  "WellInterestType": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "WellOperatingEnvironment": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": []
+  },
+  "Type": {
+    "dependencies": [],
+    "relations": []
+  },
+  "WorkProduct": {
+    "dependencies": [
+      "AbstractSpatialLocation"
+    ],
+    "relations": [
+      {
+        "name": "ID",
+        "targetGroup": "unknown",
+        "targetEntity": "[-A-Za-z]"
+      }
+    ]
+  },
+  "Document": {
+    "dependencies": [
+      "AbstractWPCGroupType",
+      "AbstractWorkProductComponent"
+    ],
+    "relations": [
+      {
+        "name": "DocumentTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "DocumentType"
+      }
+    ]
+  },
+  "FaultSystem": {
+    "dependencies": [
+      "AbstractWPCGroupType",
+      "AbstractWorkProductComponent"
+    ],
+    "relations": [
+      {
+        "name": "SeismicPickingTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicPickingType"
+      },
+      {
+        "name": "GeoPoliticalEntityID",
+        "targetGroup": "master-data",
+        "targetEntity": "GeoPoliticalEntity"
+      },
+      {
+        "name": "GeoPoliticalEntityTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "GeopoliticalEntityType"
+      },
+      {
+        "name": "FieldID",
+        "targetGroup": "master-data",
+        "targetEntity": "Field"
+      },
+      {
+        "name": "BasinID",
+        "targetGroup": "reference-data",
+        "targetEntity": "Basin"
+      },
+      {
+        "name": "PlayID",
+        "targetGroup": "reference-data",
+        "targetEntity": "Play"
+      },
+      {
+        "name": "ProspectID",
+        "targetGroup": "reference-data",
+        "targetEntity": "Prospect"
+      },
+      {
+        "name": "SeismicDomainTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicDomainType"
+      },
+      {
+        "name": "HorizontalCRSID",
+        "targetGroup": "reference-data",
+        "targetEntity": "HorizontalCRS"
+      },
+      {
+        "name": "BinGridID",
+        "targetGroup": "work-product-component",
+        "targetEntity": "SeismicBinGrid"
+      },
+      {
+        "name": "VerticalMeasurementTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "VerticalMeasurementType"
+      },
+      {
+        "name": "SeismicFaultTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicFaultType"
+      },
+      {
+        "name": "SeismicPickingTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicPickingType"
+      },
+      {
+        "name": "InterpreterID",
+        "targetGroup": "unknown",
+        "targetEntity": "reference-data"
+      }
+    ]
+  },
+  "SeismicBinGrid": {
+    "dependencies": [
+      "AbstractWPCGroupType",
+      "AbstractWorkProductComponent",
+      "AbstractBinGrid"
+    ],
+    "relations": []
+  },
+  "SeismicHorizon": {
+    "dependencies": [
+      "AbstractWPCGroupType",
+      "AbstractWorkProductComponent"
+    ],
+    "relations": [
+      {
+        "name": "SeismicPickingTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicPickingType"
+      },
+      {
+        "name": "SeismicDomainTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicDomainType"
+      },
+      {
+        "name": "VerticalMeasurementTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "VerticalMeasurementType"
+      },
+      {
+        "name": "SeismicHorizonTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicHorizonType"
+      },
+      {
+        "name": "PetroleumSystemElementTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "PetroleumSystemElementType"
+      },
+      {
+        "name": "SeismicVelocityModelID",
+        "targetGroup": "work-product-component",
+        "targetEntity": "VelocityModeling"
+      },
+      {
+        "name": "SeismicAttributeTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicAttributeType"
+      },
+      {
+        "name": "BinGridID",
+        "targetGroup": "work-product-component",
+        "targetEntity": "SeismicBinGrid"
+      },
+      {
+        "name": "InterpreterID",
+        "targetGroup": "unknown",
+        "targetEntity": "reference-data"
+      },
+      {
+        "name": "SeismicTraceDataID",
+        "targetGroup": "work-product-component",
+        "targetEntity": "SeismicTraceData"
+      },
+      {
+        "name": "GeoPoliticalEntityID",
+        "targetGroup": "master-data",
+        "targetEntity": "GeoPoliticalEntity"
+      },
+      {
+        "name": "GeoPoliticalEntityTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "GeopoliticalEntityType"
+      }
+    ]
+  },
+  "SeismicTraceData": {
+    "dependencies": [
+      "AbstractWPCGroupType",
+      "AbstractWorkProductComponent",
+      "AbstractSpatialLocation"
+    ],
+    "relations": [
+      {
+        "name": "BinGridID",
+        "targetGroup": "work-product-component",
+        "targetEntity": "SeismicBinGrid"
+      },
+      {
+        "name": "PrincipalAcquisitionProjectID",
+        "targetGroup": "master-data",
+        "targetEntity": "SeismicAcquisitionProject"
+      },
+      {
+        "name": "ProcessingProjectID",
+        "targetGroup": "master-data",
+        "targetEntity": "SeismicProcessingProject"
+      },
+      {
+        "name": "PreferredInterpretationProjectID",
+        "targetGroup": "master-data",
+        "targetEntity": "SeismicInterpretationProject"
+      },
+      {
+        "name": "SeismicTraceDataDimensionalityTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicTraceDataDimensionalityType"
+      },
+      {
+        "name": "SeismicDomainTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicDomainType"
+      },
+      {
+        "name": "GeoPoliticalEntityID",
+        "targetGroup": "master-data",
+        "targetEntity": "GeoPoliticalEntity"
+      },
+      {
+        "name": "GeoPoliticalEntityTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "GeopoliticalEntityType"
+      },
+      {
+        "name": "SeismicMigrationTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicMigrationType"
+      },
+      {
+        "name": "SeismicStackingTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicStackingType"
+      },
+      {
+        "name": "SeismicAttributeTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicAttributeType"
+      },
+      {
+        "name": "SeismicFilteringTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicFilteringType"
+      },
+      {
+        "name": "SeismicProcessingStageTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicProcessingStageType"
+      },
+      {
+        "name": "VerticalMeasurementTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "VerticalMeasurementType"
+      },
+      {
+        "name": "ProcessingParameterTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "ProcessingParameterType"
+      },
+      {
+        "name": "SeismicWaveTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicWaveType"
+      }
+    ]
+  },
+  "TubularAssembly": {
+    "dependencies": [
+      "AbstractWPCGroupType",
+      "AbstractWorkProductComponent"
+    ],
+    "relations": [
+      {
+        "name": "TubularAssemblyTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "TubularAssemblyType"
+      },
+      {
+        "name": "StringClassID",
+        "targetGroup": "reference-data",
+        "targetEntity": "StringClass"
+      },
+      {
+        "name": "ActivityTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "ActivityType"
+      },
+      {
+        "name": "ArtificialLiftTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "ArtificialLiftType"
+      },
+      {
+        "name": "LinerTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "LinerType"
+      }
+    ]
+  },
+  "TubularComponent": {
+    "dependencies": [
+      "AbstractWPCGroupType",
+      "AbstractWorkProductComponent"
+    ],
+    "relations": [
+      {
+        "name": "TubularComponentTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "TubularComponentType"
+      },
+      {
+        "name": "TubularComponentMaterialTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "MaterialType"
+      },
+      {
+        "name": "TubularComponentCollarTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "TubularComponentCollarType"
+      },
+      {
+        "name": "TubularComponentTopConnectionTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "TubularComponentConnectionType"
+      },
+      {
+        "name": "TubularComponentBottomConnectionTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "TubularComponentConnectionType"
+      }
+    ]
+  },
+  "VelocityModeling": {
+    "dependencies": [
+      "AbstractWPCGroupType",
+      "AbstractWorkProductComponent"
+    ],
+    "relations": [
+      {
+        "name": "InterpolationMethodID",
+        "targetGroup": "reference-data",
+        "targetEntity": "InterpolationMethod"
+      },
+      {
+        "name": "PropertyUOMID",
+        "targetGroup": "reference-data",
+        "targetEntity": "UnitOfMeasure"
+      },
+      {
+        "name": "SeismicDomainTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "SeismicDomainType"
+      },
+      {
+        "name": "HorizontalCRSID",
+        "targetGroup": "reference-data",
+        "targetEntity": "HorizontalCRS"
+      },
+      {
+        "name": "VelocityAnalysisMethodID",
+        "targetGroup": "reference-data",
+        "targetEntity": "VelocityAnalysisMethod"
+      },
+      {
+        "name": "VerticalMeasurementTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "VerticalMeasurementType"
+      },
+      {
+        "name": "BinGridID",
+        "targetGroup": "work-product-component",
+        "targetEntity": "SeismicBinGrid"
+      }
+    ]
+  },
+  "WellboreMarker": {
+    "dependencies": [
+      "AbstractWPCGroupType",
+      "AbstractWorkProductComponent"
+    ],
+    "relations": [
+      {
+        "name": "WellboreID",
+        "targetGroup": "master-data",
+        "targetEntity": "Wellbore"
+      },
+      {
+        "name": "MarkerTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "MarkerType"
+      },
+      {
+        "name": "FeatureTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "FeatureType"
+      }
+    ]
+  },
+  "WellboreTrajectory": {
+    "dependencies": [
+      "AbstractWPCGroupType",
+      "AbstractWorkProductComponent"
+    ],
+    "relations": [
+      {
+        "name": "ServiceCompanyID",
+        "targetGroup": "master-data",
+        "targetEntity": "Organisation"
+      },
+      {
+        "name": "WellboreID",
+        "targetGroup": "master-data",
+        "targetEntity": "Wellbore"
+      },
+      {
+        "name": "TopDepthMDUnitID",
+        "targetGroup": "reference-data",
+        "targetEntity": "UnitOfMeasure"
+      }
+    ]
+  },
+  "WellLog": {
+    "dependencies": [
+      "AbstractWPCGroupType",
+      "AbstractWorkProductComponent"
+    ],
+    "relations": [
+      {
+        "name": "WellboreID",
+        "targetGroup": "master-data",
+        "targetEntity": "Wellbore"
+      },
+      {
+        "name": "WellLogTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "LogType"
+      },
+      {
+        "name": "ServiceCompanyID",
+        "targetGroup": "master-data",
+        "targetEntity": "Organisation"
+      },
+      {
+        "name": "LogCurveTypeID",
+        "targetGroup": "reference-data",
+        "targetEntity": "LogCurveType"
+      },
+      {
+        "name": "LogCurveBusinessValueID",
+        "targetGroup": "reference-data",
+        "targetEntity": "LogCurveBusinessValue"
+      },
+      {
+        "name": "LogCurveMainFamilyID",
+        "targetGroup": "reference-data",
+        "targetEntity": "LogCurveMainFamily"
+      },
+      {
+        "name": "LogCurveFamilyID",
+        "targetGroup": "reference-data",
+        "targetEntity": "LogCurveFamily"
+      }
+    ]
+  },
+  "Woodchuck": {
+    "dependencies": [
+      "AbstractWPCGroupType",
+      "AbstractWorkProductComponent"
+    ],
+    "relations": [
+      {
+        "name": "WellboreID",
+        "targetGroup": "master-data",
+        "targetEntity": "Wellbore"
+      },
+      {
+        "name": "QuantityOfWoodChuckedUnitID",
+        "targetGroup": "reference-data",
+        "targetEntity": "UnitOfMeasure"
+      }
+    ]
+  }
+}
