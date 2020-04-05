@@ -1,7 +1,7 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/swps/data-collection/DataCollection/1",
+  "$id": "https://schema.osdu.opengroup.org/json/swps/reference-data/DocumentType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "OSDU DataCollection",
+  "title": "DocumentType",
   "description": "Used to describe the type of documents.",
   "type": "object",
   "properties": {

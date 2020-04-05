@@ -1,7 +1,7 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/swps/data-collection/DataCollection/1",
+  "$id": "https://schema.osdu.opengroup.org/json/swps/work-product-component/Woodchuck/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "OSDU DataCollection",
+  "title": "Woodchuck",
   "description": "the resulting work product components of a distinct round of (theoretical) woodchucking work activity, assuming that said woodchuck could indeed chuck wood",
   "type": "object",
   "properties": {

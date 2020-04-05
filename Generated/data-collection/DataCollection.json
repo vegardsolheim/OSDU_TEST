@@ -1,7 +1,7 @@
 {
   "$id": "https://schema.osdu.opengroup.org/json/swps/data-collection/DataCollection/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "OSDU DataCollection",
+  "title": "DataCollection",
   "description": "A data collection entity.",
   "type": "object",
   "properties": {

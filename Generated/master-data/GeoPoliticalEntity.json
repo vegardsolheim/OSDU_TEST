@@ -1,7 +1,7 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/swps/data-collection/DataCollection/1",
+  "$id": "https://schema.osdu.opengroup.org/json/swps/master-data/GeopoliticalEntity/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "OSDU DataCollection",
+  "title": "GeopoliticalEntity",
   "description": "A named geographical area which is defined and administered by an official entity.",
   "type": "object",
   "properties": {

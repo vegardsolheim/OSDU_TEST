@@ -1,7 +1,7 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/swps/data-collection/DataCollection/1",
+  "$id": "https://schema.osdu.opengroup.org/json/swps/reference-data/InterpolationMethod/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "OSDU DataCollection",
+  "title": "InterpolationMethod",
   "description": "Mathematical form of velocity interpolation between discretely sample nodes, such as linear in space, bicubic spline, linear in time, trilinear, horizon-based, constant vertically up, constant vertically down, constant vertically both ways.",
   "type": "object",
   "properties": {

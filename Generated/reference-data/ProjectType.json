@@ -1,7 +1,7 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/swps/data-collection/DataCollection/1",
+  "$id": "https://schema.osdu.opengroup.org/json/swps/reference-data/ProjectType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "OSDU DataCollection",
+  "title": "ProjectType",
   "description": "Kind of business project, such as Seismic Acquisition, Seismic Processing, Seismic Interpretation.",
   "type": "object",
   "properties": {

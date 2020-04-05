@@ -1,7 +1,7 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/swps/data-collection/DataCollection/1",
+  "$id": "https://schema.osdu.opengroup.org/json/swps/master-data/SeismicInterpretationProject/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "OSDU DataCollection",
+  "title": "SeismicInterpretationProject",
   "description": "A collection of trace datasets with a common bin grid that are important for interpretation.  Trace datasets and Horizons are associated through Lineage, although a master collection of trace datasets are explicitly related through a child relationship.  It is not all of the datasets with a common bin grid, or all of the datasets from a processing project, or all of the datasets from an acquisition project because some are not suitable for interpretation.  It can be thought of a project as a master or authorized project but it is not an application project.",
   "type": "object",
   "properties": {

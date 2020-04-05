@@ -1,7 +1,7 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/swps/data-collection/DataCollection/1",
+  "$id": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractFacilityEvent/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "OSDU DataCollection",
+  "title": "AbstractFacilityEvent",
   "description": "A significant occurrence in the life of a facility, which often changes its state, or the state of one of its components.",
   "type": "object",
   "properties": {

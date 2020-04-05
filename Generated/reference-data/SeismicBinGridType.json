@@ -1,7 +1,7 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/swps/data-collection/DataCollection/1",
+  "$id": "https://schema.osdu.opengroup.org/json/swps/reference-data/SeismicBinGridType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "OSDU DataCollection",
+  "title": "SeismicBinGridType",
   "description": "Activity responsible for creating node list such as Acquisition, Processing, Velocity.  Usually Processing.",
   "type": "object",
   "properties": {

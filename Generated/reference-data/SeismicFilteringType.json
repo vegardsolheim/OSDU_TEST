@@ -1,7 +1,7 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/swps/data-collection/DataCollection/1",
+  "$id": "https://schema.osdu.opengroup.org/json/swps/reference-data/SeismicFilteringType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "OSDU DataCollection",
+  "title": "SeismicFilteringType",
   "description": "Class of final applied filters, for ex. high cut, low cut, spiking deconvolution, multiple elimination.",
   "type": "object",
   "properties": {

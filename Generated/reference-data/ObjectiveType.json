@@ -1,7 +1,7 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/swps/data-collection/DataCollection/1",
+  "$id": "https://schema.osdu.opengroup.org/json/swps/reference-data/ObjectiveType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "OSDU DataCollection",
+  "title": "ObjectiveType",
   "description": "Purpose or intended use of a work product component, such as Stacking, Depth Migration, Time Migration, Time-depth Conversion.",
   "type": "object",
   "properties": {

@@ -1,7 +1,7 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/swps/data-collection/DataCollection/1",
+  "$id": "https://schema.osdu.opengroup.org/json/swps/reference-data/LogCurveType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "OSDU DataCollection",
+  "title": "LogCurveType",
   "description": "LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list",
   "type": "object",
   "properties": {

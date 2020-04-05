@@ -1,7 +1,7 @@
 {
   "$id": "https://schema.osdu.opengroup.org/json/swps/$$group-type-folder$$/$$EntityType$$/$$version$$",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "OSDU $$EntityType$$",
+  "title": "$$EntityType$$",
   "description": "To be replaced by the EntityData description.",
   "type": "object",
   "properties": {

@@ -1,7 +1,7 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/swps/data-collection/DataCollection/1",
+  "$id": "https://schema.osdu.opengroup.org/json/swps/reference-data/SeismicAttributeType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "OSDU DataCollection",
+  "title": "SeismicAttributeType",
   "description": "Describes the meaning of the seismic sample measurements such as amplitude, phase, dip, azimuth.",
   "type": "object",
   "properties": {

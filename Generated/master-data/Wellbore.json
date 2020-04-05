@@ -1,7 +1,7 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/swps/data-collection/DataCollection/1",
+  "$id": "https://schema.osdu.opengroup.org/json/swps/master-data/Wellbore/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "OSDU DataCollection",
+  "title": "Wellbore",
   "description": "A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.",
   "type": "object",
   "properties": {

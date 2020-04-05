@@ -1,7 +1,7 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/swps/data-collection/DataCollection/1",
+  "$id": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractWellboreDrillingReason/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "OSDU DataCollection",
+  "title": "AbstractWellboreDrillingReason",
   "description": "Purpose for drilling a wellbore, which often is an indication of the level of risk.",
   "type": "object",
   "properties": {

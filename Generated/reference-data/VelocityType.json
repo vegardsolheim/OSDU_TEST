@@ -1,7 +1,7 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/swps/data-collection/DataCollection/1",
+  "$id": "https://schema.osdu.opengroup.org/json/swps/reference-data/VelocityType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "OSDU DataCollection",
+  "title": "VelocityType",
   "description": "Name describing the statistic represented by the velocity model such as RMS, Average, Interval, Instantaneous.",
   "type": "object",
   "properties": {
