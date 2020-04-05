@@ -4,8 +4,8 @@
     "relations": [
       {
         "name": "WorkSpaceID",
-        "targetGroup": "unknown",
-        "targetEntity": ":workspace"
+        "targetGroup": "any",
+        "targetEntity": "AnyObject"
       }
     ]
   },
@@ -517,8 +517,8 @@
     "relations": [
       {
         "name": "ID",
-        "targetGroup": "unknown",
-        "targetEntity": "[-A-Za-z]"
+        "targetGroup": "any",
+        "targetEntity": "AnyObject"
       }
     ]
   },
@@ -537,8 +537,8 @@
       },
       {
         "name": "ResourceID",
-        "targetGroup": "unknown",
-        "targetEntity": "artefact"
+        "targetGroup": "any",
+        "targetEntity": "AnyObject"
       }
     ]
   },
@@ -1091,8 +1091,8 @@
     "relations": [
       {
         "name": "ID",
-        "targetGroup": "unknown",
-        "targetEntity": "[-A-Za-z]"
+        "targetGroup": "any",
+        "targetEntity": "AnyObject"
       }
     ]
   },
@@ -1182,8 +1182,13 @@
       },
       {
         "name": "InterpreterID",
-        "targetGroup": "unknown",
-        "targetEntity": "reference-data"
+        "targetGroup": "reference-data",
+        "targetEntity": "Person"
+      },
+      {
+        "name": "InterpreterID",
+        "targetGroup": "reference-data",
+        "targetEntity": "Organisation"
       }
     ]
   },
@@ -1243,8 +1248,13 @@
       },
       {
         "name": "InterpreterID",
-        "targetGroup": "unknown",
-        "targetEntity": "reference-data"
+        "targetGroup": "reference-data",
+        "targetEntity": "Person"
+      },
+      {
+        "name": "InterpreterID",
+        "targetGroup": "reference-data",
+        "targetEntity": "Organisation"
       },
       {
         "name": "SeismicTraceDataID",

@@ -12,6 +12,7 @@ class Constants(object):
     TEMPLATES_FOLDER = ['Templates']
     GENERATED_FOLDER = ['Generated']
     AUTHORING_FOLDER = ['Authoring']
+    ER_FOLDER = ['E-R']
     RESOURCES = 'AbstractResource.json'
     GROUP_TYPES = [
         "master-data",
@@ -22,6 +23,7 @@ class Constants(object):
         "file",
         "type"
       ]
+    ANY_OBJECT = 'AnyObject'
     EMPTY_OBJECT = {"type": "object",
                     "properties": {
                     }
@@ -102,6 +104,17 @@ class Utility(object):
         parts[0] = os.path.abspath(top_path)
         target = os.path.join(*parts)
         return target
+    
+    @staticmethod
+    def get_authoring_path(name, exit_on_error=True):
+        if name is None:
+            return None
+        if not name.endswith('.json'):
+            name += '.json'
+        path = Utility.find_file(name, Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
+        if path is None and exit_on_error:
+            exit('Error no file for entity with name {} found.'.format(name))
+        return path
 
 
 class EntityInfo(object):
@@ -141,7 +154,7 @@ class OsduSchemaComposer(object):
 
         self.do_one = arguments.e is not None
         if self.do_one:
-            path = self.__get_path(arguments.e)
+            path = Utility.get_authoring_path(arguments.e)
             all_files = [path]
         else:
             all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
@@ -168,7 +181,7 @@ class OsduSchemaComposer(object):
         pass
 
     def __save_dependencies(self):
-        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, Constants.DEPENDENCIES)
+        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
         if self.do_one:
             if os.path.exists(path):  # file exists, merge
                 dependencies = self.entity_dependencies  # park
@@ -184,7 +197,12 @@ class OsduSchemaComposer(object):
         if len(parts) >= 2:
             group = parts[0]
             entity = parts[1]
-            if entity.startswith('['):  # this is the start of a regex expression
+            if '|' in entity:
+                entity = entity.split(':')[0].replace('[','').replace(']','').split('|')
+            elif entity.startswith('[A-Za-z]'):
+                group = 'any'
+                entity = Constants.ANY_OBJECT
+            elif entity.startswith('['):  # this is the start of a regex expression
                 entity = group
                 group = 'unknown'
             elif ':' in entity:
@@ -199,7 +217,7 @@ class OsduSchemaComposer(object):
         self.entity_dependencies[self.entity_info.entity_type] = {'dependencies': my_dependencies,
                                                                   'relations': my_relations}
         for dep in my_dependencies:
-            path = self.__get_path(dep)
+            path = Utility.get_authoring_path(dep)
             if not os.path.isfile(path):
                 print('Error: referencing a non existing schema fragment: {}'.format(dep))
                 return False
@@ -216,8 +234,15 @@ class OsduSchemaComposer(object):
                         if entity not in my_dependencies:
                             my_dependencies.append(entity)
             elif 'pattern' in raw and root.endswith('ID'):
-                group, entity = self.__entity_from_pattern(raw['pattern'])
-                my_relations.append({'name': root, 'targetGroup': group, 'targetEntity': entity})
+                group, entities = self.__entity_from_pattern(raw['pattern'])
+                if not isinstance(entities, list):
+                    entities = [entities]
+                for entity in entities:
+                    path_check = Utility.get_authoring_path(entity, False)
+                    if path_check is None and entity != Constants.ANY_OBJECT:
+                        print('Error on entity {}, property {}: target entity {} is not defined as schema.'.format(
+                            self.entity_info.entity_type, root, entity))
+                    my_relations.append({'name': root, 'targetGroup': group, 'targetEntity': entity})
                 pass
             else:
                 for key, value in raw.items():
@@ -270,15 +295,6 @@ class OsduSchemaComposer(object):
             self.schema['properties']['Data']['required'] = required_properties
         except KeyError as err:
             exit('Unexpected schema error: {}.'.format(str(err)))
-
-    @staticmethod
-    def __get_path(name):
-        if not name.endswith('.json'):
-            name += '.json'
-        path = Utility.find_file(name, Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
-        if path is None:
-            exit('Error no file for entity with name {} found.'.format(name))
-        return path
 
     @staticmethod
     def __get_template_path(name):
