@@ -82,7 +82,7 @@ class Utility(object):
                 j_obj = json.load(text_file)
             return j_obj
         except json.decoder.JSONDecodeError as err:
-            exit('Error loading JSON {}: {}'.format(path, str(err)))
+            exit('Error loading JSON {}: {}.'.format(path, str(err)))
 
     @staticmethod
     def save_json(schema, path):
@@ -269,7 +269,7 @@ class OsduSchemaComposer(object):
                     self.schema['properties']['Data']['properties'][group] = Constants.EMPTY_OBJECT
             self.schema['properties']['Data']['required'] = required_properties
         except KeyError as err:
-            exit('Unexpected schema error: {}'.format(str(err)))
+            exit('Unexpected schema error: {}.'.format(str(err)))
 
     @staticmethod
     def __get_path(name):
@@ -286,7 +286,7 @@ class OsduSchemaComposer(object):
             name += '.json'
         path = Utility.find_file(name, directory_parts=Constants.TEMPLATES_FOLDER, root=Constants.SCHEMA_ROOT)
         if path is None:
-            exit('Error no file for entity with name {} found.'.format(name))
+            exit('Error no file for template {} found.'.format(name))
         return path
 
     @staticmethod
@@ -323,7 +323,7 @@ class OsduSchemaComposer(object):
                 print("The entity's description is missing: {}".format(ei.entity_type))
             return ei
         else:
-            exit('Invalid entity type schema in {}'.format(path))
+            exit('Invalid entity type schema in {}.'.format(path))
 
 
 if __name__ == '__main__':

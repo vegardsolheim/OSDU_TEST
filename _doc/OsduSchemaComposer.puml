@@ -1,39 +1,63 @@
 @startuml
 
-actor "schema\nauthor" as author
-collections "raw\nschema" as raw
+actor "Schema\nAuthor" as author
+collections "Authoring\nSchema" as raw
 collections "schema\ntemplate" as template
 collections "abstract\nresources" as resources
 actor "OSDU schema\ncomposer" as composer
-collections "final\nschema" as schema
+collections "Generated\nSchema" as schema
+database "Dependencies\nRelationships" as dependencies
 
 activate composer
-author --> composer : invoke script with raw schema name
-composer --> raw : load raw schema
-activate raw
-raw --> composer
-deactivate raw
+author --> composer : invoke script\n without argument (=all) single, or\n with -e AuthoringSchemaName (=single)
 
-composer --> composer : extract name,\ntitle, group-type\nfrom raw schema
+loop over entities
+    composer --> raw : load raw schema
+    activate raw
+    raw --> composer
+    deactivate raw
 
-composer --> template : load schema template
-activate template
-template --> composer
-deactivate template
-composer --> composer : replace name,\ntitle, group-type\nin template
+    loop
+        composer --> resources : chase $ref\nand relationships
+        activate resources
+        alt : $ref reference exists
+            resources --> composer : record\ndependencies
+            resources --> composer : record\nrelationships
+        else
+            break : $ref target does not exists
+            resources --> composer : exit with error
+        end
+        deactivate resources
+    end
 
-composer --> resources : load abstract\nresources\nto template
-activate resources
-resources --> composer
-deactivate resources
-composer --> composer : add abstract\nresources\nto template
-composer --> composer : set GroupType
-composer --> composer : add raw schema\nto Data
+    composer --> composer : extract name,\ntitle, group-type\nfrom raw schema
 
-composer --> schema : save template\nas final schema
-activate schema
-schema --> composer
-deactivate schema
+    composer --> template : load schema template
+    activate template
+    template --> composer
+    deactivate template
+    composer --> composer : replace name,\ntitle, group-type\nin template
+
+    composer --> resources : load abstract\nresources\nto template
+    activate resources
+    resources --> composer
+    deactivate resources
+    composer --> composer : add abstract\nresources\nto template
+    composer --> composer : set GroupType
+    composer --> composer : add Authoring schema\nto Data
+
+    composer --> schema : save template\nas generated schema
+    activate schema
+    schema --> composer
+    deactivate schema
+
+end
+
+composer --> composer : merge dependencies\nand relationships
+composer --> dependencies : save dependencies and relationships
+activate dependencies
+dependencies --> composer
+deactivate dependencies
 composer --> author : success
 deactivate composer
 
