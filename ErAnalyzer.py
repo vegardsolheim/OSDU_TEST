@@ -71,7 +71,7 @@ class ErAnalyzer(object):
         if entity not in self.entity_dependencies:
             if entity == Constants.ANY_OBJECT:
                 return  # we cannot chase unspecified object relations
-            print('Error: entity {} not found as target definition.'.format(entity))
+            print('Warning: entity {} not found as target definition.'.format(entity))
             for key in self.entity_dependencies.keys():
                 if key.lower() == entity.lower():
                     entity = key
@@ -134,7 +134,7 @@ class ErAnalyzer(object):
 
     @staticmethod
     def __dependency_file():
-        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, Constants.DEPENDENCIES)
+        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
         if not os.path.exists(path):
             exit('Error dependency and relationship resource not found: {}'.format(path))
         return path
