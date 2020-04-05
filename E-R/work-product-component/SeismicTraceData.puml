@@ -1,0 +1,87 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<reference-data>> LightSteelBlue
+    BackgroundColor<<reference-value>> Turquoise
+    BackgroundColor<<error>> Red
+}
+class "SeismicTraceData" <<work-product-component>>
+abstract class "AbstractWPCGroupType" <<reference-value>>
+"AbstractWPCGroupType" --* "SeismicTraceData"
+class "ArtefactRole" <<reference-data>>
+"AbstractWPCGroupType" -->  "ArtefactRole" : "RoleID"
+class "type:file" <<error>>
+"AbstractWPCGroupType" -->  "type:file" : "ResourceTypeID"
+class "AnyObject" <<any-group-type>>
+"AbstractWPCGroupType" -->  "AnyObject" : "ResourceID"
+abstract class "AbstractWorkProductComponent" <<reference-data>>
+"AbstractWorkProductComponent" --* "SeismicTraceData"
+abstract class "AbstractSpatialLocation" <<reference-data>>
+"AbstractSpatialLocation" --* "AbstractWorkProductComponent"
+abstract class "AbstractCoordinates" <<reference-data>>
+"AbstractCoordinates" --* "AbstractSpatialLocation"
+class "QuantitativeAccuracyBand" <<reference-data>>
+"AbstractSpatialLocation" -->  "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+class "QualitativeSpatialAccuracyType" <<reference-value>>
+"AbstractSpatialLocation" -->  "QualitativeSpatialAccuracyType" : "QualitativeSpatialAccuracyTypeID"
+class "SpatialParameterType" <<reference-value>>
+"AbstractSpatialLocation" -->  "SpatialParameterType" : "SpatialParameterTypeID"
+class "SpatialGeometryType" <<reference-value>>
+"AbstractSpatialLocation" -->  "SpatialGeometryType" : "SpatialGeometryTypeID"
+class "VerticalCRS" <<reference-data>>
+"AbstractSpatialLocation" -->  "VerticalCRS" : "VerticalCRSID"
+class "HorizontalCRS" <<reference-data>>
+"AbstractSpatialLocation" -->  "HorizontalCRS" : "HorizontalCRSID"
+class "UnitOfMeasure" <<reference-data>>
+"AbstractSpatialLocation" -->  "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
+class "AnyObject" <<any-group-type>>
+"AbstractWorkProductComponent" -->  "AnyObject" : "ID"
+abstract class "AbstractSpatialLocation" <<reference-data>>
+"AbstractSpatialLocation" --* "SeismicTraceData"
+abstract class "AbstractCoordinates" <<reference-data>>
+class "SeismicBinGrid" <<work-product-component>>
+"SeismicTraceData" -->  "SeismicBinGrid" : "BinGridID"
+class "SeismicAcquisitionProject" <<master-data>>
+"SeismicTraceData" -->  "SeismicAcquisitionProject" : "PrincipalAcquisitionProjectID"
+class "SeismicGeometryType" <<reference-value>>
+"SeismicAcquisitionProject" -->  "SeismicGeometryType" : "SeismicGeometryTypeID"
+class "SeismicGeometryType" <<reference-value>>
+"SeismicGeometryType" -->  "SeismicGeometryType" : "ParentID"
+class "SeismicEnergySourceType" <<reference-value>>
+"SeismicAcquisitionProject" -->  "SeismicEnergySourceType" : "EnergySourceTypeID"
+class "SeismicProcessingProject" <<master-data>>
+"SeismicTraceData" -->  "SeismicProcessingProject" : "ProcessingProjectID"
+class "SeismicInterpretationProject" <<master-data>>
+"SeismicTraceData" -->  "SeismicInterpretationProject" : "PreferredInterpretationProjectID"
+class "SeismicBinGrid" <<work-product-component>>
+"SeismicInterpretationProject" -->  "SeismicBinGrid" : "SeismicBinGridID"
+class "SeismicTraceDataDimensionalityType" <<reference-value>>
+"SeismicTraceData" -->  "SeismicTraceDataDimensionalityType" : "SeismicTraceDataDimensionalityTypeID"
+class "SeismicDomainType" <<reference-value>>
+"SeismicTraceData" -->  "SeismicDomainType" : "SeismicDomainTypeID"
+class "GeoPoliticalEntity" <<master-data>>
+"SeismicTraceData" -->  "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "GeopoliticalEntityType" <<reference-value>>
+"GeopoliticalEntity" -->  "GeopoliticalEntityType" : "GeopoliticalEntityTypeID"
+class "GeopoliticalEntity" <<master-data>>
+"GeopoliticalEntity" -->  "GeopoliticalEntity" : "ParentGeopoliticalEntityID"
+class "GeopoliticalEntityType" <<reference-value>>
+"SeismicTraceData" -->  "GeopoliticalEntityType" : "GeoPoliticalEntityTypeID"
+class "SeismicMigrationType" <<reference-value>>
+"SeismicTraceData" -->  "SeismicMigrationType" : "SeismicMigrationTypeID"
+class "SeismicStackingType" <<reference-value>>
+"SeismicTraceData" -->  "SeismicStackingType" : "SeismicStackingTypeID"
+class "SeismicAttributeType" <<reference-value>>
+"SeismicTraceData" -->  "SeismicAttributeType" : "SeismicAttributeTypeID"
+class "SeismicFilteringType" <<reference-value>>
+"SeismicTraceData" -->  "SeismicFilteringType" : "SeismicFilteringTypeID"
+class "SeismicProcessingStageType" <<reference-value>>
+"SeismicTraceData" -->  "SeismicProcessingStageType" : "SeismicProcessingStageTypeID"
+class "VerticalMeasurementType" <<reference-value>>
+"SeismicTraceData" -->  "VerticalMeasurementType" : "VerticalMeasurementTypeID"
+class "ProcessingParameterType" <<reference-value>>
+"SeismicTraceData" -->  "ProcessingParameterType" : "ProcessingParameterTypeID"
+class "SeismicWaveType" <<reference-value>>
+"SeismicTraceData" -->  "SeismicWaveType" : "SeismicWaveTypeID"
+@enduml

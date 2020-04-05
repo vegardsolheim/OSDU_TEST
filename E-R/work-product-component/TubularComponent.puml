@@ -1,0 +1,50 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<reference-data>> LightSteelBlue
+    BackgroundColor<<reference-value>> Turquoise
+    BackgroundColor<<error>> Red
+}
+class "TubularComponent" <<work-product-component>>
+abstract class "AbstractWPCGroupType" <<reference-value>>
+"AbstractWPCGroupType" --* "TubularComponent"
+class "ArtefactRole" <<reference-data>>
+"AbstractWPCGroupType" -->  "ArtefactRole" : "RoleID"
+class "type:file" <<error>>
+"AbstractWPCGroupType" -->  "type:file" : "ResourceTypeID"
+class "AnyObject" <<any-group-type>>
+"AbstractWPCGroupType" -->  "AnyObject" : "ResourceID"
+abstract class "AbstractWorkProductComponent" <<reference-data>>
+"AbstractWorkProductComponent" --* "TubularComponent"
+abstract class "AbstractSpatialLocation" <<reference-data>>
+"AbstractSpatialLocation" --* "AbstractWorkProductComponent"
+abstract class "AbstractCoordinates" <<reference-data>>
+"AbstractCoordinates" --* "AbstractSpatialLocation"
+class "QuantitativeAccuracyBand" <<reference-data>>
+"AbstractSpatialLocation" -->  "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+class "QualitativeSpatialAccuracyType" <<reference-value>>
+"AbstractSpatialLocation" -->  "QualitativeSpatialAccuracyType" : "QualitativeSpatialAccuracyTypeID"
+class "SpatialParameterType" <<reference-value>>
+"AbstractSpatialLocation" -->  "SpatialParameterType" : "SpatialParameterTypeID"
+class "SpatialGeometryType" <<reference-value>>
+"AbstractSpatialLocation" -->  "SpatialGeometryType" : "SpatialGeometryTypeID"
+class "VerticalCRS" <<reference-data>>
+"AbstractSpatialLocation" -->  "VerticalCRS" : "VerticalCRSID"
+class "HorizontalCRS" <<reference-data>>
+"AbstractSpatialLocation" -->  "HorizontalCRS" : "HorizontalCRSID"
+class "UnitOfMeasure" <<reference-data>>
+"AbstractSpatialLocation" -->  "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
+class "AnyObject" <<any-group-type>>
+"AbstractWorkProductComponent" -->  "AnyObject" : "ID"
+class "TubularComponentType" <<reference-value>>
+"TubularComponent" -->  "TubularComponentType" : "TubularComponentTypeID"
+class "MaterialType" <<reference-value>>
+"TubularComponent" -->  "MaterialType" : "TubularComponentMaterialTypeID"
+class "TubularComponentCollarType" <<reference-value>>
+"TubularComponent" -->  "TubularComponentCollarType" : "TubularComponentCollarTypeID"
+class "TubularComponentConnectionType" <<reference-value>>
+"TubularComponent" -->  "TubularComponentConnectionType" : "TubularComponentTopConnectionTypeID"
+class "TubularComponentConnectionType" <<reference-value>>
+"TubularComponent" -->  "TubularComponentConnectionType" : "TubularComponentBottomConnectionTypeID"
+@enduml

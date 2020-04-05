@@ -1,0 +1,12 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<reference-data>> LightSteelBlue
+    BackgroundColor<<reference-value>> Turquoise
+    BackgroundColor<<error>> Red
+}
+class "DataCollection" <<data-collection>>
+class "AnyObject" <<any-group-type>>
+"DataCollection" -->  "AnyObject" : "WorkSpaceID"
+@enduml

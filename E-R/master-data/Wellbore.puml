@@ -1,0 +1,127 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<reference-data>> LightSteelBlue
+    BackgroundColor<<reference-value>> Turquoise
+    BackgroundColor<<error>> Red
+}
+class "Wellbore" <<master-data>>
+abstract class "AbstractFacility" <<reference-data>>
+"AbstractFacility" --* "Wellbore"
+abstract class "AbstractFacilityOperator" <<reference-data>>
+"AbstractFacilityOperator" --* "AbstractFacility"
+class "Organisation" <<master-data>>
+"AbstractFacilityOperator" -->  "Organisation" : "FacilityOperatorOrganisationID"
+class "OrganisationType" <<reference-value>>
+"Organisation" -->  "OrganisationType" : "OrganisationTypeID"
+abstract class "AbstractSpatialLocation" <<reference-data>>
+"AbstractSpatialLocation" --* "AbstractFacility"
+abstract class "AbstractCoordinates" <<reference-data>>
+"AbstractCoordinates" --* "AbstractSpatialLocation"
+class "QuantitativeAccuracyBand" <<reference-data>>
+"AbstractSpatialLocation" -->  "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+class "QualitativeSpatialAccuracyType" <<reference-value>>
+"AbstractSpatialLocation" -->  "QualitativeSpatialAccuracyType" : "QualitativeSpatialAccuracyTypeID"
+class "SpatialParameterType" <<reference-value>>
+"AbstractSpatialLocation" -->  "SpatialParameterType" : "SpatialParameterTypeID"
+class "SpatialGeometryType" <<reference-value>>
+"AbstractSpatialLocation" -->  "SpatialGeometryType" : "SpatialGeometryTypeID"
+class "VerticalCRS" <<reference-data>>
+"AbstractSpatialLocation" -->  "VerticalCRS" : "VerticalCRSID"
+class "HorizontalCRS" <<reference-data>>
+"AbstractSpatialLocation" -->  "HorizontalCRS" : "HorizontalCRSID"
+class "UnitOfMeasure" <<reference-data>>
+"AbstractSpatialLocation" -->  "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
+abstract class "AbstractAliasNames" <<reference-data>>
+"AbstractAliasNames" --* "AbstractFacility"
+class "AliasNameType" <<reference-value>>
+"AbstractAliasNames" -->  "AliasNameType" : "AliasNameTypeID"
+class "AliasNameTypeClass" <<reference-data>>
+"AliasNameType" -->  "AliasNameTypeClass" : "AliasNameTypeClassID"
+class "Organisation" <<master-data>>
+"AbstractAliasNames" -->  "Organisation" : "DefinitionOrganisationID"
+abstract class "AbstractFacilityState" <<reference-data>>
+"AbstractFacilityState" --* "AbstractFacility"
+class "FacilityStateType" <<reference-value>>
+"AbstractFacilityState" -->  "FacilityStateType" : "FacilityStateTypeID"
+abstract class "AbstractFacilityEvent" <<reference-data>>
+"AbstractFacilityEvent" --* "AbstractFacility"
+class "FacilityEventType" <<reference-value>>
+"AbstractFacilityEvent" -->  "FacilityEventType" : "FacilityEventTypeID"
+abstract class "AbstractFacilitySpecification" <<reference-data>>
+"AbstractFacilitySpecification" --* "AbstractFacility"
+class "UnitOfMeasure" <<reference-data>>
+"AbstractFacilitySpecification" -->  "UnitOfMeasure" : "UnitOfMeasureID"
+class "ParameterType" <<reference-value>>
+"AbstractFacilitySpecification" -->  "ParameterType" : "ParameterTypeID"
+class "UnitOfMeasure" <<reference-data>>
+"ParameterType" -->  "UnitOfMeasure" : "DefaultUnitOfMeasureID"
+class "FacilityType" <<reference-value>>
+"AbstractFacility" -->  "FacilityType" : "FacilityTypeID"
+class "Organisation" <<master-data>>
+"AbstractFacility" -->  "Organisation" : "DataSourceOrganisationID"
+abstract class "AbstractFacilityVerticalMeasurement" <<reference-data>>
+"AbstractFacilityVerticalMeasurement" --* "Wellbore"
+class "VerticalMeasurementType" <<reference-value>>
+"AbstractFacilityVerticalMeasurement" -->  "VerticalMeasurementType" : "VerticalMeasurementTypeID"
+class "VerticalMeasurementPath" <<reference-data>>
+"AbstractFacilityVerticalMeasurement" -->  "VerticalMeasurementPath" : "VerticalMeasurementPathID"
+class "VerticalMeasurementSource" <<reference-data>>
+"AbstractFacilityVerticalMeasurement" -->  "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
+class "WellboreTrajectory" <<work-product-component>>
+"AbstractFacilityVerticalMeasurement" -->  "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+class "Organisation" <<master-data>>
+"WellboreTrajectory" -->  "Organisation" : "ServiceCompanyID"
+class "Wellbore" <<master-data>>
+"WellboreTrajectory" -->  "Wellbore" : "WellboreID"
+class "Well" <<master-data>>
+"Wellbore" -->  "Well" : "WellID"
+class "VerticalCRS" <<reference-data>>
+"Well" -->  "VerticalCRS" : "DefaultVerticalCRSID"
+class "WellInterestType" <<reference-value>>
+"Well" -->  "WellInterestType" : "InterestTypeID"
+class "WellOperatingEnvironment" <<reference-data>>
+"Well" -->  "WellOperatingEnvironment" : "OperatingEnvironmentID"
+class "GeopoliticalEntity" <<master-data>>
+"Well" -->  "GeopoliticalEntity" : "CountryID"
+class "GeopoliticalEntityType" <<reference-value>>
+"GeopoliticalEntity" -->  "GeopoliticalEntityType" : "GeopoliticalEntityTypeID"
+class "GeopoliticalEntity" <<master-data>>
+"GeopoliticalEntity" -->  "GeopoliticalEntity" : "ParentGeopoliticalEntityID"
+class "GeopoliticalEntity" <<master-data>>
+"Well" -->  "GeopoliticalEntity" : "StateProvinceID"
+class "GeopoliticalEntity" <<master-data>>
+"Well" -->  "GeopoliticalEntity" : "QuadrantID"
+class "GeopoliticalEntity" <<master-data>>
+"Well" -->  "GeopoliticalEntity" : "BlockID"
+class "GeopoliticalEntity" <<master-data>>
+"Well" -->  "GeopoliticalEntity" : "CountyID"
+class "Basin" <<master-data>>
+"Well" -->  "Basin" : "BasinID"
+class "BasinType" <<reference-value>>
+"Basin" -->  "BasinType" : "BasinTypeID"
+class "Basin" <<master-data>>
+"Basin" -->  "Basin" : "ParentBasinID"
+class "WellboreTrajectoryType" <<reference-value>>
+"Wellbore" -->  "WellboreTrajectoryType" : "TrajectoryTypeID"
+class "WellboreTrajectory" <<work-product-component>>
+"Wellbore" -->  "WellboreTrajectory" : "DefinitiveTrajectoryID"
+class "UnitOfMeasure" <<reference-data>>
+"WellboreTrajectory" -->  "UnitOfMeasure" : "TopDepthMDUnitID"
+class "Field" <<master-data>>
+"Wellbore" -->  "Field" : "FieldID"
+class "MaterialType" <<reference-value>>
+"Wellbore" -->  "MaterialType" : "PrimaryMaterialID"
+class "UnitOfMeasure" <<reference-data>>
+"AbstractFacilityVerticalMeasurement" -->  "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
+class "VerticalCRS" <<reference-data>>
+"AbstractFacilityVerticalMeasurement" -->  "VerticalCRS" : "VerticalCRSID"
+abstract class "AbstractWellboreDrillingReason" <<reference-data>>
+"AbstractWellboreDrillingReason" --* "Wellbore"
+class "DrillingReasonType" <<reference-value>>
+"AbstractWellboreDrillingReason" -->  "DrillingReasonType" : "DrillingReasonTypeID"
+abstract class "AbstractSpatialLocation" <<reference-data>>
+"AbstractSpatialLocation" --* "Wellbore"
+abstract class "AbstractCoordinates" <<reference-data>>
+@enduml

@@ -1,0 +1,54 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<reference-data>> LightSteelBlue
+    BackgroundColor<<reference-value>> Turquoise
+    BackgroundColor<<error>> Red
+}
+class "VelocityModeling" <<work-product-component>>
+abstract class "AbstractWPCGroupType" <<reference-value>>
+"AbstractWPCGroupType" --* "VelocityModeling"
+class "ArtefactRole" <<reference-data>>
+"AbstractWPCGroupType" -->  "ArtefactRole" : "RoleID"
+class "type:file" <<error>>
+"AbstractWPCGroupType" -->  "type:file" : "ResourceTypeID"
+class "AnyObject" <<any-group-type>>
+"AbstractWPCGroupType" -->  "AnyObject" : "ResourceID"
+abstract class "AbstractWorkProductComponent" <<reference-data>>
+"AbstractWorkProductComponent" --* "VelocityModeling"
+abstract class "AbstractSpatialLocation" <<reference-data>>
+"AbstractSpatialLocation" --* "AbstractWorkProductComponent"
+abstract class "AbstractCoordinates" <<reference-data>>
+"AbstractCoordinates" --* "AbstractSpatialLocation"
+class "QuantitativeAccuracyBand" <<reference-data>>
+"AbstractSpatialLocation" -->  "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+class "QualitativeSpatialAccuracyType" <<reference-value>>
+"AbstractSpatialLocation" -->  "QualitativeSpatialAccuracyType" : "QualitativeSpatialAccuracyTypeID"
+class "SpatialParameterType" <<reference-value>>
+"AbstractSpatialLocation" -->  "SpatialParameterType" : "SpatialParameterTypeID"
+class "SpatialGeometryType" <<reference-value>>
+"AbstractSpatialLocation" -->  "SpatialGeometryType" : "SpatialGeometryTypeID"
+class "VerticalCRS" <<reference-data>>
+"AbstractSpatialLocation" -->  "VerticalCRS" : "VerticalCRSID"
+class "HorizontalCRS" <<reference-data>>
+"AbstractSpatialLocation" -->  "HorizontalCRS" : "HorizontalCRSID"
+class "UnitOfMeasure" <<reference-data>>
+"AbstractSpatialLocation" -->  "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
+class "AnyObject" <<any-group-type>>
+"AbstractWorkProductComponent" -->  "AnyObject" : "ID"
+class "InterpolationMethod" <<reference-data>>
+"VelocityModeling" -->  "InterpolationMethod" : "InterpolationMethodID"
+class "UnitOfMeasure" <<reference-data>>
+"VelocityModeling" -->  "UnitOfMeasure" : "PropertyUOMID"
+class "SeismicDomainType" <<reference-value>>
+"VelocityModeling" -->  "SeismicDomainType" : "SeismicDomainTypeID"
+class "HorizontalCRS" <<reference-data>>
+"VelocityModeling" -->  "HorizontalCRS" : "HorizontalCRSID"
+class "VelocityAnalysisMethod" <<reference-data>>
+"VelocityModeling" -->  "VelocityAnalysisMethod" : "VelocityAnalysisMethodID"
+class "VerticalMeasurementType" <<reference-value>>
+"VelocityModeling" -->  "VerticalMeasurementType" : "VerticalMeasurementTypeID"
+class "SeismicBinGrid" <<work-product-component>>
+"VelocityModeling" -->  "SeismicBinGrid" : "BinGridID"
+@enduml

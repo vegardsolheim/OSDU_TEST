@@ -1,0 +1,68 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<reference-data>> LightSteelBlue
+    BackgroundColor<<reference-value>> Turquoise
+    BackgroundColor<<error>> Red
+}
+class "SeismicProcessingProject" <<master-data>>
+abstract class "AbstractProject" <<reference-data>>
+"AbstractProject" --* "SeismicProcessingProject"
+abstract class "AbstractAliasNames" <<reference-data>>
+"AbstractAliasNames" --* "AbstractProject"
+class "AliasNameType" <<reference-value>>
+"AbstractAliasNames" -->  "AliasNameType" : "AliasNameTypeID"
+class "AliasNameTypeClass" <<reference-data>>
+"AliasNameType" -->  "AliasNameTypeClass" : "AliasNameTypeClassID"
+class "Organisation" <<master-data>>
+"AbstractAliasNames" -->  "Organisation" : "DefinitionOrganisationID"
+class "OrganisationType" <<reference-value>>
+"Organisation" -->  "OrganisationType" : "OrganisationTypeID"
+abstract class "AbstractSpatialLocation" <<reference-data>>
+"AbstractSpatialLocation" --* "AbstractProject"
+abstract class "AbstractCoordinates" <<reference-data>>
+"AbstractCoordinates" --* "AbstractSpatialLocation"
+class "QuantitativeAccuracyBand" <<reference-data>>
+"AbstractSpatialLocation" -->  "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+class "QualitativeSpatialAccuracyType" <<reference-value>>
+"AbstractSpatialLocation" -->  "QualitativeSpatialAccuracyType" : "QualitativeSpatialAccuracyTypeID"
+class "SpatialParameterType" <<reference-value>>
+"AbstractSpatialLocation" -->  "SpatialParameterType" : "SpatialParameterTypeID"
+class "SpatialGeometryType" <<reference-value>>
+"AbstractSpatialLocation" -->  "SpatialGeometryType" : "SpatialGeometryTypeID"
+class "VerticalCRS" <<reference-data>>
+"AbstractSpatialLocation" -->  "VerticalCRS" : "VerticalCRSID"
+class "HorizontalCRS" <<reference-data>>
+"AbstractSpatialLocation" -->  "HorizontalCRS" : "HorizontalCRSID"
+class "UnitOfMeasure" <<reference-data>>
+"AbstractSpatialLocation" -->  "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
+class "ProjectType" <<reference-value>>
+"AbstractProject" -->  "ProjectType" : "ProjectTypeID"
+class "Currency" <<reference-data>>
+"AbstractProject" -->  "Currency" : "CurrencyID"
+class "Organisation" <<master-data>>
+"AbstractProject" -->  "Organisation" : "ContractorOrganisationID"
+class "ContractorType" <<reference-value>>
+"AbstractProject" -->  "ContractorType" : "ContractorTypeID"
+class "Organisation" <<master-data>>
+"AbstractProject" -->  "Organisation" : "CompanyOrganisationID"
+class "ProjectRole" <<reference-data>>
+"AbstractProject" -->  "ProjectRole" : "ProjectRoleID"
+class "GeoPoliticalEntity" <<master-data>>
+"AbstractProject" -->  "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "GeopoliticalEntityType" <<reference-value>>
+"GeopoliticalEntity" -->  "GeopoliticalEntityType" : "GeopoliticalEntityTypeID"
+class "GeopoliticalEntity" <<master-data>>
+"GeopoliticalEntity" -->  "GeopoliticalEntity" : "ParentGeopoliticalEntityID"
+class "GeopoliticalEntityType" <<reference-value>>
+"AbstractProject" -->  "GeopoliticalEntityType" : "GeoPoliticalEntityTypeID"
+class "UnitOfMeasure" <<reference-data>>
+"AbstractProject" -->  "UnitOfMeasure" : "UnitOfMeasureID"
+class "ParameterType" <<reference-value>>
+"AbstractProject" -->  "ParameterType" : "ParameterTypeID"
+class "UnitOfMeasure" <<reference-data>>
+"ParameterType" -->  "UnitOfMeasure" : "DefaultUnitOfMeasureID"
+class "ProjectStateType" <<reference-value>>
+"AbstractProject" -->  "ProjectStateType" : "ProjectStateTypeID"
+@enduml

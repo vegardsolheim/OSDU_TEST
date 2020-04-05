@@ -1,0 +1,84 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<reference-data>> LightSteelBlue
+    BackgroundColor<<reference-value>> Turquoise
+    BackgroundColor<<error>> Red
+}
+class "WellboreTrajectory" <<work-product-component>>
+abstract class "AbstractWPCGroupType" <<reference-value>>
+"AbstractWPCGroupType" --* "WellboreTrajectory"
+class "ArtefactRole" <<reference-data>>
+"AbstractWPCGroupType" -->  "ArtefactRole" : "RoleID"
+class "type:file" <<error>>
+"AbstractWPCGroupType" -->  "type:file" : "ResourceTypeID"
+class "AnyObject" <<any-group-type>>
+"AbstractWPCGroupType" -->  "AnyObject" : "ResourceID"
+abstract class "AbstractWorkProductComponent" <<reference-data>>
+"AbstractWorkProductComponent" --* "WellboreTrajectory"
+abstract class "AbstractSpatialLocation" <<reference-data>>
+"AbstractSpatialLocation" --* "AbstractWorkProductComponent"
+abstract class "AbstractCoordinates" <<reference-data>>
+"AbstractCoordinates" --* "AbstractSpatialLocation"
+class "QuantitativeAccuracyBand" <<reference-data>>
+"AbstractSpatialLocation" -->  "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+class "QualitativeSpatialAccuracyType" <<reference-value>>
+"AbstractSpatialLocation" -->  "QualitativeSpatialAccuracyType" : "QualitativeSpatialAccuracyTypeID"
+class "SpatialParameterType" <<reference-value>>
+"AbstractSpatialLocation" -->  "SpatialParameterType" : "SpatialParameterTypeID"
+class "SpatialGeometryType" <<reference-value>>
+"AbstractSpatialLocation" -->  "SpatialGeometryType" : "SpatialGeometryTypeID"
+class "VerticalCRS" <<reference-data>>
+"AbstractSpatialLocation" -->  "VerticalCRS" : "VerticalCRSID"
+class "HorizontalCRS" <<reference-data>>
+"AbstractSpatialLocation" -->  "HorizontalCRS" : "HorizontalCRSID"
+class "UnitOfMeasure" <<reference-data>>
+"AbstractSpatialLocation" -->  "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
+class "AnyObject" <<any-group-type>>
+"AbstractWorkProductComponent" -->  "AnyObject" : "ID"
+class "Organisation" <<master-data>>
+"WellboreTrajectory" -->  "Organisation" : "ServiceCompanyID"
+class "OrganisationType" <<reference-value>>
+"Organisation" -->  "OrganisationType" : "OrganisationTypeID"
+class "Wellbore" <<master-data>>
+"WellboreTrajectory" -->  "Wellbore" : "WellboreID"
+class "Well" <<master-data>>
+"Wellbore" -->  "Well" : "WellID"
+class "VerticalCRS" <<reference-data>>
+"Well" -->  "VerticalCRS" : "DefaultVerticalCRSID"
+class "WellInterestType" <<reference-value>>
+"Well" -->  "WellInterestType" : "InterestTypeID"
+class "WellOperatingEnvironment" <<reference-data>>
+"Well" -->  "WellOperatingEnvironment" : "OperatingEnvironmentID"
+class "GeopoliticalEntity" <<master-data>>
+"Well" -->  "GeopoliticalEntity" : "CountryID"
+class "GeopoliticalEntityType" <<reference-value>>
+"GeopoliticalEntity" -->  "GeopoliticalEntityType" : "GeopoliticalEntityTypeID"
+class "GeopoliticalEntity" <<master-data>>
+"GeopoliticalEntity" -->  "GeopoliticalEntity" : "ParentGeopoliticalEntityID"
+class "GeopoliticalEntity" <<master-data>>
+"Well" -->  "GeopoliticalEntity" : "StateProvinceID"
+class "GeopoliticalEntity" <<master-data>>
+"Well" -->  "GeopoliticalEntity" : "QuadrantID"
+class "GeopoliticalEntity" <<master-data>>
+"Well" -->  "GeopoliticalEntity" : "BlockID"
+class "GeopoliticalEntity" <<master-data>>
+"Well" -->  "GeopoliticalEntity" : "CountyID"
+class "Basin" <<master-data>>
+"Well" -->  "Basin" : "BasinID"
+class "BasinType" <<reference-value>>
+"Basin" -->  "BasinType" : "BasinTypeID"
+class "Basin" <<master-data>>
+"Basin" -->  "Basin" : "ParentBasinID"
+class "WellboreTrajectoryType" <<reference-value>>
+"Wellbore" -->  "WellboreTrajectoryType" : "TrajectoryTypeID"
+class "WellboreTrajectory" <<work-product-component>>
+"Wellbore" -->  "WellboreTrajectory" : "DefinitiveTrajectoryID"
+class "UnitOfMeasure" <<reference-data>>
+"WellboreTrajectory" -->  "UnitOfMeasure" : "TopDepthMDUnitID"
+class "Field" <<master-data>>
+"Wellbore" -->  "Field" : "FieldID"
+class "MaterialType" <<reference-value>>
+"Wellbore" -->  "MaterialType" : "PrimaryMaterialID"
+@enduml

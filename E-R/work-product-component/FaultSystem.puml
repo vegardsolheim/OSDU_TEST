@@ -1,0 +1,78 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<reference-data>> LightSteelBlue
+    BackgroundColor<<reference-value>> Turquoise
+    BackgroundColor<<error>> Red
+}
+class "FaultSystem" <<work-product-component>>
+abstract class "AbstractWPCGroupType" <<reference-value>>
+"AbstractWPCGroupType" --* "FaultSystem"
+class "ArtefactRole" <<reference-data>>
+"AbstractWPCGroupType" -->  "ArtefactRole" : "RoleID"
+class "type:file" <<error>>
+"AbstractWPCGroupType" -->  "type:file" : "ResourceTypeID"
+class "AnyObject" <<any-group-type>>
+"AbstractWPCGroupType" -->  "AnyObject" : "ResourceID"
+abstract class "AbstractWorkProductComponent" <<reference-data>>
+"AbstractWorkProductComponent" --* "FaultSystem"
+abstract class "AbstractSpatialLocation" <<reference-data>>
+"AbstractSpatialLocation" --* "AbstractWorkProductComponent"
+abstract class "AbstractCoordinates" <<reference-data>>
+"AbstractCoordinates" --* "AbstractSpatialLocation"
+class "QuantitativeAccuracyBand" <<reference-data>>
+"AbstractSpatialLocation" -->  "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+class "QualitativeSpatialAccuracyType" <<reference-value>>
+"AbstractSpatialLocation" -->  "QualitativeSpatialAccuracyType" : "QualitativeSpatialAccuracyTypeID"
+class "SpatialParameterType" <<reference-value>>
+"AbstractSpatialLocation" -->  "SpatialParameterType" : "SpatialParameterTypeID"
+class "SpatialGeometryType" <<reference-value>>
+"AbstractSpatialLocation" -->  "SpatialGeometryType" : "SpatialGeometryTypeID"
+class "VerticalCRS" <<reference-data>>
+"AbstractSpatialLocation" -->  "VerticalCRS" : "VerticalCRSID"
+class "HorizontalCRS" <<reference-data>>
+"AbstractSpatialLocation" -->  "HorizontalCRS" : "HorizontalCRSID"
+class "UnitOfMeasure" <<reference-data>>
+"AbstractSpatialLocation" -->  "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
+class "AnyObject" <<any-group-type>>
+"AbstractWorkProductComponent" -->  "AnyObject" : "ID"
+class "SeismicPickingType" <<reference-value>>
+"FaultSystem" -->  "SeismicPickingType" : "SeismicPickingTypeID"
+class "GeoPoliticalEntity" <<master-data>>
+"FaultSystem" -->  "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "GeopoliticalEntityType" <<reference-value>>
+"GeopoliticalEntity" -->  "GeopoliticalEntityType" : "GeopoliticalEntityTypeID"
+class "GeopoliticalEntity" <<master-data>>
+"GeopoliticalEntity" -->  "GeopoliticalEntity" : "ParentGeopoliticalEntityID"
+class "GeopoliticalEntityType" <<reference-value>>
+"FaultSystem" -->  "GeopoliticalEntityType" : "GeoPoliticalEntityTypeID"
+class "Field" <<master-data>>
+"FaultSystem" -->  "Field" : "FieldID"
+class "Basin" <<master-data>>
+"FaultSystem" -->  "Basin" : "BasinID"
+class "BasinType" <<reference-value>>
+"Basin" -->  "BasinType" : "BasinTypeID"
+class "Basin" <<master-data>>
+"Basin" -->  "Basin" : "ParentBasinID"
+class "Play" <<error>>
+"FaultSystem" -->  "Play" : "PlayID"
+class "Prospect" <<error>>
+"FaultSystem" -->  "Prospect" : "ProspectID"
+class "SeismicDomainType" <<reference-value>>
+"FaultSystem" -->  "SeismicDomainType" : "SeismicDomainTypeID"
+class "HorizontalCRS" <<reference-data>>
+"FaultSystem" -->  "HorizontalCRS" : "HorizontalCRSID"
+class "SeismicBinGrid" <<work-product-component>>
+"FaultSystem" -->  "SeismicBinGrid" : "BinGridID"
+class "VerticalMeasurementType" <<reference-value>>
+"FaultSystem" -->  "VerticalMeasurementType" : "VerticalMeasurementTypeID"
+class "SeismicFaultType" <<reference-value>>
+"FaultSystem" -->  "SeismicFaultType" : "SeismicFaultTypeID"
+class "Person" <<error>>
+"FaultSystem" -->  "Person" : "InterpreterID"
+class "Organisation" <<master-data>>
+"FaultSystem" -->  "Organisation" : "InterpreterID"
+class "OrganisationType" <<reference-value>>
+"Organisation" -->  "OrganisationType" : "OrganisationTypeID"
+@enduml
