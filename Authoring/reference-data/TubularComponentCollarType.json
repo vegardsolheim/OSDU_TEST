@@ -1,8 +1,8 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/TubularComponentColarType/1",
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/TubularComponentCollarType/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "description": "The type of collar used to couple the tubular with another tubing string.",
-  "title": "TubularComponentColarType",
+  "title": "TubularComponentCollarType",
   "type": "object",
   "properties": {
     "GroupTypeProperties": {
