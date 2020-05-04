@@ -1,0 +1,36 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/swps/file/File/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "File",
+  "type": "object",
+  "description": "The generic file entity.",
+  "properties": {
+    "SchemaFormatTypeID": {
+      "type": "string",
+      "description": "Schema Format Type ID",
+      "pattern": "srn:reference-data/SchemaFormatType:[^/:]+:[0-9]*$"
+    },
+    "PreLoadFilePath": {
+      "description": "File system path to the data file as it existed before loading to the data platform",
+      "type": "string"
+    },
+    "FileSource": {
+      "description": "URL or file path for the data in the file",
+      "type": "string"
+    },
+    "FileSize": {
+      "description": "Length of file in bytes",
+      "type": "integer"
+    },
+    "EncodingFormatTypeID": {
+      "type": "string",
+      "description": "Encoding Format Type ID",
+      "pattern": "srn:reference-data/EncodingFormatType:[^/:]+:[0-9]*$"
+    },
+    "Checksum": {
+      "description": "MD5 checksum of file bytes - a 32 byte hexadecimal number",
+      "type": "string",
+      "pattern": "[0-9a-fA-F]{32}"
+    }
+  }
+}

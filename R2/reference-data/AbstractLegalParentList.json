@@ -1,0 +1,18 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractLegalParentList/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Parent List",
+  "description": "A list of entity IDs in the data ecosystem, which act as legal parents to the current entity.",
+  "type": "object",
+  "properties": {
+    "Parents": {
+      "description": "An array of none, one or many entity references in the data ecosystem, which identify the source of data in the legal sense. Example: the 'parents' will be queried when e.g. the subscription of source data services is terminated; access to the derivatives is also terminated.",
+      "items": {
+        "type": "string"
+      },
+      "example": [],
+      "title": "Parents",
+      "type": "array"
+    }
+  }
+}

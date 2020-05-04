@@ -1,0 +1,341 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/swps/work-product-component/TubularAssembly/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TubularAssembly",
+  "description": "Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out.",
+  "type": "object",
+  "properties": {
+    "ID": {
+      "description": "The SRN which identifies this OSDU resource object without version.",
+      "title": "Entity ID",
+      "type": "string",
+      "example": "urn:www.bigoil.com/nam:master-data/Wellbore:MyWellbore"
+    },
+    "Kind": {
+      "description": "The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMiddle>.<VersionMinor>",
+      "title": "Entity Kind",
+      "type": "string",
+      "pattern": "[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+"
+    },
+    "GroupType": {
+      "description": "The OSDU GroupType assigned to this resource object.",
+      "title": "Group Type",
+      "type": "string",
+      "enum": [
+        "work-product-component"
+      ],
+      "default": "work-product-component"
+    },
+    "Version": {
+      "description": "The version number of this OSDU resource; set by the framework.",
+      "title": "Version Number",
+      "type": "number",
+      "format": "int64",
+      "example": "1831253916104085"
+    },
+    "ACL": {
+      "description": "The access control tags associated with this entity.",
+      "title": "Access Control List",
+      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAccessControlList/1"
+    },
+    "Legal": {
+      "description": "The entity's legal tags and compliance status.",
+      "title": "Legal Tags",
+      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractLegalTags/1"
+    },
+    "ResourceHomeRegionID": {
+      "description": "The name of the home [cloud environment] region for this OSDU resource object.",
+      "title": "Resource Home Region ID",
+      "type": "string",
+      "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
+    },
+    "ResourceHostRegionIDs": {
+      "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
+      "title": "Resource Host Region ID",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
+      }
+    },
+    "ResourceObjectCreationDateTime": {
+      "description": "Timestamp of the time at which Version 1 of this OSDU resource object was originated.",
+      "title": "Resource Object Creation DateTime",
+      "type": "string",
+      "format": "date-time"
+    },
+    "ResourceVersionCreationDateTime": {
+      "description": "Timestamp of the time when the current version of this resource entered the OSDU.",
+      "title": "Resource Version Creation DateTime",
+      "type": "string",
+      "format": "date-time"
+    },
+    "ResourceCurationStatus": {
+      "description": "Describes the current Curation status.",
+      "title": "Resource Curation Status",
+      "type": "string",
+      "enum": [
+        "CREATED",
+        "CURATING",
+        "CURATED"
+      ]
+    },
+    "ResourceLifecycleStatus": {
+      "description": "Describes the current Resource Lifecycle status.",
+      "title": "Resource Lifecycle Status",
+      "type": "string",
+      "enum": [
+        "LOADING",
+        "RECEIVED",
+        "ACCEPTED",
+        "RESCINDED",
+        "DELETED"
+      ]
+    },
+    "ResourceSecurityClassification": {
+      "description": "Classifies the security level of the resource.",
+      "title": "Resource Security Classification",
+      "type": "string",
+      "enum": [
+        "RESTRICTED",
+        "CLASSIFIED",
+        "CONFIDENTIAL",
+        "MOST-CONFIDENTIAL"
+      ]
+    },
+    "Ancestry": {
+      "description": "The links to data, which constitute the inputs.",
+      "title": "Ancestry",
+      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractLegalParentList/1"
+    },
+    "PersistableReferences": {
+      "description": "The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions.",
+      "title": "Frame of Reference Meta Data",
+      "type": "array",
+      "items": {
+        "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractMetaItem/1"
+      }
+    },
+    "Source": {
+      "description": "Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.",
+      "title": "Data Source",
+      "type": "string",
+      "pattern": "srn:master-data/Organisation:[A-Za-z0-9-]+:[0-9]*"
+    },
+    "ExistenceKind": {
+      "description": "Where does this data resource sit in the cradle-to-grave span of its existence?.",
+      "title": "Existence Kind",
+      "type": "string",
+      "enum": [
+        "Proposed",
+        "Planned",
+        "Active",
+        "Inactive",
+        "Marked for Disposal"
+      ]
+    },
+    "LicenseState": {
+      "description": "Indicates what kind of ownership Company has over data.",
+      "title": "License State",
+      "type": "string",
+      "enum": [
+        "Proprietary",
+        "Licensed",
+        "Unlicensed"
+      ]
+    },
+    "Data": {
+      "allOf": [
+        {
+          "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractWPCGroupType/1"
+        },
+        {
+          "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractWorkProductComponent/1"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "ParentWellboreId": {
+              "type": "string",
+              "description": "Identifier of the wellbore the Component is standing in.",
+              "pattern": "srn:master-data/Wellbore:[^/:]+:[0-9]*$"
+            },
+            "ParentAssemblyId": {
+              "type": "string",
+              "description": "Optional - Identifier of the parent assembly (in case of side-track, multi-nesting,\u2026) - The Concentric Tubular model is used to identify the Assembly that an Assembly sits inside e.g. Surface Casing set inside Conductor, Tubing set inside Production Casing, a Bumper Spring set inside a Production Tubing Profile Nipple, Liner set inside Casing, etc. This is needed to enable a Digital Well Sketch application to understand relationships between Assemblies and their parent Wellbores.",
+              "pattern": "srn:work-product-component/TubularAssembly:[^/:]+:[0-9]*$"
+            },
+            "SuspensionPointMD": {
+              "description": "In case of multi-nesting of assemblies, the 'point' is the Measured Depth of the top of the assembly though with PBRs the Suspension Point may not be the top.",
+              "type": "number"
+            },
+            "Source": {
+              "description": "The individual, company, state, or government agency designated as the source of information for this row.",
+              "type": "string"
+            },
+            "ExpiryDate": {
+              "description": "The date that the data in this row was no longer active or in effect.",
+              "type": "string",
+              "format": "date-time"
+            },
+            "TubularAssemblyNumber": {
+              "description": "Sequence of the TubularAssembly (Typically BHA sequence)",
+              "type": "integer"
+            },
+            "PeriodObsNb": {
+              "description": "Unique identifier for a reporting period for well operations. Internationally, there may be 1, 2 or 3 periods each 24 hours. In some jurisdictions, reporting may occur for more than one period, such as for an 8 hour tour shift and a 24 daily summary.",
+              "type": "integer"
+            },
+            "TubularAssemblyTypeID": {
+              "description": "Type of tubular assembly.",
+              "type": "string",
+              "pattern": "srn:reference-data/TubularAssemblyType:[^/:]+:[0-9]*$"
+            },
+            "StringClassID": {
+              "description": "Descriptor for Assembly, e.g. Production, Surface, Conductor, Intermediate, Drilling",
+              "type": "string",
+              "pattern": "srn:reference-data/StringClass:[^/:]+:[0-9]*$"
+            },
+            "ActivityTypeID": {
+              "description": "Used to describe if it belongs to a RunActivity or to a PullActivity",
+              "type": "string",
+              "pattern": "srn:reference-data/ActivityType:[^/:]+:[0-9]*$"
+            },
+            "ActivityTypeReasonDescription": {
+              "description": "Used to describe the reason of Activity - such as cut/pull, pulling,\u2026",
+              "type": "string"
+            },
+            "ArtificialLiftTypeID": {
+              "description": "Type of Artificial Lift used (could be \"Surface Pump\" / \"Submersible Pump\" / \"Gas Lift\"\u2026.)",
+              "type": "string",
+              "pattern": "srn:reference-data/ArtificialLiftType:[^/:]+:[0-9]*$"
+            },
+            "LinerTypeID": {
+              "description": "This reference table describes the type of liner used in the borehole. For example, slotted, gravel packed or pre-perforated etc.",
+              "type": "string",
+              "pattern": "srn:reference-data/LinerType:[^/:]+:[0-9]*$"
+            },
+            "MixedStringIndicator": {
+              "description": "A YES or NO flag indicating the assembly is a mixed string. The length of the assembly may be made up of joints with different tensile strengths, or collapse resistance and yield strengths.",
+              "type": "string",
+              "pattern": "YES|NO"
+            },
+            "IsActive": {
+              "description": "Indicates if the Assembly is activated or not",
+              "type": "boolean"
+            },
+            "ActualIndicator": {
+              "description": "Indicates if the Assembly is planned or concrete.",
+              "type": "string",
+              "pattern": "PLANNED|ACTUAL"
+            },
+            "TubularDirection": {
+              "description": "Defines whether the sequence of child tubular components runs either top to bottom, or bottom to top.",
+              "type": "string",
+              "pattern": "TOPDOWN|BOTTOMUP"
+            },
+            "TubularAssemblyNominalSize": {
+              "description": "Nominal size (diameter) describing the whole assembly, e.g. 9.625\", 12.25",
+              "type": "number"
+            },
+            "TubularAssemblyNominalSizeUOM": {
+              "description": "UOM for Tubular Assembly Nominal Size",
+              "type": "string",
+              "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
+            },
+            "TubularAssemblyTotalLength": {
+              "description": "Total Length of the whole assembly.",
+              "type": "number"
+            },
+            "TubularAssemblyTotalLengthUOM": {
+              "description": "UOM for Tubular Assembly Total Length",
+              "type": "string",
+              "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
+            },
+            "DriftDiameter": {
+              "description": "The drift diameter is the inside diameter (ID) that the pipe manufacturer guarantees per specifications. Note that the nominal inside diameter is not the same as the drift diameter but is always slightly larger. The drift diameter is used by the well planner to determine what size tools or casing strings can later be run through the casing, whereas the nominal inside diameter is used for fluid volume calculations such as mud circulating times and cement slurry placement calculations.",
+              "type": "number"
+            },
+            "DriftDiameterUOM": {
+              "description": "UOM for Drift Diameter",
+              "type": "string",
+              "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
+            },
+            "MinimumInnerDiameter": {
+              "description": "This is the minimum inner diameter of the whole assembly.",
+              "type": "number"
+            },
+            "MinimumInnerDiameterUOM": {
+              "description": "UOM for Minimum Inner Diameter",
+              "type": "string",
+              "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
+            },
+            "PilotHoleSize": {
+              "description": "Diameter of the Pilot Hole",
+              "type": "number"
+            },
+            "PilotHoleSizeUOM": {
+              "description": "UOM for Pilot Hole Size",
+              "type": "string",
+              "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
+            },
+            "SeaFloorPenetrationLength": {
+              "description": "the distance that the assembly has penetrated below the surface of the sea floor.",
+              "type": "number"
+            },
+            "SeaFloorPenetrationLengthUOM": {
+              "description": "UOM for Length of Sea Floor Penetration",
+              "type": "string",
+              "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
+            },
+            "AssemblyTopMD": {
+              "description": "The measured depth of the top from the whole assembly",
+              "type": "number"
+            },
+            "AssemblyBaseMD": {
+              "description": "The measured depth of the base from the whole assembly",
+              "type": "number"
+            },
+            "MeasuredDepthUOM": {
+              "description": "UOM for Top and Base MDs",
+              "type": "string",
+              "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
+            },
+            "AssemblyTopReportedTVD": {
+              "description": "Depth of the top of the Assembly measured from the Well-Head",
+              "type": "number"
+            },
+            "AssemblyBaseReportedTVD": {
+              "description": "Depth of the base of the Assembly measured from the Well-Head",
+              "type": "number"
+            },
+            "TrueVerticalDepthUOM": {
+              "description": "UOM for Top and Base Reported TVDs",
+              "type": "string",
+              "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "properties": {
+            "ExtensionProperties": {
+              "type": "object",
+              "properties": {}
+            }
+          }
+        }
+      ]
+    }
+  },
+  "required": [
+    "ID",
+    "Kind",
+    "GroupType",
+    "Version",
+    "Legal",
+    "ResourceObjectCreationDateTime",
+    "ResourceVersionCreationDateTime"
+  ],
+  "additionalProperties": false
+}

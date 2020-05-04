@@ -1,0 +1,36 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/WellOperatingEnvironment/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WellOperatingEnvironment",
+  "description": "Used to describe the well operating environments.",
+  "type": "object",
+  "properties": {
+    "WellOperatingEnvironmentName": {
+      "description": "Textual name - abbreviated or a mnemonic if a fully spelled name is not present or needed.",
+      "type": "string"
+    },
+    "WellOperatingEnvironmentNameAlias": {
+      "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+      "type": "array",
+      "items": {
+        "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+      }
+    },
+    "WellOperatingEnvironmentID": {
+      "description": "Unique identifier of the instance.",
+      "type": "string"
+    },
+    "InactiveIndicator": {
+      "description": "This is set to T (True) if the instance is no longer in use.",
+      "type": "boolean"
+    },
+    "WellOperatingEnvironmentDescription": {
+      "description": "Textual description of the instance.",
+      "type": "string"
+    },
+    "WellOperatingEnvironmentCode": {
+      "description": "Abbreviated or mnemonic code.",
+      "type": "string"
+    }
+  }
+}

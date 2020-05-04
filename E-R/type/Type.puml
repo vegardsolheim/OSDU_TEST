@@ -1,0 +1,11 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<reference-data>> LightSteelBlue
+    BackgroundColor<<reference-value>> Turquoise
+    BackgroundColor<<error>> Red
+}
+class "Type" <<type>>
+note top of "Type" : Class evaluated\nin this E-R diagram
+@enduml

@@ -1,0 +1,115 @@
+@startuml
+
+package Templates {
+  package master {
+    class Facility <<Template>>
+    class Project <<Template>>
+    }
+  package WorkProductComponent {
+    class WorkProductComponent <<Template>>
+    }
+}
+
+class AuthoredEntity <<Authoring>>
+{
+  "allOf" {[AbstractSchemaFragment],...}
+  ...
+}
+
+abstract class AbstractResource  <<Template>> {
+  ID: string
+  Kind: string
+  GroupType: enum
+  Version: integer; format: int64
+  ACL: AbstractAccessControlList
+  Legal: AbstractLegalTags
+  ResourceHomeRegionID: OSDURegion
+  ResourceHostRegionIDs: array<OSDURegion>
+  ResourceObjectCreationDateTime: string; format: date-time
+  ResourceVersionCreationDateTime: string; format: date-time
+  ResourceCurationStatus: enum
+  ResourceLifecycleStatus: enum
+  ResourceSecurityClassification: enum
+  Ancestry: AbstractLegalParentList
+  PersistableReferences: array<AbstractMetaItem>
+  Source: Organisation
+  ExistenceKind: enum
+  LicenseState: enum
+  ---
+  required: [
+    "ID",
+    "Kind",
+    "GroupType",
+    "Version",
+    "Legal",
+    "ResourceObjectCreationDateTime",
+    "ResourceVersionCreationDateTime"
+  ]
+  ---
+  additionalProperties: false
+}
+
+class GeneratedEntity {
+  ID: string
+  Kind: string
+  GroupType: enum
+  Version: integer; format: int64
+  ACL: AbstractAccessControlList
+  Legal: AbstractLegalTags
+  ResourceHomeRegionID: OSDURegion
+  ResourceHostRegionIDs: array<OSDURegion>
+  ResourceObjectCreationDateTime: string; format: date-time
+  ResourceVersionCreationDateTime: string; format: date-time
+  ResourceCurationStatus: enum
+  ResourceLifecycleStatus: enum
+  ResourceSecurityClassification: enum
+  Ancestry: AbstractLegalParentList
+  PersistableReferences: array<AbstractMetaItem>
+  Source: Organisation
+  ExistenceKind: enum
+  LicenseState: enum
+  Data: "allOf" [
+
+  ]
+  ---
+  required: [
+    "ID",
+    "Kind",
+    "GroupType",
+    "Version",
+    "Legal",
+    "ResourceObjectCreationDateTime",
+    "ResourceVersionCreationDateTime"
+  ]
+  ---
+  additionalProperties: false
+}
+
+
+Templates .right.> AuthoredEntity
+note on link
+  <img:https://static.thenounproject.com/png/1234074-200.png>
+  <b><size:18>Schema Author</size></b>
+  use as template for
+  schema authoring
+endnote
+
+AuthoredEntity .down.> GeneratedEntity
+note on link
+  <img:https://www.python.org/static/community_logos/python-powered-w-70x28.png>
+  <b><size:18>OsduSchemaComposer.py</size></b>
+  merge properties
+  into Data as "allOf" member
+endnote
+
+AbstractResource .right.> GeneratedEntity
+note on link
+  <img:https://www.python.org/static/community_logos/python-powered-w-70x28.png>
+  <b><size:18>OsduSchemaComposer.py</size></b>
+  fill properties as main
+  properties in GeneratedEntity
+endnote
+
+
+
+@enduml

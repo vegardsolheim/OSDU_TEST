@@ -1,0 +1,36 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/LogCurveFamily/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LogCurveFamily",
+  "description": "LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity",
+  "type": "object",
+  "properties": {
+    "LogCurveFamilyName": {
+      "description": "Textual name , could be abbreviated or a mnemonic if a fully spelled name is not present or needed , mandatory.",
+      "type": "string"
+    },
+    "LogCurveFamilyNameAlias": {
+      "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+      "type": "array",
+      "items": {
+        "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+      }
+    },
+    "LogCurveFamilyID": {
+      "description": "The unique identifier of an Item Type.",
+      "type": "number"
+    },
+    "InactiveIndicator": {
+      "description": "This is set to T (True) if the instance is no longer in use.",
+      "type": "boolean"
+    },
+    "LogCurveFamilyDescription": {
+      "description": "Plain English text description of the TYPE instance.",
+      "type": "string"
+    },
+    "LogCurveFamilyCode": {
+      "description": "Abbreviated or mnemonic.",
+      "type": "string"
+    }
+  }
+}

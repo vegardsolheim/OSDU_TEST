@@ -1,0 +1,67 @@
+# AbstractProject
+A Project is a business activity that consumes financial and human resources and produces (digital) work products.
+ 
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
+ProjectID| |string|optional|Project Id|A system-specified unique identifier of a Project.|(No pattern)|(No format)|(No example)
+ProjectName| |string|optional|Project Name|The common or preferred name of a Project.|(No pattern)|(No format)|(No example)
+ProjectNames[].AliasName|[AbstractAliasNames](AbstractAliasNames.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No example)
+ProjectNames[].AliasNameTypeID|[AbstractAliasNames](AbstractAliasNames.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|srn:reference-data/AliasNameType:[^:]+:[0-9]*|(No format)|(No example)
+ProjectNames[].DefinitionOrganisationID|[AbstractAliasNames](AbstractAliasNames.md)|string|optional|Definition Organisation Id|Organisation that provided the name (the source).|srn:master-data/Organisation:[^:]+:[0-9]*|(No format)|(No example)
+ProjectNames[].EffectiveDateTime|[AbstractAliasNames](AbstractAliasNames.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No example)
+ProjectNames[].TerminationDateTime|[AbstractAliasNames](AbstractAliasNames.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No example)
+ProjectTypeID referring to [ProjectType](ProjectType.md)| |string|optional|Project Type Id|The identifier of a reference value for a kind of business project, such as Seismic Acquisition, Seismic Processing, Seismic Interpretation.|srn:reference-data/ProjectType:[^:]+:[0-9]*|(No format)|(No example)
+Purpose| |string|optional|Purpose|Description of the objectives of a Project.|(No pattern)|(No format)|(No example)
+ProjectBeginDate| |string|optional|Project Begin Date|The date and time when the Project was initiated.|(No pattern)|date-time|(No example)
+ProjectEndDate| |string|optional|Project End Date|The date and time when the Project was completed.|(No pattern)|date-time|(No example)
+FundsAuthorization[].AuthorizationID| |string|optional|Authorization Id|Internal Company control number which identifies the allocation of funds to the Project.|(No pattern)|(No format)|(No example)
+FundsAuthorization[].EffectiveDateTime| |string|optional|Effective Date Time|The date and time when the funds were approved.|(No pattern)|date-time|(No example)
+FundsAuthorization[].FundsAmount| |string|optional|Funds Amount|The level of expenditure approved.|(No pattern)|date-time|(No example)
+FundsAuthorization[].CurrencyID| |string|optional|Currency Id|Type of currency for the authorized expenditure.|srn:reference-data/Currency:[^:]+:[0-9]*|(No format)|(No example)
+ContractIDs[]| |string|optional|Contract I Ds|References to applicable agreements in external contract database system of record.|srn:master-data/Agreement:[^:]+:[0-9]*|(No format)|(No example)
+Operator| |string|optional|Operator|The organisation which controlled the conduct of the project.|srn:master-data/Organisation:[^:]+:[0-9]*|(No format)|(No example)
+Contractors[].ContractorOrganisationID| |string|optional|Contractor Organisation Id|Reference to a company that provided services.|srn:master-data/Organisation:[^:]+:[0-9]*|(No format)|(No example)
+Contractors[].ContractorCrew| |string|optional|Contractor Crew|Name of the team, unit, crew, party, or other subdivision of the Contractor that provided services.|(No pattern)|(No format)|(No example)
+Contractors[].ContractorTypeID| |string|optional|Contractor Type Id|The identifier of a reference value for the role of a contractor providing services, such as Recording, Line Clearing, Positioning, Data Processing.|srn:reference-data/ContractorType:[^:]+:[0-9]*|(No format)|(No example)
+Personnel[].PersonName| |string|optional|Person Name|Name of an individual supporting the Project.|(No pattern)|(No format)|(No example)
+Personnel[].CompanyOrganisationID| |string|optional|Company Organisation Id|Reference to the company which employs Personnel.|srn:master-data/Organisation:[^:]+:[0-9]*|(No format)|(No example)
+Personnel[].ProjectRoleID| |string|optional|Project Role Id|The identifier of a reference value for the role of an individual supporting a Project, such as Project Manager, Party Chief, Client Representative, Senior Observer.|srn:reference-data/ProjectRole:[^:]+:[0-9]*|(No format)|(No example)
+SpatialLocation.SpatialLocationCoordinatesDate|[AbstractSpatialLocation](AbstractSpatialLocation.md)|string|optional|Spatial Location Coordinates Date|Date when coordinates were measured or retrieved.|(No pattern)|date-time|(No example)
+SpatialLocation.QuantitativeAccuracyBandID|[AbstractSpatialLocation](AbstractSpatialLocation.md)|string|optional|Quantitative Accuracy Band Id|An approximate quantitative assessment of the quality of a location (accurate to > 500 m (i.e. not very accurate)), to < 1 m, etc.|srn:reference-data/QuantitativeAccuracyBand:[^:]+:[0-9]*|(No format)|(No example)
+SpatialLocation.QualitativeSpatialAccuracyTypeID|[AbstractSpatialLocation](AbstractSpatialLocation.md)|string|optional|Qualitative Spatial Accuracy Type Id|A qualitative description of the quality of a spatial location, e.g. unverifiable, not verified, basic validation.|srn:reference-data/QualitativeSpatialAccuracyType:[^:]+:[0-9]*|(No format)|(No example)
+SpatialLocation.CoordinateQualityCheckPerformedBy|[AbstractSpatialLocation](AbstractSpatialLocation.md)|string|optional|Coordinate Quality Check Performed By|The user who performed the Quality Check.|(No pattern)|(No format)|(No example)
+SpatialLocation.CoordinateQualityCheckDateTime|[AbstractSpatialLocation](AbstractSpatialLocation.md)|string|optional|Coordinate Quality Check Date Time|The date of the Quality Check.|(No pattern)|date-time|(No example)
+SpatialLocation.CoordinateQualityCheckRemark|[AbstractSpatialLocation](AbstractSpatialLocation.md)|string|optional|Coordinate Quality Check Remark|Freetext remark on Quality Check.|(No pattern)|(No format)|(No example)
+SpatialLocation.Coordinates[].x|[AbstractCoordinates](AbstractCoordinates.md)|number|optional|X|x is Easting or Longitude.|(No pattern)|(No format)|(No example)
+SpatialLocation.Coordinates[].y|[AbstractCoordinates](AbstractCoordinates.md)|number|optional|Y|y is Northing or Latitude.|(No pattern)|(No format)|(No example)
+SpatialLocation.SpatialParameterTypeID|[AbstractSpatialLocation](AbstractSpatialLocation.md)|string|optional|Spatial Parameter Type Id|A type of spatial representation of an object, often general (e.g. an Outline, which could be applied to Field, Reservoir, Facility, etc.) or sometimes specific (e.g. Onshore Outline, State Offshore Outline, Federal Offshore Outline, 3 spatial representations that may be used by Countries).|srn:reference-data/SpatialParameterType:[^:]+:[0-9]*|(No format)|(No example)
+SpatialLocation.SpatialGeometryTypeID|[AbstractSpatialLocation](AbstractSpatialLocation.md)|string|optional|Spatial Geometry Type Id|Indicates the expected look of the SPATIAL_PARAMETER_TYPE, e.g. a point, a line, a polyline (e.g. coastline, made up of vertexes), an area, a volume. E.g. a Well Surface is a point (an identifiable feature in its own right), a coastline could be a polyline.|srn:reference-data/SpatialGeometryType:[^:]+:[0-9]*|(No format)|(No example)
+SpatialLocation.VerticalCRSID|[AbstractSpatialLocation](AbstractSpatialLocation.md)|string|optional|Vertical Crsid|Vertical CRS.|srn:reference-data/VerticalCRS:[^:]+:[0-9]*|(No format)|(No example)
+SpatialLocation.HorizontalCRSID|[AbstractSpatialLocation](AbstractSpatialLocation.md)|string|optional|Horizontal Crsid|Horizontal CRS.|srn:reference-data/HorizontalCRS:[^:]+:[0-9]*|(No format)|(No example)
+SpatialLocation.Elevation|[AbstractSpatialLocation](AbstractSpatialLocation.md)|number|optional|Elevation|The elevation of the measured coordinates above the datum expressed by the VerticalCRS.|(No pattern)|(No format)|(No example)
+SpatialLocation.HeightAboveGroundLevel|[AbstractSpatialLocation](AbstractSpatialLocation.md)|number|optional|Height Above Ground Level|The height of the measured coordinates above the ground.|(No pattern)|(No format)|(No example)
+SpatialLocation.HeightAboveGroundLevelUOMID|[AbstractSpatialLocation](AbstractSpatialLocation.md)|string|optional|Height Above Ground Level Uomid|Unit of Measure for the height above ground level.|srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*|(No format)|(No example)
+GeoContext[].GeoPoliticalEntityID| |string|optional|Geo Political Entity Id|Reference to GeoPoliticalEntity.|srn:master-data/GeoPoliticalEntity:[^:]+:[0-9]*$|(No format)|(No example)
+GeoContext[].GeoPoliticalEntityTypeID| |string|optional|Geo Political Entity Type Id|The kind of area such as Country or Block, duplicated here from GeoPoliticalEntity object for application convenience.|srn:reference-data/GeoPoliticalEntityType:[^:]+:[0-9]*$|(No format)|(No example)
+ProjectSpecification[].EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which a ProjectSpecification becomes effective.|(No pattern)|date-time|(No example)
+ProjectSpecification[].TerminationDateTime| |string|optional|Termination Date Time|The date and time at which a ProjectSpecification is no longer in effect.|(No pattern)|date-time|(No example)
+ProjectSpecification[].ProjectSpecificationQuantity| |number|optional|Project Specification Quantity|The value for the specified parameter type.|(No pattern)|(No format)|(No example)
+ProjectSpecification[].ProjectSpecificationDateTime| |string|optional|Project Specification Date Time|The actual date and time value of the parameter.  ISO format permits specification of time or date only.|(No pattern)|date-time|(No example)
+ProjectSpecification[].ProjectSpecificationIndicator| |boolean|optional|Project Specification Indicator|The actual indicator value of the parameter.|(No pattern)|(No format)|(No example)
+ProjectSpecification[].ProjectSpecificationText| |string|optional|Project Specification Text|The actual text value of the parameter.|(No pattern)|(No format)|(No example)
+ProjectSpecification[].UnitOfMeasureID| |string|optional|Unit Of Measure Id|The unit for the quantity parameter if overriding the default for this ParameterType, like metre (m in SI units system) for quantity Length.|srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*|(No format)|(No example)
+ProjectSpecification[].ParameterTypeID| |string|optional|Parameter Type Id|Parameter type of property or characteristic.|srn:reference-data/ParameterType:[^:]+:[0-9]*|(No format)|(No example)
+ProjectState[].EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the state becomes effective.|(No pattern)|date-time|(No example)
+ProjectState[].TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the state is no longer in effect.|(No pattern)|date-time|(No example)
+ProjectState[].ProjectStateTypeID| |string|optional|Project State Type Id|The Project life cycle state from planning to completion.|srn:reference-data/ProjectStateType:[^:]+:[0-9]*|(No format)|(No example)
+ 
+[Back to Overview README](../README.md)
+ 
+ 
+# E-R Diagram AbstractProject
+ 
+![AbstractProject](AbstractProject.png)
+ 
+ 
+[Back to Overview README](../README.md)
+ 

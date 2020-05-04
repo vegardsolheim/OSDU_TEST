@@ -1,0 +1,12 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/SeismicProcessingStageType/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SeismicProcessingStageType",
+  "description": "Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired in the field, such as partial processing, migration, modeling result, synthetic model, inversion, phase rotation.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractReferenceType/1"
+    }
+  ]
+}

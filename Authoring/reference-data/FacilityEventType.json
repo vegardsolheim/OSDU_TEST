@@ -1,0 +1,36 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/FacilityEventType/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FacilityEventType",
+  "description": "Used to describe the type of facility events.",
+  "type": "object",
+  "properties": {
+    "FacilityEventTypeName": {
+      "description": "The name of the entity instance.",
+      "type": "string"
+    },
+    "FacilityEventTypeID": {
+      "description": "A system generated unique identifier for an event type.",
+      "type": "string"
+    },
+    "InactiveIndicator": {
+      "description": "This is set to T (True) if the instance is no longer in use.",
+      "type": "boolean"
+    },
+    "FacilityEventTypeDescription": {
+      "description": "Text which describes an event type in detail.",
+      "type": "string"
+    },
+    "FacilityEventTypeCode": {
+      "description": "Abbreviated or mnemonic.",
+      "type": "string"
+    },
+    "FacilityEventTypeNameAlias": {
+      "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+      "type": "array",
+      "items": {
+        "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+      }
+    }
+  }
+}

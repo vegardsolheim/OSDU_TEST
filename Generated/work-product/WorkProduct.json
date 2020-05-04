@@ -1,0 +1,263 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/swps/work-product/WorkProduct/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WorkProduct",
+  "description": "A collection of work product components such as might be produced by a business activity and which is delivered to the data platform for loading.",
+  "type": "object",
+  "properties": {
+    "ID": {
+      "description": "The SRN which identifies this OSDU resource object without version.",
+      "title": "Entity ID",
+      "type": "string",
+      "example": "urn:www.bigoil.com/nam:master-data/Wellbore:MyWellbore"
+    },
+    "Kind": {
+      "description": "The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMiddle>.<VersionMinor>",
+      "title": "Entity Kind",
+      "type": "string",
+      "pattern": "[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+"
+    },
+    "GroupType": {
+      "description": "The OSDU GroupType assigned to this resource object.",
+      "title": "Group Type",
+      "type": "string",
+      "enum": [
+        "work-product"
+      ],
+      "default": "work-product"
+    },
+    "Version": {
+      "description": "The version number of this OSDU resource; set by the framework.",
+      "title": "Version Number",
+      "type": "number",
+      "format": "int64",
+      "example": "1831253916104085"
+    },
+    "ACL": {
+      "description": "The access control tags associated with this entity.",
+      "title": "Access Control List",
+      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAccessControlList/1"
+    },
+    "Legal": {
+      "description": "The entity's legal tags and compliance status.",
+      "title": "Legal Tags",
+      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractLegalTags/1"
+    },
+    "ResourceHomeRegionID": {
+      "description": "The name of the home [cloud environment] region for this OSDU resource object.",
+      "title": "Resource Home Region ID",
+      "type": "string",
+      "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
+    },
+    "ResourceHostRegionIDs": {
+      "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
+      "title": "Resource Host Region ID",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
+      }
+    },
+    "ResourceObjectCreationDateTime": {
+      "description": "Timestamp of the time at which Version 1 of this OSDU resource object was originated.",
+      "title": "Resource Object Creation DateTime",
+      "type": "string",
+      "format": "date-time"
+    },
+    "ResourceVersionCreationDateTime": {
+      "description": "Timestamp of the time when the current version of this resource entered the OSDU.",
+      "title": "Resource Version Creation DateTime",
+      "type": "string",
+      "format": "date-time"
+    },
+    "ResourceCurationStatus": {
+      "description": "Describes the current Curation status.",
+      "title": "Resource Curation Status",
+      "type": "string",
+      "enum": [
+        "CREATED",
+        "CURATING",
+        "CURATED"
+      ]
+    },
+    "ResourceLifecycleStatus": {
+      "description": "Describes the current Resource Lifecycle status.",
+      "title": "Resource Lifecycle Status",
+      "type": "string",
+      "enum": [
+        "LOADING",
+        "RECEIVED",
+        "ACCEPTED",
+        "RESCINDED",
+        "DELETED"
+      ]
+    },
+    "ResourceSecurityClassification": {
+      "description": "Classifies the security level of the resource.",
+      "title": "Resource Security Classification",
+      "type": "string",
+      "enum": [
+        "RESTRICTED",
+        "CLASSIFIED",
+        "CONFIDENTIAL",
+        "MOST-CONFIDENTIAL"
+      ]
+    },
+    "Ancestry": {
+      "description": "The links to data, which constitute the inputs.",
+      "title": "Ancestry",
+      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractLegalParentList/1"
+    },
+    "PersistableReferences": {
+      "description": "The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions.",
+      "title": "Frame of Reference Meta Data",
+      "type": "array",
+      "items": {
+        "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractMetaItem/1"
+      }
+    },
+    "Source": {
+      "description": "Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.",
+      "title": "Data Source",
+      "type": "string",
+      "pattern": "srn:master-data/Organisation:[A-Za-z0-9-]+:[0-9]*"
+    },
+    "ExistenceKind": {
+      "description": "Where does this data resource sit in the cradle-to-grave span of its existence?.",
+      "title": "Existence Kind",
+      "type": "string",
+      "enum": [
+        "Proposed",
+        "Planned",
+        "Active",
+        "Inactive",
+        "Marked for Disposal"
+      ]
+    },
+    "LicenseState": {
+      "description": "Indicates what kind of ownership Company has over data.",
+      "title": "License State",
+      "type": "string",
+      "enum": [
+        "Proprietary",
+        "Licensed",
+        "Unlicensed"
+      ]
+    },
+    "Data": {
+      "allOf": [
+        {
+          "type": "object",
+          "properties": {
+            "Components": {
+              "type": "array",
+              "items": {
+                "description": "The SRN which identifies this OSDU Work Product Component resource.",
+                "type": "string",
+                "pattern": "srn:work-product-component/[A-Za-z]+:[^:]+:[0-9]*$"
+              }
+            },
+            "IsExtendedLoad": {
+              "type": "boolean",
+              "description": "A flag that indicates if the work product is undergoing an extended load.  It reflects the fact that the work product is in an early stage and may be updated before finalization."
+            },
+            "IsDiscoverable": {
+              "type": "boolean",
+              "description": "A flag that indicates if the work product is searchable, which means covered in the search index."
+            },
+            "Name": {
+              "type": "string",
+              "description": "Name of the instance of Work Product - could be a shipment number."
+            },
+            "Description": {
+              "type": "string",
+              "description": "Description of the purpose of the work product."
+            },
+            "CreationDateTime": {
+              "type": "string",
+              "format": "date-time",
+              "description": "Date that a resource (work  product here) is formed outside of OSDU before loading (e.g. publication date, work product delivery package assembly date)."
+            },
+            "Tags": {
+              "type": "array",
+              "description": "Array of key words to identify the work product, especially to help in search.",
+              "items": {
+                "type": "string"
+              }
+            },
+            "SpatialPoint": {
+              "description": "A centroid point that reflects the locale of the content of the work product (location of the subject matter).",
+              "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractSpatialLocation/1"
+            },
+            "SpatialArea": {
+              "description": "A polygon boundary that reflects the locale of the content of the work product (location of the subject matter).",
+              "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractSpatialLocation/1"
+            },
+            "SubmitterName": {
+              "type": "string",
+              "description": "Name of the person that first submitted the work product package to OSDU."
+            },
+            "BusinessActivities": {
+              "type": "array",
+              "description": "Array of business processes/workflows that the work product has been through (ex. well planning, exploration).",
+              "items": {
+                "type": "string",
+                "description": "Business Activity"
+              }
+            },
+            "AuthorIDs": {
+              "type": "array",
+              "description": "Array of Authors' names of the work product.  Could be a person or company entity.",
+              "items": {
+                "type": "string"
+              }
+            },
+            "LineageAssertions": {
+              "type": "array",
+              "description": "Defines relationships with other objects upon which the work product depends.",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ID": {
+                    "type": "string",
+                    "pattern": "srn:[-A-Za-z]/[A-Za-z]+:[^:]+:[0-9]*$"
+                  },
+                  "RelationshipType": {
+                    "type": "string",
+                    "pattern": "PREDECESSOR|SOURCE|REFERENCE"
+                  }
+                }
+              }
+            },
+            "Annotations": {
+              "type": "array",
+              "description": "Array of Annotations",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "properties": {
+            "ExtensionProperties": {
+              "type": "object",
+              "properties": {}
+            }
+          }
+        }
+      ]
+    }
+  },
+  "required": [
+    "ID",
+    "Kind",
+    "GroupType",
+    "Version",
+    "Legal",
+    "ResourceObjectCreationDateTime",
+    "ResourceVersionCreationDateTime"
+  ],
+  "additionalProperties": false
+}

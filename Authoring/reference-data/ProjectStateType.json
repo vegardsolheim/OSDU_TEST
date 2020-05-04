@@ -1,0 +1,12 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/ProjectStateType/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ProjectStateType",
+  "description": "The Project life cycle state from planning to completion.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractReferenceType/1"
+    }
+  ]
+}

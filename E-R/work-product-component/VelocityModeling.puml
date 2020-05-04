@@ -1,0 +1,92 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<reference-data>> LightSteelBlue
+    BackgroundColor<<reference-value>> Turquoise
+    BackgroundColor<<error>> Red
+}
+class "VelocityModeling" <<work-product-component>>
+note top of "VelocityModeling" : Class evaluated\nin this E-R diagram
+abstract class "AbstractWPCGroupType" <<reference-value>>
+class "ArtefactRole" <<reference-data>>
+"AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
+abstract class "AbstractReferenceType" <<reference-value>>
+"ArtefactRole" *-- "1" "AbstractReferenceType" : ""
+abstract class "AbstractAliasNames" <<reference-data>>
+"AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
+class "AliasNameType" <<reference-value>>
+"AbstractAliasNames" --> "1" "AliasNameType" : "AliasNameTypeID"
+"AliasNameType" *-- "1" "AbstractReferenceType" : ""
+class "AliasNameTypeClass" <<reference-data>>
+"AliasNameType" --> "1" "AliasNameTypeClass" : "AliasNameTypeClassID"
+"AliasNameTypeClass" *-- "1" "AbstractReferenceType" : ""
+class "Organisation" <<master-data>>
+"AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
+"Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
+class "OrganisationType" <<reference-value>>
+"Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
+"OrganisationType" *-- "*" "AbstractAliasNames" : "OrganisationTypeNameAlias"
+class "File" <<file>>
+"AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceTypeID"
+class "SchemaFormatType" <<reference-value>>
+"File" --> "1" "SchemaFormatType" : "SchemaFormatTypeID"
+"SchemaFormatType" *-- "1" "AbstractReferenceType" : ""
+class "EncodingFormatType" <<reference-value>>
+"File" --> "1" "EncodingFormatType" : "EncodingFormatTypeID"
+"EncodingFormatType" *-- "*" "AbstractAliasNames" : "EncodingFormatTypeNameAlias"
+class "AnyObject" <<any-group-type>>
+"AbstractWPCGroupType" --> "*" "AnyObject" : "Artefacts.ResourceID"
+abstract class "AbstractWorkProductComponent" <<reference-data>>
+abstract class "AbstractSpatialLocation" <<reference-data>>
+abstract class "AbstractCoordinates" <<reference-data>>
+"AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
+"AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+"AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
+"VelocityModeling" *-- "1" "AbstractWPCGroupType" : ""
+"VelocityModeling" *-- "1" "AbstractWorkProductComponent" : ""
+class "InterpolationMethod" <<reference-data>>
+"VelocityModeling" --> "1" "InterpolationMethod" : "InterpolationMethodID"
+"InterpolationMethod" *-- "1" "AbstractReferenceType" : ""
+class "UnitOfMeasure" <<reference-data>>
+"VelocityModeling" --> "*" "UnitOfMeasure" : "PropertyUOMID"
+"UnitOfMeasure" *-- "1" "AbstractReferenceType" : ""
+class "UnitQuantity" <<reference-data>>
+"UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+"UnitQuantity" *-- "1" "AbstractReferenceType" : ""
+class "SeismicDomainType" <<reference-value>>
+"VelocityModeling" --> "1" "SeismicDomainType" : "SeismicDomainTypeID"
+"SeismicDomainType" *-- "1" "AbstractReferenceType" : ""
+class "HorizontalCRS" <<reference-data>>
+"VelocityModeling" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+"HorizontalCRS" *-- "1" "AbstractReferenceType" : ""
+class "VelocityAnalysisMethod" <<reference-data>>
+"VelocityModeling" --> "1" "VelocityAnalysisMethod" : "VelocityAnalysisMethodID"
+"VelocityAnalysisMethod" *-- "1" "AbstractReferenceType" : ""
+class "VerticalMeasurementType" <<reference-value>>
+"VelocityModeling" --> "1" "VerticalMeasurementType" : "VerticalMeasurementTypeID"
+"VerticalMeasurementType" *-- "1" "AbstractReferenceType" : ""
+class "SeismicBinGrid" <<work-product-component>>
+"VelocityModeling" --> "1" "SeismicBinGrid" : "BinGridID"
+"SeismicBinGrid" *-- "1" "AbstractWPCGroupType" : ""
+"SeismicBinGrid" *-- "1" "AbstractWorkProductComponent" : ""
+abstract class "AbstractBinGrid" <<reference-data>>
+"SeismicBinGrid" *-- "1" "AbstractBinGrid" : ""
+class "SeismicBinGridType" <<reference-value>>
+"AbstractBinGrid" --> "1" "SeismicBinGridType" : "BinGridTypeID"
+"SeismicBinGridType" *-- "1" "AbstractReferenceType" : ""
+class "GeoPoliticalEntity" <<master-data>>
+"AbstractBinGrid" --> "*" "GeoPoliticalEntity" : "GeoContext.GeoPoliticalEntityID"
+class "GeoPoliticalEntityType" <<reference-value>>
+"GeoPoliticalEntity" --> "1" "GeoPoliticalEntityType" : "GeoPoliticalEntityTypeID"
+"GeoPoliticalEntityType" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityTypeNameAlias"
+"GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
+"GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+"AbstractBinGrid" --> "*" "GeoPoliticalEntityType" : "GeoContext.GeoPoliticalEntityTypeID"
+class "BinGridDefinitionMethodType" <<reference-value>>
+"AbstractBinGrid" --> "1" "BinGridDefinitionMethodType" : "BinGridDefinitionMethodTypeID"
+"BinGridDefinitionMethodType" *-- "1" "AbstractReferenceType" : ""
+"AbstractBinGrid" *-- "*" "AbstractCoordinates" : "ABCDBinGridLocalCoordinates"
+"AbstractBinGrid" *-- "1" "AbstractSpatialLocation" : "ABCDBinGridSpatialLocation"
+@enduml

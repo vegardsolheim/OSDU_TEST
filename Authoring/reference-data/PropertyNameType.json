@@ -1,0 +1,12 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/PropertyNameType/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PropertyNameType",
+  "description": "Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractReferenceType/1"
+    }
+  ]
+}

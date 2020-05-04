@@ -1,0 +1,81 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/master-data/Wellbore/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Wellbore",
+  "description": "A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractFacility/1"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellID": {
+          "type": "string",
+          "pattern": "srn:master-data/Well:[^:]+:[0-9]*"
+        },
+        "SequenceNumber": {
+          "description": "A number that indicates the order in which wellbores were drilled.",
+          "type": "integer"
+        },
+        "VerticalMeasurements": {
+          "description": "List of all depths and elevations pertaining to the wellbore, like, plug back measured depth, total measured depth, KB elevation",
+          "type": "array",
+          "items": {
+            "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractFacilityVerticalMeasurement/1"
+          }
+        },
+        "DrillingReason": {
+          "description": "The history of drilling reasons of the wellbore.",
+          "type": "array",
+          "items": {
+            "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractWellboreDrillingReason/1"
+          }
+        },
+        "KickOffWellbore": {
+          "description": "This is a pointer to the parent wellbore. The wellbore that starts from top has no parent.",
+          "type": "string",
+          "pattern": "srn:master-data/Wellbore:[^:]+:[0-9]*"
+        },
+        "TrajectoryTypeID": {
+          "description": "Describes the predominant shapes the wellbore path can follow if deviated from vertical. Sample Values: Horizontal, Vertical, Directional.",
+          "type": "string",
+          "pattern": "srn:reference-data/WellboreTrajectoryType:[^:]+:[0-9]*"
+        },
+        "DefinitiveTrajectoryID": {
+          "description": "SRN of Wellbore Trajectory which is considered the authoritative or preferred version.",
+          "type": "string",
+          "pattern": "srn:work-product-component/WellboreTrajectory:[^/:]+:[0-9]+$"
+        },
+        "TargetFormation": {
+          "description": "The Formation of interest for which the Wellbore is drilled to interact with. The Wellbore may terminate in a lower formation if the requirement is to drill through the entirety of the target formation, therefore this is not necessarily the Formation at TD.",
+          "type": "string",
+          "pattern": "srn:reference-data/GeologicalFormation:[^:]+:[0-9]*"
+        },
+        "FieldID": {
+          "description": "This is a pointer to the field the wellbore is related to using the Field unique identifier.",
+          "type": "string",
+          "pattern": "srn:master-data/Field:[^:]+:[0-9]*"
+        },
+        "PrimaryMaterialID": {
+          "description": "The primary material injected/produced from the wellbore.",
+          "type": "string",
+          "pattern": "srn:reference-data/MaterialType:[^:]+:[0-9]*"
+        },
+        "DefaultVerticalMeasurementID": {
+          "description": "The default datum reference point, or zero depth point, used to determine other points vertically in a wellbore.  References an entry in the Vertical Measurements array of this wellbore.",
+          "type": "string"
+        },
+        "ProjectedBottomHoleLocation": {
+          "description": "Projected location at total depth.",
+          "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractSpatialLocation/1"
+        },
+        "GeographicBottomHoleLocation": {
+          "description": "Geographic location at total depth.",
+          "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractSpatialLocation/1"
+        }
+      }
+    }
+  ]
+}

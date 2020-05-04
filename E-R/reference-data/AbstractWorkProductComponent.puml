@@ -1,0 +1,18 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<reference-data>> LightSteelBlue
+    BackgroundColor<<reference-value>> Turquoise
+    BackgroundColor<<error>> Red
+}
+abstract class "AbstractWorkProductComponent" <<reference-data>>
+note top of "AbstractWorkProductComponent" : Class evaluated\nin this E-R diagram
+abstract class "AbstractSpatialLocation" <<reference-data>>
+abstract class "AbstractCoordinates" <<reference-data>>
+"AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
+"AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+class "AnyObject" <<any-group-type>>
+"AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
+@enduml

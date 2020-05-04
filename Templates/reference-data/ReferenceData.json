@@ -1,0 +1,27 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/<ToBeSpecified>Type/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "<ToBeSpecified>Type",
+  "description": "A meaningful description of this <ToBeSpecified>Type.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractReferenceType/1"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "StartHere": {
+          "title": "Start Here",
+          "type": "string",
+          "description": "Placeholder for a specific <ToBeSpecified>Type property description",
+          "example": "AnExample"
+        }
+      },
+      "required": []
+    }
+  ]
+}
+
+
+
