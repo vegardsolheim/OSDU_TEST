@@ -1,0 +1,28 @@
+# AbstractFacilityVerticalMeasurement
+A location along a wellbore, _usually_ associated with some aspect of the drilling of the wellbore, but not with any intersecting _subsurface_ natural surfaces.
+ 
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
+VerticalMeasurementID| |string|optional|Vertical Measurement Id|The ID for a distinct vertical measurement within the Facility array so that it may be referenced by other vertical measurements if necessary.|(No pattern)|(No format)|(No example)
+EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which a vertical measurement instance becomes effective.|(No pattern)|date-time|(No example)
+VerticalMeasurement| |number|optional|Vertical Measurement|The value of the elevation or depth. Depth is positive downwards from a vertical reference or geodetic datum along a path, which can be vertical; elevation is positive upwards from a geodetic datum along a vertical path. Either can be negative.|(No pattern)|(No format)|(No example)
+TerminationDateTime| |string|optional|Termination Date Time|The date and time at which a vertical measurement instance is no longer in effect.|(No pattern)|date-time|(No example)
+VerticalMeasurementTypeID referring to [VerticalMeasurementType](VerticalMeasurementType.md)| |string|optional|Vertical Measurement Type Id|Specifies the type of vertical measurement (TD, Plugback, Kickoff, Drill Floor, Rotary Table...).|srn:reference-data/VerticalMeasurementType:[^:]+:[0-9]*|(No format)|(No example)
+VerticalMeasurementPathID referring to [VerticalMeasurementPath](VerticalMeasurementPath.md)| |string|optional|Vertical Measurement Path Id|Specifies Measured Depth, True Vertical Depth, or Elevation.|srn:reference-data/VerticalMeasurementPath:[^:]+:[0-9]*|(No format)|(No example)
+VerticalMeasurementSourceID referring to [VerticalMeasurementSource](VerticalMeasurementSource.md)| |string|optional|Vertical Measurement Source Id|Specifies Driller vs Logger.|srn:reference-data/VerticalMeasurementSource:[^:]+:[0-9]*|(No format)|(No example)
+WellboreTVDTrajectoryID referring to [WellboreTrajectory](../work-product-component/WellboreTrajectory.md)| |string|optional|Wellbore Tvd Trajectory Id|Specifies what directional survey or wellpath was used to calculate the TVD.|srn:work-product-component/WellboreTrajectory:[^:]+:[0-9]*|(No format)|(No example)
+VerticalMeasurementUnitOfMeasureID referring to [UnitOfMeasure](UnitOfMeasure.md)| |string|optional|Vertical Measurement Unit Of Measure Id|The unit of measure for the vertical measurement. If a unit of measure and a vertical CRS are provided, the unit of measure provided is taken over the unit of measure from the CRS.|srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*|(No format)|(No example)
+VerticalCRSID referring to [VerticalCRS](VerticalCRS.md)| |string|optional|Vertical Crsid|Vertical CRS. It is expected that a Vertical CRS or a Vertical Reference is provided, but not both.|srn:reference-data/VerticalCRS:[^:]+:[0-9]*|(No format)|(No example)
+VerticalReferenceID| |string|optional|Vertical Reference Id|The reference point from which the vertical measurement is made. Must resolve ultimately to a vertical CRS. It is expected that a Vertical CRS or a Vertical Reference is provided, but not both.|(No pattern)|(No format)|(No example)
+VerticalMeasurementDescription| |string|optional|Vertical Measurement Description|Text which describes a vertical measurement in detail.|(No pattern)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md)
+ 
+ 
+# E-R Diagram AbstractFacilityVerticalMeasurement
+ 
+![AbstractFacilityVerticalMeasurement](AbstractFacilityVerticalMeasurement.png)
+ 
+ 
+[Back to Overview README](../README.md)
+ 

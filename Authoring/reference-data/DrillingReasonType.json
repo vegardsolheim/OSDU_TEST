@@ -1,0 +1,36 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/DrillingReasonType/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DrillingReasonType",
+  "description": "Used to describe the type of drilling reasons.",
+  "type": "object",
+  "properties": {
+    "DrillingReasonTypeName": {
+      "description": "Textual name of the reason.",
+      "type": "string"
+    },
+    "DrillingReasonTypeID": {
+      "description": "Unique identifier of the type.",
+      "type": "string"
+    },
+    "InactiveIndicator": {
+      "description": "This is set to T (True) if the drilling reason is no longer in use.",
+      "type": "boolean"
+    },
+    "DrillingReasonTypeDescription": {
+      "description": "Plain English text description of the reason.",
+      "type": "string"
+    },
+    "DrillingReasonTypeCode": {
+      "description": "Abbreviated or mnemonic reason.",
+      "type": "string"
+    },
+    "DrillingReasonTypeNameAlias": {
+      "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+      "type": "array",
+      "items": {
+        "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+      }
+    }
+  }
+}

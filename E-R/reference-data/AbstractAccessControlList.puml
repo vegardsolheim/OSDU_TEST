@@ -1,0 +1,11 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<reference-data>> LightSteelBlue
+    BackgroundColor<<reference-value>> Turquoise
+    BackgroundColor<<error>> Red
+}
+abstract class "AbstractAccessControlList" <<reference-data>>
+note top of "AbstractAccessControlList" : Class evaluated\nin this E-R diagram
+@enduml

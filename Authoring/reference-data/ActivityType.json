@@ -1,0 +1,36 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/ActivityType/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ActivityType",
+  "description": "Used to describe the type of activity the data results - such as RunActivity, PullActivity,...",
+  "type": "object",
+  "properties": {
+    "ActivityTypeName": {
+      "description": "Textual name of the reason.",
+      "type": "string"
+    },
+    "ActivityTypeID": {
+      "description": "Unique identifier of the type.",
+      "type": "string"
+    },
+    "InactiveIndicator": {
+      "description": "This is set to T (True) if the drilling reason is no longer in use.",
+      "type": "boolean"
+    },
+    "ActivityTypeDescription": {
+      "description": "Plain English text description of the reason.",
+      "type": "string"
+    },
+    "ActivityTypeCode": {
+      "description": "Abbreviated or mnemonic reason.",
+      "type": "string"
+    },
+    "ActivityTypeNameAlias": {
+      "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+      "type": "array",
+      "items": {
+        "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+      }
+    }
+  }
+}

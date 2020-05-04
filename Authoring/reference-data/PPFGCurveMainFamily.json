@@ -1,0 +1,15 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/PPFGCurveMainFamily/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PPFGCurveMainFamily",
+  "description": "Reflects the Geological Physical Quantity measured within the PPFG Curve - can be 'Pore Pressure', 'FractureGradient', 'HorizontalStress'...",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractReferenceType/1"
+    }
+  ]
+}
+
+
+

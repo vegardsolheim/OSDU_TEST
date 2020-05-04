@@ -1,0 +1,13 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<reference-data>> LightSteelBlue
+    BackgroundColor<<reference-value>> Turquoise
+    BackgroundColor<<error>> Red
+}
+class "DataCollection" <<data-collection>>
+note top of "DataCollection" : Class evaluated\nin this E-R diagram
+class "AnyObject" <<any-group-type>>
+"DataCollection" --> "1" "AnyObject" : "WorkSpaceID"
+@enduml

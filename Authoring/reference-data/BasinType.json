@@ -1,0 +1,36 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/BasinType/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "BasinType",
+  "description": "Used to describe the type of basins.",
+  "type": "object",
+  "properties": {
+    "BasinTypeName": {
+      "description": "Textual name of the reason.",
+      "type": "string"
+    },
+    "BasinTypeID": {
+      "description": "Unique identifier of the type.",
+      "type": "string"
+    },
+    "InactiveIndicator": {
+      "description": "This is set to T (True) if the drilling reason is no longer in use.",
+      "type": "boolean"
+    },
+    "BasinTypeDescription": {
+      "description": "Plain English text description of the reason.",
+      "type": "string"
+    },
+    "BasinTypeCode": {
+      "description": "Abbreviated or mnemonic reason.",
+      "type": "string"
+    },
+    "BasinTypeNameAlias": {
+      "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+      "type": "array",
+      "items": {
+        "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/swps/work-product-component/<ToBeSpecified>/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "S<ToBeSpecified>",
+  "description": "A meaningful description of this <ToBeSpecified> WorkProductComponent.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractWPCGroupType/1"
+    },
+    {
+      "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractWorkProductComponent/1"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "StartHere": {
+          "title": "Start Here",
+          "type": "string",
+          "description": "Placeholder for a specific <ToBeSpecified> WorkProductComponent property description",
+          "example": "AnExample"
+        }
+      },
+      "required": []
+    }
+  ]
+}
+

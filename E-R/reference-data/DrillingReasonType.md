@@ -1,0 +1,52 @@
+# DrillingReasonType
+Used to describe the type of drilling reasons.
+ 
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
+ID| |string|required|Entity ID|The SRN which identifies this OSDU resource object without version.|(No pattern)|(No format)|urn:www.bigoil.com/nam:master-data/Wellbore:MyWellbore
+Kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMiddle>.<VersionMinor>|[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+|(No format)|(No example)
+GroupType| |string|required|Group Type|The OSDU GroupType assigned to this resource object.|(No pattern)|(No format)|(No example)
+Version| |number|required|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|1831253916104085
+ACL.Owners[]|[AbstractAccessControlList](AbstractAccessControlList.md)|string|required|List of Owners|The list of owners of this data record.|(No pattern)|(No format)|(No example)
+ACL.Viewers[]|[AbstractAccessControlList](AbstractAccessControlList.md)|string|required|List of Viewers|The list of viewers to which this data record is accessible/visible/discoverable.|(No pattern)|(No format)|(No example)
+Legal.LegalTags[]|[AbstractLegalTags](AbstractLegalTags.md)|string|required|Legal Tags|The list of legal tags.|(No pattern)|(No format)|(No example)
+Legal.OtherRelevantDataCountries[]|[AbstractLegalTags](AbstractLegalTags.md)|string|required|Other Relevant Data Countries|The list of other relevant data countries.|srn:master-data/GeoPoliticalEntity:[^:]+:[0-9]*|(No format)|(No example)
+Legal.Status|[AbstractLegalTags](AbstractLegalTags.md)|string|optional|Legal Status|The legal status.|srn:reference-data/LegalStatus:[^:]+:[0-9]*|(No format)|(No example)
+ResourceHomeRegionID| |string|optional|Resource Home Region ID|The name of the home [cloud environment] region for this OSDU resource object.|srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*|(No format)|(No example)
+ResourceHostRegionIDs[]| |string|optional|Resource Host Region ID|The name of the host [cloud environment] region(s) for this OSDU resource object.|srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*|(No format)|(No example)
+ResourceObjectCreationDateTime| |string|required|Resource Object Creation DateTime|Timestamp of the time at which Version 1 of this OSDU resource object was originated.|(No pattern)|date-time|(No example)
+ResourceVersionCreationDateTime| |string|required|Resource Version Creation DateTime|Timestamp of the time when the current version of this resource entered the OSDU.|(No pattern)|date-time|(No example)
+ResourceCurationStatus| |string|optional|Resource Curation Status|Describes the current Curation status.|(No pattern)|(No format)|(No example)
+ResourceLifecycleStatus| |string|optional|Resource Lifecycle Status|Describes the current Resource Lifecycle status.|(No pattern)|(No format)|(No example)
+ResourceSecurityClassification| |string|optional|Resource Security Classification|Classifies the security level of the resource.|(No pattern)|(No format)|(No example)
+Ancestry.Parents[]|[AbstractLegalParentList](AbstractLegalParentList.md)|string|optional|Parents|An array of none, one or many entity references in the data ecosystem, which identify the source of data in the legal sense. Example: the 'parents' will be queried when e.g. the subscription of source data services is terminated; access to the derivatives is also terminated.|(No pattern)|(No format)|[]
+PersistableReferences[].Kind|[AbstractMetaItem](AbstractMetaItem.md)|string|required|Reference Kind|The kind of reference, unit, measurement, CRS or azimuth reference.|(No pattern)|(No format)|(No example)
+PersistableReferences[].Name|[AbstractMetaItem](AbstractMetaItem.md)|string|optional|Name or Symbol|The name of the CRS or the symbol/name of the unit.|(No pattern)|(No format)|NAD27 * OGP-Usa Conus / North Dakota South [32021,15851]
+PersistableReferences[].PersistableReference|[AbstractMetaItem](AbstractMetaItem.md)|string|required|Persistable Reference|The persistable reference string uniquely identifying the CRS or Unit.|(No pattern)|(No format)|{"scaleOffset":{"scale":0.3048006096012192,"offset":0.0},"symbol":"ftUS","baseMeasurement":{"ancestry":"Length","type":"UM"},"type":"USO"}
+PersistableReferences[].PropertyNames[]|[AbstractMetaItem](AbstractMetaItem.md)|string|optional|Property Names|The list of property names, to which this meta data item provides Unit/CRS context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like "data.structureA.propertyB" to define a unique context.|(No pattern)|(No format)|["elevationFromMsl", "totalDepthMdDriller", "wellHeadProjected"]
+PersistableReferences[].PropertyValues[]|[AbstractMetaItem](AbstractMetaItem.md)|string|optional|Property Values|The list of property values, to which this meta data item provides Unit/CRS context to. Typically a unit symbol is a value to a data structure; this symbol is then registered in this propertyValues array and the persistableReference provides the absolute reference.|(No pattern)|(No format)|["F", "ftUS", "deg"]
+PersistableReferences[].Uncertainty|[AbstractMetaItem](AbstractMetaItem.md)|number|optional|Uncertainty|The uncertainty of the values measured given the unit or CRS unit.|(No pattern)|(No format)|(No example)
+Source| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|srn:master-data/Organisation:[A-Za-z0-9-]+:[0-9]*|(No format)|(No example)
+ExistenceKind| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?.|(No pattern)|(No format)|(No example)
+LicenseState| |string|optional|License State|Indicates what kind of ownership Company has over data.|(No pattern)|(No format)|(No example)
+Data.DrillingReasonTypeName| |string|optional|Drilling Reason Type Name|Textual name of the reason.|(No pattern)|(No format)|(No example)
+Data.DrillingReasonTypeID| |string|optional|Drilling Reason Type Id|Unique identifier of the type.|(No pattern)|(No format)|(No example)
+Data.InactiveIndicator| |boolean|optional|Inactive Indicator|This is set to T (True) if the drilling reason is no longer in use.|(No pattern)|(No format)|(No example)
+Data.DrillingReasonTypeDescription| |string|optional|Drilling Reason Type Description|Plain English text description of the reason.|(No pattern)|(No format)|(No example)
+Data.DrillingReasonTypeCode| |string|optional|Drilling Reason Type Code|Abbreviated or mnemonic reason.|(No pattern)|(No format)|(No example)
+Data.DrillingReasonTypeNameAlias[].AliasName|[AbstractAliasNames](AbstractAliasNames.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No example)
+Data.DrillingReasonTypeNameAlias[].AliasNameTypeID|[AbstractAliasNames](AbstractAliasNames.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|srn:reference-data/AliasNameType:[^:]+:[0-9]*|(No format)|(No example)
+Data.DrillingReasonTypeNameAlias[].DefinitionOrganisationID|[AbstractAliasNames](AbstractAliasNames.md)|string|optional|Definition Organisation Id|Organisation that provided the name (the source).|srn:master-data/Organisation:[^:]+:[0-9]*|(No format)|(No example)
+Data.DrillingReasonTypeNameAlias[].EffectiveDateTime|[AbstractAliasNames](AbstractAliasNames.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No example)
+Data.DrillingReasonTypeNameAlias[].TerminationDateTime|[AbstractAliasNames](AbstractAliasNames.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No example)
+ 
+[Back to Overview README](../README.md)
+ 
+ 
+# E-R Diagram DrillingReasonType
+ 
+![DrillingReasonType](DrillingReasonType.png)
+ 
+ 
+[Back to Overview README](../README.md)
+ 
