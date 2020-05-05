@@ -148,6 +148,5 @@
    * [WellLog](work-product-component/WellLog.md)
    * [WellboreMarker](work-product-component/WellboreMarker.md)
    * [WellboreTrajectory](work-product-component/WellboreTrajectory.md)
-   * [Woodchuck](work-product-component/Woodchuck.md)
 * work-product
    * [WorkProduct](work-product/WorkProduct.md)
