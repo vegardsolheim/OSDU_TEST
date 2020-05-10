@@ -1,0 +1,20 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractGeoContext/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractGeoContext",
+  "description": "List of area names which provide geographic context to the WPC.  This may include multiple types or multiple values of the same type.",
+  "type": "array",
+  "items": {
+    "oneOf": [
+      {
+        "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractGeoPoliticalContext/1"
+      },
+      {
+        "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractGeoBasinContext/1"
+      },
+      {
+        "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractGeoFieldContext/1"
+      }
+    ]
+  }
+}

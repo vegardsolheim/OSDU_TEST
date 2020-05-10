@@ -1,0 +1,34 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<reference-data>> LightSteelBlue
+    BackgroundColor<<reference-value>> Turquoise
+    BackgroundColor<<error>> Red
+}
+abstract class "AbstractGeoPoliticalContext" <<reference-data>>
+note top of "AbstractGeoPoliticalContext" : Class evaluated\nin this E-R diagram
+class "GeoPoliticalEntity" <<master-data>>
+"AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "GeoPoliticalEntityType" <<reference-value>>
+"GeoPoliticalEntity" --> "1" "GeoPoliticalEntityType" : "GeoPoliticalEntityTypeID"
+abstract class "AbstractAliasNames" <<reference-data>>
+"GeoPoliticalEntityType" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityTypeNameAlias"
+class "AliasNameType" <<reference-value>>
+"AbstractAliasNames" --> "1" "AliasNameType" : "AliasNameTypeID"
+abstract class "AbstractReferenceType" <<reference-value>>
+"AliasNameType" *-- "1" "AbstractReferenceType" : ""
+"AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
+class "Organisation" <<master-data>>
+"AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
+"Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
+class "OrganisationType" <<reference-value>>
+"Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
+"OrganisationType" *-- "*" "AbstractAliasNames" : "OrganisationTypeNameAlias"
+class "AliasNameTypeClass" <<reference-data>>
+"AliasNameType" --> "1" "AliasNameTypeClass" : "AliasNameTypeClassID"
+"AliasNameTypeClass" *-- "1" "AbstractReferenceType" : ""
+"GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
+"GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+"AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntityType" : "GeoTypeID"
+@enduml

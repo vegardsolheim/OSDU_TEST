@@ -1,0 +1,19 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractGeoBasinContext/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractGeoBasinContext",
+  "description": "A single, typed field entity reference, which is aggregated by AbstractGeoContext.",
+  "type": "object",
+  "properties": {
+    "BasinID": {
+      "type": "string",
+      "description": "Reference to Basin.",
+      "pattern": "srn:master-data/Basin:[^:]+:[0-9]*$"
+    },
+    "GeoTypeID": {
+      "description": "High level classification of the geological characteristics of the Basin; for example, Foothills, Active Margin, Passive Margin, etc.",
+      "type": "string",
+      "pattern": "srn:reference-data/BasinType:[^:]+:[0-9]*$"
+    }
+  }
+}

@@ -46,6 +46,32 @@ abstract class "AbstractCoordinates" <<reference-data>>
 "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
 abstract class "AbstractSpatialLocation" <<reference-data>>
 abstract class "AbstractCoordinates" <<reference-data>>
+abstract class "AbstractGeoContext" <<reference-data>>
+abstract class "AbstractGeoPoliticalContext" <<reference-data>>
+class "GeoPoliticalEntity" <<master-data>>
+"AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "GeoPoliticalEntityType" <<reference-value>>
+"GeoPoliticalEntity" --> "1" "GeoPoliticalEntityType" : "GeoPoliticalEntityTypeID"
+"GeoPoliticalEntityType" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityTypeNameAlias"
+"GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
+"GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+"AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntityType" : "GeoTypeID"
+abstract class "AbstractGeoBasinContext" <<reference-data>>
+class "Basin" <<master-data>>
+"AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
+"Basin" *-- "*" "AbstractAliasNames" : "BasinNameAlias"
+class "BasinType" <<reference-value>>
+"Basin" --> "1" "BasinType" : "BasinTypeID"
+"BasinType" *-- "*" "AbstractAliasNames" : "BasinTypeNameAlias"
+"Basin" --> "1" "Basin" : "ParentBasinID"
+"AbstractGeoBasinContext" --> "1" "BasinType" : "GeoTypeID"
+abstract class "AbstractGeoFieldContext" <<reference-data>>
+class "Field" <<master-data>>
+"AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
+"Field" *-- "*" "AbstractAliasNames" : "FieldNameAlias"
+"AbstractGeoContext" *-- "*" "AbstractGeoPoliticalContext" : "oneOf"
+"AbstractGeoContext" *-- "*" "AbstractGeoBasinContext" : "oneOf"
+"AbstractGeoContext" *-- "*" "AbstractGeoFieldContext" : "oneOf"
 "SeismicTraceData" *-- "1" "AbstractWPCGroupType" : ""
 "SeismicTraceData" *-- "1" "AbstractWorkProductComponent" : ""
 "SeismicTraceData" *-- "1" "AbstractSpatialLocation" : "LiveTraceOutline"
@@ -58,13 +84,7 @@ abstract class "AbstractBinGrid" <<reference-data>>
 class "SeismicBinGridType" <<reference-value>>
 "AbstractBinGrid" --> "1" "SeismicBinGridType" : "BinGridTypeID"
 "SeismicBinGridType" *-- "1" "AbstractReferenceType" : ""
-class "GeoPoliticalEntity" <<master-data>>
 "AbstractBinGrid" --> "*" "GeoPoliticalEntity" : "GeoContext.GeoPoliticalEntityID"
-class "GeoPoliticalEntityType" <<reference-value>>
-"GeoPoliticalEntity" --> "1" "GeoPoliticalEntityType" : "GeoPoliticalEntityTypeID"
-"GeoPoliticalEntityType" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityTypeNameAlias"
-"GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
-"GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
 "AbstractBinGrid" --> "*" "GeoPoliticalEntityType" : "GeoContext.GeoPoliticalEntityTypeID"
 class "BinGridDefinitionMethodType" <<reference-value>>
 "AbstractBinGrid" --> "1" "BinGridDefinitionMethodType" : "BinGridDefinitionMethodTypeID"
@@ -145,8 +165,7 @@ class "SeismicTraceDataDimensionalityType" <<reference-value>>
 class "SeismicDomainType" <<reference-value>>
 "SeismicTraceData" --> "1" "SeismicDomainType" : "SeismicDomainTypeID"
 "SeismicDomainType" *-- "1" "AbstractReferenceType" : ""
-"SeismicTraceData" --> "*" "GeoPoliticalEntity" : "GeoContext.GeoPoliticalEntityID"
-"SeismicTraceData" --> "*" "GeoPoliticalEntityType" : "GeoContext.GeoPoliticalEntityTypeID"
+"SeismicTraceData" *-- "1" "AbstractGeoContext" : "GeoContext"
 class "SeismicMigrationType" <<reference-value>>
 "SeismicTraceData" --> "1" "SeismicMigrationType" : "SeismicMigrationTypeID"
 "SeismicMigrationType" *-- "1" "AbstractReferenceType" : ""

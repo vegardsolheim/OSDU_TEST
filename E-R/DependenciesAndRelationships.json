@@ -246,6 +246,86 @@
       }
     ]
   },
+  "AbstractGeoBasinContext": {
+    "dependencies": [],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "BasinID",
+        "targetEntity": "Basin",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "GeoTypeID",
+        "targetEntity": "BasinType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "AbstractGeoContext": {
+    "dependencies": [
+      "AbstractGeoPoliticalContext",
+      "AbstractGeoBasinContext",
+      "AbstractGeoFieldContext"
+    ],
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "oneOf",
+        "targetEntity": "AbstractGeoPoliticalContext",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "oneOf",
+        "targetEntity": "AbstractGeoBasinContext",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "oneOf",
+        "targetEntity": "AbstractGeoFieldContext",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      }
+    ]
+  },
+  "AbstractGeoFieldContext": {
+    "dependencies": [],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "FieldID",
+        "targetEntity": "Field",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "AbstractGeoPoliticalContext": {
+    "dependencies": [],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "GeoPoliticalEntityID",
+        "targetEntity": "GeoPoliticalEntity",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "GeoTypeID",
+        "targetEntity": "GeoPoliticalEntityType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractLegalParentList": {
     "dependencies": [],
     "relations": []
@@ -2257,7 +2337,8 @@
     "dependencies": [
       "AbstractWPCGroupType",
       "AbstractWorkProductComponent",
-      "AbstractSpatialLocation"
+      "AbstractSpatialLocation",
+      "AbstractGeoContext"
     ],
     "relations": [
       {
@@ -2345,18 +2426,11 @@
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "GeoContext.GeoPoliticalEntityID",
-        "targetEntity": "GeoPoliticalEntity",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "GeoContext.GeoPoliticalEntityTypeID",
-        "targetEntity": "GeoPoliticalEntityType",
+        "cardinality": "1",
+        "name": "GeoContext",
+        "targetEntity": "AbstractGeoContext",
         "targetGroup": "reference-data",
-        "type": "relation"
+        "type": "composition"
       },
       {
         "cardinality": "1",
@@ -3243,42 +3317,6 @@
         "targetEntity": "AbstractAliasNames",
         "targetGroup": "reference-data",
         "type": "composition"
-      }
-    ]
-  },
-  "Woodchuck": {
-    "dependencies": [
-      "AbstractWPCGroupType",
-      "AbstractWorkProductComponent"
-    ],
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "",
-        "targetEntity": "AbstractWPCGroupType",
-        "targetGroup": "reference-data",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "",
-        "targetEntity": "AbstractWorkProductComponent",
-        "targetGroup": "reference-data",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "WellboreID",
-        "targetEntity": "Wellbore",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "QuantityOfWoodChuckedUnitID",
-        "targetEntity": "UnitOfMeasure",
-        "targetGroup": "reference-data",
-        "type": "relation"
       }
     ]
   },
