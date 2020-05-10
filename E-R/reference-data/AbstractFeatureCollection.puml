@@ -1,0 +1,11 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<reference-data>> LightSteelBlue
+    BackgroundColor<<reference-value>> Turquoise
+    BackgroundColor<<error>> Red
+}
+abstract class "AbstractFeatureCollection" <<reference-data>>
+note top of "AbstractFeatureCollection" : Class evaluated\nin this E-R diagram
+@enduml

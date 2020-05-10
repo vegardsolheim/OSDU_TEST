@@ -22,6 +22,10 @@
       }
     ]
   },
+  "AbstractAnyCrsFeatureCollection": {
+    "dependencies": [],
+    "relations": []
+  },
   "AbstractBinGrid": {
     "dependencies": [
       "AbstractCoordinates",
@@ -246,6 +250,10 @@
       }
     ]
   },
+  "AbstractFeatureCollection": {
+    "dependencies": [],
+    "relations": []
+  },
   "AbstractGeoBasinContext": {
     "dependencies": [],
     "relations": [
@@ -453,7 +461,8 @@
   },
   "AbstractSpatialLocation": {
     "dependencies": [
-      "AbstractCoordinates"
+      "AbstractAnyCrsFeatureCollection",
+      "AbstractFeatureCollection"
     ],
     "relations": [
       {
@@ -471,9 +480,16 @@
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "Coordinates",
-        "targetEntity": "AbstractCoordinates",
+        "cardinality": "1",
+        "name": "OriginalCoordinates",
+        "targetEntity": "AbstractAnyCrsFeatureCollection",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "Wgs84Coordinates",
+        "targetEntity": "AbstractFeatureCollection",
         "targetGroup": "reference-data",
         "type": "composition"
       },
