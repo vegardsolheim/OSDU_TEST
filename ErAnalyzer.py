@@ -17,15 +17,21 @@ class ErAnalyzer(object):
                             help='The entity name to analyze (must match a file name with the same name); '
                                  'no argument: create E-R diagrams for all entities in the Generated folder.',
                             default=None)
-        parser.add_argument('-d',action='store_true', help='create markdown documentation(s)', default=True)
-        parser.add_argument('-g',action='store_true', help='generate png images from PlantUML files', default=False)
+        parser.add_argument('-d', action='store_true', help='create markdown documentation(s)', default=True)
+        parser.add_argument('-g', action='store_true', help='generate png images from PlantUML files', default=False)
+        parser.add_argument('-skip', type=str, help='include reference type relationships in E-R diagram',
+                            default=None)
         arguments = parser.parse_args()
         self.entity_dependencies = Utility.load_json(self.__dependency_file())
+        self.skip_filter = None
+        if arguments.skip:
+            match = arguments.skip.replace('*', '.+')
+            self.skip_filter = re.compile(match)
         self.do_all = arguments.e is None
         if self.do_all:
             entities = self.__all_entities()
         else:
-            entities = [arguments.e]
+            entities = arguments.e.split(',')
         # round 1, make e-r puml
         for entity in entities:
             print('Working on E-R for {}'.format(entity))
@@ -66,9 +72,11 @@ class ErAnalyzer(object):
             raise subprocess.CalledProcessError('Command {} failed, see above for details'.format(command))
         print('Creating image files finished')
 
-    @staticmethod
-    def __do_expand(entity):
-        return entity not in ['AbstractSpatialLocation']
+    def __do_expand(self, entity):
+        if self.skip_filter is None:
+            return entity not in ['AbstractSpatialLocation']
+        else:
+            return (entity == 'AbstractWPCGroupType') or (not self.skip_filter.match(entity))
 
     @staticmethod
     def __all_entities():
@@ -123,7 +131,9 @@ class ErAnalyzer(object):
             try:
                 target_entity = relationship['targetEntity']
                 if target_entity is None:
-                    return  # give up
+                    continue  # give up
+                if self.skip_filter is not None and not self.__do_expand(target_entity):
+                    continue  # give up
                 name = relationship['name']
                 cardinality = relationship['cardinality']
                 rel_type = relationship['type']
@@ -258,11 +268,14 @@ class Report(object):
         if isinstance(schema, dict):
             if 'properties' in schema:
                 self.__process_schema_properties(all_properties, cumulative_name, parent_type, schema)
-            elif 'type' in schema:
+            elif 'type' in schema or 'const' in schema:
                 self.__process_schema_type(all_properties, cumulative_name, parent_schema, parent_type, required,
                                            schema)
             elif 'allOf' in schema:
                 for item in schema['allOf']:
+                    self.__process_schema(item, cumulative_name, all_properties, parent_type, required=required)
+            elif 'oneOf' in schema:
+                for item in schema['oneOf']:
                     self.__process_schema(item, cumulative_name, all_properties, parent_type, required=required)
             elif '$ref' in schema:
                 ref_schema = self.__get_referenced_schema(schema['$ref'])
@@ -271,13 +284,16 @@ class Report(object):
                     self.__process_schema(ref_schema, cumulative_name, all_properties, parent_type, required=required)
 
     def __process_schema_type(self, all_properties, cumulative_name, parent_schema, parent_type, required, schema):
-        typ = schema['type']
+        typ = schema.get('type', None)
         if typ in self.BASE_TYPES:
             info = self.__compose_info(cumulative_name, parent_type, schema, parent_schema, required)
             all_properties.append(info)
         elif 'array' == typ:
             items = schema['items']
             self.__process_schema(items, cumulative_name + '[]', all_properties, parent_type, schema, required=required)
+        elif 'const' in schema:
+            info = self.__compose_info(cumulative_name, parent_type, schema, parent_schema, required)
+            all_properties.append(info)
 
     def __process_schema_properties(self, all_properties, cumulative_name, parent_type, schema):
         required = schema.get('required', None)
@@ -303,7 +319,9 @@ class Report(object):
             elif parent_schema and pp in parent_schema:
                 self.__set_info_from_parent(info, parent_schema, pp)
             else:
-                if pp not in info:
+                if pp == 'type' and 'const' in schema:
+                    self.__set_info_const(info, schema)
+                elif pp not in info:
                     info[pp] = '(No {})'.format(Report.COLUMN_HS[i].lower())
             if info[pp] == '': info[pp] = ' '
             info[pp] = info[pp].replace('|', '&#124;')
@@ -331,6 +349,20 @@ class Report(object):
             info[pp] = json.dumps(schema[pp])
         else:
             info[pp] = schema[pp]
+
+    @staticmethod
+    def __set_info_const(info, schema):
+        const = schema.get('const', None)
+        if isinstance(const, str):
+            info['type'] = 'const string'
+        elif isinstance(const, int):
+            info['type'] = 'const integer'
+        elif isinstance(const, float):
+            info['type'] = 'const number'
+        elif isinstance(const, bool):
+            info['type'] = 'const boolean'
+        info['example'] = str(const)
+        info['pattern'] = str(const)
 
     @staticmethod
     def __is_required(required, title):
