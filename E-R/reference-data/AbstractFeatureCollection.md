@@ -1,4 +1,5 @@
 # GeoJSON FeatureCollection
+GeoJSON feature collection as originally published in https://geojson.org/schema/FeatureCollection.json.
  
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----

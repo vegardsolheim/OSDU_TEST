@@ -45,10 +45,4 @@ class "VerticalCRS" <<reference-data>>
 class "HorizontalCRS" <<reference-data>>
 "AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
 "HorizontalCRS" *-- "1" "AbstractReferenceType" : ""
-class "UnitOfMeasure" <<reference-data>>
-"AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
-"UnitOfMeasure" *-- "1" "AbstractReferenceType" : ""
-class "UnitQuantity" <<reference-data>>
-"UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
-"UnitQuantity" *-- "1" "AbstractReferenceType" : ""
 @enduml

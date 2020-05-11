@@ -520,13 +520,6 @@
         "targetEntity": "HorizontalCRS",
         "targetGroup": "reference-data",
         "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "HeightAboveGroundLevelUOMID",
-        "targetEntity": "UnitOfMeasure",
-        "targetGroup": "reference-data",
-        "type": "relation"
       }
     ]
   },

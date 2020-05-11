@@ -53,8 +53,10 @@ abstract class "AbstractWorkProductComponent" <<reference-data>>
 "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : ""
 abstract class "AbstractSpatialLocation" <<reference-data>>
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
-abstract class "AbstractCoordinates" <<reference-data>>
-"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
+abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
+"AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
+abstract class "AbstractFeatureCollection" <<reference-data>>
+"AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
 "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
 "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"

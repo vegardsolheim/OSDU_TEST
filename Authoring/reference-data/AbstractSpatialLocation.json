@@ -61,19 +61,6 @@
       "description": "Horizontal CRS.",
       "type": "string",
       "pattern": "srn:reference-data/HorizontalCRS:[^:]+:[0-9]*"
-    },
-    "Elevation": {
-      "description": "The elevation of the measured coordinates above the datum expressed by the VerticalCRS.",
-      "type": "number"
-    },
-    "HeightAboveGroundLevel": {
-      "description": "The height of the measured coordinates above the ground.",
-      "type": "number"
-    },
-    "HeightAboveGroundLevelUOMID": {
-      "description": "Unit of Measure for the height above ground level.",
-      "type": "string",
-      "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*"
     }
   }
 }

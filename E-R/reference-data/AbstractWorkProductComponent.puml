@@ -9,9 +9,11 @@ skinparam class {
 abstract class "AbstractWorkProductComponent" <<reference-data>>
 note top of "AbstractWorkProductComponent" : Class evaluated\nin this E-R diagram
 abstract class "AbstractSpatialLocation" <<reference-data>>
-abstract class "AbstractCoordinates" <<reference-data>>
+abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
+abstract class "AbstractFeatureCollection" <<reference-data>>
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
-"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
+"AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
+"AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
 class "AnyObject" <<any-group-type>>
 "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
