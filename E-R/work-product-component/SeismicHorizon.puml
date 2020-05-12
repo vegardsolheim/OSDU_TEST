@@ -184,13 +184,13 @@ class "SeismicTraceDataDimensionalityType" <<reference-value>>
 "SeismicTraceDataDimensionalityType" *-- "1" "AbstractReferenceType" : ""
 "SeismicTraceData" --> "1" "SeismicDomainType" : "SeismicDomainTypeID"
 abstract class "AbstractGeoContext" <<reference-data>>
-"SeismicTraceData" *-- "1" "AbstractGeoContext" : "GeoContext"
+"SeismicTraceData" *-- "*" "AbstractGeoContext" : "GeoContexts"
 abstract class "AbstractGeoPoliticalContext" <<reference-data>>
-"AbstractGeoContext" *-- "*" "AbstractGeoPoliticalContext" : "oneOf"
+"AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
 "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntityType" : "GeoTypeID"
 abstract class "AbstractGeoBasinContext" <<reference-data>>
-"AbstractGeoContext" *-- "*" "AbstractGeoBasinContext" : "oneOf"
+"AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
 class "Basin" <<master-data>>
 "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
 "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAlias"
@@ -200,7 +200,7 @@ class "BasinType" <<reference-value>>
 "Basin" --> "1" "Basin" : "ParentBasinID"
 "AbstractGeoBasinContext" --> "1" "BasinType" : "GeoTypeID"
 abstract class "AbstractGeoFieldContext" <<reference-data>>
-"AbstractGeoContext" *-- "*" "AbstractGeoFieldContext" : "oneOf"
+"AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
 class "Field" <<master-data>>
 "AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
 "Field" *-- "*" "AbstractAliasNames" : "FieldNameAlias"

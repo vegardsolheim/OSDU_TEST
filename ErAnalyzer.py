@@ -95,7 +95,7 @@ class ErAnalyzer(object):
         self.__add_compositions(diagram, entity)
         self.__add_relations(diagram, entity)
 
-        diagram.append('@enduml')
+        diagram.extend(self.__puml_postlude())
 
         e_path = Utility.get_authoring_path(entity)
         path = Utility.get_target_path(e_path, Constants.ER_FOLDER[0])
@@ -110,10 +110,31 @@ class ErAnalyzer(object):
                 '    BackgroundColor<<reference-data>> LightSteelBlue',
                 '    BackgroundColor<<reference-value>> Turquoise',
                 '    BackgroundColor<<error>> Red',
+                '    packageStyle rectangle',
                 '}',
+                'package "{} Entity" <<rectangle>>'.format(entity),
+                '{',
                 self.__class_definition(entity),
                 'note top of "{}" : Class evaluated\\nin this E-R diagram'.format(entity)
                 ]
+
+    @staticmethod
+    def __puml_postlude():
+        return [
+            '}',
+            'package "Legend"  <<rectangle>> #EEEEEE {',
+            '   class MasterDataEntity <<master-data>>',
+            '   class WorkProductComponent <<work-product-component>>',
+            '   abstract class AbstractEntity <<reference-data>>',
+            '   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\\nis composed of one\\nAbstractEntity',
+            '   WorkProductComponent *- "*" AbstractEntity : ' +
+            'WorkProductComponent\\nis composed of many\\nAbstractEntities',
+            '   MasterDataEntity "1" <-- WorkProductComponent : Relationship\\nto one',
+            '   class UnspecifiedEntity <<any-group-type>>',
+            '   WorkProductComponent --> "*" UnspecifiedEntity : Relationship\\nto many',
+            '}',
+            '@enduml'
+        ]
 
     def __add_compositions(self, diagram, entity):
         for dep in self.entity_dependencies[entity]['dependencies']:
