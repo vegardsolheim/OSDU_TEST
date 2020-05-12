@@ -273,21 +273,21 @@
     ],
     "relations": [
       {
-        "cardinality": "*",
+        "cardinality": "1",
         "name": "oneOf",
         "targetEntity": "AbstractGeoPoliticalContext",
         "targetGroup": "reference-data",
         "type": "composition"
       },
       {
-        "cardinality": "*",
+        "cardinality": "1",
         "name": "oneOf",
         "targetEntity": "AbstractGeoBasinContext",
         "targetGroup": "reference-data",
         "type": "composition"
       },
       {
-        "cardinality": "*",
+        "cardinality": "1",
         "name": "oneOf",
         "targetEntity": "AbstractGeoFieldContext",
         "targetGroup": "reference-data",
@@ -2426,8 +2426,8 @@
         "type": "relation"
       },
       {
-        "cardinality": "1",
-        "name": "GeoContext",
+        "cardinality": "*",
+        "name": "GeoContexts",
         "targetEntity": "AbstractGeoContext",
         "targetGroup": "reference-data",
         "type": "composition"
