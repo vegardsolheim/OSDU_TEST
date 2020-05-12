@@ -10,10 +10,10 @@ The changes are based on an analysis prepared by Thomas Gehrmann published on
 1. added a non-WGS 84 GeoJSON version as `AbstractAnyCrsFeatureCollection` 
   [markdown](../../E-R/reference-data/AbstractAnyCrsFeatureCollection.md),
   [schema](AbstractAnyCrsFeatureCollection.json)
-1. Changes to `AbstractSpatialLocation` :
-    1. add two new properties to `AbstractSpatialLocation` 
-       [markdown](../../E-R/reference-data/AbstractSpatialLocation.md), 
-       [schema](AbstractSpatialLocation.json):
+1. Changes to `AbstractSpatialLocation` 
+  ([markdown](../../E-R/reference-data/AbstractSpatialLocation.md), 
+  [schema](AbstractSpatialLocation.json)):
+    1. add two new properties to `AbstractSpatialLocation`:
        1. `OriginalCoordinates` referring to `AbstractAnyCrsFeatureCollection` to hold data in
            their original spatial context;
        1. `Wgs84Coordinates` referring to `AbstractFeatureCollection` to hold normalized
