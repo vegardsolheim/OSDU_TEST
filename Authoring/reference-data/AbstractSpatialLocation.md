@@ -3,7 +3,7 @@
 The changes are based on an analysis prepared by Thomas Gehrmann published on 
 [OSDU's Slack channel for geomatics](https://opensdu.slack.com/files/ULQSRA3CK/F012SQ1MHL7/spatialgeometry.pdf).
 
-Changes:
+## Changes
 1. added the GeoJSON schema as `AbstracteFeatureCollection` 
   ([markdown](../../E-R/reference-data/AbstractFeatureCollection.md),
   [schema](AbstractFeatureCollection.json))
@@ -30,3 +30,27 @@ Changes:
       
 ## E-R diagram for `AbstractSpatialLocation`
 ![](../../E-R/reference-data/AbstractSpatialLocation.png)
+
+## Open Questions
+* Contrary to the recommendation in the 
+  [analysis](https://opensdu.slack.com/files/ULQSRA3CK/F012SQ1MHL7/spatialgeometry.pdf) the 
+  `SpatialLocationCoordinatesDate` has not been moved into the `AbstractAnyCrsFeatureCollection`. 
+  This is due to the unclear usage pattern **In which operation is the epoch required?** 
+  * Case 1: vintage WGS 84 measurements require the correct epoch to be transformed to the local
+    datum. Being based on WGS 84 means that the data are transported by standard GeoJSON, 
+    which doesn't carry the epoch.
+  * Case 2: data based on local datum need to be transformed to normalized coordinates based on
+    WGS 84 using today's epoch and not the original epoch (acquisition time).
+* Combinations of shape types (`Point`, `MultiPoint`, `LineString`, `MultiLineString`, `Polygon`, 
+  `MultiPolygon`): 
+  During the meeting it was mentioned that many downstream processes require homogeneous types. 
+  * Also the latest GeoJSON standard discourages the use of GeometryCollection. 
+  * However, it is still possible to combine multiple `Features` with different types in he same 
+    `FeatureCollection`. Would it be better to standardize on a single `Feature` instead of a 
+    `FeatureCollection`?
+* 'Constant' elevation - is there a use case for 2-dimensional geometries, which have a constant
+  elevation?
+* Height versus elevation: Is is acceptable to require that the 3rd coordinate (vertical) is 
+  in reference to the vertical CRS in the compound CRS associated with the geometry? This is
+  carried conversion-ready in the `AbstractAnyCrsFeatureCollection.persistableReferenceCRS` and
+  as catalog reference in `VerticalCRSID`.  
