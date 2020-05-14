@@ -2,7 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractGeoProspectContext/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractGeoProspectContext",
-  "description": "A single, typed Prospect entity reference, which is aggregated by AbstractGeoContext.",
+  "description": "A single, typed Prospect entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties.",
   "type": "object",
   "properties": {
     "ProspectID": {
@@ -12,7 +12,7 @@
     },
     "GeoTypeID": {
       "type": "string",
-      "description": "The kind of ProspectType reference for application convenience.",
+      "description": "The ProspectType reference of the Prospect (via ProspectID) for application convenience.",
       "pattern": "srn:reference-data/ProspectType:[^:]+:[0-9]*$"
     }
   }

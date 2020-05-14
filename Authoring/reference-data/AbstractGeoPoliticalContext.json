@@ -2,7 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractGeoPoliticalContext/1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractGeoPoliticalContext",
-  "description": "A single, typed geo-political entity reference, which is aggregated by AbstractGeoContext.",
+  "description": "A single, typed geo-political entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties.",
   "type": "object",
   "properties": {
     "GeoPoliticalEntityID": {
@@ -12,7 +12,7 @@
     },
     "GeoTypeID": {
       "type": "string",
-      "description": "The kind of area such as Country or Block, duplicated here from GeoPoliticalEntity object for application convenience.",
+      "description": "The GeoPoliticalEntityType reference of the GeoPoliticalEntity (via GeoPoliticalEntityID) for application convenience.",
       "pattern": "srn:reference-data/GeoPoliticalEntityType:[^:]+:[0-9]*$"
     }
   }
