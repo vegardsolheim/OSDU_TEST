@@ -29,9 +29,21 @@ abstract class "AbstractGeoFieldContext" <<reference-data>>
 class "Field" <<master-data>>
 "AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
 "Field" *-- "*" "AbstractAliasNames" : "FieldNameAlias"
+abstract class "AbstractGeoPlayContext" <<reference-data>>
+class "Play" <<master-data>>
+"AbstractGeoPlayContext" --> "1" "Play" : "PlayID"
+"Play" *-- "*" "AbstractAliasNames" : "PlayNameAlias"
+"Play" --> "1" "Play" : "ParentPlayID"
+abstract class "AbstractGeoProspectContext" <<reference-data>>
+class "Prospect" <<master-data>>
+"AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
+"Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAlias"
+"Prospect" --> "1" "Prospect" : "ParentProspectID"
 "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
 "AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
 "AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
+"AbstractGeoContext" *-- "1" "AbstractGeoPlayContext" : "oneOf"
+"AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>
