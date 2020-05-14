@@ -11,6 +11,7 @@
       "pattern": "srn:master-data/Play:[^:]+:[0-9]*$"
     },
     "GeoTypeID": {
+      "type": "string",
       "description": "The kind of PlayType reference for application convenience.",
       "pattern": "srn:reference-data/PlayType:[^:]+:[0-9]*$"
     }

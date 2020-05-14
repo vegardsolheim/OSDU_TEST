@@ -8,7 +8,7 @@ or many geographic contexts. A geographic context is one of:
   which was previously a nested array item of `GeoContext` property. The 
   `GeoPoliticalEntityTypeID` is renamed to `GeoType`.
 * `AbstractGeoBasinContext` 
-  ([markdown](../../E-R/reference-data/AbstractGeoBasinContext.md)
+  ([markdown](../../E-R/reference-data/AbstractGeoBasinContext.md),
   [schema](AbstractGeoBasinContext.json)), modelled after
   `AbstractGeoPoliticalContext` using the [BasinType](BasinType.json) as
   `GeoType`.
@@ -16,13 +16,26 @@ or many geographic contexts. A geographic context is one of:
   ([markdown](../../E-R/reference-data/AbstractGeoFieldContext.md), 
   [schema](AbstractGeoFieldContext.json)) using a constant
   as `GeoType`.
+* `AbstractGeoPlayContext` 
+  ([markdown](../../E-R/reference-data/AbstractGeoPlayContext.md),
+  [schema](AbstractGeoPlayContext.json)), modelled after
+  `AbstractGeoPoliticalContext` using the [PlayType](PlayType.json) as
+  `GeoType`.
+* `AbstractGeoProspectContext` 
+  ([markdown](../../E-R/reference-data/AbstractGeoProspectContext.md),
+  [schema](AbstractGeoProspectContext.json)), modelled after
+  `AbstractGeoPoliticalContext` using the [ProspectType](ProspectType.json) as
+  `GeoType`.
   
 The obscure naming is intended to group the abstract definitions together 
 when alphabetically sorted.
 
-The usage of explicit schema fragments is motivated by supporting code 
-generators. This way the structures can be referred to by named 'classes' 
-in code and other schemas.
+The usage of explicit schema fragments is motivated by 
+1. supporting code generators. This way the structures can be referred to by 
+   named 'classes' in code and other schemas.
+1. The typed GeoPoliticalEntity, Basin, Field, Prospect, Play are **paired** 
+   with an appropriate type; this is impossible via patterns - with patterns it
+   would be possible to combine a BasinID with a PlayTypeID.
 
 ## E-R for `AbstractGeoContext`
 ![E-R AbstractGeoContext](../../E-R/reference-data/AbstractGeoContext.png)
@@ -32,9 +45,14 @@ The `SeismicTraceData` entity definition
 ([schema](../work-product-component/SeismicTraceData.json))
 has been prepared as example:
 ```json
-"GeoContext": {
-  "description": "List of area names which provide geographic context to the WPC.  This may include multiple types or multiple values of the same type.",
-  "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractGeoContext/1"
+{
+  "GeoContexts": {
+    "description": "List of area names which provide geographic context to the WPC.  This may include multiple types or multiple values of the same type.",
+    "type": "array",
+    "items": {
+      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractGeoContext/1"
+    }
+  }
 }
 ``` 
 

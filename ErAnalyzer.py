@@ -306,15 +306,12 @@ class Report(object):
 
     def __process_schema_type(self, all_properties, cumulative_name, parent_schema, parent_type, required, schema):
         typ = schema.get('type', None)
-        if typ in self.BASE_TYPES:
+        if typ in self.BASE_TYPES or 'const' in schema:
             info = self.__compose_info(cumulative_name, parent_type, schema, parent_schema, required)
             all_properties.append(info)
         elif 'array' == typ:
             items = schema['items']
             self.__process_schema(items, cumulative_name + '[]', all_properties, parent_type, schema, required=required)
-        elif 'const' in schema:
-            info = self.__compose_info(cumulative_name, parent_type, schema, parent_schema, required)
-            all_properties.append(info)
 
     def __process_schema_properties(self, all_properties, cumulative_name, parent_type, schema):
         required = schema.get('required', None)

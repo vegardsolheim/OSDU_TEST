@@ -9,8 +9,10 @@ BasinID|[AbstractGeoBasinContext](AbstractGeoBasinContext.md)|string|optional|Ba
 GeoTypeID|[AbstractGeoBasinContext](AbstractGeoBasinContext.md)|string|optional|Geo Type Id|High level classification of the geological characteristics of the Basin; for example, Foothills, Active Margin, Passive Margin, etc.|srn:reference-data/BasinType:[^:]+:[0-9]*$|(No format)|(No example)
 FieldID|[AbstractGeoFieldContext](AbstractGeoFieldContext.md)|string|optional|Field Id|Reference to Field.|srn:master-data/Field:[^:]+:[0-9]*$|(No format)|(No example)
 GeoTypeID|[AbstractGeoFieldContext](AbstractGeoFieldContext.md)|const string|optional|Geo Type Id|The fixed type Field for this AbstractGeoFieldContext.|Field|(No format)|Field
-PlayID|AbstractGeoPlayContext|string|optional|Play Id|Reference to the play.|srn:master-data/Play:[^:]+:[0-9]*$|(No format)|(No example)
-ProspectID|AbstractGeoProspectContext|string|optional|Prospect Id|Reference to the prospect.|srn:master-data/Prospect:[^:]+:[0-9]*$|(No format)|(No example)
+PlayID|[AbstractGeoPlayContext](AbstractGeoPlayContext.md)|string|optional|Play Id|Reference to the play.|srn:master-data/Play:[^:]+:[0-9]*$|(No format)|(No example)
+GeoTypeID|[AbstractGeoPlayContext](AbstractGeoPlayContext.md)|string|optional|Geo Type Id|The kind of PlayType reference for application convenience.|srn:reference-data/PlayType:[^:]+:[0-9]*$|(No format)|(No example)
+ProspectID|[AbstractGeoProspectContext](AbstractGeoProspectContext.md)|string|optional|Prospect Id|Reference to the prospect.|srn:master-data/Prospect:[^:]+:[0-9]*$|(No format)|(No example)
+GeoTypeID|[AbstractGeoProspectContext](AbstractGeoProspectContext.md)|string|optional|Geo Type Id|The kind of ProspectType reference for application convenience.|srn:reference-data/ProspectType:[^:]+:[0-9]*$|(No format)|(No example)
  
 [Back to Overview README](../README.md)
  
