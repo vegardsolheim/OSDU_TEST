@@ -1,7 +1,7 @@
 # AbstractGeoContext
 
-The [AbstractGeoContext](AbstractGeoContext.json) structure aggregates none 
-or many geographic contexts. A geographic context is one of:
+The [AbstractGeoContext](AbstractGeoContext.json) structure contains one 
+type of specific geographic contexts. These types of geographic context are defined:
 * `AbstractGeoPoliticalContext`, 
   ([markdown](../../E-R/reference-data/AbstractGeoPoliticalContext.md), 
   [schema](AbstractGeoPoliticalContext.json)), 
@@ -26,8 +26,11 @@ or many geographic contexts. A geographic context is one of:
   [schema](AbstractGeoProspectContext.json)), modelled after
   `AbstractGeoPoliticalContext` using the [ProspectType](ProspectType.json) as
   `GeoType`.
-  
-The obscure naming is intended to group the abstract definitions together 
+
+Entities will have a property `GeoContexts`, which is an array of 
+`AbstractGeoContext` items; see also a usage example below.
+
+The slightly obscure naming is intended to group the abstract definitions together 
 when alphabetically sorted.
 
 The usage of explicit schema fragments is motivated by 
@@ -44,6 +47,7 @@ The usage of explicit schema fragments is motivated by
 The `SeismicTraceData` entity definition
 ([schema](../work-product-component/SeismicTraceData.json))
 has been prepared as example:
+
 ```json
 {
   "GeoContexts": {
