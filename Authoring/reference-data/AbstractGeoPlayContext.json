@@ -1,0 +1,18 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractGeoPlayContext/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractGeoPlayContext",
+  "description": "A single, typed Play entity reference, which is aggregated by AbstractGeoContext.",
+  "type": "object",
+  "properties": {
+    "PlayID": {
+      "type": "string",
+      "description": "Reference to the play.",
+      "pattern": "srn:master-data/Play:[^:]+:[0-9]*$"
+    },
+    "GeoTypeID": {
+      "description": "The kind of PlayType reference for application convenience.",
+      "pattern": "srn:reference-data/PlayType:[^:]+:[0-9]*$"
+    }
+  }
+}

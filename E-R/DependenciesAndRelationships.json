@@ -269,7 +269,9 @@
     "dependencies": [
       "AbstractGeoPoliticalContext",
       "AbstractGeoBasinContext",
-      "AbstractGeoFieldContext"
+      "AbstractGeoFieldContext",
+      "AbstractGeoPlayContext",
+      "AbstractGeoProspectContext"
     ],
     "relations": [
       {
@@ -292,6 +294,20 @@
         "targetEntity": "AbstractGeoFieldContext",
         "targetGroup": "reference-data",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "oneOf",
+        "targetEntity": "AbstractGeoPlayContext",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "oneOf",
+        "targetEntity": "AbstractGeoProspectContext",
+        "targetGroup": "reference-data",
+        "type": "composition"
       }
     ]
   },
@@ -303,6 +319,25 @@
         "name": "FieldID",
         "targetEntity": "Field",
         "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "AbstractGeoPlayContext": {
+    "dependencies": [],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "PlayID",
+        "targetEntity": "Play",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "GeoTypeID",
+        "targetEntity": "PlayType",
+        "targetGroup": "reference-data",
         "type": "relation"
       }
     ]
@@ -321,6 +356,25 @@
         "cardinality": "1",
         "name": "GeoTypeID",
         "targetEntity": "GeoPoliticalEntityType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "AbstractGeoProspectContext": {
+    "dependencies": [],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "ProspectID",
+        "targetEntity": "Prospect",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "GeoTypeID",
+        "targetEntity": "ProspectType",
         "targetGroup": "reference-data",
         "type": "relation"
       }
