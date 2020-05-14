@@ -1684,6 +1684,48 @@
       }
     ]
   },
+  "Play": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "PlayNameAlias",
+        "targetEntity": "AbstractAliasNames",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "PlayTypeID",
+        "targetEntity": "PlayType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentPlayID",
+        "targetEntity": "Play",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "PlayType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "",
+        "targetEntity": "AbstractReferenceType",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      }
+    ]
+  },
   "ProcessingParameterType": {
     "dependencies": [
       "AbstractReferenceType"
@@ -1755,6 +1797,48 @@
     ]
   },
   "PropertyNameType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "",
+        "targetEntity": "AbstractReferenceType",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      }
+    ]
+  },
+  "Prospect": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "ProspectNameAlias",
+        "targetEntity": "AbstractAliasNames",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ProspectTypeID",
+        "targetEntity": "ProspectType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentProspectID",
+        "targetEntity": "Prospect",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "ProspectType": {
     "dependencies": [
       "AbstractReferenceType"
     ],
