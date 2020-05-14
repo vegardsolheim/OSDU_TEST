@@ -292,17 +292,19 @@ class Report(object):
             elif 'type' in schema or 'const' in schema:
                 self.__process_schema_type(all_properties, cumulative_name, parent_schema, parent_type, required,
                                            schema)
-            elif 'allOf' in schema:
-                for item in schema['allOf']:
-                    self.__process_schema(item, cumulative_name, all_properties, parent_type, required=required)
-            elif 'oneOf' in schema:
-                for item in schema['oneOf']:
-                    self.__process_schema(item, cumulative_name, all_properties, parent_type, required=required)
+            elif 'allOf' in schema or 'oneOf' in schema or 'anyOf' in schema:
+                self.__process_schema_of(all_properties, cumulative_name, parent_type, required, schema)
             elif '$ref' in schema:
                 ref_schema = self.__get_referenced_schema(schema['$ref'])
                 if ref_schema is not None:
                     parent_type = self.__get_referenced_entity(schema['$ref'])
                     self.__process_schema(ref_schema, cumulative_name, all_properties, parent_type, required=required)
+
+    def __process_schema_of(self, all_properties, cumulative_name, parent_type, required, schema):
+        for what_of in ['allOf', 'anyOf', 'oneOf']:
+            if what_of in schema:
+                for item in schema[what_of]:
+                    self.__process_schema(item, cumulative_name, all_properties, parent_type, required=required)
 
     def __process_schema_type(self, all_properties, cumulative_name, parent_schema, parent_type, required, schema):
         typ = schema.get('type', None)
