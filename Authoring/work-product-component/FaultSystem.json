@@ -206,7 +206,7 @@
               "InterpreterID": {
                 "description": "The person or team who interpreted the fault data.",
                 "type": "string",
-                "pattern": "srn:reference-data/[Person|Organisation]:[^:]+:[0-9]*$"
+                "pattern": "srn:master-data/Organisation:[^:]+:[0-9]*$"
               }
             }
           }

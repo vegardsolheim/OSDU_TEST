@@ -6,33 +6,33 @@
   "type": "object",
   "properties": {
     "PlayID": {
-      "description": "A system generated unique identifier.",
+      "description": "System generated unique identifer for a Play.",
       "type": "string"
     },
     "PlayName": {
-      "description": "Name of the play.",
+      "description": "Preferred name for a Play.",
       "type": "string"
     },
     "PlayNameAlias": {
-      "description": "Alternative names, including historical, by which this play is/has been known.",
+      "description": "Set of alternative names for a Play.",
       "type": "array",
       "items": {
         "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAliasNames/1"
       }
     },
     "PlayDescription": {
-      "description": "A textual description of the play.",
+      "description": "Textual description about a Play.",
       "type": "string"
     },
-    "PlayTypeID": {
-      "description": "High level classification of the geological characteristics of the play; for example, carbonates, clastics, shale gas, etc.",
+    "EffectiveDate": {
+      "description": "Date when a Play goes into effect.",
       "type": "string",
-      "pattern": "srn:reference-data/PlayType:[^:]+:[0-9]*$"
+      "format": "date-time"
     },
-    "ParentPlayID": {
-      "description": "Identifier of the parent Play",
+    "TerminationDate": {
+      "description": "Date when a Play is no longer in effect.",
       "type": "string",
-      "pattern": "srn:master-data/Play:[^:]+:[0-9]*"
+      "format": "date-time"
     }
   }
 }
