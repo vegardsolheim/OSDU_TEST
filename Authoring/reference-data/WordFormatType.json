@@ -1,0 +1,15 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/WordFormatType/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WordFormatType",
+  "description": "Reference data for primitive data format types which describe the computer interpretation of a storage word, such as Integer, Float.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://schema.osdu.opengroup.org/json/swps/reference-data/AbstractReferenceType/1"
+    }
+  ]
+}
+
+
+
