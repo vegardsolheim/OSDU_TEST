@@ -18,7 +18,6 @@ abstract class "AbstractAliasNames" <<reference-data>>
 class "Organisation" <<master-data>>
 "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
 "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
-"Play" --> "1" "Play" : "ParentPlayID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

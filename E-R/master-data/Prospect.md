@@ -1,5 +1,5 @@
 # Prospect
-A named area or location, likely containing commercial deposits of a mineral, that is a candidate for extraction.  This normally means a drillable location.
+A named area or location, likely containing commercial deposits of a mineral, that is a candidate for extraction.  This normally means a candidate drilling location..
  
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----
@@ -29,16 +29,16 @@ PersistableReferences[].Uncertainty|[AbstractMetaItem](../reference-data/Abstrac
 Source| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|srn:master-data/Organisation:[A-Za-z0-9-]+:[0-9]*|(No format)|(No example)
 ExistenceKind| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?.|(No pattern)|(No format)|(No example)
 LicenseState| |string|optional|License State|Indicates what kind of ownership Company has over data.|(No pattern)|(No format)|(No example)
-Data.ProspectID| |string|optional|Prospect Id|A system generated unique identifier.|(No pattern)|(No format)|(No example)
-Data.ProspectName| |string|optional|Prospect Name|Name of the prospect.|(No pattern)|(No format)|(No example)
+Data.ProspectID| |string|optional|Prospect Id|System generated unique identifer for a Prospect.|(No pattern)|(No format)|(No example)
+Data.ProspectName| |string|optional|Prospect Name|Preferred name for a Prospect, which may or may not coincide with a well or field.|(No pattern)|(No format)|(No example)
 Data.ProspectNameAlias[].AliasName|[AbstractAliasNames](../reference-data/AbstractAliasNames.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No example)
 Data.ProspectNameAlias[].AliasNameTypeID|[AbstractAliasNames](../reference-data/AbstractAliasNames.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|srn:reference-data/AliasNameType:[^:]+:[0-9]*|(No format)|(No example)
 Data.ProspectNameAlias[].DefinitionOrganisationID|[AbstractAliasNames](../reference-data/AbstractAliasNames.md)|string|optional|Definition Organisation Id|Organisation that provided the name (the source).|srn:master-data/Organisation:[^:]+:[0-9]*|(No format)|(No example)
 Data.ProspectNameAlias[].EffectiveDateTime|[AbstractAliasNames](../reference-data/AbstractAliasNames.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No example)
 Data.ProspectNameAlias[].TerminationDateTime|[AbstractAliasNames](../reference-data/AbstractAliasNames.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No example)
-Data.ProspectDescription| |string|optional|Prospect Description|A textual description of the Prospect.|(No pattern)|(No format)|(No example)
-Data.ProspectTypeID referring to [ProspectType](../reference-data/ProspectType.md)| |string|optional|Prospect Type Id|High level classification of the prospect.|srn:reference-data/ProspectType:[^:]+:[0-9]*$|(No format)|(No example)
-Data.ParentProspectID referring to [Prospect](Prospect.md)| |string|optional|Parent Prospect Id|Identifier of the parent prospect|srn:master-data/Prospect:[^:]+:[0-9]*|(No format)|(No example)
+Data.ProspectDescription| |string|optional|Prospect Description|Textual description about a Prospect.|(No pattern)|(No format)|(No example)
+Data.EffectiveDate| |string|optional|Effective Date|Date when a Prospect goes into effect.|(No pattern)|date-time|(No example)
+Data.TerminationDate| |string|optional|Termination Date|Date when a Prospect is no longer in effect.|(No pattern)|date-time|(No example)
  
 [Back to Overview README](../README.md)
  

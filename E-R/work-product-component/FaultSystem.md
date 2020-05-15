@@ -108,7 +108,7 @@ Data.Faults[].FaultNetSlipNumberUOM| |string|optional|Fault Net Slip Number Uom|
 Data.Faults[].StratigraphicFaultOffset| |number|optional|Stratigraphic Fault Offset|Maximum vertical offset of faulted strata.|(No pattern)|(No format)|(No example)
 Data.Faults[].StratigraphicFaultOffsetUOM| |string|optional|Stratigraphic Fault Offset Uom|ID of the Unit of Measure of the StratigraphicFaultOffset|srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$|(No format)|(No example)
 Data.Faults[].Remark| |string|optional|Remark|Optional comment|(No pattern)|(No format)|(No example)
-Data.Faults[].InterpreterID| |string|optional|Interpreter Id|The person or team who interpreted the fault data.|srn:reference-data/[Person&#124;Organisation]:[^:]+:[0-9]*$|(No format)|(No example)
+Data.Faults[].InterpreterID| |string|optional|Interpreter Id|The person or team who interpreted the fault data.|srn:master-data/Organisation:[^:]+:[0-9]*$|(No format)|(No example)
  
 [Back to Overview README](../README.md)
  

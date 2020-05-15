@@ -1158,15 +1158,8 @@
       {
         "cardinality": "*",
         "name": "Faults.InterpreterID",
-        "targetEntity": "Person",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "Faults.InterpreterID",
         "targetEntity": "Organisation",
-        "targetGroup": "reference-data",
+        "targetGroup": "master-data",
         "type": "relation"
       }
     ]
@@ -1261,6 +1254,20 @@
     ]
   },
   "GeologicalFormation": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "",
+        "targetEntity": "AbstractReferenceType",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      }
+    ]
+  },
+  "HeaderKeyName": {
     "dependencies": [
       "AbstractReferenceType"
     ],
@@ -1749,20 +1756,6 @@
         "targetEntity": "AbstractAliasNames",
         "targetGroup": "reference-data",
         "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "PlayTypeID",
-        "targetEntity": "PlayType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ParentPlayID",
-        "targetEntity": "Play",
-        "targetGroup": "master-data",
-        "type": "relation"
       }
     ]
   },
@@ -1875,20 +1868,6 @@
         "targetEntity": "AbstractAliasNames",
         "targetGroup": "reference-data",
         "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "ProspectTypeID",
-        "targetEntity": "ProspectType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ParentProspectID",
-        "targetEntity": "Prospect",
-        "targetGroup": "master-data",
-        "type": "relation"
       }
     ]
   },
@@ -3453,6 +3432,20 @@
         "cardinality": "*",
         "name": "WellboreTrajectoryTypeNameAlias",
         "targetEntity": "AbstractAliasNames",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      }
+    ]
+  },
+  "WordFormatType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "",
+        "targetEntity": "AbstractReferenceType",
         "targetGroup": "reference-data",
         "type": "composition"
       }
