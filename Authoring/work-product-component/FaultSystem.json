@@ -63,7 +63,7 @@
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "srn:reference-data/Basin:[^:]+:[0-9]*$"
+            "pattern": "srn:master-data/Basin:[^:]+:[0-9]*$"
           }
         },
         "PlayID": {
@@ -71,7 +71,7 @@
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "srn:reference-data/Play:[^:]+:[0-9]*$"
+            "pattern": "srn:master-data/Play:[^:]+:[0-9]*$"
           }
         },
         "ProspectID": {
@@ -79,7 +79,7 @@
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "srn:reference-data/Prospect:[^:]+:[0-9]*$"
+            "pattern": "srn:master-data/Prospect:[^:]+:[0-9]*$"
           }
         },
         "SeismicDomainTypeID": {

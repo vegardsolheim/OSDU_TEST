@@ -1096,21 +1096,21 @@
         "cardinality": "*",
         "name": "BasinID",
         "targetEntity": "Basin",
-        "targetGroup": "reference-data",
+        "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
         "name": "PlayID",
         "targetEntity": "Play",
-        "targetGroup": "reference-data",
+        "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
         "name": "ProspectID",
         "targetEntity": "Prospect",
-        "targetGroup": "reference-data",
+        "targetGroup": "master-data",
         "type": "relation"
       },
       {
@@ -1663,7 +1663,7 @@
         "cardinality": "1",
         "name": "ReferenceWellTrajectoryID",
         "targetEntity": "WellboreTrajectory",
-        "targetGroup": "work-product",
+        "targetGroup": "work-product-component",
         "type": "relation"
       },
       {
