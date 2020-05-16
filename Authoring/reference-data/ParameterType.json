@@ -18,7 +18,7 @@
         "DefaultUnitOfMeasureID": {
           "description": "The unit of measure for quantity.",
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
         },
         "ParameterTypeDefaultValueQuantity": {
           "description": "This generic data element represents a parameterized numeric value.",
