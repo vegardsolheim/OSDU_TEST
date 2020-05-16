@@ -16,13 +16,13 @@
       "properties": {
         "WellboreID": {
           "type": "string",
-          "pattern": "srn:<namespace>:master-data\\/Wellbore:[^/:]+(:[0-9]+)?$",
+          "pattern": "srn:<namespace>:master-data\\/Wellbore:[^:]+:[0-9]*$",
           "description": "The Wellbore where the Well Log Work Product Component was recorded"
         },
         "WellLogTypeID": {
           "description": "Well Log Type short Description such as Raw; Evaluated; Composite;....",
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/LogType:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/LogType:[^:]+:[0-9]*$"
         },
         "TopMeasuredDepth": {
           "description": "OSDU Native Top Measured Depth of the Well Log - will be updated",
@@ -33,7 +33,7 @@
             },
             "UnitOfMeasure": {
               "type": "string",
-              "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^/:]+(:[0-9]+)?$"
+              "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
             }
           }
         },
@@ -46,14 +46,14 @@
             },
             "UnitOfMeasure": {
               "type": "string",
-              "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^/:]+(:[0-9]+)?$"
+              "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
             }
           }
         },
         "ServiceCompanyID": {
           "description": "Service Company ID",
           "type": "string",
-          "pattern": "srn:<namespace>:master-data\\/Organisation:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
         },
         "LogSource": {
           "description": "OSDU Native Log Source - will be updated for later releases - not to be used yet ",
@@ -168,12 +168,12 @@
               "DepthUnit": {
                 "description": "Unit of Measure for Top and Base depth",
                 "type": "string",
-                "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^/:]+(:[0-9]+)?$"
+                "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
               },
               "CurveUnit": {
                 "description": "Unit of Measure for the Log Curve",
                 "type": "string",
-                "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^/:]+(:[0-9]+)?$"
+                "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
               },
               "Mnemonic": {
                 "description": "The Mnemonic of the Log Curve is the value as received either from Raw Providers or from Internal Processing team ",
@@ -182,22 +182,22 @@
               "LogCurveTypeID": {
                 "description": "The SRN of the Log Curve Type - which is the standard mnemonic chosen by the company - OSDU provides an initial list",
                 "type": "string",
-                "pattern": "srn:<namespace>:reference-data\\/LogCurveType:[^/:]+(:[0-9]+)?$"
+                "pattern": "srn:<namespace>:reference-data\\/LogCurveType:[^:]+:[0-9]*$"
               },
               "LogCurveBusinessValueID": {
                 "description": "The SRN of the Log Curve Business Value Type.",
                 "type": "string",
-                "pattern": "srn:<namespace>:reference-data\\/LogCurveBusinessValue:[^/:]+(:[0-9]+)?$"
+                "pattern": "srn:<namespace>:reference-data\\/LogCurveBusinessValue:[^:]+:[0-9]*$"
               },
               "LogCurveMainFamilyID": {
                 "description": "The SRN of the Log Curve Main Family Type - which is the Geological Physical Quantity measured - such as porosity.",
                 "type": "string",
-                "pattern": "srn:<namespace>:reference-data\\/LogCurveMainFamily:[^/:]+(:[0-9]+)?$"
+                "pattern": "srn:<namespace>:reference-data\\/LogCurveMainFamily:[^:]+:[0-9]*$"
               },
               "LogCurveFamilyID": {
                 "description": "The SRN of the Log Curve Family - which is the detailed Geological Physical Quantity Measured - such as neutron porosity",
                 "type": "string",
-                "pattern": "srn:<namespace>:reference-data\\/LogCurveFamily:[^/:]+(:[0-9]+)?$"
+                "pattern": "srn:<namespace>:reference-data\\/LogCurveFamily:[^:]+:[0-9]*$"
               }
             }
           }

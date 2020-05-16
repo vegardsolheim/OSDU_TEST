@@ -17,12 +17,12 @@
         "ParentWellboreId": {
           "type": "string",
           "description": "Identifier of the wellbore the Component is standing in.",
-          "pattern": "srn:<namespace>:master-data\\/Wellbore:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:master-data\\/Wellbore:[^:]+:[0-9]*$"
         },
         "ParentAssemblyId": {
           "type": "string",
           "description": "Identifier of the Assembly the component is taking part on.",
-          "pattern": "srn:<namespace>:work-product-component\\/TubularAssembly:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:work-product-component\\/TubularAssembly:[^:]+:[0-9]*$"
         },
         "Source": {
           "description": "The individual, company, state, or government agency designated as the source of information for this row.",
@@ -48,7 +48,7 @@
         "TubularComponentNominalSizeUOM": {
           "description": "UOM for Tubular Component Nominal Size",
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
         },
         "TubularComponentNominalWeight": {
           "description": "Nominal weight of the component.",
@@ -57,7 +57,7 @@
         "TubularComponentNominalWeightUOM": {
           "description": "UOM for Tubular Component Nominal Weight",
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
         },
         "TubularComponentLength": {
           "description": "Total Length of the component",
@@ -66,7 +66,7 @@
         "TubularComponentLengthUOM": {
           "description": "UOM for Tubular Component Length",
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
         },
         "MaximumOuterDiameter": {
           "description": "This is the maximum outer diameter of the component.",
@@ -75,7 +75,7 @@
         "MaximumOuterDiameterUOM": {
           "description": "UOM for Maximum outer Diameter",
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
         },
         "DriftDiameter": {
           "description": "The drift diameter is the inside diameter (ID) that the pipe manufacturer guarantees per specifications. Note that the nominal inside diameter is not the same as the drift diameter but is always slightly larger. The drift diameter is used by the well planner to determine what size tools or casing strings can later be run through the casing, whereas the nominal inside diameter is used for fluid volume calculations such as mud circulating times and cement slurry placement calculations.",
@@ -84,7 +84,7 @@
         "DriftDiameterUOM": {
           "description": "UOM for Drift Diameter",
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
         },
         "InnerDiameter": {
           "description": "Nominal inner diameter of the component.",
@@ -93,32 +93,32 @@
         "InnerDiameterUOM": {
           "description": "UOM for Inner Diameter",
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
         },
         "ManufacturerId": {
           "type": "string",
           "description": "Unique identifier for the manufacturer of this equipment.",
-          "pattern": "srn:<namespace>:master-data\\/Organisation:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
         },
         "SectionTypeId": {
           "description": "Identifier of the Section Type.",
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/SectionType:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/SectionType:[^:]+:[0-9]*$"
         },
         "TubularComponentTypeID": {
           "description": "Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular).",
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/TubularComponentType:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/TubularComponentType:[^:]+:[0-9]*$"
         },
         "TubularComponentMaterialTypeID": {
           "description": "Specifies the material type constituting the component.",
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/MaterialType:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/MaterialType:[^:]+:[0-9]*$"
         },
         "TubularComponentTubingGradeId": {
           "description": "Id of tubing grade - eg. the tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing.",
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/TubularComponentGrade:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/TubularComponentGrade:[^:]+:[0-9]*$"
         },
         "TubularComponentTubingGradeStrength": {
           "description": "The tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing.",
@@ -127,7 +127,7 @@
         "TubularComponentTubingGradeStrengthUOM": {
           "description": "UOM for Tubing Grade Strength of the Tubular Component",
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
         },
         "TubularComponentTubingStrength": {
           "description": "The axial load required to yield the pipe.",
@@ -136,7 +136,7 @@
         "TubularComponentTubingStrengthUOM": {
           "description": "UOM for Tubing Strength of the Tubular Component",
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
         },
         "PilotHoleSize": {
           "description": "Size of the Pilot Hole",
@@ -145,22 +145,22 @@
         "PilotHoleSizeUOM": {
           "description": "UOM for Pilot Hole Size",
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
         },
         "TubularComponentCollarTypeID": {
           "description": "ID of Reference Object for type of collar used to couple the tubular with another tubing string.",
           "type": "number",
-          "pattern": "srn:<namespace>:reference-data\\/TubularComponentCollarType:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/TubularComponentCollarType:[^:]+:[0-9]*$"
         },
         "TubularComponentTopConnectionTypeID": {
           "description": "Id of the Top Connection Type",
           "type": "number",
-          "pattern": "srn:<namespace>:reference-data\\/TubularComponentConnectionType:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/TubularComponentConnectionType:[^:]+:[0-9]*$"
         },
         "TubularComponentBottomConnectionTypeID": {
           "description": "Id of the Bottom Connection Type",
           "type": "number",
-          "pattern": "srn:<namespace>:reference-data\\/TubularComponentConnectionType:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/TubularComponentConnectionType:[^:]+:[0-9]*$"
         },
         "TubularComponentTopMD": {
           "description": "The measured depth of the top from the specific component",
@@ -173,7 +173,7 @@
         "MeasuredDepthUOM": {
           "description": "UOM for Top and Base MDs",
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
         },
         "TubularComponentTopReportedTVD": {
           "description": "Depth of the top of the component measured from the Well-Head",
@@ -194,7 +194,7 @@
         "TrueVerticalDepthUOM": {
           "description": "UOM for Top, Base, Packer and Shoe Reported TVDs",
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
         }
       }
     }

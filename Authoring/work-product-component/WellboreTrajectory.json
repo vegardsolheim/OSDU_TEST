@@ -17,12 +17,12 @@
         "ServiceCompanyID": {
           "type": "string",
           "description": "Name of the Survey Company",
-          "pattern": "srn:<namespace>:master-data\\/Organisation:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
         },
         "WellboreID": {
           "type": "string",
           "description": "Wellbore ID",
-          "pattern": "srn:<namespace>:master-data\\/Wellbore:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:master-data\\/Wellbore:[^:]+:[0-9]*$"
         },
         "TopDepthMD": {
           "type": "number",
@@ -31,17 +31,17 @@
         "TopDepthMDUnitID": {
           "type": "string",
           "description": "Unit of Measure of the Top Measured Depth",
-          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
         },
         "AzimuthReferenceType": {
           "type": "string",
           "description": "Azimuth Reference Type",
-          "pattern": "srn:<namespace>:reference-data\\/AzimuthReferenceType:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/AzimuthReferenceType:[^:]+:[0-9]*$"
         },
         "CalculationMethodType": {
           "type": "string",
           "description": "Calculation Method Type",
-          "pattern": "srn:<namespace>:reference-data\\/CalculationMethodType:[^/:]+(:[0-9]+)?$"
+          "pattern": "srn:<namespace>:reference-data\\/CalculationMethodType:[^:]+:[0-9]*$"
         },
         "CorrectionType": {
           "type": "string",
