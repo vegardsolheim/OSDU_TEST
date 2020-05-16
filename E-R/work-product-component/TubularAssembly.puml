@@ -5,62 +5,55 @@ skinparam class {
     BackgroundColor<<reference-data>> LightSteelBlue
     BackgroundColor<<reference-value>> Turquoise
     BackgroundColor<<error>> Red
+    packageStyle rectangle
 }
+package "TubularAssembly Entity" <<rectangle>>
+{
 class "TubularAssembly" <<work-product-component>>
 note top of "TubularAssembly" : Class evaluated\nin this E-R diagram
 abstract class "AbstractWPCGroupType" <<reference-value>>
 class "ArtefactRole" <<reference-data>>
 "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-abstract class "AbstractReferenceType" <<reference-value>>
-"ArtefactRole" *-- "1" "AbstractReferenceType" : ""
-abstract class "AbstractAliasNames" <<reference-data>>
-"AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
-class "AliasNameType" <<reference-value>>
-"AbstractAliasNames" --> "1" "AliasNameType" : "AliasNameTypeID"
-"AliasNameType" *-- "1" "AbstractReferenceType" : ""
-class "AliasNameTypeClass" <<reference-data>>
-"AliasNameType" --> "1" "AliasNameTypeClass" : "AliasNameTypeClassID"
-"AliasNameTypeClass" *-- "1" "AbstractReferenceType" : ""
-class "Organisation" <<master-data>>
-"AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
-"Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
-class "OrganisationType" <<reference-value>>
-"Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
-"OrganisationType" *-- "*" "AbstractAliasNames" : "OrganisationTypeNameAlias"
 class "File" <<file>>
 "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceTypeID"
-class "SchemaFormatType" <<reference-value>>
-"File" --> "1" "SchemaFormatType" : "SchemaFormatTypeID"
-"SchemaFormatType" *-- "1" "AbstractReferenceType" : ""
-class "EncodingFormatType" <<reference-value>>
-"File" --> "1" "EncodingFormatType" : "EncodingFormatTypeID"
-"EncodingFormatType" *-- "*" "AbstractAliasNames" : "EncodingFormatTypeNameAlias"
 class "AnyObject" <<any-group-type>>
 "AbstractWPCGroupType" --> "*" "AnyObject" : "Artefacts.ResourceID"
 abstract class "AbstractWorkProductComponent" <<reference-data>>
 abstract class "AbstractSpatialLocation" <<reference-data>>
-abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
-abstract class "AbstractFeatureCollection" <<reference-data>>
+abstract class "AbstractCoordinates" <<reference-data>>
+class "QuantitativeAccuracyBand" <<reference-data>>
+"AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+abstract class "AbstractAliasNames" <<reference-data>>
+"QuantitativeAccuracyBand" *-- "*" "AbstractAliasNames" : "QuantitativeAccuracyBandNameAlias"
+class "Organisation" <<master-data>>
+"AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
+"Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
+"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
+class "VerticalCRS" <<reference-data>>
+"AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
+class "HorizontalCRS" <<reference-data>>
+"AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+class "UnitOfMeasure" <<reference-data>>
+"AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
+class "UnitQuantity" <<reference-data>>
+"UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
-"AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
-"AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
 "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
 "TubularAssembly" *-- "1" "AbstractWPCGroupType" : ""
 "TubularAssembly" *-- "1" "AbstractWorkProductComponent" : ""
-class "TubularAssemblyType" <<reference-value>>
-"TubularAssembly" --> "1" "TubularAssemblyType" : "TubularAssemblyTypeID"
-"TubularAssemblyType" *-- "*" "AbstractAliasNames" : "TubularAssemblyTypeNameAlias"
 class "StringClass" <<reference-data>>
 "TubularAssembly" --> "1" "StringClass" : "StringClassID"
 "StringClass" *-- "*" "AbstractAliasNames" : "StringClassNameAlias"
-class "ActivityType" <<reference-value>>
-"TubularAssembly" --> "1" "ActivityType" : "ActivityTypeID"
-"ActivityType" *-- "*" "AbstractAliasNames" : "ActivityTypeNameAlias"
-class "ArtificialLiftType" <<reference-value>>
-"TubularAssembly" --> "1" "ArtificialLiftType" : "ArtificialLiftTypeID"
-"ArtificialLiftType" *-- "*" "AbstractAliasNames" : "ArtificialLiftTypeNameAlias"
-class "LinerType" <<reference-value>>
-"TubularAssembly" --> "1" "LinerType" : "LinerTypeID"
-"LinerType" *-- "*" "AbstractAliasNames" : "LinerTypeNameAlias"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<reference-data>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity : Relationship\nto many
+}
 @enduml

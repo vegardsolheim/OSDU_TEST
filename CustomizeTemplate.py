@@ -1,6 +1,7 @@
 import argparse
 from OsduSchemaComposer import Utility, Constants
 import json
+import os
 
 
 class CustomizeTemplate(object):
@@ -31,6 +32,8 @@ class CustomizeTemplate(object):
             text = text.replace(tag, name)
         schema_path = path.replace(template + '.json', name + '.json')
         schema_path = schema_path.replace(Constants.TEMPLATES_FOLDER[0], Constants.AUTHORING_FOLDER[0])
+        if os.path.isfile(schema_path):
+            exit('Error: Schema {} already exists.'.format(schema_path))
         schema = json.loads(text, encoding='utf-8')
         Utility.save_json(schema, schema_path)
         print('Created customized schema {} for authoring here: {}'.format(name, schema_path))

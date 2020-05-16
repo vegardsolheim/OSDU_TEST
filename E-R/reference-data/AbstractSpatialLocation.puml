@@ -5,44 +5,38 @@ skinparam class {
     BackgroundColor<<reference-data>> LightSteelBlue
     BackgroundColor<<reference-value>> Turquoise
     BackgroundColor<<error>> Red
+    packageStyle rectangle
 }
+package "AbstractSpatialLocation Entity" <<rectangle>>
+{
 abstract class "AbstractSpatialLocation" <<reference-data>>
 note top of "AbstractSpatialLocation" : Class evaluated\nin this E-R diagram
-abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
-abstract class "AbstractFeatureCollection" <<reference-data>>
+abstract class "AbstractCoordinates" <<reference-data>>
 class "QuantitativeAccuracyBand" <<reference-data>>
 "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
 abstract class "AbstractAliasNames" <<reference-data>>
 "QuantitativeAccuracyBand" *-- "*" "AbstractAliasNames" : "QuantitativeAccuracyBandNameAlias"
-class "AliasNameType" <<reference-value>>
-"AbstractAliasNames" --> "1" "AliasNameType" : "AliasNameTypeID"
-abstract class "AbstractReferenceType" <<reference-value>>
-"AliasNameType" *-- "1" "AbstractReferenceType" : ""
-"AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
 class "Organisation" <<master-data>>
 "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
 "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
-class "OrganisationType" <<reference-value>>
-"Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
-"OrganisationType" *-- "*" "AbstractAliasNames" : "OrganisationTypeNameAlias"
-class "AliasNameTypeClass" <<reference-data>>
-"AliasNameType" --> "1" "AliasNameTypeClass" : "AliasNameTypeClassID"
-"AliasNameTypeClass" *-- "1" "AbstractReferenceType" : ""
-class "QualitativeSpatialAccuracyType" <<reference-value>>
-"AbstractSpatialLocation" --> "1" "QualitativeSpatialAccuracyType" : "QualitativeSpatialAccuracyTypeID"
-"QualitativeSpatialAccuracyType" *-- "*" "AbstractAliasNames" : "QualitativeSpatialAccuracyTypeNameAlias"
-"AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
-"AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-class "SpatialParameterType" <<reference-value>>
-"AbstractSpatialLocation" --> "1" "SpatialParameterType" : "SpatialParameterTypeID"
-"SpatialParameterType" *-- "*" "AbstractAliasNames" : "SpatialParameterTypeNameAlias"
-class "SpatialGeometryType" <<reference-value>>
-"AbstractSpatialLocation" --> "1" "SpatialGeometryType" : "SpatialGeometryTypeID"
-"SpatialGeometryType" *-- "*" "AbstractAliasNames" : "SpatialGeometryTypeNameAlias"
+"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
 class "VerticalCRS" <<reference-data>>
 "AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
-"VerticalCRS" *-- "1" "AbstractReferenceType" : ""
 class "HorizontalCRS" <<reference-data>>
 "AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
-"HorizontalCRS" *-- "1" "AbstractReferenceType" : ""
+class "UnitOfMeasure" <<reference-data>>
+"AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
+class "UnitQuantity" <<reference-data>>
+"UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<reference-data>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity : Relationship\nto many
+}
 @enduml
