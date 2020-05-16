@@ -10,7 +10,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "srn:<namespace>:(?:work-product(?:-component)?|data-collection)\\/[^/:]+:[^/:]+(:[0-9]+)?$"
+        "pattern": "srn:<namespace>:(?:work-product(?:-component)?|data-collection)\\/[^:]+:[^:]+:[0-9]*$"
       }
     },
     "Name": {
@@ -51,7 +51,7 @@
     "WorkSpaceID": {
       "description": "Collection Workspace",
       "type": "string",
-      "pattern": "srn:<namespace>:workspace\\/[A-Za-z]+:[^/:]+(:[0-9]+)?$"
+      "pattern": "srn:<namespace>:workspace\\/[A-Za-z]+:[^:]+:[0-9]*$"
     },
     "FilterSpecification": {
       "description": "Collection Filter Specification",

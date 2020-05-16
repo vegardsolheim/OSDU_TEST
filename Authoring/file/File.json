@@ -8,7 +8,7 @@
     "SchemaFormatTypeID": {
       "type": "string",
       "description": "Schema Format Type ID",
-      "pattern": "srn:<namespace>:reference-data\\/SchemaFormatType:[^/:]+(:[0-9]+)?$"
+      "pattern": "srn:<namespace>:reference-data\\/SchemaFormatType:[^:]+:[0-9]*$"
     },
     "PreLoadFilePath": {
       "description": "File system path to the data file as it existed before loading to the data platform",
@@ -25,7 +25,7 @@
     "EncodingFormatTypeID": {
       "type": "string",
       "description": "Encoding Format Type ID",
-      "pattern": "srn:<namespace>:reference-data\\/EncodingFormatType:[^/:]+(:[0-9]+)?$"
+      "pattern": "srn:<namespace>:reference-data\\/EncodingFormatType:[^:]+:[0-9]*$"
     },
     "Checksum": {
       "description": "MD5 checksum of file bytes - a 32 byte hexadecimal number",
@@ -41,12 +41,12 @@
           "KeyName": {
             "description": "SRN of a reference value for a name of a property header such as INLINE, CDPX.",
             "type": "string",
-            "pattern": "srn:<namespace>:reference-data\\/HeaderKeyName:[^/:]+(:[0-9]+)?$"
+            "pattern": "srn:<namespace>:reference-data\\/HeaderKeyName:[^:]+:[0-9]*$"
           },
           "WordFormat": {
             "description": "SRN of a reference value for binary data types, such as INT, UINT, FLOAT, IBM_FLOAT, ASCII, EBCDIC.",
             "type": "string",
-            "pattern": "srn:<namespace>:reference-data\\/WordFormatType:[^/:]+(:[0-9]+)?$"
+            "pattern": "srn:<namespace>:reference-data\\/WordFormatType:[^:]+:[0-9]*$"
           },
           "WordWidth": {
             "description": "Size of the word in bytes.",
@@ -67,7 +67,7 @@
           "UoM": {
             "description": "SRN to units of measure reference if header standard is not followed.",
             "type": "string",
-            "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^/:]+(:[0-9]+)?$"
+            "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
           },
           "ScalarIndicator": {
             "description": "Enumerated string indicating whether to use the normal scalar field for scaling this field (STANDARD), no scaling (NOSCALE), or override scalar (OVERRIDE).  Default is current STANDARD (such as SEG-Y rev2).",
