@@ -13,13 +13,26 @@ class "ParameterType" <<reference-value>>
 note top of "ParameterType" : Class evaluated\nin this E-R diagram
 abstract class "AbstractReferenceType" <<reference-value>>
 abstract class "AbstractAliasNames" <<reference-data>>
+class "AliasNameType" <<reference-value>>
+"AbstractAliasNames" --> "1" "AliasNameType" : "AliasNameTypeID"
+"AliasNameType" *-- "1" "AbstractReferenceType" : ""
+"AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
 class "Organisation" <<master-data>>
 "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
 "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
+class "OrganisationType" <<reference-value>>
+"Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
+"OrganisationType" *-- "*" "AbstractAliasNames" : "OrganisationTypeNameAlias"
+class "AliasNameTypeClass" <<reference-data>>
+"AliasNameType" --> "1" "AliasNameTypeClass" : "AliasNameTypeClassID"
+"AliasNameTypeClass" *-- "1" "AbstractReferenceType" : ""
+"ParameterType" *-- "1" "AbstractReferenceType" : ""
 class "UnitOfMeasure" <<reference-data>>
 "ParameterType" --> "1" "UnitOfMeasure" : "DefaultUnitOfMeasureID"
+"UnitOfMeasure" *-- "1" "AbstractReferenceType" : ""
 class "UnitQuantity" <<reference-data>>
 "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+"UnitQuantity" *-- "1" "AbstractReferenceType" : ""
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

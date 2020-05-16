@@ -14,40 +14,57 @@ note top of "SeismicBinGrid" : Class evaluated\nin this E-R diagram
 abstract class "AbstractWPCGroupType" <<reference-value>>
 class "ArtefactRole" <<reference-data>>
 "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-class "File" <<file>>
-"AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceTypeID"
-class "AnyObject" <<any-group-type>>
-"AbstractWPCGroupType" --> "*" "AnyObject" : "Artefacts.ResourceID"
-abstract class "AbstractWorkProductComponent" <<reference-data>>
-abstract class "AbstractSpatialLocation" <<reference-data>>
-abstract class "AbstractCoordinates" <<reference-data>>
-class "QuantitativeAccuracyBand" <<reference-data>>
-"AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+abstract class "AbstractReferenceType" <<reference-value>>
+"ArtefactRole" *-- "1" "AbstractReferenceType" : ""
 abstract class "AbstractAliasNames" <<reference-data>>
-"QuantitativeAccuracyBand" *-- "*" "AbstractAliasNames" : "QuantitativeAccuracyBandNameAlias"
+"AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
+class "AliasNameType" <<reference-value>>
+"AbstractAliasNames" --> "1" "AliasNameType" : "AliasNameTypeID"
+"AliasNameType" *-- "1" "AbstractReferenceType" : ""
+class "AliasNameTypeClass" <<reference-data>>
+"AliasNameType" --> "1" "AliasNameTypeClass" : "AliasNameTypeClassID"
+"AliasNameTypeClass" *-- "1" "AbstractReferenceType" : ""
 class "Organisation" <<master-data>>
 "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
 "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
-"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
-class "VerticalCRS" <<reference-data>>
-"AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
-class "HorizontalCRS" <<reference-data>>
-"AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
-class "UnitOfMeasure" <<reference-data>>
-"AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
-class "UnitQuantity" <<reference-data>>
-"UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+class "OrganisationType" <<reference-value>>
+"Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
+"OrganisationType" *-- "*" "AbstractAliasNames" : "OrganisationTypeNameAlias"
+class "File" <<file>>
+"AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceTypeID"
+class "SchemaFormatType" <<reference-value>>
+"File" --> "1" "SchemaFormatType" : "SchemaFormatTypeID"
+"SchemaFormatType" *-- "1" "AbstractReferenceType" : ""
+class "EncodingFormatType" <<reference-value>>
+"File" --> "1" "EncodingFormatType" : "EncodingFormatTypeID"
+"EncodingFormatType" *-- "*" "AbstractAliasNames" : "EncodingFormatTypeNameAlias"
+"AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
+abstract class "AbstractWorkProductComponent" <<reference-data>>
+abstract class "AbstractSpatialLocation" <<reference-data>>
+abstract class "AbstractCoordinates" <<reference-data>>
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+class "AnyObject" <<any-group-type>>
 "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
 abstract class "AbstractBinGrid" <<reference-data>>
 abstract class "AbstractCoordinates" <<reference-data>>
 abstract class "AbstractSpatialLocation" <<reference-data>>
 abstract class "AbstractCoordinates" <<reference-data>>
+class "SeismicBinGridType" <<reference-value>>
+"AbstractBinGrid" --> "1" "SeismicBinGridType" : "BinGridTypeID"
+"SeismicBinGridType" *-- "1" "AbstractReferenceType" : ""
 class "GeoPoliticalEntity" <<master-data>>
 "AbstractBinGrid" --> "*" "GeoPoliticalEntity" : "GeoContext.GeoPoliticalEntityID"
+class "GeoPoliticalEntityType" <<reference-value>>
+"GeoPoliticalEntity" --> "1" "GeoPoliticalEntityType" : "GeoPoliticalEntityTypeID"
+"GeoPoliticalEntityType" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityTypeNameAlias"
 "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
 "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+"AbstractBinGrid" --> "*" "GeoPoliticalEntityType" : "GeoContext.GeoPoliticalEntityTypeID"
+class "BinGridDefinitionMethodType" <<reference-value>>
+"AbstractBinGrid" --> "1" "BinGridDefinitionMethodType" : "BinGridDefinitionMethodTypeID"
+"BinGridDefinitionMethodType" *-- "1" "AbstractReferenceType" : ""
 "AbstractBinGrid" *-- "*" "AbstractCoordinates" : "ABCDBinGridLocalCoordinates"
 "AbstractBinGrid" *-- "1" "AbstractSpatialLocation" : "ABCDBinGridSpatialLocation"
 "SeismicBinGrid" *-- "1" "AbstractWPCGroupType" : ""
