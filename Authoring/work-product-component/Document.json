@@ -16,7 +16,7 @@
       "properties": {
         "DocumentTypeID": {
           "description": "The kind of document--from a business standpoint, e.g., seismic processing report, etc.",
-          "pattern": "srn:reference-data/DocumentType:[^/:]+:[0-9]*$",
+          "pattern": "srn:<namespace>:reference-data\\/DocumentType:[^/:]+(:[0-9]+)?$",
           "type": "string"
         },
         "NumberOfPages": {

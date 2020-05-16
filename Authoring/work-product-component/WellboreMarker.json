@@ -17,12 +17,12 @@
         "WellboreID": {
           "type": "string",
           "description": "Wellbore ID",
-          "pattern": "srn:master-data/Wellbore:[^/:]+:[0-9]*$"
+          "pattern": "srn:<namespace>:master-data\\/Wellbore:[^/:]+(:[0-9]+)?$"
         },
         "DepthUnit": {
           "type": "string",
           "description": "Unit of Measure of the Depth",
-          "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
+          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^/:]+(:[0-9]+)?$"
         },
         "VerticalMeasurementID": {
           "type": "string",
@@ -57,12 +57,12 @@
               "MarkerTypeID": {
                 "type": "string",
                 "description": "Marker Type Reference Type. Possible values - Biostratigraphy, Lithostratigraphy, seismic, depth of well, sequence, flow unit",
-                "pattern": "srn:reference-data/MarkerType:[^/:]+:[0-9]*$"
+                "pattern": "srn:<namespace>:reference-data\\/MarkerType:[^/:]+(:[0-9]+)?$"
               },
               "FeatureTypeID": {
                 "type": "string",
                 "description": "Feature Type Reference Type. Possible values - Base, top, fault, salt, reef, sea floor",
-                "pattern": "srn:reference-data/FeatureType:[^/:]+:[0-9]*$"
+                "pattern": "srn:<namespace>:reference-data\\/FeatureType:[^/:]+(:[0-9]+)?$"
               },
               "FeatureName": {
                 "type": "string",
