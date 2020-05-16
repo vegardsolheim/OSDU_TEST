@@ -8,7 +8,7 @@
     "FieldID": {
       "type": "string",
       "description": "Reference to Field.",
-      "pattern": "srn:master-data/Field:[^:]+:[0-9]*$"
+      "pattern": "srn:<namespace>:master-data\\/Field:[^/:]+(:[0-9]+)?$"
     },
     "GeoTypeID": {
       "const": "Field",

@@ -8,12 +8,12 @@
     "ProspectID": {
       "type": "string",
       "description": "Reference to the prospect.",
-      "pattern": "srn:master-data/Prospect:[^:]+:[0-9]*$"
+      "pattern": "srn:<namespace>:master-data\\/Prospect:[^/:]+(:[0-9]+)?$"
     },
     "GeoTypeID": {
       "type": "string",
       "description": "The ProspectType reference of the Prospect (via ProspectID) for application convenience.",
-      "pattern": "srn:reference-data/ProspectType:[^:]+:[0-9]*$"
+      "pattern": "srn:<namespace>:reference-data\\/ProspectType:[^/:]+(:[0-9]+)?$"
     }
   }
 }

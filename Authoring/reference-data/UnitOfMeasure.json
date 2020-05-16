@@ -14,7 +14,7 @@
         "UnitQuantityID": {
           "description": "Unit Quantity is a semantic description of the quantity the UoM is describing ('length' for instance)",
           "type": "string",
-          "pattern": "srn:reference-data/UnitQuantity:[^:]+:[0-9]+"
+          "pattern": "srn:<namespace>:reference-data\\/UnitQuantity:[^/:]+:[0-9]+$"
         },
         "UnitOfMeasureSymbol": {
           "description": "The symbol of this unit.",
