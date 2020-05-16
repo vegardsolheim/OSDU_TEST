@@ -3,8 +3,8 @@ A single, typed geo-political entity reference, which is 'abstracted' to Abstrac
  
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----
-GeoPoliticalEntityID referring to [GeoPoliticalEntity](../master-data/GeoPoliticalEntity.md)| |string|optional|Geo Political Entity Id|Reference to GeoPoliticalEntity.|srn:<namespace>:master-data\/GeoPoliticalEntity:[^:]+:[0-9]*$|(No format)|(No example)
-GeoTypeID referring to [GeoPoliticalEntityType](GeoPoliticalEntityType.md)| |string|optional|Geo Type Id|The GeoPoliticalEntityType reference of the GeoPoliticalEntity (via GeoPoliticalEntityID) for application convenience.|srn:<namespace>:reference-data\/GeoPoliticalEntityType:[^:]+:[0-9]*$|(No format)|(No example)
+GeoPoliticalEntityID referring to [GeoPoliticalEntity](../master-data/GeoPoliticalEntity.md)| |string|optional|Geo Political Entity Id|Reference to GeoPoliticalEntity.|srn:&lt;namespace&gt;:master-data\/GeoPoliticalEntity:[^:]+:[0-9]*$|(No format)|(No example)
+GeoTypeID referring to [GeoPoliticalEntityType](GeoPoliticalEntityType.md)| |string|optional|Geo Type Id|The GeoPoliticalEntityType reference of the GeoPoliticalEntity (via GeoPoliticalEntityID) for application convenience.|srn:&lt;namespace&gt;:reference-data\/GeoPoliticalEntityType:[^:]+:[0-9]*$|(No format)|(No example)
  
 [Back to Overview README](../README.md)
  

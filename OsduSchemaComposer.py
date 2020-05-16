@@ -377,8 +377,8 @@ class OsduSchemaComposer(object):
             exit('Unexpected schema error: {}.'.format(str(err)))
 
     def __set_id_pattern(self):
-        return '{}{}\\/{}:{}'.format(Constants.SRN_NAMESPACE_PREFIX, self.entity_info.group_type,
-                                     self.entity_info.entity_type, Constants.ANY_PATTERN)
+        return '{}{}\\/{}:{}$'.format(Constants.SRN_NAMESPACE_PREFIX, self.entity_info.group_type,
+                                      self.entity_info.entity_type, Constants.ANY_PATTERN)
 
     def __set_id_example(self):
         guid = uuid.uuid5(uuid.NAMESPACE_URL, 'Unique{}/{}'.format(self.entity_info.group_type,
