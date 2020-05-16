@@ -81,7 +81,7 @@
           "ResourceID": {
             "description": "Reference to an information Resource which is governed by the agreement.",
             "type": "string",
-            "pattern": "srn:<namespace>:[^:]+\\/[^:]+:[^:]+:[0-9]+$"
+            "pattern": "srn:<namespace>:[A-Za-z-]+\\/[A-Za-z0-9]+:[^:]+:[0-9]+$"
           }
         }
       }

@@ -16,6 +16,12 @@
 1. Change `srn:` prefix to `srn:<namespace>:`, where namespace is to be 
    adjusted on deployment. The change from `srn:` to `urn:` is postponed 
    until the urn is formally registered.
+1. Pattern fragment for 
+   * **group-type**: `[A-Za-z-]+` meaning one or many standard ASCII alpha characters,
+     upper and lower case, optionally hyphen(s) allowed.
+   * **entity**: `[A-Za-z0-9]+` meaning one or many standard ASCII alpha-numeric characters,
+     upper and lower case, **no** hyphen.
+   * **uniqueID**: `[^:]+` meaning any character except `:`.
 1. Entity `ID` values should be constrained by a pattern similar to entity 
    references. `ID` does not contain the version number because this is carried
    separately by `Version`.
