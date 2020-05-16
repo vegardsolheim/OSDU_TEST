@@ -24,12 +24,12 @@
     "AgreementParentID": {
       "type": "string",
       "description": "Reference to master agreement or other parental agreement in a hierarchy of related agreements.",
-      "pattern": "srn:master-data/Agreement:[^:]+:[0-9]+"
+      "pattern": "srn:<namespace>:master-data\\/Agreement:[^/:]+:[0-9]+$"
     },
     "AgreementTypeID": {
       "type": "string",
       "description": "General purpose of agreement, such as license, purchase, trade, NDA.",
-      "pattern": "srn:reference-data/AgreementType:[^:]+:[0-9]*"
+      "pattern": "srn:<namespace>:reference-data\\/AgreementType:[^/:]+(:[0-9]+)?$"
     },
     "EffectiveDate": {
       "description": "The Date when the agreement was put in force.",
@@ -41,7 +41,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "srn:master-data/Organisation:[^/:]+:[0-9]*$"
+        "pattern": "srn:<namespace>:master-data\\/Organisation:[^/:]+(:[0-9]+)?$"
       }
     },
     "Terms": {
@@ -53,7 +53,7 @@
           "ObligationTypeID": {
             "description": "Reference to the general class of obligation, such as nondisclosure, termination of use, nonassignment, export restriction, limitation on derivatives.",
             "type": "string",
-            "pattern": "srn:reference-data/ObligationType:[^:]+:[0-9]*"
+            "pattern": "srn:<namespace>:reference-data\\/ObligationType:[^/:]+(:[0-9]+)?$"
           },
           "ObligationDescription": {
             "description": "Lengthy description of a legal restriction imposed on data governed by the agreement.",
@@ -81,7 +81,7 @@
           "ResourceID": {
             "description": "Reference to an information Resource which is governed by the agreement.",
             "type": "string",
-            "pattern": "srn:[^:]+:[^:]+:[0-9]*"
+            "pattern": "srn:<namespace>:[^/:]+\\/[^/:]+:[^/:]+:[0-9]+$"
           }
         }
       }
