@@ -8,12 +8,12 @@
     "GeoPoliticalEntityID": {
       "type": "string",
       "description": "Reference to GeoPoliticalEntity.",
-      "pattern": "srn:master-data/GeoPoliticalEntity:[^:]+:[0-9]*$"
+      "pattern": "srn:<namespace>:master-data\\/GeoPoliticalEntity:[^:]+:[0-9]*$"
     },
     "GeoTypeID": {
       "type": "string",
       "description": "The GeoPoliticalEntityType reference of the GeoPoliticalEntity (via GeoPoliticalEntityID) for application convenience.",
-      "pattern": "srn:reference-data/GeoPoliticalEntityType:[^:]+:[0-9]*$"
+      "pattern": "srn:<namespace>:reference-data\\/GeoPoliticalEntityType:[^:]+:[0-9]*$"
     }
   }
 }

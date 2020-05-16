@@ -9,13 +9,15 @@
       "description": "The SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "example": "urn:www.bigoil.com/nam:master-data/Wellbore:MyWellbore"
+      "pattern": "srn:<namespace>:master-data\\/Agreement:[^:]+",
+      "example": "srn:<namespace>:master-data/Agreement:727de5db-ff06-53a8-95af-a24816e1e96a"
     },
     "Kind": {
       "description": "The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMiddle>.<VersionMinor>",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+"
+      "pattern": "^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$",
+      "example": "authority:namespace:Agreement:2.7.112"
     },
     "GroupType": {
       "description": "The OSDU GroupType assigned to this resource object.",
@@ -47,7 +49,7 @@
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
       "title": "Resource Home Region ID",
       "type": "string",
-      "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
     },
     "ResourceHostRegionIDs": {
       "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
@@ -55,7 +57,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
+        "pattern": "srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
       }
     },
     "ResourceObjectCreationDateTime": {
@@ -74,34 +76,19 @@
       "description": "Describes the current Curation status.",
       "title": "Resource Curation Status",
       "type": "string",
-      "enum": [
-        "CREATED",
-        "CURATING",
-        "CURATED"
-      ]
+      "pattern": "srn:<namespace>:reference-data\\/ResourceCurationStatus:[A-Za-z0-9-]+:[0-9]*"
     },
     "ResourceLifecycleStatus": {
       "description": "Describes the current Resource Lifecycle status.",
       "title": "Resource Lifecycle Status",
       "type": "string",
-      "enum": [
-        "LOADING",
-        "RECEIVED",
-        "ACCEPTED",
-        "RESCINDED",
-        "DELETED"
-      ]
+      "pattern": "srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[A-Za-z0-9-]+:[0-9]*"
     },
     "ResourceSecurityClassification": {
       "description": "Classifies the security level of the resource.",
       "title": "Resource Security Classification",
       "type": "string",
-      "enum": [
-        "RESTRICTED",
-        "CLASSIFIED",
-        "CONFIDENTIAL",
-        "MOST-CONFIDENTIAL"
-      ]
+      "pattern": "srn:<namespace>:reference-data\\/ResourceSecurityClassification:[A-Za-z0-9-]+:[0-9]*"
     },
     "Ancestry": {
       "description": "The links to data, which constitute the inputs.",
@@ -120,29 +107,18 @@
       "description": "Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.",
       "title": "Data Source",
       "type": "string",
-      "pattern": "srn:master-data/Organisation:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "srn:<namespace>:master-data\\/Organisation:[A-Za-z0-9-]+:[0-9]*"
     },
     "ExistenceKind": {
-      "description": "Where does this data resource sit in the cradle-to-grave span of its existence?.",
+      "description": "Where does this data resource sit in the cradle-to-grave span of its existence?",
       "title": "Existence Kind",
       "type": "string",
-      "enum": [
-        "Proposed",
-        "Planned",
-        "Active",
-        "Inactive",
-        "Marked for Disposal"
-      ]
+      "pattern": "srn:<namespace>:reference-data\\/ExistenceKind:[A-Za-z0-9-]+:[0-9]*"
     },
     "LicenseState": {
       "description": "Indicates what kind of ownership Company has over data.",
       "title": "License State",
-      "type": "string",
-      "enum": [
-        "Proprietary",
-        "Licensed",
-        "Unlicensed"
-      ]
+      "pattern": "srn:<namespace>:reference-data\\/LicenseState:[A-Za-z0-9-]+:[0-9]*"
     },
     "Data": {
       "allOf": [
@@ -168,12 +144,12 @@
             "AgreementParentID": {
               "type": "string",
               "description": "Reference to master agreement or other parental agreement in a hierarchy of related agreements.",
-              "pattern": "srn:master-data/Agreement:[^:]+:[0-9]+"
+              "pattern": "srn:<namespace>:master-data\\/Agreement:[^:]+:[0-9]+$"
             },
             "AgreementTypeID": {
               "type": "string",
               "description": "General purpose of agreement, such as license, purchase, trade, NDA.",
-              "pattern": "srn:reference-data/AgreementType:[^:]+:[0-9]*"
+              "pattern": "srn:<namespace>:reference-data\\/AgreementType:[^:]+:[0-9]*$"
             },
             "EffectiveDate": {
               "description": "The Date when the agreement was put in force.",
@@ -185,19 +161,19 @@
               "type": "array",
               "items": {
                 "type": "string",
-                "pattern": "srn:master-data/Organisation:[^/:]+:[0-9]*$"
+                "pattern": "srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
               }
             },
             "Terms": {
-              "description": "A list of obligations or allowed activities specified by the agreement that apply to stored resources.  These are translated into rules wich the Entitlement Rulebase enforces.  Each rule should reference the agreement it codifies.",
+              "description": "A list of obligations or allowed activities specified by the agreement that apply to stored resources.  These are translated into rules, which the Entitlement Rulebase enforces.  Each rule should reference the agreement it codifies.",
               "type": "array",
               "items": {
                 "type": "object",
                 "properties": {
                   "ObligationTypeID": {
-                    "description": "Reference to the general class of obligation, such as nondisclosure, termination of use, nonassignment, export restriction, limitation on derivatives.",
+                    "description": "Reference to the general class of obligation, such as nondisclosure, termination of use, non-assignment, export restriction, limitation on derivatives.",
                     "type": "string",
-                    "pattern": "srn:reference-data/ObligationType:[^:]+:[0-9]*"
+                    "pattern": "srn:<namespace>:reference-data\\/ObligationType:[^:]+:[0-9]*$"
                   },
                   "ObligationDescription": {
                     "description": "Lengthy description of a legal restriction imposed on data governed by the agreement.",
@@ -225,7 +201,7 @@
                   "ResourceID": {
                     "description": "Reference to an information Resource which is governed by the agreement.",
                     "type": "string",
-                    "pattern": "srn:[^:]+:[^:]+:[0-9]*"
+                    "pattern": "srn:<namespace>:[A-Za-z-]+\\/[A-Za-z0-9]+:[^:]+:[0-9]+$"
                   }
                 }
               }

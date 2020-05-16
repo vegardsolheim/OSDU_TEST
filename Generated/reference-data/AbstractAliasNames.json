@@ -12,12 +12,12 @@
     "AliasNameTypeID": {
       "description": "A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.",
       "type": "string",
-      "pattern": "srn:reference-data/AliasNameType:[^:]+:[0-9]*"
+      "pattern": "srn:<namespace>:reference-data\\/AliasNameType:[^:]+:[0-9]*$"
     },
     "DefinitionOrganisationID": {
       "description": "Organisation that provided the name (the source).",
       "type": "string",
-      "pattern": "srn:master-data/Organisation:[^:]+:[0-9]*"
+      "pattern": "srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
     },
     "EffectiveDateTime": {
       "description": "The date and time when an alias name becomes effective.",

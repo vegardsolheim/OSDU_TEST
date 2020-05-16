@@ -8,12 +8,12 @@
     "BasinID": {
       "type": "string",
       "description": "Reference to Basin.",
-      "pattern": "srn:master-data/Basin:[^:]+:[0-9]*$"
+      "pattern": "srn:<namespace>:master-data\\/Basin:[^:]+:[0-9]*$"
     },
     "GeoTypeID": {
       "description": "The BasinType reference of the Basin (via BasinID) for application convenience.",
       "type": "string",
-      "pattern": "srn:reference-data/BasinType:[^:]+:[0-9]*$"
+      "pattern": "srn:<namespace>:reference-data\\/BasinType:[^:]+:[0-9]*$"
     }
   }
 }

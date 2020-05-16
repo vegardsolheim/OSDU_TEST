@@ -18,7 +18,7 @@
     "FacilityStateTypeID": {
       "description": "The facility life cycle state from planning to abandonment.",
       "type": "string",
-      "pattern": "srn:reference-data/FacilityStateType:[^:]+:[0-9]*"
+      "pattern": "srn:<namespace>:reference-data\\/FacilityStateType:[^:]+:[0-9]*$"
     }
   }
 }

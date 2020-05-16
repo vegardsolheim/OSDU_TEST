@@ -23,7 +23,7 @@
     "ProjectTypeID": {
       "description": "The identifier of a reference value for a kind of business project, such as Seismic Acquisition, Seismic Processing, Seismic Interpretation.",
       "type": "string",
-      "pattern": "srn:reference-data/ProjectType:[^:]+:[0-9]*"
+      "pattern": "srn:<namespace>:reference-data\\/ProjectType:[^:]+:[0-9]*$"
     },
     "Purpose": {
       "description": "Description of the objectives of a Project.",
@@ -62,7 +62,7 @@
           "CurrencyID": {
             "description": "Type of currency for the authorized expenditure.",
             "type": "string",
-            "pattern": "srn:reference-data/Currency:[^:]+:[0-9]*"
+            "pattern": "srn:<namespace>:reference-data\\/Currency:[^:]+:[0-9]*$"
           }
         }
       }
@@ -72,13 +72,13 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "srn:master-data/Agreement:[^:]+:[0-9]*"
+        "pattern": "srn:<namespace>:master-data\\/Agreement:[^:]+:[0-9]*$"
       }
     },
     "Operator": {
       "description": "The organisation which controlled the conduct of the project.",
       "type": "string",
-      "pattern": "srn:master-data/Organisation:[^:]+:[0-9]*"
+      "pattern": "srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
     },
     "Contractors": {
       "description": "References to organisations which supplied services to the Project.",
@@ -89,7 +89,7 @@
           "ContractorOrganisationID": {
             "description": "Reference to a company that provided services.",
             "type": "string",
-            "pattern": "srn:master-data/Organisation:[^:]+:[0-9]*"
+            "pattern": "srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
           },
           "ContractorCrew": {
             "description": "Name of the team, unit, crew, party, or other subdivision of the Contractor that provided services.",
@@ -98,7 +98,7 @@
           "ContractorTypeID": {
             "description": "The identifier of a reference value for the role of a contractor providing services, such as Recording, Line Clearing, Positioning, Data Processing.",
             "type": "string",
-            "pattern": "srn:reference-data/ContractorType:[^:]+:[0-9]*"
+            "pattern": "srn:<namespace>:reference-data\\/ContractorType:[^:]+:[0-9]*$"
           }
         }
       }
@@ -116,12 +116,12 @@
           "CompanyOrganisationID": {
             "description": "Reference to the company which employs Personnel.",
             "type": "string",
-            "pattern": "srn:master-data/Organisation:[^:]+:[0-9]*"
+            "pattern": "srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
           },
           "ProjectRoleID": {
             "description": "The identifier of a reference value for the role of an individual supporting a Project, such as Project Manager, Party Chief, Client Representative, Senior Observer.",
             "type": "string",
-            "pattern": "srn:reference-data/ProjectRole:[^:]+:[0-9]*"
+            "pattern": "srn:<namespace>:reference-data\\/ProjectRole:[^:]+:[0-9]*$"
           }
         }
       }
@@ -139,12 +139,12 @@
           "GeoPoliticalEntityID": {
             "type": "string",
             "description": "Reference to GeoPoliticalEntity.",
-            "pattern": "srn:master-data/GeoPoliticalEntity:[^:]+:[0-9]*$"
+            "pattern": "srn:<namespace>:master-data\\/GeoPoliticalEntity:[^:]+:[0-9]*$"
           },
           "GeoPoliticalEntityTypeID": {
             "type": "string",
             "description": "The kind of area such as Country or Block, duplicated here from GeoPoliticalEntity object for application convenience.",
-            "pattern": "srn:reference-data/GeoPoliticalEntityType:[^:]+:[0-9]*$"
+            "pattern": "srn:<namespace>:reference-data\\/GeoPoliticalEntityType:[^:]+:[0-9]*$"
           }
         }
       }
@@ -185,12 +185,12 @@
           "UnitOfMeasureID": {
             "description": "The unit for the quantity parameter if overriding the default for this ParameterType, like metre (m in SI units system) for quantity Length.",
             "type": "string",
-            "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*"
+            "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
           },
           "ParameterTypeID": {
             "description": "Parameter type of property or characteristic.",
             "type": "string",
-            "pattern": "srn:reference-data/ParameterType:[^:]+:[0-9]*"
+            "pattern": "srn:<namespace>:reference-data\\/ParameterType:[^:]+:[0-9]*$"
           }
         }
       }
@@ -214,7 +214,7 @@
           "ProjectStateTypeID": {
             "description": "The Project life cycle state from planning to completion.",
             "type": "string",
-            "pattern": "srn:reference-data/ProjectStateType:[^:]+:[0-9]*"
+            "pattern": "srn:<namespace>:reference-data\\/ProjectStateType:[^:]+:[0-9]*$"
           }
         }
       }

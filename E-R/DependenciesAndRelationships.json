@@ -588,8 +588,8 @@
       {
         "cardinality": "*",
         "name": "Artefacts.ResourceID",
-        "targetEntity": "AnyObject",
-        "targetGroup": "any",
+        "targetEntity": "File",
+        "targetGroup": "file",
         "type": "relation"
       }
     ]
@@ -629,7 +629,7 @@
         "cardinality": "*",
         "name": "LineageAssertions.ID",
         "targetEntity": "AnyObject",
-        "targetGroup": "any",
+        "targetGroup": "AnyGroupType",
         "type": "relation"
       }
     ]
@@ -670,6 +670,13 @@
         "name": "Terms.ObligationTypeID",
         "targetEntity": "ObligationType",
         "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "RestrictedResources.ResourceID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "AnyGroupType",
         "type": "relation"
       }
     ]
@@ -898,7 +905,7 @@
         "cardinality": "1",
         "name": "WorkSpaceID",
         "targetEntity": "AnyObject",
-        "targetGroup": "any",
+        "targetGroup": "workspace",
         "type": "relation"
       }
     ]
@@ -997,6 +1004,20 @@
         "cardinality": "*",
         "name": "EncodingFormatTypeNameAlias",
         "targetEntity": "AbstractAliasNames",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      }
+    ]
+  },
+  "ExistenceKind": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "",
+        "targetEntity": "AbstractReferenceType",
         "targetGroup": "reference-data",
         "type": "composition"
       }
@@ -1296,6 +1317,34 @@
     ]
   },
   "InterpolationMethod": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "",
+        "targetEntity": "AbstractReferenceType",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      }
+    ]
+  },
+  "LegalStatus": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "",
+        "targetEntity": "AbstractReferenceType",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      }
+    ]
+  },
+  "LicenseState": {
     "dependencies": [
       "AbstractReferenceType"
     ],
@@ -2496,8 +2545,8 @@
       {
         "cardinality": "1",
         "name": "TraceRelationFileID",
-        "targetEntity": "AnyObject",
-        "targetGroup": "any",
+        "targetEntity": "File",
+        "targetGroup": "file",
         "type": "relation"
       },
       {
@@ -3474,7 +3523,7 @@
         "cardinality": "*",
         "name": "LineageAssertions.ID",
         "targetEntity": "AnyObject",
-        "targetGroup": "any",
+        "targetGroup": "AnyGroupType",
         "type": "relation"
       }
     ]

@@ -12,7 +12,7 @@
     "FacilityTypeID": {
       "description": "The definition of a kind of capability to perform a business function or a service.",
       "type": "string",
-      "pattern": "srn:reference-data/FacilityType:[^:]+:[0-9]*"
+      "pattern": "srn:<namespace>:reference-data\\/FacilityType:[^:]+:[0-9]*$"
     },
     "FacilityOperator": {
       "description": "The history of operator organizations of the facility.",
@@ -24,7 +24,7 @@
     "DataSourceOrganisationID": {
       "description": "The main source of the header information.",
       "type": "string",
-      "pattern": "srn:master-data/Organisation:[^:]+:[0-9]*"
+      "pattern": "srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
     },
     "SpatialLocation": {
       "description": "The spatial location information such as coordinates,CRS information.",
