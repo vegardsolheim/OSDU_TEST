@@ -31,7 +31,7 @@
         "TraceRelationFileID": {
           "type": "string",
           "description": "The SRN of a file within the WPC that shows the relationship between trace index and CMP number if the trace data file CMP header is unreliable (for 2D).",
-          "pattern": "srn:file/[A-Za-z]+:[^:]+:[0-9]*$"
+          "pattern": "srn:file/File:[A-Za-z0-9-]+:[0-9]*$"
         },
         "PrincipalAcquisitionProjectID": {
           "type": "string",
