@@ -9,8 +9,8 @@
       "description": "The SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "",
-      "example": "srn:<namespace>:master-data\\/Wellbore:MyWellbore"
+      "pattern": "to-be-replaced-by-OsduSchemaComposer",
+      "example": "^srn:<namespace>:master-data/Wellbore:MyWellbore"
     },
     "Kind": {
       "description": "The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMiddle>.<VersionMinor>",
@@ -21,23 +21,14 @@
     "GroupType": {
       "description": "The OSDU GroupType assigned to this resource object.",
       "title": "Group Type",
-      "type": "string",
-      "enum": [
-        "master-data",
-        "work-product",
-        "work-product-component",
-        "reference-data",
-        "data-collection",
-        "file",
-        "type"
-      ]
+      "const": "to-be-replaced-by-OsduSchemaComposer"
     },
     "Version": {
       "description": "The version number of this OSDU resource; set by the framework.",
       "title": "Version Number",
       "type": "number",
       "format": "int64",
-      "example": "1831253916104085"
+      "example": 1831253916104085
     },
     "ACL": {
       "description": "The access control tags associated with this entity.",
@@ -53,7 +44,7 @@
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
       "title": "Resource Home Region ID",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ResourceHostRegionIDs": {
       "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
@@ -61,7 +52,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
+        "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*$"
       }
     },
     "ResourceObjectCreationDateTime": {
@@ -80,19 +71,19 @@
       "description": "Describes the current Curation status.",
       "title": "Resource Curation Status",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/ResourceCurationStatus:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceCurationStatus:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ResourceLifecycleStatus": {
       "description": "Describes the current Resource Lifecycle status.",
       "title": "Resource Lifecycle Status",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ResourceSecurityClassification": {
       "description": "Classifies the security level of the resource.",
       "title": "Resource Security Classification",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/ResourceSecurityClassification:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceSecurityClassification:[A-Za-z0-9-]+:[0-9]*$"
     },
     "Ancestry": {
       "description": "The links to data, which constitute the inputs.",
@@ -111,18 +102,18 @@
       "description": "Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.",
       "title": "Data Source",
       "type": "string",
-      "pattern": "srn:<namespace>:master-data\\/Organisation:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:master-data\\/Organisation:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ExistenceKind": {
       "description": "Where does this data resource sit in the cradle-to-grave span of its existence?",
       "title": "Existence Kind",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/ExistenceKind:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/ExistenceKind:[A-Za-z0-9-]+:[0-9]*$"
     },
     "LicenseState": {
       "description": "Indicates what kind of ownership Company has over data.",
       "title": "License State",
-      "pattern": "srn:<namespace>:reference-data\\/LicenseState:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/LicenseState:[A-Za-z0-9-]+:[0-9]*$"
     }
   },
   "required": [

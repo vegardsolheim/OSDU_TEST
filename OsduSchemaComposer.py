@@ -36,6 +36,7 @@ class Constants(object):
     # Pattern related
     PATTERN = 'pattern'
     SRN_NAMESPACE_PREFIX = 'srn:<namespace>:'
+    SRN_NAMESPACE_PREFIX_P = '^srn:<namespace>:'
     SLASH_SEPARATOR = '\\/'
     ANY_PATTERN = '[^:]+'
     ANY_GROUP_PATTERN = '[A-Za-z-]+'
@@ -229,7 +230,7 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __entity_from_pattern(pattern):
-        parts = pattern.replace(Constants.SRN_NAMESPACE_PREFIX, '').split(Constants.SLASH_SEPARATOR)
+        parts = pattern.replace(Constants.SRN_NAMESPACE_PREFIX_P, '').split(Constants.SLASH_SEPARATOR)
         if len(parts) >= 2:
             group = parts[0]
             if group in [Constants.ANY_GROUP_PATTERN, Constants.ANY_PATTERN]:
@@ -355,8 +356,7 @@ class OsduSchemaComposer(object):
         # take care of the required properties
         self.schema['required'] = self.resources['required']
         # adjust group type and fix it
-        self.schema['properties']['GroupType']['enum'] = [self.entity_info.group_type]
-        self.schema['properties']['GroupType']['default'] = self.entity_info.group_type
+        self.schema['properties']['GroupType']['const'] = self.entity_info.group_type
         self.schema['properties']['ID'][Constants.PATTERN] = self.__set_id_pattern()
         self.schema['properties']['ID']['example'] = self.__set_id_example()
         self.schema['properties']['Kind']['example'] = self.__set_kind_example()
@@ -377,7 +377,7 @@ class OsduSchemaComposer(object):
             exit('Unexpected schema error: {}.'.format(str(err)))
 
     def __set_id_pattern(self):
-        return '{}{}\\/{}:{}$'.format(Constants.SRN_NAMESPACE_PREFIX, self.entity_info.group_type,
+        return '{}{}\\/{}:{}$'.format(Constants.SRN_NAMESPACE_PREFIX_P, self.entity_info.group_type,
                                       self.entity_info.entity_type, Constants.ANY_PATTERN)
 
     def __set_id_example(self):
@@ -404,6 +404,8 @@ class OsduSchemaComposer(object):
                     n_mismatches += 1
             if n_mismatches == 0 or n_matches == 0:
                 print('Warning: no examples matching this pattern: {}'.format(pattern))
+            else:
+                print('{} {} {}'.format(str(n_matches), str(n_mismatches), pattern))
 
     @staticmethod
     def __find_patterns(schema, patterns):
@@ -430,7 +432,7 @@ class OsduSchemaComposer(object):
         ]
         all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
         for file in all_files:
-            examples.append(OsduSchemaComposer.__create_entity_ref_examples(file))
+            examples.extend(OsduSchemaComposer.__create_entity_ref_examples(file))
         return examples
 
     @staticmethod
@@ -438,8 +440,8 @@ class OsduSchemaComposer(object):
         entity = os.path.basename(file_name).replace('.json', '')
         group = os.path.basename(os.path.dirname(file_name))
         guid = uuid.uuid5(uuid.NAMESPACE_URL, '{}/{}'.format(group, entity))  # deterministic guid
-        example = '{}{}/{}:UniqueName-{}:123456'.format(Constants.SRN_NAMESPACE_PREFIX, group, entity, guid)
-        return example
+        example = '{}{}/{}:UniqueName-{}'.format(Constants.SRN_NAMESPACE_PREFIX, group, entity, guid)
+        return [example, example + ':123456', '_invalid_' + example, '_invalid' + example + ':123456']
 
     @staticmethod
     def __get_entity_info(schema, path):
