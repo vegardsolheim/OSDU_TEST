@@ -17,26 +17,26 @@
         "Seismic3DInterpretationProjectID": {
           "type": "string",
           "description": "For picks on 3D datasets, reference to  the 3D interpretation project (not the application project) that supported this interpretation.  The seismic geometry (bin grid) needed to interpret the location references is inferred through the project and no longer explicitly through this object.  The WPC SpatialArea may reflect the survey area that has the horizon picked on it for shallow search purposes.  Only this or Seismic2DInterpretationProjectID may be used, but not both.",
-          "pattern": "srn:<namespace>:master-data\\/Seismic3DInterpretationProject:[A-Za-z0-9-]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:master-data\\/Seismic3DInterpretationProject:[A-Za-z0-9-]+:[0-9]*$"
         },
         "Seismic2DInterpretationProjectID": {
           "type": "string",
           "description": "For picks on 2D datasets, reference to either the 2D interpretation project (not the application project) that supported this interpretation.  The seismic geometries (seismic line geometries) needed to interpret the location references are inferred through the project.  The WPC SpatialArea may reflect the lines that have the horizon picked on it for shallow search purposes.  Only this or Seismic3DInterpretationProjectID may be used, but not both.",
-          "pattern": "srn:<namespace>:master-data\\/Seismic2DInterpretationProject:[A-Za-z0-9-]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:master-data\\/Seismic2DInterpretationProject:[A-Za-z0-9-]+:[0-9]*$"
         },
         "SeismicPickingTypeID": {
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/SeismicPickingType:[^:]+:[0-9]*$",
+          "pattern": "^srn:<namespace>:reference-data\\/SeismicPickingType:[^:]+:[0-9]*$",
           "description": "Picking method used for horizon e.g. Primary seed pick (seed), Interpolated seed pick (int), Autotracked seed pick (aut), Mixed, etc."
         },
         "SeismicDomainTypeID": {
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/SeismicDomainType:[^:]+:[0-9]*$",
+          "pattern": "^srn:<namespace>:reference-data\\/SeismicDomainType:[^:]+:[0-9]*$",
           "description": "Vertical domain of faults.  E.g. Time, Depth"
         },
         "SeismicDomainUOM": {
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
+          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
           "description": "Unit of measurement for vertical domain"
         },
         "VerticalDatumOffset": {
@@ -45,12 +45,12 @@
         },
         "VerticalDatumUOM": {
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
+          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
           "description": "Unit of Measurement for vertical reference datum points are stored in"
         },
         "VerticalMeasurementTypeID": {
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/VerticalMeasurementType:[^:]+:[0-9]*$",
+          "pattern": "^srn:<namespace>:reference-data\\/VerticalMeasurementType:[^:]+:[0-9]*$",
           "description": "Identifies a vertical reference datum type. E.g. mean sea level, ground level, mudline."
         },
         "ReplacementVelocity": {
@@ -59,12 +59,12 @@
         },
         "ReplacementVelocityUOM": {
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
+          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
           "description": "Replacement Velocity Unit of Measure"
         },
         "SeismicHorizonTypeID": {
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/SeismicHorizonType:[^:]+:[0-9]*$",
+          "pattern": "^srn:<namespace>:reference-data\\/SeismicHorizonType:[^:]+:[0-9]*$",
           "description": "e.g. Peak (pk), Trough (tr), Plus to Minus Zero Crossing, Minus to Plus Zero Crossing, Envelope (env), Not Applicable (na)"
         },
         "GeologicalUnitName": {
@@ -82,12 +82,12 @@
         "PetroleumSystemElementTypeID": {
           "description": "A petroleum system element such as Reservoir, Source, Seal, etc.",
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/PetroleumSystemElementType:[^:]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:reference-data\\/PetroleumSystemElementType:[^:]+:[0-9]*$"
         },
         "SeismicVelocityModelID": {
           "description": "Velocity model used in depth conversion",
           "type": "string",
-          "pattern": "srn:<namespace>:work-product-component\\/VelocityModeling:[^:]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:work-product-component\\/VelocityModeling:[^:]+:[0-9]*$"
         },
         "SeismicAttributes": {
           "type": "array",
@@ -98,12 +98,12 @@
               "SeismicAttributeTypeID": {
                 "description": "The type of attribute value captured",
                 "type": "string",
-                "pattern": "srn:<namespace>:reference-data\\/SeismicAttributeType:[^:]+:[0-9]*$"
+                "pattern": "^srn:<namespace>:reference-data\\/SeismicAttributeType:[^:]+:[0-9]*$"
               },
               "SeismicAttributeUOM": {
                 "description": "Unit of Measurement for attribute",
                 "type": "string",
-                "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+                "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
               },
               "SeismicAttributeMaxNumber": {
                 "type": "number",
@@ -147,14 +147,14 @@
         "InterpreterID": {
           "description": "The person or team who interpreted the fault data.",
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/(Person|Organisation):[^:]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:reference-data\\/(Person|Organisation):[^:]+:[0-9]*$"
         },
         "SeismicTraceDataID": {
           "description": "Seismic Volumes picked against.  Only applies to 3D.",
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "srn:<namespace>:work-product-component\\/SeismicTraceData:[^:]+:[0-9]*$"
+            "pattern": "^srn:<namespace>:work-product-component\\/SeismicTraceData:[^:]+:[0-9]*$"
           }
         },
         "GeoContext": {
@@ -166,12 +166,12 @@
               "GeoPoliticalEntityID": {
                 "type": "string",
                 "description": "Reference to GeoPoliticalEntity.",
-                "pattern": "srn:<namespace>:master-data\\/GeoPoliticalEntity:[^:]+:[0-9]*$"
+                "pattern": "^srn:<namespace>:master-data\\/GeoPoliticalEntity:[^:]+:[0-9]*$"
               },
               "GeoPoliticalEntityTypeID": {
                 "type": "string",
                 "description": "The kind of area such as Country or Block, duplicated here from GeoPoliticalEntity object for application convenience.",
-                "pattern": "srn:<namespace>:reference-data\\/GeoPoliticalEntityType:[^:]+:[0-9]*$"
+                "pattern": "^srn:<namespace>:reference-data\\/GeoPoliticalEntityType:[^:]+:[0-9]*$"
               }
             }
           }

@@ -45,7 +45,7 @@
     "OrganisationTypeID": {
       "description": "Category the organisational structure fits into. Possible values - Operating Unit, Operating sub Unit, A Business, A Department, Government Agency, etc.",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/OrganisationType:[^:]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/OrganisationType:[^:]+:[0-9]*$"
     }
   }
 }

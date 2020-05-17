@@ -404,8 +404,6 @@ class OsduSchemaComposer(object):
                     n_mismatches += 1
             if n_mismatches == 0 or n_matches == 0:
                 print('Warning: no examples matching this pattern: {}'.format(pattern))
-            else:
-                print('{} {} {}'.format(str(n_matches), str(n_mismatches), pattern))
 
     @staticmethod
     def __find_patterns(schema, patterns):

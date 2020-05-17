@@ -12,7 +12,7 @@
     "BinGridTypeID": {
       "description": "Type of bin grid (Acquisition, Processing, Velocity, MagGrav, Magnetics, Gravity, GeologicModel, Reprojected, etc.)",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/SeismicBinGridType:[^:]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/SeismicBinGridType:[^:]+:[0-9]*$"
     },
     "SourceBinGridID": {
       "description": "Identifier of the source bin grid as stored in a corporate database/application if OSDU is not main system.",
@@ -31,12 +31,12 @@
           "GeoPoliticalEntityID": {
             "type": "string",
             "description": "Reference to GeoPoliticalEntity.",
-            "pattern": "srn:<namespace>:master-data\\/GeoPoliticalEntity:[^:]+:[0-9]*$"
+            "pattern": "^srn:<namespace>:master-data\\/GeoPoliticalEntity:[^:]+:[0-9]*$"
           },
           "GeoPoliticalEntityTypeID": {
             "type": "string",
             "description": "The kind of area such as Country or Block, duplicated here from GeoPoliticalEntity object for application convenience.",
-            "pattern": "srn:<namespace>:reference-data\\/GeoPoliticalEntityType:[^:]+:[0-9]*$"
+            "pattern": "^srn:<namespace>:reference-data\\/GeoPoliticalEntityType:[^:]+:[0-9]*$"
           }
         }
       }
@@ -48,7 +48,7 @@
     "BinGridDefinitionMethodTypeID": {
       "description": "This identifies how the Bin Grid is defined:  4=ABCD four-points method was used to define the grid (P6 parameters are optional and can contain derived values; P6BinNodeIncrementOnIAxis and P6BinNodeIncrementOnJaxis can be used as part of four-point method).  Use a perspective transformation to map between map coordinates and bin coordinates. Note point order.  6=P6 definition method was used to define the bin grid (ABCD points are optional and can contain derived values; ABCDBinGridSpatialLocation must specify the projected CRS).  Use an affine transformation to map between map coordinates and bin coordinates.",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/BinGridDefinitionMethodType:[^:]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/BinGridDefinitionMethodType:[^:]+:[0-9]*$"
     },
     "ABCDBinGridLocalCoordinates": {
       "type": "array",

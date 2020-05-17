@@ -8,7 +8,7 @@
     "FacilityEventTypeID": {
       "description": "The facility event type is a picklist. Examples: Propose, Completion, Entry Date etc.",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/FacilityEventType:[^:]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/FacilityEventType:[^:]+:[0-9]*$"
     },
     "EffectiveDateTime": {
       "description": "The date and time at which the event becomes effective.",

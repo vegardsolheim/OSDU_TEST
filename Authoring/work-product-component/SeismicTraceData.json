@@ -21,46 +21,46 @@
         "BinGridID": {
           "type": "string",
           "description": "Reference to the WPC which describes the node positions of the processed bin centers.  These are indexed from the trace file using inline and crossline. ",
-          "pattern": "srn:<namespace>:work-product-component\\/SeismicBinGrid:[^:]+:[0-9]+$"
+          "pattern": "^srn:<namespace>:work-product-component\\/SeismicBinGrid:[^:]+:[0-9]+$"
         },
         "SeismicLineGeometryID": {
           "type": "string",
           "description": "Reference to Seismic Line Geometry for 2D seismic processing which describes the node positions of the processed bin centers.  These are indexed from the trace file using CMP (not trace number).",
-          "pattern": "srn:<namespace>:work-product-component\\/SeismicLineGeometry:[^:]+:[0-9]+$"
+          "pattern": "^srn:<namespace>:work-product-component\\/SeismicLineGeometry:[^:]+:[0-9]+$"
         },
         "TraceRelationFileID": {
           "type": "string",
           "description": "The SRN of a file within the WPC that shows the relationship between trace index and CMP number if the trace data file CMP header is unreliable (for 2D).",
-          "pattern": "srn:<namespace>:file\\/File:[A-Za-z0-9-]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:file\\/File:[A-Za-z0-9-]+:[0-9]*$"
         },
         "PrincipalAcquisitionProjectID": {
           "type": "string",
           "description": "For most datasets, the acquisition project that generated the underlying field data.  For merges, probably absent (see processing project for set of acquisition projects used in processing this dataset).",
-          "pattern": "srn:<namespace>:master-data\\/SeismicAcquisitionProject:[A-Za-z0-9-]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:master-data\\/SeismicAcquisitionProject:[A-Za-z0-9-]+:[0-9]*$"
         },
         "ProcessingProjectID": {
           "type": "string",
           "description": "The processing project from which this trace dataset was produced.  Absent for field data.",
-          "pattern": "srn:<namespace>:master-data\\/SeismicProcessingProject:[A-Za-z0-9-]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:master-data\\/SeismicProcessingProject:[A-Za-z0-9-]+:[0-9]*$"
         },
         "Preferred3DInterpretationProjectID": {
           "type": "string",
           "description": "For a 3D volume (including linear subsets), SRN of the 3D Seismic Interpretation Project (aka Survey in interpretation systems) which can be considered the master for the area and of which this trace dataset is a privileged member.  It defines the set of trace datasets of a particular bin grid that form the best set for interpretation.",
-          "pattern": "srn:<namespace>:master-data\\/Seismic3DInterpretationProject:[A-Za-z0-9-]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:master-data\\/Seismic3DInterpretationProject:[A-Za-z0-9-]+:[0-9]*$"
         },
         "Preferred2DInterpretationProjectID": {
           "type": "string",
           "description": "For a 2D line section, SRN of the 2D Seismic Interpretation Project (aka Survey in interpretation systems) which can be considered the master for the area and of which this trace dataset is a privileged member.  It defines the set of trace datasets of a particular cohesive set of 2D processing geometries in a survey area that form the best set for interpretation.",
-          "pattern": "srn:<namespace>:master-data\\/Seismic2DInterpretationProject:[A-Za-z0-9-]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:master-data\\/Seismic2DInterpretationProject:[A-Za-z0-9-]+:[0-9]*$"
         },
         "SeismicTraceDataDimensionalityTypeID": {
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/SeismicTraceDataDimensionalityType:[^:]+:[0-9]*$",
+          "pattern": "^srn:<namespace>:reference-data\\/SeismicTraceDataDimensionalityType:[^:]+:[0-9]*$",
           "description": "The dimensionality of trace data sets (not as acquired but as in the dataset), such as 2D, 3D, 4D."
         },
         "SeismicDomainTypeID": {
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/SeismicDomainType:[^:]+:[0-9]*$",
+          "pattern": "^srn:<namespace>:reference-data\\/SeismicDomainType:[^:]+:[0-9]*$",
           "description": "ID of the nature of the vertical axis in the trace data set, usually Depth or Time."
         },
         "Seismic2DName": {
@@ -76,22 +76,22 @@
         },
         "SeismicMigrationTypeID": {
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/SeismicMigrationType:[^:]+:[0-9]*$",
+          "pattern": "^srn:<namespace>:reference-data\\/SeismicMigrationType:[^:]+:[0-9]*$",
           "description": "ID of the Seismic Migration Data Type"
         },
         "SeismicStackingTypeID": {
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/SeismicStackingType:[^:]+:[0-9]*$",
+          "pattern": "^srn:<namespace>:reference-data\\/SeismicStackingType:[^:]+:[0-9]*$",
           "description": "ID of the Seismic Stacking Type"
         },
         "SeismicAttributeTypeID": {
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/SeismicAttributeType:[^:]+:[0-9]*$",
+          "pattern": "^srn:<namespace>:reference-data\\/SeismicAttributeType:[^:]+:[0-9]*$",
           "description": "ID of the Seismic Trace Data Type"
         },
         "SeismicFilteringTypeID": {
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/SeismicFilteringType:[^:]+:[0-9]*$",
+          "pattern": "^srn:<namespace>:reference-data\\/SeismicFilteringType:[^:]+:[0-9]*$",
           "description": "ID of the Seismic Filtering Type"
         },
         "Phase": {
@@ -104,7 +104,7 @@
         },
         "SeismicProcessingStageTypeID": {
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/SeismicProcessingStageType:[^:]+:[0-9]*$",
+          "pattern": "^srn:<namespace>:reference-data\\/SeismicProcessingStageType:[^:]+:[0-9]*$",
           "description": "It specifies if the seismic is as acquired, or has been manipulated by a process or workflow before arriving at its current state."
         },
         "SampleInterval": {
@@ -145,7 +145,7 @@
         },
         "TraceDomainUOM": {
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
+          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
           "description": "UOM for vertical trace domain values"
         },
         "FirstShotPoint": {
@@ -194,12 +194,12 @@
         },
         "VerticalDatumUOM": {
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
+          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
           "description": "Unit of measure for vertical datum"
         },
         "VerticalMeasurementTypeID": {
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/VerticalMeasurementType:[^:]+:[0-9]*$",
+          "pattern": "^srn:<namespace>:reference-data\\/VerticalMeasurementType:[^:]+:[0-9]*$",
           "description": "Identifies a vertical reference datum type. E.g. mean sea level, ground level, mudline."
         },
         "ReplacementVelocity": {
@@ -208,7 +208,7 @@
         },
         "ReplacementVelocityUOM": {
           "type": "string",
-          "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
+          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
           "description": "Replacement Velocity Unit of Measure"
         },
         "ShiftApplied": {
@@ -228,7 +228,7 @@
               "ProcessingParameterTypeID": {
                 "type": "string",
                 "description": "Processing Parameter Type",
-                "pattern": "srn:<namespace>:reference-data\\/ProcessingParameterType:[^:]+:[0-9]*$"
+                "pattern": "^srn:<namespace>:reference-data\\/ProcessingParameterType:[^:]+:[0-9]*$"
               },
               "ProcessingParameterValue": {
                 "type": "string",
@@ -287,7 +287,7 @@
         "SeismicWaveTypeID": {
           "type": "string",
           "description": "The observed wave mode type in this trace data set (P, Sv, etc).",
-          "pattern": "srn:<namespace>:reference-data\\/SeismicWaveType:[^:]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:reference-data\\/SeismicWaveType:[^:]+:[0-9]*$"
         }
       }
     }

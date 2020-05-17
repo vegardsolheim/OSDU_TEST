@@ -9,7 +9,7 @@
       "description": "The SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "srn:<namespace>:work-product-component\\/PPFGDataset:[^:]+",
+      "pattern": "^srn:<namespace>:work-product-component\\/PPFGDataset:[^:]+$",
       "example": "srn:<namespace>:work-product-component/PPFGDataset:d3176fee-bb48-5eb7-94c5-50876ac61c80"
     },
     "Kind": {
@@ -22,18 +22,14 @@
     "GroupType": {
       "description": "The OSDU GroupType assigned to this resource object.",
       "title": "Group Type",
-      "type": "string",
-      "enum": [
-        "work-product-component"
-      ],
-      "default": "work-product-component"
+      "const": "work-product-component"
     },
     "Version": {
       "description": "The version number of this OSDU resource; set by the framework.",
       "title": "Version Number",
       "type": "number",
       "format": "int64",
-      "example": "1831253916104085"
+      "example": 1831253916104085
     },
     "ACL": {
       "description": "The access control tags associated with this entity.",
@@ -49,7 +45,7 @@
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
       "title": "Resource Home Region ID",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ResourceHostRegionIDs": {
       "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
@@ -57,7 +53,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
+        "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*$"
       }
     },
     "ResourceObjectCreationDateTime": {
@@ -76,19 +72,19 @@
       "description": "Describes the current Curation status.",
       "title": "Resource Curation Status",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/ResourceCurationStatus:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceCurationStatus:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ResourceLifecycleStatus": {
       "description": "Describes the current Resource Lifecycle status.",
       "title": "Resource Lifecycle Status",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ResourceSecurityClassification": {
       "description": "Classifies the security level of the resource.",
       "title": "Resource Security Classification",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/ResourceSecurityClassification:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceSecurityClassification:[A-Za-z0-9-]+:[0-9]*$"
     },
     "Ancestry": {
       "description": "The links to data, which constitute the inputs.",
@@ -107,18 +103,18 @@
       "description": "Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.",
       "title": "Data Source",
       "type": "string",
-      "pattern": "srn:<namespace>:master-data\\/Organisation:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:master-data\\/Organisation:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ExistenceKind": {
       "description": "Where does this data resource sit in the cradle-to-grave span of its existence?",
       "title": "Existence Kind",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/ExistenceKind:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/ExistenceKind:[A-Za-z0-9-]+:[0-9]*$"
     },
     "LicenseState": {
       "description": "Indicates what kind of ownership Company has over data.",
       "title": "License State",
-      "pattern": "srn:<namespace>:reference-data\\/LicenseState:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/LicenseState:[A-Za-z0-9-]+:[0-9]*$"
     },
     "Data": {
       "allOf": [
@@ -133,12 +129,12 @@
           "properties": {
             "WellID": {
               "type": "string",
-              "pattern": "srn:<namespace>:master-data\\/Well:[^:]+:[0-9]*$",
+              "pattern": "^srn:<namespace>:master-data\\/Well:[^:]+:[0-9]*$",
               "description": "ID from the Well where the PPFG Work Product Component was recorded"
             },
             "WellboreID": {
               "type": "string",
-              "pattern": "srn:<namespace>:master-data\\/Wellbore:[^:]+:[0-9]*$",
+              "pattern": "^srn:<namespace>:master-data\\/Wellbore:[^:]+:[0-9]*$",
               "description": "ID from the Wellbore where the PPFG Work Product Component was recorded"
             },
             "PPFGHeaderDate": {
@@ -156,18 +152,18 @@
             },
             "PPFGContextTypeID": {
               "type": "string",
-              "pattern": "srn:<namespace>:reference-data\\/PPFGContextType:[^:]+:[0-9]*$",
+              "pattern": "^srn:<namespace>:reference-data\\/PPFGContextType:[^:]+:[0-9]*$",
               "description": "ID from the PPFGContextType that reflects the context of the PPFG acquired data (Pre-Drill, Post-Drill,...)"
             },
             "AuthorID": {
               "description": "Name of the Team and/or Third Parties that worked on the calculation",
               "type": "string",
-              "pattern": "srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
+              "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
             },
             "ServiceCompanyID": {
               "description": "ID of the service Company that acquired the PPFG",
               "type": "string",
-              "pattern": "srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
+              "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
             },
             "Comment": {
               "description": "Open comments from the calculation team",
@@ -175,12 +171,12 @@
             },
             "PPFGDataProcessingTypeID": {
               "type": "string",
-              "pattern": "srn:<namespace>:reference-data\\/PPFGContextType:[^:]+:[0-9]*$",
+              "pattern": "^srn:<namespace>:reference-data\\/PPFGContextType:[^:]+:[0-9]*$",
               "description": "ID from the PPFGDataProcessingType that reflects level of processing the PPFG dataset went through"
             },
             "ReferenceWellTrajectoryID": {
               "type": "string",
-              "pattern": "srn:<namespace>:work-product-component\\/WellboreTrajectory:[^:]+:[0-9]*$",
+              "pattern": "^srn:<namespace>:work-product-component\\/WellboreTrajectory:[^:]+:[0-9]*$",
               "description": "Id of the Reference WellTrajectory used for TVD's calculation"
             },
             "ReferenceMD": {
@@ -196,31 +192,31 @@
                   "PPFGCurve_MainFamilyID": {
                     "type": "string",
                     "description": "ID of the Main Family Type - which is the Geological Physical Quantity measured - Pore Pressure",
-                    "pattern": "srn:<namespace>:reference-data\\/PPFGCurveMainFamily:[^:]+:[0-9]*$"
+                    "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveMainFamily:[^:]+:[0-9]*$"
                   },
                   "PPFGCurve_FamilyID": {
                     "type": "string",
                     "description": "ID of the PPFG Curve Family - which is the detailed Geological Physical Quantity Measured - such Pore Pressure in Shale (Most Likely Case)",
-                    "pattern": "srn:<namespace>:reference-data\\/PPFGCurveFamily:[^:]+:[0-9]*$"
+                    "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveFamily:[^:]+:[0-9]*$"
                   },
                   "PPFGCurve_FamilyMnemonicID": {
                     "type": "string",
                     "description": "ID of the mnemonic of the CurveFamily - which is the value as received either from Raw Providers or from Internal Processing team to reflect the detailed quantity measured.",
-                    "pattern": "srn:<namespace>:reference-data\\/PPFGCurveMnemonic:[^:]+:[0-9]*$"
+                    "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveMnemonic:[^:]+:[0-9]*$"
                   },
                   "PPFGCurve_TransformModelTypeID": {
                     "type": "string",
                     "description": "ID to the name of the empirical calibrated model used for pressure calculation from a petrophysical curve (sonic or resistivity logs) - such as 'Eaton' and  'Bowers',... ",
-                    "pattern": "srn:<namespace>:reference-data\\/PPFGCurveTransformModelType:[^:]+:[0-9]*$"
+                    "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveTransformModelType:[^:]+:[0-9]*$"
                   },
                   "CurveIndexDimensionTypeID": {
                     "type": "string",
                     "description": "ID to the object indicating reference index in length, time or perhaps even a (unitless) counter",
-                    "pattern": "srn:<namespace>:reference-data\\/CurveIndexDimensionType:[^:]+:[0-9]*$"
+                    "pattern": "^srn:<namespace>:reference-data\\/CurveIndexDimensionType:[^:]+:[0-9]*$"
                   },
                   "IndexUOM": {
                     "type": "string",
-                    "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
+                    "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
                     "description": "Unit of Index [(m,ft,in,\u2026) - (s,min,hours) - counter]"
                   },
                   "StepIncrement": {
@@ -229,7 +225,7 @@
                   },
                   "CurveUOM": {
                     "type": "string",
-                    "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
+                    "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
                     "description": "Unit of Measure of the Physical Quantity Measured by the curve"
                   }
                 }

@@ -9,7 +9,7 @@
       "description": "The SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "srn:<namespace>:master-data\\/Wellbore:[^:]+",
+      "pattern": "^srn:<namespace>:master-data\\/Wellbore:[^:]+$",
       "example": "srn:<namespace>:master-data/Wellbore:2adac27b-5d84-5bcd-89f2-93ee709c06d9"
     },
     "Kind": {
@@ -22,18 +22,14 @@
     "GroupType": {
       "description": "The OSDU GroupType assigned to this resource object.",
       "title": "Group Type",
-      "type": "string",
-      "enum": [
-        "master-data"
-      ],
-      "default": "master-data"
+      "const": "master-data"
     },
     "Version": {
       "description": "The version number of this OSDU resource; set by the framework.",
       "title": "Version Number",
       "type": "number",
       "format": "int64",
-      "example": "1831253916104085"
+      "example": 1831253916104085
     },
     "ACL": {
       "description": "The access control tags associated with this entity.",
@@ -49,7 +45,7 @@
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
       "title": "Resource Home Region ID",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ResourceHostRegionIDs": {
       "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
@@ -57,7 +53,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
+        "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*$"
       }
     },
     "ResourceObjectCreationDateTime": {
@@ -76,19 +72,19 @@
       "description": "Describes the current Curation status.",
       "title": "Resource Curation Status",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/ResourceCurationStatus:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceCurationStatus:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ResourceLifecycleStatus": {
       "description": "Describes the current Resource Lifecycle status.",
       "title": "Resource Lifecycle Status",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ResourceSecurityClassification": {
       "description": "Classifies the security level of the resource.",
       "title": "Resource Security Classification",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/ResourceSecurityClassification:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceSecurityClassification:[A-Za-z0-9-]+:[0-9]*$"
     },
     "Ancestry": {
       "description": "The links to data, which constitute the inputs.",
@@ -107,18 +103,18 @@
       "description": "Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.",
       "title": "Data Source",
       "type": "string",
-      "pattern": "srn:<namespace>:master-data\\/Organisation:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:master-data\\/Organisation:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ExistenceKind": {
       "description": "Where does this data resource sit in the cradle-to-grave span of its existence?",
       "title": "Existence Kind",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/ExistenceKind:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/ExistenceKind:[A-Za-z0-9-]+:[0-9]*$"
     },
     "LicenseState": {
       "description": "Indicates what kind of ownership Company has over data.",
       "title": "License State",
-      "pattern": "srn:<namespace>:reference-data\\/LicenseState:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/LicenseState:[A-Za-z0-9-]+:[0-9]*$"
     },
     "Data": {
       "allOf": [
@@ -130,7 +126,7 @@
           "properties": {
             "WellID": {
               "type": "string",
-              "pattern": "srn:<namespace>:master-data\\/Well:[^:]+:[0-9]*$"
+              "pattern": "^srn:<namespace>:master-data\\/Well:[^:]+:[0-9]*$"
             },
             "SequenceNumber": {
               "description": "A number that indicates the order in which wellbores were drilled.",
@@ -153,32 +149,32 @@
             "KickOffWellbore": {
               "description": "This is a pointer to the parent wellbore. The wellbore that starts from top has no parent.",
               "type": "string",
-              "pattern": "srn:<namespace>:master-data\\/Wellbore:[^:]+:[0-9]*$"
+              "pattern": "^srn:<namespace>:master-data\\/Wellbore:[^:]+:[0-9]*$"
             },
             "TrajectoryTypeID": {
               "description": "Describes the predominant shapes the wellbore path can follow if deviated from vertical. Sample Values: Horizontal, Vertical, Directional.",
               "type": "string",
-              "pattern": "srn:<namespace>:reference-data\\/WellboreTrajectoryType:[^:]+:[0-9]*$"
+              "pattern": "^srn:<namespace>:reference-data\\/WellboreTrajectoryType:[^:]+:[0-9]*$"
             },
             "DefinitiveTrajectoryID": {
               "description": "SRN of Wellbore Trajectory which is considered the authoritative or preferred version.",
               "type": "string",
-              "pattern": "srn:<namespace>:work-product-component\\/WellboreTrajectory:[^:]+:[0-9]+$"
+              "pattern": "^srn:<namespace>:work-product-component\\/WellboreTrajectory:[^:]+:[0-9]+$"
             },
             "TargetFormation": {
               "description": "The Formation of interest for which the Wellbore is drilled to interact with. The Wellbore may terminate in a lower formation if the requirement is to drill through the entirety of the target formation, therefore this is not necessarily the Formation at TD.",
               "type": "string",
-              "pattern": "srn:<namespace>:reference-data\\/GeologicalFormation:[^:]+:[0-9]*$"
+              "pattern": "^srn:<namespace>:reference-data\\/GeologicalFormation:[^:]+:[0-9]*$"
             },
             "FieldID": {
               "description": "This is a pointer to the field the wellbore is related to using the Field unique identifier.",
               "type": "string",
-              "pattern": "srn:<namespace>:master-data\\/Field:[^:]+:[0-9]*$"
+              "pattern": "^srn:<namespace>:master-data\\/Field:[^:]+:[0-9]*$"
             },
             "PrimaryMaterialID": {
               "description": "The primary material injected/produced from the wellbore.",
               "type": "string",
-              "pattern": "srn:<namespace>:reference-data\\/MaterialType:[^:]+:[0-9]*$"
+              "pattern": "^srn:<namespace>:reference-data\\/MaterialType:[^:]+:[0-9]*$"
             },
             "DefaultVerticalMeasurementID": {
               "description": "The default datum reference point, or zero depth point, used to determine other points vertically in a wellbore.  References an entry in the Vertical Measurements array of this wellbore.",

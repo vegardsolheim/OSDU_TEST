@@ -26,32 +26,32 @@
     "VerticalMeasurementTypeID": {
       "description": "Specifies the type of vertical measurement (TD, Plugback, Kickoff, Drill Floor, Rotary Table...).",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/VerticalMeasurementType:[^:]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/VerticalMeasurementType:[^:]+:[0-9]*$"
     },
     "VerticalMeasurementPathID": {
       "description": "Specifies Measured Depth, True Vertical Depth, or Elevation.",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/VerticalMeasurementPath:[^:]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/VerticalMeasurementPath:[^:]+:[0-9]*$"
     },
     "VerticalMeasurementSourceID": {
       "description": "Specifies Driller vs Logger.",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/VerticalMeasurementSource:[^:]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/VerticalMeasurementSource:[^:]+:[0-9]*$"
     },
     "WellboreTVDTrajectoryID": {
       "description": "Specifies what directional survey or wellpath was used to calculate the TVD.",
       "type": "string",
-      "pattern": "srn:<namespace>:work-product-component\\/WellboreTrajectory:[^:]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:work-product-component\\/WellboreTrajectory:[^:]+:[0-9]*$"
     },
     "VerticalMeasurementUnitOfMeasureID": {
       "description": "The unit of measure for the vertical measurement. If a unit of measure and a vertical CRS are provided, the unit of measure provided is taken over the unit of measure from the CRS.",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
     },
     "VerticalCRSID": {
       "description": "Vertical CRS. It is expected that a Vertical CRS or a Vertical Reference is provided, but not both.",
       "type": "string",
-      "pattern": "srn:<namespace>:reference-data\\/VerticalCRS:[^:]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/VerticalCRS:[^:]+:[0-9]*$"
     },
     "VerticalReferenceID": {
       "description": "The reference point from which the vertical measurement is made. Must resolve ultimately to a vertical CRS. It is expected that a Vertical CRS or a Vertical Reference is provided, but not both.",
