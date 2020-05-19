@@ -5,14 +5,43 @@ skinparam class {
     BackgroundColor<<reference-data>> LightSteelBlue
     BackgroundColor<<reference-value>> Turquoise
     BackgroundColor<<error>> Red
+    packageStyle rectangle
 }
+package "WorkProduct Entity" <<rectangle>>
+{
 class "WorkProduct" <<work-product>>
 note top of "WorkProduct" : Class evaluated\nin this E-R diagram
 abstract class "AbstractSpatialLocation" <<reference-data>>
 abstract class "AbstractCoordinates" <<reference-data>>
-"WorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+class "QuantitativeAccuracyBand" <<reference-data>>
+"AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+abstract class "AbstractAliasNames" <<reference-data>>
+"QuantitativeAccuracyBand" *-- "*" "AbstractAliasNames" : "QuantitativeAccuracyBandNameAlias"
+class "Organisation" <<master-data>>
+"AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
+"Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
 "AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
+class "VerticalCRS" <<reference-data>>
+"AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
+class "HorizontalCRS" <<reference-data>>
+"AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+class "UnitOfMeasure" <<reference-data>>
+"AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
+class "UnitQuantity" <<reference-data>>
+"UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+"WorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
 "WorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
 class "AnyObject" <<any-group-type>>
 "WorkProduct" --> "*" "AnyObject" : "LineageAssertions.ID"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<reference-data>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity : Relationship\nto many
+}
 @enduml

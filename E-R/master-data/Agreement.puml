@@ -5,29 +5,22 @@ skinparam class {
     BackgroundColor<<reference-data>> LightSteelBlue
     BackgroundColor<<reference-value>> Turquoise
     BackgroundColor<<error>> Red
+    packageStyle rectangle
 }
+package "Agreement Entity" <<rectangle>>
+{
 class "Agreement" <<master-data>>
 note top of "Agreement" : Class evaluated\nin this E-R diagram
 "Agreement" --> "1" "Agreement" : "AgreementParentID"
-class "AgreementType" <<reference-value>>
-"Agreement" --> "1" "AgreementType" : "AgreementTypeID"
-abstract class "AbstractAliasNames" <<reference-data>>
-"AgreementType" *-- "*" "AbstractAliasNames" : "AgreementTypeNameAlias"
-class "AliasNameType" <<reference-value>>
-"AbstractAliasNames" --> "1" "AliasNameType" : "AliasNameTypeID"
-abstract class "AbstractReferenceType" <<reference-value>>
-"AliasNameType" *-- "1" "AbstractReferenceType" : ""
-"AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
-class "Organisation" <<master-data>>
-"AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
-"Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
-class "OrganisationType" <<reference-value>>
-"Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
-"OrganisationType" *-- "*" "AbstractAliasNames" : "OrganisationTypeNameAlias"
-class "AliasNameTypeClass" <<reference-data>>
-"AliasNameType" --> "1" "AliasNameTypeClass" : "AliasNameTypeClassID"
-"AliasNameTypeClass" *-- "1" "AbstractReferenceType" : ""
-class "ObligationType" <<reference-value>>
-"Agreement" --> "*" "ObligationType" : "Terms.ObligationTypeID"
-"ObligationType" *-- "*" "AbstractAliasNames" : "ObligationTypeNameAlias"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<reference-data>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity : Relationship\nto many
+}
 @enduml

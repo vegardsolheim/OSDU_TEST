@@ -5,23 +5,26 @@ skinparam class {
     BackgroundColor<<reference-data>> LightSteelBlue
     BackgroundColor<<reference-value>> Turquoise
     BackgroundColor<<error>> Red
+    packageStyle rectangle
 }
+package "PPFGCurveTransformModelType Entity" <<rectangle>>
+{
 class "PPFGCurveTransformModelType" <<reference-value>>
 note top of "PPFGCurveTransformModelType" : Class evaluated\nin this E-R diagram
 abstract class "AbstractReferenceType" <<reference-value>>
 abstract class "AbstractAliasNames" <<reference-data>>
-class "AliasNameType" <<reference-value>>
-"AbstractAliasNames" --> "1" "AliasNameType" : "AliasNameTypeID"
-"AliasNameType" *-- "1" "AbstractReferenceType" : ""
-"AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
 class "Organisation" <<master-data>>
 "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
 "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
-class "OrganisationType" <<reference-value>>
-"Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
-"OrganisationType" *-- "*" "AbstractAliasNames" : "OrganisationTypeNameAlias"
-class "AliasNameTypeClass" <<reference-data>>
-"AliasNameType" --> "1" "AliasNameTypeClass" : "AliasNameTypeClassID"
-"AliasNameTypeClass" *-- "1" "AbstractReferenceType" : ""
-"PPFGCurveTransformModelType" *-- "1" "AbstractReferenceType" : ""
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<reference-data>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity : Relationship\nto many
+}
 @enduml

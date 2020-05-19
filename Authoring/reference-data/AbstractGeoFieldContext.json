@@ -1,0 +1,18 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractGeoFieldContext/1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractGeoFieldContext",
+  "description": "A single, typed field entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties.",
+  "type": "object",
+  "properties": {
+    "FieldID": {
+      "type": "string",
+      "description": "Reference to Field.",
+      "pattern": "srn:master-data/Field:[^:]+:[0-9]*$"
+    },
+    "GeoTypeID": {
+      "const": "Field",
+      "description": "The fixed type 'Field' for this AbstractGeoFieldContext."
+    }
+  }
+}
