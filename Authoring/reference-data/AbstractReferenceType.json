@@ -29,7 +29,19 @@
       "type": "string"
     },
     "Code": {
-      "description": "The abbreviation or mnemonic for facility type if defined. Example: WELL amd WLBR.",
+      "description": "The abbreviation or mnemonic for a reference type if defined. Example: WELL amd WLBR.",
+      "type": "string"
+    },
+    "AttributionAuthority": {
+      "description": "Name of the organization which is the governing body for the source of this standard value.",
+      "type": "string"
+    },
+    "AttributionPublication": {
+      "description": "Name, URL, or other specific identifier of the document which specifies this standard value.",
+      "type": "string"
+    },
+    "AttributionRevision": {
+      "description": "Version number of the AttributionPublication which specifies this standard value.",
       "type": "string"
     }
   }
