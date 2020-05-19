@@ -1,0 +1,33 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<reference-data>> LightSteelBlue
+    BackgroundColor<<reference-value>> Turquoise
+    BackgroundColor<<error>> Red
+    packageStyle rectangle
+}
+package "AbstractGeoPoliticalContext Entity" <<rectangle>>
+{
+abstract class "AbstractGeoPoliticalContext" <<reference-data>>
+note top of "AbstractGeoPoliticalContext" : Class evaluated\nin this E-R diagram
+class "GeoPoliticalEntity" <<master-data>>
+"AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+abstract class "AbstractAliasNames" <<reference-data>>
+"GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
+class "Organisation" <<master-data>>
+"AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
+"Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
+"GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<reference-data>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity : Relationship\nto many
+}
+@enduml

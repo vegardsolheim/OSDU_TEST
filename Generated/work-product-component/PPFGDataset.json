@@ -204,7 +204,7 @@
             },
             "ReferenceWellTrajectoryID": {
               "type": "string",
-              "pattern": "srn:work-product/WellboreTrajectory:[^/:]+:[0-9]*$",
+              "pattern": "srn:work-product-component/WellboreTrajectory:[^/:]+:[0-9]*$",
               "description": "Id of the Reference WellTrajectory used for TVD's calculation"
             },
             "ReferenceMD": {

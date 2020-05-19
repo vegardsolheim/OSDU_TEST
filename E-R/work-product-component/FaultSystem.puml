@@ -5,102 +5,80 @@ skinparam class {
     BackgroundColor<<reference-data>> LightSteelBlue
     BackgroundColor<<reference-value>> Turquoise
     BackgroundColor<<error>> Red
+    packageStyle rectangle
 }
+package "FaultSystem Entity" <<rectangle>>
+{
 class "FaultSystem" <<work-product-component>>
 note top of "FaultSystem" : Class evaluated\nin this E-R diagram
 abstract class "AbstractWPCGroupType" <<reference-value>>
 class "ArtefactRole" <<reference-data>>
 "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-abstract class "AbstractReferenceType" <<reference-value>>
-"ArtefactRole" *-- "1" "AbstractReferenceType" : ""
-abstract class "AbstractAliasNames" <<reference-data>>
-"AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
-class "AliasNameType" <<reference-value>>
-"AbstractAliasNames" --> "1" "AliasNameType" : "AliasNameTypeID"
-"AliasNameType" *-- "1" "AbstractReferenceType" : ""
-class "AliasNameTypeClass" <<reference-data>>
-"AliasNameType" --> "1" "AliasNameTypeClass" : "AliasNameTypeClassID"
-"AliasNameTypeClass" *-- "1" "AbstractReferenceType" : ""
-class "Organisation" <<master-data>>
-"AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
-"Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
-class "OrganisationType" <<reference-value>>
-"Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
-"OrganisationType" *-- "*" "AbstractAliasNames" : "OrganisationTypeNameAlias"
 class "File" <<file>>
 "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceTypeID"
-class "SchemaFormatType" <<reference-value>>
-"File" --> "1" "SchemaFormatType" : "SchemaFormatTypeID"
-"SchemaFormatType" *-- "1" "AbstractReferenceType" : ""
-class "EncodingFormatType" <<reference-value>>
-"File" --> "1" "EncodingFormatType" : "EncodingFormatTypeID"
-"EncodingFormatType" *-- "*" "AbstractAliasNames" : "EncodingFormatTypeNameAlias"
 class "AnyObject" <<any-group-type>>
 "AbstractWPCGroupType" --> "*" "AnyObject" : "Artefacts.ResourceID"
 abstract class "AbstractWorkProductComponent" <<reference-data>>
 abstract class "AbstractSpatialLocation" <<reference-data>>
 abstract class "AbstractCoordinates" <<reference-data>>
-"AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+class "QuantitativeAccuracyBand" <<reference-data>>
+"AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+abstract class "AbstractAliasNames" <<reference-data>>
+"QuantitativeAccuracyBand" *-- "*" "AbstractAliasNames" : "QuantitativeAccuracyBandNameAlias"
+class "Organisation" <<master-data>>
+"AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
+"Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
 "AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
+class "VerticalCRS" <<reference-data>>
+"AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
+class "HorizontalCRS" <<reference-data>>
+"AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+class "UnitOfMeasure" <<reference-data>>
+"AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
+class "UnitQuantity" <<reference-data>>
+"UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+"AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
 "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
 "FaultSystem" *-- "1" "AbstractWPCGroupType" : ""
 "FaultSystem" *-- "1" "AbstractWorkProductComponent" : ""
-class "SeismicPickingType" <<reference-value>>
-"FaultSystem" --> "1" "SeismicPickingType" : "SeismicPickingTypeID"
-"SeismicPickingType" *-- "1" "AbstractReferenceType" : ""
 class "GeoPoliticalEntity" <<master-data>>
 "FaultSystem" --> "*" "GeoPoliticalEntity" : "GeoContext.GeoPoliticalEntityID"
-class "GeoPoliticalEntityType" <<reference-value>>
-"GeoPoliticalEntity" --> "1" "GeoPoliticalEntityType" : "GeoPoliticalEntityTypeID"
-"GeoPoliticalEntityType" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityTypeNameAlias"
 "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
 "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
-"FaultSystem" --> "*" "GeoPoliticalEntityType" : "GeoContext.GeoPoliticalEntityTypeID"
 class "Field" <<master-data>>
 "FaultSystem" --> "*" "Field" : "FieldID"
 "Field" *-- "*" "AbstractAliasNames" : "FieldNameAlias"
 class "Basin" <<master-data>>
 "FaultSystem" --> "*" "Basin" : "BasinID"
 "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAlias"
-class "BasinType" <<reference-value>>
-"Basin" --> "1" "BasinType" : "BasinTypeID"
-"BasinType" *-- "*" "AbstractAliasNames" : "BasinTypeNameAlias"
 "Basin" --> "1" "Basin" : "ParentBasinID"
-class "Play" <<error>>
+class "Play" <<master-data>>
 "FaultSystem" --> "*" "Play" : "PlayID"
-class "Prospect" <<error>>
+"Play" *-- "*" "AbstractAliasNames" : "PlayNameAlias"
+class "Prospect" <<master-data>>
 "FaultSystem" --> "*" "Prospect" : "ProspectID"
-class "SeismicDomainType" <<reference-value>>
-"FaultSystem" --> "1" "SeismicDomainType" : "SeismicDomainTypeID"
-"SeismicDomainType" *-- "1" "AbstractReferenceType" : ""
-class "HorizontalCRS" <<reference-data>>
+"Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAlias"
 "FaultSystem" --> "1" "HorizontalCRS" : "HorizontalCRSID"
-"HorizontalCRS" *-- "1" "AbstractReferenceType" : ""
 class "SeismicBinGrid" <<work-product-component>>
 "FaultSystem" --> "1" "SeismicBinGrid" : "BinGridID"
 "SeismicBinGrid" *-- "1" "AbstractWPCGroupType" : ""
 "SeismicBinGrid" *-- "1" "AbstractWorkProductComponent" : ""
 abstract class "AbstractBinGrid" <<reference-data>>
 "SeismicBinGrid" *-- "1" "AbstractBinGrid" : ""
-class "SeismicBinGridType" <<reference-value>>
-"AbstractBinGrid" --> "1" "SeismicBinGridType" : "BinGridTypeID"
-"SeismicBinGridType" *-- "1" "AbstractReferenceType" : ""
 "AbstractBinGrid" --> "*" "GeoPoliticalEntity" : "GeoContext.GeoPoliticalEntityID"
-"AbstractBinGrid" --> "*" "GeoPoliticalEntityType" : "GeoContext.GeoPoliticalEntityTypeID"
-class "BinGridDefinitionMethodType" <<reference-value>>
-"AbstractBinGrid" --> "1" "BinGridDefinitionMethodType" : "BinGridDefinitionMethodTypeID"
-"BinGridDefinitionMethodType" *-- "1" "AbstractReferenceType" : ""
 "AbstractBinGrid" *-- "*" "AbstractCoordinates" : "ABCDBinGridLocalCoordinates"
 "AbstractBinGrid" *-- "1" "AbstractSpatialLocation" : "ABCDBinGridSpatialLocation"
-class "VerticalMeasurementType" <<reference-value>>
-"FaultSystem" --> "1" "VerticalMeasurementType" : "VerticalMeasurementTypeID"
-"VerticalMeasurementType" *-- "1" "AbstractReferenceType" : ""
-class "SeismicFaultType" <<reference-value>>
-"FaultSystem" --> "*" "SeismicFaultType" : "Faults.SeismicFaultTypeID"
-"SeismicFaultType" *-- "1" "AbstractReferenceType" : ""
-"FaultSystem" --> "*" "SeismicPickingType" : "Faults.SeismicPickingTypeID"
-class "Person" <<error>>
-"FaultSystem" --> "*" "Person" : "Faults.InterpreterID"
 "FaultSystem" --> "*" "Organisation" : "Faults.InterpreterID"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<reference-data>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity : Relationship\nto many
+}
 @enduml
