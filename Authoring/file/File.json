@@ -28,7 +28,7 @@
       "pattern": "srn:reference-data/EncodingFormatType:[^:]+:[0-9]*$"
     },
     "Endian": {
-      "description": "Endianness of binary value.  Enumeration: "BIG", "LITTLE".  If absent, default is BIG."
+      "description": "Endianness of binary value.  Enumeration: "BIG", "LITTLE".  If absent, applications will need to interpret from context indicators."
       "type": "string",
       "enum": [
           "BIG",
