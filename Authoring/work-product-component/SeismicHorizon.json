@@ -144,10 +144,9 @@
           "type": "string",
           "description": "Optional comment providing thoughts from the interpreter.  Description is to provide a general explanation of the horizon."
         },
-        "InterpreterID": {
+        "Interpreter": {
           "description": "The person or team who interpreted the fault data.",
-          "type": "string",
-          "pattern": "srn:reference-data/[Person|Organisation]:[^:]+:[0-9]*$"
+          "type": "string"
         },
         "SeismicTraceDataID": {
           "description": "Seismic Volumes picked against.  Only applies to 3D.",
