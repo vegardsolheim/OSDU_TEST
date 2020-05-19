@@ -27,6 +27,26 @@
       "description": "Encoding Format Type ID",
       "pattern": "srn:reference-data/EncodingFormatType:[^:]+:[0-9]*$"
     },
+    "Endian": {
+      "description": "Endianness of binary value.  Enumeration: "BIG", "LITTLE".  If absent, default is BIG."
+      "type": "string",
+      "enum": [
+          "BIG",
+          "LITTLE"]
+      },
+    "LossyCompressionIndicator": {
+      "description": "Boolean that warns that an imperfect compression algorithm has been applied to the bulk binary data.  Details of the compression method need to be discovered from the format properties and file access methods.",
+      "type": "boolean"
+    },
+    "CompressionMethodTypeID": {
+      "type": "string",
+      "description": "Name of a compression algorithm applied to the data as stored.",
+      "pattern": "srn:reference-data/CompressionMethodType:[^:]+:[0-9]*$"
+    },     
+    "CompressionLevel": {
+      "description": "Number indicating degree of fidelity present in bulk data resulting from compression.  Meaning of number depends on algorithm.",
+      "type": "number"
+    },      
     "Checksum": {
       "description": "MD5 checksum of file bytes - a 32 byte hexadecimal number",
       "type": "string",
@@ -55,13 +75,6 @@
               "Position": {
                   "description": "Beginning byte position of header value, 1 indexed.",
                   "type": "integer"
-              },
-              "Endian": {
-                  "description": "Endianness of binary value.  Enumeration: "BIG", "LITTLE".  If absent, default is BIG."
-                  "type": "string",
-                  "enum": [
-                      "BIG",
-                      "LITTLE"]
               },
               "UoM": {
                   "description": "SRN to units of meaure reference if header standard is not followed.",
