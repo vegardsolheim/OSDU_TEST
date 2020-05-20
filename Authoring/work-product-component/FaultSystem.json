@@ -203,10 +203,9 @@
                 "type": "string",
                 "description": "Optional comment"
               },
-              "InterpreterID": {
+              "Interpreter": {
                 "description": "The person or team who interpreted the fault data.",
-                "type": "string",
-                "pattern": "srn:master-data/Organisation:[^:]+:[0-9]*$"
+                "type": "string"
               }
             }
           }
