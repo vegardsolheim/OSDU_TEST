@@ -33,15 +33,15 @@
       "type": "string"
     },
     "AttributionAuthority": {
-      "description": "Name of the organization which is the governing body for the source of this standard value.",
+      "description": "Name of the authority, or organisation, which governs the entity value and from which it is sourced.",
       "type": "string"
     },
     "AttributionPublication": {
-      "description": "Name, URL, or other specific identifier of the document which specifies this standard value.",
+      "description": "Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.",
       "type": "string"
     },
     "AttributionRevision": {
-      "description": "Version number of the AttributionPublication which specifies this standard value.",
+      "description": "The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.",
       "type": "string"
     }
   }
