@@ -13,7 +13,8 @@ abstract class "AbstractBinGrid" <<reference-data>>
 note top of "AbstractBinGrid" : Class evaluated\nin this E-R diagram
 abstract class "AbstractCoordinates" <<reference-data>>
 abstract class "AbstractSpatialLocation" <<reference-data>>
-abstract class "AbstractCoordinates" <<reference-data>>
+abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
+abstract class "AbstractFeatureCollection" <<reference-data>>
 class "SeismicBinGridType" <<reference-value>>
 "AbstractBinGrid" --> "1" "SeismicBinGridType" : "BinGridTypeID"
 abstract class "AbstractReferenceType" <<reference-value>>
@@ -45,7 +46,8 @@ class "BinGridDefinitionMethodType" <<reference-value>>
 "BinGridDefinitionMethodType" *-- "1" "AbstractReferenceType" : ""
 "AbstractBinGrid" *-- "*" "AbstractCoordinates" : "ABCDBinGridLocalCoordinates"
 "AbstractBinGrid" *-- "1" "AbstractSpatialLocation" : "ABCDBinGridSpatialLocation"
-"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
+"AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
+"AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

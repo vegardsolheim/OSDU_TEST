@@ -11,7 +11,8 @@ package "AbstractSpatialLocation Entity" <<rectangle>>
 {
 abstract class "AbstractSpatialLocation" <<reference-data>>
 note top of "AbstractSpatialLocation" : Class evaluated\nin this E-R diagram
-abstract class "AbstractCoordinates" <<reference-data>>
+abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
+abstract class "AbstractFeatureCollection" <<reference-data>>
 class "QuantitativeAccuracyBand" <<reference-data>>
 "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
 abstract class "AbstractAliasNames" <<reference-data>>
@@ -33,7 +34,8 @@ class "AliasNameTypeClass" <<reference-data>>
 class "QualitativeSpatialAccuracyType" <<reference-value>>
 "AbstractSpatialLocation" --> "1" "QualitativeSpatialAccuracyType" : "QualitativeSpatialAccuracyTypeID"
 "QualitativeSpatialAccuracyType" *-- "*" "AbstractAliasNames" : "QualitativeSpatialAccuracyTypeNameAlias"
-"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
+"AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
+"AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
 class "SpatialParameterType" <<reference-value>>
 "AbstractSpatialLocation" --> "1" "SpatialParameterType" : "SpatialParameterTypeID"
 "SpatialParameterType" *-- "*" "AbstractAliasNames" : "SpatialParameterTypeNameAlias"
@@ -46,12 +48,6 @@ class "VerticalCRS" <<reference-data>>
 class "HorizontalCRS" <<reference-data>>
 "AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
 "HorizontalCRS" *-- "1" "AbstractReferenceType" : ""
-class "UnitOfMeasure" <<reference-data>>
-"AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
-"UnitOfMeasure" *-- "1" "AbstractReferenceType" : ""
-class "UnitQuantity" <<reference-data>>
-"UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
-"UnitQuantity" *-- "1" "AbstractReferenceType" : ""
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

@@ -30,7 +30,8 @@ class "AliasNameTypeClass" <<reference-data>>
 "AliasNameType" --> "1" "AliasNameTypeClass" : "AliasNameTypeClassID"
 "AliasNameTypeClass" *-- "1" "AbstractReferenceType" : ""
 abstract class "AbstractSpatialLocation" <<reference-data>>
-abstract class "AbstractCoordinates" <<reference-data>>
+abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
+abstract class "AbstractFeatureCollection" <<reference-data>>
 abstract class "AbstractAliasNames" <<reference-data>>
 abstract class "AbstractFacilityState" <<reference-data>>
 class "FacilityStateType" <<reference-value>>
@@ -57,7 +58,8 @@ class "FacilityType" <<reference-value>>
 "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperator"
 "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
 "AbstractFacility" *-- "*" "AbstractSpatialLocation" : "SpatialLocation"
-"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
+"AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
+"AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
 "AbstractFacility" *-- "*" "AbstractAliasNames" : "FacilityNameAlias"
 "AbstractFacility" *-- "*" "AbstractFacilityState" : "FacilityState"
 "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvent"
@@ -151,7 +153,8 @@ class "MaterialType" <<reference-value>>
 "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
 abstract class "AbstractWellboreDrillingReason" <<reference-data>>
 abstract class "AbstractSpatialLocation" <<reference-data>>
-abstract class "AbstractCoordinates" <<reference-data>>
+abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
+abstract class "AbstractFeatureCollection" <<reference-data>>
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

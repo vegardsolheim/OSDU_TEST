@@ -33,12 +33,14 @@
       "description": "Freetext remark on Quality Check.",
       "type": "string"
     },
-    "Coordinates": {
-      "description": "Projected or geographic coordinates.",
-      "type": "array",
-      "items": {
-        "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractCoordinates/1"
-      }
+    "OriginalCoordinates": {
+      "description": "The original location (Point, MultiPoint, LineString, MultiLineString, Polygon or MultiPolygon) .",
+      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAnyCrsFeatureCollection/1"
+    },
+    "Wgs84Coordinates": {
+      "description": "The normalized coordinates (Point, MultiPoint, LineString, MultiLineString, Polygon or MultiPolygon) based on WGS 84 (EPSG:4326 for 2-dimensional coordinates, EPSG:4979 for 3-dimensional coordinates).",
+      "comment": "https://geojson.org/schema/FeatureCollection.json",
+      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractFeatureCollection/1"
     },
     "SpatialParameterTypeID": {
       "description": "A type of spatial representation of an object, often general (e.g. an Outline, which could be applied to Field, Reservoir, Facility, etc.) or sometimes specific (e.g. Onshore Outline, State Offshore Outline, Federal Offshore Outline, 3 spatial representations that may be used by Countries).",
@@ -59,19 +61,6 @@
       "description": "Horizontal CRS.",
       "type": "string",
       "pattern": "^srn:<namespace>:reference-data\\/HorizontalCRS:[^:]+:[0-9]*$"
-    },
-    "Elevation": {
-      "description": "The elevation of the measured coordinates above the datum expressed by the VerticalCRS.",
-      "type": "number"
-    },
-    "HeightAboveGroundLevel": {
-      "description": "The height of the measured coordinates above the ground.",
-      "type": "number"
-    },
-    "HeightAboveGroundLevelUOMID": {
-      "description": "Unit of Measure for the height above ground level.",
-      "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
     }
   }
 }

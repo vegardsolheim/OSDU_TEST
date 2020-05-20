@@ -12,24 +12,11 @@ package "AbstractWorkProductComponent Entity" <<rectangle>>
 abstract class "AbstractWorkProductComponent" <<reference-data>>
 note top of "AbstractWorkProductComponent" : Class evaluated\nin this E-R diagram
 abstract class "AbstractSpatialLocation" <<reference-data>>
-abstract class "AbstractCoordinates" <<reference-data>>
-class "QuantitativeAccuracyBand" <<reference-data>>
-"AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
-abstract class "AbstractAliasNames" <<reference-data>>
-"QuantitativeAccuracyBand" *-- "*" "AbstractAliasNames" : "QuantitativeAccuracyBandNameAlias"
-class "Organisation" <<master-data>>
-"AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
-"Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
-"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
-class "VerticalCRS" <<reference-data>>
-"AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
-class "HorizontalCRS" <<reference-data>>
-"AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
-class "UnitOfMeasure" <<reference-data>>
-"AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
-class "UnitQuantity" <<reference-data>>
-"UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
+abstract class "AbstractFeatureCollection" <<reference-data>>
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+"AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
+"AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
 class "AnyObject" <<any-group-type>>
 "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
