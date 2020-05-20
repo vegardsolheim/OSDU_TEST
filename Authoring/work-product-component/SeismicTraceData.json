@@ -221,10 +221,6 @@
           "description": "Indicates how much the data has been shifted from the Vertical Datum (seismic reference datum) in the domain and units of SeismicDomainType and in the sense that a positive number causes a sample to move downward in physical space (lower elevation)."
         },
         "Precision": {
-          "type": "string",
-          "description": "Data format in terms of sample value precision 8bit Integer, 16bit Floating Point etc"
-        },
-        "Precision": {
           "description": "Sample data format in terms of sample value precision 8bit Integer, 16bit Floating Point etc.",
           "type": "object",
           "properties": {
