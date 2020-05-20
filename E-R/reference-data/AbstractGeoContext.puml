@@ -1,0 +1,56 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<reference-data>> LightSteelBlue
+    BackgroundColor<<reference-value>> Turquoise
+    BackgroundColor<<error>> Red
+    packageStyle rectangle
+}
+package "AbstractGeoContext Entity" <<rectangle>>
+{
+abstract class "AbstractGeoContext" <<reference-data>>
+note top of "AbstractGeoContext" : Class evaluated\nin this E-R diagram
+abstract class "AbstractGeoPoliticalContext" <<reference-data>>
+class "GeoPoliticalEntity" <<master-data>>
+"AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+abstract class "AbstractAliasNames" <<reference-data>>
+"GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
+class "Organisation" <<master-data>>
+"AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
+"Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
+"GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+abstract class "AbstractGeoBasinContext" <<reference-data>>
+class "Basin" <<master-data>>
+"AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
+"Basin" *-- "*" "AbstractAliasNames" : "BasinNameAlias"
+"Basin" --> "1" "Basin" : "ParentBasinID"
+abstract class "AbstractGeoFieldContext" <<reference-data>>
+class "Field" <<master-data>>
+"AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
+"Field" *-- "*" "AbstractAliasNames" : "FieldNameAlias"
+abstract class "AbstractGeoPlayContext" <<reference-data>>
+class "Play" <<master-data>>
+"AbstractGeoPlayContext" --> "1" "Play" : "PlayID"
+"Play" *-- "*" "AbstractAliasNames" : "PlayNameAlias"
+abstract class "AbstractGeoProspectContext" <<reference-data>>
+class "Prospect" <<master-data>>
+"AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
+"Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAlias"
+"AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
+"AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
+"AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
+"AbstractGeoContext" *-- "1" "AbstractGeoPlayContext" : "oneOf"
+"AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<reference-data>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity : Relationship\nto many
+}
+@enduml

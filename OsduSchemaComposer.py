@@ -179,8 +179,9 @@ class OsduSchemaComposer(object):
 
         self.do_one = arguments.e is not None
         if self.do_one:
-            path = Utility.get_authoring_path(arguments.e)
-            all_files = [path]
+            all_files = list()
+            for item in arguments.e.split(','):
+                all_files.append(Utility.get_authoring_path(item))
         else:
             all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
 
@@ -268,13 +269,15 @@ class OsduSchemaComposer(object):
                 self.__process_items_and_properties(array, my_dependencies, my_relations, raw, root)
         elif isinstance(raw, list):
             for item in raw:
-                self.__process(item, my_dependencies, my_relations, root)
+                self.__process(item, my_dependencies, my_relations, root, array=array and root == 'oneOf')
 
     def __process_items_and_properties(self, array, my_dependencies, my_relations, raw, root):
         for key, value in raw.items():
             if array:
                 if key in ['items', 'properties']:  # not interesting sub-structure (JSON schema artefact)
                     k = root
+                elif key == 'oneOf':
+                    k = key
                 else:
                     k = '{}.{}'.format(root, key)  # keep the context
             else:
@@ -303,6 +306,11 @@ class OsduSchemaComposer(object):
         if not value.startswith('#/definitions/'):  # ignore internal references
             parts = value.split('/')
             if len(parts) >= 2:  # roll up from the back
+                try:
+                    if len(parts[-1]) > 0:
+                        version = int(parts[-1])
+                except ValueError as e:
+                    exit('Incorrect schema reference format: {}.'.format(value))
                 entity = parts[-2].replace(Constants.JSON_EXTENSION, '')  # should not happen
                 if entity not in my_dependencies:
                     my_dependencies.append(entity)

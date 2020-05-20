@@ -72,23 +72,11 @@
           "type": "string",
           "description": "2D line name or survey name for the 2D group"
         },
-        "GeoContext": {
+        "GeoContexts": {
           "description": "List of area names which provide geographic context to the WPC.  This may include multiple types or multiple values of the same type.",
           "type": "array",
           "items": {
-            "type": "object",
-            "properties": {
-              "GeoPoliticalEntityID": {
-                "type": "string",
-                "description": "Reference to GeoPoliticalEntity.",
-                "pattern": "srn:master-data/GeoPoliticalEntity:[^:]+:[0-9]*$"
-              },
-              "GeoPoliticalEntityTypeID": {
-                "type": "string",
-                "description": "The kind of area such as Country or Block, duplicated here from GeoPoliticalEntity object for application convenience.",
-                "pattern": "srn:reference-data/GeoPoliticalEntityType:[^:]+:[0-9]*$"
-              }
-            }
+            "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractGeoContext/1"
           }
         },
         "SeismicMigrationTypeID": {

@@ -53,7 +53,7 @@
       "pattern": "[0-9a-fA-F]{32}"
     },
     "VectorHeaderMapping": {
-      "description": "Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEGY file.  Note that some of this information may be repeated in the SEGY EBCDIC header.",
+      "description": "Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header.",
       "type": "array",
       "items": {
           "type": "object",
@@ -77,12 +77,12 @@
                   "type": "integer"
               },
               "UoM": {
-                  "description": "SRN to units of meaure reference if header standard is not followed.",
+                  "description": "SRN to units of measure reference if header standard is not followed.",
                   "type": "string",
                   "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
               },
               "ScalarIndicator": {
-                  "description": "Enumerated string indicating whether to use the normal scalar field for scaling this field (STANDARD), no scaling (NOSCALE), or override scalar (OVERRIDE).  Default is current STANDARD (such as SEGY rev2).",
+                  "description": "Enumerated string indicating whether to use the normal scalar field for scaling this field (STANDARD), no scaling (NOSCALE), or override scalar (OVERRIDE).  Default is current STANDARD (such as SEG-Y rev2).",
                   "type": "string",
                   "enum": [
                       "STANDARD",

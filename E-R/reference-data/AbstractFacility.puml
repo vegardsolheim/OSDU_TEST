@@ -5,7 +5,10 @@ skinparam class {
     BackgroundColor<<reference-data>> LightSteelBlue
     BackgroundColor<<reference-value>> Turquoise
     BackgroundColor<<error>> Red
+    packageStyle rectangle
 }
+package "AbstractFacility Entity" <<rectangle>>
+{
 abstract class "AbstractFacility" <<reference-data>>
 note top of "AbstractFacility" : Class evaluated\nin this E-R diagram
 abstract class "AbstractFacilityOperator" <<reference-data>>
@@ -13,49 +16,42 @@ class "Organisation" <<master-data>>
 "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
 abstract class "AbstractAliasNames" <<reference-data>>
 "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
-class "AliasNameType" <<reference-value>>
-"AbstractAliasNames" --> "1" "AliasNameType" : "AliasNameTypeID"
-abstract class "AbstractReferenceType" <<reference-value>>
-"AliasNameType" *-- "1" "AbstractReferenceType" : ""
-"AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
 "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
-class "OrganisationType" <<reference-value>>
-"Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
-"OrganisationType" *-- "*" "AbstractAliasNames" : "OrganisationTypeNameAlias"
-class "AliasNameTypeClass" <<reference-data>>
-"AliasNameType" --> "1" "AliasNameTypeClass" : "AliasNameTypeClassID"
-"AliasNameTypeClass" *-- "1" "AbstractReferenceType" : ""
 abstract class "AbstractSpatialLocation" <<reference-data>>
 abstract class "AbstractCoordinates" <<reference-data>>
-abstract class "AbstractAliasNames" <<reference-data>>
-abstract class "AbstractFacilityState" <<reference-data>>
-class "FacilityStateType" <<reference-value>>
-"AbstractFacilityState" --> "1" "FacilityStateType" : "FacilityStateTypeID"
-"FacilityStateType" *-- "*" "AbstractAliasNames" : "FacilityStateTypeNameAlias"
-abstract class "AbstractFacilityEvent" <<reference-data>>
-class "FacilityEventType" <<reference-value>>
-"AbstractFacilityEvent" --> "1" "FacilityEventType" : "FacilityEventTypeID"
-"FacilityEventType" *-- "*" "AbstractAliasNames" : "FacilityEventTypeNameAlias"
-abstract class "AbstractFacilitySpecification" <<reference-data>>
+class "QuantitativeAccuracyBand" <<reference-data>>
+"AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+"QuantitativeAccuracyBand" *-- "*" "AbstractAliasNames" : "QuantitativeAccuracyBandNameAlias"
+"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
+class "VerticalCRS" <<reference-data>>
+"AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
+class "HorizontalCRS" <<reference-data>>
+"AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
 class "UnitOfMeasure" <<reference-data>>
-"AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
-"UnitOfMeasure" *-- "1" "AbstractReferenceType" : ""
+"AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
 class "UnitQuantity" <<reference-data>>
 "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
-"UnitQuantity" *-- "1" "AbstractReferenceType" : ""
-class "ParameterType" <<reference-value>>
-"AbstractFacilitySpecification" --> "1" "ParameterType" : "ParameterTypeID"
-"ParameterType" *-- "1" "AbstractReferenceType" : ""
-"ParameterType" --> "1" "UnitOfMeasure" : "DefaultUnitOfMeasureID"
-class "FacilityType" <<reference-value>>
-"AbstractFacility" --> "1" "FacilityType" : "FacilityTypeID"
-"FacilityType" *-- "*" "AbstractAliasNames" : "FacilityTypeNameAlias"
+abstract class "AbstractAliasNames" <<reference-data>>
+abstract class "AbstractFacilityState" <<reference-data>>
+abstract class "AbstractFacilityEvent" <<reference-data>>
+abstract class "AbstractFacilitySpecification" <<reference-data>>
+"AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
 "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperator"
 "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
 "AbstractFacility" *-- "*" "AbstractSpatialLocation" : "SpatialLocation"
-"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
 "AbstractFacility" *-- "*" "AbstractAliasNames" : "FacilityNameAlias"
 "AbstractFacility" *-- "*" "AbstractFacilityState" : "FacilityState"
 "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvent"
 "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecification"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<reference-data>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity : Relationship\nto many
+}
 @enduml

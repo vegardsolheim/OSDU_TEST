@@ -46,6 +46,7 @@ Essential properties are missing in the schema. | One or more of the following p
 Unexpected schema error: {error} | Expected dictionary key not present; the missing key is reported.
 Error no file for entity with name {path} found. | A file is expected but missing. The path is given in the error message.
 Error no file for template {path} found. | A file for a schema template is not found. The path is given in the error message.
+Incorrect schema reference format: {path} | The version of the $ref target schema is not a number.
 
 # Schema Composition Sequence
 ![Successful sequence diagram for the script](OsduSchemaComposer.png) 
