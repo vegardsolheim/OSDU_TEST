@@ -277,27 +277,43 @@
     "dependencies": [
       "AbstractGeoPoliticalContext",
       "AbstractGeoBasinContext",
-      "AbstractGeoFieldContext"
+      "AbstractGeoFieldContext",
+      "AbstractGeoPlayContext",
+      "AbstractGeoProspectContext"
     ],
     "relations": [
       {
-        "cardinality": "*",
+        "cardinality": "1",
         "name": "oneOf",
         "targetEntity": "AbstractGeoPoliticalContext",
         "targetGroup": "reference-data",
         "type": "composition"
       },
       {
-        "cardinality": "*",
+        "cardinality": "1",
         "name": "oneOf",
         "targetEntity": "AbstractGeoBasinContext",
         "targetGroup": "reference-data",
         "type": "composition"
       },
       {
-        "cardinality": "*",
+        "cardinality": "1",
         "name": "oneOf",
         "targetEntity": "AbstractGeoFieldContext",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "oneOf",
+        "targetEntity": "AbstractGeoPlayContext",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "oneOf",
+        "targetEntity": "AbstractGeoProspectContext",
         "targetGroup": "reference-data",
         "type": "composition"
       }
@@ -311,6 +327,25 @@
         "name": "FieldID",
         "targetEntity": "Field",
         "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "AbstractGeoPlayContext": {
+    "dependencies": [],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "PlayID",
+        "targetEntity": "Play",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "GeoTypeID",
+        "targetEntity": "PlayType",
+        "targetGroup": "reference-data",
         "type": "relation"
       }
     ]
@@ -329,6 +364,25 @@
         "cardinality": "1",
         "name": "GeoTypeID",
         "targetEntity": "GeoPoliticalEntityType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "AbstractGeoProspectContext": {
+    "dependencies": [],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "ProspectID",
+        "targetEntity": "Prospect",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "GeoTypeID",
+        "targetEntity": "ProspectType",
         "targetGroup": "reference-data",
         "type": "relation"
       }
@@ -543,8 +597,8 @@
       {
         "cardinality": "*",
         "name": "Artefacts.ResourceID",
-        "targetEntity": "AnyObject",
-        "targetGroup": "any",
+        "targetEntity": "File",
+        "targetGroup": "file",
         "type": "relation"
       }
     ]
@@ -584,7 +638,7 @@
         "cardinality": "*",
         "name": "LineageAssertions.ID",
         "targetEntity": "AnyObject",
-        "targetGroup": "any",
+        "targetGroup": "AnyGroupType",
         "type": "relation"
       }
     ]
@@ -625,6 +679,13 @@
         "name": "Terms.ObligationTypeID",
         "targetEntity": "ObligationType",
         "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "RestrictedResources.ResourceID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "AnyGroupType",
         "type": "relation"
       }
     ]
@@ -853,7 +914,7 @@
         "cardinality": "1",
         "name": "WorkSpaceID",
         "targetEntity": "AnyObject",
-        "targetGroup": "any",
+        "targetGroup": "workspace",
         "type": "relation"
       }
     ]
@@ -957,6 +1018,20 @@
       }
     ]
   },
+  "ExistenceKind": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "",
+        "targetEntity": "AbstractReferenceType",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      }
+    ]
+  },
   "FacilityEventType": {
     "dependencies": [
       "AbstractAliasNames"
@@ -1051,21 +1126,21 @@
         "cardinality": "*",
         "name": "BasinID",
         "targetEntity": "Basin",
-        "targetGroup": "reference-data",
+        "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
         "name": "PlayID",
         "targetEntity": "Play",
-        "targetGroup": "reference-data",
+        "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
         "name": "ProspectID",
         "targetEntity": "Prospect",
-        "targetGroup": "reference-data",
+        "targetGroup": "master-data",
         "type": "relation"
       },
       {
@@ -1113,15 +1188,8 @@
       {
         "cardinality": "*",
         "name": "Faults.InterpreterID",
-        "targetEntity": "Person",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "Faults.InterpreterID",
         "targetEntity": "Organisation",
-        "targetGroup": "reference-data",
+        "targetGroup": "master-data",
         "type": "relation"
       }
     ]
@@ -1229,6 +1297,20 @@
       }
     ]
   },
+  "HeaderKeyName": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "",
+        "targetEntity": "AbstractReferenceType",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      }
+    ]
+  },
   "HorizontalCRS": {
     "dependencies": [
       "AbstractReferenceType"
@@ -1244,6 +1326,34 @@
     ]
   },
   "InterpolationMethod": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "",
+        "targetEntity": "AbstractReferenceType",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      }
+    ]
+  },
+  "LegalStatus": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "",
+        "targetEntity": "AbstractReferenceType",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      }
+    ]
+  },
+  "LicenseState": {
     "dependencies": [
       "AbstractReferenceType"
     ],
@@ -1618,7 +1728,7 @@
         "cardinality": "1",
         "name": "ReferenceWellTrajectoryID",
         "targetEntity": "WellboreTrajectory",
-        "targetGroup": "work-product",
+        "targetGroup": "work-product-component",
         "type": "relation"
       },
       {
@@ -1680,6 +1790,34 @@
     ]
   },
   "PetroleumSystemElementType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "",
+        "targetEntity": "AbstractReferenceType",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      }
+    ]
+  },
+  "Play": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "PlayNameAlias",
+        "targetEntity": "AbstractAliasNames",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      }
+    ]
+  },
+  "PlayType": {
     "dependencies": [
       "AbstractReferenceType"
     ],
@@ -1764,6 +1902,34 @@
     ]
   },
   "PropertyNameType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "",
+        "targetEntity": "AbstractReferenceType",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      }
+    ]
+  },
+  "Prospect": {
+    "dependencies": [
+      "AbstractAliasNames"
+    ],
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "ProspectNameAlias",
+        "targetEntity": "AbstractAliasNames",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      }
+    ]
+  },
+  "ProspectType": {
     "dependencies": [
       "AbstractReferenceType"
     ],
@@ -2388,8 +2554,8 @@
       {
         "cardinality": "1",
         "name": "TraceRelationFileID",
-        "targetEntity": "AnyObject",
-        "targetGroup": "any",
+        "targetEntity": "File",
+        "targetGroup": "file",
         "type": "relation"
       },
       {
@@ -2435,8 +2601,8 @@
         "type": "relation"
       },
       {
-        "cardinality": "1",
-        "name": "GeoContext",
+        "cardinality": "*",
+        "name": "GeoContexts",
         "targetEntity": "AbstractGeoContext",
         "targetGroup": "reference-data",
         "type": "composition"
@@ -3329,6 +3495,20 @@
       }
     ]
   },
+  "WordFormatType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "",
+        "targetEntity": "AbstractReferenceType",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      }
+    ]
+  },
   "WorkProduct": {
     "dependencies": [
       "AbstractSpatialLocation"
@@ -3352,7 +3532,7 @@
         "cardinality": "*",
         "name": "LineageAssertions.ID",
         "targetEntity": "AnyObject",
-        "targetGroup": "any",
+        "targetGroup": "AnyGroupType",
         "type": "relation"
       }
     ]

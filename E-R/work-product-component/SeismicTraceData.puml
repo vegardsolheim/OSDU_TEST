@@ -5,7 +5,10 @@ skinparam class {
     BackgroundColor<<reference-data>> LightSteelBlue
     BackgroundColor<<reference-value>> Turquoise
     BackgroundColor<<error>> Red
+    packageStyle rectangle
 }
+package "SeismicTraceData Entity" <<rectangle>>
+{
 class "SeismicTraceData" <<work-product-component>>
 note top of "SeismicTraceData" : Class evaluated\nin this E-R diagram
 abstract class "AbstractWPCGroupType" <<reference-value>>
@@ -35,8 +38,7 @@ class "SchemaFormatType" <<reference-value>>
 class "EncodingFormatType" <<reference-value>>
 "File" --> "1" "EncodingFormatType" : "EncodingFormatTypeID"
 "EncodingFormatType" *-- "*" "AbstractAliasNames" : "EncodingFormatTypeNameAlias"
-class "AnyObject" <<any-group-type>>
-"AbstractWPCGroupType" --> "*" "AnyObject" : "Artefacts.ResourceID"
+"AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
 abstract class "AbstractWorkProductComponent" <<reference-data>>
 abstract class "AbstractSpatialLocation" <<reference-data>>
 abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
@@ -45,6 +47,7 @@ abstract class "AbstractFeatureCollection" <<reference-data>>
 "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
 "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+class "AnyObject" <<any-group-type>>
 "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
 abstract class "AbstractSpatialLocation" <<reference-data>>
 abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
@@ -72,9 +75,25 @@ abstract class "AbstractGeoFieldContext" <<reference-data>>
 class "Field" <<master-data>>
 "AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
 "Field" *-- "*" "AbstractAliasNames" : "FieldNameAlias"
-"AbstractGeoContext" *-- "*" "AbstractGeoPoliticalContext" : "oneOf"
-"AbstractGeoContext" *-- "*" "AbstractGeoBasinContext" : "oneOf"
-"AbstractGeoContext" *-- "*" "AbstractGeoFieldContext" : "oneOf"
+abstract class "AbstractGeoPlayContext" <<reference-data>>
+class "Play" <<master-data>>
+"AbstractGeoPlayContext" --> "1" "Play" : "PlayID"
+"Play" *-- "*" "AbstractAliasNames" : "PlayNameAlias"
+class "PlayType" <<reference-value>>
+"AbstractGeoPlayContext" --> "1" "PlayType" : "GeoTypeID"
+"PlayType" *-- "1" "AbstractReferenceType" : ""
+abstract class "AbstractGeoProspectContext" <<reference-data>>
+class "Prospect" <<master-data>>
+"AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
+"Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAlias"
+class "ProspectType" <<reference-value>>
+"AbstractGeoProspectContext" --> "1" "ProspectType" : "GeoTypeID"
+"ProspectType" *-- "1" "AbstractReferenceType" : ""
+"AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
+"AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
+"AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
+"AbstractGeoContext" *-- "1" "AbstractGeoPlayContext" : "oneOf"
+"AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
 "SeismicTraceData" *-- "1" "AbstractWPCGroupType" : ""
 "SeismicTraceData" *-- "1" "AbstractWorkProductComponent" : ""
 "SeismicTraceData" *-- "1" "AbstractSpatialLocation" : "LiveTraceOutline"
@@ -144,7 +163,7 @@ class "HorizontalCRS" <<reference-data>>
 "HorizontalCRS" *-- "1" "AbstractReferenceType" : ""
 "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "FirstLocation"
 "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "LastLocation"
-"SeismicTraceData" --> "1" "AnyObject" : "TraceRelationFileID"
+"SeismicTraceData" --> "1" "File" : "TraceRelationFileID"
 class "SeismicAcquisitionProject" <<master-data>>
 "SeismicTraceData" --> "1" "SeismicAcquisitionProject" : "PrincipalAcquisitionProjectID"
 "SeismicAcquisitionProject" *-- "1" "AbstractProject" : ""
@@ -169,7 +188,7 @@ class "SeismicTraceDataDimensionalityType" <<reference-value>>
 class "SeismicDomainType" <<reference-value>>
 "SeismicTraceData" --> "1" "SeismicDomainType" : "SeismicDomainTypeID"
 "SeismicDomainType" *-- "1" "AbstractReferenceType" : ""
-"SeismicTraceData" *-- "1" "AbstractGeoContext" : "GeoContext"
+"SeismicTraceData" *-- "*" "AbstractGeoContext" : "GeoContexts"
 class "SeismicMigrationType" <<reference-value>>
 "SeismicTraceData" --> "1" "SeismicMigrationType" : "SeismicMigrationTypeID"
 "SeismicMigrationType" *-- "1" "AbstractReferenceType" : ""
@@ -194,4 +213,15 @@ class "ProcessingParameterType" <<reference-value>>
 class "SeismicWaveType" <<reference-value>>
 "SeismicTraceData" --> "1" "SeismicWaveType" : "SeismicWaveTypeID"
 "SeismicWaveType" *-- "1" "AbstractReferenceType" : ""
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<reference-data>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity : Relationship\nto many
+}
 @enduml

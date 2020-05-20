@@ -5,7 +5,10 @@ skinparam class {
     BackgroundColor<<reference-data>> LightSteelBlue
     BackgroundColor<<reference-value>> Turquoise
     BackgroundColor<<error>> Red
+    packageStyle rectangle
 }
+package "Wellbore Entity" <<rectangle>>
+{
 class "Wellbore" <<master-data>>
 note top of "Wellbore" : Class evaluated\nin this E-R diagram
 abstract class "AbstractFacility" <<reference-data>>
@@ -27,8 +30,7 @@ class "AliasNameTypeClass" <<reference-data>>
 "AliasNameType" --> "1" "AliasNameTypeClass" : "AliasNameTypeClassID"
 "AliasNameTypeClass" *-- "1" "AbstractReferenceType" : ""
 abstract class "AbstractSpatialLocation" <<reference-data>>
-abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
-abstract class "AbstractFeatureCollection" <<reference-data>>
+abstract class "AbstractCoordinates" <<reference-data>>
 abstract class "AbstractAliasNames" <<reference-data>>
 abstract class "AbstractFacilityState" <<reference-data>>
 class "FacilityStateType" <<reference-value>>
@@ -55,8 +57,7 @@ class "FacilityType" <<reference-value>>
 "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperator"
 "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
 "AbstractFacility" *-- "*" "AbstractSpatialLocation" : "SpatialLocation"
-"AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
-"AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
 "AbstractFacility" *-- "*" "AbstractAliasNames" : "FacilityNameAlias"
 "AbstractFacility" *-- "*" "AbstractFacilityState" : "FacilityState"
 "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvent"
@@ -86,12 +87,12 @@ class "SchemaFormatType" <<reference-value>>
 class "EncodingFormatType" <<reference-value>>
 "File" --> "1" "EncodingFormatType" : "EncodingFormatTypeID"
 "EncodingFormatType" *-- "*" "AbstractAliasNames" : "EncodingFormatTypeNameAlias"
-class "AnyObject" <<any-group-type>>
-"AbstractWPCGroupType" --> "*" "AnyObject" : "Artefacts.ResourceID"
+"AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
 abstract class "AbstractWorkProductComponent" <<reference-data>>
 "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : ""
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+class "AnyObject" <<any-group-type>>
 "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
 "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
 "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"
@@ -150,6 +151,16 @@ class "MaterialType" <<reference-value>>
 "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
 abstract class "AbstractWellboreDrillingReason" <<reference-data>>
 abstract class "AbstractSpatialLocation" <<reference-data>>
-abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
-abstract class "AbstractFeatureCollection" <<reference-data>>
+abstract class "AbstractCoordinates" <<reference-data>>
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<reference-data>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity : Relationship\nto many
+}
 @enduml

@@ -9,29 +9,27 @@
       "description": "The SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "example": "urn:www.bigoil.com/nam:master-data/Wellbore:MyWellbore"
+      "pattern": "^srn:<namespace>:file\\/File:[^:]+$",
+      "example": "srn:<namespace>:file/File:6039b91f-04a5-5c02-b4ed-413f565e561c"
     },
     "Kind": {
       "description": "The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMiddle>.<VersionMinor>",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+"
+      "pattern": "^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$",
+      "example": "authority:namespace:File:2.7.112"
     },
     "GroupType": {
       "description": "The OSDU GroupType assigned to this resource object.",
       "title": "Group Type",
-      "type": "string",
-      "enum": [
-        "file"
-      ],
-      "default": "file"
+      "const": "file"
     },
     "Version": {
       "description": "The version number of this OSDU resource; set by the framework.",
       "title": "Version Number",
       "type": "number",
       "format": "int64",
-      "example": "1831253916104085"
+      "example": 1831253916104085
     },
     "ACL": {
       "description": "The access control tags associated with this entity.",
@@ -47,7 +45,7 @@
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
       "title": "Resource Home Region ID",
       "type": "string",
-      "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ResourceHostRegionIDs": {
       "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
@@ -55,7 +53,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
+        "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*$"
       }
     },
     "ResourceObjectCreationDateTime": {
@@ -74,34 +72,19 @@
       "description": "Describes the current Curation status.",
       "title": "Resource Curation Status",
       "type": "string",
-      "enum": [
-        "CREATED",
-        "CURATING",
-        "CURATED"
-      ]
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceCurationStatus:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ResourceLifecycleStatus": {
       "description": "Describes the current Resource Lifecycle status.",
       "title": "Resource Lifecycle Status",
       "type": "string",
-      "enum": [
-        "LOADING",
-        "RECEIVED",
-        "ACCEPTED",
-        "RESCINDED",
-        "DELETED"
-      ]
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ResourceSecurityClassification": {
       "description": "Classifies the security level of the resource.",
       "title": "Resource Security Classification",
       "type": "string",
-      "enum": [
-        "RESTRICTED",
-        "CLASSIFIED",
-        "CONFIDENTIAL",
-        "MOST-CONFIDENTIAL"
-      ]
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceSecurityClassification:[A-Za-z0-9-]+:[0-9]*$"
     },
     "Ancestry": {
       "description": "The links to data, which constitute the inputs.",
@@ -120,29 +103,18 @@
       "description": "Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.",
       "title": "Data Source",
       "type": "string",
-      "pattern": "srn:master-data/Organisation:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:master-data\\/Organisation:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ExistenceKind": {
-      "description": "Where does this data resource sit in the cradle-to-grave span of its existence?.",
+      "description": "Where does this data resource sit in the cradle-to-grave span of its existence?",
       "title": "Existence Kind",
       "type": "string",
-      "enum": [
-        "Proposed",
-        "Planned",
-        "Active",
-        "Inactive",
-        "Marked for Disposal"
-      ]
+      "pattern": "^srn:<namespace>:reference-data\\/ExistenceKind:[A-Za-z0-9-]+:[0-9]*$"
     },
     "LicenseState": {
       "description": "Indicates what kind of ownership Company has over data.",
       "title": "License State",
-      "type": "string",
-      "enum": [
-        "Proprietary",
-        "Licensed",
-        "Unlicensed"
-      ]
+      "pattern": "^srn:<namespace>:reference-data\\/LicenseState:[A-Za-z0-9-]+:[0-9]*$"
     },
     "Data": {
       "allOf": [
@@ -152,7 +124,7 @@
             "SchemaFormatTypeID": {
               "type": "string",
               "description": "Schema Format Type ID",
-              "pattern": "srn:reference-data/SchemaFormatType:[^/:]+:[0-9]*$"
+              "pattern": "^srn:<namespace>:reference-data\\/SchemaFormatType:[^:]+:[0-9]*$"
             },
             "PreLoadFilePath": {
               "description": "File system path to the data file as it existed before loading to the data platform",
@@ -169,12 +141,65 @@
             "EncodingFormatTypeID": {
               "type": "string",
               "description": "Encoding Format Type ID",
-              "pattern": "srn:reference-data/EncodingFormatType:[^/:]+:[0-9]*$"
+              "pattern": "^srn:<namespace>:reference-data\\/EncodingFormatType:[^:]+:[0-9]*$"
             },
             "Checksum": {
               "description": "MD5 checksum of file bytes - a 32 byte hexadecimal number",
               "type": "string",
               "pattern": "[0-9a-fA-F]{32}"
+            },
+            "VectorHeaderMapping": {
+              "description": "Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header.",
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "KeyName": {
+                    "description": "SRN of a reference value for a name of a property header such as INLINE, CDPX.",
+                    "type": "string",
+                    "pattern": "^srn:<namespace>:reference-data\\/HeaderKeyName:[^:]+:[0-9]*$"
+                  },
+                  "WordFormat": {
+                    "description": "SRN of a reference value for binary data types, such as INT, UINT, FLOAT, IBM_FLOAT, ASCII, EBCDIC.",
+                    "type": "string",
+                    "pattern": "^srn:<namespace>:reference-data\\/WordFormatType:[^:]+:[0-9]*$"
+                  },
+                  "WordWidth": {
+                    "description": "Size of the word in bytes.",
+                    "type": "integer"
+                  },
+                  "Position": {
+                    "description": "Beginning byte position of header value, 1 indexed.",
+                    "type": "integer"
+                  },
+                  "Endian": {
+                    "description": "Endianness of binary value.  Enumeration: \"BIG\", \"LITTLE\".  If absent, default is BIG.",
+                    "type": "string",
+                    "enum": [
+                      "BIG",
+                      "LITTLE"
+                    ]
+                  },
+                  "UoM": {
+                    "description": "SRN to units of measure reference if header standard is not followed.",
+                    "type": "string",
+                    "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+                  },
+                  "ScalarIndicator": {
+                    "description": "Enumerated string indicating whether to use the normal scalar field for scaling this field (STANDARD), no scaling (NOSCALE), or override scalar (OVERRIDE).  Default is current STANDARD (such as SEG-Y rev2).",
+                    "type": "string",
+                    "enum": [
+                      "STANDARD",
+                      "NOSCALE",
+                      "OVERRIDE"
+                    ]
+                  },
+                  "ScalarOverride": {
+                    "description": "Scalar value (as defined by standard) when a value present in the header needs to be overwritten for this value.",
+                    "type": "number"
+                  }
+                }
+              }
             }
           }
         },

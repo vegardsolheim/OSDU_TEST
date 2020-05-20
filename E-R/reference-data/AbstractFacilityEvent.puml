@@ -5,7 +5,10 @@ skinparam class {
     BackgroundColor<<reference-data>> LightSteelBlue
     BackgroundColor<<reference-value>> Turquoise
     BackgroundColor<<error>> Red
+    packageStyle rectangle
 }
+package "AbstractFacilityEvent Entity" <<rectangle>>
+{
 abstract class "AbstractFacilityEvent" <<reference-data>>
 note top of "AbstractFacilityEvent" : Class evaluated\nin this E-R diagram
 class "FacilityEventType" <<reference-value>>
@@ -26,4 +29,15 @@ class "OrganisationType" <<reference-value>>
 class "AliasNameTypeClass" <<reference-data>>
 "AliasNameType" --> "1" "AliasNameTypeClass" : "AliasNameTypeClassID"
 "AliasNameTypeClass" *-- "1" "AbstractReferenceType" : ""
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<reference-data>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity : Relationship\nto many
+}
 @enduml

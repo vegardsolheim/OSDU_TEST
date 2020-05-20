@@ -5,7 +5,10 @@ skinparam class {
     BackgroundColor<<reference-data>> LightSteelBlue
     BackgroundColor<<reference-value>> Turquoise
     BackgroundColor<<error>> Red
+    packageStyle rectangle
 }
+package "Seismic2DInterpretationProject Entity" <<rectangle>>
+{
 class "Seismic2DInterpretationProject" <<master-data>>
 note top of "Seismic2DInterpretationProject" : Class evaluated\nin this E-R diagram
 abstract class "AbstractProject" <<reference-data>>
@@ -82,12 +85,12 @@ class "SchemaFormatType" <<reference-value>>
 class "EncodingFormatType" <<reference-value>>
 "File" --> "1" "EncodingFormatType" : "EncodingFormatTypeID"
 "EncodingFormatType" *-- "*" "AbstractAliasNames" : "EncodingFormatTypeNameAlias"
-class "AnyObject" <<any-group-type>>
-"AbstractWPCGroupType" --> "*" "AnyObject" : "Artefacts.ResourceID"
+"AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
 abstract class "AbstractWorkProductComponent" <<reference-data>>
 "SeismicLineGeometry" *-- "1" "AbstractWorkProductComponent" : ""
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+class "AnyObject" <<any-group-type>>
 "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
 class "NotionalSeismicLine" <<work-product-component>>
 "SeismicLineGeometry" --> "1" "NotionalSeismicLine" : "NotionalSeismicLineID"
@@ -99,4 +102,15 @@ class "HorizontalCRS" <<reference-data>>
 "HorizontalCRS" *-- "1" "AbstractReferenceType" : ""
 "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "FirstLocation"
 "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "LastLocation"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<reference-data>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity : Relationship\nto many
+}
 @enduml

@@ -5,8 +5,8 @@ Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Forma
 -----|-----|-----|-----|-----|-----|-----|-----|-----
 Name| |string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No example)
 NameAlias[].AliasName|[AbstractAliasNames](AbstractAliasNames.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No example)
-NameAlias[].AliasNameTypeID|[AbstractAliasNames](AbstractAliasNames.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|srn:reference-data/AliasNameType:[^:]+:[0-9]*|(No format)|(No example)
-NameAlias[].DefinitionOrganisationID|[AbstractAliasNames](AbstractAliasNames.md)|string|optional|Definition Organisation Id|Organisation that provided the name (the source).|srn:master-data/Organisation:[^:]+:[0-9]*|(No format)|(No example)
+NameAlias[].AliasNameTypeID|[AbstractAliasNames](AbstractAliasNames.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|^srn:&lt;namespace&gt;:reference-data\/AliasNameType:[^:]+:[0-9]*$|(No format)|(No example)
+NameAlias[].DefinitionOrganisationID|[AbstractAliasNames](AbstractAliasNames.md)|string|optional|Definition Organisation Id|Organisation that provided the name (the source).|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$|(No format)|(No example)
 NameAlias[].EffectiveDateTime|[AbstractAliasNames](AbstractAliasNames.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No example)
 NameAlias[].TerminationDateTime|[AbstractAliasNames](AbstractAliasNames.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No example)
 ID| |string|optional|Id|Surrogate key to uniquely identify an instance in a domain list.|(No pattern)|(No format)|(No example)

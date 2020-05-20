@@ -5,7 +5,10 @@ skinparam class {
     BackgroundColor<<reference-data>> LightSteelBlue
     BackgroundColor<<reference-value>> Turquoise
     BackgroundColor<<error>> Red
+    packageStyle rectangle
 }
+package "PPFGDataset Entity" <<rectangle>>
+{
 class "PPFGDataset" <<work-product-component>>
 note top of "PPFGDataset" : Class evaluated\nin this E-R diagram
 abstract class "AbstractWPCGroupType" <<reference-value>>
@@ -35,8 +38,7 @@ class "SchemaFormatType" <<reference-value>>
 class "EncodingFormatType" <<reference-value>>
 "File" --> "1" "EncodingFormatType" : "EncodingFormatTypeID"
 "EncodingFormatType" *-- "*" "AbstractAliasNames" : "EncodingFormatTypeNameAlias"
-class "AnyObject" <<any-group-type>>
-"AbstractWPCGroupType" --> "*" "AnyObject" : "Artefacts.ResourceID"
+"AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
 abstract class "AbstractWorkProductComponent" <<reference-data>>
 abstract class "AbstractSpatialLocation" <<reference-data>>
 abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
@@ -45,6 +47,7 @@ abstract class "AbstractFeatureCollection" <<reference-data>>
 "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
 "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+class "AnyObject" <<any-group-type>>
 "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
 "PPFGDataset" *-- "1" "AbstractWPCGroupType" : ""
 "PPFGDataset" *-- "1" "AbstractWorkProductComponent" : ""
@@ -174,4 +177,15 @@ class "PPFGCurveTransformModelType" <<reference-value>>
 class "CurveIndexDimensionType" <<reference-value>>
 "PPFGDataset" --> "*" "CurveIndexDimensionType" : "Curves.CurveIndexDimensionTypeID"
 "CurveIndexDimensionType" *-- "1" "AbstractReferenceType" : ""
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<reference-data>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity : Relationship\nto many
+}
 @enduml

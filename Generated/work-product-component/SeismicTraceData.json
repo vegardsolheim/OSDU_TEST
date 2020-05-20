@@ -9,29 +9,27 @@
       "description": "The SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "example": "urn:www.bigoil.com/nam:master-data/Wellbore:MyWellbore"
+      "pattern": "^srn:<namespace>:work-product-component\\/SeismicTraceData:[^:]+$",
+      "example": "srn:<namespace>:work-product-component/SeismicTraceData:1f855537-dea8-5b2a-a6d6-63fc9a0bbac1"
     },
     "Kind": {
       "description": "The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMiddle>.<VersionMinor>",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+"
+      "pattern": "^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$",
+      "example": "authority:namespace:SeismicTraceData:2.7.112"
     },
     "GroupType": {
       "description": "The OSDU GroupType assigned to this resource object.",
       "title": "Group Type",
-      "type": "string",
-      "enum": [
-        "work-product-component"
-      ],
-      "default": "work-product-component"
+      "const": "work-product-component"
     },
     "Version": {
       "description": "The version number of this OSDU resource; set by the framework.",
       "title": "Version Number",
       "type": "number",
       "format": "int64",
-      "example": "1831253916104085"
+      "example": 1831253916104085
     },
     "ACL": {
       "description": "The access control tags associated with this entity.",
@@ -47,7 +45,7 @@
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
       "title": "Resource Home Region ID",
       "type": "string",
-      "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ResourceHostRegionIDs": {
       "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
@@ -55,7 +53,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
+        "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*$"
       }
     },
     "ResourceObjectCreationDateTime": {
@@ -74,34 +72,19 @@
       "description": "Describes the current Curation status.",
       "title": "Resource Curation Status",
       "type": "string",
-      "enum": [
-        "CREATED",
-        "CURATING",
-        "CURATED"
-      ]
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceCurationStatus:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ResourceLifecycleStatus": {
       "description": "Describes the current Resource Lifecycle status.",
       "title": "Resource Lifecycle Status",
       "type": "string",
-      "enum": [
-        "LOADING",
-        "RECEIVED",
-        "ACCEPTED",
-        "RESCINDED",
-        "DELETED"
-      ]
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ResourceSecurityClassification": {
       "description": "Classifies the security level of the resource.",
       "title": "Resource Security Classification",
       "type": "string",
-      "enum": [
-        "RESTRICTED",
-        "CLASSIFIED",
-        "CONFIDENTIAL",
-        "MOST-CONFIDENTIAL"
-      ]
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceSecurityClassification:[A-Za-z0-9-]+:[0-9]*$"
     },
     "Ancestry": {
       "description": "The links to data, which constitute the inputs.",
@@ -120,29 +103,18 @@
       "description": "Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.",
       "title": "Data Source",
       "type": "string",
-      "pattern": "srn:master-data/Organisation:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:master-data\\/Organisation:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ExistenceKind": {
-      "description": "Where does this data resource sit in the cradle-to-grave span of its existence?.",
+      "description": "Where does this data resource sit in the cradle-to-grave span of its existence?",
       "title": "Existence Kind",
       "type": "string",
-      "enum": [
-        "Proposed",
-        "Planned",
-        "Active",
-        "Inactive",
-        "Marked for Disposal"
-      ]
+      "pattern": "^srn:<namespace>:reference-data\\/ExistenceKind:[A-Za-z0-9-]+:[0-9]*$"
     },
     "LicenseState": {
       "description": "Indicates what kind of ownership Company has over data.",
       "title": "License State",
-      "type": "string",
-      "enum": [
-        "Proprietary",
-        "Licensed",
-        "Unlicensed"
-      ]
+      "pattern": "^srn:<namespace>:reference-data\\/LicenseState:[A-Za-z0-9-]+:[0-9]*$"
     },
     "Data": {
       "allOf": [
@@ -162,74 +134,77 @@
             "BinGridID": {
               "type": "string",
               "description": "Reference to the WPC which describes the node positions of the processed bin centers.  These are indexed from the trace file using inline and crossline. ",
-              "pattern": "srn:work-product-component/SeismicBinGrid:[^:]+:[0-9]+$"
+              "pattern": "^srn:<namespace>:work-product-component\\/SeismicBinGrid:[^:]+:[0-9]+$"
             },
             "SeismicLineGeometryID": {
               "type": "string",
               "description": "Reference to Seismic Line Geometry for 2D seismic processing which describes the node positions of the processed bin centers.  These are indexed from the trace file using CMP (not trace number).",
-              "pattern": "srn:work-product-component/SeismicLineGeometry:[^:]+:[0-9]+$"
+              "pattern": "^srn:<namespace>:work-product-component\\/SeismicLineGeometry:[^:]+:[0-9]+$"
             },
             "TraceRelationFileID": {
               "type": "string",
               "description": "The SRN of a file within the WPC that shows the relationship between trace index and CMP number if the trace data file CMP header is unreliable (for 2D).",
-              "pattern": "srn:file/[A-Za-z]+:[^:]+:[0-9]*$"
+              "pattern": "^srn:<namespace>:file\\/File:[A-Za-z0-9-]+:[0-9]*$"
             },
             "PrincipalAcquisitionProjectID": {
               "type": "string",
               "description": "For most datasets, the acquisition project that generated the underlying field data.  For merges, probably absent (see processing project for set of acquisition projects used in processing this dataset).",
-              "pattern": "srn:master-data/SeismicAcquisitionProject:[A-Za-z0-9-]+:[0-9]*"
+              "pattern": "^srn:<namespace>:master-data\\/SeismicAcquisitionProject:[A-Za-z0-9-]+:[0-9]*$"
             },
             "ProcessingProjectID": {
               "type": "string",
               "description": "The processing project from which this trace dataset was produced.  Absent for field data.",
-              "pattern": "srn:master-data/SeismicProcessingProject:[A-Za-z0-9-]+:[0-9]*"
+              "pattern": "^srn:<namespace>:master-data\\/SeismicProcessingProject:[A-Za-z0-9-]+:[0-9]*$"
             },
             "Preferred3DInterpretationProjectID": {
               "type": "string",
               "description": "For a 3D volume (including linear subsets), SRN of the 3D Seismic Interpretation Project (aka Survey in interpretation systems) which can be considered the master for the area and of which this trace dataset is a privileged member.  It defines the set of trace datasets of a particular bin grid that form the best set for interpretation.",
-              "pattern": "srn:master-data/Seismic3DInterpretationProject:[A-Za-z0-9-]+:[0-9]*"
+              "pattern": "^srn:<namespace>:master-data\\/Seismic3DInterpretationProject:[A-Za-z0-9-]+:[0-9]*$"
             },
             "Preferred2DInterpretationProjectID": {
               "type": "string",
               "description": "For a 2D line section, SRN of the 2D Seismic Interpretation Project (aka Survey in interpretation systems) which can be considered the master for the area and of which this trace dataset is a privileged member.  It defines the set of trace datasets of a particular cohesive set of 2D processing geometries in a survey area that form the best set for interpretation.",
-              "pattern": "srn:master-data/Seismic2DInterpretationProject:[A-Za-z0-9-]+:[0-9]*"
+              "pattern": "^srn:<namespace>:master-data\\/Seismic2DInterpretationProject:[A-Za-z0-9-]+:[0-9]*$"
             },
             "SeismicTraceDataDimensionalityTypeID": {
               "type": "string",
-              "pattern": "srn:reference-data/SeismicTraceDataDimensionalityType:[^:]+:[0-9]*$",
+              "pattern": "^srn:<namespace>:reference-data\\/SeismicTraceDataDimensionalityType:[^:]+:[0-9]*$",
               "description": "The dimensionality of trace data sets (not as acquired but as in the dataset), such as 2D, 3D, 4D."
             },
             "SeismicDomainTypeID": {
               "type": "string",
-              "pattern": "srn:reference-data/SeismicDomainType:[^:]+:[0-9]*$",
+              "pattern": "^srn:<namespace>:reference-data\\/SeismicDomainType:[^:]+:[0-9]*$",
               "description": "ID of the nature of the vertical axis in the trace data set, usually Depth or Time."
             },
             "Seismic2DName": {
               "type": "string",
               "description": "2D line name or survey name for the 2D group"
             },
-            "GeoContext": {
+            "GeoContexts": {
               "description": "List of area names which provide geographic context to the WPC.  This may include multiple types or multiple values of the same type.",
-              "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractGeoContext/1"
+              "type": "array",
+              "items": {
+                "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractGeoContext/1"
+              }
             },
             "SeismicMigrationTypeID": {
               "type": "string",
-              "pattern": "srn:reference-data/SeismicMigrationType:[^:]+:[0-9]*$",
+              "pattern": "^srn:<namespace>:reference-data\\/SeismicMigrationType:[^:]+:[0-9]*$",
               "description": "ID of the Seismic Migration Data Type"
             },
             "SeismicStackingTypeID": {
               "type": "string",
-              "pattern": "srn:reference-data/SeismicStackingType:[^:]+:[0-9]*$",
+              "pattern": "^srn:<namespace>:reference-data\\/SeismicStackingType:[^:]+:[0-9]*$",
               "description": "ID of the Seismic Stacking Type"
             },
             "SeismicAttributeTypeID": {
               "type": "string",
-              "pattern": "srn:reference-data/SeismicAttributeType:[^:]+:[0-9]*$",
+              "pattern": "^srn:<namespace>:reference-data\\/SeismicAttributeType:[^:]+:[0-9]*$",
               "description": "ID of the Seismic Trace Data Type"
             },
             "SeismicFilteringTypeID": {
               "type": "string",
-              "pattern": "srn:reference-data/SeismicFilteringType:[^:]+:[0-9]*$",
+              "pattern": "^srn:<namespace>:reference-data\\/SeismicFilteringType:[^:]+:[0-9]*$",
               "description": "ID of the Seismic Filtering Type"
             },
             "Phase": {
@@ -242,7 +217,7 @@
             },
             "SeismicProcessingStageTypeID": {
               "type": "string",
-              "pattern": "srn:reference-data/SeismicProcessingStageType:[^:]+:[0-9]*$",
+              "pattern": "^srn:<namespace>:reference-data\\/SeismicProcessingStageType:[^:]+:[0-9]*$",
               "description": "It specifies if the seismic is as acquired, or has been manipulated by a process or workflow before arriving at its current state."
             },
             "SampleInterval": {
@@ -283,7 +258,7 @@
             },
             "TraceDomainUOM": {
               "type": "string",
-              "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+              "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
               "description": "UOM for vertical trace domain values"
             },
             "FirstShotPoint": {
@@ -332,12 +307,12 @@
             },
             "VerticalDatumUOM": {
               "type": "string",
-              "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+              "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
               "description": "Unit of measure for vertical datum"
             },
             "VerticalMeasurementTypeID": {
               "type": "string",
-              "pattern": "srn:reference-data/VerticalMeasurementType:[^:]+:[0-9]*$",
+              "pattern": "^srn:<namespace>:reference-data\\/VerticalMeasurementType:[^:]+:[0-9]*$",
               "description": "Identifies a vertical reference datum type. E.g. mean sea level, ground level, mudline."
             },
             "ReplacementVelocity": {
@@ -346,7 +321,7 @@
             },
             "ReplacementVelocityUOM": {
               "type": "string",
-              "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$",
+              "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
               "description": "Replacement Velocity Unit of Measure"
             },
             "ShiftApplied": {
@@ -366,7 +341,7 @@
                   "ProcessingParameterTypeID": {
                     "type": "string",
                     "description": "Processing Parameter Type",
-                    "pattern": "srn:reference-data/ProcessingParameterType:[^:]+:[0-9]*$"
+                    "pattern": "^srn:<namespace>:reference-data\\/ProcessingParameterType:[^:]+:[0-9]*$"
                   },
                   "ProcessingParameterValue": {
                     "type": "string",
@@ -425,7 +400,7 @@
             "SeismicWaveTypeID": {
               "type": "string",
               "description": "The observed wave mode type in this trace data set (P, Sv, etc).",
-              "pattern": "srn:reference-data/SeismicWaveType:[^:]+:[0-9]*$"
+              "pattern": "^srn:<namespace>:reference-data\\/SeismicWaveType:[^:]+:[0-9]*$"
             }
           }
         },

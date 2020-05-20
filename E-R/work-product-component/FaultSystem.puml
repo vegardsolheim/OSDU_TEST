@@ -5,7 +5,10 @@ skinparam class {
     BackgroundColor<<reference-data>> LightSteelBlue
     BackgroundColor<<reference-value>> Turquoise
     BackgroundColor<<error>> Red
+    packageStyle rectangle
 }
+package "FaultSystem Entity" <<rectangle>>
+{
 class "FaultSystem" <<work-product-component>>
 note top of "FaultSystem" : Class evaluated\nin this E-R diagram
 abstract class "AbstractWPCGroupType" <<reference-value>>
@@ -35,8 +38,7 @@ class "SchemaFormatType" <<reference-value>>
 class "EncodingFormatType" <<reference-value>>
 "File" --> "1" "EncodingFormatType" : "EncodingFormatTypeID"
 "EncodingFormatType" *-- "*" "AbstractAliasNames" : "EncodingFormatTypeNameAlias"
-class "AnyObject" <<any-group-type>>
-"AbstractWPCGroupType" --> "*" "AnyObject" : "Artefacts.ResourceID"
+"AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
 abstract class "AbstractWorkProductComponent" <<reference-data>>
 abstract class "AbstractSpatialLocation" <<reference-data>>
 abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
@@ -45,6 +47,7 @@ abstract class "AbstractFeatureCollection" <<reference-data>>
 "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
 "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+class "AnyObject" <<any-group-type>>
 "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
 "FaultSystem" *-- "1" "AbstractWPCGroupType" : ""
 "FaultSystem" *-- "1" "AbstractWorkProductComponent" : ""
@@ -69,10 +72,12 @@ class "BasinType" <<reference-value>>
 "Basin" --> "1" "BasinType" : "BasinTypeID"
 "BasinType" *-- "*" "AbstractAliasNames" : "BasinTypeNameAlias"
 "Basin" --> "1" "Basin" : "ParentBasinID"
-class "Play" <<error>>
+class "Play" <<master-data>>
 "FaultSystem" --> "*" "Play" : "PlayID"
-class "Prospect" <<error>>
+"Play" *-- "*" "AbstractAliasNames" : "PlayNameAlias"
+class "Prospect" <<master-data>>
 "FaultSystem" --> "*" "Prospect" : "ProspectID"
+"Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAlias"
 class "SeismicDomainType" <<reference-value>>
 "FaultSystem" --> "1" "SeismicDomainType" : "SeismicDomainTypeID"
 "SeismicDomainType" *-- "1" "AbstractReferenceType" : ""
@@ -103,7 +108,16 @@ class "SeismicFaultType" <<reference-value>>
 "FaultSystem" --> "*" "SeismicFaultType" : "Faults.SeismicFaultTypeID"
 "SeismicFaultType" *-- "1" "AbstractReferenceType" : ""
 "FaultSystem" --> "*" "SeismicPickingType" : "Faults.SeismicPickingTypeID"
-class "Person" <<error>>
-"FaultSystem" --> "*" "Person" : "Faults.InterpreterID"
 "FaultSystem" --> "*" "Organisation" : "Faults.InterpreterID"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<reference-data>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity : Relationship\nto many
+}
 @enduml

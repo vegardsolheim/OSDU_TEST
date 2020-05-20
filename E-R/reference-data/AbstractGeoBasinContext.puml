@@ -5,7 +5,10 @@ skinparam class {
     BackgroundColor<<reference-data>> LightSteelBlue
     BackgroundColor<<reference-value>> Turquoise
     BackgroundColor<<error>> Red
+    packageStyle rectangle
 }
+package "AbstractGeoBasinContext Entity" <<rectangle>>
+{
 abstract class "AbstractGeoBasinContext" <<reference-data>>
 note top of "AbstractGeoBasinContext" : Class evaluated\nin this E-R diagram
 class "Basin" <<master-data>>
@@ -31,4 +34,15 @@ class "BasinType" <<reference-value>>
 "BasinType" *-- "*" "AbstractAliasNames" : "BasinTypeNameAlias"
 "Basin" --> "1" "Basin" : "ParentBasinID"
 "AbstractGeoBasinContext" --> "1" "BasinType" : "GeoTypeID"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<reference-data>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity : Relationship\nto many
+}
 @enduml

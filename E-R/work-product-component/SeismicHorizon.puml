@@ -5,7 +5,10 @@ skinparam class {
     BackgroundColor<<reference-data>> LightSteelBlue
     BackgroundColor<<reference-value>> Turquoise
     BackgroundColor<<error>> Red
+    packageStyle rectangle
 }
+package "SeismicHorizon Entity" <<rectangle>>
+{
 class "SeismicHorizon" <<work-product-component>>
 note top of "SeismicHorizon" : Class evaluated\nin this E-R diagram
 abstract class "AbstractWPCGroupType" <<reference-value>>
@@ -35,8 +38,7 @@ class "SchemaFormatType" <<reference-value>>
 class "EncodingFormatType" <<reference-value>>
 "File" --> "1" "EncodingFormatType" : "EncodingFormatTypeID"
 "EncodingFormatType" *-- "*" "AbstractAliasNames" : "EncodingFormatTypeNameAlias"
-class "AnyObject" <<any-group-type>>
-"AbstractWPCGroupType" --> "*" "AnyObject" : "Artefacts.ResourceID"
+"AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
 abstract class "AbstractWorkProductComponent" <<reference-data>>
 abstract class "AbstractSpatialLocation" <<reference-data>>
 abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
@@ -45,6 +47,7 @@ abstract class "AbstractFeatureCollection" <<reference-data>>
 "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
 "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+class "AnyObject" <<any-group-type>>
 "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
 "SeismicHorizon" *-- "1" "AbstractWPCGroupType" : ""
 "SeismicHorizon" *-- "1" "AbstractWorkProductComponent" : ""
@@ -166,7 +169,7 @@ class "SeismicTraceData" <<work-product-component>>
 "SeismicTraceData" *-- "1" "AbstractSpatialLocation" : "LiveTraceOutline"
 "SeismicTraceData" --> "1" "SeismicBinGrid" : "BinGridID"
 "SeismicTraceData" --> "1" "SeismicLineGeometry" : "SeismicLineGeometryID"
-"SeismicTraceData" --> "1" "AnyObject" : "TraceRelationFileID"
+"SeismicTraceData" --> "1" "File" : "TraceRelationFileID"
 class "SeismicAcquisitionProject" <<master-data>>
 "SeismicTraceData" --> "1" "SeismicAcquisitionProject" : "PrincipalAcquisitionProjectID"
 "SeismicAcquisitionProject" *-- "1" "AbstractProject" : ""
@@ -187,13 +190,13 @@ class "SeismicTraceDataDimensionalityType" <<reference-value>>
 "SeismicTraceDataDimensionalityType" *-- "1" "AbstractReferenceType" : ""
 "SeismicTraceData" --> "1" "SeismicDomainType" : "SeismicDomainTypeID"
 abstract class "AbstractGeoContext" <<reference-data>>
-"SeismicTraceData" *-- "1" "AbstractGeoContext" : "GeoContext"
+"SeismicTraceData" *-- "*" "AbstractGeoContext" : "GeoContexts"
 abstract class "AbstractGeoPoliticalContext" <<reference-data>>
-"AbstractGeoContext" *-- "*" "AbstractGeoPoliticalContext" : "oneOf"
+"AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
 "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntityType" : "GeoTypeID"
 abstract class "AbstractGeoBasinContext" <<reference-data>>
-"AbstractGeoContext" *-- "*" "AbstractGeoBasinContext" : "oneOf"
+"AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
 class "Basin" <<master-data>>
 "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
 "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAlias"
@@ -203,10 +206,26 @@ class "BasinType" <<reference-value>>
 "Basin" --> "1" "Basin" : "ParentBasinID"
 "AbstractGeoBasinContext" --> "1" "BasinType" : "GeoTypeID"
 abstract class "AbstractGeoFieldContext" <<reference-data>>
-"AbstractGeoContext" *-- "*" "AbstractGeoFieldContext" : "oneOf"
+"AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
 class "Field" <<master-data>>
 "AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
 "Field" *-- "*" "AbstractAliasNames" : "FieldNameAlias"
+abstract class "AbstractGeoPlayContext" <<reference-data>>
+"AbstractGeoContext" *-- "1" "AbstractGeoPlayContext" : "oneOf"
+class "Play" <<master-data>>
+"AbstractGeoPlayContext" --> "1" "Play" : "PlayID"
+"Play" *-- "*" "AbstractAliasNames" : "PlayNameAlias"
+class "PlayType" <<reference-value>>
+"AbstractGeoPlayContext" --> "1" "PlayType" : "GeoTypeID"
+"PlayType" *-- "1" "AbstractReferenceType" : ""
+abstract class "AbstractGeoProspectContext" <<reference-data>>
+"AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
+class "Prospect" <<master-data>>
+"AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
+"Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAlias"
+class "ProspectType" <<reference-value>>
+"AbstractGeoProspectContext" --> "1" "ProspectType" : "GeoTypeID"
+"ProspectType" *-- "1" "AbstractReferenceType" : ""
 class "SeismicMigrationType" <<reference-value>>
 "SeismicTraceData" --> "1" "SeismicMigrationType" : "SeismicMigrationTypeID"
 "SeismicMigrationType" *-- "1" "AbstractReferenceType" : ""
@@ -229,4 +248,15 @@ class "SeismicWaveType" <<reference-value>>
 "SeismicWaveType" *-- "1" "AbstractReferenceType" : ""
 "SeismicHorizon" --> "*" "GeoPoliticalEntity" : "GeoContext.GeoPoliticalEntityID"
 "SeismicHorizon" --> "*" "GeoPoliticalEntityType" : "GeoContext.GeoPoliticalEntityTypeID"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<reference-data>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity : Relationship\nto many
+}
 @enduml

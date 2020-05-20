@@ -5,6 +5,7 @@ import json
 import re
 import sys
 import subprocess
+import html
 from OsduSchemaComposer import Constants, Utility
 
 
@@ -95,7 +96,7 @@ class ErAnalyzer(object):
         self.__add_compositions(diagram, entity)
         self.__add_relations(diagram, entity)
 
-        diagram.append('@enduml')
+        diagram.extend(self.__puml_postlude())
 
         e_path = Utility.get_authoring_path(entity)
         path = Utility.get_target_path(e_path, Constants.ER_FOLDER[0])
@@ -110,10 +111,31 @@ class ErAnalyzer(object):
                 '    BackgroundColor<<reference-data>> LightSteelBlue',
                 '    BackgroundColor<<reference-value>> Turquoise',
                 '    BackgroundColor<<error>> Red',
+                '    packageStyle rectangle',
                 '}',
+                'package "{} Entity" <<rectangle>>'.format(entity),
+                '{',
                 self.__class_definition(entity),
                 'note top of "{}" : Class evaluated\\nin this E-R diagram'.format(entity)
                 ]
+
+    @staticmethod
+    def __puml_postlude():
+        return [
+            '}',
+            'package "Legend"  <<rectangle>> #EEEEEE {',
+            '   class MasterDataEntity <<master-data>>',
+            '   class WorkProductComponent <<work-product-component>>',
+            '   abstract class AbstractEntity <<reference-data>>',
+            '   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\\nis composed of one\\nAbstractEntity',
+            '   WorkProductComponent *- "*" AbstractEntity : ' +
+            'WorkProductComponent\\nis composed of many\\nAbstractEntities',
+            '   MasterDataEntity "1" <-- WorkProductComponent : Relationship\\nto one',
+            '   class UnspecifiedEntity <<any-group-type>>',
+            '   WorkProductComponent --> "*" UnspecifiedEntity : Relationship\\nto many',
+            '}',
+            '@enduml'
+        ]
 
     def __add_compositions(self, diagram, entity):
         for dep in self.entity_dependencies[entity]['dependencies']:
@@ -216,6 +238,7 @@ class Report(object):
     PARENT_TYPE = 1
     REQUIRED = 3
     TITLE = 4
+    PATTERN = 6
     COLUMNS = ['cumulativeName', 'parentType', 'type', 'required', 'title', 'description', 'pattern', 'format',
                'example']
     COLUMN_HS = ['Cumulative Name', 'Parent Type', 'Value Type', 'Required?', 'Title', 'Description', 'Pattern',
@@ -271,29 +294,28 @@ class Report(object):
             elif 'type' in schema or 'const' in schema:
                 self.__process_schema_type(all_properties, cumulative_name, parent_schema, parent_type, required,
                                            schema)
-            elif 'allOf' in schema:
-                for item in schema['allOf']:
-                    self.__process_schema(item, cumulative_name, all_properties, parent_type, required=required)
-            elif 'oneOf' in schema:
-                for item in schema['oneOf']:
-                    self.__process_schema(item, cumulative_name, all_properties, parent_type, required=required)
+            elif 'allOf' in schema or 'oneOf' in schema or 'anyOf' in schema:
+                self.__process_schema_of(all_properties, cumulative_name, parent_type, required, schema)
             elif '$ref' in schema:
                 ref_schema = self.__get_referenced_schema(schema['$ref'])
                 if ref_schema is not None:
                     parent_type = self.__get_referenced_entity(schema['$ref'])
                     self.__process_schema(ref_schema, cumulative_name, all_properties, parent_type, required=required)
 
+    def __process_schema_of(self, all_properties, cumulative_name, parent_type, required, schema):
+        for what_of in ['allOf', 'anyOf', 'oneOf']:
+            if what_of in schema:
+                for item in schema[what_of]:
+                    self.__process_schema(item, cumulative_name, all_properties, parent_type, required=required)
+
     def __process_schema_type(self, all_properties, cumulative_name, parent_schema, parent_type, required, schema):
         typ = schema.get('type', None)
-        if typ in self.BASE_TYPES:
+        if typ in self.BASE_TYPES or 'const' in schema:
             info = self.__compose_info(cumulative_name, parent_type, schema, parent_schema, required)
             all_properties.append(info)
         elif 'array' == typ:
             items = schema['items']
             self.__process_schema(items, cumulative_name + '[]', all_properties, parent_type, schema, required=required)
-        elif 'const' in schema:
-            info = self.__compose_info(cumulative_name, parent_type, schema, parent_schema, required)
-            all_properties.append(info)
 
     def __process_schema_properties(self, all_properties, cumulative_name, parent_type, schema):
         required = schema.get('required', None)
@@ -324,6 +346,8 @@ class Report(object):
                 elif pp not in info:
                     info[pp] = '(No {})'.format(Report.COLUMN_HS[i].lower())
             if info[pp] == '': info[pp] = ' '
+            if i == self.PATTERN:
+                info[pp] = html.escape(info[pp])
             info[pp] = info[pp].replace('|', '&#124;')
         self.__make_link(info)
         return info

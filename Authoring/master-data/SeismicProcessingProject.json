@@ -16,7 +16,7 @@
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "srn:master-data/SeismicAcquisitionProject:[A-Za-z0-9-]+:[0-9]*"
+            "pattern": "^srn:<namespace>:master-data\\/SeismicAcquisitionProject:[A-Za-z0-9-]+:[0-9]*$"
           }
         }
       }
