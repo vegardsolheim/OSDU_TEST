@@ -10,7 +10,7 @@
       "items": {
         "description": "The SRN which identifies this OSDU File resource.",
         "type": "string",
-        "pattern": "^srn:<namespace>:file\\/File:[A-Za-z0-9-]+:[0-9]*$"
+        "pattern": "^srn:<namespace>:file\\/File:[^:]+:[0-9]*$"
       }
     },
     "Artefacts": {
@@ -27,7 +27,7 @@
           "ResourceTypeID": {
             "description": "The SRN of the artefact's resource type.",
             "type": "string",
-            "pattern": "^srn:<namespace>:file\\/File:[A-Za-z0-9-]+:[0-9]*$"
+            "pattern": "^srn:<namespace>:file\\/File:[^:]+:[0-9]*$"
           },
           "ResourceID": {
             "description": "The SRN which identifies this OSDU Artefact resource.",

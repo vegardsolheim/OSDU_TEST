@@ -36,27 +36,27 @@
         "TraceRelationFileID": {
           "type": "string",
           "description": "The SRN of a file within the WPC that shows the relationship between trace index and CMP number if the trace data file CMP header is unreliable (for 2D).",
-          "pattern": "^srn:<namespace>:file\\/File:[A-Za-z0-9-]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:file\\/File:[^:]+:[0-9]*$"
         },
         "PrincipalAcquisitionProjectID": {
           "type": "string",
           "description": "For most datasets, the acquisition project that generated the underlying field data.  For merges, probably absent (see processing project for set of acquisition projects used in processing this dataset).",
-          "pattern": "^srn:<namespace>:master-data\\/SeismicAcquisitionProject:[A-Za-z0-9-]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:master-data\\/SeismicAcquisitionProject:[^:]+:[0-9]*$"
         },
         "ProcessingProjectID": {
           "type": "string",
           "description": "The processing project from which this trace dataset was produced.  Absent for field data.",
-          "pattern": "^srn:<namespace>:master-data\\/SeismicProcessingProject:[A-Za-z0-9-]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:master-data\\/SeismicProcessingProject:[^:]+:[0-9]*$"
         },
         "Preferred3DInterpretationProjectID": {
           "type": "string",
           "description": "For a 3D volume (including linear subsets), SRN of the 3D Seismic Interpretation Project (aka Survey in interpretation systems) which can be considered the master for the area and of which this trace dataset is a privileged member.  It defines the set of trace datasets of a particular bin grid that form the best set for interpretation.",
-          "pattern": "^srn:<namespace>:master-data\\/Seismic3DInterpretationProject:[A-Za-z0-9-]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:master-data\\/Seismic3DInterpretationProject:[^:]+:[0-9]*$"
         },
         "Preferred2DInterpretationProjectID": {
           "type": "string",
           "description": "For a 2D line section, SRN of the 2D Seismic Interpretation Project (aka Survey in interpretation systems) which can be considered the master for the area and of which this trace dataset is a privileged member.  It defines the set of trace datasets of a particular cohesive set of 2D processing geometries in a survey area that form the best set for interpretation.",
-          "pattern": "^srn:<namespace>:master-data\\/Seismic2DInterpretationProject:[A-Za-z0-9-]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:master-data\\/Seismic2DInterpretationProject:[^:]+:[0-9]*$"
         },
         "SeismicTraceDataDimensionalityTypeID": {
           "type": "string",
