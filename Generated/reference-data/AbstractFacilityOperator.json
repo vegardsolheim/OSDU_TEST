@@ -8,7 +8,7 @@
     "FacilityOperatorOrganisationID": {
       "description": "The company that currently operates, or previously operated the facility",
       "type": "string",
-      "pattern": "srn:master-data/Organisation:[^:]+:[0-9]*"
+      "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
     },
     "EffectiveDateTime": {
       "description": "The date and time at which the facility operator becomes effective.",

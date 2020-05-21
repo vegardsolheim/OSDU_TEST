@@ -6,7 +6,7 @@
   "type": "object",
   "properties": {
     "PlayID": {
-      "description": "System generated unique identifer for a Play.",
+      "description": "System generated unique identifier for a Play.",
       "type": "string"
     },
     "PlayName": {

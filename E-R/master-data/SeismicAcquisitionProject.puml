@@ -13,37 +13,71 @@ class "SeismicAcquisitionProject" <<master-data>>
 note top of "SeismicAcquisitionProject" : Class evaluated\nin this E-R diagram
 abstract class "AbstractProject" <<reference-data>>
 abstract class "AbstractAliasNames" <<reference-data>>
+class "AliasNameType" <<reference-value>>
+"AbstractAliasNames" --> "1" "AliasNameType" : "AliasNameTypeID"
+abstract class "AbstractReferenceType" <<reference-value>>
+"AliasNameType" *-- "1" "AbstractReferenceType" : ""
+"AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
 class "Organisation" <<master-data>>
 "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
 "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
+class "OrganisationType" <<reference-value>>
+"Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
+"OrganisationType" *-- "*" "AbstractAliasNames" : "OrganisationTypeNameAlias"
+class "AliasNameTypeClass" <<reference-data>>
+"AliasNameType" --> "1" "AliasNameTypeClass" : "AliasNameTypeClassID"
+"AliasNameTypeClass" *-- "1" "AbstractReferenceType" : ""
 abstract class "AbstractSpatialLocation" <<reference-data>>
 abstract class "AbstractCoordinates" <<reference-data>>
-class "QuantitativeAccuracyBand" <<reference-data>>
-"AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
-"QuantitativeAccuracyBand" *-- "*" "AbstractAliasNames" : "QuantitativeAccuracyBandNameAlias"
-"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
-class "VerticalCRS" <<reference-data>>
-"AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
-class "HorizontalCRS" <<reference-data>>
-"AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
-class "UnitOfMeasure" <<reference-data>>
-"AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
-class "UnitQuantity" <<reference-data>>
-"UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
 "AbstractProject" *-- "*" "AbstractAliasNames" : "ProjectNames"
+class "ProjectType" <<reference-value>>
+"AbstractProject" --> "1" "ProjectType" : "ProjectTypeID"
+"ProjectType" *-- "1" "AbstractReferenceType" : ""
 class "Currency" <<reference-data>>
 "AbstractProject" --> "*" "Currency" : "FundsAuthorization.CurrencyID"
+"Currency" *-- "1" "AbstractReferenceType" : ""
 "AbstractProject" --> "*" "Organisation" : "Contractors.ContractorOrganisationID"
+class "ContractorType" <<reference-value>>
+"AbstractProject" --> "*" "ContractorType" : "Contractors.ContractorTypeID"
+"ContractorType" *-- "1" "AbstractReferenceType" : ""
 "AbstractProject" --> "*" "Organisation" : "Personnel.CompanyOrganisationID"
 class "ProjectRole" <<reference-data>>
 "AbstractProject" --> "*" "ProjectRole" : "Personnel.ProjectRoleID"
+"ProjectRole" *-- "1" "AbstractReferenceType" : ""
 "AbstractProject" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
+"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
 class "GeoPoliticalEntity" <<master-data>>
 "AbstractProject" --> "*" "GeoPoliticalEntity" : "GeoContext.GeoPoliticalEntityID"
+class "GeoPoliticalEntityType" <<reference-value>>
+"GeoPoliticalEntity" --> "1" "GeoPoliticalEntityType" : "GeoPoliticalEntityTypeID"
+"GeoPoliticalEntityType" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityTypeNameAlias"
 "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
 "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+"AbstractProject" --> "*" "GeoPoliticalEntityType" : "GeoContext.GeoPoliticalEntityTypeID"
+class "UnitOfMeasure" <<reference-data>>
 "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecification.UnitOfMeasureID"
+"UnitOfMeasure" *-- "1" "AbstractReferenceType" : ""
+class "UnitQuantity" <<reference-data>>
+"UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+"UnitQuantity" *-- "1" "AbstractReferenceType" : ""
+class "ParameterType" <<reference-value>>
+"AbstractProject" --> "*" "ParameterType" : "ProjectSpecification.ParameterTypeID"
+"ParameterType" *-- "1" "AbstractReferenceType" : ""
+"ParameterType" --> "1" "UnitOfMeasure" : "DefaultUnitOfMeasureID"
+class "ProjectStateType" <<reference-value>>
+"AbstractProject" --> "*" "ProjectStateType" : "ProjectState.ProjectStateTypeID"
+"ProjectStateType" *-- "1" "AbstractReferenceType" : ""
 "SeismicAcquisitionProject" *-- "1" "AbstractProject" : ""
+class "SeismicGeometryType" <<reference-value>>
+"SeismicAcquisitionProject" --> "1" "SeismicGeometryType" : "SeismicGeometryTypeID"
+"SeismicGeometryType" *-- "1" "AbstractReferenceType" : ""
+"SeismicGeometryType" --> "1" "SeismicGeometryType" : "ParentID"
+class "OperatingEnvironment" <<reference-data>>
+"SeismicAcquisitionProject" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
+"OperatingEnvironment" *-- "1" "AbstractReferenceType" : ""
+class "SeismicEnergySourceType" <<reference-value>>
+"SeismicAcquisitionProject" --> "1" "SeismicEnergySourceType" : "EnergySourceTypeID"
+"SeismicEnergySourceType" *-- "1" "AbstractReferenceType" : ""
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

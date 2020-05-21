@@ -29,7 +29,19 @@
       "type": "string"
     },
     "Code": {
-      "description": "The abbreviation or mnemonic for facility type if defined. Example: WELL amd WLBR.",
+      "description": "The abbreviation or mnemonic for a reference type if defined. Example: WELL amd WLBR.",
+      "type": "string"
+    },
+    "AttributionAuthority": {
+      "description": "Name of the authority, or organisation, which governs the entity value and from which it is sourced.",
+      "type": "string"
+    },
+    "AttributionPublication": {
+      "description": "Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.",
+      "type": "string"
+    },
+    "AttributionRevision": {
+      "description": "The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.",
       "type": "string"
     }
   }

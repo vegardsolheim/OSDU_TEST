@@ -5,7 +5,7 @@ Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Forma
 -----|-----|-----|-----|-----|-----|-----|-----|-----
 EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the facility state becomes effective.|(No pattern)|date-time|(No example)
 TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the facility state is no longer in effect.|(No pattern)|date-time|(No example)
-FacilityStateTypeID referring to [FacilityStateType](FacilityStateType.md)| |string|optional|Facility State Type Id|The facility life cycle state from planning to abandonment.|srn:reference-data/FacilityStateType:[^:]+:[0-9]*|(No format)|(No example)
+FacilityStateTypeID referring to [FacilityStateType](FacilityStateType.md)| |string|optional|Facility State Type Id|The facility life cycle state from planning to abandonment.|^srn:&lt;namespace&gt;:reference-data\/FacilityStateType:[^:]+:[0-9]*$|(No format)|(No example)
  
 [Back to Overview README](../README.md)
  

@@ -24,12 +24,12 @@
     "AgreementParentID": {
       "type": "string",
       "description": "Reference to master agreement or other parental agreement in a hierarchy of related agreements.",
-      "pattern": "srn:master-data/Agreement:[^:]+:[0-9]+"
+      "pattern": "^srn:<namespace>:master-data\\/Agreement:[^:]+:[0-9]+$"
     },
     "AgreementTypeID": {
       "type": "string",
       "description": "General purpose of agreement, such as license, purchase, trade, NDA.",
-      "pattern": "srn:reference-data/AgreementType:[^:]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/AgreementType:[^:]+:[0-9]*$"
     },
     "EffectiveDate": {
       "description": "The Date when the agreement was put in force.",
@@ -41,19 +41,19 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "srn:master-data/Organisation:[^/:]+:[0-9]*$"
+        "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
       }
     },
     "Terms": {
-      "description": "A list of obligations or allowed activities specified by the agreement that apply to stored resources.  These are translated into rules wich the Entitlement Rulebase enforces.  Each rule should reference the agreement it codifies.",
+      "description": "A list of obligations or allowed activities specified by the agreement that apply to stored resources.  These are translated into rules, which the Entitlement Rulebase enforces.  Each rule should reference the agreement it codifies.",
       "type": "array",
       "items": {
         "type": "object",
         "properties": {
           "ObligationTypeID": {
-            "description": "Reference to the general class of obligation, such as nondisclosure, termination of use, nonassignment, export restriction, limitation on derivatives.",
+            "description": "Reference to the general class of obligation, such as nondisclosure, termination of use, non-assignment, export restriction, limitation on derivatives.",
             "type": "string",
-            "pattern": "srn:reference-data/ObligationType:[^:]+:[0-9]*"
+            "pattern": "^srn:<namespace>:reference-data\\/ObligationType:[^:]+:[0-9]*$"
           },
           "ObligationDescription": {
             "description": "Lengthy description of a legal restriction imposed on data governed by the agreement.",
@@ -81,7 +81,7 @@
           "ResourceID": {
             "description": "Reference to an information Resource which is governed by the agreement.",
             "type": "string",
-            "pattern": "srn:[^:]+:[^:]+:[0-9]*"
+            "pattern": "^srn:<namespace>:[A-Za-z-]+\\/[A-Za-z0-9]+:[^:]+:[0-9]+$"
           }
         }
       }

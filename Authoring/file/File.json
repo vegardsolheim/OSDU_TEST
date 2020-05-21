@@ -8,7 +8,7 @@
     "SchemaFormatTypeID": {
       "type": "string",
       "description": "Schema Format Type ID",
-      "pattern": "srn:reference-data/SchemaFormatType:[^:]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/SchemaFormatType:[^:]+:[0-9]*$"
     },
     "PreLoadFilePath": {
       "description": "File system path to the data file as it existed before loading to the data platform",
@@ -25,10 +25,10 @@
     "EncodingFormatTypeID": {
       "type": "string",
       "description": "Encoding Format Type ID",
-      "pattern": "srn:reference-data/EncodingFormatType:[^:]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/EncodingFormatType:[^:]+:[0-9]*$"
     },
     "Endian": {
-      "description": "Endianness of binary value.  Enumeration: "BIG", "LITTLE".  If absent, applications will need to interpret from context indicators."
+      "description": "Endianness of binary value.  Enumeration: \"BIG\", \"LITTLE\".  If absent, applications will need to interpret from context indicators.",
       "type": "string",
       "enum": [
           "BIG",
@@ -41,7 +41,7 @@
     "CompressionMethodTypeID": {
       "type": "string",
       "description": "Name of a compression algorithm applied to the data as stored.",
-      "pattern": "srn:reference-data/CompressionMethodType:[^:]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/CompressionMethodType:[^:]+:[0-9]*$"
     },     
     "CompressionLevel": {
       "description": "Number indicating degree of fidelity present in bulk data resulting from compression.  Meaning of number depends on algorithm.",
@@ -50,7 +50,7 @@
     "Checksum": {
       "description": "MD5 checksum of file bytes - a 32 byte hexadecimal number",
       "type": "string",
-      "pattern": "[0-9a-fA-F]{32}"
+      "pattern": "^[0-9a-fA-F]{32}$"
     },
     "VectorHeaderMapping": {
       "description": "Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header.",
@@ -61,12 +61,12 @@
               "KeyName": {
                   "description": "SRN of a reference value for a name of a property header such as INLINE, CDPX.",
                   "type": "string",
-                  "pattern": "srn:reference-data/HeaderKeyName:[^:]+:[0-9]*$"
+                  "pattern": "^srn:<namespace>:reference-data\\/HeaderKeyName:[^:]+:[0-9]*$"
               },
               "WordFormat": {
                   "description": "SRN of a reference value for binary data types, such as INT, UINT, FLOAT, IBM_FLOAT, ASCII, EBCDIC.",
                   "type": "string",
-                  "pattern": "srn:reference-data/WordFormatType:[^:]+:[0-9]*$"
+                  "pattern": "^srn:<namespace>:reference-data\\/WordFormatType:[^:]+:[0-9]*$"
               },
               "WordWidth": {
                   "description": "Size of the word in bytes.",
@@ -79,7 +79,7 @@
               "UoM": {
                   "description": "SRN to units of measure reference if header standard is not followed.",
                   "type": "string",
-                  "pattern": "srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*$"
+                  "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
               },
               "ScalarIndicator": {
                   "description": "Enumerated string indicating whether to use the normal scalar field for scaling this field (STANDARD), no scaling (NOSCALE), or override scalar (OVERRIDE).  Default is current STANDARD (such as SEG-Y rev2).",
