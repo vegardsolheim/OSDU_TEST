@@ -17,12 +17,12 @@
         "Seismic3DInterpretationProjectID": {
           "type": "string",
           "description": "For picks on 3D datasets, reference to  the 3D interpretation project (not the application project) that supported this interpretation.  The seismic geometry (bin grid) needed to interpret the location references is inferred through the project and no longer explicitly through this object.  The WPC SpatialArea may reflect the survey area that has the horizon picked on it for shallow search purposes.  Only this or Seismic2DInterpretationProjectID may be used, but not both.",
-          "pattern": "^srn:<namespace>:master-data\\/Seismic3DInterpretationProject:[A-Za-z0-9-]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:master-data\\/Seismic3DInterpretationProject:[^:]+:[0-9]*$"
         },
         "Seismic2DInterpretationProjectID": {
           "type": "string",
           "description": "For picks on 2D datasets, reference to either the 2D interpretation project (not the application project) that supported this interpretation.  The seismic geometries (seismic line geometries) needed to interpret the location references are inferred through the project.  The WPC SpatialArea may reflect the lines that have the horizon picked on it for shallow search purposes.  Only this or Seismic3DInterpretationProjectID may be used, but not both.",
-          "pattern": "^srn:<namespace>:master-data\\/Seismic2DInterpretationProject:[A-Za-z0-9-]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:master-data\\/Seismic2DInterpretationProject:[^:]+:[0-9]*$"
         },
         "SeismicPickingTypeID": {
           "type": "string",
