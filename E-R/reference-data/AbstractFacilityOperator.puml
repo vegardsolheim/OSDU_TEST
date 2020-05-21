@@ -15,7 +15,18 @@ class "Organisation" <<master-data>>
 "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
 abstract class "AbstractAliasNames" <<reference-data>>
 "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
+class "AliasNameType" <<reference-value>>
+"AbstractAliasNames" --> "1" "AliasNameType" : "AliasNameTypeID"
+abstract class "AbstractReferenceType" <<reference-value>>
+"AliasNameType" *-- "1" "AbstractReferenceType" : ""
+"AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
 "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
+class "OrganisationType" <<reference-value>>
+"Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
+"OrganisationType" *-- "*" "AbstractAliasNames" : "OrganisationTypeNameAlias"
+class "AliasNameTypeClass" <<reference-data>>
+"AliasNameType" --> "1" "AliasNameTypeClass" : "AliasNameTypeClassID"
+"AliasNameTypeClass" *-- "1" "AbstractReferenceType" : ""
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

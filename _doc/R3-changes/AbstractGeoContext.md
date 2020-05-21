@@ -1,30 +1,30 @@
 # AbstractGeoContext
 
-The [AbstractGeoContext](AbstractGeoContext.json) structure contains one 
+The [AbstractGeoContext](../../Authoring/reference-data/AbstractGeoContext.json) structure contains one 
 type of specific geographic contexts. These types of geographic context are defined:
 * `AbstractGeoPoliticalContext`, 
   ([markdown](../../E-R/reference-data/AbstractGeoPoliticalContext.md), 
-  [schema](AbstractGeoPoliticalContext.json)), 
+  [schema](../../Authoring/reference-data/AbstractGeoPoliticalContext.json)), 
   which was previously a nested array item of `GeoContext` property. The 
   `GeoPoliticalEntityTypeID` is renamed to `GeoType`.
 * `AbstractGeoBasinContext` 
   ([markdown](../../E-R/reference-data/AbstractGeoBasinContext.md),
-  [schema](AbstractGeoBasinContext.json)), modelled after
-  `AbstractGeoPoliticalContext` using the [BasinType](BasinType.json) as
+  [schema](../../Authoring/reference-data/AbstractGeoBasinContext.json)), modelled after
+  `AbstractGeoPoliticalContext` using the [BasinType](../../Authoring/reference-data/BasinType.json) as
   `GeoType`.
 * `AbstractGeoFieldContext` 
   ([markdown](../../E-R/reference-data/AbstractGeoFieldContext.md), 
-  [schema](AbstractGeoFieldContext.json)) using a constant
+  [schema](../../Authoring/reference-data/AbstractGeoFieldContext.json)) using a constant
   as `GeoType`.
 * `AbstractGeoPlayContext` 
   ([markdown](../../E-R/reference-data/AbstractGeoPlayContext.md),
-  [schema](AbstractGeoPlayContext.json)), modelled after
-  `AbstractGeoPoliticalContext` using the [PlayType](PlayType.json) as
+  [schema](../../Authoring/reference-data/AbstractGeoPlayContext.json)), modelled after
+  `AbstractGeoPoliticalContext` using the [PlayType](../../Authoring/reference-data/PlayType.json) as
   `GeoType`.
 * `AbstractGeoProspectContext` 
   ([markdown](../../E-R/reference-data/AbstractGeoProspectContext.md),
-  [schema](AbstractGeoProspectContext.json)), modelled after
-  `AbstractGeoPoliticalContext` using the [ProspectType](ProspectType.json) as
+  [schema](../../Authoring/reference-data/AbstractGeoProspectContext.json)), modelled after
+  `AbstractGeoPoliticalContext` using the [ProspectType](../../Authoring/reference-data/ProspectType.json) as
   `GeoType`.
 
 Entities will have a property `GeoContexts`, which is an array of 
@@ -45,7 +45,7 @@ The usage of explicit schema fragments is motivated by
 
 ## Usage
 The `SeismicTraceData` entity definition
-([schema](../work-product-component/SeismicTraceData.json), 
+([schema](../../Authoring/work-product-component/SeismicTraceData.json), 
 [markdown](../../E-R/work-product-component/SeismicTraceData.md))
 has been prepared as example:
 

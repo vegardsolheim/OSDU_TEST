@@ -9,8 +9,8 @@ FacilitySpecificationQuantity| |number|optional|Facility Specification Quantity|
 FacilitySpecificationDateTime| |string|optional|Facility Specification Date Time|The actual date and time value of the parameter.|(No pattern)|date-time|(No example)
 FacilitySpecificationIndicator| |boolean|optional|Facility Specification Indicator|The actual indicator value of the parameter.|(No pattern)|(No format)|(No example)
 FacilitySpecificationText| |string|optional|Facility Specification Text|The actual text value of the parameter.|(No pattern)|(No format)|(No example)
-UnitOfMeasureID referring to [UnitOfMeasure](UnitOfMeasure.md)| |string|optional|Unit Of Measure Id|The unit for the quantity parameter, like metre (m in SI units system) for quantity Length.|srn:reference-data/UnitOfMeasure:[^:]+:[0-9]*|(No format)|(No example)
-ParameterTypeID referring to [ParameterType](ParameterType.md)| |string|optional|Parameter Type Id|Parameter type of property or characteristic.|srn:reference-data/ParameterType:[^:]+:[0-9]*|(No format)|(No example)
+UnitOfMeasureID referring to [UnitOfMeasure](UnitOfMeasure.md)| |string|optional|Unit Of Measure Id|The unit for the quantity parameter, like metre (m in SI units system) for quantity Length.|^srn:&lt;namespace&gt;:reference-data\/UnitOfMeasure:[^:]+:[0-9]*$|(No format)|(No example)
+ParameterTypeID referring to [ParameterType](ParameterType.md)| |string|optional|Parameter Type Id|Parameter type of property or characteristic.|^srn:&lt;namespace&gt;:reference-data\/ParameterType:[^:]+:[0-9]*$|(No format)|(No example)
  
 [Back to Overview README](../README.md)
  

@@ -11,6 +11,30 @@ package "File Entity" <<rectangle>>
 {
 class "File" <<file>>
 note top of "File" : Class evaluated\nin this E-R diagram
+class "SchemaFormatType" <<reference-value>>
+"File" --> "1" "SchemaFormatType" : "SchemaFormatTypeID"
+abstract class "AbstractReferenceType" <<reference-value>>
+"SchemaFormatType" *-- "1" "AbstractReferenceType" : ""
+abstract class "AbstractAliasNames" <<reference-data>>
+"AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
+class "AliasNameType" <<reference-value>>
+"AbstractAliasNames" --> "1" "AliasNameType" : "AliasNameTypeID"
+"AliasNameType" *-- "1" "AbstractReferenceType" : ""
+class "AliasNameTypeClass" <<reference-data>>
+"AliasNameType" --> "1" "AliasNameTypeClass" : "AliasNameTypeClassID"
+"AliasNameTypeClass" *-- "1" "AbstractReferenceType" : ""
+class "Organisation" <<master-data>>
+"AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
+"Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
+class "OrganisationType" <<reference-value>>
+"Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
+"OrganisationType" *-- "*" "AbstractAliasNames" : "OrganisationTypeNameAlias"
+class "EncodingFormatType" <<reference-value>>
+"File" --> "1" "EncodingFormatType" : "EncodingFormatTypeID"
+"EncodingFormatType" *-- "*" "AbstractAliasNames" : "EncodingFormatTypeNameAlias"
+class "CompressionMethodType" <<reference-value>>
+"File" --> "1" "CompressionMethodType" : "CompressionMethodTypeID"
+"CompressionMethodType" *-- "1" "AbstractReferenceType" : ""
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

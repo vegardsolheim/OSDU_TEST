@@ -6,7 +6,7 @@
   "type": "object",
   "properties": {
     "ProspectID": {
-      "description": "System generated unique identifer for a Prospect.",
+      "description": "System generated unique identifier for a Prospect.",
       "type": "string"
     },
     "ProspectName": {

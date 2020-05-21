@@ -9,29 +9,27 @@
       "description": "The SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "example": "urn:www.bigoil.com/nam:master-data/Wellbore:MyWellbore"
+      "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+$",
+      "example": "srn:<namespace>:reference-data/UnitOfMeasure:b4fc5db8-7310-5cdb-8192-5bef4ded8cd3"
     },
     "Kind": {
       "description": "The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMiddle>.<VersionMinor>",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+"
+      "pattern": "^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$",
+      "example": "authority:namespace:UnitOfMeasure:2.7.112"
     },
     "GroupType": {
       "description": "The OSDU GroupType assigned to this resource object.",
       "title": "Group Type",
-      "type": "string",
-      "enum": [
-        "reference-data"
-      ],
-      "default": "reference-data"
+      "const": "reference-data"
     },
     "Version": {
       "description": "The version number of this OSDU resource; set by the framework.",
       "title": "Version Number",
       "type": "number",
       "format": "int64",
-      "example": "1831253916104085"
+      "example": 1831253916104085
     },
     "ACL": {
       "description": "The access control tags associated with this entity.",
@@ -47,7 +45,7 @@
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
       "title": "Resource Home Region ID",
       "type": "string",
-      "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ResourceHostRegionIDs": {
       "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
@@ -55,7 +53,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "srn:reference-data/OSDURegion:[A-Za-z0-9-]+:[0-9]*"
+        "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*$"
       }
     },
     "ResourceObjectCreationDateTime": {
@@ -74,34 +72,19 @@
       "description": "Describes the current Curation status.",
       "title": "Resource Curation Status",
       "type": "string",
-      "enum": [
-        "CREATED",
-        "CURATING",
-        "CURATED"
-      ]
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceCurationStatus:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ResourceLifecycleStatus": {
       "description": "Describes the current Resource Lifecycle status.",
       "title": "Resource Lifecycle Status",
       "type": "string",
-      "enum": [
-        "LOADING",
-        "RECEIVED",
-        "ACCEPTED",
-        "RESCINDED",
-        "DELETED"
-      ]
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ResourceSecurityClassification": {
       "description": "Classifies the security level of the resource.",
       "title": "Resource Security Classification",
       "type": "string",
-      "enum": [
-        "RESTRICTED",
-        "CLASSIFIED",
-        "CONFIDENTIAL",
-        "MOST-CONFIDENTIAL"
-      ]
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceSecurityClassification:[A-Za-z0-9-]+:[0-9]*$"
     },
     "Ancestry": {
       "description": "The links to data, which constitute the inputs.",
@@ -120,29 +103,18 @@
       "description": "Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.",
       "title": "Data Source",
       "type": "string",
-      "pattern": "srn:master-data/Organisation:[A-Za-z0-9-]+:[0-9]*"
+      "pattern": "^srn:<namespace>:master-data\\/Organisation:[A-Za-z0-9-]+:[0-9]*$"
     },
     "ExistenceKind": {
-      "description": "Where does this data resource sit in the cradle-to-grave span of its existence?.",
+      "description": "Where does this data resource sit in the cradle-to-grave span of its existence?",
       "title": "Existence Kind",
       "type": "string",
-      "enum": [
-        "Proposed",
-        "Planned",
-        "Active",
-        "Inactive",
-        "Marked for Disposal"
-      ]
+      "pattern": "^srn:<namespace>:reference-data\\/ExistenceKind:[A-Za-z0-9-]+:[0-9]*$"
     },
     "LicenseState": {
       "description": "Indicates what kind of ownership Company has over data.",
       "title": "License State",
-      "type": "string",
-      "enum": [
-        "Proprietary",
-        "Licensed",
-        "Unlicensed"
-      ]
+      "pattern": "^srn:<namespace>:reference-data\\/LicenseState:[A-Za-z0-9-]+:[0-9]*$"
     },
     "Data": {
       "allOf": [
@@ -155,17 +127,7 @@
             "UnitQuantityID": {
               "description": "Unit Quantity is a semantic description of the quantity the UoM is describing ('length' for instance)",
               "type": "string",
-              "pattern": "srn:reference-data/UnitQuantity:[^:]+:[0-9]+"
-            },
-            "UnitOfMeasureSymbol": {
-              "description": "The symbol of this unit.",
-              "type": "string",
-              "example": "degF"
-            },
-            "UnitOfMeasureSourceReferenceID": {
-              "description": "The source reference is the data authority where this value was defined.A source reference can refer to standards body such as NIST, EPSG or a published standard such Energistics.",
-              "type": "string",
-              "example": "NIST"
+              "pattern": "^srn:<namespace>:reference-data\\/UnitQuantity:[^:]+:[0-9]+$"
             },
             "UnitDimensionCode": {
               "description": "The dimensionality using the symbols for dimension as defined in https://www.bipm.org/utils/common/documents/jcgm/JCGM_200_2012.pdf, i.e. L for length, M for mass, T for time, I for electric current, N for amount of substance, J for luminous intensity; except \u0398 for thermodynamic temperature, which is replaced by the symbol K, the additional symbol D for temperature difference and the additional symbol 0 for no dimension.",

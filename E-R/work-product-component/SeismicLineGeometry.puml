@@ -14,31 +14,41 @@ note top of "SeismicLineGeometry" : Class evaluated\nin this E-R diagram
 abstract class "AbstractWPCGroupType" <<reference-value>>
 class "ArtefactRole" <<reference-data>>
 "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-class "File" <<file>>
-"AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceTypeID"
-class "AnyObject" <<any-group-type>>
-"AbstractWPCGroupType" --> "*" "AnyObject" : "Artefacts.ResourceID"
-abstract class "AbstractWorkProductComponent" <<reference-data>>
-abstract class "AbstractSpatialLocation" <<reference-data>>
-abstract class "AbstractCoordinates" <<reference-data>>
-class "QuantitativeAccuracyBand" <<reference-data>>
-"AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+abstract class "AbstractReferenceType" <<reference-value>>
+"ArtefactRole" *-- "1" "AbstractReferenceType" : ""
 abstract class "AbstractAliasNames" <<reference-data>>
-"QuantitativeAccuracyBand" *-- "*" "AbstractAliasNames" : "QuantitativeAccuracyBandNameAlias"
+"AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
+class "AliasNameType" <<reference-value>>
+"AbstractAliasNames" --> "1" "AliasNameType" : "AliasNameTypeID"
+"AliasNameType" *-- "1" "AbstractReferenceType" : ""
+class "AliasNameTypeClass" <<reference-data>>
+"AliasNameType" --> "1" "AliasNameTypeClass" : "AliasNameTypeClassID"
+"AliasNameTypeClass" *-- "1" "AbstractReferenceType" : ""
 class "Organisation" <<master-data>>
 "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
 "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
-"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
-class "VerticalCRS" <<reference-data>>
-"AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
-class "HorizontalCRS" <<reference-data>>
-"AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
-class "UnitOfMeasure" <<reference-data>>
-"AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
-class "UnitQuantity" <<reference-data>>
-"UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+class "OrganisationType" <<reference-value>>
+"Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
+"OrganisationType" *-- "*" "AbstractAliasNames" : "OrganisationTypeNameAlias"
+class "File" <<file>>
+"AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceTypeID"
+class "SchemaFormatType" <<reference-value>>
+"File" --> "1" "SchemaFormatType" : "SchemaFormatTypeID"
+"SchemaFormatType" *-- "1" "AbstractReferenceType" : ""
+class "EncodingFormatType" <<reference-value>>
+"File" --> "1" "EncodingFormatType" : "EncodingFormatTypeID"
+"EncodingFormatType" *-- "*" "AbstractAliasNames" : "EncodingFormatTypeNameAlias"
+class "CompressionMethodType" <<reference-value>>
+"File" --> "1" "CompressionMethodType" : "CompressionMethodTypeID"
+"CompressionMethodType" *-- "1" "AbstractReferenceType" : ""
+"AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
+abstract class "AbstractWorkProductComponent" <<reference-data>>
+abstract class "AbstractSpatialLocation" <<reference-data>>
+abstract class "AbstractCoordinates" <<reference-data>>
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+class "AnyObject" <<any-group-type>>
 "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
 abstract class "AbstractSpatialLocation" <<reference-data>>
 abstract class "AbstractCoordinates" <<reference-data>>
@@ -53,20 +63,46 @@ class "Seismic2DInterpretationProject" <<master-data>>
 abstract class "AbstractProject" <<reference-data>>
 "Seismic2DInterpretationProject" *-- "1" "AbstractProject" : ""
 "AbstractProject" *-- "*" "AbstractAliasNames" : "ProjectNames"
+class "ProjectType" <<reference-value>>
+"AbstractProject" --> "1" "ProjectType" : "ProjectTypeID"
+"ProjectType" *-- "1" "AbstractReferenceType" : ""
 class "Currency" <<reference-data>>
 "AbstractProject" --> "*" "Currency" : "FundsAuthorization.CurrencyID"
+"Currency" *-- "1" "AbstractReferenceType" : ""
 "AbstractProject" --> "*" "Organisation" : "Contractors.ContractorOrganisationID"
+class "ContractorType" <<reference-value>>
+"AbstractProject" --> "*" "ContractorType" : "Contractors.ContractorTypeID"
+"ContractorType" *-- "1" "AbstractReferenceType" : ""
 "AbstractProject" --> "*" "Organisation" : "Personnel.CompanyOrganisationID"
 class "ProjectRole" <<reference-data>>
 "AbstractProject" --> "*" "ProjectRole" : "Personnel.ProjectRoleID"
+"ProjectRole" *-- "1" "AbstractReferenceType" : ""
 "AbstractProject" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
 class "GeoPoliticalEntity" <<master-data>>
 "AbstractProject" --> "*" "GeoPoliticalEntity" : "GeoContext.GeoPoliticalEntityID"
+class "GeoPoliticalEntityType" <<reference-value>>
+"GeoPoliticalEntity" --> "1" "GeoPoliticalEntityType" : "GeoPoliticalEntityTypeID"
+"GeoPoliticalEntityType" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityTypeNameAlias"
 "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
 "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+"AbstractProject" --> "*" "GeoPoliticalEntityType" : "GeoContext.GeoPoliticalEntityTypeID"
+class "UnitOfMeasure" <<reference-data>>
 "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecification.UnitOfMeasureID"
+"UnitOfMeasure" *-- "1" "AbstractReferenceType" : ""
+class "UnitQuantity" <<reference-data>>
+"UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+"UnitQuantity" *-- "1" "AbstractReferenceType" : ""
+class "ParameterType" <<reference-value>>
+"AbstractProject" --> "*" "ParameterType" : "ProjectSpecification.ParameterTypeID"
+"ParameterType" *-- "1" "AbstractReferenceType" : ""
+"ParameterType" --> "1" "UnitOfMeasure" : "DefaultUnitOfMeasureID"
+class "ProjectStateType" <<reference-value>>
+"AbstractProject" --> "*" "ProjectStateType" : "ProjectState.ProjectStateTypeID"
+"ProjectStateType" *-- "1" "AbstractReferenceType" : ""
 "Seismic2DInterpretationProject" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries.SeismicLineGeometryID"
+class "HorizontalCRS" <<reference-data>>
 "SeismicLineGeometry" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+"HorizontalCRS" *-- "1" "AbstractReferenceType" : ""
 "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "FirstLocation"
 "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "LastLocation"
 }

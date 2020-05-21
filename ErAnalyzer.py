@@ -5,6 +5,7 @@ import json
 import re
 import sys
 import subprocess
+import html
 from OsduSchemaComposer import Constants, Utility
 
 
@@ -237,6 +238,7 @@ class Report(object):
     PARENT_TYPE = 1
     REQUIRED = 3
     TITLE = 4
+    PATTERN = 6
     COLUMNS = ['cumulativeName', 'parentType', 'type', 'required', 'title', 'description', 'pattern', 'format',
                'example']
     COLUMN_HS = ['Cumulative Name', 'Parent Type', 'Value Type', 'Required?', 'Title', 'Description', 'Pattern',
@@ -344,6 +346,8 @@ class Report(object):
                 elif pp not in info:
                     info[pp] = '(No {})'.format(Report.COLUMN_HS[i].lower())
             if info[pp] == '': info[pp] = ' '
+            if i == self.PATTERN:
+                info[pp] = html.escape(info[pp])
             info[pp] = info[pp].replace('|', '&#124;')
         self.__make_link(info)
         return info
