@@ -38,46 +38,70 @@ class "SchemaFormatType" <<reference-value>>
 class "EncodingFormatType" <<reference-value>>
 "File" --> "1" "EncodingFormatType" : "EncodingFormatTypeID"
 "EncodingFormatType" *-- "*" "AbstractAliasNames" : "EncodingFormatTypeNameAlias"
+class "CompressionMethodType" <<reference-value>>
+"File" --> "1" "CompressionMethodType" : "CompressionMethodTypeID"
+"CompressionMethodType" *-- "1" "AbstractReferenceType" : ""
 "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
 abstract class "AbstractWorkProductComponent" <<reference-data>>
 abstract class "AbstractSpatialLocation" <<reference-data>>
-abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
-abstract class "AbstractFeatureCollection" <<reference-data>>
+abstract class "AbstractCoordinates" <<reference-data>>
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
-"AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
-"AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
 class "AnyObject" <<any-group-type>>
 "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
-"FaultSystem" *-- "1" "AbstractWPCGroupType" : ""
-"FaultSystem" *-- "1" "AbstractWorkProductComponent" : ""
-class "SeismicPickingType" <<reference-value>>
-"FaultSystem" --> "1" "SeismicPickingType" : "SeismicPickingTypeID"
-"SeismicPickingType" *-- "1" "AbstractReferenceType" : ""
+abstract class "AbstractGeoContext" <<reference-data>>
+abstract class "AbstractGeoPoliticalContext" <<reference-data>>
 class "GeoPoliticalEntity" <<master-data>>
-"FaultSystem" --> "*" "GeoPoliticalEntity" : "GeoContext.GeoPoliticalEntityID"
+"AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 class "GeoPoliticalEntityType" <<reference-value>>
 "GeoPoliticalEntity" --> "1" "GeoPoliticalEntityType" : "GeoPoliticalEntityTypeID"
 "GeoPoliticalEntityType" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityTypeNameAlias"
 "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
 "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
-"FaultSystem" --> "*" "GeoPoliticalEntityType" : "GeoContext.GeoPoliticalEntityTypeID"
-class "Field" <<master-data>>
-"FaultSystem" --> "*" "Field" : "FieldID"
-"Field" *-- "*" "AbstractAliasNames" : "FieldNameAlias"
+"AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntityType" : "GeoTypeID"
+abstract class "AbstractGeoBasinContext" <<reference-data>>
 class "Basin" <<master-data>>
-"FaultSystem" --> "*" "Basin" : "BasinID"
+"AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
 "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAlias"
 class "BasinType" <<reference-value>>
 "Basin" --> "1" "BasinType" : "BasinTypeID"
 "BasinType" *-- "*" "AbstractAliasNames" : "BasinTypeNameAlias"
 "Basin" --> "1" "Basin" : "ParentBasinID"
+"AbstractGeoBasinContext" --> "1" "BasinType" : "GeoTypeID"
+abstract class "AbstractGeoFieldContext" <<reference-data>>
+class "Field" <<master-data>>
+"AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
+"Field" *-- "*" "AbstractAliasNames" : "FieldNameAlias"
+abstract class "AbstractGeoPlayContext" <<reference-data>>
 class "Play" <<master-data>>
-"FaultSystem" --> "*" "Play" : "PlayID"
+"AbstractGeoPlayContext" --> "1" "Play" : "PlayID"
 "Play" *-- "*" "AbstractAliasNames" : "PlayNameAlias"
+class "PlayType" <<reference-value>>
+"AbstractGeoPlayContext" --> "1" "PlayType" : "GeoTypeID"
+"PlayType" *-- "1" "AbstractReferenceType" : ""
+abstract class "AbstractGeoProspectContext" <<reference-data>>
 class "Prospect" <<master-data>>
-"FaultSystem" --> "*" "Prospect" : "ProspectID"
+"AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
 "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAlias"
+class "ProspectType" <<reference-value>>
+"AbstractGeoProspectContext" --> "1" "ProspectType" : "GeoTypeID"
+"ProspectType" *-- "1" "AbstractReferenceType" : ""
+"AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
+"AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
+"AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
+"AbstractGeoContext" *-- "1" "AbstractGeoPlayContext" : "oneOf"
+"AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
+"FaultSystem" *-- "1" "AbstractWPCGroupType" : ""
+"FaultSystem" *-- "1" "AbstractWorkProductComponent" : ""
+class "SeismicPickingType" <<reference-value>>
+"FaultSystem" --> "1" "SeismicPickingType" : "SeismicPickingTypeID"
+"SeismicPickingType" *-- "1" "AbstractReferenceType" : ""
+"FaultSystem" *-- "*" "AbstractGeoContext" : "GeoContexts"
+"FaultSystem" --> "*" "Field" : "FieldID"
+"FaultSystem" --> "*" "Basin" : "BasinID"
+"FaultSystem" --> "*" "Play" : "PlayID"
+"FaultSystem" --> "*" "Prospect" : "ProspectID"
 class "SeismicDomainType" <<reference-value>>
 "FaultSystem" --> "1" "SeismicDomainType" : "SeismicDomainTypeID"
 "SeismicDomainType" *-- "1" "AbstractReferenceType" : ""
@@ -93,12 +117,10 @@ abstract class "AbstractBinGrid" <<reference-data>>
 class "SeismicBinGridType" <<reference-value>>
 "AbstractBinGrid" --> "1" "SeismicBinGridType" : "BinGridTypeID"
 "SeismicBinGridType" *-- "1" "AbstractReferenceType" : ""
-"AbstractBinGrid" --> "*" "GeoPoliticalEntity" : "GeoContext.GeoPoliticalEntityID"
-"AbstractBinGrid" --> "*" "GeoPoliticalEntityType" : "GeoContext.GeoPoliticalEntityTypeID"
+"AbstractBinGrid" *-- "*" "AbstractGeoContext" : "GeoContexts"
 class "BinGridDefinitionMethodType" <<reference-value>>
 "AbstractBinGrid" --> "1" "BinGridDefinitionMethodType" : "BinGridDefinitionMethodTypeID"
 "BinGridDefinitionMethodType" *-- "1" "AbstractReferenceType" : ""
-abstract class "AbstractCoordinates" <<reference-data>>
 "AbstractBinGrid" *-- "*" "AbstractCoordinates" : "ABCDBinGridLocalCoordinates"
 "AbstractBinGrid" *-- "1" "AbstractSpatialLocation" : "ABCDBinGridSpatialLocation"
 class "VerticalMeasurementType" <<reference-value>>
@@ -108,7 +130,6 @@ class "SeismicFaultType" <<reference-value>>
 "FaultSystem" --> "*" "SeismicFaultType" : "Faults.SeismicFaultTypeID"
 "SeismicFaultType" *-- "1" "AbstractReferenceType" : ""
 "FaultSystem" --> "*" "SeismicPickingType" : "Faults.SeismicPickingTypeID"
-"FaultSystem" --> "*" "Organisation" : "Faults.InterpreterID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

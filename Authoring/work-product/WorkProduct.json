@@ -80,7 +80,7 @@
           },
           "RelationshipType": {
             "type": "string",
-            "pattern": "PREDECESSOR|SOURCE|REFERENCE"
+            "pattern": "^PREDECESSOR|SOURCE|REFERENCE$"
           }
         }
       }

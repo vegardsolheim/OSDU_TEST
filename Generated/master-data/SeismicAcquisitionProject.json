@@ -45,7 +45,7 @@
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
       "title": "Resource Home Region ID",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
     },
     "ResourceHostRegionIDs": {
       "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
@@ -53,7 +53,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*$"
+        "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
       }
     },
     "ResourceObjectCreationDateTime": {
@@ -72,19 +72,19 @@
       "description": "Describes the current Curation status.",
       "title": "Resource Curation Status",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ResourceCurationStatus:[A-Za-z0-9-]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceCurationStatus:[^:]+:[0-9]*$"
     },
     "ResourceLifecycleStatus": {
       "description": "Describes the current Resource Lifecycle status.",
       "title": "Resource Lifecycle Status",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[A-Za-z0-9-]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[^:]+:[0-9]*$"
     },
     "ResourceSecurityClassification": {
       "description": "Classifies the security level of the resource.",
       "title": "Resource Security Classification",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ResourceSecurityClassification:[A-Za-z0-9-]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceSecurityClassification:[^:]+:[0-9]*$"
     },
     "Ancestry": {
       "description": "The links to data, which constitute the inputs.",
@@ -103,18 +103,18 @@
       "description": "Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.",
       "title": "Data Source",
       "type": "string",
-      "pattern": "^srn:<namespace>:master-data\\/Organisation:[A-Za-z0-9-]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
     },
     "ExistenceKind": {
       "description": "Where does this data resource sit in the cradle-to-grave span of its existence?",
       "title": "Existence Kind",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ExistenceKind:[A-Za-z0-9-]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/ExistenceKind:[^:]+:[0-9]*$"
     },
     "LicenseState": {
       "description": "Indicates what kind of ownership Company has over data.",
       "title": "License State",
-      "pattern": "^srn:<namespace>:reference-data\\/LicenseState:[A-Za-z0-9-]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/LicenseState:[^:]+:[0-9]*$"
     },
     "Data": {
       "allOf": [
@@ -128,6 +128,11 @@
               "description": "Reference to the standard values for the general layout of the acquisition.  This is an hierarchical value.  The top value is like 2D, 3D, 4D, Borehole, Passive.  The second value is like NATS, WATS, Brick, Crosswell.  Nodes are separated by forward slash.",
               "type": "string",
               "pattern": "^srn:<namespace>:reference-data\\/SeismicGeometryType:[^:]+:[0-9]*$"
+            },
+            "OperatingEnvironmentID": {
+              "description": "Identifies the setting of acquisition (land, marine, transition zone).",
+              "type": "string",
+              "pattern": "^srn:<namespace>:reference-data\\/OperatingEnvironment:[^:]+:[0-9]*$"
             },
             "AreaCalculated": {
               "description": "The calculated are covered by the survey. This value is calculated during the loading of the survey.",
@@ -230,9 +235,12 @@
               "type": "integer",
               "description": "The number of times a point in the subsurface is sampled.  It measures of the redundancy of common midpoint seismic data"
             },
-            "VesselName": {
-              "type": "string",
-              "description": "Name of the seismic acquisition vessel used (marine environment only)."
+            "VesselNames": {
+              "type": "array",
+              "description": "List of names of the seismic acquisition (source and streamer) vessels used (marine environment only).",
+              "items": {
+                "type": "string"
+              }
             }
           }
         },

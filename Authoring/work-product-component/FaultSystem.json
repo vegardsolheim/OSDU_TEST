@@ -31,23 +31,11 @@
             "pattern": "^srn:<namespace>:work-product-component\\/SeismicTraceData:[^:]+:[0-9]*$"
           }
         },
-        "GeoContext": {
-          "description": "List of area names which provide geographic context to the WPC.  This may include multiple types or multiple values of the same type.",
+        "GeoContexts": {
+          "description": "List of geographic entities which provide context to the WPC.  This may include multiple types or multiple values of the same type.",
           "type": "array",
           "items": {
-            "type": "object",
-            "properties": {
-              "GeoPoliticalEntityID": {
-                "type": "string",
-                "description": "Reference to GeoPoliticalEntity.",
-                "pattern": "^srn:<namespace>:master-data\\/GeoPoliticalEntity:[^:]+:[0-9]*$"
-              },
-              "GeoPoliticalEntityTypeID": {
-                "type": "string",
-                "description": "The kind of area such as Country or Block, duplicated here from GeoPoliticalEntity object for application convenience.",
-                "pattern": "^srn:<namespace>:reference-data\\/GeoPoliticalEntityType:[^:]+:[0-9]*$"
-              }
-            }
+            "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractGeoContext/1"
           }
         },
         "FieldID": {
@@ -203,10 +191,9 @@
                 "type": "string",
                 "description": "Optional comment"
               },
-              "InterpreterID": {
+              "Interpreter": {
                 "description": "The person or team who interpreted the fault data.",
-                "type": "string",
-                "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
+                "type": "string"
               }
             }
           }

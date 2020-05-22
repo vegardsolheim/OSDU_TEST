@@ -28,6 +28,7 @@
   },
   "AbstractBinGrid": {
     "dependencies": [
+      "AbstractGeoContext",
       "AbstractCoordinates",
       "AbstractSpatialLocation"
     ],
@@ -41,17 +42,10 @@
       },
       {
         "cardinality": "*",
-        "name": "GeoContext.GeoPoliticalEntityID",
-        "targetEntity": "GeoPoliticalEntity",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "GeoContext.GeoPoliticalEntityTypeID",
-        "targetEntity": "GeoPoliticalEntityType",
+        "name": "GeoContexts",
+        "targetEntity": "AbstractGeoContext",
         "targetGroup": "reference-data",
-        "type": "relation"
+        "type": "composition"
       },
       {
         "cardinality": "1",
@@ -865,6 +859,20 @@
       }
     ]
   },
+  "CompressionMethodType": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "",
+        "targetEntity": "AbstractReferenceType",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      }
+    ]
+  },
   "ContractorType": {
     "dependencies": [
       "AbstractReferenceType"
@@ -1077,7 +1085,8 @@
   "FaultSystem": {
     "dependencies": [
       "AbstractWPCGroupType",
-      "AbstractWorkProductComponent"
+      "AbstractWorkProductComponent",
+      "AbstractGeoContext"
     ],
     "relations": [
       {
@@ -1103,17 +1112,10 @@
       },
       {
         "cardinality": "*",
-        "name": "GeoContext.GeoPoliticalEntityID",
-        "targetEntity": "GeoPoliticalEntity",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "GeoContext.GeoPoliticalEntityTypeID",
-        "targetEntity": "GeoPoliticalEntityType",
+        "name": "GeoContexts",
+        "targetEntity": "AbstractGeoContext",
         "targetGroup": "reference-data",
-        "type": "relation"
+        "type": "composition"
       },
       {
         "cardinality": "*",
@@ -1184,13 +1186,6 @@
         "targetEntity": "SeismicPickingType",
         "targetGroup": "reference-data",
         "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "Faults.InterpreterID",
-        "targetEntity": "Organisation",
-        "targetGroup": "master-data",
-        "type": "relation"
       }
     ]
   },
@@ -1236,6 +1231,13 @@
         "cardinality": "1",
         "name": "EncodingFormatTypeID",
         "targetEntity": "EncodingFormatType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CompressionMethodTypeID",
+        "targetEntity": "CompressionMethodType",
         "targetGroup": "reference-data",
         "type": "relation"
       }
@@ -1538,6 +1540,20 @@
         "cardinality": "*",
         "name": "ObligationTypeNameAlias",
         "targetEntity": "AbstractAliasNames",
+        "targetGroup": "reference-data",
+        "type": "composition"
+      }
+    ]
+  },
+  "OperatingEnvironment": {
+    "dependencies": [
+      "AbstractReferenceType"
+    ],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "",
+        "targetEntity": "AbstractReferenceType",
         "targetGroup": "reference-data",
         "type": "composition"
       }
@@ -2104,6 +2120,13 @@
       },
       {
         "cardinality": "1",
+        "name": "OperatingEnvironmentID",
+        "targetEntity": "OperatingEnvironment",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "EnergySourceTypeID",
         "targetEntity": "SeismicEnergySourceType",
         "targetGroup": "reference-data",
@@ -2249,7 +2272,8 @@
   "SeismicHorizon": {
     "dependencies": [
       "AbstractWPCGroupType",
-      "AbstractWorkProductComponent"
+      "AbstractWorkProductComponent",
+      "AbstractGeoContext"
     ],
     "relations": [
       {
@@ -2330,20 +2354,6 @@
         "type": "relation"
       },
       {
-        "cardinality": "1",
-        "name": "InterpreterID",
-        "targetEntity": "Person",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "InterpreterID",
-        "targetEntity": "Organisation",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
         "cardinality": "*",
         "name": "SeismicTraceDataID",
         "targetEntity": "SeismicTraceData",
@@ -2352,17 +2362,10 @@
       },
       {
         "cardinality": "*",
-        "name": "GeoContext.GeoPoliticalEntityID",
-        "targetEntity": "GeoPoliticalEntity",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "GeoContext.GeoPoliticalEntityTypeID",
-        "targetEntity": "GeoPoliticalEntityType",
+        "name": "GeoContexts",
+        "targetEntity": "AbstractGeoContext",
         "targetGroup": "reference-data",
-        "type": "relation"
+        "type": "composition"
       }
     ]
   },
@@ -2542,6 +2545,13 @@
         "name": "BinGridID",
         "targetEntity": "SeismicBinGrid",
         "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "HorizontalCRSID",
+        "targetEntity": "HorizontalCRS",
+        "targetGroup": "reference-data",
         "type": "relation"
       },
       {
@@ -3164,7 +3174,7 @@
       {
         "cardinality": "1",
         "name": "OperatingEnvironmentID",
-        "targetEntity": "WellOperatingEnvironment",
+        "targetEntity": "OperatingEnvironment",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -3298,20 +3308,6 @@
         "targetEntity": "LogCurveFamily",
         "targetGroup": "reference-data",
         "type": "relation"
-      }
-    ]
-  },
-  "WellOperatingEnvironment": {
-    "dependencies": [
-      "AbstractAliasNames"
-    ],
-    "relations": [
-      {
-        "cardinality": "*",
-        "name": "WellOperatingEnvironmentNameAlias",
-        "targetEntity": "AbstractAliasNames",
-        "targetGroup": "reference-data",
-        "type": "composition"
       }
     ]
   },

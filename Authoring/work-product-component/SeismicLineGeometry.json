@@ -22,7 +22,7 @@
         "Preferred2DInterpretationProjectID": {
           "type": "string",
           "description": "Reference to the 2D Interpretation Project which collects the favored geometries in an area or survey.",
-          "pattern": "^srn:<namespace>:master-data\\/Seismic2DInterpretationProject:[A-Za-z0-9-]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:master-data\\/Seismic2DInterpretationProject:[^:]+:[0-9]*$"
         },
         "HorizontalCRSID": {
           "description": "Reference to CRS of CMP table File if absent from File or given ambiguously.",

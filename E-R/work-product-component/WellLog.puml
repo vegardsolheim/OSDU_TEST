@@ -38,14 +38,15 @@ class "SchemaFormatType" <<reference-value>>
 class "EncodingFormatType" <<reference-value>>
 "File" --> "1" "EncodingFormatType" : "EncodingFormatTypeID"
 "EncodingFormatType" *-- "*" "AbstractAliasNames" : "EncodingFormatTypeNameAlias"
+class "CompressionMethodType" <<reference-value>>
+"File" --> "1" "CompressionMethodType" : "CompressionMethodTypeID"
+"CompressionMethodType" *-- "1" "AbstractReferenceType" : ""
 "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
 abstract class "AbstractWorkProductComponent" <<reference-data>>
 abstract class "AbstractSpatialLocation" <<reference-data>>
-abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
-abstract class "AbstractFeatureCollection" <<reference-data>>
+abstract class "AbstractCoordinates" <<reference-data>>
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
-"AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
-"AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
 class "AnyObject" <<any-group-type>>
 "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
@@ -133,9 +134,9 @@ class "MaterialType" <<reference-value>>
 class "WellInterestType" <<reference-value>>
 "Well" --> "1" "WellInterestType" : "InterestTypeID"
 "WellInterestType" *-- "*" "AbstractAliasNames" : "WellInterestTypeNameAlias"
-class "WellOperatingEnvironment" <<reference-data>>
-"Well" --> "1" "WellOperatingEnvironment" : "OperatingEnvironmentID"
-"WellOperatingEnvironment" *-- "*" "AbstractAliasNames" : "WellOperatingEnvironmentNameAlias"
+class "OperatingEnvironment" <<reference-data>>
+"Well" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
+"OperatingEnvironment" *-- "1" "AbstractReferenceType" : ""
 class "GeoPoliticalEntity" <<master-data>>
 "Well" --> "1" "GeoPoliticalEntity" : "CountryID"
 class "GeoPoliticalEntityType" <<reference-value>>

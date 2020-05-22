@@ -28,8 +28,7 @@ class "AliasNameTypeClass" <<reference-data>>
 "AliasNameType" --> "1" "AliasNameTypeClass" : "AliasNameTypeClassID"
 "AliasNameTypeClass" *-- "1" "AbstractReferenceType" : ""
 abstract class "AbstractSpatialLocation" <<reference-data>>
-abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
-abstract class "AbstractFeatureCollection" <<reference-data>>
+abstract class "AbstractCoordinates" <<reference-data>>
 "AbstractProject" *-- "*" "AbstractAliasNames" : "ProjectNames"
 class "ProjectType" <<reference-value>>
 "AbstractProject" --> "1" "ProjectType" : "ProjectTypeID"
@@ -46,8 +45,7 @@ class "ProjectRole" <<reference-data>>
 "AbstractProject" --> "*" "ProjectRole" : "Personnel.ProjectRoleID"
 "ProjectRole" *-- "1" "AbstractReferenceType" : ""
 "AbstractProject" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
-"AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
-"AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
 class "GeoPoliticalEntity" <<master-data>>
 "AbstractProject" --> "*" "GeoPoliticalEntity" : "GeoContext.GeoPoliticalEntityID"
 class "GeoPoliticalEntityType" <<reference-value>>
@@ -85,6 +83,9 @@ class "SchemaFormatType" <<reference-value>>
 class "EncodingFormatType" <<reference-value>>
 "File" --> "1" "EncodingFormatType" : "EncodingFormatTypeID"
 "EncodingFormatType" *-- "*" "AbstractAliasNames" : "EncodingFormatTypeNameAlias"
+class "CompressionMethodType" <<reference-value>>
+"File" --> "1" "CompressionMethodType" : "CompressionMethodTypeID"
+"CompressionMethodType" *-- "1" "AbstractReferenceType" : ""
 "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
 abstract class "AbstractWorkProductComponent" <<reference-data>>
 "SeismicLineGeometry" *-- "1" "AbstractWorkProductComponent" : ""

@@ -57,6 +57,7 @@
    * [BasinType](reference-data/BasinType.md)
    * [BinGridDefinitionMethodType](reference-data/BinGridDefinitionMethodType.md)
    * [CalculationMethodType](reference-data/CalculationMethodType.md)
+   * [CompressionMethodType](reference-data/CompressionMethodType.md)
    * [ContractorType](reference-data/ContractorType.md)
    * [Currency](reference-data/Currency.md)
    * [CurveIndexDimensionType](reference-data/CurveIndexDimensionType.md)
@@ -88,6 +89,7 @@
    * [OSDURegion](reference-data/OSDURegion.md)
    * [ObjectiveType](reference-data/ObjectiveType.md)
    * [ObligationType](reference-data/ObligationType.md)
+   * [OperatingEnvironment](reference-data/OperatingEnvironment.md)
    * [OrganisationType](reference-data/OrganisationType.md)
    * [PPFGContextType](reference-data/PPFGContextType.md)
    * [PPFGCurveFamily](reference-data/PPFGCurveFamily.md)
@@ -145,7 +147,6 @@
    * [VerticalMeasurementType](reference-data/VerticalMeasurementType.md)
    * [WellDatumType](reference-data/WellDatumType.md)
    * [WellInterestType](reference-data/WellInterestType.md)
-   * [WellOperatingEnvironment](reference-data/WellOperatingEnvironment.md)
    * [WellboreTrajectoryType](reference-data/WellboreTrajectoryType.md)
    * [WordFormatType](reference-data/WordFormatType.md)
 * type

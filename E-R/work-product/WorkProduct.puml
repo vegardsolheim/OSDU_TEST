@@ -12,11 +12,9 @@ package "WorkProduct Entity" <<rectangle>>
 class "WorkProduct" <<work-product>>
 note top of "WorkProduct" : Class evaluated\nin this E-R diagram
 abstract class "AbstractSpatialLocation" <<reference-data>>
-abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
-abstract class "AbstractFeatureCollection" <<reference-data>>
+abstract class "AbstractCoordinates" <<reference-data>>
 "WorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
-"AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
-"AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
 "WorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
 class "AnyObject" <<any-group-type>>
 "WorkProduct" --> "*" "AnyObject" : "LineageAssertions.ID"

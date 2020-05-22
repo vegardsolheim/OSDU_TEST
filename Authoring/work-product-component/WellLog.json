@@ -111,7 +111,7 @@
         },
         "HoleTypeLogging": {
           "description": "Description of the hole related type of logging - POSSIBLE VALUE : OpenHole / CasedHole / CementedHole",
-          "pattern": "OPENHOLE|CASEDHOLE|CEMENTEDHOLE",
+          "pattern": "^OPENHOLE|CASEDHOLE|CEMENTEDHOLE$",
           "type": "string"
         },
         "Curves": {
@@ -151,7 +151,7 @@
               "DepthCoding": {
                 "description": "The Coding of the depth.",
                 "type": "string",
-                "pattern": "REGULAR|DISCRETE"
+                "pattern": "^REGULAR|DISCRETE$"
               },
               "Interpolate": {
                 "description": "Whether curve can be interpolated or not",

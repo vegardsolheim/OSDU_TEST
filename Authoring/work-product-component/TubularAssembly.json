@@ -77,7 +77,7 @@
         "MixedStringIndicator": {
           "description": "A YES or NO flag indicating the assembly is a mixed string. The length of the assembly may be made up of joints with different tensile strengths, or collapse resistance and yield strengths.",
           "type": "string",
-          "pattern": "YES|NO"
+          "pattern": "^YES|NO$"
         },
         "IsActive": {
           "description": "Indicates if the Assembly is activated or not",
@@ -86,12 +86,12 @@
         "ActualIndicator": {
           "description": "Indicates if the Assembly is planned or concrete.",
           "type": "string",
-          "pattern": "PLANNED|ACTUAL"
+          "pattern": "^PLANNED|ACTUAL$"
         },
         "TubularDirection": {
           "description": "Defines whether the sequence of child tubular components runs either top to bottom, or bottom to top.",
           "type": "string",
-          "pattern": "TOPDOWN|BOTTOMUP"
+          "pattern": "^TOPDOWN|BOTTOMUP$"
         },
         "TubularAssemblyNominalSize": {
           "description": "Nominal size (diameter) describing the whole assembly, e.g. 9.625\", 12.25",

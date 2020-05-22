@@ -45,7 +45,7 @@
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
       "title": "Resource Home Region ID",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
     },
     "ResourceHostRegionIDs": {
       "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
@@ -53,7 +53,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[A-Za-z0-9-]+:[0-9]*$"
+        "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
       }
     },
     "ResourceObjectCreationDateTime": {
@@ -72,19 +72,19 @@
       "description": "Describes the current Curation status.",
       "title": "Resource Curation Status",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ResourceCurationStatus:[A-Za-z0-9-]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceCurationStatus:[^:]+:[0-9]*$"
     },
     "ResourceLifecycleStatus": {
       "description": "Describes the current Resource Lifecycle status.",
       "title": "Resource Lifecycle Status",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[A-Za-z0-9-]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[^:]+:[0-9]*$"
     },
     "ResourceSecurityClassification": {
       "description": "Classifies the security level of the resource.",
       "title": "Resource Security Classification",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ResourceSecurityClassification:[A-Za-z0-9-]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceSecurityClassification:[^:]+:[0-9]*$"
     },
     "Ancestry": {
       "description": "The links to data, which constitute the inputs.",
@@ -103,18 +103,18 @@
       "description": "Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.",
       "title": "Data Source",
       "type": "string",
-      "pattern": "^srn:<namespace>:master-data\\/Organisation:[A-Za-z0-9-]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
     },
     "ExistenceKind": {
       "description": "Where does this data resource sit in the cradle-to-grave span of its existence?",
       "title": "Existence Kind",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ExistenceKind:[A-Za-z0-9-]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/ExistenceKind:[^:]+:[0-9]*$"
     },
     "LicenseState": {
       "description": "Indicates what kind of ownership Company has over data.",
       "title": "License State",
-      "pattern": "^srn:<namespace>:reference-data\\/LicenseState:[A-Za-z0-9-]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/LicenseState:[^:]+:[0-9]*$"
     },
     "Data": {
       "allOf": [
@@ -130,12 +130,12 @@
             "Seismic3DInterpretationProjectID": {
               "type": "string",
               "description": "For picks on 3D datasets, reference to  the 3D interpretation project (not the application project) that supported this interpretation.  The seismic geometry (bin grid) needed to interpret the location references is inferred through the project and no longer explicitly through this object.  The WPC SpatialArea may reflect the survey area that has the horizon picked on it for shallow search purposes.  Only this or Seismic2DInterpretationProjectID may be used, but not both.",
-              "pattern": "^srn:<namespace>:master-data\\/Seismic3DInterpretationProject:[A-Za-z0-9-]+:[0-9]*$"
+              "pattern": "^srn:<namespace>:master-data\\/Seismic3DInterpretationProject:[^:]+:[0-9]*$"
             },
             "Seismic2DInterpretationProjectID": {
               "type": "string",
               "description": "For picks on 2D datasets, reference to either the 2D interpretation project (not the application project) that supported this interpretation.  The seismic geometries (seismic line geometries) needed to interpret the location references are inferred through the project.  The WPC SpatialArea may reflect the lines that have the horizon picked on it for shallow search purposes.  Only this or Seismic3DInterpretationProjectID may be used, but not both.",
-              "pattern": "^srn:<namespace>:master-data\\/Seismic2DInterpretationProject:[A-Za-z0-9-]+:[0-9]*$"
+              "pattern": "^srn:<namespace>:master-data\\/Seismic2DInterpretationProject:[^:]+:[0-9]*$"
             },
             "SeismicPickingTypeID": {
               "type": "string",
@@ -257,10 +257,9 @@
               "type": "string",
               "description": "Optional comment providing thoughts from the interpreter.  Description is to provide a general explanation of the horizon."
             },
-            "InterpreterID": {
+            "Interpreter": {
               "description": "The person or team who interpreted the fault data.",
-              "type": "string",
-              "pattern": "^srn:<namespace>:reference-data\\/(Person|Organisation):[^:]+:[0-9]*$"
+              "type": "string"
             },
             "SeismicTraceDataID": {
               "description": "Seismic Volumes picked against.  Only applies to 3D.",
@@ -270,23 +269,11 @@
                 "pattern": "^srn:<namespace>:work-product-component\\/SeismicTraceData:[^:]+:[0-9]*$"
               }
             },
-            "GeoContext": {
-              "description": "List of area names which provide geographic context to the WPC.  This may include multiple types or multiple values of the same type.",
+            "GeoContexts": {
+              "description": "List of geographic entities which provide context to the WPC.  This may include multiple types or multiple values of the same type.",
               "type": "array",
               "items": {
-                "type": "object",
-                "properties": {
-                  "GeoPoliticalEntityID": {
-                    "type": "string",
-                    "description": "Reference to GeoPoliticalEntity.",
-                    "pattern": "^srn:<namespace>:master-data\\/GeoPoliticalEntity:[^:]+:[0-9]*$"
-                  },
-                  "GeoPoliticalEntityTypeID": {
-                    "type": "string",
-                    "description": "The kind of area such as Country or Block, duplicated here from GeoPoliticalEntity object for application convenience.",
-                    "pattern": "^srn:<namespace>:reference-data\\/GeoPoliticalEntityType:[^:]+:[0-9]*$"
-                  }
-                }
+                "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractGeoContext/1"
               }
             }
           }

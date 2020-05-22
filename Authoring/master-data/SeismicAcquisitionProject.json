@@ -16,6 +16,11 @@
           "type": "string",
           "pattern": "^srn:<namespace>:reference-data\\/SeismicGeometryType:[^:]+:[0-9]*$"
         },
+        "OperatingEnvironmentID": {
+          "description": "Identifies the setting of acquisition (land, marine, transition zone).",
+          "type": "string",
+          "pattern": "^srn:<namespace>:reference-data\\/OperatingEnvironment:[^:]+:[0-9]*$"
+        },       
         "AreaCalculated": {
           "description": "The calculated are covered by the survey. This value is calculated during the loading of the survey.",
           "type": "number"
@@ -117,9 +122,12 @@
           "type": "integer",
           "description": "The number of times a point in the subsurface is sampled.  It measures of the redundancy of common midpoint seismic data"
         },
-        "VesselName": {
-          "type": "string",
-          "description": "Name of the seismic acquisition vessel used (marine environment only)."
+        "VesselNames": {
+          "type": "array",
+          "description": "List of names of the seismic acquisition (source and streamer) vessels used (marine environment only).",
+          "items": {
+              "type": "string"
+          }
         }
       }
     }

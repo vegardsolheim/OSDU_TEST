@@ -23,6 +23,11 @@
           "description": "Reference to the WPC which describes the node positions of the processed bin centers.  These are indexed from the trace file using inline and crossline. ",
           "pattern": "^srn:<namespace>:work-product-component\\/SeismicBinGrid:[^:]+:[0-9]+$"
         },
+        "HorizontalCRSID": {
+          "description": "Coordinate reference system of positions in trace header, which matches what is described in BinGrid but is repeated here for convenience and in case bin grid is not defined.  In case of conflict with Bin Grid, this value applies to the coordinates as written into CMPX, CMPY headers. Nevertheless, Bin Grid should be used for mapping purposes.",
+          "type": "string",
+          "pattern": "^srn:<namespace>:reference-data\\/HorizontalCRS:[^:]+:[0-9]*$"
+        },
         "SeismicLineGeometryID": {
           "type": "string",
           "description": "Reference to Seismic Line Geometry for 2D seismic processing which describes the node positions of the processed bin centers.  These are indexed from the trace file using CMP (not trace number).",
@@ -31,27 +36,27 @@
         "TraceRelationFileID": {
           "type": "string",
           "description": "The SRN of a file within the WPC that shows the relationship between trace index and CMP number if the trace data file CMP header is unreliable (for 2D).",
-          "pattern": "^srn:<namespace>:file\\/File:[A-Za-z0-9-]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:file\\/File:[^:]+:[0-9]*$"
         },
         "PrincipalAcquisitionProjectID": {
           "type": "string",
           "description": "For most datasets, the acquisition project that generated the underlying field data.  For merges, probably absent (see processing project for set of acquisition projects used in processing this dataset).",
-          "pattern": "^srn:<namespace>:master-data\\/SeismicAcquisitionProject:[A-Za-z0-9-]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:master-data\\/SeismicAcquisitionProject:[^:]+:[0-9]*$"
         },
         "ProcessingProjectID": {
           "type": "string",
           "description": "The processing project from which this trace dataset was produced.  Absent for field data.",
-          "pattern": "^srn:<namespace>:master-data\\/SeismicProcessingProject:[A-Za-z0-9-]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:master-data\\/SeismicProcessingProject:[^:]+:[0-9]*$"
         },
         "Preferred3DInterpretationProjectID": {
           "type": "string",
           "description": "For a 3D volume (including linear subsets), SRN of the 3D Seismic Interpretation Project (aka Survey in interpretation systems) which can be considered the master for the area and of which this trace dataset is a privileged member.  It defines the set of trace datasets of a particular bin grid that form the best set for interpretation.",
-          "pattern": "^srn:<namespace>:master-data\\/Seismic3DInterpretationProject:[A-Za-z0-9-]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:master-data\\/Seismic3DInterpretationProject:[^:]+:[0-9]*$"
         },
         "Preferred2DInterpretationProjectID": {
           "type": "string",
           "description": "For a 2D line section, SRN of the 2D Seismic Interpretation Project (aka Survey in interpretation systems) which can be considered the master for the area and of which this trace dataset is a privileged member.  It defines the set of trace datasets of a particular cohesive set of 2D processing geometries in a survey area that form the best set for interpretation.",
-          "pattern": "^srn:<namespace>:master-data\\/Seismic2DInterpretationProject:[A-Za-z0-9-]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:master-data\\/Seismic2DInterpretationProject:[^:]+:[0-9]*$"
         },
         "SeismicTraceDataDimensionalityTypeID": {
           "type": "string",
@@ -68,7 +73,7 @@
           "description": "2D line name or survey name for the 2D group"
         },
         "GeoContexts": {
-          "description": "List of area names which provide geographic context to the WPC.  This may include multiple types or multiple values of the same type.",
+          "description": "List of geographic entities which provide context to the WPC.  This may include multiple types or multiple values of the same type.",
           "type": "array",
           "items": {
             "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractGeoContext/1"
@@ -216,8 +221,19 @@
           "description": "Indicates how much the data has been shifted from the Vertical Datum (seismic reference datum) in the domain and units of SeismicDomainType and in the sense that a positive number causes a sample to move downward in physical space (lower elevation)."
         },
         "Precision": {
-          "type": "string",
-          "description": "Data format in terms of sample value precision 8bit Integer, 16bit Floating Point etc"
+          "description": "Sample data format in terms of sample value precision 8bit Integer, 16bit Floating Point etc.",
+          "type": "object",
+          "properties": {
+                  "WordFormat": {
+                      "description": "SRN of a reference value for binary data types, such as INT, UINT, FLOAT, IBM_FLOAT, ASCII, EBCDIC.",
+                      "type": "string",
+                      "pattern": "^srn:<namespace>:reference-data\\/WordFormatType:[^:]+:[0-9]*$"
+                  },
+                  "WordWidth": {
+                      "description": "Size of the word in bytes.",
+                      "type": "integer"
+                  }
+               }
         },
         "ProcessingParameters": {
           "type": "array",
@@ -236,10 +252,6 @@
               }
             }
           }
-        },
-        "SEGYRev0FileInfo": {
-          "type": "string",
-          "description": "A description of the File which is sufficient to read file format for that exact file, e.g for segy , domain of data, (byte location of  pkey,skey,tkey,qkey, co-scale trace headers), endian, etc.  Note that a rich structure to handle all eventualities is out of scope for this version, so it remains to define a text based scheme that can handle common cases in the interim.  The property is explicitly named to limit the scope."
         },
         "CoveragePercent": {
           "type": "number",

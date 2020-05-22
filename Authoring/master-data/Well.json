@@ -35,7 +35,7 @@
         "OperatingEnvironmentID": {
           "description": "Identifies the Well's general location as being onshore vs. offshore.",
           "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/WellOperatingEnvironment:[^:]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:reference-data\\/OperatingEnvironment:[^:]+:[0-9]*$"
         },
         "CountryID": {
           "description": "The geopolitical country where the well is located.",

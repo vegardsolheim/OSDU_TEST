@@ -32,6 +32,9 @@ class "OrganisationType" <<reference-value>>
 class "EncodingFormatType" <<reference-value>>
 "File" --> "1" "EncodingFormatType" : "EncodingFormatTypeID"
 "EncodingFormatType" *-- "*" "AbstractAliasNames" : "EncodingFormatTypeNameAlias"
+class "CompressionMethodType" <<reference-value>>
+"File" --> "1" "CompressionMethodType" : "CompressionMethodTypeID"
+"CompressionMethodType" *-- "1" "AbstractReferenceType" : ""
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

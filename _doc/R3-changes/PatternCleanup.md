@@ -41,3 +41,5 @@
           separator at the end is required.
 1. UniqueID (and general group-type, entity name) constraints:
    * Any characters are allowed except separator symbol `:`.
+1. Disallow any characters before (symbol `^`) and at the end (symbol `$`)
+   of a pattern constrained string.

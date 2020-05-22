@@ -7,14 +7,14 @@ skinparam class {
     BackgroundColor<<error>> Red
     packageStyle rectangle
 }
-package "WellOperatingEnvironment Entity" <<rectangle>>
+package "OperatingEnvironment Entity" <<rectangle>>
 {
-class "WellOperatingEnvironment" <<reference-data>>
-note top of "WellOperatingEnvironment" : Class evaluated\nin this E-R diagram
+class "OperatingEnvironment" <<reference-data>>
+note top of "OperatingEnvironment" : Class evaluated\nin this E-R diagram
+abstract class "AbstractReferenceType" <<reference-value>>
 abstract class "AbstractAliasNames" <<reference-data>>
 class "AliasNameType" <<reference-value>>
 "AbstractAliasNames" --> "1" "AliasNameType" : "AliasNameTypeID"
-abstract class "AbstractReferenceType" <<reference-value>>
 "AliasNameType" *-- "1" "AbstractReferenceType" : ""
 "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
 class "Organisation" <<master-data>>
@@ -26,7 +26,7 @@ class "OrganisationType" <<reference-value>>
 class "AliasNameTypeClass" <<reference-data>>
 "AliasNameType" --> "1" "AliasNameTypeClass" : "AliasNameTypeClassID"
 "AliasNameTypeClass" *-- "1" "AbstractReferenceType" : ""
-"WellOperatingEnvironment" *-- "*" "AbstractAliasNames" : "WellOperatingEnvironmentNameAlias"
+"OperatingEnvironment" *-- "1" "AbstractReferenceType" : ""
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

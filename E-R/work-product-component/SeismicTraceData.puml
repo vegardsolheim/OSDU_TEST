@@ -38,20 +38,20 @@ class "SchemaFormatType" <<reference-value>>
 class "EncodingFormatType" <<reference-value>>
 "File" --> "1" "EncodingFormatType" : "EncodingFormatTypeID"
 "EncodingFormatType" *-- "*" "AbstractAliasNames" : "EncodingFormatTypeNameAlias"
+class "CompressionMethodType" <<reference-value>>
+"File" --> "1" "CompressionMethodType" : "CompressionMethodTypeID"
+"CompressionMethodType" *-- "1" "AbstractReferenceType" : ""
 "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
 abstract class "AbstractWorkProductComponent" <<reference-data>>
 abstract class "AbstractSpatialLocation" <<reference-data>>
-abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
-abstract class "AbstractFeatureCollection" <<reference-data>>
+abstract class "AbstractCoordinates" <<reference-data>>
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
-"AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
-"AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+"AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
 "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
 class "AnyObject" <<any-group-type>>
 "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
 abstract class "AbstractSpatialLocation" <<reference-data>>
-abstract class "AbstractAnyCrsFeatureCollection" <<reference-data>>
-abstract class "AbstractFeatureCollection" <<reference-data>>
+abstract class "AbstractCoordinates" <<reference-data>>
 abstract class "AbstractGeoContext" <<reference-data>>
 abstract class "AbstractGeoPoliticalContext" <<reference-data>>
 class "GeoPoliticalEntity" <<master-data>>
@@ -106,14 +106,15 @@ abstract class "AbstractBinGrid" <<reference-data>>
 class "SeismicBinGridType" <<reference-value>>
 "AbstractBinGrid" --> "1" "SeismicBinGridType" : "BinGridTypeID"
 "SeismicBinGridType" *-- "1" "AbstractReferenceType" : ""
-"AbstractBinGrid" --> "*" "GeoPoliticalEntity" : "GeoContext.GeoPoliticalEntityID"
-"AbstractBinGrid" --> "*" "GeoPoliticalEntityType" : "GeoContext.GeoPoliticalEntityTypeID"
+"AbstractBinGrid" *-- "*" "AbstractGeoContext" : "GeoContexts"
 class "BinGridDefinitionMethodType" <<reference-value>>
 "AbstractBinGrid" --> "1" "BinGridDefinitionMethodType" : "BinGridDefinitionMethodTypeID"
 "BinGridDefinitionMethodType" *-- "1" "AbstractReferenceType" : ""
-abstract class "AbstractCoordinates" <<reference-data>>
 "AbstractBinGrid" *-- "*" "AbstractCoordinates" : "ABCDBinGridLocalCoordinates"
 "AbstractBinGrid" *-- "1" "AbstractSpatialLocation" : "ABCDBinGridSpatialLocation"
+class "HorizontalCRS" <<reference-data>>
+"SeismicTraceData" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+"HorizontalCRS" *-- "1" "AbstractReferenceType" : ""
 class "SeismicLineGeometry" <<work-product-component>>
 "SeismicTraceData" --> "1" "SeismicLineGeometry" : "SeismicLineGeometryID"
 "SeismicLineGeometry" *-- "1" "AbstractWPCGroupType" : ""
@@ -158,9 +159,7 @@ class "ProjectStateType" <<reference-value>>
 "AbstractProject" --> "*" "ProjectStateType" : "ProjectState.ProjectStateTypeID"
 "ProjectStateType" *-- "1" "AbstractReferenceType" : ""
 "Seismic2DInterpretationProject" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries.SeismicLineGeometryID"
-class "HorizontalCRS" <<reference-data>>
 "SeismicLineGeometry" --> "1" "HorizontalCRS" : "HorizontalCRSID"
-"HorizontalCRS" *-- "1" "AbstractReferenceType" : ""
 "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "FirstLocation"
 "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "LastLocation"
 "SeismicTraceData" --> "1" "File" : "TraceRelationFileID"
@@ -171,6 +170,9 @@ class "SeismicGeometryType" <<reference-value>>
 "SeismicAcquisitionProject" --> "1" "SeismicGeometryType" : "SeismicGeometryTypeID"
 "SeismicGeometryType" *-- "1" "AbstractReferenceType" : ""
 "SeismicGeometryType" --> "1" "SeismicGeometryType" : "ParentID"
+class "OperatingEnvironment" <<reference-data>>
+"SeismicAcquisitionProject" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
+"OperatingEnvironment" *-- "1" "AbstractReferenceType" : ""
 class "SeismicEnergySourceType" <<reference-value>>
 "SeismicAcquisitionProject" --> "1" "SeismicEnergySourceType" : "EnergySourceTypeID"
 "SeismicEnergySourceType" *-- "1" "AbstractReferenceType" : ""
