@@ -509,8 +509,7 @@
   },
   "AbstractSpatialLocation": {
     "dependencies": [
-      "AbstractAnyCrsFeatureCollection",
-      "AbstractFeatureCollection"
+      "AbstractCoordinates"
     ],
     "relations": [
       {
@@ -528,16 +527,9 @@
         "type": "relation"
       },
       {
-        "cardinality": "1",
-        "name": "OriginalCoordinates",
-        "targetEntity": "AbstractAnyCrsFeatureCollection",
-        "targetGroup": "reference-data",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "Wgs84Coordinates",
-        "targetEntity": "AbstractFeatureCollection",
+        "cardinality": "*",
+        "name": "Coordinates",
+        "targetEntity": "AbstractCoordinates",
         "targetGroup": "reference-data",
         "type": "composition"
       },
@@ -566,6 +558,13 @@
         "cardinality": "1",
         "name": "HorizontalCRSID",
         "targetEntity": "HorizontalCRS",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "HeightAboveGroundLevelUOMID",
+        "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
       }
