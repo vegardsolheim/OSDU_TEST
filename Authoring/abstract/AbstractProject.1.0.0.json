@@ -130,23 +130,11 @@
       "description": "A spatial geometry object that indicates the area of operation or interest for a Project.",
       "$ref": "AbstractSpatialLocation.1.0.0.json"
     },
-    "GeoContext": {
-      "description": "List of named areas applicable to the area of interest of the Project.",
+    "GeoContexts": {
+      "description": "List of geographic entities which provide context to the WPC.  This may include multiple types or multiple values of the same type.",
       "type": "array",
       "items": {
-        "type": "object",
-        "properties": {
-          "GeoPoliticalEntityID": {
-            "type": "string",
-            "description": "Reference to GeoPoliticalEntity.",
-            "pattern": "^srn:<namespace>:master-data\\/GeoPoliticalEntity:[^:]+:[0-9]*$"
-          },
-          "GeoPoliticalEntityTypeID": {
-            "type": "string",
-            "description": "The kind of area such as Country or Block, duplicated here from GeoPoliticalEntity object for application convenience.",
-            "pattern": "^srn:<namespace>:reference-data\\/GeoPoliticalEntityType:[^:]+:[0-9]*$"
-          }
-        }
+        "$ref": "AbstractGeoContext.1.0.0.json"
       }
     },
     "ProjectSpecification": {
