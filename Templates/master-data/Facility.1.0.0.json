@@ -1,0 +1,24 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/smds/master-data/<Some>Facility.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "<Some>Facility",
+  "description": "A meaningful description of this <Some>Facility.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../reference-data/AbstractFacility.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "StartHere": {
+          "title": "Start Here",
+          "type": "string",
+          "description": "Placeholder for a specific <Some>Facility property description",
+          "example": "AnExample"
+        }
+      },
+      "required": []
+    }
+  ]
+}

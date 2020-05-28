@@ -1,0 +1,36 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/ArtificialLiftType.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ArtificialLiftType",
+  "description": "Used to reflect the type of Artificial Lift the data went out - 'Surface Pum', 'Submersible Pump',...",
+  "type": "object",
+  "properties": {
+    "ArtificialLiftTypeName": {
+      "description": "Textual name of the reason.",
+      "type": "string"
+    },
+    "ArtificialLiftTypeID": {
+      "description": "Unique identifier of the type.",
+      "type": "string"
+    },
+    "InactiveIndicator": {
+      "description": "This is set to T (True) if the drilling reason is no longer in use.",
+      "type": "boolean"
+    },
+    "ArtificialLiftTypeDescription": {
+      "description": "Plain English text description of the reason.",
+      "type": "string"
+    },
+    "ArtificialLiftTypeCode": {
+      "description": "Abbreviated or mnemonic reason.",
+      "type": "string"
+    },
+    "ArtificialLiftTypeNameAlias": {
+      "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+      "type": "array",
+      "items": {
+        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
+      }
+    }
+  }
+}

@@ -3,9 +3,9 @@
 ### Decisions May 15, 2020
 1. Use the same pattern for `File` references
    * Updated 
-   [AbstractWPCGroupType](../../Authoring/reference-data/AbstractWPCGroupType.json)
+   [AbstractWPCGroupType](../../Authoring/abstract/AbstractWPCGroupType.1.0.0.json)
    * Updated 
-   [SeismicTraceData](../../Authoring/work-product-component/SeismicTraceData.json)
+   [SeismicTraceData](../../Authoring/work-product-component/SeismicTraceData.1.0.0.json)
 1. Separator symbols
    1. The colon `:` is used as separator between 
       * srn and <namespace>;

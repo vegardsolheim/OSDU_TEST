@@ -1,0 +1,28 @@
+# Frame of Reference Meta Data Item
+A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context.
+* Link to [Authoring Schema AbstractMetaItem.1.0.0](../../Authoring/abstract/AbstractMetaItem.1.0.0.json)
+* Link to [Generated Schema AbstractMetaItem.1.0.0](../../Generated/abstract/AbstractMetaItem.1.0.0.json)
+ 
+[Back to Overview README](../README.md)
+ 
+## Table of Frame of Reference Meta Data Item Properties (Version 1.0.0)
+ 
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
+Kind| |string|required|Reference Kind|The kind of reference, unit, measurement, CRS or azimuth reference.|(No pattern)|(No format)|(No example)
+Name| |string|optional|Name or Symbol|The name of the CRS or the symbol/name of the unit.|(No pattern)|(No format)|NAD27 * OGP-Usa Conus / North Dakota South [32021,15851]
+PersistableReference| |string|required|Persistable Reference|The persistable reference string uniquely identifying the CRS or Unit.|(No pattern)|(No format)|{"scaleOffset":{"scale":0.3048006096012192,"offset":0.0},"symbol":"ftUS","baseMeasurement":{"ancestry":"Length","type":"UM"},"type":"USO"}
+PropertyNames[]| |string|optional|Property Names|The list of property names, to which this meta data item provides Unit/CRS context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like "data.structureA.propertyB" to define a unique context.|(No pattern)|(No format)|["elevationFromMsl", "totalDepthMdDriller", "wellHeadProjected"]
+PropertyValues[]| |string|optional|Property Values|The list of property values, to which this meta data item provides Unit/CRS context to. Typically a unit symbol is a value to a data structure; this symbol is then registered in this propertyValues array and the persistableReference provides the absolute reference.|(No pattern)|(No format)|["F", "ftUS", "deg"]
+Uncertainty| |number|optional|Uncertainty|The uncertainty of the values measured given the unit or CRS unit.|(No pattern)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md)
+ 
+ 
+# E-R Diagram Frame of Reference Meta Data Item
+ 
+![AbstractMetaItem.1.0.0](../_diagrams/abstract/AbstractMetaItem.1.0.0.png)
+ 
+ 
+[Back to Overview README](../README.md)
+ 

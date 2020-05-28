@@ -1,0 +1,36 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/SpatialParameterType.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SpatialParameterType",
+  "description": "Used to describe the type of spatial parameters.",
+  "type": "object",
+  "properties": {
+    "SpatialParameterTypeName": {
+      "description": "The name of the entity instance.",
+      "type": "string"
+    },
+    "SpatialParameterTypeNameAlias": {
+      "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+      "type": "array",
+      "items": {
+        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
+      }
+    },
+    "SpatialParameterTypeID": {
+      "description": "A system generated unique identifier.",
+      "type": "string"
+    },
+    "InactiveIndicator": {
+      "description": "This is set to T (True) if the instance is no longer in use.",
+      "type": "boolean"
+    },
+    "SpatialParameterTypeDescription": {
+      "description": "Text that characterises the nature of an entity.",
+      "type": "string"
+    },
+    "SpatialParameterTypeCode": {
+      "description": "User defined piece of alphanumeric text that uniquely identifies an instance of an entity.",
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/type/Type.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Type",
+  "description": "The generic type entity.",
+  "type": "object",
+  "properties": {
+    "Description": {
+      "type": "string"
+    },
+    "Schema": {
+      "type": "string"
+    },
+    "RequireKey": {
+      "type": "boolean"
+    }
+  }
+}

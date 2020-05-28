@@ -1,0 +1,36 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/GeoPoliticalEntityType.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GeoPoliticalEntityType",
+  "description": "Used to describe the type of geopolitical entities.",
+  "type": "object",
+  "properties": {
+    "GeoPoliticalEntityTypeName": {
+      "description": "Textual name, could be abbreviated or a mnemonic if a fully spelled name is not present or needed, mandatory.",
+      "type": "string"
+    },
+    "GeoPoliticalEntityTypeNameAlias": {
+      "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+      "type": "array",
+      "items": {
+        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
+      }
+    },
+    "GeoPoliticalEntityTypeID": {
+      "description": "Surrogate key to uniquely identify an instance in a domain list.",
+      "type": "string"
+    },
+    "InactiveIndicator": {
+      "description": "This is set to T (True) if the instance is no longer in use.",
+      "type": "boolean"
+    },
+    "GeoPoliticalEntityTypeDescription": {
+      "description": "Plain English text description of the TYPE instance.",
+      "type": "string"
+    },
+    "GeoPoliticalEntityTypeCode": {
+      "description": "Abbreviated or mnemonic.",
+      "type": "string"
+    }
+  }
+}
