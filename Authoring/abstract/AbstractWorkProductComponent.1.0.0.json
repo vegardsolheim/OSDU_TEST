@@ -33,6 +33,13 @@
       "description": "A polygon boundary that reflects the locale of the content of the work product component (location of the subject matter).",
       "$ref": "AbstractSpatialLocation.1.0.0.json"
     },
+    "GeoContexts": {
+      "description": "List of geographic entities which provide context to the WPC.  This may include multiple types or multiple values of the same type.",
+      "type": "array",
+      "items": {
+         "$ref": "AbstractGeoContext.1.0.0.json"
+      }
+    },
     "SubmitterName": {
       "type": "string",
       "description": "me of the person that first submitted the work product component to OSDU"
