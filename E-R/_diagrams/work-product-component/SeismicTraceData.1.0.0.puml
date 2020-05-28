@@ -19,6 +19,8 @@ package "SeismicTraceData.1.0.0 Entity" <<rectangle>>
    "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
    abstract class "AbstractWorkProductComponent" <<abstract>>
    abstract class "AbstractSpatialLocation" <<abstract>>
+   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   abstract class "AbstractFeatureCollection" <<abstract>>
    abstract class "AbstractCoordinates" <<abstract>>
    class "QuantitativeAccuracyBand" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
@@ -27,20 +29,20 @@ package "SeismicTraceData.1.0.0 Entity" <<rectangle>>
    class "Organisation" <<master-data>>
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
+   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
+   "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
    "AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
    class "VerticalCRS" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
    class "HorizontalCRS" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
-   class "UnitOfMeasure" <<reference-data>>
-   "AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
-   class "UnitQuantity" <<reference-data>>
-   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
    class "AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
    abstract class "AbstractSpatialLocation" <<abstract>>
+   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   abstract class "AbstractFeatureCollection" <<abstract>>
    abstract class "AbstractCoordinates" <<abstract>>
    abstract class "AbstractGeoContext" <<abstract>>
    abstract class "AbstractGeoPoliticalContext" <<abstract>>
@@ -104,7 +106,10 @@ package "SeismicTraceData.1.0.0 Entity" <<rectangle>>
    "AbstractProject" --> "*" "ProjectRole" : "Personnel.ProjectRoleID"
    "AbstractProject" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
    "AbstractProject" --> "*" "GeoPoliticalEntity" : "GeoContext.GeoPoliticalEntityID"
+   class "UnitOfMeasure" <<reference-data>>
    "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecification.UnitOfMeasureID"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "Seismic2DInterpretationProject" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries.SeismicLineGeometryID"
    "SeismicLineGeometry" --> "1" "HorizontalCRS" : "HorizontalCRSID"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "FirstLocation"

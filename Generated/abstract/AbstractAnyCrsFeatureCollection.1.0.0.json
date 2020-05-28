@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAnyCrsFeatureCollection/1",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractAnyCrsFeatureCollection.1.0.0.json",
   "title": "AbstractAnyCrsFeatureCollection",
   "description": "A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json",
   "type": "object",

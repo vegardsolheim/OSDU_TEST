@@ -19,24 +19,27 @@ package "Wellbore.1.0.0 Entity" <<rectangle>>
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
    abstract class "AbstractSpatialLocation" <<abstract>>
+   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   abstract class "AbstractFeatureCollection" <<abstract>>
    abstract class "AbstractCoordinates" <<abstract>>
    class "QuantitativeAccuracyBand" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
    "QuantitativeAccuracyBand" *-- "*" "AbstractAliasNames" : "QuantitativeAccuracyBandNameAlias"
+   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
+   "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
    "AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
    class "VerticalCRS" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
    class "HorizontalCRS" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
-   class "UnitOfMeasure" <<reference-data>>
-   "AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
-   class "UnitQuantity" <<reference-data>>
-   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    abstract class "AbstractAliasNames" <<abstract>>
    abstract class "AbstractFacilityState" <<abstract>>
    abstract class "AbstractFacilityEvent" <<abstract>>
    abstract class "AbstractFacilitySpecification" <<abstract>>
+   class "UnitOfMeasure" <<reference-data>>
    "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperator"
    "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
    "AbstractFacility" *-- "*" "AbstractSpatialLocation" : "SpatialLocation"
@@ -100,6 +103,8 @@ package "Wellbore.1.0.0 Entity" <<rectangle>>
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    abstract class "AbstractSpatialLocation" <<abstract>>
+   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   abstract class "AbstractFeatureCollection" <<abstract>>
    abstract class "AbstractCoordinates" <<abstract>>
 }
 package "Legend"  <<rectangle>> #EEEEEE {

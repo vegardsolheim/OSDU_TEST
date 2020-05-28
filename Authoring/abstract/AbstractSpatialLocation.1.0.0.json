@@ -33,6 +33,15 @@
       "description": "Freetext remark on Quality Check.",
       "type": "string"
     },
+    "OriginalCoordinates": {
+      "description": "The original location (Point, MultiPoint, LineString, MultiLineString, Polygon or MultiPolygon).",
+      "$ref": "AbstractAnyCrsFeatureCollection.1.0.0.json"
+    },
+    "Wgs84Coordinates": {
+      "description": "The normalized coordinates (Point, MultiPoint, LineString, MultiLineString, Polygon or MultiPolygon) based on WGS 84 (EPSG:4326 for 2-dimensional coordinates, EPSG:4979 for 3-dimensional coordinates).",
+      "$comment": "https://geojson.org/schema/FeatureCollection.json",
+      "$ref": "AbstractFeatureCollection.1.0.0.json"
+    },
     "Coordinates": {
       "description": "Projected or geographic coordinates.",
       "type": "array",
@@ -59,19 +68,6 @@
       "description": "Horizontal CRS.",
       "type": "string",
       "pattern": "^srn:<namespace>:reference-data\\/HorizontalCRS:[^:]+:[0-9]*$"
-    },
-    "Elevation": {
-      "description": "The elevation of the measured coordinates above the datum expressed by the VerticalCRS.",
-      "type": "number"
-    },
-    "HeightAboveGroundLevel": {
-      "description": "The height of the measured coordinates above the ground.",
-      "type": "number"
-    },
-    "HeightAboveGroundLevelUOMID": {
-      "description": "Unit of Measure for the height above ground level.",
-      "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
     }
   }
 }

@@ -6,10 +6,10 @@ The changes are based on an analysis prepared by Thomas Gehrmann published on
 ## Changes
 1. added the GeoJSON schema as `AbstracteFeatureCollection` 
   ([markdown](../../E-R/reference-data/AbstractFeatureCollection.md),
-  [schema](AbstractFeatureCollection.json))
+  [schema](../../Authoring/abstract/AbstractFeatureCollection.1.0.0.json))
 1. added a non-WGS 84 GeoJSON version as `AbstractAnyCrsFeatureCollection` 
   [markdown](../../E-R/reference-data/AbstractAnyCrsFeatureCollection.md),
-  [schema](AbstractAnyCrsFeatureCollection.json)
+  [schema](../../Authoring/abstract/AbstractAnyCrsFeatureCollection.1.0.0.json)
 1. Changes to `AbstractSpatialLocation` 
   ([markdown](../../E-R/reference-data/AbstractSpatialLocation.md), 
   [schema](AbstractSpatialLocation.json)):
