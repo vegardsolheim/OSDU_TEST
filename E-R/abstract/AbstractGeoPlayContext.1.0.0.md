@@ -1,0 +1,24 @@
+# AbstractGeoPlayContext
+A single, typed Play entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties.
+* Link to [Authoring Schema AbstractGeoPlayContext.1.0.0](../../Authoring/abstract/AbstractGeoPlayContext.1.0.0.json)
+* Link to [Generated Schema AbstractGeoPlayContext.1.0.0](../../Generated/abstract/AbstractGeoPlayContext.1.0.0.json)
+ 
+[Back to Overview README](../README.md)
+ 
+## Table of AbstractGeoPlayContext Properties (Version 1.0.0)
+ 
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
+PlayID| |string|optional|Play Id|Reference to the play.|^srn:&lt;namespace&gt;:master-data\/Play:[^:]+:[0-9]*$|(No format)|(No example)
+GeoTypeID| |string|optional|Geo Type Id|The PlayType reference of the Play (via PlayID) for application convenience.|^srn:&lt;namespace&gt;:reference-data\/PlayType:[^:]+:[0-9]*$|(No format)|(No example)
+ 
+[Back to Overview README](../README.md)
+ 
+ 
+# E-R Diagram AbstractGeoPlayContext
+ 
+![AbstractGeoPlayContext.1.0.0](../_diagrams/abstract/AbstractGeoPlayContext.1.0.0.png)
+ 
+ 
+[Back to Overview README](../README.md)
+ 

@@ -1,0 +1,36 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/MaterialType.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MaterialType",
+  "description": "Used to describe the type of materials.",
+  "type": "object",
+  "properties": {
+    "MaterialTypeName": {
+      "description": "Textual name , could be abbreviated or a mnemonic if a fully spelled name is not present or needed , mandatory.",
+      "type": "string"
+    },
+    "MaterialTypeNameAlias": {
+      "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+      "type": "array",
+      "items": {
+        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
+      }
+    },
+    "MaterialTypeID": {
+      "description": "The unique identifier of an Item Type.",
+      "type": "number"
+    },
+    "InactiveIndicator": {
+      "description": "This is set to T (True) if the instance is no longer in use.",
+      "type": "boolean"
+    },
+    "MaterialTypeDescription": {
+      "description": "Plain English text description of the TYPE instance.",
+      "type": "string"
+    },
+    "MaterialTypeCode": {
+      "description": "Abbreviated or mnemonic.",
+      "type": "string"
+    }
+  }
+}

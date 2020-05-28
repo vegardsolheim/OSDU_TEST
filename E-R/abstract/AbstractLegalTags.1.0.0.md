@@ -1,0 +1,25 @@
+# Legal Meta Data
+Legal meta data like legal tags, relevant other countries, legal status.
+* Link to [Authoring Schema AbstractLegalTags.1.0.0](../../Authoring/abstract/AbstractLegalTags.1.0.0.json)
+* Link to [Generated Schema AbstractLegalTags.1.0.0](../../Generated/abstract/AbstractLegalTags.1.0.0.json)
+ 
+[Back to Overview README](../README.md)
+ 
+## Table of Legal Meta Data Properties (Version 1.0.0)
+ 
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
+LegalTags[]| |string|required|Legal Tags|The list of legal tags.|(No pattern)|(No format)|(No example)
+OtherRelevantDataCountries[]| |string|required|Other Relevant Data Countries|The list of other relevant data countries.|^srn:&lt;namespace&gt;:master-data\/GeoPoliticalEntity:[^:]+:[0-9]*$|(No format)|(No example)
+Status| |string|optional|Legal Status|The legal status.|^srn:&lt;namespace&gt;:reference-data\/LegalStatus:[^:]+:[0-9]*$|(No format)|(No example)
+ 
+[Back to Overview README](../README.md)
+ 
+ 
+# E-R Diagram Legal Meta Data
+ 
+![AbstractLegalTags.1.0.0](../_diagrams/abstract/AbstractLegalTags.1.0.0.png)
+ 
+ 
+[Back to Overview README](../README.md)
+ 

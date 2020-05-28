@@ -24,13 +24,12 @@ class CustomizeTemplate(object):
             exit(-1)
         template = arguments.e
         name = arguments.n
-        path = Utility.get_template_path(template)
-        print(path)
+        path = Utility.get_template_path(template + '*')
         schema = Utility.load_json(path)
         text = json.dumps(schema, indent=2)
         for tag in self.TAGS:
             text = text.replace(tag, name)
-        schema_path = path.replace(template + '.json', name + '.json')
+        schema_path = path.replace('/' + template + '.', '/' + name + '.')
         schema_path = schema_path.replace(Constants.TEMPLATES_FOLDER[0], Constants.AUTHORING_FOLDER[0])
         if os.path.isfile(schema_path):
             exit('Error: Schema {} already exists.'.format(schema_path))

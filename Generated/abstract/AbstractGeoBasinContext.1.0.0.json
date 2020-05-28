@@ -1,0 +1,19 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractGeoBasinContext.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractGeoBasinContext",
+  "description": "A single, typed basin entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties.",
+  "type": "object",
+  "properties": {
+    "BasinID": {
+      "type": "string",
+      "description": "Reference to Basin.",
+      "pattern": "^srn:<namespace>:master-data\\/Basin:[^:]+:[0-9]*$"
+    },
+    "GeoTypeID": {
+      "description": "The BasinType reference of the Basin (via BasinID) for application convenience.",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/BasinType:[^:]+:[0-9]*$"
+    }
+  }
+}

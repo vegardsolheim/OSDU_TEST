@@ -5,6 +5,7 @@ import fnmatch
 import argparse
 import uuid
 import re
+import pathlib
 
 
 class Constants(object):
@@ -16,6 +17,7 @@ class Constants(object):
     GENERATED_FOLDER = ['Generated']
     AUTHORING_FOLDER = ['Authoring']
     ER_FOLDER = ['E-R']
+    DIAGRAMS_FOLDER = '_diagrams'
     RESOURCES = 'AbstractResource.json'
     GROUP_TYPES = [
         "master-data",
@@ -103,10 +105,12 @@ class Utility(object):
         return os.path.relpath(path, base_path)
 
     @staticmethod
-    def get_target_path(path, top_path):
+    def get_target_path(path, top_path, sub_folder=None):
         rel_path = Utility.get_relative_path(path)
         parts = rel_path.split(os.sep)
         parts[0] = os.path.abspath(top_path)
+        if sub_folder is not None:
+            parts[0] = os.path.join(parts[0], sub_folder)
         target = os.path.join(*parts)
         return target
 
@@ -135,7 +139,10 @@ class Utility(object):
         if name.endswith('[]'):
             name = name.replace('[]', '')
         if not name.endswith(Constants.JSON_EXTENSION):
-            name += Constants.JSON_EXTENSION
+            if '.' in name:
+                name += Constants.JSON_EXTENSION
+            else:
+                name += '.*' + Constants.JSON_EXTENSION
         return name
 
     @staticmethod
@@ -157,15 +164,25 @@ class EntityInfo(object):
         self.group_type_folder = None
         self.group_type = None
         self.entity_type = None
-        self.version = None
+        self.major_version = None
+        self.minor_version = None
+        self.patch_version = None
         self.description = None
         self.title = None
+
+    def version(self):
+        return '{}.{}.{}'.format(self.major_version, self.minor_version, self.patch_version)
+
+    def entity_version(self):
+        return '{}.{}'.format(self.entity_type, self.version())
 
     def is_ok(self):
         return self.group_type is not None and \
                self.group_type_folder is not None and \
                self.entity_type is not None and \
-               self.version is not None and \
+               self.major_version is not None and \
+               self.minor_version is not None and \
+               self.patch_version is not None and \
                self.description is not None and \
                self.title is not None
 
@@ -181,6 +198,7 @@ class OsduSchemaComposer(object):
                                  'no argument: generate all schemas',
                             default=None)
         arguments = parser.parse_args()
+        self.assert_file_name_uniqueness()
         self.entity_dependencies = dict()
         self.example_matches = self.__get_fixed_example_matches()
         # load template and abstract resources
@@ -202,7 +220,7 @@ class OsduSchemaComposer(object):
             self.entity_info = self.__get_entity_info(self.raw_schema, path)
             target = Utility.get_target_path(path, Constants.GENERATED_FOLDER[0])
             if not self.entity_info.is_ok():
-                exit('Essential properties are missing in the schema.')
+                exit('Essential properties are missing in the schema: {}'.format(path))
             if self.__chase_dependencies():
                 if self.entity_info.entity_type.startswith('Abstract'):
                     self.schema = self.raw_schema  # leave it untouched
@@ -247,7 +265,7 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __get_group_from_entity(entity):
-        if not entity.endswith(Constants.JSON_EXTENSION): entity += Constants.JSON_EXTENSION
+        if not entity.endswith(Constants.JSON_EXTENSION): entity = OsduSchemaComposer.__make_json_extension(entity)
         path = Utility.find_file(entity, Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
         if path is not None:
             return os.path.basename(os.path.dirname(path))
@@ -257,8 +275,10 @@ class OsduSchemaComposer(object):
         my_dependencies = list()
         my_relations = list()
         self.__process(self.raw_schema, my_dependencies, my_relations, self.entity_info.entity_type)
-        self.entity_dependencies[self.entity_info.entity_type] = {'dependencies': my_dependencies,
-                                                                  'relations': my_relations}
+        self.entity_dependencies[self.entity_info.entity_version()] = {'dependencies': my_dependencies,
+                                                                       'relations': my_relations,
+                                                                       'entity_name': self.entity_info.entity_type,
+                                                                       'group': self.entity_info.group_type}
         for dep in my_dependencies:
             path = Utility.get_authoring_path(dep)
             if not os.path.isfile(path):
@@ -316,22 +336,17 @@ class OsduSchemaComposer(object):
         value = raw['$ref']
         if not value.startswith('#/definitions/'):  # ignore internal references
             parts = value.split('/')
-            if len(parts) >= 2:  # roll up from the back
-                try:
-                    if len(parts[-1]) > 0:
-                        version = int(parts[-1])
-                except ValueError as e:
-                    exit('Incorrect schema reference format: {}.'.format(value))
-                entity = parts[-2].replace(Constants.JSON_EXTENSION, '')  # should not happen
+            entity = parts[-1].replace(Constants.JSON_EXTENSION, '')
+            group = self.__get_group_from_entity(parts[-1])
+            if group is not None:
                 if entity not in my_dependencies:
                     my_dependencies.append(entity)
-                group = self.__get_group_from_entity(entity)
-                name = ''
-                if root not in ['allOf']:
-                    name = root
+                name = root
                 my_relations.append(
                     {'name': name, 'targetGroup': group, 'targetEntity': entity, 'type': 'composition',
                      'cardinality': cardinality})
+            else:
+                exit('Incorrect schema inclusion reference format: {}.'.format(value))
 
     @staticmethod
     def __is_array(value):
@@ -343,7 +358,7 @@ class OsduSchemaComposer(object):
         schema_as_string = json.dumps(self.schema)
         schema_as_string = schema_as_string.replace('$$group-type-folder$$', self.entity_info.group_type_folder)
         schema_as_string = schema_as_string.replace('$$EntityType$$', self.entity_info.entity_type)
-        schema_as_string = schema_as_string.replace('$$version$$', str(self.entity_info.version))
+        schema_as_string = schema_as_string.replace('$$version$$', str(self.entity_info.version()))
         self.schema = json.loads(schema_as_string, encoding='utf-8')
         self.schema['description'] = self.entity_info.description
 
@@ -435,7 +450,7 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __create_entity_ref_examples(file_name):
-        entity = os.path.basename(file_name).replace('.json', '')
+        entity = os.path.basename(file_name).replace('.json', '').split('.')[0]
         group = os.path.basename(os.path.dirname(file_name))
         guid = uuid.uuid5(uuid.NAMESPACE_URL, '{}/{}'.format(group, entity))  # deterministic guid
         example = '{}{}/{}:UniqueName-{}'.format(Constants.SRN_NAMESPACE_PREFIX, group, entity, guid)
@@ -444,23 +459,31 @@ class OsduSchemaComposer(object):
     @staticmethod
     def __get_entity_info(schema, path):
         if isinstance(schema, dict) and '$id' in schema:
+            path = pathlib.Path(path).as_posix()
             ei = EntityInfo()
-            did = schema['$id']
-            #   "$id": "https://schema.osdu.opengroup.org/json/smds/master-data/Wellbore/1",
-            parts = did.split('/')
-            l = len(parts)
-            if l < 3:
-                exit('Unexpected schema id: {}.'.format(did))
-            ei.entity_type = parts[l - 2]
-            ei.group_type_folder = parts[l - 3]
-            ei.group_type = ei.group_type_folder
-            version = parts[l - 1]
+            did = schema['$id'].replace(Constants.JSON_EXTENSION, '')  # strip extension
+            #   "$id": "https://schema.osdu.opengroup.org/json/smds/master-data/Wellbore.1.0.0.json",
+            entity_id = did.split('/')[-1]
+            group_id = did.split('/')[-2]
+            entity_path = path.split('/')[-1].replace(Constants.JSON_EXTENSION, '')
+            group_path = path.split('/')[-2]
+            if entity_id != entity_path:
+                print('Warning: inconsistent entity name in $id ({}) and file name ({}). '
+                      'The generated schema will use the file name derived entity.'.format(entity_id, entity_path))
+            ei.entity_type = entity_path.split('.')[0]
+            if group_id != group_path:
+                print('Warning: inconsistent group name in $id ({}) and file name({}). '
+                      'The generated schema will use the file name derived group.'.format(group_id, group_path))
+            ei.group_type = group_path
+            ei.group_type_folder = group_path
+            versions = entity_path.split('.')
             try:
-                ei.version = int(version)
-                if ei.group_type not in Constants.GROUP_TYPES:
-                    exit('Invalid group-type {} for {}.'.format(ei.group_type, ei.entity_type))
-            except ValueError:
-                exit('Invalid version {} for {}.'.format(parts[l - 1], ei.entity_type))
+                ei.major_version = int(versions[-3])
+                ei.minor_version = int(versions[-2])
+                ei.patch_version = int(versions[-1])
+            except (ValueError, IndexError) as err:
+                exit('Error: Invalid version {} for schema in {}. {}'.format(entity_path, path, str(err)))
+
             # title
             if 'title' in schema:
                 ei.title = schema['title']
@@ -476,6 +499,23 @@ class OsduSchemaComposer(object):
             return ei
         else:
             exit('Invalid entity type schema in {}.'.format(path))
+
+    @staticmethod
+    def assert_file_name_uniqueness():
+        all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
+        unique_names = dict()
+        for file in all_files:
+            entity = os.path.basename(file).split('.')[0]
+            if entity not in unique_names:
+                unique_names[entity] = list()
+            unique_names[entity].append(file)
+        unique = True
+        for key, value in unique_names.items():
+            unique = unique and len(value) == 1
+            if len(value) > 1:
+                print('Error: {} in {}'.format(key, ', '.join(value)))
+        if not unique:
+            exit('Error: entities must not exist in multiple folders.')
 
 
 if __name__ == '__main__':
