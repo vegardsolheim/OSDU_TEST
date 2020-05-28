@@ -33,6 +33,13 @@
         "$ref": "AbstractSpatialLocation.1.0.0.json"
       }
     },
+    "GeoContexts": {
+      "description": "List of geographic entities which provide context to the facility.  This may include multiple types or multiple values of the same type.",
+      "type": "array",
+      "items": {
+        "$ref": "AbstractGeoContext.1.0.0.json"
+      }
+    },
     "FacilityName": {
       "description": "Name of the Facility.",
       "type": "string"
