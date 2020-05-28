@@ -23,7 +23,7 @@
       "type": "string"
     },
     "GeoContexts": {
-      "description": "List of geographic entities which provide context to the WPC.  This may include multiple types or multiple values of the same type.",
+      "description": "List of geographic entities which provide context to the bin grid.  This may include multiple types or multiple values of the same type.",
       "type": "array",
       "items": {
         "$ref": "AbstractGeoContext.1.0.0.json"
