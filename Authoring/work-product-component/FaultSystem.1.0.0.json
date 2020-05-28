@@ -31,45 +31,6 @@
             "pattern": "^srn:<namespace>:work-product-component\\/SeismicTraceData:[^:]+:[0-9]*$"
           }
         },
-        "GeoContexts": {
-          "description": "List of geographic entities which provide context to the WPC.  This may include multiple types or multiple values of the same type.",
-          "type": "array",
-          "items": {
-            "$ref": "../abstract/AbstractGeoContext.1.0.0.json"
-          }
-        },
-        "FieldID": {
-          "description": "The Field where the Fault System is located.",
-          "type": "array",
-          "items": {
-            "type": "string",
-            "pattern": "^srn:<namespace>:master-data\\/Field:[^:]+:[0-9]*$"
-          }
-        },
-        "BasinID": {
-          "description": "The Basin where the Fault System is located.",
-          "type": "array",
-          "items": {
-            "type": "string",
-            "pattern": "^srn:<namespace>:master-data\\/Basin:[^:]+:[0-9]*$"
-          }
-        },
-        "PlayID": {
-          "description": "The Play where the Fault System is located.",
-          "type": "array",
-          "items": {
-            "type": "string",
-            "pattern": "^srn:<namespace>:master-data\\/Play:[^:]+:[0-9]*$"
-          }
-        },
-        "ProspectID": {
-          "description": "The Prospect where the Fault System is located.",
-          "type": "array",
-          "items": {
-            "type": "string",
-            "pattern": "^srn:<namespace>:master-data\\/Prospect:[^:]+:[0-9]*$"
-          }
-        },
         "SeismicDomainTypeID": {
           "type": "string",
           "pattern": "^srn:<namespace>:reference-data\\/SeismicDomainType:[^:]+:[0-9]*$",
