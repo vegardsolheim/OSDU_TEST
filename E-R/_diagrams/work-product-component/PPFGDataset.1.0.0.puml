@@ -1,0 +1,127 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<error>> Red
+    packageStyle rectangle
+}
+package "PPFGDataset.1.0.0 Entity" <<rectangle>>
+{
+   class "PPFGDataset" <<work-product-component>>
+   note top of "PPFGDataset" : Class evaluated\nin this E-R diagram
+   abstract class "AbstractWPCGroupType" <<abstract>>
+   class "ArtefactRole" <<reference-data>>
+   "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
+   class "File" <<file>>
+   "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceTypeID"
+   "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
+   abstract class "AbstractWorkProductComponent" <<abstract>>
+   abstract class "AbstractSpatialLocation" <<abstract>>
+   abstract class "AbstractCoordinates" <<abstract>>
+   class "QuantitativeAccuracyBand" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+   abstract class "AbstractAliasNames" <<abstract>>
+   "QuantitativeAccuracyBand" *-- "*" "AbstractAliasNames" : "QuantitativeAccuracyBandNameAlias"
+   class "Organisation" <<master-data>>
+   "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
+   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
+   "AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
+   class "VerticalCRS" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
+   class "HorizontalCRS" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+   class "UnitOfMeasure" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+   class "AnyObject" <<any-group-type>>
+   "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
+   "PPFGDataset" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "PPFGDataset" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "Well" <<master-data>>
+   "PPFGDataset" --> "1" "Well" : "WellID"
+   abstract class "AbstractFacility" <<abstract>>
+   "Well" *-- "1" "AbstractFacility" : "allOf"
+   abstract class "AbstractFacilityOperator" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperator"
+   "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
+   "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
+   "AbstractFacility" *-- "*" "AbstractSpatialLocation" : "SpatialLocation"
+   "AbstractFacility" *-- "*" "AbstractAliasNames" : "FacilityNameAlias"
+   abstract class "AbstractFacilityState" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityState" : "FacilityState"
+   abstract class "AbstractFacilityEvent" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvent"
+   abstract class "AbstractFacilitySpecification" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecification"
+   "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
+   "Well" --> "1" "VerticalCRS" : "DefaultVerticalCRSID"
+   abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
+   "Well" *-- "*" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements"
+   class "VerticalMeasurementPath" <<reference-data>>
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
+   class "VerticalMeasurementSource" <<reference-data>>
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
+   class "WellboreTrajectory" <<work-product-component>>
+   "AbstractFacilityVerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+   "WellboreTrajectory" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
+   class "Wellbore" <<master-data>>
+   "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"
+   "Wellbore" *-- "1" "AbstractFacility" : "allOf"
+   "Wellbore" --> "1" "Well" : "WellID"
+   class "OperatingEnvironment" <<reference-data>>
+   "Well" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
+   class "GeoPoliticalEntity" <<master-data>>
+   "Well" --> "1" "GeoPoliticalEntity" : "CountryID"
+   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
+   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+   "Well" --> "1" "GeoPoliticalEntity" : "StateProvinceID"
+   "Well" --> "1" "GeoPoliticalEntity" : "QuadrantID"
+   "Well" --> "1" "GeoPoliticalEntity" : "BlockID"
+   "Well" --> "1" "GeoPoliticalEntity" : "CountyID"
+   class "Basin" <<master-data>>
+   "Well" --> "1" "Basin" : "BasinID"
+   "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAlias"
+   "Basin" --> "1" "Basin" : "ParentBasinID"
+   "Wellbore" *-- "*" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements"
+   "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalCRS" : "VerticalCRSID"
+   abstract class "AbstractWellboreDrillingReason" <<abstract>>
+   "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReason"
+   "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
+   "WellboreTrajectory" --> "1" "UnitOfMeasure" : "TopDepthMDUnitID"
+   class "Field" <<master-data>>
+   "Wellbore" --> "1" "Field" : "FieldID"
+   "Field" *-- "*" "AbstractAliasNames" : "FieldNameAlias"
+   "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
+   "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   "PPFGDataset" --> "1" "Wellbore" : "WellboreID"
+   "PPFGDataset" --> "1" "Organisation" : "AuthorID"
+   "PPFGDataset" --> "1" "Organisation" : "ServiceCompanyID"
+   "PPFGDataset" --> "1" "WellboreTrajectory" : "ReferenceWellTrajectoryID"
+   class "PPFGCurveMainFamily" <<reference-data>>
+   "PPFGDataset" --> "*" "PPFGCurveMainFamily" : "Curves.PPFGCurve_MainFamilyID"
+   class "PPFGCurveFamily" <<reference-data>>
+   "PPFGDataset" --> "*" "PPFGCurveFamily" : "Curves.PPFGCurve_FamilyID"
+   class "PPFGCurveMnemonic" <<reference-data>>
+   "PPFGDataset" --> "*" "PPFGCurveMnemonic" : "Curves.PPFGCurve_FamilyMnemonicID"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<abstract>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\nto many
+   class ReferenceEntity << reference-data >>
+   WorkProductComponent --> "1" ReferenceEntity: Named relationship\nto one
+}
+@enduml

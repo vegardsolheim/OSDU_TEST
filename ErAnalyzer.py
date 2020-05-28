@@ -25,9 +25,13 @@ class ErAnalyzer(object):
         arguments = parser.parse_args()
         self.entity_dependencies = Utility.load_json(self.__dependency_file())
         self.skip_filter = None
+        self.main_entity = None
+        self.group_type = None
         if arguments.skip:
             match = arguments.skip.replace('*', '.+')
             self.skip_filter = re.compile(match)
+        else:
+            self.skip_filter = re.compile('.+Type')  # drop all entities with Type in the name
         self.do_all = arguments.e is None
         if self.do_all:
             entities = self.__all_entities()
@@ -52,7 +56,8 @@ class ErAnalyzer(object):
 
     @staticmethod
     def __generate_plant_uml_png():
-        command = 'java -jar plantuml.jar -DPLANTUML_LIMIT_SIZE=8192 "{}/*/*.puml"'.format(Constants.ER_FOLDER[0])
+        command = 'java -jar plantuml.jar -DPLANTUML_LIMIT_SIZE=8192 "{}/{}/*/*.puml"'.format(Constants.ER_FOLDER[0],
+                                                                                              Constants.DIAGRAMS_FOLDER)
         print('Creating image files with command {}'.format(command))
         result = []
         process = subprocess.Popen(command,
@@ -70,14 +75,18 @@ class ErAnalyzer(object):
         sys.stdout.flush()
 
         if errcode is not None:
-            raise subprocess.CalledProcessError('Command {} failed, see above for details'.format(command))
+            raise subprocess.CalledProcessError(returncode=-1,
+                                                cmd='Command {} failed, see above for details'.format(command))
         print('Creating image files finished')
 
     def __do_expand(self, entity):
         if self.skip_filter is None:
             return entity not in ['AbstractSpatialLocation']
         else:
-            return (entity == 'AbstractWPCGroupType') or (not self.skip_filter.match(entity))
+            if self.group_type == 'reference-data' and 'Abstract' in entity:
+            #  if 'Type' in self.main_entity and 'Abstract' in entity:
+                return True
+            return (entity.startswith('AbstractWPCGroupType')) or (not self.skip_filter.match(entity))
 
     @staticmethod
     def __all_entities():
@@ -91,7 +100,9 @@ class ErAnalyzer(object):
     def __create_single_e_r(self, entity):
         if entity not in self.entity_dependencies:
             exit('Entity {} not found in {}'.format(entity, Utility.get_relative_path(self.__dependency_file())))
-        diagram = self.__puml_prelude(entity)
+        self.main_entity = entity
+        self.group_type = self.entity_dependencies[entity]['group']
+        diagram = self.__puml_prelude(entity, self.entity_dependencies[entity]['entity_name'])
 
         self.__add_compositions(diagram, entity)
         self.__add_relations(diagram, entity)
@@ -99,24 +110,24 @@ class ErAnalyzer(object):
         diagram.extend(self.__puml_postlude())
 
         e_path = Utility.get_authoring_path(entity)
-        path = Utility.get_target_path(e_path, Constants.ER_FOLDER[0])
+        path = Utility.get_target_path(e_path, Constants.ER_FOLDER[0], Constants.DIAGRAMS_FOLDER)
         path = path.replace(Constants.JSON_EXTENSION, '.puml')
         self.__save_puml(diagram, path)
 
-    def __puml_prelude(self, entity):
+    def __puml_prelude(self, entity_version, entity_name):
         return ['@startuml',
                 'skinparam class {',
                 '    BackgroundColor<<master-data>> LightSalmon',
                 '    BackgroundColor<<work-product-component>> Gold',
-                '    BackgroundColor<<reference-data>> LightSteelBlue',
-                '    BackgroundColor<<reference-value>> Turquoise',
+                '    BackgroundColor<<abstract>> LightSteelBlue',
+                '    BackgroundColor<<reference-data>> Turquoise',
                 '    BackgroundColor<<error>> Red',
                 '    packageStyle rectangle',
                 '}',
-                'package "{} Entity" <<rectangle>>'.format(entity),
+                'package "{} Entity" <<rectangle>>'.format(entity_version),
                 '{',
-                self.__class_definition(entity),
-                'note top of "{}" : Class evaluated\\nin this E-R diagram'.format(entity)
+                '   {}'.format(self.__class_definition(entity_name, main_class=True)),
+                '   note top of "{}" : Class evaluated\\nin this E-R diagram'.format(entity_name)
                 ]
 
     @staticmethod
@@ -126,13 +137,15 @@ class ErAnalyzer(object):
             'package "Legend"  <<rectangle>> #EEEEEE {',
             '   class MasterDataEntity <<master-data>>',
             '   class WorkProductComponent <<work-product-component>>',
-            '   abstract class AbstractEntity <<reference-data>>',
+            '   abstract class AbstractEntity <<abstract>>',
             '   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\\nis composed of one\\nAbstractEntity',
             '   WorkProductComponent *- "*" AbstractEntity : ' +
             'WorkProductComponent\\nis composed of many\\nAbstractEntities',
             '   MasterDataEntity "1" <-- WorkProductComponent : Relationship\\nto one',
             '   class UnspecifiedEntity <<any-group-type>>',
-            '   WorkProductComponent --> "*" UnspecifiedEntity : Relationship\\nto many',
+            '   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\\nto many',
+            '   class ReferenceEntity << reference-data >>',
+            '   WorkProductComponent --> "1" ReferenceEntity: Named relationship\\nto one',
             '}',
             '@enduml'
         ]
@@ -147,9 +160,10 @@ class ErAnalyzer(object):
     def __add_relations(self, diagram, entity, expand=True):
         if entity == Constants.ANY_OBJECT:
             return  # we cannot chase unspecified object relations
-        entity = self.__try_find_entity_name_in_dependencies(entity)
+        entity_version, entity_def = self.__try_find_entity_name_in_dependencies(entity)
+        entity_name = entity_def['entity_name']
 
-        for relationship in self.entity_dependencies[entity]['relations']:
+        for relationship in self.entity_dependencies[entity_version]['relations']:
             try:
                 target_entity = relationship['targetEntity']
                 if target_entity is None:
@@ -160,10 +174,10 @@ class ErAnalyzer(object):
                 cardinality = relationship['cardinality']
                 rel_type = relationship['type']
                 class_def = self.__class_definition(target_entity)
-                relation_def = self.__relation(entity, target_entity, name, cardinality, rel_type)
+                relation_def = self.__relation(entity_name, target_entity, name, cardinality, rel_type)
                 self.__add_to_diagram(class_def, diagram, expand, rel_type, relation_def, target_entity)
-            except KeyError:  # as err:
-                # print('Error for entity {}: {}'.format(entity, str(err)))
+            except KeyError as err:
+                print('Error for entity {}: {}'.format(entity, str(err)))
                 pass
 
     def __add_to_diagram(self, class_def, diagram, expand, rel_type, relation_def, target_entity):
@@ -177,13 +191,19 @@ class ErAnalyzer(object):
                 self.__add_relations(diagram, target_entity, self.__do_expand(target_entity))
 
     def __try_find_entity_name_in_dependencies(self, entity):
+        entity_version = entity
         if entity not in self.entity_dependencies:
-            print('Warning: entity {} not found as target definition.'.format(entity))
-            for key in self.entity_dependencies.keys():
-                if key.lower() == entity.lower():
-                    entity = key
-                    break
-        return entity
+            entity_def = None
+            for key, value in self.entity_dependencies.items():
+                if value['entity_name'] == entity:
+                    entity_def = value
+                    entity_version = key
+            if entity_def is None:
+                exit('Error: entity {} not found as target definition.'.format(entity))
+        else:
+            entity_def = self.entity_dependencies[entity]
+            entity_version = entity
+        return entity_version, entity_def
 
     @staticmethod
     def __save_puml(lines, path):
@@ -197,20 +217,25 @@ class ErAnalyzer(object):
         if rel_type is not None and rel_type == 'composition':
             arrow = '*--'
         crd = ''
+        if '.' in relation:
+            relation = relation.split('.')[0]
         if cardinality is not None:
             crd = '"{}"'.format(cardinality)
-        return '"{}" {} {} "{}" : "{}"'.format(entity, arrow, crd, relation, name)
+        return '   "{}" {} {} "{}" : "{}"'.format(entity, arrow, crd, relation, name)
 
     @staticmethod
-    def __class_definition(name):
-        prefix = ''
+    def __class_definition(name, main_class=False):
+        entity = name.split('.')[0]
+        prefix = '   '
+        if main_class:
+            prefix = ''
         if name.startswith('Abstract'):
-            prefix = 'abstract '
+            prefix += 'abstract '
         group_type = ErAnalyzer.__get_group_type(name)
         stereotype = group_type
-        if name.endswith('Type') and group_type == 'reference-data':
+        if entity.endswith('Type') and group_type == 'reference-data':
             stereotype = 'reference-value'
-        return '{}class "{}" <<{}>>'.format(prefix, name, stereotype)
+        return '{}class "{}" <<{}>>'.format(prefix, entity, stereotype)
 
     @staticmethod
     def __get_group_type(entity):
@@ -260,11 +285,19 @@ class Report(object):
         self.__create_report(entity, schema, all_properties, path)
 
     def __create_report(self, entity, schema, all_properties, path):
+        md_path = Report.__make_md_path(path)
         lines = list()
-        title = '# {}'.format(entity)
-        if 'title' in schema: title = schema['title']
+        parts = entity.split('.')
+        version = '.'.join(parts[1:])
+        if 'title' in schema:
+            title = schema['title']
+        else:
+            title = entity
         lines.append('# {}'.format(title))
         if 'description' in schema: lines.append(schema['description'])
+        self.__links_to_json_schemas(entity, path, md_path, lines)
+        self.__back_to_overview(lines)
+        lines.append('## Table of {} Properties (Version {})'.format(title, version))
         lines.append(' ')
         lines.append('|'.join(Report.COLUMN_HS))
         sep = ['-----']
@@ -276,16 +309,17 @@ class Report(object):
             for p in Report.COLUMNS:
                 parts.append(item[p])
             lines.append('|'.join(parts))
-        png = Report.__get_e_r_png(path)
+
+        png = Report.__get_e_r_png(path, md_path)
         self.__back_to_overview(lines)
         if png:
             lines.append(' ')
-            lines.append('# E-R Diagram {}'.format(entity))
+            lines.append('# E-R Diagram {}'.format(title))
             lines.append(' ')
             lines.append('![{}]({})'.format(entity, png))
             lines.append(' ')
             self.__back_to_overview(lines)
-        Report.__save_md(lines, path)
+        Report.__save_md(lines, md_path)
 
     def __process_schema(self, schema, cumulative_name, all_properties, parent_type, parent_schema=None, required=None):
         if isinstance(schema, dict):
@@ -417,6 +451,13 @@ class Report(object):
         lines.append('[Back to Overview README]({})'.format(ref))
         lines.append(' ')
 
+    @staticmethod
+    def __links_to_json_schemas(entity, path, md_path, lines):
+        authoring = Report.__get_authoring_schema(path, md_path)
+        generated = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
+        lines.append('* Link to [Authoring Schema {}]({})'.format(entity, authoring))
+        lines.append('* Link to [Generated Schema {}]({})'.format(entity, generated))
+
     def __find_relation_by_cumulative(self, cumulative):
         if self.dependencies and 'relations' in self.dependencies:
             parts = cumulative.split('.')
@@ -434,19 +475,16 @@ class Report(object):
         parts = ref.split('/')
         if ref.startswith('#/definitions/'):
             return parts[-1]
-        elif len(parts) >= 2:  # roll up from the back
-            return parts[-2].replace(Constants.JSON_EXTENSION, '')  # should not happen
-        return None
+        else:
+            return parts[-1].replace(Constants.JSON_EXTENSION, '')
 
     @staticmethod
     def __get_referenced_schema(ref):
-        parts = ref.split('/')
-        if len(parts) >= 2:  # roll up from the back
-            entity = parts[-2].replace(Constants.JSON_EXTENSION, '')  # should not happen
-            path = Utility.get_generated_path(entity)
-            if path:
-                schema = Utility.load_json(path)
-                return schema
+        file = ref.split('/')[-1]
+        path = Utility.get_generated_path(file)
+        if path:
+            schema = Utility.load_json(path)
+            return schema
         return None
 
     @staticmethod
@@ -469,17 +507,27 @@ class Report(object):
 
     @staticmethod
     def __save_md(lines, path):
-        path = Report.__make_md_path(path)
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding='utf-8') as text_file:
             text_file.writelines('\n'.join(lines))
 
     @staticmethod
-    def __get_e_r_png(path):
-        path = Utility.get_target_path(path, Constants.ER_FOLDER[0])
+    def __get_e_r_png(path, md_path):
+        path = Utility.get_target_path(path, Constants.ER_FOLDER[0], Constants.DIAGRAMS_FOLDER)
         path = path.replace(Constants.JSON_EXTENSION, '.png')
         if os.path.isfile(path):
-            return os.path.basename(path)
+            rel_path = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
+            return rel_path
+        return None
+
+    @staticmethod
+    def __get_authoring_schema(path, md_path):
+        path = Utility.get_target_path(path, Constants.AUTHORING_FOLDER[0])
+        if os.path.isfile(path):
+            rel_path = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
+            return rel_path
+        else:
+            print('Error: no schema at {}.'.format(path))
         return None
 
     @staticmethod

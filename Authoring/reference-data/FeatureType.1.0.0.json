@@ -1,0 +1,36 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/FeatureType.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FeatureType",
+  "description": "Used to describe the type of features.",
+  "type": "object",
+  "properties": {
+    "FeatureTypeName": {
+      "description": "Textual name of the reason.",
+      "type": "string"
+    },
+    "FeatureTypeNameAlias": {
+      "description": "Alternative names, including historical, by which this entity instance is/has been known.",
+      "type": "array",
+      "items": {
+        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
+      }
+    },
+    "FeatureTypeID": {
+      "description": "Unique identifier of the type.",
+      "type": "string"
+    },
+    "InactiveIndicator": {
+      "description": "This is set to T (True) if the drilling reason is no longer in use.",
+      "type": "boolean"
+    },
+    "FeatureTypeDescription": {
+      "description": "Plain English text description of the reason.",
+      "type": "string"
+    },
+    "FeatureTypeCode": {
+      "description": "Abbreviated or mnemonic reason.",
+      "type": "string"
+    }
+  }
+}

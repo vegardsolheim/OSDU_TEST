@@ -1,0 +1,37 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractLegalTags.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Legal Meta Data",
+  "description": "Legal meta data like legal tags, relevant other countries, legal status.",
+  "type": "object",
+  "properties": {
+    "LegalTags": {
+      "title": "Legal Tags",
+      "description": "The list of legal tags.",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "OtherRelevantDataCountries": {
+      "title": "Other Relevant Data Countries",
+      "description": "The list of other relevant data countries.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^srn:<namespace>:master-data\\/GeoPoliticalEntity:[^:]+:[0-9]*$"
+      }
+    },
+    "Status": {
+      "title": "Legal Status",
+      "description": "The legal status.",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/LegalStatus:[^:]+:[0-9]*$"
+    }
+  },
+  "required": [
+    "LegalTags",
+    "OtherRelevantDataCountries"
+  ],
+  "additionalProperties": false
+}

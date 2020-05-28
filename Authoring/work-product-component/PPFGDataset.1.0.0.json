@@ -1,0 +1,124 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/PPFGDataset.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PPFGDataset",
+  "description": "Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predicted (Pre-drill) and actual (Post-drill) depth-related variations in overburden stress, pore pressure, fracture pressure and minimum principal stress within a wellbore and conveys the range of uncertainty in these values given various plausible geological scenarios. PPFG predictions are fundamental inputs for well design and construction and estimates of pore and fracture pressure are typically provided to the well planning and execution teams.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellID": {
+          "type": "string",
+          "pattern": "^srn:<namespace>:master-data\\/Well:[^:]+:[0-9]*$",
+          "description": "ID from the Well where the PPFG Work Product Component was recorded"
+        },
+        "WellboreID": {
+          "type": "string",
+          "pattern": "^srn:<namespace>:master-data\\/Wellbore:[^:]+:[0-9]*$",
+          "description": "ID from the Wellbore where the PPFG Work Product Component was recorded"
+        },
+        "PPFGHeaderDate": {
+          "type": "string",
+          "description": "Actual Date the PPFG's record was made",
+          "format": "date-time"
+        },
+        "PPFGHeaderName": {
+          "type": "string",
+          "description": "Actual Name of the PPFG dataset as recorded on field"
+        },
+        "PPFGCalculationVersion": {
+          "type": "string",
+          "description": "Version of the calculation PPFG dataset"
+        },
+        "PPFGContextTypeID": {
+          "type": "string",
+          "pattern": "^srn:<namespace>:reference-data\\/PPFGContextType:[^:]+:[0-9]*$",
+          "description": "ID from the PPFGContextType that reflects the context of the PPFG acquired data (Pre-Drill, Post-Drill,...)"
+        },
+        "AuthorID": {
+          "description": "Name of the Team and/or Third Parties that worked on the calculation",
+          "type": "string",
+          "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
+        },
+        "ServiceCompanyID": {
+          "description": "ID of the service Company that acquired the PPFG",
+          "type": "string",
+          "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
+        },
+        "Comment": {
+          "description": "Open comments from the calculation team",
+          "type": "string"
+        },
+        "PPFGDataProcessingTypeID": {
+          "type": "string",
+          "pattern": "^srn:<namespace>:reference-data\\/PPFGContextType:[^:]+:[0-9]*$",
+          "description": "ID from the PPFGDataProcessingType that reflects level of processing the PPFG dataset went through"
+        },
+        "ReferenceWellTrajectoryID": {
+          "type": "string",
+          "pattern": "^srn:<namespace>:work-product-component\\/WellboreTrajectory:[^:]+:[0-9]*$",
+          "description": "Id of the Reference WellTrajectory used for TVD's calculation"
+        },
+        "ReferenceMD": {
+          "type": "number",
+          "description": "Reference Measured Depth used for TVD's calculation"
+        },
+        "Curves": {
+          "description": "Array of curve that constitutes the whole PPFG Dataset",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "PPFGCurve_MainFamilyID": {
+                "type": "string",
+                "description": "ID of the Main Family Type - which is the Geological Physical Quantity measured - Pore Pressure",
+                "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveMainFamily:[^:]+:[0-9]*$"
+              },
+              "PPFGCurve_FamilyID": {
+                "type": "string",
+                "description": "ID of the PPFG Curve Family - which is the detailed Geological Physical Quantity Measured - such Pore Pressure in Shale (Most Likely Case)",
+                "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveFamily:[^:]+:[0-9]*$"
+              },
+              "PPFGCurve_FamilyMnemonicID": {
+                "type": "string",
+                "description": "ID of the mnemonic of the CurveFamily - which is the value as received either from Raw Providers or from Internal Processing team to reflect the detailed quantity measured.",
+                "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveMnemonic:[^:]+:[0-9]*$"
+              },
+              "PPFGCurve_TransformModelTypeID": {
+                "type": "string",
+                "description": "ID to the name of the empirical calibrated model used for pressure calculation from a petrophysical curve (sonic or resistivity logs) - such as 'Eaton' and  'Bowers',... ",
+                "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveTransformModelType:[^:]+:[0-9]*$"
+              },
+              "CurveIndexDimensionTypeID": {
+                "type": "string",
+                "description": "ID to the object indicating reference index in length, time or perhaps even a (unitless) counter",
+                "pattern": "^srn:<namespace>:reference-data\\/CurveIndexDimensionType:[^:]+:[0-9]*$"
+              },
+              "IndexUOM": {
+                "type": "string",
+                "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
+                "description": "Unit of Index [(m,ft,in,\u2026) - (s,min,hours) - counter]"
+              },
+              "StepIncrement": {
+                "type": "integer",
+                "description": "Size (in index dimension) of the Step between two records - In some case, we may have irregular increments with depth records where this property is not applicable"
+              },
+              "CurveUOM": {
+                "type": "string",
+                "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
+                "description": "Unit of Measure of the Physical Quantity Measured by the curve"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

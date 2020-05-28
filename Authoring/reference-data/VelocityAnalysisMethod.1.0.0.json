@@ -1,0 +1,12 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/VelocityAnalysisMethod.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "VelocityAnalysisMethod",
+  "description": "Type of algorithm used to derive velocities such as Stacking NMO, Tomography.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    }
+  ]
+}

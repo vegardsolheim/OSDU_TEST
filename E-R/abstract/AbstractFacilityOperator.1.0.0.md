@@ -1,0 +1,25 @@
+# AbstractFacilityOperator
+The organisation that was responsible for a facility at some point in time.
+* Link to [Authoring Schema AbstractFacilityOperator.1.0.0](../../Authoring/abstract/AbstractFacilityOperator.1.0.0.json)
+* Link to [Generated Schema AbstractFacilityOperator.1.0.0](../../Generated/abstract/AbstractFacilityOperator.1.0.0.json)
+ 
+[Back to Overview README](../README.md)
+ 
+## Table of AbstractFacilityOperator Properties (Version 1.0.0)
+ 
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
+FacilityOperatorOrganisationID| |string|optional|Facility Operator Organisation Id|The company that currently operates, or previously operated the facility|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$|(No format)|(No example)
+EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the facility operator becomes effective.|(No pattern)|date-time|(No example)
+TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the facility operator is no longer in effect.|(No pattern)|date-time|(No example)
+ 
+[Back to Overview README](../README.md)
+ 
+ 
+# E-R Diagram AbstractFacilityOperator
+ 
+![AbstractFacilityOperator.1.0.0](../_diagrams/abstract/AbstractFacilityOperator.1.0.0.png)
+ 
+ 
+[Back to Overview README](../README.md)
+ 

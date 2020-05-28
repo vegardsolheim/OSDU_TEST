@@ -13,7 +13,7 @@
       "example": "^srn:<namespace>:master-data/Wellbore:MyWellbore"
     },
     "Kind": {
-      "description": "The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMiddle>.<VersionMinor>",
+      "description": "The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
       "pattern": "^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$"
@@ -33,12 +33,12 @@
     "ACL": {
       "description": "The access control tags associated with this entity.",
       "title": "Access Control List",
-      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractAccessControlList/1"
+      "$ref": "../abstract/AbstractAccessControlList.1.0.0.json"
     },
     "Legal": {
       "description": "The entity's legal tags and compliance status.",
       "title": "Legal Tags",
-      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractLegalTags/1"
+      "$ref": "../abstract/AbstractLegalTags.1.0.0.json"
     },
     "ResourceHomeRegionID": {
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
@@ -88,14 +88,14 @@
     "Ancestry": {
       "description": "The links to data, which constitute the inputs.",
       "title": "Ancestry",
-      "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractLegalParentList/1"
+      "$ref": "../abstract/AbstractLegalParentList.1.0.0.json"
     },
     "PersistableReferences": {
       "description": "The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions.",
       "title": "Frame of Reference Meta Data",
       "type": "array",
       "items": {
-        "$ref": "https://schema.osdu.opengroup.org/json/smds/reference-data/AbstractMetaItem/1"
+        "$ref": "../abstract/AbstractMetaItem.1.0.0.json"
       }
     },
     "Source": {

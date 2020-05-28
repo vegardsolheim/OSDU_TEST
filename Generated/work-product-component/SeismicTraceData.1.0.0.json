@@ -1,0 +1,441 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/SeismicTraceData.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SeismicTraceData",
+  "description": "A single logical dataset containing seismic samples.",
+  "type": "object",
+  "properties": {
+    "ID": {
+      "description": "The SRN which identifies this OSDU resource object without version.",
+      "title": "Entity ID",
+      "type": "string",
+      "pattern": "^srn:<namespace>:work-product-component\\/SeismicTraceData:[^:]+$",
+      "example": "srn:<namespace>:work-product-component/SeismicTraceData:1f855537-dea8-5b2a-a6d6-63fc9a0bbac1"
+    },
+    "Kind": {
+      "description": "The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.",
+      "title": "Entity Kind",
+      "type": "string",
+      "pattern": "^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$",
+      "example": "authority:namespace:SeismicTraceData:2.7.112"
+    },
+    "GroupType": {
+      "description": "The OSDU GroupType assigned to this resource object.",
+      "title": "Group Type",
+      "const": "work-product-component"
+    },
+    "Version": {
+      "description": "The version number of this OSDU resource; set by the framework.",
+      "title": "Version Number",
+      "type": "number",
+      "format": "int64",
+      "example": 1831253916104085
+    },
+    "ACL": {
+      "description": "The access control tags associated with this entity.",
+      "title": "Access Control List",
+      "$ref": "../abstract/AbstractAccessControlList.1.0.0.json"
+    },
+    "Legal": {
+      "description": "The entity's legal tags and compliance status.",
+      "title": "Legal Tags",
+      "$ref": "../abstract/AbstractLegalTags.1.0.0.json"
+    },
+    "ResourceHomeRegionID": {
+      "description": "The name of the home [cloud environment] region for this OSDU resource object.",
+      "title": "Resource Home Region ID",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
+    },
+    "ResourceHostRegionIDs": {
+      "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
+      "title": "Resource Host Region ID",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
+      }
+    },
+    "ResourceObjectCreationDateTime": {
+      "description": "Timestamp of the time at which Version 1 of this OSDU resource object was originated.",
+      "title": "Resource Object Creation DateTime",
+      "type": "string",
+      "format": "date-time"
+    },
+    "ResourceVersionCreationDateTime": {
+      "description": "Timestamp of the time when the current version of this resource entered the OSDU.",
+      "title": "Resource Version Creation DateTime",
+      "type": "string",
+      "format": "date-time"
+    },
+    "ResourceCurationStatus": {
+      "description": "Describes the current Curation status.",
+      "title": "Resource Curation Status",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceCurationStatus:[^:]+:[0-9]*$"
+    },
+    "ResourceLifecycleStatus": {
+      "description": "Describes the current Resource Lifecycle status.",
+      "title": "Resource Lifecycle Status",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[^:]+:[0-9]*$"
+    },
+    "ResourceSecurityClassification": {
+      "description": "Classifies the security level of the resource.",
+      "title": "Resource Security Classification",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceSecurityClassification:[^:]+:[0-9]*$"
+    },
+    "Ancestry": {
+      "description": "The links to data, which constitute the inputs.",
+      "title": "Ancestry",
+      "$ref": "../abstract/AbstractLegalParentList.1.0.0.json"
+    },
+    "PersistableReferences": {
+      "description": "The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions.",
+      "title": "Frame of Reference Meta Data",
+      "type": "array",
+      "items": {
+        "$ref": "../abstract/AbstractMetaItem.1.0.0.json"
+      }
+    },
+    "Source": {
+      "description": "Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.",
+      "title": "Data Source",
+      "type": "string",
+      "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
+    },
+    "ExistenceKind": {
+      "description": "Where does this data resource sit in the cradle-to-grave span of its existence?",
+      "title": "Existence Kind",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/ExistenceKind:[^:]+:[0-9]*$"
+    },
+    "LicenseState": {
+      "description": "Indicates what kind of ownership Company has over data.",
+      "title": "License State",
+      "pattern": "^srn:<namespace>:reference-data\\/LicenseState:[^:]+:[0-9]*$"
+    },
+    "Data": {
+      "allOf": [
+        {
+          "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+        },
+        {
+          "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "LiveTraceOutline": {
+              "description": "Polygon showing the coverage of live traces in the trace dataset",
+              "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json"
+            },
+            "BinGridID": {
+              "type": "string",
+              "description": "Reference to the WPC which describes the node positions of the processed bin centers.  These are indexed from the trace file using inline and crossline. ",
+              "pattern": "^srn:<namespace>:work-product-component\\/SeismicBinGrid:[^:]+:[0-9]+$"
+            },
+            "HorizontalCRSID": {
+              "description": "Coordinate reference system of positions in trace header, which matches what is described in BinGrid but is repeated here for convenience and in case bin grid is not defined.  In case of conflict with Bin Grid, this value applies to the coordinates as written into CMPX, CMPY headers. Nevertheless, Bin Grid should be used for mapping purposes.",
+              "type": "string",
+              "pattern": "^srn:<namespace>:reference-data\\/HorizontalCRS:[^:]+:[0-9]*$"
+            },
+            "SeismicLineGeometryID": {
+              "type": "string",
+              "description": "Reference to Seismic Line Geometry for 2D seismic processing which describes the node positions of the processed bin centers.  These are indexed from the trace file using CMP (not trace number).",
+              "pattern": "^srn:<namespace>:work-product-component\\/SeismicLineGeometry:[^:]+:[0-9]+$"
+            },
+            "TraceRelationFileID": {
+              "type": "string",
+              "description": "The SRN of a file within the WPC that shows the relationship between trace index and CMP number if the trace data file CMP header is unreliable (for 2D).",
+              "pattern": "^srn:<namespace>:file\\/File:[^:]+:[0-9]*$"
+            },
+            "PrincipalAcquisitionProjectID": {
+              "type": "string",
+              "description": "For most datasets, the acquisition project that generated the underlying field data.  For merges, probably absent (see processing project for set of acquisition projects used in processing this dataset).",
+              "pattern": "^srn:<namespace>:master-data\\/SeismicAcquisitionProject:[^:]+:[0-9]*$"
+            },
+            "ProcessingProjectID": {
+              "type": "string",
+              "description": "The processing project from which this trace dataset was produced.  Absent for field data.",
+              "pattern": "^srn:<namespace>:master-data\\/SeismicProcessingProject:[^:]+:[0-9]*$"
+            },
+            "Preferred3DInterpretationProjectID": {
+              "type": "string",
+              "description": "For a 3D volume (including linear subsets), SRN of the 3D Seismic Interpretation Project (aka Survey in interpretation systems) which can be considered the master for the area and of which this trace dataset is a privileged member.  It defines the set of trace datasets of a particular bin grid that form the best set for interpretation.",
+              "pattern": "^srn:<namespace>:master-data\\/Seismic3DInterpretationProject:[^:]+:[0-9]*$"
+            },
+            "Preferred2DInterpretationProjectID": {
+              "type": "string",
+              "description": "For a 2D line section, SRN of the 2D Seismic Interpretation Project (aka Survey in interpretation systems) which can be considered the master for the area and of which this trace dataset is a privileged member.  It defines the set of trace datasets of a particular cohesive set of 2D processing geometries in a survey area that form the best set for interpretation.",
+              "pattern": "^srn:<namespace>:master-data\\/Seismic2DInterpretationProject:[^:]+:[0-9]*$"
+            },
+            "SeismicTraceDataDimensionalityTypeID": {
+              "type": "string",
+              "pattern": "^srn:<namespace>:reference-data\\/SeismicTraceDataDimensionalityType:[^:]+:[0-9]*$",
+              "description": "The dimensionality of trace data sets (not as acquired but as in the dataset), such as 2D, 3D, 4D."
+            },
+            "SeismicDomainTypeID": {
+              "type": "string",
+              "pattern": "^srn:<namespace>:reference-data\\/SeismicDomainType:[^:]+:[0-9]*$",
+              "description": "ID of the nature of the vertical axis in the trace data set, usually Depth or Time."
+            },
+            "Seismic2DName": {
+              "type": "string",
+              "description": "2D line name or survey name for the 2D group"
+            },
+            "GeoContexts": {
+              "description": "List of geographic entities which provide context to the WPC.  This may include multiple types or multiple values of the same type.",
+              "type": "array",
+              "items": {
+                "$ref": "../abstract/AbstractGeoContext.1.0.0.json"
+              }
+            },
+            "SeismicMigrationTypeID": {
+              "type": "string",
+              "pattern": "^srn:<namespace>:reference-data\\/SeismicMigrationType:[^:]+:[0-9]*$",
+              "description": "ID of the Seismic Migration Data Type"
+            },
+            "SeismicStackingTypeID": {
+              "type": "string",
+              "pattern": "^srn:<namespace>:reference-data\\/SeismicStackingType:[^:]+:[0-9]*$",
+              "description": "ID of the Seismic Stacking Type"
+            },
+            "SeismicAttributeTypeID": {
+              "type": "string",
+              "pattern": "^srn:<namespace>:reference-data\\/SeismicAttributeType:[^:]+:[0-9]*$",
+              "description": "ID of the Seismic Trace Data Type"
+            },
+            "SeismicFilteringTypeID": {
+              "type": "string",
+              "pattern": "^srn:<namespace>:reference-data\\/SeismicFilteringType:[^:]+:[0-9]*$",
+              "description": "ID of the Seismic Filtering Type"
+            },
+            "Phase": {
+              "type": "string",
+              "description": "Amount of phase rotation applied to data"
+            },
+            "Polarity": {
+              "type": "string",
+              "description": "Reflection polarity of embedded wavelet.  Normal, Reverse, Plus 90, Minus 90 according to SEG standard."
+            },
+            "SeismicProcessingStageTypeID": {
+              "type": "string",
+              "pattern": "^srn:<namespace>:reference-data\\/SeismicProcessingStageType:[^:]+:[0-9]*$",
+              "description": "It specifies if the seismic is as acquired, or has been manipulated by a process or workflow before arriving at its current state."
+            },
+            "SampleInterval": {
+              "type": "number",
+              "description": "Vertical sampling interval of data"
+            },
+            "SampleCount": {
+              "type": "integer",
+              "description": "Number of samples in the vertical direction."
+            },
+            "Difference": {
+              "type": "boolean",
+              "description": "Indicates if the volume is a product of the difference between 4D surveys"
+            },
+            "StartTime": {
+              "type": "number",
+              "description": "The sample axis value in the vertical dimension at which Time formatted data starts. Use SeismicDomainType to know which of time or depth pairs is the actual range vs. what is estimated."
+            },
+            "EndTime": {
+              "type": "number",
+              "description": "The sample axis value in the vertical dimension at which Time formatted data starts. Use SeismicDomainType to know which of time or depth pairs is the actual range vs. what is estimated."
+            },
+            "StartDepth": {
+              "type": "number",
+              "description": "The sample axis value in the vertical dimension at which Depth formatted data starts. Use SeismicDomainType to know which of time or depth pairs is the actual range vs. what is estimated."
+            },
+            "EndDepth": {
+              "type": "number",
+              "description": "The sample axis value in the vertical dimension at which Depth formatted data ends. Use SeismicDomainType to know which of time or depth pairs is the actual range vs. what is estimated."
+            },
+            "TraceCount": {
+              "type": "integer",
+              "description": "How many traces are in the volume"
+            },
+            "TraceLength": {
+              "type": "number",
+              "description": "Maximum trace length calculated using depth or time start and end points as appropriate according to SeismicDomainType."
+            },
+            "TraceDomainUOM": {
+              "type": "string",
+              "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
+              "description": "UOM for vertical trace domain values"
+            },
+            "FirstShotPoint": {
+              "type": "number",
+              "description": "The shotpoint that came before all others"
+            },
+            "LastShotPoint": {
+              "type": "number",
+              "description": "The last shotpoint represented by the data"
+            },
+            "FirstCMP": {
+              "type": "number",
+              "description": "First Common Mid Point"
+            },
+            "LastCMP": {
+              "type": "number",
+              "description": "Last Common Mid Point"
+            },
+            "InlineMin": {
+              "type": "number",
+              "description": "Smallest Inline/Line/Track value"
+            },
+            "InlineMax": {
+              "type": "number",
+              "description": "Largest Inline/Line/Track value"
+            },
+            "CrosslineMin": {
+              "type": "number",
+              "description": "Smallest Xline/Cross line/Bin Value"
+            },
+            "CrosslineMax": {
+              "type": "number",
+              "description": "Largest Xline/Cross line/Bin Value"
+            },
+            "InlineIncrement": {
+              "type": "number",
+              "description": "Sampling interval of inlines in this dataset (difference in labels between neighboring inlines)."
+            },
+            "CrosslineIncrement": {
+              "type": "number",
+              "description": "Sampling interval of crosslines in this dataset (difference in labels between neighboring crosslines)."
+            },
+            "VerticalDatumOffset": {
+              "type": "number",
+              "description": "Datum value, the elevation of zero time/depth on the vertical axis in the domain of SeismicDomainType relative to the vertical reference datum used (usually MSL). Positive is upward from zero elevation to seismic datum)."
+            },
+            "VerticalDatumUOM": {
+              "type": "string",
+              "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
+              "description": "Unit of measure for vertical datum"
+            },
+            "VerticalMeasurementTypeID": {
+              "type": "string",
+              "pattern": "^srn:<namespace>:reference-data\\/VerticalMeasurementType:[^:]+:[0-9]*$",
+              "description": "Identifies a vertical reference datum type. E.g. mean sea level, ground level, mudline."
+            },
+            "ReplacementVelocity": {
+              "type": "number",
+              "description": "Value used to produce vertical static shifts in data"
+            },
+            "ReplacementVelocityUOM": {
+              "type": "string",
+              "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
+              "description": "Replacement Velocity Unit of Measure"
+            },
+            "ShiftApplied": {
+              "type": "string",
+              "description": "Indicates how much the data has been shifted from the Vertical Datum (seismic reference datum) in the domain and units of SeismicDomainType and in the sense that a positive number causes a sample to move downward in physical space (lower elevation)."
+            },
+            "Precision": {
+              "description": "Sample data format in terms of sample value precision 8bit Integer, 16bit Floating Point etc.",
+              "type": "object",
+              "properties": {
+                "WordFormat": {
+                  "description": "SRN of a reference value for binary data types, such as INT, UINT, FLOAT, IBM_FLOAT, ASCII, EBCDIC.",
+                  "type": "string",
+                  "pattern": "^srn:<namespace>:reference-data\\/WordFormatType:[^:]+:[0-9]*$"
+                },
+                "WordWidth": {
+                  "description": "Size of the word in bytes.",
+                  "type": "integer"
+                }
+              }
+            },
+            "ProcessingParameters": {
+              "type": "array",
+              "description": "Processing Parameters to simply capture process history until full provenance model can be implemented.",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ProcessingParameterTypeID": {
+                    "type": "string",
+                    "description": "Processing Parameter Type",
+                    "pattern": "^srn:<namespace>:reference-data\\/ProcessingParameterType:[^:]+:[0-9]*$"
+                  },
+                  "ProcessingParameterValue": {
+                    "type": "string",
+                    "description": "The quantity for the processing parameter. May include units, ordering, and other descriptions."
+                  }
+                }
+              }
+            },
+            "CoveragePercent": {
+              "type": "number",
+              "description": "Actual nominal fold of the trace data set as processed, expressed as the mode in percentage points (60 fold = 6000%)."
+            },
+            "TextualFileHeader": {
+              "description": "Character metadata from headers inside file, such as the EBCDIC header of SEGY.  This is an array to capture each stanza separately.",
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "RangeAmplitudeMax": {
+              "type": "number",
+              "description": "The actual maximum amplitude value found in the dataset."
+            },
+            "RangeAmplitudeMin": {
+              "type": "number",
+              "description": "The actual minimum amplitude value found in the dataset."
+            },
+            "StackAngleRangeMax": {
+              "type": "number",
+              "description": "The stacking angle range maximum used during processing of this trace data set."
+            },
+            "StackAngleRangeMin": {
+              "type": "number",
+              "description": "The stacking angle range minimum used during processing of this trace data set."
+            },
+            "StackAzimuthRangeMax": {
+              "type": "number",
+              "description": "The stacking azimuth range maximum used during processing of this trace data set."
+            },
+            "StackAzimuthRangeMin": {
+              "type": "number",
+              "description": "The stacking azimuth range minimum used during processing of this trace data set."
+            },
+            "StackOffsetRangeMax": {
+              "type": "number",
+              "description": "The stacking offset range maximum used during processing of this trace data set."
+            },
+            "StackOffsetRangeMin": {
+              "type": "number",
+              "description": "The stacking offset range minimum used during processing of this trace data set."
+            },
+            "SeismicWaveTypeID": {
+              "type": "string",
+              "description": "The observed wave mode type in this trace data set (P, Sv, etc).",
+              "pattern": "^srn:<namespace>:reference-data\\/SeismicWaveType:[^:]+:[0-9]*$"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "properties": {
+            "ExtensionProperties": {
+              "type": "object",
+              "properties": {}
+            }
+          }
+        }
+      ]
+    }
+  },
+  "required": [
+    "ID",
+    "Kind",
+    "GroupType",
+    "Version",
+    "Legal",
+    "ResourceObjectCreationDateTime",
+    "ResourceVersionCreationDateTime"
+  ],
+  "additionalProperties": false
+}
