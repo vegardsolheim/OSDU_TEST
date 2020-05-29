@@ -1,5 +1,11 @@
 # GeoJSON FeatureCollection
 GeoJSON feature collection as originally published in https://geojson.org/schema/FeatureCollection.json.
+* Link to [Authoring Schema AbstractFeatureCollection.1.0.0](../../Authoring/abstract/AbstractFeatureCollection.1.0.0.json)
+* Link to [Generated Schema AbstractFeatureCollection.1.0.0](../../Generated/abstract/AbstractFeatureCollection.1.0.0.json)
+ 
+[Back to Overview README](../README.md)
+ 
+## Table of GeoJSON FeatureCollection Properties (Version 1.0.0)
  
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----
