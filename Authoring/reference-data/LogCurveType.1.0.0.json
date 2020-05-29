@@ -4,33 +4,9 @@
   "title": "LogCurveType",
   "description": "LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list",
   "type": "object",
-  "properties": {
-    "LogCurveTypeName": {
-      "description": "Textual name , corresponding to the standard mnemonic chosen by the company",
-      "type": "string"
-    },
-    "LogCurveTypeNameAlias": {
-      "description": "Alternative names - used with service company to identify vendor\u2019s equivalent mnemonic - OSDU provides an initial list",
-      "type": "array",
-      "items": {
-        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
-      }
-    },
-    "LogCurveTypeID": {
-      "description": "The unique identifier of an Item Type.",
-      "type": "number"
-    },
-    "InactiveIndicator": {
-      "description": "This is set to T (True) if the instance is no longer in use.",
-      "type": "boolean"
-    },
-    "LogCurveTypeDescription": {
-      "description": "Plain English text description of the TYPE instance.",
-      "type": "string"
-    },
-    "LogCurveTypeCode": {
-      "description": "Abbreviated or mnemonic.",
-      "type": "string"
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
     }
-  }
+  ]
 }

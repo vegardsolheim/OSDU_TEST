@@ -22,13 +22,6 @@
       "description": "Identifier (name) of the corporate database/application that stores the source bin grid definitions if OSDU is not main system.",
       "type": "string"
     },
-    "GeoContexts": {
-      "description": "List of geographic entities which provide context to the WPC.  This may include multiple types or multiple values of the same type.",
-      "type": "array",
-      "items": {
-        "$ref": "AbstractGeoContext.1.0.0.json"
-      }
-    },
     "CoveragePercent": {
       "type": "number",
       "description": "Nominal design fold as intended by the bin grid definition, expressed as the mode in percentage points (60 fold = 6000%)."

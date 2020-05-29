@@ -4,33 +4,9 @@
   "title": "BasinType",
   "description": "Used to describe the type of basins.",
   "type": "object",
-  "properties": {
-    "BasinTypeName": {
-      "description": "Textual name of the reason.",
-      "type": "string"
-    },
-    "BasinTypeID": {
-      "description": "Unique identifier of the type.",
-      "type": "string"
-    },
-    "InactiveIndicator": {
-      "description": "This is set to T (True) if the drilling reason is no longer in use.",
-      "type": "boolean"
-    },
-    "BasinTypeDescription": {
-      "description": "Plain English text description of the reason.",
-      "type": "string"
-    },
-    "BasinTypeCode": {
-      "description": "Abbreviated or mnemonic reason.",
-      "type": "string"
-    },
-    "BasinTypeNameAlias": {
-      "description": "Alternative names, including historical, by which this entity instance is/has been known.",
-      "type": "array",
-      "items": {
-        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
-      }
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
     }
-  }
+  ]
 }

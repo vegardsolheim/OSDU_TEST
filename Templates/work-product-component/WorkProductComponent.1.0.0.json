@@ -1,5 +1,5 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/swps/work-product-component/<ToBeSpecified>.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/<ToBeSpecified>.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "S<ToBeSpecified>",
   "description": "A meaningful description of this <ToBeSpecified> WorkProductComponent.",

@@ -4,33 +4,9 @@
   "title": "TubularComponentGrade",
   "description": "Id of tubing grade - eg. the tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing.",
   "type": "object",
-  "properties": {
-    "TubularComponentGradeName": {
-      "description": "Textual name of the reason.",
-      "type": "string"
-    },
-    "TubularComponentGradeID": {
-      "description": "Unique identifier of the type.",
-      "type": "string"
-    },
-    "InactiveIndicator": {
-      "description": "This is set to T (True) if the drilling reason is no longer in use.",
-      "type": "boolean"
-    },
-    "TubularComponentGradeDescription": {
-      "description": "Plain English text description of the reason.",
-      "type": "string"
-    },
-    "TubularComponentGradeCode": {
-      "description": "Abbreviated or mnemonic reason.",
-      "type": "string"
-    },
-    "TubularComponentGradeNameAlias": {
-      "description": "Alternative names, including historical, by which this entity instance is/has been known.",
-      "type": "array",
-      "items": {
-        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
-      }
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
     }
-  }
+  ]
 }

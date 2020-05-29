@@ -4,33 +4,9 @@
   "title": "QualitativeSpatialAccuracyType",
   "description": "Used to describe the type of spatial accuracies.",
   "type": "object",
-  "properties": {
-    "QualitativeSpatialAccuracyTypeNameAlias": {
-      "description": "Alternative names, including historical, by which this entity instance is/has been known.",
-      "type": "array",
-      "items": {
-        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
-      }
-    },
-    "QualitativeSpatialAccuracyTypeName": {
-      "description": "Textual name , could be abbreviated or a mnemonic if a fully spelled name is not present or needed, mandatory.",
-      "type": "string"
-    },
-    "QualitativeSpatialAccuracyTypeID": {
-      "description": "A surrogate key representing a qualitative description of the quality of a spatial location , e.g. unverifiable , not verified , basic validation.",
-      "type": "string"
-    },
-    "InactiveIndicator": {
-      "description": "This is set to T (True) if the instance is no longer in use.",
-      "type": "boolean"
-    },
-    "QualitativeSpatialAccuracyTypeDescription": {
-      "description": "Plain English text description of the TYPE instance.",
-      "type": "string"
-    },
-    "QualitativeSpatialAccuracyTypeCode": {
-      "description": "Abbreviated or mnemonic.",
-      "type": "string"
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
     }
-  }
+  ]
 }
