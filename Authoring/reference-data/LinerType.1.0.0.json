@@ -4,33 +4,9 @@
   "title": "LinerType",
   "description": "This reference table describes the type of liner used in the borehole. For example, slotted, gravel packed or pre-perforated etc.",
   "type": "object",
-  "properties": {
-    "LinerTypeName": {
-      "description": "Textual name of the reason.",
-      "type": "string"
-    },
-    "LinerTypeID": {
-      "description": "Unique identifier of the type.",
-      "type": "string"
-    },
-    "InactiveIndicator": {
-      "description": "This is set to T (True) if the drilling reason is no longer in use.",
-      "type": "boolean"
-    },
-    "LinerTypeDescription": {
-      "description": "Plain English text description of the reason.",
-      "type": "string"
-    },
-    "LinerTypeCode": {
-      "description": "Abbreviated or mnemonic reason.",
-      "type": "string"
-    },
-    "LinerTypeNameAlias": {
-      "description": "Alternative names, including historical, by which this entity instance is/has been known.",
-      "type": "array",
-      "items": {
-        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
-      }
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
     }
-  }
+  ]
 }
