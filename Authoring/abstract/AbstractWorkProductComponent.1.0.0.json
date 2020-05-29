@@ -71,7 +71,7 @@
           },
           "RelationshipType": {
             "type": "string",
-            "pattern": "^PREDECESSOR|SOURCE|REFERENCE$"
+            "pattern": "^srn:<namespace>:reference-data\\/RelationshipType:[^:]+:[0-9]*$"
           }
         }
       }
