@@ -42,13 +42,6 @@
       "$comment": "https://geojson.org/schema/FeatureCollection.json",
       "$ref": "AbstractFeatureCollection.1.0.0.json"
     },
-    "Coordinates": {
-      "description": "Projected or geographic coordinates.",
-      "type": "array",
-      "items": {
-        "$ref": "AbstractCoordinates.1.0.0.json"
-      }
-    },
     "SpatialParameterTypeID": {
       "description": "A type of spatial representation of an object, often general (e.g. an Outline, which could be applied to Field, Reservoir, Facility, etc.) or sometimes specific (e.g. Onshore Outline, State Offshore Outline, Federal Offshore Outline, 3 spatial representations that may be used by Countries).",
       "type": "string",

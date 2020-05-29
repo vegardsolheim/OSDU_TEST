@@ -56,3 +56,11 @@ bbox[]| |number|optional|Bbox|(No description)|(No pattern)|(No format)|(No exam
  
 [Back to Overview README](../README.md)
  
+ 
+# E-R Diagram AbstractAnyCrsFeatureCollection
+ 
+![AbstractAnyCrsFeatureCollection.1.0.0](../_diagrams/abstract/AbstractAnyCrsFeatureCollection.1.0.0.png)
+ 
+ 
+[Back to Overview README](../README.md)
+ 

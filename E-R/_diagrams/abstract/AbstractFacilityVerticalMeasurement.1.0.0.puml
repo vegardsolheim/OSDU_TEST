@@ -39,8 +39,6 @@ package "AbstractFacilityVerticalMeasurement.1.0.0 Entity" <<rectangle>>
    "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
    abstract class "AbstractFeatureCollection" <<abstract>>
    "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   abstract class "AbstractCoordinates" <<abstract>>
-   "AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
    class "VerticalCRS" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
    class "HorizontalCRS" <<reference-data>>

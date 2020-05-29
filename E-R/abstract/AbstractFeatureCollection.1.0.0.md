@@ -54,3 +54,11 @@ bbox[]| |number|optional|Bbox|(No description)|(No pattern)|(No format)|(No exam
  
 [Back to Overview README](../README.md)
  
+ 
+# E-R Diagram GeoJSON FeatureCollection
+ 
+![AbstractFeatureCollection.1.0.0](../_diagrams/abstract/AbstractFeatureCollection.1.0.0.png)
+ 
+ 
+[Back to Overview README](../README.md)
+ 

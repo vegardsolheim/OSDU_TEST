@@ -556,8 +556,7 @@
   "AbstractSpatialLocation.1.0.0": {
     "dependencies": [
       "AbstractAnyCrsFeatureCollection.1.0.0",
-      "AbstractFeatureCollection.1.0.0",
-      "AbstractCoordinates.1.0.0"
+      "AbstractFeatureCollection.1.0.0"
     ],
     "entity_name": "AbstractSpatialLocation",
     "group": "abstract",
@@ -587,13 +586,6 @@
         "cardinality": "1",
         "name": "Wgs84Coordinates",
         "targetEntity": "AbstractFeatureCollection.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "Coordinates",
-        "targetEntity": "AbstractCoordinates.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
