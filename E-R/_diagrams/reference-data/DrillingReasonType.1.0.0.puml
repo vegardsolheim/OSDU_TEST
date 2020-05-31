@@ -11,11 +11,13 @@ package "DrillingReasonType.1.0.0 Entity" <<rectangle>>
 {
    class "DrillingReasonType" <<reference-value>>
    note top of "DrillingReasonType" : Class evaluated\nin this E-R diagram
+   abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
    class "Organisation" <<master-data>>
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
-   "DrillingReasonType" *-- "*" "AbstractAliasNames" : "DrillingReasonTypeNameAlias"
+   "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
+   "DrillingReasonType" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

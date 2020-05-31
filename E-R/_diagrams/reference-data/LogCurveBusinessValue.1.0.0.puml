@@ -11,11 +11,13 @@ package "LogCurveBusinessValue.1.0.0 Entity" <<rectangle>>
 {
    class "LogCurveBusinessValue" <<reference-data>>
    note top of "LogCurveBusinessValue" : Class evaluated\nin this E-R diagram
+   abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
    class "Organisation" <<master-data>>
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
-   "LogCurveBusinessValue" *-- "*" "AbstractAliasNames" : "LogCurveBusinessValueNameAlias"
+   "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
+   "LogCurveBusinessValue" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

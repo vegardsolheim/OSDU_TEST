@@ -75,7 +75,7 @@ Data.SubmitterName| |string|optional|Submitter Name|Name of the person that firs
 Data.BusinessActivities[]| |string|optional|Business Activities|Business Activity|(No pattern)|(No format)|(No example)
 Data.AuthorIDs[]| |string|optional|Author I Ds|Array of Authors' names of the work product.  Could be a person or company entity.|(No pattern)|(No format)|(No example)
 Data.LineageAssertions[].ID| |string|optional|Id|(No description)|^srn:&lt;namespace&gt;:[A-Za-z-]+\/[A-Za-z0-9]+:[^:]+:[0-9]*$|(No format)|(No example)
-Data.LineageAssertions[].RelationshipType| |string|optional|Relationship Type|(No description)|^PREDECESSOR&#124;SOURCE&#124;REFERENCE$|(No format)|(No example)
+Data.LineageAssertions[].RelationshipType| |string|optional|Relationship Type|(No description)|^srn:&lt;namespace&gt;:reference-data\/RelationshipType:[^:]+:[0-9]*$|(No format)|(No example)
 Data.Annotations[]| |string|optional|Annotations|Array of Annotations|(No pattern)|(No format)|(No example)
  
 [Back to Overview README](../README.md)
