@@ -28,7 +28,6 @@
   },
   "AbstractBinGrid.1.0.0": {
     "dependencies": [
-      "AbstractGeoContext.1.0.0",
       "AbstractCoordinates.1.0.0",
       "AbstractSpatialLocation.1.0.0"
     ],
@@ -41,13 +40,6 @@
         "targetEntity": "SeismicBinGridType",
         "targetGroup": "reference-data",
         "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "GeoContexts",
-        "targetEntity": "AbstractGeoContext.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
       },
       {
         "cardinality": "1",
@@ -82,6 +74,7 @@
     "dependencies": [
       "AbstractFacilityOperator.1.0.0",
       "AbstractSpatialLocation.1.0.0",
+      "AbstractGeoContext.1.0.0",
       "AbstractAliasNames.1.0.0",
       "AbstractFacilityState.1.0.0",
       "AbstractFacilityEvent.1.0.0",
@@ -117,6 +110,20 @@
         "targetEntity": "AbstractSpatialLocation.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "GeoContexts",
+        "targetEntity": "AbstractGeoContext.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "OperatingEnvironmentID",
+        "targetEntity": "OperatingEnvironment",
+        "targetGroup": "reference-data",
+        "type": "relation"
       },
       {
         "cardinality": "*",
@@ -427,7 +434,8 @@
   "AbstractProject.1.0.0": {
     "dependencies": [
       "AbstractAliasNames.1.0.0",
-      "AbstractSpatialLocation.1.0.0"
+      "AbstractSpatialLocation.1.0.0",
+      "AbstractGeoContext.1.0.0"
     ],
     "entity_name": "AbstractProject",
     "group": "abstract",
@@ -490,17 +498,10 @@
       },
       {
         "cardinality": "*",
-        "name": "GeoContext.GeoPoliticalEntityID",
-        "targetEntity": "GeoPoliticalEntity",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "GeoContext.GeoPoliticalEntityTypeID",
-        "targetEntity": "GeoPoliticalEntityType",
-        "targetGroup": "reference-data",
-        "type": "relation"
+        "name": "GeoContexts",
+        "targetEntity": "AbstractGeoContext.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       },
       {
         "cardinality": "*",
@@ -650,7 +651,8 @@
   },
   "AbstractWorkProductComponent.1.0.0": {
     "dependencies": [
-      "AbstractSpatialLocation.1.0.0"
+      "AbstractSpatialLocation.1.0.0",
+      "AbstractGeoContext.1.0.0"
     ],
     "entity_name": "AbstractWorkProductComponent",
     "group": "abstract",
@@ -671,6 +673,13 @@
       },
       {
         "cardinality": "*",
+        "name": "GeoContexts",
+        "targetEntity": "AbstractGeoContext.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
         "name": "LineageAssertions.ID",
         "targetEntity": "AnyObject",
         "targetGroup": "AnyGroupType",
@@ -680,15 +689,15 @@
   },
   "ActivityType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "ActivityType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "ActivityTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -731,15 +740,15 @@
   },
   "AgreementType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "AgreementType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "AgreementTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -818,15 +827,15 @@
   },
   "ArtificialLiftType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "ArtificialLiftType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "ArtificialLiftTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -880,15 +889,15 @@
   },
   "BasinType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "BasinType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "BasinTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -1085,15 +1094,15 @@
   },
   "DrillingReasonType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "DrillingReasonType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "DrillingReasonTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -1101,15 +1110,15 @@
   },
   "EncodingFormatType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "EncodingFormatType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "EncodingFormatTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -1133,15 +1142,15 @@
   },
   "FacilityEventType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "FacilityEventType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "FacilityEventTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -1149,15 +1158,15 @@
   },
   "FacilityStateType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "FacilityStateType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "FacilityStateTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -1165,15 +1174,15 @@
   },
   "FacilityType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "FacilityType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "FacilityTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -1182,8 +1191,7 @@
   "FaultSystem.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0",
-      "AbstractGeoContext.1.0.0"
+      "AbstractWorkProductComponent.1.0.0"
     ],
     "entity_name": "FaultSystem",
     "group": "work-product-component",
@@ -1207,41 +1215,6 @@
         "name": "SeismicPickingTypeID",
         "targetEntity": "SeismicPickingType",
         "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "GeoContexts",
-        "targetEntity": "AbstractGeoContext.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "FieldID",
-        "targetEntity": "Field",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "BasinID",
-        "targetEntity": "Basin",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "PlayID",
-        "targetEntity": "Play",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "ProspectID",
-        "targetEntity": "Prospect",
-        "targetGroup": "master-data",
         "type": "relation"
       },
       {
@@ -1290,15 +1263,15 @@
   },
   "FeatureType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "FeatureType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "FeatureTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -1380,15 +1353,15 @@
   },
   "GeoPoliticalEntityType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "GeoPoliticalEntityType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "GeoPoliticalEntityTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -1492,15 +1465,15 @@
   },
   "LinerType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "LinerType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "LinerTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -1508,15 +1481,15 @@
   },
   "LogCurveBusinessValue.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "LogCurveBusinessValue",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "LogCurveBusinessValueNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -1524,15 +1497,15 @@
   },
   "LogCurveFamily.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "LogCurveFamily",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "LogCurveFamilyNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -1540,15 +1513,15 @@
   },
   "LogCurveMainFamily.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "LogCurveMainFamily",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "LogCurveMainFamilyNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -1556,15 +1529,15 @@
   },
   "LogCurveType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "LogCurveType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "LogCurveTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -1572,15 +1545,15 @@
   },
   "LogType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "LogType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "LogTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -1588,15 +1561,15 @@
   },
   "MarkerType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "MarkerType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "MarkerTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -1604,15 +1577,15 @@
   },
   "MaterialType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "MaterialType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "MaterialTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -1644,15 +1617,15 @@
   },
   "OSDURegion.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "OSDURegion",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "OSDURegionNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -1676,15 +1649,15 @@
   },
   "ObligationType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "ObligationType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "ObligationTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -1731,15 +1704,15 @@
   },
   "OrganisationType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "OrganisationType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "OrganisationTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -2150,15 +2123,15 @@
   },
   "QualitativeSpatialAccuracyType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "QualitativeSpatialAccuracyType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "QualitativeSpatialAccuracyTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -2166,15 +2139,31 @@
   },
   "QuantitativeAccuracyBand.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "QuantitativeAccuracyBand",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "QuantitativeAccuracyBandNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "RelationshipType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "RelationshipType",
+    "group": "reference-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -2182,15 +2171,15 @@
   },
   "ResourceCurationStatus.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "ResourceCurationStatus",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "ResourceCurationStatusNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -2198,15 +2187,15 @@
   },
   "ResourceLifecycleStatus.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "ResourceLifecycleStatus",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "ResourceLifecycleStatusNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -2214,15 +2203,15 @@
   },
   "ResourceSecurityClassification.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "ResourceSecurityClassification",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "ResourceSecurityClassificationNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -2246,15 +2235,15 @@
   },
   "SectionType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "SectionType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "SectionTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -2497,8 +2486,7 @@
   "SeismicHorizon.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0",
-      "AbstractGeoContext.1.0.0"
+      "AbstractWorkProductComponent.1.0.0"
     ],
     "entity_name": "SeismicHorizon",
     "group": "work-product-component",
@@ -2586,13 +2574,6 @@
         "targetEntity": "SeismicTraceData",
         "targetGroup": "work-product-component",
         "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "GeoContexts",
-        "targetEntity": "AbstractGeoContext.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
       }
     ]
   },
@@ -2756,8 +2737,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
       "AbstractWorkProductComponent.1.0.0",
-      "AbstractSpatialLocation.1.0.0",
-      "AbstractGeoContext.1.0.0"
+      "AbstractSpatialLocation.1.0.0"
     ],
     "entity_name": "SeismicTraceData",
     "group": "work-product-component",
@@ -2854,13 +2834,6 @@
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "GeoContexts",
-        "targetEntity": "AbstractGeoContext.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
         "cardinality": "1",
         "name": "SeismicMigrationTypeID",
         "targetEntity": "SeismicMigrationType",
@@ -2952,15 +2925,15 @@
   },
   "SpatialGeometryType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "SpatialGeometryType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "SpatialGeometryTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -2968,15 +2941,15 @@
   },
   "SpatialParameterType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "SpatialParameterType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "SpatialParameterTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -2984,15 +2957,15 @@
   },
   "StringClass.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "StringClass",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "StringClassNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -3059,15 +3032,15 @@
   },
   "TubularAssemblyType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "TubularAssemblyType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "TubularAssemblyTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -3134,15 +3107,15 @@
   },
   "TubularComponentCollarType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "TubularComponentCollarType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "TubularComponentConnectionTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -3150,15 +3123,15 @@
   },
   "TubularComponentConnectionType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "TubularComponentConnectionType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "TubularComponentConnectionTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -3166,15 +3139,15 @@
   },
   "TubularComponentGrade.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "TubularComponentGrade",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "TubularComponentGradeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -3182,15 +3155,15 @@
   },
   "TubularComponentType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "TubularComponentType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "TubularComponentTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -3461,55 +3434,6 @@
         "targetEntity": "WellInterestType",
         "targetGroup": "reference-data",
         "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "OperatingEnvironmentID",
-        "targetEntity": "OperatingEnvironment",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "CountryID",
-        "targetEntity": "GeoPoliticalEntity",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "StateProvinceID",
-        "targetEntity": "GeoPoliticalEntity",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "QuadrantID",
-        "targetEntity": "GeoPoliticalEntity",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "BlockID",
-        "targetEntity": "GeoPoliticalEntity",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "CountyID",
-        "targetEntity": "GeoPoliticalEntity",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "BasinID",
-        "targetEntity": "Basin",
-        "targetGroup": "master-data",
-        "type": "relation"
       }
     ]
   },
@@ -3531,15 +3455,15 @@
   },
   "WellInterestType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "WellInterestType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "WellInterestTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -3672,13 +3596,6 @@
       },
       {
         "cardinality": "1",
-        "name": "FieldID",
-        "targetEntity": "Field",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
         "name": "PrimaryMaterialID",
         "targetEntity": "MaterialType",
         "targetGroup": "reference-data",
@@ -3792,15 +3709,15 @@
   },
   "WellboreTrajectoryType.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "WellboreTrajectoryType",
     "group": "reference-data",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "WellboreTrajectoryTypeNameAlias",
-        "targetEntity": "AbstractAliasNames.1.0.0",
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }

@@ -119,36 +119,7 @@
     "Data": {
       "allOf": [
         {
-          "type": "object",
-          "properties": {
-            "OSDURegionNameAlias": {
-              "description": "Alternative names, including historical, by which this entity instance is/has been known.",
-              "type": "array",
-              "items": {
-                "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
-              }
-            },
-            "OSDURegionName": {
-              "description": "Textual name , could be abbreviated or a mnemonic if a fully spelled name is not present or needed , mandatory.",
-              "type": "string"
-            },
-            "OSDURegionID": {
-              "description": "The unique identifier of an Item Type.",
-              "type": "number"
-            },
-            "InactiveIndicator": {
-              "description": "This is set to T (True) if the instance is no longer in use.",
-              "type": "boolean"
-            },
-            "OSDURegionDescription": {
-              "description": "Plain English text description of the TYPE instance.",
-              "type": "string"
-            },
-            "OSDURegionCode": {
-              "description": "Abbreviated or mnemonic.",
-              "type": "string"
-            }
-          }
+          "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
         },
         {
           "type": "object",

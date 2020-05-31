@@ -119,36 +119,7 @@
     "Data": {
       "allOf": [
         {
-          "type": "object",
-          "properties": {
-            "StringClassName": {
-              "description": "Textual name of the reason.",
-              "type": "string"
-            },
-            "StringClassID": {
-              "description": "Unique identifier of the type.",
-              "type": "string"
-            },
-            "InactiveIndicator": {
-              "description": "This is set to T (True) if the drilling reason is no longer in use.",
-              "type": "boolean"
-            },
-            "StringClassDescription": {
-              "description": "Plain English text description of the reason.",
-              "type": "string"
-            },
-            "StringClassCode": {
-              "description": "Abbreviated or mnemonic reason.",
-              "type": "string"
-            },
-            "StringClassNameAlias": {
-              "description": "Alternative names, including historical, by which this entity instance is/has been known.",
-              "type": "array",
-              "items": {
-                "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
-              }
-            }
-          }
+          "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
         },
         {
           "type": "object",

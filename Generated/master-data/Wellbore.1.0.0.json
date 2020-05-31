@@ -166,11 +166,6 @@
               "type": "string",
               "pattern": "^srn:<namespace>:reference-data\\/GeologicalFormation:[^:]+:[0-9]*$"
             },
-            "FieldID": {
-              "description": "This is a pointer to the field the wellbore is related to using the Field unique identifier.",
-              "type": "string",
-              "pattern": "^srn:<namespace>:master-data\\/Field:[^:]+:[0-9]*$"
-            },
             "PrimaryMaterialID": {
               "description": "The primary material injected/produced from the wellbore.",
               "type": "string",
