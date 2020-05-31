@@ -4,33 +4,9 @@
   "title": "WellInterestType",
   "description": "Used to describe the type of well interests.",
   "type": "object",
-  "properties": {
-    "WellInterestTypeName": {
-      "description": "Well interest type name - could be abbreviated or a mnemonic if a fully spelled name is not present or needed.",
-      "type": "string"
-    },
-    "WellInterestTypeNameAlias": {
-      "description": "Alternative names, including historical, by which this entity instance is/has been known.",
-      "type": "array",
-      "items": {
-        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
-      }
-    },
-    "WellInterestTypeID": {
-      "description": "Surrogate key to uniquely identify an instance in a domain list.",
-      "type": "string"
-    },
-    "InactiveIndicator": {
-      "description": "This is set to T (True) if the instance is no longer in use.",
-      "type": "boolean"
-    },
-    "WellInterestTypeDescription": {
-      "description": "Description that describes a well interest type in detail.",
-      "type": "string"
-    },
-    "WellInterestTypeCode": {
-      "description": "A user-specified abbreviation or other text uniquely identifying a well interest type.",
-      "type": "string"
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
     }
-  }
+  ]
 }

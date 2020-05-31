@@ -2,35 +2,11 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/ResourceLifecycleStatus.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ResourceLifecycleStatus",
-  "description": "Used to describe the resource lifecycle statuses.",
+  "description": "Used to describe the resource lifecycle statuses, where the resource is in the process to ingest and release it.",
   "type": "object",
-  "properties": {
-    "ResourceLifecycleStatusName": {
-      "description": "The name of the entity instance.",
-      "type": "string"
-    },
-    "ResourceLifecycleStatusNameAlias": {
-      "description": "Alternative names, including historical, by which this entity instance is/has been known.",
-      "type": "array",
-      "items": {
-        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
-      }
-    },
-    "ResourceLifecycleStatusID": {
-      "description": "A system generated unique identifier.",
-      "type": "string"
-    },
-    "InactiveIndicator": {
-      "description": "This is set to T (True) if the instance is no longer in use.",
-      "type": "boolean"
-    },
-    "ResourceLifecycleStatusDescription": {
-      "description": "Text that characterises the nature of an entity.",
-      "type": "string"
-    },
-    "ResourceLifecycleStatusCode": {
-      "description": "User defined piece of alphanumeric text that uniquely identifies an instance of an entity.",
-      "type": "string"
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
     }
-  }
+  ]
 }

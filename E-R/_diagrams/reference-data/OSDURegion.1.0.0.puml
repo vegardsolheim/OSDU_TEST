@@ -11,11 +11,13 @@ package "OSDURegion.1.0.0 Entity" <<rectangle>>
 {
    class "OSDURegion" <<reference-data>>
    note top of "OSDURegion" : Class evaluated\nin this E-R diagram
+   abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
    class "Organisation" <<master-data>>
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
-   "OSDURegion" *-- "*" "AbstractAliasNames" : "OSDURegionNameAlias"
+   "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
+   "OSDURegion" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

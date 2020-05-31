@@ -17,17 +17,46 @@ package "SeismicAcquisitionProject.1.0.0 Entity" <<rectangle>>
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
    abstract class "AbstractSpatialLocation" <<abstract>>
-   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
-   abstract class "AbstractFeatureCollection" <<abstract>>
+   abstract class "AbstractCoordinates" <<abstract>>
    class "QuantitativeAccuracyBand" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
-   "QuantitativeAccuracyBand" *-- "*" "AbstractAliasNames" : "QuantitativeAccuracyBandNameAlias"
-   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
-   "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+   "AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
    class "VerticalCRS" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
    class "HorizontalCRS" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+   class "UnitOfMeasure" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   abstract class "AbstractGeoContext" <<abstract>>
+   abstract class "AbstractGeoPoliticalContext" <<abstract>>
+   class "GeoPoliticalEntity" <<master-data>>
+   "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
+   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+   abstract class "AbstractGeoBasinContext" <<abstract>>
+   class "Basin" <<master-data>>
+   "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
+   "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAlias"
+   "Basin" --> "1" "Basin" : "ParentBasinID"
+   abstract class "AbstractGeoFieldContext" <<abstract>>
+   class "Field" <<master-data>>
+   "AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
+   "Field" *-- "*" "AbstractAliasNames" : "FieldNameAlias"
+   abstract class "AbstractGeoPlayContext" <<abstract>>
+   class "Play" <<master-data>>
+   "AbstractGeoPlayContext" --> "1" "Play" : "PlayID"
+   "Play" *-- "*" "AbstractAliasNames" : "PlayNameAlias"
+   abstract class "AbstractGeoProspectContext" <<abstract>>
+   class "Prospect" <<master-data>>
+   "AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
+   "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAlias"
+   "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
+   "AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
+   "AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
+   "AbstractGeoContext" *-- "1" "AbstractGeoPlayContext" : "oneOf"
+   "AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
    "AbstractProject" *-- "*" "AbstractAliasNames" : "ProjectNames"
    class "Currency" <<reference-data>>
    "AbstractProject" --> "*" "Currency" : "FundsAuthorization.CurrencyID"
@@ -36,14 +65,8 @@ package "SeismicAcquisitionProject.1.0.0 Entity" <<rectangle>>
    class "ProjectRole" <<reference-data>>
    "AbstractProject" --> "*" "ProjectRole" : "Personnel.ProjectRoleID"
    "AbstractProject" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
-   class "GeoPoliticalEntity" <<master-data>>
-   "AbstractProject" --> "*" "GeoPoliticalEntity" : "GeoContext.GeoPoliticalEntityID"
-   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
-   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
-   class "UnitOfMeasure" <<reference-data>>
+   "AbstractProject" *-- "*" "AbstractGeoContext" : "GeoContexts"
    "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecification.UnitOfMeasureID"
-   class "UnitQuantity" <<reference-data>>
-   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "SeismicAcquisitionProject" *-- "1" "AbstractProject" : "allOf"
    class "OperatingEnvironment" <<reference-data>>
    "SeismicAcquisitionProject" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"

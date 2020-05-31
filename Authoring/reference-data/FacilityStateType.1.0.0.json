@@ -4,33 +4,9 @@
   "title": "FacilityStateType",
   "description": "Used to describe the type of facility states.",
   "type": "object",
-  "properties": {
-    "FacilityStateTypeName": {
-      "description": "The name of the entity instance.",
-      "type": "string"
-    },
-    "FacilityStateTypeNameAlias": {
-      "description": "Alternative names, including historical, by which this entity instance is/has been known.",
-      "type": "array",
-      "items": {
-        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
-      }
-    },
-    "FacilityStateTypeID": {
-      "description": "A system generated unique identifier for a state type.",
-      "type": "string"
-    },
-    "InactiveIndicator": {
-      "description": "This is set to T (True) if the instance is no longer in use.",
-      "type": "boolean"
-    },
-    "FacilityStateTypeDescription": {
-      "description": "Text which describes a state type in detail.",
-      "type": "string"
-    },
-    "FacilityStateTypeCode": {
-      "description": "Abbreviated or mnemonic for facility state type.",
-      "type": "string"
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
     }
-  }
+  ]
 }

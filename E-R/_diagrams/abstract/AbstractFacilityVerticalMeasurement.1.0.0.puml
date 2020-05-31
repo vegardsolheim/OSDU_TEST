@@ -30,20 +30,50 @@ package "AbstractFacilityVerticalMeasurement.1.0.0 Entity" <<rectangle>>
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
    class "QuantitativeAccuracyBand" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
-   abstract class "AbstractAliasNames" <<abstract>>
-   "QuantitativeAccuracyBand" *-- "*" "AbstractAliasNames" : "QuantitativeAccuracyBandNameAlias"
-   class "Organisation" <<master-data>>
-   "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
-   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
-   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
-   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
-   abstract class "AbstractFeatureCollection" <<abstract>>
-   "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+   abstract class "AbstractCoordinates" <<abstract>>
+   "AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
    class "VerticalCRS" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
    class "HorizontalCRS" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+   class "UnitOfMeasure" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+   abstract class "AbstractGeoContext" <<abstract>>
+   "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts"
+   abstract class "AbstractGeoPoliticalContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
+   class "GeoPoliticalEntity" <<master-data>>
+   "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+   abstract class "AbstractAliasNames" <<abstract>>
+   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
+   class "Organisation" <<master-data>>
+   "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
+   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
+   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+   abstract class "AbstractGeoBasinContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
+   class "Basin" <<master-data>>
+   "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
+   "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAlias"
+   "Basin" --> "1" "Basin" : "ParentBasinID"
+   abstract class "AbstractGeoFieldContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
+   class "Field" <<master-data>>
+   "AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
+   "Field" *-- "*" "AbstractAliasNames" : "FieldNameAlias"
+   abstract class "AbstractGeoPlayContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoPlayContext" : "oneOf"
+   class "Play" <<master-data>>
+   "AbstractGeoPlayContext" --> "1" "Play" : "PlayID"
+   "Play" *-- "*" "AbstractAliasNames" : "PlayNameAlias"
+   abstract class "AbstractGeoProspectContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
+   class "Prospect" <<master-data>>
+   "AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
+   "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAlias"
    class "AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
    "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
@@ -56,6 +86,9 @@ package "AbstractFacilityVerticalMeasurement.1.0.0 Entity" <<rectangle>>
    "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
    "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
    "AbstractFacility" *-- "*" "AbstractSpatialLocation" : "SpatialLocation"
+   "AbstractFacility" *-- "*" "AbstractGeoContext" : "GeoContexts"
+   class "OperatingEnvironment" <<reference-data>>
+   "AbstractFacility" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
    "AbstractFacility" *-- "*" "AbstractAliasNames" : "FacilityNameAlias"
    abstract class "AbstractFacilityState" <<abstract>>
    "AbstractFacility" *-- "*" "AbstractFacilityState" : "FacilityState"
@@ -63,10 +96,7 @@ package "AbstractFacilityVerticalMeasurement.1.0.0 Entity" <<rectangle>>
    "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvent"
    abstract class "AbstractFacilitySpecification" <<abstract>>
    "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecification"
-   class "UnitOfMeasure" <<reference-data>>
    "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
-   class "UnitQuantity" <<reference-data>>
-   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    class "Well" <<master-data>>
    "Wellbore" --> "1" "Well" : "WellID"
    "Well" *-- "1" "AbstractFacility" : "allOf"
@@ -74,28 +104,11 @@ package "AbstractFacilityVerticalMeasurement.1.0.0 Entity" <<rectangle>>
    "Well" *-- "*" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "VerticalCRS" : "VerticalCRSID"
-   class "OperatingEnvironment" <<reference-data>>
-   "Well" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
-   class "GeoPoliticalEntity" <<master-data>>
-   "Well" --> "1" "GeoPoliticalEntity" : "CountryID"
-   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
-   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
-   "Well" --> "1" "GeoPoliticalEntity" : "StateProvinceID"
-   "Well" --> "1" "GeoPoliticalEntity" : "QuadrantID"
-   "Well" --> "1" "GeoPoliticalEntity" : "BlockID"
-   "Well" --> "1" "GeoPoliticalEntity" : "CountyID"
-   class "Basin" <<master-data>>
-   "Well" --> "1" "Basin" : "BasinID"
-   "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAlias"
-   "Basin" --> "1" "Basin" : "ParentBasinID"
    "Wellbore" *-- "*" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReason"
    "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
    "WellboreTrajectory" --> "1" "UnitOfMeasure" : "TopDepthMDUnitID"
-   class "Field" <<master-data>>
-   "Wellbore" --> "1" "Field" : "FieldID"
-   "Field" *-- "*" "AbstractAliasNames" : "FieldNameAlias"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
 }

@@ -31,41 +31,6 @@
           "description": "Pre-defined reasons for interest in the well or information about the well.",
           "type": "string",
           "pattern": "^srn:<namespace>:reference-data\\/WellInterestType:[^:]+:[0-9]*$"
-        },
-        "OperatingEnvironmentID": {
-          "description": "Identifies the Well's general location as being onshore vs. offshore.",
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/OperatingEnvironment:[^:]+:[0-9]*$"
-        },
-        "CountryID": {
-          "description": "The geopolitical country where the well is located.",
-          "type": "string",
-          "pattern": "^srn:<namespace>:master-data\\/GeoPoliticalEntity:[^:]+:[0-9]*$"
-        },
-        "StateProvinceID": {
-          "description": "The state/province where the well is located.",
-          "type": "string",
-          "pattern": "^srn:<namespace>:master-data\\/GeoPoliticalEntity:[^:]+:[0-9]*$"
-        },
-        "QuadrantID": {
-          "description": "The quadrant where the well is located offshore.",
-          "type": "string",
-          "pattern": "^srn:<namespace>:master-data\\/GeoPoliticalEntity:[^:]+:[0-9]*$"
-        },
-        "BlockID": {
-          "description": "The block where the well is located offshore.",
-          "type": "string",
-          "pattern": "^srn:<namespace>:master-data\\/GeoPoliticalEntity:[^:]+:[0-9]*$"
-        },
-        "CountyID": {
-          "description": "The county where the well is located.",
-          "type": "string",
-          "pattern": "^srn:<namespace>:master-data\\/GeoPoliticalEntity:[^:]+:[0-9]*$"
-        },
-        "BasinID": {
-          "description": "The basin where the well is located.",
-          "type": "string",
-          "pattern": "^srn:<namespace>:master-data\\/Basin:[^:]+:[0-9]*$"
         }
       }
     }

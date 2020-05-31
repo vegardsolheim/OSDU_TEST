@@ -119,36 +119,7 @@
     "Data": {
       "allOf": [
         {
-          "type": "object",
-          "properties": {
-            "TubularComponentConnectionTypeName": {
-              "description": "Textual name of the reason.",
-              "type": "string"
-            },
-            "TubularComponentConnectionTypeID": {
-              "description": "Unique identifier of the type.",
-              "type": "string"
-            },
-            "InactiveIndicator": {
-              "description": "This is set to T (True) if the drilling reason is no longer in use.",
-              "type": "boolean"
-            },
-            "TubularComponentConnectionTypeDescription": {
-              "description": "Plain English text description of the reason.",
-              "type": "string"
-            },
-            "TubularComponentConnectionTypeCode": {
-              "description": "Abbreviated or mnemonic reason.",
-              "type": "string"
-            },
-            "TubularComponentConnectionTypeNameAlias": {
-              "description": "Alternative names, including historical, by which this entity instance is/has been known.",
-              "type": "array",
-              "items": {
-                "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
-              }
-            }
-          }
+          "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
         },
         {
           "type": "object",

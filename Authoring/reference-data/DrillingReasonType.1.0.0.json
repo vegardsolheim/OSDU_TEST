@@ -4,33 +4,9 @@
   "title": "DrillingReasonType",
   "description": "Used to describe the type of drilling reasons.",
   "type": "object",
-  "properties": {
-    "DrillingReasonTypeName": {
-      "description": "Textual name of the reason.",
-      "type": "string"
-    },
-    "DrillingReasonTypeID": {
-      "description": "Unique identifier of the type.",
-      "type": "string"
-    },
-    "InactiveIndicator": {
-      "description": "This is set to T (True) if the drilling reason is no longer in use.",
-      "type": "boolean"
-    },
-    "DrillingReasonTypeDescription": {
-      "description": "Plain English text description of the reason.",
-      "type": "string"
-    },
-    "DrillingReasonTypeCode": {
-      "description": "Abbreviated or mnemonic reason.",
-      "type": "string"
-    },
-    "DrillingReasonTypeNameAlias": {
-      "description": "Alternative names, including historical, by which this entity instance is/has been known.",
-      "type": "array",
-      "items": {
-        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
-      }
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
     }
-  }
+  ]
 }

@@ -185,13 +185,6 @@
               "type": "string",
               "description": "2D line name or survey name for the 2D group"
             },
-            "GeoContexts": {
-              "description": "List of geographic entities which provide context to the WPC.  This may include multiple types or multiple values of the same type.",
-              "type": "array",
-              "items": {
-                "$ref": "../abstract/AbstractGeoContext.1.0.0.json"
-              }
-            },
             "SeismicMigrationTypeID": {
               "type": "string",
               "pattern": "^srn:<namespace>:reference-data\\/SeismicMigrationType:[^:]+:[0-9]*$",

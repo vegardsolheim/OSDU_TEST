@@ -268,13 +268,6 @@
                 "type": "string",
                 "pattern": "^srn:<namespace>:work-product-component\\/SeismicTraceData:[^:]+:[0-9]*$"
               }
-            },
-            "GeoContexts": {
-              "description": "List of geographic entities which provide context to the WPC.  This may include multiple types or multiple values of the same type.",
-              "type": "array",
-              "items": {
-                "$ref": "../abstract/AbstractGeoContext.1.0.0.json"
-              }
             }
           }
         },
