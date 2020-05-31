@@ -19,18 +19,16 @@ package "Well.1.0.0 Entity" <<rectangle>>
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
    abstract class "AbstractSpatialLocation" <<abstract>>
-   abstract class "AbstractCoordinates" <<abstract>>
+   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   abstract class "AbstractFeatureCollection" <<abstract>>
    class "QuantitativeAccuracyBand" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
-   "AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
+   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
+   "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
    class "VerticalCRS" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
    class "HorizontalCRS" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
-   class "UnitOfMeasure" <<reference-data>>
-   "AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
-   class "UnitQuantity" <<reference-data>>
-   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    abstract class "AbstractGeoContext" <<abstract>>
    abstract class "AbstractGeoPoliticalContext" <<abstract>>
    class "GeoPoliticalEntity" <<master-data>>
@@ -63,7 +61,10 @@ package "Well.1.0.0 Entity" <<rectangle>>
    abstract class "AbstractFacilityState" <<abstract>>
    abstract class "AbstractFacilityEvent" <<abstract>>
    abstract class "AbstractFacilitySpecification" <<abstract>>
+   class "UnitOfMeasure" <<reference-data>>
    "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperator"
    "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
    "AbstractFacility" *-- "*" "AbstractSpatialLocation" : "SpatialLocation"
