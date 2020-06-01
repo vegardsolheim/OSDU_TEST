@@ -11,11 +11,13 @@ package "ResourceCurationStatus.1.0.0 Entity" <<rectangle>>
 {
    class "ResourceCurationStatus" <<reference-data>>
    note top of "ResourceCurationStatus" : Class evaluated\nin this E-R diagram
+   abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
    class "Organisation" <<master-data>>
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
-   "ResourceCurationStatus" *-- "*" "AbstractAliasNames" : "ResourceCurationStatusNameAlias"
+   "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
+   "ResourceCurationStatus" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

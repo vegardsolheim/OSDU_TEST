@@ -119,36 +119,7 @@
     "Data": {
       "allOf": [
         {
-          "type": "object",
-          "properties": {
-            "QuantitativeAccuracyBandNameAlias": {
-              "description": "Alternative names, including historical, by which this entity instance is/has been known.",
-              "type": "array",
-              "items": {
-                "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
-              }
-            },
-            "QuantitativeAccuracyBandName": {
-              "description": "Textual name , could be abbreviated or a mnemonic if a fully spelled name is not present or needed , mandatory.",
-              "type": "string"
-            },
-            "QuantitativeAccuracyBandID": {
-              "description": "An identifier representing an approximate quantitative assessment of the quality of a location (accurate to > 500 m (i.e. not very accurate).",
-              "type": "number"
-            },
-            "InactiveIndicator": {
-              "description": "This is set to T (True) if the instance is no longer in use.",
-              "type": "boolean"
-            },
-            "QuantitativeAccuracyBandDescription": {
-              "description": "Plain English text description of the TYPE instance.",
-              "type": "string"
-            },
-            "QuantitativeAccuracyBandCode": {
-              "description": "Abbreviated or mnemonic.",
-              "type": "string"
-            }
-          }
+          "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
         },
         {
           "type": "object",

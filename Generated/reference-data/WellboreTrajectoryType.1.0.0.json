@@ -119,36 +119,7 @@
     "Data": {
       "allOf": [
         {
-          "type": "object",
-          "properties": {
-            "WellboreTrajectoryTypeName": {
-              "description": "Textual name - abbreviated or a mnemonic if a fully spelled name is not present or needed.",
-              "type": "string"
-            },
-            "WellboreTrajectoryTypeNameAlias": {
-              "description": "Alternative names, including historical, by which this entity instance is/has been known.",
-              "type": "array",
-              "items": {
-                "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
-              }
-            },
-            "WellboreTrajectoryTypeID": {
-              "description": "Unique identifier of the type.",
-              "type": "string"
-            },
-            "InactiveIndicator": {
-              "description": "This is set to T (True) if the instance is no longer in use.",
-              "type": "boolean"
-            },
-            "WellboreTrajectoryTypeDescription": {
-              "description": "Textual description of the type.",
-              "type": "string"
-            },
-            "WellboreTrajectoryTypeCode": {
-              "description": "Abbreviated or mnemonic code.",
-              "type": "string"
-            }
-          }
+          "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
         },
         {
           "type": "object",

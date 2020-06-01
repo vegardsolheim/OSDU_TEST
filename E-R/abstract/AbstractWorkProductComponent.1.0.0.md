@@ -43,11 +43,21 @@ SpatialArea.HorizontalCRSID|[AbstractSpatialLocation.1.0.0](AbstractSpatialLocat
 SpatialArea.Elevation|[AbstractSpatialLocation.1.0.0](AbstractSpatialLocation.1.0.0.md)|number|optional|Elevation|The elevation of the measured coordinates above the datum expressed by the VerticalCRS.|(No pattern)|(No format)|(No example)
 SpatialArea.HeightAboveGroundLevel|[AbstractSpatialLocation.1.0.0](AbstractSpatialLocation.1.0.0.md)|number|optional|Height Above Ground Level|The height of the measured coordinates above the ground.|(No pattern)|(No format)|(No example)
 SpatialArea.HeightAboveGroundLevelUOMID|[AbstractSpatialLocation.1.0.0](AbstractSpatialLocation.1.0.0.md)|string|optional|Height Above Ground Level Uomid|Unit of Measure for the height above ground level.|^srn:&lt;namespace&gt;:reference-data\/UnitOfMeasure:[^:]+:[0-9]*$|(No format)|(No example)
+GeoContexts[].GeoPoliticalEntityID|[AbstractGeoPoliticalContext.1.0.0](AbstractGeoPoliticalContext.1.0.0.md)|string|optional|Geo Political Entity Id|Reference to GeoPoliticalEntity.|^srn:&lt;namespace&gt;:master-data\/GeoPoliticalEntity:[^:]+:[0-9]*$|(No format)|(No example)
+GeoContexts[].GeoTypeID|[AbstractGeoPoliticalContext.1.0.0](AbstractGeoPoliticalContext.1.0.0.md)|string|optional|Geo Type Id|The GeoPoliticalEntityType reference of the GeoPoliticalEntity (via GeoPoliticalEntityID) for application convenience.|^srn:&lt;namespace&gt;:reference-data\/GeoPoliticalEntityType:[^:]+:[0-9]*$|(No format)|(No example)
+GeoContexts[].BasinID|[AbstractGeoBasinContext.1.0.0](AbstractGeoBasinContext.1.0.0.md)|string|optional|Basin Id|Reference to Basin.|^srn:&lt;namespace&gt;:master-data\/Basin:[^:]+:[0-9]*$|(No format)|(No example)
+GeoContexts[].GeoTypeID|[AbstractGeoBasinContext.1.0.0](AbstractGeoBasinContext.1.0.0.md)|string|optional|Geo Type Id|The BasinType reference of the Basin (via BasinID) for application convenience.|^srn:&lt;namespace&gt;:reference-data\/BasinType:[^:]+:[0-9]*$|(No format)|(No example)
+GeoContexts[].FieldID|[AbstractGeoFieldContext.1.0.0](AbstractGeoFieldContext.1.0.0.md)|string|optional|Field Id|Reference to Field.|^srn:&lt;namespace&gt;:master-data\/Field:[^:]+:[0-9]*$|(No format)|(No example)
+GeoContexts[].GeoTypeID|[AbstractGeoFieldContext.1.0.0](AbstractGeoFieldContext.1.0.0.md)|const string|optional|Geo Type Id|The fixed type 'Field' for this AbstractGeoFieldContext.|Field|(No format)|Field
+GeoContexts[].PlayID|[AbstractGeoPlayContext.1.0.0](AbstractGeoPlayContext.1.0.0.md)|string|optional|Play Id|Reference to the play.|^srn:&lt;namespace&gt;:master-data\/Play:[^:]+:[0-9]*$|(No format)|(No example)
+GeoContexts[].GeoTypeID|[AbstractGeoPlayContext.1.0.0](AbstractGeoPlayContext.1.0.0.md)|string|optional|Geo Type Id|The PlayType reference of the Play (via PlayID) for application convenience.|^srn:&lt;namespace&gt;:reference-data\/PlayType:[^:]+:[0-9]*$|(No format)|(No example)
+GeoContexts[].ProspectID|[AbstractGeoProspectContext.1.0.0](AbstractGeoProspectContext.1.0.0.md)|string|optional|Prospect Id|Reference to the prospect.|^srn:&lt;namespace&gt;:master-data\/Prospect:[^:]+:[0-9]*$|(No format)|(No example)
+GeoContexts[].GeoTypeID|[AbstractGeoProspectContext.1.0.0](AbstractGeoProspectContext.1.0.0.md)|string|optional|Geo Type Id|The ProspectType reference of the Prospect (via ProspectID) for application convenience.|^srn:&lt;namespace&gt;:reference-data\/ProspectType:[^:]+:[0-9]*$|(No format)|(No example)
 SubmitterName| |string|optional|Submitter Name|me of the person that first submitted the work product component to OSDU|(No pattern)|(No format)|(No example)
 BusinessActivities[]| |string|optional|Business Activities|Business Activity|(No pattern)|(No format)|(No example)
 AuthorIDs[]| |string|optional|Author I Ds|Array of Authors' names of the work product component.  Could be a person or company entity.|(No pattern)|(No format)|(No example)
 LineageAssertions[].ID| |string|optional|Id|(No description)|^srn:&lt;namespace&gt;:[A-Za-z-]+\/[A-Za-z0-9]+:[^:]+:[0-9]*$|(No format)|(No example)
-LineageAssertions[].RelationshipType| |string|optional|Relationship Type|(No description)|^PREDECESSOR&#124;SOURCE&#124;REFERENCE$|(No format)|(No example)
+LineageAssertions[].RelationshipType| |string|optional|Relationship Type|(No description)|^srn:&lt;namespace&gt;:reference-data\/RelationshipType:[^:]+:[0-9]*$|(No format)|(No example)
  
 [Back to Overview README](../README.md)
  

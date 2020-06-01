@@ -20,7 +20,6 @@ package "Seismic2DInterpretationProject.1.0.0 Entity" <<rectangle>>
    abstract class "AbstractCoordinates" <<abstract>>
    class "QuantitativeAccuracyBand" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
-   "QuantitativeAccuracyBand" *-- "*" "AbstractAliasNames" : "QuantitativeAccuracyBandNameAlias"
    "AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
    class "VerticalCRS" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
@@ -30,6 +29,34 @@ package "Seismic2DInterpretationProject.1.0.0 Entity" <<rectangle>>
    "AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
    class "UnitQuantity" <<reference-data>>
    "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   abstract class "AbstractGeoContext" <<abstract>>
+   abstract class "AbstractGeoPoliticalContext" <<abstract>>
+   class "GeoPoliticalEntity" <<master-data>>
+   "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
+   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+   abstract class "AbstractGeoBasinContext" <<abstract>>
+   class "Basin" <<master-data>>
+   "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
+   "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAlias"
+   "Basin" --> "1" "Basin" : "ParentBasinID"
+   abstract class "AbstractGeoFieldContext" <<abstract>>
+   class "Field" <<master-data>>
+   "AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
+   "Field" *-- "*" "AbstractAliasNames" : "FieldNameAlias"
+   abstract class "AbstractGeoPlayContext" <<abstract>>
+   class "Play" <<master-data>>
+   "AbstractGeoPlayContext" --> "1" "Play" : "PlayID"
+   "Play" *-- "*" "AbstractAliasNames" : "PlayNameAlias"
+   abstract class "AbstractGeoProspectContext" <<abstract>>
+   class "Prospect" <<master-data>>
+   "AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
+   "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAlias"
+   "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
+   "AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
+   "AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
+   "AbstractGeoContext" *-- "1" "AbstractGeoPlayContext" : "oneOf"
+   "AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
    "AbstractProject" *-- "*" "AbstractAliasNames" : "ProjectNames"
    class "Currency" <<reference-data>>
    "AbstractProject" --> "*" "Currency" : "FundsAuthorization.CurrencyID"
@@ -38,10 +65,7 @@ package "Seismic2DInterpretationProject.1.0.0 Entity" <<rectangle>>
    class "ProjectRole" <<reference-data>>
    "AbstractProject" --> "*" "ProjectRole" : "Personnel.ProjectRoleID"
    "AbstractProject" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
-   class "GeoPoliticalEntity" <<master-data>>
-   "AbstractProject" --> "*" "GeoPoliticalEntity" : "GeoContext.GeoPoliticalEntityID"
-   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
-   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+   "AbstractProject" *-- "*" "AbstractGeoContext" : "GeoContexts"
    "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecification.UnitOfMeasureID"
    "Seismic2DInterpretationProject" *-- "1" "AbstractProject" : "allOf"
    class "SeismicLineGeometry" <<work-product-component>>
@@ -57,6 +81,7 @@ package "Seismic2DInterpretationProject.1.0.0 Entity" <<rectangle>>
    "SeismicLineGeometry" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+   "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts"
    class "AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
    class "NotionalSeismicLine" <<work-product-component>>

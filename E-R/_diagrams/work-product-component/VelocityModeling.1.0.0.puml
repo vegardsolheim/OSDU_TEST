@@ -22,11 +22,6 @@ package "VelocityModeling.1.0.0 Entity" <<rectangle>>
    abstract class "AbstractCoordinates" <<abstract>>
    class "QuantitativeAccuracyBand" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
-   abstract class "AbstractAliasNames" <<abstract>>
-   "QuantitativeAccuracyBand" *-- "*" "AbstractAliasNames" : "QuantitativeAccuracyBandNameAlias"
-   class "Organisation" <<master-data>>
-   "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
-   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
    "AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
    class "VerticalCRS" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
@@ -36,8 +31,41 @@ package "VelocityModeling.1.0.0 Entity" <<rectangle>>
    "AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
    class "UnitQuantity" <<reference-data>>
    "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   abstract class "AbstractGeoContext" <<abstract>>
+   abstract class "AbstractGeoPoliticalContext" <<abstract>>
+   class "GeoPoliticalEntity" <<master-data>>
+   "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+   abstract class "AbstractAliasNames" <<abstract>>
+   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
+   class "Organisation" <<master-data>>
+   "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
+   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
+   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+   abstract class "AbstractGeoBasinContext" <<abstract>>
+   class "Basin" <<master-data>>
+   "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
+   "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAlias"
+   "Basin" --> "1" "Basin" : "ParentBasinID"
+   abstract class "AbstractGeoFieldContext" <<abstract>>
+   class "Field" <<master-data>>
+   "AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
+   "Field" *-- "*" "AbstractAliasNames" : "FieldNameAlias"
+   abstract class "AbstractGeoPlayContext" <<abstract>>
+   class "Play" <<master-data>>
+   "AbstractGeoPlayContext" --> "1" "Play" : "PlayID"
+   "Play" *-- "*" "AbstractAliasNames" : "PlayNameAlias"
+   abstract class "AbstractGeoProspectContext" <<abstract>>
+   class "Prospect" <<master-data>>
+   "AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
+   "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAlias"
+   "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
+   "AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
+   "AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
+   "AbstractGeoContext" *-- "1" "AbstractGeoPlayContext" : "oneOf"
+   "AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+   "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts"
    class "AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
    "VelocityModeling" *-- "1" "AbstractWPCGroupType" : "allOf"
@@ -54,35 +82,6 @@ package "VelocityModeling.1.0.0 Entity" <<rectangle>>
    "SeismicBinGrid" *-- "1" "AbstractWorkProductComponent" : "allOf"
    abstract class "AbstractBinGrid" <<abstract>>
    "SeismicBinGrid" *-- "1" "AbstractBinGrid" : "allOf"
-   abstract class "AbstractGeoContext" <<abstract>>
-   "AbstractBinGrid" *-- "*" "AbstractGeoContext" : "GeoContexts"
-   abstract class "AbstractGeoPoliticalContext" <<abstract>>
-   "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
-   class "GeoPoliticalEntity" <<master-data>>
-   "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
-   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
-   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
-   abstract class "AbstractGeoBasinContext" <<abstract>>
-   "AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
-   class "Basin" <<master-data>>
-   "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
-   "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAlias"
-   "Basin" --> "1" "Basin" : "ParentBasinID"
-   abstract class "AbstractGeoFieldContext" <<abstract>>
-   "AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
-   class "Field" <<master-data>>
-   "AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
-   "Field" *-- "*" "AbstractAliasNames" : "FieldNameAlias"
-   abstract class "AbstractGeoPlayContext" <<abstract>>
-   "AbstractGeoContext" *-- "1" "AbstractGeoPlayContext" : "oneOf"
-   class "Play" <<master-data>>
-   "AbstractGeoPlayContext" --> "1" "Play" : "PlayID"
-   "Play" *-- "*" "AbstractAliasNames" : "PlayNameAlias"
-   abstract class "AbstractGeoProspectContext" <<abstract>>
-   "AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
-   class "Prospect" <<master-data>>
-   "AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
-   "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAlias"
    "AbstractBinGrid" *-- "*" "AbstractCoordinates" : "ABCDBinGridLocalCoordinates"
    "AbstractBinGrid" *-- "1" "AbstractSpatialLocation" : "ABCDBinGridSpatialLocation"
 }

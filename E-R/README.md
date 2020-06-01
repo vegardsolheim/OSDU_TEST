@@ -108,6 +108,7 @@
    * [ProspectType.1.0.0](reference-data/ProspectType.1.0.0.md)
    * [QualitativeSpatialAccuracyType.1.0.0](reference-data/QualitativeSpatialAccuracyType.1.0.0.md)
    * [QuantitativeAccuracyBand.1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md)
+   * [RelationshipType.1.0.0](reference-data/RelationshipType.1.0.0.md)
    * [ResourceCurationStatus.1.0.0](reference-data/ResourceCurationStatus.1.0.0.md)
    * [ResourceLifecycleStatus.1.0.0](reference-data/ResourceLifecycleStatus.1.0.0.md)
    * [ResourceSecurityClassification.1.0.0](reference-data/ResourceSecurityClassification.1.0.0.md)

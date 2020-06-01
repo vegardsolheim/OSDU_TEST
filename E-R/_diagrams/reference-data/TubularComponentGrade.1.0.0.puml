@@ -11,11 +11,13 @@ package "TubularComponentGrade.1.0.0 Entity" <<rectangle>>
 {
    class "TubularComponentGrade" <<reference-data>>
    note top of "TubularComponentGrade" : Class evaluated\nin this E-R diagram
+   abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
    class "Organisation" <<master-data>>
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
-   "TubularComponentGrade" *-- "*" "AbstractAliasNames" : "TubularComponentGradeNameAlias"
+   "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
+   "TubularComponentGrade" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

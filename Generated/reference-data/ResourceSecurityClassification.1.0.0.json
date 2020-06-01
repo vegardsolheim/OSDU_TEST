@@ -119,36 +119,7 @@
     "Data": {
       "allOf": [
         {
-          "type": "object",
-          "properties": {
-            "ResourceSecurityClassificationName": {
-              "description": "The name of the entity instance.",
-              "type": "string"
-            },
-            "ResourceSecurityClassificationNameAlias": {
-              "description": "Alternative names, including historical, by which this entity instance is/has been known.",
-              "type": "array",
-              "items": {
-                "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
-              }
-            },
-            "ResourceSecurityClassificationID": {
-              "description": "A system generated unique identifier.",
-              "type": "string"
-            },
-            "InactiveIndicator": {
-              "description": "This is set to T (True) if the instance is no longer in use.",
-              "type": "boolean"
-            },
-            "ResourceSecurityClassificationDescription": {
-              "description": "Text that characterises the nature of an entity.",
-              "type": "string"
-            },
-            "ResourceSecurityClassificationCode": {
-              "description": "User defined piece of alphanumeric text that uniquely identifies an instance of an entity.",
-              "type": "string"
-            }
-          }
+          "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
         },
         {
           "type": "object",
