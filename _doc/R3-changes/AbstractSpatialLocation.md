@@ -5,13 +5,13 @@ The changes are based on an analysis prepared by Thomas Gehrmann published on
 
 ## Changes
 1. added the GeoJSON schema as `AbstracteFeatureCollection` 
-  ([markdown](../../E-R/reference-data/AbstractFeatureCollection.md),
+  ([markdown](../../E-R/abstract/AbstractFeatureCollection.1.0.0.md),
   [schema](../../Authoring/abstract/AbstractFeatureCollection.1.0.0.json))
 1. added a non-WGS 84 GeoJSON version as `AbstractAnyCrsFeatureCollection` 
-  [markdown](../../E-R/reference-data/AbstractAnyCrsFeatureCollection.md),
+  [markdown](../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.0.0.md),
   [schema](../../Authoring/abstract/AbstractAnyCrsFeatureCollection.1.0.0.json)
 1. Changes to `AbstractSpatialLocation` 
-  ([markdown](../../E-R/reference-data/AbstractSpatialLocation.md), 
+  ([markdown](../../E-R/abstract/AbstractSpatialLocation.1.0.0.md), 
   [schema](AbstractSpatialLocation.json)):
     1. add two new properties to `AbstractSpatialLocation`:
        1. `OriginalCoordinates` referring to `AbstractAnyCrsFeatureCollection` to hold data in
@@ -29,7 +29,7 @@ The changes are based on an analysis prepared by Thomas Gehrmann published on
           `OriginalCoordinates.persistableReferenceUnitZ`
       
 ## E-R diagram for `AbstractSpatialLocation`
-![](../../E-R/reference-data/AbstractSpatialLocation.png)
+![](../../E-R/_diagrams/abstract/AbstractSpatialLocation.1.0.0.png)
 
 ## Open Questions
 * Contrary to the recommendation in the 
