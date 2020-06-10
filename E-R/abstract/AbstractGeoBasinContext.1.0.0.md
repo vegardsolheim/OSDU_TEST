@@ -9,8 +9,8 @@ A single, typed basin entity reference, which is 'abstracted' to AbstractGeoCont
  
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----
-BasinID| |string|optional|Basin Id|Reference to Basin.|^srn:&lt;namespace&gt;:master-data\/Basin:[^:]+:[0-9]*$|(No format)|(No example)
-GeoTypeID| |string|optional|Geo Type Id|The BasinType reference of the Basin (via BasinID) for application convenience.|^srn:&lt;namespace&gt;:reference-data\/BasinType:[^:]+:[0-9]*$|(No format)|(No example)
+BasinID &rarr; [Basin](../master-data/Basin.1.0.0.md)| |string|optional|Basin Id|Reference to Basin.|^srn:&lt;namespace&gt;:master-data\/Basin:[^:]+:[0-9]*$ &rarr; [Basin](../master-data/Basin.1.0.0.md)|(No format)|(No example)
+GeoTypeID &rarr; [BasinType](../reference-data/BasinType.1.0.0.md)| |string|optional|Geo Type Id|The BasinType reference of the Basin (via BasinID) for application convenience.|^srn:&lt;namespace&gt;:reference-data\/BasinType:[^:]+:[0-9]*$ &rarr; [BasinType](../reference-data/BasinType.1.0.0.md)|(No format)|(No example)
  
 [Back to Overview README](../README.md)
  

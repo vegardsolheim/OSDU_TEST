@@ -84,7 +84,7 @@ class ErAnalyzer(object):
             return entity not in ['AbstractSpatialLocation']
         else:
             if self.group_type == 'reference-data' and 'Abstract' in entity:
-            #  if 'Type' in self.main_entity and 'Abstract' in entity:
+                #  if 'Type' in self.main_entity and 'Abstract' in entity:
                 return True
             return (entity.startswith('AbstractWPCGroupType')) or (not self.skip_filter.match(entity))
 
@@ -178,7 +178,6 @@ class ErAnalyzer(object):
                 self.__add_to_diagram(class_def, diagram, expand, rel_type, relation_def, target_entity)
             except KeyError as err:
                 print('Error for entity {}: {}'.format(entity, str(err)))
-                pass
 
     def __add_to_diagram(self, class_def, diagram, expand, rel_type, relation_def, target_entity):
         add = (class_def not in diagram or relation_def not in diagram) and (rel_type == 'composition' or expand)
@@ -257,17 +256,35 @@ class ErAnalyzer(object):
         return path
 
 
+class EntityTypeToMarkdown(object):
+    def __init__(self):
+        self.entity_md = dict()
+        for md_file in Utility.find_files(Constants.ER_FOLDER, Constants.SCHEMA_ROOT, '*.md'):
+            name = os.path.basename(md_file).split('.')[0]
+            entity_version = os.path.basename(os.path.splitext(md_file)[0])
+            self.entity_md[entity_version] = md_file
+            if self.entity_md.get(name, md_file) >= md_file:
+                self.entity_md[name] = md_file
+
+    def find_markdown_for_entity(self, entity):
+        return self.entity_md.get(entity, None)
+
+
 class Report(object):
+    ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
     BASE_TYPES = ['string', 'integer', 'number', 'boolean']
     CUM_NAME = 0
     PARENT_TYPE = 1
     REQUIRED = 3
     TITLE = 4
     PATTERN = 6
+    EXAMPLE = 8
     COLUMNS = ['cumulativeName', 'parentType', 'type', 'required', 'title', 'description', 'pattern', 'format',
                'example']
-    COLUMN_HS = ['Cumulative Name', 'Parent Type', 'Value Type', 'Required?', 'Title', 'Description', 'Pattern',
+    COLUMN_HS = ['Cumulative Name', 'Parent Type', 'Value Type', 'Required?', 'Title', 'Description',
+                 'Pattern',
                  'Format', 'Example']
+    RELATIONSHIP = '{} &rarr; [{}]({})'
 
     def __init__(self, entity, dependencies):
         self.dependencies = dependencies
@@ -379,12 +396,40 @@ class Report(object):
                     self.__set_info_const(info, schema)
                 elif pp not in info:
                     info[pp] = '(No {})'.format(Report.COLUMN_HS[i].lower())
-            if info[pp] == '': info[pp] = ' '
-            if i == self.PATTERN:
-                info[pp] = html.escape(info[pp])
-            info[pp] = info[pp].replace('|', '&#124;')
+            self.__post_process_info_column(i, info, pp)
         self.__make_link(info)
         return info
+
+    def __post_process_info_column(self, i, info, pp):
+        if info[pp] == '': info[pp] = ' '
+        if i == self.PATTERN:
+            info[pp] = self.__set_info_pattern_link(info, pp)
+        elif i == self.EXAMPLE:
+            info[pp] = html.escape(info[pp])
+        info[pp] = info[pp].replace('|', '&#124;')
+
+    def __set_info_pattern_link(self, info, pp):
+        pattern = info[pp]
+        if pattern.startswith('^'):
+            entity_type = self.__extract_entity_type_from_pattern(pattern)
+            target_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(entity_type)
+            if target_file is not None:
+                rel_path = pathlib.Path(
+                    Utility.get_relative_path(target_file, os.path.dirname(self.md_path))).as_posix()
+                pattern = self.RELATIONSHIP.format(html.escape(pattern), entity_type, rel_path)
+                cum_name = info[self.COLUMNS[self.CUM_NAME]]
+                if cum_name != 'ID' and '&rarr;' not in cum_name:
+                    info[self.COLUMNS[self.CUM_NAME]] = self.RELATIONSHIP.format(cum_name, entity_type,
+                                                                                 rel_path)
+        else:
+            return html.escape(pattern)
+        return pattern
+
+    @staticmethod
+    def __extract_entity_type_from_pattern(pattern):
+        entity_type = pattern.split('\\/')[-1]
+        entity_type = entity_type.split(':')[0]
+        return entity_type
 
     @staticmethod
     def __set_info_from_parent(info, parent_schema, pp):
@@ -432,15 +477,15 @@ class Report(object):
 
     def __make_link(self, info):
         dir_path = os.path.dirname(self.md_path)
-        other_entity, path = self.__find_relation_by_cumulative(info[self.COLUMNS[0]])
+        other_entity, path = self.__find_relation_by_cumulative(info[self.COLUMNS[self.CUM_NAME]])
         if other_entity and path:
             ref = pathlib.Path(os.path.relpath(path, dir_path)).as_posix()
-            info[self.COLUMNS[0]] = '{} referring to [{}]({})'.format(info[self.COLUMNS[0]], other_entity, ref)
-        other_entity = info[self.COLUMNS[1]]
-        search = other_entity + '.md' # parent type
-        files = Utility.find_files(Constants.ER_FOLDER, Constants.SCHEMA_ROOT, search)
-        if len(files) > 0:
-            ref = pathlib.Path(os.path.relpath(files[0], dir_path)).as_posix()
+            info[self.COLUMNS[0]] = self.RELATIONSHIP.format(info[self.COLUMNS[self.CUM_NAME]], other_entity,
+                                                             ref)
+        other_entity = info[self.COLUMNS[self.PARENT_TYPE]]
+        md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(other_entity)
+        if md_file is not None:
+            ref = pathlib.Path(os.path.relpath(md_file, dir_path)).as_posix()
             info[self.COLUMNS[1]] = '[{}]({})'.format(other_entity, ref)
 
     def __back_to_overview(self, lines):
@@ -463,11 +508,10 @@ class Report(object):
             parts = cumulative.split('.')
             prp = parts[-1].replace('[]', '')
             for dep in self.dependencies['relations']:
-                if dep['name'] == prp and dep['type'] == 'relation' and  dep['targetEntity'] is not None:
-                    search = dep['targetEntity'] + '.md'
-                    files = Utility.find_files(Constants.ER_FOLDER, Constants.SCHEMA_ROOT, search)
-                    if len(files) > 0:
-                        return dep['targetEntity'], files[0]
+                if dep['name'] == prp and dep['type'] == 'relation' and dep['targetEntity'] is not None:
+                    md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(dep['targetEntity'])
+                    if md_file is not None:
+                        return dep['targetEntity'], md_file
         return None, None
 
     @staticmethod
