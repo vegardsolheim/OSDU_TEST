@@ -3,3 +3,9 @@
 
 # PyCharm/IntellIJ
 .idea
+
+# cache
+/__pycache__/
+
+# helper utility
+GitChecker.py
