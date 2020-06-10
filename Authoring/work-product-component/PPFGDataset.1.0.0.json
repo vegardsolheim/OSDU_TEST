@@ -83,13 +83,18 @@
               },
               "PPFGCurve_FamilyID": {
                 "type": "string",
-                "description": "ID of the PPFG Curve Family - which is the detailed Geological Physical Quantity Measured - such Pore Pressure in Shale (Most Likely Case)",
+                "description": "ID of the PPFG Curve Family - which is the detailed Geological Physical Quantity Measured - such Pore Pressure in Shale",
                 "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveFamily:[^:]+:[0-9]*$"
               },
               "PPFGCurve_FamilyMnemonicID": {
                 "type": "string",
                 "description": "ID of the mnemonic of the CurveFamily - which is the value as received either from Raw Providers or from Internal Processing team to reflect the detailed quantity measured.",
                 "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveMnemonic:[^:]+:[0-9]*$"
+              },
+              "PPFGCurve_ProbabilityID": {
+                "type": "string",
+                "description": "ID of the PPFG Curve probability - may be 'Most Likely Case'",
+                "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveProbability:[^:]+:[0-9]*$"
               },
               "PPFGCurve_TransformModelTypeID": {
                 "type": "string",
