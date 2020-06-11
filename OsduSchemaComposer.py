@@ -118,7 +118,7 @@ class Utility(object):
     def get_authoring_path(name, exit_on_error=True):
         if name is None:
             return None
-        name = Utility.__make_json_extension(name)
+        name = Utility.make_json_extension(name)
         path = Utility.find_file(name, Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
         if path is None and exit_on_error:
             exit('Error no file for entity with name {} found.'.format(name))
@@ -128,14 +128,14 @@ class Utility(object):
     def get_generated_path(name, exit_on_error=True):
         if name is None:
             return None
-        name = Utility.__make_json_extension(name)
+        name = Utility.make_json_extension(name)
         path = Utility.find_file(name, Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT)
         if path is None and exit_on_error:
             exit('Error no file for entity with name {} found.'.format(name))
         return path
 
     @staticmethod
-    def __make_json_extension(name):
+    def make_json_extension(name):
         if name.endswith('[]'):
             name = name.replace('[]', '')
         if not name.endswith(Constants.JSON_EXTENSION):
@@ -265,7 +265,7 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __get_group_from_entity(entity):
-        if not entity.endswith(Constants.JSON_EXTENSION): entity = OsduSchemaComposer.__make_json_extension(entity)
+        if not entity.endswith(Constants.JSON_EXTENSION): entity = Utility.make_json_extension(entity)
         path = Utility.find_file(entity, Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
         if path is not None:
             return os.path.basename(os.path.dirname(path))
@@ -402,7 +402,7 @@ class OsduSchemaComposer(object):
                                    self.entity_info.entity_type, guid)
 
     def __set_kind_example(self):
-        return 'authority:namespace:{}:2.7.112'.format(self.entity_info.entity_type)
+        return 'namespace:osdu:{}:2.7.112'.format(self.entity_info.entity_type)
 
     def __test_patterns(self):
         patterns = dict()
