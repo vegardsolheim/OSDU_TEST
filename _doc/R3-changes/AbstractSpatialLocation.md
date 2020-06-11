@@ -12,7 +12,7 @@ The changes are based on an analysis prepared by Thomas Gehrmann published on
   [schema](../../Authoring/abstract/AbstractAnyCrsFeatureCollection.1.0.0.json)
 1. Changes to `AbstractSpatialLocation` 
   ([markdown](../../E-R/abstract/AbstractSpatialLocation.1.0.0.md), 
-  [schema](AbstractSpatialLocation.json)):
+  [schema](../../Authoring/abstract/AbstractSpatialLocation.1.0.0.json)):
     1. add two new properties to `AbstractSpatialLocation`:
        1. `OriginalCoordinates` referring to `AbstractAnyCrsFeatureCollection` to hold data in
            their original spatial context;
