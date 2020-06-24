@@ -55,6 +55,7 @@
     "CoordinateReferenceSystemID": {
       "title": "CRS ID",
       "description": "The reference to coordinate reference system ID. The CRS is expected to sufficiently describe the spatial context, ideally withe compound CRS in 3D. 2D horizontal CRSs are implicitly associated with EPSG 5714 'MSL height'.",
+      "type": "string",
       "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$"
     }
   }
