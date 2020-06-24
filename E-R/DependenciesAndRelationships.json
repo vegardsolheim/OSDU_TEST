@@ -606,15 +606,8 @@
       },
       {
         "cardinality": "1",
-        "name": "VerticalCRSID",
-        "targetEntity": "VerticalCRS",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "HorizontalCRSID",
-        "targetEntity": "HorizontalCRS",
+        "name": "CoordinateReferenceSystemID",
+        "targetEntity": "CoordinateReferenceSystem",
         "targetGroup": "reference-data",
         "type": "relation"
       }
@@ -977,6 +970,50 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      }
+    ]
+  },
+  "CoordinateReferenceSystem.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "CoordinateReferenceSystem",
+    "group": "reference-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "HorizontalCrsID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "HorizontalCrsID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BaseCrsID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BaseCoordRefSystemID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },

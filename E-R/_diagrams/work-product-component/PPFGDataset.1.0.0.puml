@@ -25,10 +25,11 @@ package "PPFGDataset.1.0.0 Entity" <<rectangle>>
    "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
    "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
    "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   class "VerticalCRS" <<reference-data>>
-   "AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
-   class "HorizontalCRS" <<reference-data>>
-   "AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+   class "CoordinateReferenceSystem" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCrsID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCrsID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCoordRefSystemID"
    abstract class "AbstractGeoContext" <<abstract>>
    abstract class "AbstractGeoPoliticalContext" <<abstract>>
    class "GeoPoliticalEntity" <<master-data>>
@@ -91,6 +92,7 @@ package "PPFGDataset.1.0.0 Entity" <<rectangle>>
    "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
    class "UnitQuantity" <<reference-data>>
    "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   class "VerticalCRS" <<reference-data>>
    "Well" --> "1" "VerticalCRS" : "DefaultVerticalCRSID"
    abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "Well" *-- "*" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements"

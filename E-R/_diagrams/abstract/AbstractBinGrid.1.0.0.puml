@@ -19,10 +19,11 @@ package "AbstractBinGrid.1.0.0 Entity" <<rectangle>>
    "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
    "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
    "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   class "VerticalCRS" <<reference-data>>
-   "AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
-   class "HorizontalCRS" <<reference-data>>
-   "AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+   class "CoordinateReferenceSystem" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCrsID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCrsID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCoordRefSystemID"
    "AbstractBinGrid" *-- "*" "AbstractCoordinates" : "ABCDBinGridLocalCoordinates"
    "AbstractBinGrid" *-- "1" "AbstractSpatialLocation" : "ABCDBinGridSpatialLocation"
 }

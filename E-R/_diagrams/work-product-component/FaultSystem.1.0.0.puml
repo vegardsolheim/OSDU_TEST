@@ -25,10 +25,11 @@ package "FaultSystem.1.0.0 Entity" <<rectangle>>
    "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
    "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
    "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   class "VerticalCRS" <<reference-data>>
-   "AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
-   class "HorizontalCRS" <<reference-data>>
-   "AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+   class "CoordinateReferenceSystem" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCrsID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCrsID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCoordRefSystemID"
    abstract class "AbstractGeoContext" <<abstract>>
    abstract class "AbstractGeoPoliticalContext" <<abstract>>
    class "GeoPoliticalEntity" <<master-data>>
@@ -68,6 +69,7 @@ package "FaultSystem.1.0.0 Entity" <<rectangle>>
    "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
    "FaultSystem" *-- "1" "AbstractWPCGroupType" : "allOf"
    "FaultSystem" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "HorizontalCRS" <<reference-data>>
    "FaultSystem" --> "1" "HorizontalCRS" : "HorizontalCRSID"
    class "SeismicBinGrid" <<work-product-component>>
    "FaultSystem" --> "1" "SeismicBinGrid" : "BinGridID"

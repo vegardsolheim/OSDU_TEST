@@ -1,0 +1,366 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/CoordinateReferenceSystem.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CoordinateReferenceSystem",
+  "description": "Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, EPSG standard number is available via the   \"description\": \"Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "NameSpace": {
+          "title": "CRS NameSpace",
+          "description": "The namespace or authority name governing this CRS definition, e.g. EPSG for contents from the EPSG Geodetic Parameter Set.",
+          "type": "string"
+        },
+        "InformationSource": {
+          "title": "CRS InformationSource",
+          "description": "The InformationSource providing the CRS definition if different from AttributionAuthority.",
+          "type": "string"
+        },
+        "RevisionDate": {
+          "title": "CRS Revision Date",
+          "description": "The revision date of this CRS.",
+          "type": "string",
+          "format": "date-time"
+        },
+        "Kind": {
+          "title": "CRS Kind",
+          "description": "The kind of CRS, e.g. bound, compound, derived, engineering, geocentric, geographic 2D, geographic 3D, projected, vertical.",
+          "type": "string"
+        },
+        "CodeAsNumber": {
+          "title": "Code (int32)",
+          "type": "integer",
+          "format": "int32",
+          "description": "The code as number as opposed to the Code defined as a string."
+        },
+        "CoordinateReferenceSystemType": {
+          "type": "string",
+          "title": "CRS Type",
+          "description": "The type of coordinate reference system. This is an enumeration of concrete sub-types.",
+          "enum": [
+            "BoundCoordRefSystem",
+            "CompoundCoordRefSystem",
+            "DerivedCoordRefSystem",
+            "EngineeringCoordRefSystem",
+            "GeographicCoordRefSystem",
+            "ProjectedCoordRefSystem",
+            "VerticalCoordRefSystem"
+          ]
+        },
+        "HorizontalCrs": {
+          "title": "Horizontal CRS",
+          "description": "The horizontal CRS reference of a CompoundCoordRefSystem. Only populated for CoordinateReferenceSystemType==CompoundCoordRefSystem.",
+          "type": "object",
+          "properties": {
+            "Code": {
+              "title": "Horizontal CRS Code",
+              "type": "integer",
+              "format": "int32",
+              "description": "Horizontal CRS code number."
+            },
+            "Name": {
+              "title": "Horizontal CRS Name.",
+              "type": "string",
+              "description": "The name of the HorizontalCrs."
+            },
+            "HorizontalCrsID": {
+              "title": "Horizontal CRS ID",
+              "type": "string",
+              "description": "The relationship to the HorizontalCrs.",
+              "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$"
+            }
+          }
+        },
+        "VerticalCrs": {
+          "title": "Vertical CRS",
+          "description": "The vertical CRS reference of a CompoundCoordRefSystem. Only populated for CoordinateReferenceSystemType==CompoundCoordRefSystem.",
+          "type": "object",
+          "properties": {
+            "Code": {
+              "title": "Vertical CRS Code",
+              "type": "integer",
+              "format": "int32",
+              "description": "Vertical CRS code number."
+            },
+            "Name": {
+              "title": "Vertical CRS Name.",
+              "type": "string",
+              "description": "The name of the VerticalCrs."
+            },
+            "HorizontalCrsID": {
+              "title": "Vertical CRS ID",
+              "type": "string",
+              "description": "The relationship to the VerticalCrs.",
+              "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$"
+            }
+          }
+        },
+        "BaseCrs": {
+          "title": "Base CRS",
+          "description": "The Base CRS reference of a BoundCoordRefSystem. Only populated for CoordinateReferenceSystemType==BoundCoordRefSystem.",
+          "type": "object",
+          "properties": {
+            "Code": {
+              "title": "Base CRS Code",
+              "type": "integer",
+              "format": "int32",
+              "description": "Base CRS code number."
+            },
+            "Name": {
+              "title": "Base CRS Name.",
+              "type": "string",
+              "description": "The name of the BaseCrs."
+            },
+            "BaseCrsID": {
+              "title": "Base CRS ID",
+              "type": "string",
+              "description": "The relationship to the BaseCrs.",
+              "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$"
+            }
+          }
+        },
+        "Transformation": {
+          "title": "Bound Transformation",
+          "description": "The Transformation bound to the BaseCRS in a BoundCoordRefSystem. Only populated for CoordinateReferenceSystemType==BoundCoordRefSystem.",
+          "type": "object",
+          "properties": {
+            "Code": {
+              "title": "Transformation Code",
+              "type": "integer",
+              "format": "int32",
+              "description": "Transformation code number."
+            },
+            "Name": {
+              "title": "Transformation Name.",
+              "type": "string",
+              "description": "The name of the Transformation."
+            }
+          }
+        },
+        "Datum": {
+          "title": "Datum",
+          "description": "The datum of a this CoordRefSystem. Only populated for CoordinateReferenceSystemType in [GeographicCoordRefSystem, VerticalCoordRefSystem, EngineeringCoordRefSystem].",
+          "type": "object",
+          "properties": {
+            "Code": {
+              "title": "Datum Code",
+              "type": "integer",
+              "format": "int32",
+              "description": "Datum code number."
+            },
+            "Name": {
+              "title": "Datum Name.",
+              "type": "string",
+              "description": "The name of the Datum."
+            }
+          }
+        },
+        "DatumEnsemble": {
+          "title": "DatumEnsemble",
+          "description": "The DatumEnsemble for the CoordRefSystem's datum. Only populated for GeographicCoordRefSystem.",
+          "type": "object",
+          "properties": {
+            "Code": {
+              "title": "DatumEnsemble Code",
+              "type": "integer",
+              "format": "int32",
+              "description": "DatumEnsemble code number."
+            },
+            "Name": {
+              "title": "DatumEnsemble Name.",
+              "type": "string",
+              "description": "The name of the DatumEnsemble."
+            }
+          }
+        },
+        "GeoidModels": {
+          "title": "GeoidModels",
+          "description": "The GeoidModels for the VerticalCoordRefSystem. Only populated for VerticalCoordRefSystem.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "Code": {
+                "title": "GeoidModel Code",
+                "type": "integer",
+                "format": "int32",
+                "description": "GeoidModel code number."
+              },
+              "Name": {
+                "title": "GeoidModel Name.",
+                "type": "string",
+                "description": "The name of the GeoidModel."
+              }
+            }
+          }
+        },
+        "VelocityModels": {
+          "title": "VelocityModels",
+          "description": "The VelocityModels for the VerticalCoordRefSystem. Only populated for VerticalCoordRefSystem.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "Code": {
+                "title": "VelocityModels Code",
+                "type": "integer",
+                "format": "int32",
+                "description": "VelocityModels code number."
+              },
+              "Name": {
+                "title": "VelocityModels Name.",
+                "type": "string",
+                "description": "The name of the VelocityModels."
+              }
+            }
+          }
+        },
+        "Projection": {
+          "title": "Projection",
+          "description": "The projection of a ProjectedCoordRefSystem. Only populated for CoordinateReferenceSystemType==ProjectedCoordRefSystem.",
+          "type": "object",
+          "properties": {
+            "Code": {
+              "title": "Projection Code",
+              "type": "integer",
+              "format": "int32",
+              "description": "Projection code number."
+            },
+            "Name": {
+              "title": "Projection Name.",
+              "type": "string",
+              "description": "The name of the projection."
+            }
+          }
+        },
+        "BaseCoordRefSystem": {
+          "title": "Base CRS",
+          "description": "The base geographic CRS of this projected CRS. Only populated for CoordinateReferenceSystemType==ProjectedCoordRefSystem.",
+          "type": "object",
+          "properties": {
+            "Code": {
+              "title": "Base CRS Code",
+              "type": "integer",
+              "format": "int32",
+              "description": "Base CRS code number."
+            },
+            "Name": {
+              "title": "Base CRS Name.",
+              "type": "string",
+              "description": "The name of the base CRS."
+            },
+            "BaseCoordRefSystemID": {
+              "title": "BaseCoordRefSystem ID",
+              "type": "string",
+              "description": "The relationship to the BaseCoordRefSystem.",
+              "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$"
+            }
+          }
+        },
+        "Usage": {
+          "title": "Usage",
+          "description": "Contextual information about scope and extent/area of use.",
+          "type": "object",
+          "properties": {
+            "Code": {
+              "title": "Usage Code",
+              "type": "integer",
+              "format": "int32",
+              "description": "Usage code number."
+            },
+            "Name": {
+              "title": "Usage Name.",
+              "type": "string",
+              "description": "The name of the Usage."
+            },
+            "Extent": {
+              "title": "Extent",
+              "description": "Extent or area of use information.",
+              "type": "object",
+              "properties": {
+                "Code": {
+                  "title": "Extent Code",
+                  "type": "integer",
+                  "format": "int32",
+                  "description": "Extent code number."
+                },
+                "Name": {
+                  "title": "Extent Name.",
+                  "type": "string",
+                  "description": "The name of the Extent."
+                },
+                "Description": {},
+                "BoundingBoxSouthBoundLatitude": {
+                  "title": "South Latitude",
+                  "description": "Southern latitude limit of the bounding box in degrees based on WGS 84",
+                  "type": "number"
+                },
+                "BoundingBoxWestBoundLongitude": {
+                  "title": "Wast Longitude",
+                  "description": "Western latitude limit of the bounding box in degrees based on WGS 84",
+                  "type": "number"
+                },
+                "BoundingBoxEastBoundLongitude": {
+                  "title": "East Longitude",
+                  "description": "Eastern latitude limit of the bounding box in degrees based on WGS 84",
+                  "type": "number"
+                },
+                "BoundingBoxNorthBoundLatitude": {
+                  "title": "North Latitude",
+                  "description": "Northern latitude limit of the bounding box in degrees based on WGS 84",
+                  "type": "number"
+                }
+              }
+            },
+            "Scope": {
+              "title": "Scope",
+              "description": "",
+              "type": "object",
+              "properties": {
+                "Code": {
+                  "title": "Scope Code",
+                  "type": "integer",
+                  "format": "int32",
+                  "description": "Scope code number."
+                },
+                "Name": {
+                  "title": "Scope Name.",
+                  "type": "string",
+                  "description": "The name of the Scope."
+                }
+              }
+            }
+          }
+        },
+        "CoordSys": {
+          "title": "Coordinate System",
+          "description": "The coordinate system defining the dimension and individual axes used by the CRS.",
+          "type": "object",
+          "properties": {
+            "Code": {
+              "title": "Coordinate System Code",
+              "type": "integer",
+              "format": "int32",
+              "description": "Coordinate System code number."
+            },
+            "Name": {
+              "title": "Coordinate System Name.",
+              "type": "string",
+              "description": "The name of the Coordinate System."
+            }
+          }
+        },
+        "PersistableReference": {
+          "title": "Persistable Reference",
+          "description": "Used for export and actionable instructions to a conversion/transformation engine. It is initially based on Esri well-known text (WKT). Eventually, when Esri WKT are convertible into ISO WKT and vice versa, the definition can be replaced by https://proj.org/schemas/v0.2/projjson.schema.json.",
+          "type": "string"
+        }
+      }
+    }
+  ]
+}
