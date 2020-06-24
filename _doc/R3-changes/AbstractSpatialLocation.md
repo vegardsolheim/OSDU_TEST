@@ -41,7 +41,43 @@ The changes are based on an analysis prepared by Thomas Gehrmann published on
 ## E-R diagram for `AbstractSpatialLocation`
 ![](../../E-R/_diagrams/abstract/AbstractSpatialLocation.1.0.0.png)
 
-## Open Questions
+# CoordinateReferenceSystem
+We need a bridge head to integrate with an EPSG repository - currently assumed to be outside
+of OSDU. The current types 
+* [HorizontalCRS](../../Authoring/reference-data/HorizontalCRS.1.0.0.json) and
+* [VerticalCRS](../../Authoring/reference-data/VerticalCRS.1.0.0.json) 
+
+carry no contents, except code and name. This is not enough to feed the spatial engines.
+Therefore the CoordinateReferenceSystem type has been created, which aims to serve the 
+generalization CoordinateReferenceSystem in EPSG terms.
+
+At the moment all top-level properties of the specializations are aggregated. Only the 
+relevant properties are populated depending on the `CoordinateReferenceSystemType`, which 
+is enumerated to be: 
+* `BoundCoordRefSystem`
+* `CompoundCoordRefSystem`
+* `DerivedCoordRefSystem`
+* `EngineeringCoordRefSystem`
+* `GeographicCoordRefSystem`
+* `ProjectedCoordRefSystem`
+* `VerticalCoordRefSystem`
+
+The type names are derived from the EPSG beta API, https://beta-api.epsg.org/api/swagger/ui/index#/.
+The `CoordinateReferenceSystem` schema is documented here:
+* [Documentation markdown](../../E-R/reference-data/CoordinateReferenceSystem.1.0.0.md)
+* [Authored schema](../../Authoring/reference-data/CoordinateReferenceSystem.1.0.0.json)
+
+An example record (what would be in the `Data` block) - the "ED50 / UTM zone 31N" - is provided 
+[here](CRS_23031_example.json). Relationships are navigable, provided they are filled in,
+e.g. for this projected CRS the relationship to the base CRS 4230.
+
+![](../../E-R/_diagrams/reference-data/CoordinateReferenceSystem.1.0.0.png)
+
+
+# Open Questions
+* Is the CoordinateReferenceSystem bridge to the EPSG repository good enough? The answer is 
+  assumed yes because _references_ to `CoordinateReferenceSystem` go via an OSDU ID. The level 
+  of detail _behind_ the top-level `CoordinateReferenceSystem` is hidden, e.g. Ellipsoid, etc.
 * Contrary to the recommendation in the 
   [analysis](https://opensdu.slack.com/files/ULQSRA3CK/F012SQ1MHL7/spatialgeometry.pdf) the 
   `SpatialLocationCoordinatesDate` has not been moved into the `AbstractAnyCrsFeatureCollection`. 
