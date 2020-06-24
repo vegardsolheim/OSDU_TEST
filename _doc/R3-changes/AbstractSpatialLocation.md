@@ -1,10 +1,15 @@
+[[_TOC_]]
+
 # AbstractSpatialLocation
 
 The changes are based on an analysis prepared by Thomas Gehrmann published on 
 [OSDU's Slack channel for geomatics](https://opensdu.slack.com/files/ULQSRA3CK/F012SQ1MHL7/spatialgeometry.pdf).
 
 ## Changes
-1. added the GeoJSON schema as `AbstracteFeatureCollection` 
+1. Added to `CoordinateReferenceSystem` as a reference type 
+  ([markdown](../../E-R/reference-data/CoordinateReferenceSystem.1.0.0.md), 
+  [schema](../../Authoring/reference-data/CoordinateReferenceSystem.1.0.0.json))
+1. added the GeoJSON schema as `AbstractFeatureCollection` 
   ([markdown](../../E-R/abstract/AbstractFeatureCollection.1.0.0.md),
   [schema](../../Authoring/abstract/AbstractFeatureCollection.1.0.0.json))
 1. added a non-WGS 84 GeoJSON version as `AbstractAnyCrsFeatureCollection` 
@@ -13,11 +18,14 @@ The changes are based on an analysis prepared by Thomas Gehrmann published on
 1. Changes to `AbstractSpatialLocation` 
   ([markdown](../../E-R/abstract/AbstractSpatialLocation.1.0.0.md), 
   [schema](../../Authoring/abstract/AbstractSpatialLocation.1.0.0.json)):
-    1. add two new properties to `AbstractSpatialLocation`:
+    1. add new properties to `AbstractSpatialLocation`:
        1. `OriginalCoordinates` referring to `AbstractAnyCrsFeatureCollection` to hold data in
            their original spatial context;
        1. `Wgs84Coordinates` referring to `AbstractFeatureCollection` to hold normalized
            coordinates.
+       1. `CoordinateRefernecSystemID` referring to `CoordinateReferenceSystem`, which 
+           is a member of the new reference catalog type (the CRS catalog). This replaces the 
+           explicit `HorizontalCRSID` and `VerticalCRSID`.  
     2. Remove the following properties
        1. `Elevation` - this single value is covered by the 3rd dimension of the 
           `OriginalCoordinates` or
@@ -27,6 +35,8 @@ The changes are based on an analysis prepared by Thomas Gehrmann published on
           `Wgs84Coordinates`.
        1. `HeightAboveGroundLevelUOMID` - this reference is covered by 
           `OriginalCoordinates.persistableReferenceUnitZ`
+       1. `HorizontalCRSID` - superseded by `CoordinateRefernecSystemID`.
+       1. `VerticalCRSID` - superseded by `CoordinateRefernecSystemID`.
       
 ## E-R diagram for `AbstractSpatialLocation`
 ![](../../E-R/_diagrams/abstract/AbstractSpatialLocation.1.0.0.png)
@@ -52,5 +62,4 @@ The changes are based on an analysis prepared by Thomas Gehrmann published on
   elevation?
 * Height versus elevation: Is is acceptable to require that the 3rd coordinate (vertical) is 
   in reference to the vertical CRS in the compound CRS associated with the geometry? This is
-  carried conversion-ready in the `AbstractAnyCrsFeatureCollection.persistableReferenceCRS` and
-  as catalog reference in `VerticalCRSID`.  
+  carried conversion-ready in the `AbstractAnyCrsFeatureCollection.persistableReferenceCRS`?.  

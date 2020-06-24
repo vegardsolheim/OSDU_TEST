@@ -37,6 +37,7 @@ package "AbstractFacilityVerticalMeasurement.1.0.0 Entity" <<rectangle>>
    class "CoordinateReferenceSystem" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCrsID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCrsID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCrsID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCoordRefSystemID"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"

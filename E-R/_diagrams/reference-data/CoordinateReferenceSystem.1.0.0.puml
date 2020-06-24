@@ -19,6 +19,7 @@ package "CoordinateReferenceSystem.1.0.0 Entity" <<rectangle>>
    "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
    "CoordinateReferenceSystem" *-- "1" "AbstractReferenceType" : "allOf"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCrsID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCrsID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCrsID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCoordRefSystemID"
 }

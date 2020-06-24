@@ -28,6 +28,7 @@ package "SeismicBinGrid.1.0.0 Entity" <<rectangle>>
    class "CoordinateReferenceSystem" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCrsID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCrsID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCrsID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCoordRefSystemID"
    abstract class "AbstractGeoContext" <<abstract>>

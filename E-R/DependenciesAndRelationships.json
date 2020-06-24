@@ -996,7 +996,7 @@
       },
       {
         "cardinality": "1",
-        "name": "HorizontalCrsID",
+        "name": "VerticalCrsID",
         "targetEntity": "CoordinateReferenceSystem",
         "targetGroup": "reference-data",
         "type": "relation"
