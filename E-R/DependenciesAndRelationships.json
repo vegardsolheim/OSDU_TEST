@@ -1513,6 +1513,22 @@
       }
     ]
   },
+  "LineageRelationshipType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "LineageRelationshipType",
+    "group": "reference-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "LinerType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -2192,22 +2208,6 @@
       "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "QuantitativeAccuracyBand",
-    "group": "reference-data",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "RelationshipType.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "RelationshipType",
     "group": "reference-data",
     "relations": [
       {

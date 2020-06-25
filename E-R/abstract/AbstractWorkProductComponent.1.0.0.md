@@ -216,8 +216,8 @@ GeoContexts[].GeoTypeID &rarr; [ProspectType](../reference-data/ProspectType.1.0
 SubmitterName| |string|optional|Submitter Name|me of the person that first submitted the work product component to OSDU|(No pattern)|(No format)|(No example)
 BusinessActivities[]| |string|optional|Business Activities|Business Activity|(No pattern)|(No format)|(No example)
 AuthorIDs[]| |string|optional|Author I Ds|Array of Authors' names of the work product component.  Could be a person or company entity.|(No pattern)|(No format)|(No example)
-LineageAssertions[].ID| |string|optional|Id|(No description)|^srn:<namespace>:[A-Za-z-]+\/[A-Za-z0-9]+:[^:]+:[0-9]*$|(No format)|(No example)
-LineageAssertions[].RelationshipType &rarr; [RelationshipType](../reference-data/RelationshipType.1.0.0.md)| |string|optional|Relationship Type|(No description)|^srn:&lt;namespace&gt;:reference-data\/RelationshipType:[^:]+:[0-9]*$ &rarr; [RelationshipType](../reference-data/RelationshipType.1.0.0.md)|(No format)|(No example)
+LineageAssertions[].ID| |string|optional|Id|The object reference identifying the DIRECT, INDIRECT, REFERENCE dependency.|^srn:<namespace>:[A-Za-z-]+\/[A-Za-z0-9]+:[^:]+:[0-9]*$|(No format)|(No example)
+LineageAssertions[].LineageRelationshipType &rarr; [LineageRelationshipType](../reference-data/LineageRelationshipType.1.0.0.md)| |string|optional|Lineage Relationship Type|Used by LineageAssertion to describe the nature of the line of descent of a work product component from a prior Resource, such as DIRECT, INDIRECT, REFERENCE.  It is not for proximity (number of nodes away), it is not to cover all the relationships in a full ontology or graph, and it is not to describe the type of activity that created the asserting WPC.  LineageAssertion does not encompass a full provenance, process history, or activity model.|^srn:&lt;namespace&gt;:reference-data\/LineageRelationshipType:[^:]+:[0-9]*$ &rarr; [LineageRelationshipType](../reference-data/LineageRelationshipType.1.0.0.md)|(No format)|(No example)
  
 [Back to Overview README](../README.md)
  

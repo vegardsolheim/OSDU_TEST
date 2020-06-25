@@ -70,17 +70,20 @@
     },
     "LineageAssertions": {
       "type": "array",
-      "description": "Defines relationships with other objects upon which the work product depends.",
+      "description": "Defines relationships with other objects (any kind of Resource) upon which this work product depends.  The assertion is directed only from the asserting WP to ancestor objects, not children.  It should not be used to refer to files or artefacts within the WP -- the association within the WP is sufficient and Artefacts are actually children of the main WP file. They should be recorded in the Data.Artefacts[] array.",
       "items": {
         "type": "object",
+        "title": "LineageAssertion",
         "properties": {
           "ID": {
             "type": "string",
+            "description": "The object reference identifying the DIRECT, INDIRECT, REFERENCE dependency.",
             "pattern": "^srn:<namespace>:[A-Za-z-]+\\/[A-Za-z0-9]+:[^:]+:[0-9]*$"
           },
-          "RelationshipType": {
+          "LineageRelationshipType": {
             "type": "string",
-            "pattern": "^srn:<namespace>:reference-data\\/RelationshipType:[^:]+:[0-9]*$"
+            "description": "Used by LineageAssertion to describe the nature of the line of descent of a work product from a prior Resource, such as DIRECT, INDIRECT, REFERENCE.  It is not for proximity (number of nodes away), it is not to cover all the relationships in a full ontology or graph, and it is not to describe the type of activity that created the asserting WP.  LineageAssertion does not encompass a full provenance, process history, or activity model.",
+            "pattern": "^srn:<namespace>:reference-data\\/LineageRelationshipType:[^:]+:[0-9]*$"
           }
         }
       }
