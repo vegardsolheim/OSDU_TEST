@@ -1,16 +1,16 @@
-# RelationshipType
-Describes the role a resource plays as it is related to another resource through Lineage Assertion, such as PREDECESSOR, SOURCE, or REFERENCE.
-* Link to [Authoring Schema RelationshipType.1.0.0](../../Authoring/reference-data/RelationshipType.1.0.0.json)
-* Link to [Generated Schema RelationshipType.1.0.0](../../Generated/reference-data/RelationshipType.1.0.0.json)
+# LineageRelationshipType
+Used by LineageAssertion to describe the nature of the line of descent of a work product component from a prior Resource, such as DIRECT, INDIRECT, REFERENCE.  It is not for proximity (number of nodes away), it is not to cover all the relationships in a full ontology or graph, and it is not to describe the type of activity that created the asserting Work Product or Work Product Component.  LineageAssertion does not encompass a full provenance, process history, or activity model.
+* Link to [Authoring Schema LineageRelationshipType.1.0.0](../../Authoring/reference-data/LineageRelationshipType.1.0.0.json)
+* Link to [Generated Schema LineageRelationshipType.1.0.0](../../Generated/reference-data/LineageRelationshipType.1.0.0.json)
  
 [Back to Overview README](../README.md)
  
-## Table of RelationshipType Properties (Version 1.0.0)
+## Table of LineageRelationshipType Properties (Version 1.0.0)
  
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----
-ID| |string|required|Entity ID|The SRN which identifies this OSDU resource object without version.|^srn:&lt;namespace&gt;:reference-data\/RelationshipType:[^:]+$ &rarr; [RelationshipType](RelationshipType.1.0.0.md)|(No format)|srn:&lt;namespace&gt;:reference-data/RelationshipType:ea84af16-4bfc-54dd-9b20-408eab8d69c9
-Kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.|^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$|(No format)|namespace:osdu:RelationshipType:2.7.112
+ID| |string|required|Entity ID|The SRN which identifies this OSDU resource object without version.|^srn:&lt;namespace&gt;:reference-data\/LineageRelationshipType:[^:]+$ &rarr; [LineageRelationshipType](LineageRelationshipType.1.0.0.md)|(No format)|srn:&lt;namespace&gt;:reference-data/LineageRelationshipType:b127ef30-5e25-5c64-a256-6e7536a0a4a3
+Kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.|^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$|(No format)|namespace:osdu:LineageRelationshipType:2.7.112
 GroupType| |const string|required|Group Type|The OSDU GroupType assigned to this resource object.|reference-data|(No format)|reference-data
 Version| |number|required|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|1831253916104085
 ACL.Owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record.|(No pattern)|(No format)|(No example)
@@ -51,9 +51,9 @@ Data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractRefer
 [Back to Overview README](../README.md)
  
  
-# E-R Diagram RelationshipType
+# E-R Diagram LineageRelationshipType
  
-![RelationshipType.1.0.0](../_diagrams/reference-data/RelationshipType.1.0.0.png)
+![LineageRelationshipType.1.0.0](../_diagrams/reference-data/LineageRelationshipType.1.0.0.png)
  
  
 [Back to Overview README](../README.md)
