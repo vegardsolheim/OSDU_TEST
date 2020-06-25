@@ -7,17 +7,17 @@ skinparam class {
     BackgroundColor<<error>> Red
     packageStyle rectangle
 }
-package "RelationshipType.1.0.0 Entity" <<rectangle>>
+package "LineageRelationshipType.1.0.0 Entity" <<rectangle>>
 {
-   class "RelationshipType" <<reference-value>>
-   note top of "RelationshipType" : Class evaluated\nin this E-R diagram
+   class "LineageRelationshipType" <<reference-value>>
+   note top of "LineageRelationshipType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
    class "Organisation" <<master-data>>
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
    "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
-   "RelationshipType" *-- "1" "AbstractReferenceType" : "allOf"
+   "LineageRelationshipType" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>
