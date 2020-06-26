@@ -49,6 +49,16 @@ frame of reference context is carried forward.
    frame of reference is incomplete: fail the normalization
    
 # Implementation [Proposal]
+## Overview
+![Sketch](FrameOfReference.png)
+1. Schemas contain tags, which identity properties, which are subject to frame of 
+   reference conversion. The __Normalizer__ consumes the tags to ensure completeness.
+1. The record contains a `FrameOfReference` block outside the Data block, which aggregates 
+   the Frame of reference definitions. The definitions 
+   ([AbstractMetaItem](../../E-R/abstract/AbstractMetaItem.1.0.0.md)) link to the record
+   property names and provide the self-contained `PersistableReference` string.
+1. Comparison with the schema's property tags, it is possible to report missing
+   items in the `FrameOfReference`.
 
 ### Property Tagging
 Properties, which are subject to frame of reference conversions are marked.
@@ -140,4 +150,4 @@ With this schema the record value example
 enables the __Normalizer__ find the relevant Frame of Reference information in the 
 _and_ validate that enough context is provided.
 
-
+### `FrameOfReference` Block
