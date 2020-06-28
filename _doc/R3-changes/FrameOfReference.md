@@ -51,8 +51,8 @@ frame of reference context is carried forward.
 # Implementation [Proposal]
 ## Overview
 ![Sketch](FrameOfReference.png)
-1. Schemas contain tags, which identity properties, which are subject to frame of 
-   reference conversion. The __Normalizer__ consumes the tags to ensure completeness.
+1. Schemas contain tags, which identify properties that are subject to frame of 
+   reference conversions. The __Normalizer__ consumes the tags to ensure completeness.
 1. The record contains a `FrameOfReference` block outside the Data block, which aggregates 
    the Frame of reference definitions. The definitions 
    ([AbstractMetaItem](../../E-R/abstract/AbstractMetaItem.1.0.0.md)) link to the record
@@ -68,21 +68,27 @@ the `x-osdu-frame-of-reference`:
   * The value provides the [UnitQuantity](../../E-R/reference-data/UnitQuantity.1.0.0.md) 
     constraint.
   * Unconstrained properties are tagged with<br>
-    `"x-osdu-frame-of-reference": "UOM:ANY_UNIT_QUANTITY"`
+    `"x-osdu-frame-of-reference": "UOM:"`
 * Coordinate Reference System
   * The property is tagged by<br>
-    `"x-osdu-frame-of-reference": "CRS"` for structured spatial structures.
-  * Not relevant to OSDU schemas: native schemas may carry coordinates as individual
-    properties. In this case the tagging identifies the axis:
-    * `"x-osdu-frame-of-reference": "CRS:X"` for first coordinate, e.g.. X, East, Longitude. 
+    `"x-osdu-frame-of-reference": "CRS"` for structured spatial structures, e.g.
+    `AbstractAnyCrsFeatureCollection` (see work in progress in
+    [AbstractSpatialLocation branch](https://gitlab.opengroup.org/osdu/data-definitions/schema/-/blob/AbstractSpatialLocation/E-R/abstract/AbstractAnyCrsFeatureCollection.1.0.0.md)).
+  * Not so much relevant to OSDU schemas: native schemas may carry coordinates as 
+    individual properties. In this case the tagging identifies the axis:
+    * `"x-osdu-frame-of-reference": "CRS:X"` for first coordinate, e.g.. 
+      X, East, Longitude. 
       __Note:__ The unit is implicitly defined via the CRS.
-    * `"x-osdu-frame-of-reference": "CRS:Y"` for second coordinate, e.g. Y, North, Latitude.
+    * `"x-osdu-frame-of-reference": "CRS:Y"` for second coordinate, e.g. 
+      Y, North, Latitude.
       __Note:__ The unit is implicitly defined via the CRS.
-    * `"x-osdu-frame-of-reference": "CRS:Z-Elevation"` for third coordinate, elevation 
+    * `"x-osdu-frame-of-reference": "CRS:Z-Elevation"` for the third 
+      coordinate as elevation 
       (upwards positive). __Note:__ The unit is implicitly defined via 
       the CRS if the CRS is a 3D. For 2D CRSs the Z-unit can be declared 
       via a separate `Unit` item in the record.
-    * `"x-osdu-frame-of-reference": "CRS:Z-Depth"` for third coordinate, depth 
+    * `"x-osdu-frame-of-reference": "CRS:Z-Depth"` for the third coordinate
+      as depth 
       (downwards positive). __Note:__ The unit is implicitly defined via 
       the CRS if the CRS is a 3D. For 2D CRSs the Z-unit can be declared 
       via a separate `Unit` item in the record.
@@ -96,9 +102,9 @@ the `x-osdu-frame-of-reference`:
     must be declared in the record with a `Unit` item in addition
     to the `AzimuthReference`.
  
- The tags added to the schema are later combined with the record level 
+ The tags added to the schema are later associated with the record level 
  FrameOfReference definitions to let the __Normalizer__ perform the 
- normalization work.
+ normalization work and validate completeness.
  
  #### Example 1: Tagged Schema
  ```json
