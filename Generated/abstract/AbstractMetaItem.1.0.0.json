@@ -17,18 +17,19 @@
           "title": "UOM Unit Symbol",
           "description": "The unit symbol or name of the unit.",
           "type": "string",
-          "example": "ftUS"
+          "example": "ft[US]"
         },
         "PersistableReference": {
           "title": "UOM Persistable Reference",
           "description": "The self-contained, persistable reference string uniquely identifying the Unit.",
           "type": "string",
-          "example": "{\"scaleOffset\":{\"scale\":0.3048006096012192,\"offset\":0.0},\"symbol\":\"ftUS\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}"
+          "example": "{\"abcd\":{\"a\":0.0,\"b\":1200.0,\"c\":3937.0,\"d\":0.0},\"symbol\":\"ft[US]\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}"
         },
         "UnitOfMeasureID": {
           "description": "SRN to unit of measure reference.",
           "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
+          "example": "srn:<namespace>:reference-data/UnitOfMeasure:Energistics_UoM_ftUS:"
         },
         "PropertyNames": {
           "title": "UOM Property Names",
@@ -72,7 +73,8 @@
         "CoordinateReferenceSystemID": {
           "description": "SRN to CRS reference.",
           "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
+          "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:EPSG=32615:"
         },
         "PropertyNames": {
           "title": "CRS Property Names",
@@ -80,7 +82,7 @@
           "type": "array",
           "example": [
             "KickOffPosition.X",
-            "KickOffPosition.Z"
+            "KickOffPosition.Y"
           ],
           "items": {
             "type": "string"
