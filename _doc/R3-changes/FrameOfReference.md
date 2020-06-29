@@ -301,7 +301,8 @@ Example in words:
    `FrameOfReference`, which means the definition can be externalized.
    This can be achieved by creating reference-data type, e.g.
    `reference-data/FrameOfReference.1.0.0` and create an alternative 
-   reference from AbstractResource, as described below:
+   reference from [AbstractResource](../../Templates/_TemplatesUsedByScripts/AbstractResource.json), 
+   as described below:
    
 ```json
 {
