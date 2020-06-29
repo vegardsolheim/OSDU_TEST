@@ -297,6 +297,28 @@ Example in words:
    `FrameOfReference` but introduces the risk that the references 
    become unresolvable during data sharing.
 1. The `FrameOfReference` definition allows maximum flexibility and 
-variability. Often data sources deliver data in a consistent 
-`FrameOfReference`, which means the definition can be externalized.
+   variability. Often data sources deliver data in a consistent 
+   `FrameOfReference`, which means the definition can be externalized.
+   This can be achieved by creating reference-data type, e.g.
+   `reference-data/FrameOfReference.1.0.0` and create an alternative 
+   reference from AbstractResource, as described below:
+   
+```json
+{
+    "FrameOfReference": {
+      "description": "The meta data section linking the named properties to self-contained definitions. If this property is empty, the FrameOfReferenceID property must be populated.",
+      "title": "Frame of Reference Meta Data",
+      "type": "array",
+      "items": {
+        "$ref": "../abstract/AbstractMetaItem.1.0.0.json"
+      }
+    },
+    "FrameOfReferenceID": {
+      "description": "In case of shared FrameOfReference definitions, this reference identifies the record ID containing the FrameOfReference definition to be applied to this record. If this property is empty or absent, the FrameOfReference array must be populated.",
+      "title": "FrameOfReference ID",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/FrameOfReference:[^:]+:[0-9]*$"
+    }
+}
+```
 
