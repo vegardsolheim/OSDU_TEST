@@ -70,6 +70,10 @@
           "type": "number",
           "description": "Reference Measured Depth used for TVD's calculation"
         },
+        "TectonicSetting": {
+          "type": "string",
+          "description": "Tectonic Scenario Setting for Planning and Pore Pressure Practitioners. Built into interpretive curves. Can be, for example 'Strike Slip'"
+        },
         "Curves": {
           "description": "Array of curve that constitutes the whole PPFG Dataset",
           "type": "array",
