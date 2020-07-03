@@ -1,9 +1,15 @@
-# Agreement
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# Agreement 
 A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data.
-* Link to [Authoring Schema Agreement.1.0.0](../../Authoring/master-data/Agreement.1.0.0.json)
-* Link to [Generated Schema Agreement.1.0.0](../../Generated/master-data/Agreement.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Link to &rarr; [Authoring Schema Agreement.1.0.0](../../Authoring/master-data/Agreement.1.0.0.json)
+* Link to &rarr; [Generated Schema Agreement.1.0.0](../../Generated/master-data/Agreement.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of Agreement Properties (Version 1.0.0)
  
@@ -34,6 +40,14 @@ PersistableReferences[].PropertyValues[]|[AbstractMetaItem.1.0.0](../abstract/Ab
 PersistableReferences[].Uncertainty|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|number|optional|Uncertainty|The uncertainty of the values measured given the unit or CRS unit.|(No pattern)|(No format)|(No example)
 Source &rarr; [Organisation](Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of Agreement Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.AgreementIdentifier| |string|optional|Agreement Identifier|Natural unique identifier of an agreement.|(No pattern)|(No format)|(No example)
 Data.AgreementName| |string|optional|Agreement Name|Familiar name of agreement.  May be a code name for highly restricted agreements.|(No pattern)|(No format)|(No example)
 Data.AgreementExternalID| |string|optional|Agreement External Id|Unique identifier of agreement in Company contracts system of record.|(No pattern)|(No format)|(No example)
@@ -48,7 +62,7 @@ Data.Terms[].StartDate| |string|optional|Start Date|The Date when the obligation
 Data.Terms[].EndDate| |string|optional|End Date|The Date when the obligation no longer needs to be fulfilled.|(No pattern)|date-time|(No example)
 Data.RestrictedResources[].ResourceID| |string|optional|Resource Id|Reference to an information Resource which is governed by the agreement.|^srn:<namespace>:[A-Za-z-]+\/[A-Za-z0-9]+:[^:]+:[0-9]+$|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram Agreement
@@ -56,5 +70,5 @@ Data.RestrictedResources[].ResourceID| |string|optional|Resource Id|Reference to
 ![Agreement.1.0.0](../_diagrams/master-data/Agreement.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

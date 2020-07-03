@@ -1,9 +1,15 @@
-# Prospect
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# Prospect 
 A named area or location, likely containing commercial deposits of a mineral, that is a candidate for extraction.  This normally means a candidate drilling location..
-* Link to [Authoring Schema Prospect.1.0.0](../../Authoring/master-data/Prospect.1.0.0.json)
-* Link to [Generated Schema Prospect.1.0.0](../../Generated/master-data/Prospect.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Link to &rarr; [Authoring Schema Prospect.1.0.0](../../Authoring/master-data/Prospect.1.0.0.json)
+* Link to &rarr; [Generated Schema Prospect.1.0.0](../../Generated/master-data/Prospect.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of Prospect Properties (Version 1.0.0)
  
@@ -34,6 +40,14 @@ PersistableReferences[].PropertyValues[]|[AbstractMetaItem.1.0.0](../abstract/Ab
 PersistableReferences[].Uncertainty|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|number|optional|Uncertainty|The uncertainty of the values measured given the unit or CRS unit.|(No pattern)|(No format)|(No example)
 Source &rarr; [Organisation](Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of Prospect Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.ProspectID| |string|optional|Prospect Id|System generated unique identifier for a Prospect.|(No pattern)|(No format)|(No example)
 Data.ProspectName| |string|optional|Prospect Name|Preferred name for a Prospect, which may or may not coincide with a well or field.|(No pattern)|(No format)|(No example)
 Data.ProspectNameAlias[].AliasName|[AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No example)
@@ -45,7 +59,26 @@ Data.ProspectDescription| |string|optional|Prospect Description|Textual descript
 Data.EffectiveDate| |string|optional|Effective Date|Date when a Prospect goes into effect.|(No pattern)|date-time|(No example)
 Data.TerminationDate| |string|optional|Termination Date|Date when a Prospect is no longer in effect.|(No pattern)|date-time|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for PropertyNameType.1.0.0
+
+
+Status: Published
+
+
+Name|Name
+-----|-----
+V0|V0
+Vnmo|Vnmo
+Vp|Vp
+Vs|Vs
+Delta|Delta
+Eta|Eta
+Epsilon|Epsilon
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram Prospect
@@ -53,5 +86,5 @@ Data.TerminationDate| |string|optional|Termination Date|Date when a Prospect is 
 ![Prospect.1.0.0](../_diagrams/master-data/Prospect.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

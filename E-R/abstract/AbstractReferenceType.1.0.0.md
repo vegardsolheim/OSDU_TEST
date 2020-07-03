@@ -1,9 +1,14 @@
-# AbstractReferenceType
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# AbstractReferenceType 
 Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types
-* Link to [Authoring Schema AbstractReferenceType.1.0.0](../../Authoring/abstract/AbstractReferenceType.1.0.0.json)
-* Link to [Generated Schema AbstractReferenceType.1.0.0](../../Generated/abstract/AbstractReferenceType.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractReferenceType.1.0.0](../../Authoring/abstract/AbstractReferenceType.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractReferenceType.1.0.0](../../Generated/abstract/AbstractReferenceType.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of AbstractReferenceType Properties (Version 1.0.0)
  
@@ -23,7 +28,7 @@ AttributionAuthority| |string|optional|Attribution Authority|Name of the authori
 AttributionPublication| |string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No example)
 AttributionRevision| |string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram AbstractReferenceType
@@ -31,5 +36,5 @@ AttributionRevision| |string|optional|Attribution Revision|The distinct instance
 ![AbstractReferenceType.1.0.0](../_diagrams/abstract/AbstractReferenceType.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

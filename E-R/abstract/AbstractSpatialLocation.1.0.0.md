@@ -1,9 +1,14 @@
-# AbstractSpatialLocation
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# AbstractSpatialLocation 
 A geographic object which can be described by a set of points.
-* Link to [Authoring Schema AbstractSpatialLocation.1.0.0](../../Authoring/abstract/AbstractSpatialLocation.1.0.0.json)
-* Link to [Generated Schema AbstractSpatialLocation.1.0.0](../../Generated/abstract/AbstractSpatialLocation.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractSpatialLocation.1.0.0](../../Authoring/abstract/AbstractSpatialLocation.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractSpatialLocation.1.0.0](../../Generated/abstract/AbstractSpatialLocation.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of AbstractSpatialLocation Properties (Version 1.0.0)
  
@@ -25,7 +30,7 @@ Elevation| |number|optional|Elevation|The elevation of the measured coordinates 
 HeightAboveGroundLevel| |number|optional|Height Above Ground Level|The height of the measured coordinates above the ground.|(No pattern)|(No format)|(No example)
 HeightAboveGroundLevelUOMID &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)| |string|optional|Height Above Ground Level Uomid|Unit of Measure for the height above ground level.|^srn:&lt;namespace&gt;:reference-data\/UnitOfMeasure:[^:]+:[0-9]*$ &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram AbstractSpatialLocation
@@ -33,5 +38,5 @@ HeightAboveGroundLevelUOMID &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasu
 ![AbstractSpatialLocation.1.0.0](../_diagrams/abstract/AbstractSpatialLocation.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -1,9 +1,16 @@
-# SeismicGeometryType
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# SeismicGeometryType 
 Standard values for the general geometrical layout of the seismic acquisition survey.  This is an hierarchical value.  The top value is like 2D, 3D, 4D, Borehole, Passive.  The second value is like NATS, WATS, Brick, Crosswell.
-* Link to [Authoring Schema SeismicGeometryType.1.0.0](../../Authoring/reference-data/SeismicGeometryType.1.0.0.json)
-* Link to [Generated Schema SeismicGeometryType.1.0.0](../../Generated/reference-data/SeismicGeometryType.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
+* Link to &rarr; [Authoring Schema SeismicGeometryType.1.0.0](../../Authoring/reference-data/SeismicGeometryType.1.0.0.json)
+* Link to &rarr; [Generated Schema SeismicGeometryType.1.0.0](../../Generated/reference-data/SeismicGeometryType.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of SeismicGeometryType Properties (Version 1.0.0)
  
@@ -34,6 +41,14 @@ PersistableReferences[].PropertyValues[]|[AbstractMetaItem.1.0.0](../abstract/Ab
 PersistableReferences[].Uncertainty|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|number|optional|Uncertainty|The uncertainty of the values measured given the unit or CRS unit.|(No pattern)|(No format)|(No example)
 Source &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of SeismicGeometryType Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No example)
 Data.NameAlias[].AliasName|[AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No example)
 Data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|^srn:&lt;namespace&gt;:reference-data\/AliasNameType:[^:]+:[0-9]*$ &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No example)
@@ -49,7 +64,23 @@ Data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractRe
 Data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No example)
 Data.ParentID &rarr; [SeismicGeometryType](SeismicGeometryType.1.0.0.md)| |string|optional|Parent Id|Resource ID of the parent geometry type in a two-level hierarchy (only one deep permitted).|^srn:&lt;namespace&gt;:reference-data\/SeismicGeometryType:[^:]+:[0-9]*$ &rarr; [SeismicGeometryType](SeismicGeometryType.1.0.0.md)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for SeismicGeometryType.1.0.0
+
+
+Status: Published
+
+
+Name
+-----
+Borehole
+2D
+3D
+4D
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram SeismicGeometryType
@@ -57,5 +88,5 @@ Data.ParentID &rarr; [SeismicGeometryType](SeismicGeometryType.1.0.0.md)| |strin
 ![SeismicGeometryType.1.0.0](../_diagrams/reference-data/SeismicGeometryType.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

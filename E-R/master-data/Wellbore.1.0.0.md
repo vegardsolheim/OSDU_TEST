@@ -1,9 +1,15 @@
-# Wellbore
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# Wellbore 
 A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.
-* Link to [Authoring Schema Wellbore.1.0.0](../../Authoring/master-data/Wellbore.1.0.0.json)
-* Link to [Generated Schema Wellbore.1.0.0](../../Generated/master-data/Wellbore.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Link to &rarr; [Authoring Schema Wellbore.1.0.0](../../Authoring/master-data/Wellbore.1.0.0.json)
+* Link to &rarr; [Generated Schema Wellbore.1.0.0](../../Generated/master-data/Wellbore.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of Wellbore Properties (Version 1.0.0)
  
@@ -34,6 +40,14 @@ PersistableReferences[].PropertyValues[]|[AbstractMetaItem.1.0.0](../abstract/Ab
 PersistableReferences[].Uncertainty|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|number|optional|Uncertainty|The uncertainty of the values measured given the unit or CRS unit.|(No pattern)|(No format)|(No example)
 Source &rarr; [Organisation](Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of Wellbore Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.FacilityID|[AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md)|string|optional|Facility Id|A system-specified unique identifier of a Facility.|(No pattern)|(No format)|(No example)
 Data.FacilityTypeID &rarr; [FacilityType](../reference-data/FacilityType.1.0.0.md)|[AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md)|string|optional|Facility Type Id|The definition of a kind of capability to perform a business function or a service.|^srn:&lt;namespace&gt;:reference-data\/FacilityType:[^:]+:[0-9]*$ &rarr; [FacilityType](../reference-data/FacilityType.1.0.0.md)|(No format)|(No example)
 Data.FacilityOperator[].FacilityOperatorOrganisationID &rarr; [Organisation](Organisation.1.0.0.md)|[AbstractFacilityOperator.1.0.0](../abstract/AbstractFacilityOperator.1.0.0.md)|string|optional|Facility Operator Organisation Id|The company that currently operates, or previously operated the facility|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](Organisation.1.0.0.md)|(No format)|(No example)
@@ -140,7 +154,22 @@ Data.GeographicBottomHoleLocation.Elevation|[AbstractSpatialLocation.1.0.0](../a
 Data.GeographicBottomHoleLocation.HeightAboveGroundLevel|[AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md)|number|optional|Height Above Ground Level|The height of the measured coordinates above the ground.|(No pattern)|(No format)|(No example)
 Data.GeographicBottomHoleLocation.HeightAboveGroundLevelUOMID &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|[AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md)|string|optional|Height Above Ground Level Uomid|Unit of Measure for the height above ground level.|^srn:&lt;namespace&gt;:reference-data\/UnitOfMeasure:[^:]+:[0-9]*$ &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for WellInterestType.1.0.0
+
+
+Status: Published
+
+
+Name|Description|AttributionAuthority|Name|Description|AttributionAuthority|Name|Description|AttributionAuthority
+-----|-----|-----|-----|-----|-----|-----|-----|-----
+Operated|Operated|OSDU|Operated|Operated|OSDU|Operated|Operated|OSDU
+Non Operated Joint Venture|Non Operated Joint Venture|OSDU|Non Operated Joint Venture|Non Operated Joint Venture|OSDU|Non Operated Joint Venture|Non Operated Joint Venture|OSDU
+Competitor|Competitor|OSDU|Competitor|Competitor|OSDU|Competitor|Competitor|OSDU
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram Wellbore
@@ -148,5 +177,5 @@ Data.GeographicBottomHoleLocation.HeightAboveGroundLevelUOMID &rarr; [UnitOfMeas
 ![Wellbore.1.0.0](../_diagrams/master-data/Wellbore.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
