@@ -1,3 +1,4 @@
+from typing import Union
 import os
 import pathlib
 import argparse
@@ -6,6 +7,9 @@ import re
 import sys
 import subprocess
 import html
+import copy
+import openpyxl
+from openpyxl.styles import NamedStyle, Font, Border, Side
 from OsduSchemaComposer import Constants, Utility
 
 
@@ -18,7 +22,9 @@ class ErAnalyzer(object):
                             help='The entity name to analyze (must match a file name with the same name); '
                                  'no argument: create E-R diagrams for all entities in the Generated folder.',
                             default=None)
-        parser.add_argument('-d', action='store_true', help='create markdown documentation(s)', default=True)
+        parser.add_argument('-priority', type=str,
+                            help='prioritize proposed over published reference values, e.g. "Published,Authoring"',
+                            default='Published,Authoring')
         parser.add_argument('-g', action='store_true', help='generate png images from PlantUML files', default=False)
         parser.add_argument('-skip', type=str, help='include reference type relationships in E-R diagram',
                             default=None)
@@ -27,6 +33,7 @@ class ErAnalyzer(object):
         self.skip_filter = None
         self.main_entity = None
         self.group_type = None
+        self.pub_proposed_priority = arguments.priority.split(',')
         if arguments.skip:
             match = arguments.skip.replace('*', '.+')
             self.skip_filter = re.compile(match)
@@ -45,14 +52,17 @@ class ErAnalyzer(object):
         if arguments.g:
             self.__generate_plant_uml_png()
 
-        if arguments.d:
-            for entity in entities:
-                print('Working on markdown for {}'.format(entity))
-                dependencies = None
-                if entity in self.entity_dependencies:
-                    dependencies = self.entity_dependencies[entity]
-                Report(entity, dependencies)
-            Report.create_e_r_readme()
+        self.__create_reports(entities)
+
+    def __create_reports(self, entities):
+        workbook_reader = ReferenceValueWorkbookReader(self.pub_proposed_priority)
+        for entity in entities:
+            print('Working on markdown for {}'.format(entity))
+            dependencies = None
+            if entity in self.entity_dependencies:
+                dependencies = self.entity_dependencies[entity]
+            Report(entity, dependencies, workbook_reader)
+        Report.create_e_r_readme()
 
     @staticmethod
     def __generate_plant_uml_png():
@@ -270,6 +280,86 @@ class EntityTypeToMarkdown(object):
         return self.entity_md.get(entity, None)
 
 
+class ReferenceValueWorkbookReader(object):
+    """given a filepath to a reference value workbook, read the workbook and prepare a in-memory table."""
+
+    def __init__(self, published_proposed_priority: list):
+        self.wb = None
+        self.scanner = ReferenceValueRepoScanner(published_proposed_priority)
+        self.entity = ''
+        self.headers = list()
+        self.header_set = set()
+        self.table = list()
+        self.state = ''
+
+    def read_by_entity_name(self, entity: str):
+        file_path = self.scanner.find_reference_value_workbook(entity)
+        if os.path.isfile(file_path):
+            self.read_by_file_path(file_path)
+
+    def read_by_file_path(self, file_path: str):
+        self.wb = openpyxl.load_workbook(filename=file_path, data_only=True)
+        self.entity = os.path.splitext(os.path.basename(file_path))[0]
+        self.state = os.path.basename(os.path.dirname(file_path))
+        self.headers = list()
+        self.header_set = set()
+        self.table = list()
+        look_up = dict()
+        for i, row in enumerate(self.wb.active):
+            if i == 0:
+                self.__create_columns_look_up(look_up, row)
+            else:
+                record = dict()
+                for cell in row:
+                    if cell.value is not None:
+                        col_name = look_up[cell.column].strip()
+                        self.header_set.add(col_name)
+                        record[col_name] = html.escape(str(cell.value).replace('\n', ' '))
+                if len(record) > 0:
+                    self.table.append(record)
+
+    def is_ok(self) -> bool:
+        return len(self.header_set) > 0 and len(self.table) > 0
+
+    def create_markdown(self) -> list:
+        lines = list()
+        if self.is_ok():
+            lines.append('\n# Reference Values for {}\n'.format(self.entity))
+            lines.append('\nStatus: {}'.format(self.state))
+            lines.extend(self.__add_table_header())
+            for item in self.table:
+                elements = list()
+                for key in self.headers:
+                    elements.append(item.get(key, '-'))
+                lines.append('|'.join(elements))
+        return lines
+
+    def __add_table_header(self) -> list:
+        for hdr in ReferenceValueProposalWorkbook.DEFAULT_PRP:
+            if hdr in self.header_set:
+                self.headers.append(hdr)
+        for hdr in sorted(self.header_set):
+            if hdr not in self.headers:
+                self.headers.append(hdr)
+        lines = ['\n', '|'.join(self.headers)]
+        sep = ['-----']
+        for _ in range(1, len(self.headers)):
+            sep.append(sep[0])
+        lines.append('|'.join(sep))
+        return lines
+
+    @staticmethod
+    def __create_columns_look_up(look_up: dict, row: tuple):
+        for cell in row:
+            if cell.value is not None:
+                value = cell.value
+                if value in ReferenceValueProposalWorkbook.DEFAULT_HDR:
+                    i = ReferenceValueProposalWorkbook.DEFAULT_HDR.index(cell.value)
+                    value = ReferenceValueProposalWorkbook.DEFAULT_PRP[i]
+                look_up[value] = cell.column
+                look_up[cell.column] = value
+
+
 class Report(object):
     ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
     BASE_TYPES = ['string', 'integer', 'number', 'boolean']
@@ -285,8 +375,10 @@ class Report(object):
                  'Pattern',
                  'Format', 'Example']
     RELATIONSHIP = '{} &rarr; [{}]({})'
+    RV_COLUMNS = ['Name', 'Code', 'Description', 'Authority', 'Publication']
 
-    def __init__(self, entity, dependencies):
+    def __init__(self, entity: str, dependencies: dict, workbook_reader: ReferenceValueWorkbookReader):
+        self.workbook_reader = workbook_reader
         self.dependencies = dependencies
         self.entity = entity
         self.all_structures = list()
@@ -306,26 +398,31 @@ class Report(object):
         lines = list()
         parts = entity.split('.')
         version = '.'.join(parts[1:])
-        if 'title' in schema:
-            title = schema['title']
-        else:
-            title = entity
-        lines.append('# {}'.format(title))
-        if 'description' in schema: lines.append(schema['description'])
+        title, schema_status = self.__get_title_and_status(entity, schema)
+        lines.append('<a name="TOC"></a>\n### Table of Contents\n\n[[_TOC_]]\n')
+        lines.append('# {} {}'.format(title, schema_status))
+        if 'description' in schema:
+            lines.append(schema['description'])
+        lines.extend(self.__report_type_meta(entity))
         self.__links_to_json_schemas(entity, path, md_path, lines)
         self.__back_to_overview(lines)
         lines.append('## Table of {} Properties (Version {})'.format(title, version))
         lines.append(' ')
-        lines.append('|'.join(Report.COLUMN_HS))
-        sep = ['-----']
-        for _ in range(1, len(Report.COLUMN_HS)):
-            sep.append(sep[0])
-        lines.append('|'.join(sep))
+        self.__add_table_header(lines, Report.COLUMN_HS)
+        prev = ''
         for item in all_properties:
+            cum_name = item[self.COLUMNS[self.CUM_NAME]]
             parts = list()
             for p in Report.COLUMNS:
                 parts.append(item[p])
+            if self.__data_block_begins(prev, cum_name):
+                self.__back_to_overview(lines)
+                lines.append('\n## Table of {} Data Properties (Version {})\n'.format(title, version))
+                self.__add_table_header(lines, Report.COLUMN_HS)
             lines.append('|'.join(parts))
+            prev = cum_name
+
+        self.__reference_values(lines)
 
         png = Report.__get_e_r_png(path, md_path)
         self.__back_to_overview(lines)
@@ -337,6 +434,43 @@ class Report(object):
             lines.append(' ')
             self.__back_to_overview(lines)
         Report.__save_md(lines, md_path)
+
+    def __report_type_meta(self, entity: str) -> list:
+        lines = list()
+        catalog = self.workbook_reader.scanner.find_type_catalog_entry(entity)
+        if len(catalog) > 0:
+            lines.append('* Governance Authorities: {}'.format(', '.join(catalog.get('GovernanceAuthorities', []))))
+            ref_val = catalog.get('IsReferenceValueType', False)
+            if ref_val:
+                lines.append(
+                    '* Reference value type, governance model: {}'.format(catalog.get('GovernanceModel', 'Unknown')))
+        return lines
+
+    @staticmethod
+    def __get_title_and_status(entity: str, schema: dict):
+        title = schema.get(Constants.TITLE, entity)
+        schema_status = schema.get(Constants.OSDU_REVIEW_STATUS, '')
+        if len(schema_status) > 0:
+            schema_status = '[Status: {}]'.format(schema_status)
+        return title, schema_status
+
+    @staticmethod
+    def __data_block_begins(prev_cum_id: str, current_cum_id: str) -> bool:
+        return not prev_cum_id.startswith('Data.') and current_cum_id.startswith('Data.')
+
+    @staticmethod
+    def __add_table_header(lines, headers):
+        lines.append('|'.join(headers))
+        sep = ['-----']
+        for _ in range(1, len(headers)):
+            sep.append(sep[0])
+        lines.append('|'.join(sep))
+
+    def __reference_values(self, lines: list):
+        self.workbook_reader.read_by_entity_name(self.entity)
+        if self.workbook_reader.is_ok():
+            self.__back_to_overview(lines)
+            lines.extend(self.workbook_reader.create_markdown())
 
     def __process_schema(self, schema, cumulative_name, all_properties, parent_type, parent_schema=None, required=None):
         if isinstance(schema, dict):
@@ -401,7 +535,8 @@ class Report(object):
         return info
 
     def __post_process_info_column(self, i, info, pp):
-        if info[pp] == '': info[pp] = ' '
+        if info[pp] == '':
+            info[pp] = ' '
         if i == self.PATTERN:
             info[pp] = self.__set_info_pattern_link(info, pp)
         elif i == self.EXAMPLE:
@@ -493,15 +628,15 @@ class Report(object):
         overview_path = Report.__get_overview_readme_path()
         ref = pathlib.Path(os.path.relpath(overview_path, dir_path)).as_posix()
         lines.append(' ')
-        lines.append('[Back to Overview README]({})'.format(ref))
+        lines.append('[Back to Overview README]({}) --- [Back to TOC](#TOC)'.format(ref))
         lines.append(' ')
 
     @staticmethod
     def __links_to_json_schemas(entity, path, md_path, lines):
         authoring = Report.__get_authoring_schema(path, md_path)
         generated = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
-        lines.append('* Link to [Authoring Schema {}]({})'.format(entity, authoring))
-        lines.append('* Link to [Generated Schema {}]({})'.format(entity, generated))
+        lines.append('* Link to &rarr; [Authoring Schema {}]({})'.format(entity, authoring))
+        lines.append('* Link to &rarr; [Generated Schema {}]({})'.format(entity, generated))
 
     def __find_relation_by_cumulative(self, cumulative):
         if self.dependencies and 'relations' in self.dependencies:
@@ -599,6 +734,271 @@ class Report(object):
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding='utf-8') as text_file:
             text_file.writelines('\n'.join(lines))
+
+
+class ExtractPropertyList(object):
+    """Given a reference entity type name/version like XyzType.1.0.0 extract the list of properties
+    as defined by the schema. Main deliverable property_data_list."""
+
+    def __init__(self, entity: str):
+        self.property_set = set()
+        self.path = None
+        path = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, search_expression=entity + '*')
+        if path is not None and len(path) > 0:
+            self.path = path[0]
+            self.schema = Utility.load_json(self.path)
+            cumulative_name = ' '
+            self.__process_schema(self.schema, cumulative_name, ' ')
+
+    def __process_schema(self, schema: dict, cumulative_name: str, parent_type: str):
+        if isinstance(schema, dict):
+            if 'properties' in schema:
+                self.__process_schema_properties(cumulative_name, parent_type, schema)
+            elif 'type' in schema or 'const' in schema:
+                self.__process_schema_type(cumulative_name, parent_type, schema)
+            elif 'allOf' in schema or 'oneOf' in schema or 'anyOf' in schema:
+                self.__process_schema_of(cumulative_name, parent_type, schema)
+            elif '$ref' in schema:
+                ref_schema = self.__get_referenced_schema(schema['$ref'])
+                if len(ref_schema) > 0:
+                    parent_type = self.__get_referenced_entity(schema['$ref'])
+                    self.__process_schema(ref_schema, cumulative_name, parent_type)
+
+    def __process_schema_of(self, cumulative_name: str, parent_type: str, schema: dict):
+        for what_of in ['allOf', 'anyOf', 'oneOf']:
+            if what_of in schema:
+                for item in schema[what_of]:
+                    self.__process_schema(item, cumulative_name, parent_type)
+
+    def __process_schema_type(self, cumulative_name: str, parent_type: str, schema: dict):
+        typ = schema.get('type', None)
+        if typ in Report.BASE_TYPES or 'const' in schema:
+            self.property_set.add(cumulative_name)
+        elif 'array' == typ:
+            items = schema['items']
+            self.__process_schema(items, cumulative_name + '[]', parent_type)
+
+    def __process_schema_properties(self, cumulative_name: str, parent_type: str, schema: dict):
+        for key, value in schema['properties'].items():
+            p_name = self.__make_cumulative_name(cumulative_name, key)
+            self.__process_schema(value, p_name, parent_type)
+
+    @staticmethod
+    def __get_referenced_entity(ref: str) -> str:
+        parts = ref.split('/')
+        if ref.startswith('#/definitions/'):
+            return parts[-1]
+        else:
+            return parts[-1].replace(Constants.JSON_EXTENSION, '')
+
+    @staticmethod
+    def __get_referenced_schema(ref: str) -> dict:
+        file = ref.split('/')[-1]
+        path = Utility.get_generated_path(file)
+        if path:
+            return Utility.load_json(path)
+        return dict()
+
+    @staticmethod
+    def __make_cumulative_name(prefix: str, name: str) -> str:
+        if prefix == ' ':
+            return name
+        return '.'.join([prefix, name])
+
+    def property_list(self) -> list:
+        return sorted(list(self.property_set))
+
+    def property_data_list(self) -> list:
+        data_only = [x for x in self.property_set if x.startswith('Data')]
+        return sorted(data_only)
+
+
+class ReferenceValueProposalWorkbook(object):
+    """Given a reference entity type name/version like XyzType.1.0.0 create an empty reference value
+    proposal workbook in the reference-values repo path (via environment REFERENCE_VALUES_REPO)."""
+    XLS = '.xlsx'
+    REVIEW_HDR = ['Action', 'Comment', '(COMPANY: insert comment)', 'State']
+    DEFAULT_HDR = ['ResourceID', 'Name', 'AliaseName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1',
+                   'EffectiveDateTime_1', 'TerminationDateTime_1', 'ID',
+                   'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication', 'Revision']
+    DEFAULT_PRP = ['ResourceID', 'Name', 'AliasName', 'AliasNameTypeID', 'DefinitionOrganisationID',
+                   'EffectiveDateTime', 'TerminationDateTime', 'ID',
+                   'InactiveIndicator', 'Description', 'Code', 'AttributionAuthority', 'AttributionPublication',
+                   'AttributionRevision']
+
+    def __init__(self, entity: str):
+        self.wb = None
+        pl = ExtractPropertyList(entity)
+        data_prp = pl.property_data_list()
+        if Constants.REFERENCE_VALUES_REPO is not None and pl.path is not None and len(data_prp) > 0:
+            file_root = os.path.splitext(os.path.basename(pl.path))[0]
+            entity_name = file_root.split('.')[0]
+            self.xls_path = os.path.join(Constants.REFERENCE_VALUES_REPO, 'Authoring', file_root + self.XLS)
+            if os.path.isfile(self.xls_path):
+                print('Existing   {}'.format(self.xls_path))
+                return
+            else:
+                print('Generating {}'.format(self.xls_path))
+            self.wb = openpyxl.Workbook()
+            active = self.wb.sheetnames[0]
+            self.ws = self.wb.create_sheet(entity_name, 0)
+            self.wb.remove(self.wb[active])
+            header = self.__header_style()
+            last_col = 0
+            for i, hdr in enumerate(self.DEFAULT_HDR):
+                self.ws.cell(1, i + 1, hdr).style = header
+                last_col = i
+            for d_prp in data_prp:
+                prp = d_prp.split('.')[-1]
+                if prp not in self.DEFAULT_PRP:
+                    last_col += 1
+                    self.ws.cell(1, last_col + 1, prp).style = header
+            for hdr in self.REVIEW_HDR:
+                last_col += 1
+                self.ws.cell(1, last_col + 1, hdr).style = header
+            self.__adjust_column_width()
+
+    def __adjust_column_width(self):
+        dims = {}
+        for row in self.ws.rows:
+            for cell in row:
+                if cell.value:
+                    dims[cell.column_letter] = max((dims.get(cell.column_letter, 0), len(str(cell.value)) + 1))
+        for col, value in dims.items():
+            self.ws.column_dimensions[col].width = value + 1
+        self.ws.freeze_panes = 'C2'
+
+    def __header_style(self) -> NamedStyle:
+        header = NamedStyle(name="header_set")
+        header.font = Font(bold=True)
+        bd = Side(style='thin', color="000000")
+        header.border = Border(left=bd, top=bd, right=bd, bottom=bd)
+        self.wb.add_named_style(header)
+        return header
+
+    def save_wb(self):
+        if self.wb is not None:
+            try:
+                self.wb.save(self.xls_path)
+            except PermissionError:
+                print('Error: no permission to write {} - file opened in Excel?'.format(self.xls_path))
+
+
+class GenerateProposedReferenceValueWorkbooks(object):
+    """Scan all Generated/reference-data schema definitions, which include AbstractReferenceType.1.0.0.json
+    and check whether a proposal workbook in the reference-values repo path (via environment REFERENCE_VALUES_REPO)
+    exists. If not, create an empty workbook with the schema's properties."""
+
+    def __init__(self):
+        existing = set()
+        defined = set()
+        paths = copy.deepcopy(Constants.GENERATED_FOLDER)
+        paths.append('reference-data')
+        schema_files = Utility.find_files(paths, Constants.SCHEMA_ROOT)
+        for file in schema_files:
+            if self.__is_reference(file):
+                entity = os.path.splitext(os.path.basename(file))[0]
+                defined.add(entity)
+        files = Utility.find_files(['Published'], Constants.REFERENCE_VALUES_REPO,
+                                   search_expression='*' + ReferenceValueProposalWorkbook.XLS)
+        for file in files:
+            entity = os.path.splitext(os.path.basename(file))[0]
+            existing.add(entity)
+        files = Utility.find_files(['Proposed'], Constants.REFERENCE_VALUES_REPO,
+                                   search_expression='*' + ReferenceValueProposalWorkbook.XLS)
+        for file in files:
+            entity = os.path.splitext(os.path.basename(file))[0]
+            existing.add(entity)
+        for entity in defined:
+            if entity not in existing:
+                book = ReferenceValueProposalWorkbook(entity)
+                book.save_wb()
+
+    @staticmethod
+    def __is_reference(path: str) -> bool:
+        ref_type = False
+        schema = Utility.load_json(path)
+        if schema is not None:
+            ref_type = GenerateProposedReferenceValueWorkbooks.__process(schema)
+        return ref_type
+
+    @staticmethod
+    def __process(schema: Union[list, dict, str]) -> bool:
+        if isinstance(schema, dict):
+            is_ref = GenerateProposedReferenceValueWorkbooks.__process_dict(schema)
+            if is_ref:
+                return is_ref
+        elif isinstance(schema, list):
+            for item in schema:
+                is_ref = GenerateProposedReferenceValueWorkbooks.__process(item)
+                if is_ref:
+                    return is_ref
+        elif GenerateProposedReferenceValueWorkbooks.__is_abstract_reference_type(schema):
+            return True
+        return False
+
+    @staticmethod
+    def __is_abstract_reference_type(value: Union[list, dict, str]) -> bool:
+        return isinstance(value, str) and '/AbstractReferenceType.1.0.0.json' in value
+
+    @staticmethod
+    def __process_dict(schema: dict) -> bool:
+        assert isinstance(schema, dict)
+        for value in schema.values():
+            if GenerateProposedReferenceValueWorkbooks.__is_abstract_reference_type(value):
+                return True
+            else:
+                is_ref = GenerateProposedReferenceValueWorkbooks.__process(value)
+                if is_ref:
+                    return is_ref
+        return False
+
+
+class ReferenceValueRepoScanner(object):
+    def __init__(self, priority_list: list):
+        self.books = dict()
+        if Constants.REFERENCE_VALUES_REPO is not None:
+            self.type_catalog = self.__load_type_catalog()
+            folders = list()
+            for item in priority_list:
+                folders.append([item.strip()])
+            for folder in reversed(folders):
+                files = Utility.find_files(folder, Constants.REFERENCE_VALUES_REPO,
+                                           search_expression='*' + ReferenceValueProposalWorkbook.XLS)
+                for file in files:
+                    entity = os.path.splitext(os.path.basename(file))[0]
+                    self.books[entity] = file
+
+    @staticmethod
+    def __load_type_catalog() -> dict:
+        folders = copy.deepcopy(Constants.MANIFESTS_FOLDER)
+        folders.append(Constants.TYPE)
+        search = Constants.TYPE_MANIFESTS.format('Type*')
+        result = Utility.find_files(Constants.MANIFESTS_FOLDER, Constants.REFERENCE_VALUES_REPO, search)
+        catalog = dict()
+        if len(result) > 0:
+            path = list(reversed(result))[0]
+            catalog = dict()
+            raw_catalog = Utility.load_json(path)
+            for item in raw_catalog:
+                data = item.get('Manifest', dict()).get('Data', dict())
+                key = data.get('SchemaKind', None)
+                if key:
+                    catalog[key] = data
+        return catalog
+
+    def find_reference_value_workbook(self, entity: str) -> str:
+        if entity in self.books:
+            return self.books[entity]
+        return ''
+
+    def find_type_catalog_entry(self, entity: str) -> dict:
+        catalog_item = dict()
+        parts = entity.split('.')
+        if len(parts) == 4:
+            key = '{}:{}:{}:{}.{}.{}'.format(Constants.MANIFEST_NAMESPACE, Constants.MANIFEST_NAMESPACE, *parts)
+            catalog_item = self.type_catalog.get(key, catalog_item)
+        return catalog_item
 
 
 if __name__ == '__main__':

@@ -185,5 +185,9 @@
     "ResourceObjectCreationDateTime",
     "ResourceVersionCreationDateTime"
   ],
-  "additionalProperties": false
+  "additionalProperties": false,
+  "x-osdu-governance-authorities": [
+    "srn:<namespace>:reference-data/OrganisationType:Energistics"
+  ],
+  "x-osdu-governance-model": "OPEN"
 }

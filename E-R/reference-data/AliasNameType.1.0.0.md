@@ -3,13 +3,12 @@
 
 [[_TOC_]]
 
-# AliasNameType <span style="color:red">Proposed</span>
+# AliasNameType 
 Used to describe the type of name aliases.
 * Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Reference value type, governance model: OPEN
-
-* Link to [Authoring Schema AliasNameType.1.0.0](../../Authoring/reference-data/AliasNameType.1.0.0.json)
-* Link to [Generated Schema AliasNameType.1.0.0](../../Generated/reference-data/AliasNameType.1.0.0.json)
+* Link to &rarr; [Authoring Schema AliasNameType.1.0.0](../../Authoring/reference-data/AliasNameType.1.0.0.json)
+* Link to &rarr; [Generated Schema AliasNameType.1.0.0](../../Generated/reference-data/AliasNameType.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -42,6 +41,9 @@ PersistableReferences[].PropertyValues[]|[AbstractMetaItem.1.0.0](../abstract/Ab
 PersistableReferences[].Uncertainty|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|number|optional|Uncertainty|The uncertainty of the values measured given the unit or CRS unit.|(No pattern)|(No format)|(No example)
 Source &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 
 ## Table of AliasNameType Data Properties (Version 1.0.0)
 
@@ -62,6 +64,9 @@ Data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractRe
 Data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No example)
 Data.AliasNameUniqueValueIndicator| |boolean|optional|Alias Name Unique Value Indicator|Indicates whether the value for alias names of a given alias name type must be universally unique. 'Y' indicates that there is a requirement for unique values. 'N' indicates that there is no requirement for unique values.|(No pattern)|(No format)|(No example)
 Data.AliasNameTypeClassID &rarr; [AliasNameTypeClass](AliasNameTypeClass.1.0.0.md)| |string|optional|Alias Name Type Class Id|This supports the type of AliasName (such as Standard Identifier, System Identifier, and so on). AliasNameTypeClass is intended to be used to categorize alias name types by their general purpose, with values like "Standard Identifier", "System Identifier", and "Moniker". Combined with the AliasNameType, and DefinitionOrganisation one can define a complete context for a particular identifier or name. For example, a standard identifier of type Regulatory ID, from API, is the US standards regulatory ID; a standard identifier of type company ID, from BigOil, is BigOil's Standard ID; System Identifiers would be particular to systems of record, or other systems, and Monikers, things like display names, plot labels, etc.|^srn:&lt;namespace&gt;:reference-data\/AliasNameTypeClass:[^:]+:[0-9]*$ &rarr; [AliasNameTypeClass](AliasNameTypeClass.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 
 # Reference Values for AliasNameType.1.0.0
 

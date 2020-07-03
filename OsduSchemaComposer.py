@@ -45,7 +45,6 @@ class Constants(object):
     DEPENDENCIES = 'DependenciesAndRelationships.json'
     TYPE_MANIFESTS = '{}.Manifests.json'
     REFERENCE_VALUES_FOLDER = ['Generated', 'reference-values']
-    REFERENCE_VALUES = 'ExtractedReferenceValues.json'
     DICTIONARY_EXT = '.dictionary'
     DICTIONARY = 'osdu-spelling' + DICTIONARY_EXT
     DICTIONARY_NEW_WORDS_EXT = '.new' + DICTIONARY_EXT
