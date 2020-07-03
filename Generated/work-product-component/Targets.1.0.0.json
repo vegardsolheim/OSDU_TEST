@@ -1,0 +1,376 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/Targets.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Targets",
+  "description": "Targets for a drilling plan",
+  "type": "object",
+  "properties": {
+    "ID": {
+      "description": "The SRN which identifies this OSDU resource object without version.",
+      "title": "Entity ID",
+      "type": "string",
+      "pattern": "^srn:<namespace>:work-product-component\\/Targets:[^:]+$",
+      "example": "srn:<namespace>:work-product-component/Targets:4379a939-e53b-5fc2-999a-2345c1a44756"
+    },
+    "Kind": {
+      "description": "The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.",
+      "title": "Entity Kind",
+      "type": "string",
+      "pattern": "^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$",
+      "example": "namespace:osdu:Targets:2.7.112"
+    },
+    "GroupType": {
+      "description": "The OSDU GroupType assigned to this resource object.",
+      "title": "Group Type",
+      "const": "work-product-component"
+    },
+    "Version": {
+      "description": "The version number of this OSDU resource; set by the framework.",
+      "title": "Version Number",
+      "type": "number",
+      "format": "int64",
+      "example": 1831253916104085
+    },
+    "ACL": {
+      "description": "The access control tags associated with this entity.",
+      "title": "Access Control List",
+      "$ref": "../abstract/AbstractAccessControlList.1.0.0.json"
+    },
+    "Legal": {
+      "description": "The entity's legal tags and compliance status.",
+      "title": "Legal Tags",
+      "$ref": "../abstract/AbstractLegalTags.1.0.0.json"
+    },
+    "ResourceHomeRegionID": {
+      "description": "The name of the home [cloud environment] region for this OSDU resource object.",
+      "title": "Resource Home Region ID",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
+    },
+    "ResourceHostRegionIDs": {
+      "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
+      "title": "Resource Host Region ID",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
+      }
+    },
+    "ResourceObjectCreationDateTime": {
+      "description": "Timestamp of the time at which Version 1 of this OSDU resource object was originated.",
+      "title": "Resource Object Creation DateTime",
+      "type": "string",
+      "format": "date-time"
+    },
+    "ResourceVersionCreationDateTime": {
+      "description": "Timestamp of the time when the current version of this resource entered the OSDU.",
+      "title": "Resource Version Creation DateTime",
+      "type": "string",
+      "format": "date-time"
+    },
+    "ResourceCurationStatus": {
+      "description": "Describes the current Curation status.",
+      "title": "Resource Curation Status",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceCurationStatus:[^:]+:[0-9]*$"
+    },
+    "ResourceLifecycleStatus": {
+      "description": "Describes the current Resource Lifecycle status.",
+      "title": "Resource Lifecycle Status",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[^:]+:[0-9]*$"
+    },
+    "ResourceSecurityClassification": {
+      "description": "Classifies the security level of the resource.",
+      "title": "Resource Security Classification",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceSecurityClassification:[^:]+:[0-9]*$"
+    },
+    "Ancestry": {
+      "description": "The links to data, which constitute the inputs.",
+      "title": "Ancestry",
+      "$ref": "../abstract/AbstractLegalParentList.1.0.0.json"
+    },
+    "PersistableReferences": {
+      "description": "The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions.",
+      "title": "Frame of Reference Meta Data",
+      "type": "array",
+      "items": {
+        "$ref": "../abstract/AbstractMetaItem.1.0.0.json"
+      }
+    },
+    "Source": {
+      "description": "Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.",
+      "title": "Data Source",
+      "type": "string",
+      "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
+    },
+    "ExistenceKind": {
+      "description": "Where does this data resource sit in the cradle-to-grave span of its existence?",
+      "title": "Existence Kind",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/ExistenceKind:[^:]+:[0-9]*$"
+    },
+    "LicenseState": {
+      "description": "Indicates what kind of ownership Company has over data.",
+      "title": "License State",
+      "pattern": "^srn:<namespace>:reference-data\\/LicenseState:[^:]+:[0-9]*$"
+    },
+    "Data": {
+      "allOf": [
+        {
+          "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+        },
+        {
+          "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "WellName": {
+              "type": "string",
+              "title": "Well Name",
+              "description": "Human recognizable context for the well.",
+              "x-osdu-skip-indexing": true
+            },
+            "WellboreName": {
+              "type": "string",
+              "title": "Wellbore Name",
+              "description": "Human recognizable context for the wellbore.",
+              "x-osdu-skip-indexing": true
+            },
+            "Producer": {
+              "type": "string",
+              "title": "Producer",
+              "description": "The application that produced this object",
+              "x-osdu-skip-indexing": true
+            },
+            "Targets": {
+              "type": "array",
+              "title": "Targets",
+              "description": "A collection of drill targets.",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "Name": {
+                    "type": "string",
+                    "title": "Name",
+                    "description": "Human recognizable context for the target.",
+                    "x-osdu-skip-indexing": true
+                  },
+                  "Type": {
+                    "type": "string",
+                    "title": "Type",
+                    "description": "The type of the target. Examples of type are Geological, Driller or Unknown",
+                    "x-osdu-skip-indexing": true,
+                    "pattern": "^srn:<namespace>:reference-data\\/TargetType:[^:]+:[0-9]*$"
+                  },
+                  "Location": {
+                    "type": "object",
+                    "title": "Location",
+                    "description": "The geographic location of the target",
+                    "x-osdu-skip-indexing": true,
+                    "pattern": "^srn:<namespace>:reference-data\\/AbstractSpatialLocation:[^:]+:[0-9]*$"
+                  },
+                  "TVD": {
+                    "type": "number",
+                    "title": "T V D",
+                    "description": "The True Vertical Depth of the Target.",
+                    "x-osdu-skip-indexing": true
+                  },
+                  "TVDUnitID": {
+                    "type": "string",
+                    "title": "T V D Unit I D",
+                    "description": "Unit of measure of the TVD value",
+                    "x-osdu-skip-indexing": true,
+                    "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+                  },
+                  "DepthReference": {
+                    "type": "string",
+                    "title": "Depth Reference",
+                    "description": "The reference point from which the true vertical depth is measured. Examples of a depth reference are KB (Kelly Bushing), RT (Rotary Table), MSL (Mean Sea Leve)",
+                    "x-osdu-skip-indexing": true,
+                    "pattern": "^srn:<namespace>:reference-data\\/ElevCodeEnum:[^:]+:[0-9]*$"
+                  },
+                  "Geometry": {
+                    "type": "object",
+                    "title": "Geometry",
+                    "description": "The Geometry of the target.",
+                    "properties": {
+                      "Shape": {
+                        "type": "string",
+                        "title": "Shape",
+                        "description": "The shape of the target. Examples of this are Elliptical, Point etc",
+                        "x-osdu-skip-indexing": true,
+                        "pattern": "^srn:<namespace>:reference-data\\/TargetShape:[^:]+:[0-9]*$"
+                      },
+                      "Dip": {
+                        "type": "number",
+                        "title": "Dip",
+                        "description": "Angle of dip of target reference plane with respect to horizontal",
+                        "x-osdu-skip-indexing": true
+                      },
+                      "DipUnitID": {
+                        "type": "string",
+                        "title": "Dip Unit I D",
+                        "description": "Unit of measure of the Dip value",
+                        "x-osdu-skip-indexing": true,
+                        "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+                      },
+                      "DipAzimuth": {
+                        "type": "number",
+                        "title": "Dip Azimuth",
+                        "description": "Direction of dip of target reference plane with respect to north azimuth reference",
+                        "x-osdu-skip-indexing": true
+                      },
+                      "DipAzimuthUnitID": {
+                        "type": "string",
+                        "title": "Dip Azimuth Unit I D",
+                        "description": "Unit of measure of the DipAzimuth value",
+                        "x-osdu-skip-indexing": true,
+                        "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+                      },
+                      "ThicknessUp": {
+                        "type": "number",
+                        "title": "Thickness Up",
+                        "description": "Height of target top surface above reference plane, measured normal to dip plane",
+                        "x-osdu-skip-indexing": true
+                      },
+                      "ThicknessUpUnitID": {
+                        "type": "string",
+                        "title": "Thickness Up Unit I D",
+                        "description": "Unit of measure of the ThicknessUp value",
+                        "x-osdu-skip-indexing": true,
+                        "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+                      },
+                      "ThicknessDown": {
+                        "type": "number",
+                        "title": "Thickness Down",
+                        "description": "Depth of target bottom surface below reference plane, measured normal to dip plane",
+                        "x-osdu-skip-indexing": true
+                      },
+                      "ThicknessDownUnitID": {
+                        "type": "string",
+                        "title": "Thickness Down Unit I D",
+                        "description": "Unit of measure of the ThicknessDown value",
+                        "x-osdu-skip-indexing": true,
+                        "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+                      },
+                      "Width": {
+                        "type": "number",
+                        "title": "Width",
+                        "description": "The measured length of a rectangluar target along the longest side",
+                        "x-osdu-skip-indexing": true
+                      },
+                      "WidthUnitID": {
+                        "type": "string",
+                        "title": "Width Unit I D",
+                        "description": "Unit of measure of the Width value",
+                        "x-osdu-skip-indexing": true,
+                        "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+                      },
+                      "Length": {
+                        "type": "number",
+                        "title": "Length",
+                        "description": "The measured length of a rectangluar target along the shortest side",
+                        "x-osdu-skip-indexing": true
+                      },
+                      "LengthUnitID": {
+                        "type": "string",
+                        "title": "Length Unit I D",
+                        "description": "Unit of measure of the Length value",
+                        "x-osdu-skip-indexing": true,
+                        "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+                      },
+                      "MajorAxis": {
+                        "type": "number",
+                        "title": "Major Axis",
+                        "description": "Measured length of the target along Target Ref Azimuth",
+                        "x-osdu-skip-indexing": true
+                      },
+                      "MajorAxisUnitID": {
+                        "type": "string",
+                        "title": "Major Axis Unit I D",
+                        "description": "Unit of measure of the MajorAxis value",
+                        "x-osdu-skip-indexing": true,
+                        "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+                      },
+                      "MinorAxis": {
+                        "type": "number",
+                        "title": "Minor Axis",
+                        "description": "Measured length of the target perpendicular to Target Ref Azimuth, assumed to be on target dip, strike, rotation plane.",
+                        "x-osdu-skip-indexing": true
+                      },
+                      "MinorAxisUnitID": {
+                        "type": "string",
+                        "title": "Minor Axis Unit I D",
+                        "description": "Unit of measure of the MinorAxis value",
+                        "x-osdu-skip-indexing": true,
+                        "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+                      },
+                      "Radius": {
+                        "type": "number",
+                        "title": "Radius",
+                        "description": "Radius of arc for continuous curve segment. Center assumed to be offset from start point normal to its beginning azimuth; positive value is to right, negative to left",
+                        "x-osdu-skip-indexing": true
+                      },
+                      "RadiusUnitID": {
+                        "type": "string",
+                        "title": "Radius Unit I D",
+                        "description": "Unit of measure of the Radius value",
+                        "x-osdu-skip-indexing": true,
+                        "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+                      },
+                      "Rotation": {
+                        "type": "number",
+                        "title": "Rotation",
+                        "description": "Direction of target geometry north with respect to North Reference.",
+                        "x-osdu-skip-indexing": true
+                      },
+                      "RotationUnitID": {
+                        "type": "string",
+                        "title": "Rotation Unit I D",
+                        "description": "Unit of measure of the Rotation value",
+                        "x-osdu-skip-indexing": true,
+                        "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+                      }
+                    }
+                  },
+                  "Comments": {
+                    "type": "string",
+                    "title": "Comments",
+                    "description": "A comment or description of the target",
+                    "x-osdu-skip-indexing": true
+                  }
+                }
+              }
+            }
+          },
+          "required": [
+            "Producer"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "ExtensionProperties": {
+              "type": "object",
+              "properties": {}
+            }
+          }
+        }
+      ]
+    }
+  },
+  "required": [
+    "ID",
+    "Kind",
+    "GroupType",
+    "Version",
+    "Legal",
+    "ResourceObjectCreationDateTime",
+    "ResourceVersionCreationDateTime"
+  ],
+  "additionalProperties": false,
+  "x-osdu-review-status": "NOT APPROVED!"
+}

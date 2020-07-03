@@ -1,0 +1,284 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/DocumentInfo.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DocumentInfo",
+  "description": "A  schema to capture a set of data that is relevant for many exchange documents. It includes information about the file that was created, and high-level information about the data that is being exchanged within the file.",
+  "type": "object",
+  "properties": {
+    "ID": {
+      "description": "The SRN which identifies this OSDU resource object without version.",
+      "title": "Entity ID",
+      "type": "string",
+      "pattern": "^srn:<namespace>:work-product-component\\/DocumentInfo:[^:]+$",
+      "example": "srn:<namespace>:work-product-component/DocumentInfo:73c1729a-f178-5ecb-ba8b-17f2d6341843"
+    },
+    "Kind": {
+      "description": "The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.",
+      "title": "Entity Kind",
+      "type": "string",
+      "pattern": "^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$",
+      "example": "namespace:osdu:DocumentInfo:2.7.112"
+    },
+    "GroupType": {
+      "description": "The OSDU GroupType assigned to this resource object.",
+      "title": "Group Type",
+      "const": "work-product-component"
+    },
+    "Version": {
+      "description": "The version number of this OSDU resource; set by the framework.",
+      "title": "Version Number",
+      "type": "number",
+      "format": "int64",
+      "example": 1831253916104085
+    },
+    "ACL": {
+      "description": "The access control tags associated with this entity.",
+      "title": "Access Control List",
+      "$ref": "../abstract/AbstractAccessControlList.1.0.0.json"
+    },
+    "Legal": {
+      "description": "The entity's legal tags and compliance status.",
+      "title": "Legal Tags",
+      "$ref": "../abstract/AbstractLegalTags.1.0.0.json"
+    },
+    "ResourceHomeRegionID": {
+      "description": "The name of the home [cloud environment] region for this OSDU resource object.",
+      "title": "Resource Home Region ID",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
+    },
+    "ResourceHostRegionIDs": {
+      "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
+      "title": "Resource Host Region ID",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
+      }
+    },
+    "ResourceObjectCreationDateTime": {
+      "description": "Timestamp of the time at which Version 1 of this OSDU resource object was originated.",
+      "title": "Resource Object Creation DateTime",
+      "type": "string",
+      "format": "date-time"
+    },
+    "ResourceVersionCreationDateTime": {
+      "description": "Timestamp of the time when the current version of this resource entered the OSDU.",
+      "title": "Resource Version Creation DateTime",
+      "type": "string",
+      "format": "date-time"
+    },
+    "ResourceCurationStatus": {
+      "description": "Describes the current Curation status.",
+      "title": "Resource Curation Status",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceCurationStatus:[^:]+:[0-9]*$"
+    },
+    "ResourceLifecycleStatus": {
+      "description": "Describes the current Resource Lifecycle status.",
+      "title": "Resource Lifecycle Status",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[^:]+:[0-9]*$"
+    },
+    "ResourceSecurityClassification": {
+      "description": "Classifies the security level of the resource.",
+      "title": "Resource Security Classification",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceSecurityClassification:[^:]+:[0-9]*$"
+    },
+    "Ancestry": {
+      "description": "The links to data, which constitute the inputs.",
+      "title": "Ancestry",
+      "$ref": "../abstract/AbstractLegalParentList.1.0.0.json"
+    },
+    "PersistableReferences": {
+      "description": "The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions.",
+      "title": "Frame of Reference Meta Data",
+      "type": "array",
+      "items": {
+        "$ref": "../abstract/AbstractMetaItem.1.0.0.json"
+      }
+    },
+    "Source": {
+      "description": "Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.",
+      "title": "Data Source",
+      "type": "string",
+      "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
+    },
+    "ExistenceKind": {
+      "description": "Where does this data resource sit in the cradle-to-grave span of its existence?",
+      "title": "Existence Kind",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/ExistenceKind:[^:]+:[0-9]*$"
+    },
+    "LicenseState": {
+      "description": "Indicates what kind of ownership Company has over data.",
+      "title": "License State",
+      "pattern": "^srn:<namespace>:reference-data\\/LicenseState:[^:]+:[0-9]*$"
+    },
+    "Data": {
+      "allOf": [
+        {
+          "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+        },
+        {
+          "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "DocumentName": {
+              "type": "string",
+              "title": "Document Name",
+              "description": "An identifier for the document. This is \n\t\t\t\t\tintended to be unique within the context of the NamingSystem.",
+              "x-osdu-skip-indexing": true
+            },
+            "DocumentDate": {
+              "type": "string",
+              "title": "Document Date",
+              "description": "The date of the creation of the document. This is not the same as the date that the file was created. For this date, the document is considered to be the set of information associated with this document information. For example, the document may be a seismic binset. This represents the date that the binset was created. The FileCreation information would capture the date that the XML file was created to send or exchange the binset.",
+              "x-osdu-skip-indexing": true
+            },
+            "FileCreationInformation": {
+              "type": "object",
+              "title": "File Creation Information",
+              "description": "The information about the creation of the exchange file. This is not about the creation of the data within the file, but the creation of the file itself.",
+              "x-osdu-skip-indexing": true,
+              "properties": {
+                "properties": {
+                  "FileCreationDate": {
+                    "type": "string",
+                    "title": "File Creation Date",
+                    "description": "The date and time that the file was created.",
+                    "x-osdu-skip-indexing": true
+                  },
+                  "SoftwareName": {
+                    "type": "string",
+                    "title": "Software Name",
+                    "description": "If appropriate, the software that created the file. \n\t\t\t\t\tThis is a free form string, and may include whatever information \n\t\t\t\t\tis deemed relevant.",
+                    "x-osdu-skip-indexing": true
+                  },
+                  "FileCreator": {
+                    "type": "string",
+                    "title": "File Creator",
+                    "description": "The person or business associate that created \n\t\t\t\t\tthe file.",
+                    "x-osdu-skip-indexing": true
+                  },
+                  "Comment": {
+                    "type": "string",
+                    "title": "Comment",
+                    "description": "Any comment that would be useful to further \n\t\t\t\t\texplain the creation of this instance document.",
+                    "x-osdu-skip-indexing": true
+                  }
+                },
+                "required": [
+                  "FileCreationDate"
+                ]
+              }
+            },
+            "SecurityInformation": {
+              "type": "object",
+              "title": "Security Information",
+              "description": "Information about the security to be applied to this file. More than one classification can be given.",
+              "x-osdu-skip-indexing": true,
+              "properties": {
+                "properties": {
+                  "Class": {
+                    "type": "string",
+                    "title": "Class",
+                    "description": "The security class in which this document is \n\t\t\t\t\tclassified. Examples would be confidential, partner confidential, \n\t\t\t\t\ttight. The meaning of the class is determined by the System in which \n\t\t\t\t\tit is defined.",
+                    "x-osdu-skip-indexing": true
+                  },
+                  "SecuritySystem": {
+                    "type": "string",
+                    "title": "Security System",
+                    "description": "The security classification system. \n\t\t\t\t\tThis gives context to the meaning of the Class value.",
+                    "x-osdu-skip-indexing": true
+                  },
+                  "EndDate": {
+                    "type": "string",
+                    "title": "End Date",
+                    "description": "The date on which this security class is no \n\t\t\t\t\tlonger applicable.",
+                    "x-osdu-skip-indexing": true
+                  },
+                  "Comment": {
+                    "type": "string",
+                    "title": "Comment",
+                    "description": "A general comment to further define the security \n\t\t\t\t\tclass.",
+                    "x-osdu-skip-indexing": true
+                  },
+                  "ExtensionNameValue": {
+                    "type": "array",
+                    "title": "Extension Name Value",
+                    "description": "Extensions to the schema based on a name-value construct.",
+                    "x-osdu-skip-indexing": true,
+                    "$ref": "../abstract/ExtensionNameValue.1.0.0.json"
+                  }
+                }
+              }
+            },
+            "Disclaimer": {
+              "type": "string",
+              "title": "Disclaimer",
+              "description": "A free-form string that allows a disclaimer to accompany the information.",
+              "x-osdu-skip-indexing": true
+            },
+            "AuditTrail": {
+              "type": "string",
+              "title": "Audit Trail",
+              "description": "A collection of events that can document the history of the data.",
+              "x-osdu-skip-indexing": true
+            },
+            "Owner": {
+              "type": "string",
+              "title": "Owner",
+              "description": "The owner of the data.",
+              "x-osdu-skip-indexing": true
+            },
+            "Comment": {
+              "type": "string",
+              "title": "Comment",
+              "description": "An optional comment about the document.",
+              "x-osdu-skip-indexing": true
+            },
+            "DocumentAlias": {
+              "type": "array",
+              "title": "Document Alias",
+              "description": "Zero or more alternate names for the document. \n\t\t\t\t\tThese names do not need to be unique within the naming system.",
+              "items": {}
+            },
+            "DocumentClass": {
+              "type": "array",
+              "title": "Document Class",
+              "description": "A document class. Examples of classes would be a metadata classification or a set of keywords.",
+              "items": {}
+            }
+          },
+          "required": [
+            "DocumentName"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "ExtensionProperties": {
+              "type": "object",
+              "properties": {}
+            }
+          }
+        }
+      ]
+    }
+  },
+  "required": [
+    "ID",
+    "Kind",
+    "GroupType",
+    "Version",
+    "Legal",
+    "ResourceObjectCreationDateTime",
+    "ResourceVersionCreationDateTime"
+  ],
+  "additionalProperties": false,
+  "x-osdu-review-status": "NOT APPROVED!"
+}
