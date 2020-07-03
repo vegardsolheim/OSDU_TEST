@@ -76,7 +76,7 @@
           "type": "string"
         },
         "LogServiceDateInterval": {
-          "description": "An interval built from two nasted values : StartDate and EndDate. It applies to the whole log services and may apply to composite logs as [start of the first run job] and [end of the last run job]Log Service Date",
+          "description": "An interval built from two nested values : StartDate and EndDate. It applies to the whole log services and may apply to composite logs as [start of the first run job] and [end of the last run job]Log Service Date",
           "type": "object",
           "properties": {
             "StartDate": {
