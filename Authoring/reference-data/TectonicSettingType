@@ -8,10 +8,5 @@
     {
       "$ref": "../reference-data/AbstractReferenceType.1.0.0.json"
     },
-    {
-      "type": "object",
-      },
-      "required": []
-    }
   ]
 }
