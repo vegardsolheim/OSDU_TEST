@@ -9,8 +9,8 @@ A single, typed Play entity reference, which is 'abstracted' to AbstractGeoConte
  
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----
-PlayID| |string|optional|Play Id|Reference to the play.|^srn:&lt;namespace&gt;:master-data\/Play:[^:]+:[0-9]*$|(No format)|(No example)
-GeoTypeID| |string|optional|Geo Type Id|The PlayType reference of the Play (via PlayID) for application convenience.|^srn:&lt;namespace&gt;:reference-data\/PlayType:[^:]+:[0-9]*$|(No format)|(No example)
+PlayID &rarr; [Play](../master-data/Play.1.0.0.md)| |string|optional|Play Id|Reference to the play.|^srn:&lt;namespace&gt;:master-data\/Play:[^:]+:[0-9]*$ &rarr; [Play](../master-data/Play.1.0.0.md)|(No format)|(No example)
+GeoTypeID &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)| |string|optional|Geo Type Id|The PlayType reference of the Play (via PlayID) for application convenience.|^srn:&lt;namespace&gt;:reference-data\/PlayType:[^:]+:[0-9]*$ &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)|(No format)|(No example)
  
 [Back to Overview README](../README.md)
  
