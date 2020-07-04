@@ -29,7 +29,7 @@
       "type": "string"
     },
     "Code": {
-      "description": "The abbreviation or mnemonic for a reference type if defined. Example: WELL amd WLBR.",
+      "description": "The abbreviation or mnemonic for a reference type if defined. Example: WELL and WLBR.",
       "type": "string"
     },
     "AttributionAuthority": {

@@ -14,7 +14,7 @@
       "type": "string"
     },
     "OrganisationNameAlias": {
-      "description": "Slternative names, including historical, by which this organisation entity is/has been known.",
+      "description": "Alternative names, including historical, by which this organisation entity is/has been known.",
       "type": "array",
       "items": {
         "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
