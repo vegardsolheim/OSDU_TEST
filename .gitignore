@@ -10,6 +10,9 @@
 # helper utility
 GitChecker.py
 
+# Excel opened spreadsheet temporary files
+*/*/~$*.xls*
+
 # words, which have not passed spell checking
 /Proposals/osdu-spelling.new.dictionary
 osdu-spelling-error-report.txt
