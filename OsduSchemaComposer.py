@@ -48,6 +48,7 @@ class Constants(object):
     DICTIONARY_EXT = '.dictionary'
     DICTIONARY = 'osdu-spelling' + DICTIONARY_EXT
     DICTIONARY_NEW_WORDS_EXT = '.new' + DICTIONARY_EXT
+    SPELLING_ERROR_REPORT = 'osdu-spelling-error-report.txt'
     # Pattern related
     PATTERN = 'pattern'
     D_REF = '$ref'
@@ -141,7 +142,7 @@ class Utility(object):
                 j_obj = json.load(text_file)
             return j_obj
         except json.decoder.JSONDecodeError as err:
-            exit('Error loading JSON {}: {}.'.format(path, str(err)))
+            Logger.error_abort('Error loading JSON {}: {}.'.format(path, str(err)))
 
     @staticmethod
     def save_json(schema, path, sort_keys=False):
@@ -172,7 +173,7 @@ class Utility(object):
         name = Utility.make_json_extension(name)
         path = Utility.find_file(name, Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
         if path is None and exit_on_error:
-            exit('Error no file for entity with name {} found.'.format(name))
+            Logger.error_abort('Error no file for entity with name {} found.'.format(name))
         return path
 
     @staticmethod
@@ -182,7 +183,7 @@ class Utility(object):
         name = Utility.make_json_extension(name)
         path = Utility.find_file(name, Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT)
         if path is None and exit_on_error:
-            exit('Error no file for entity with name {} found.'.format(name))
+            Logger.error_abort('Error no file for entity with name {} found.'.format(name))
         return path
 
     @staticmethod
@@ -206,7 +207,7 @@ class Utility(object):
             dir_parts = Constants.TEMPLATES_FOLDER
         path = Utility.find_file(name, directory_parts=dir_parts, root=Constants.SCHEMA_ROOT)
         if path is None:
-            exit('Error no file for template {} found.'.format(name))
+            Logger.error_abort('Error no file for template {} found.'.format(name))
         return path
 
     @staticmethod
@@ -221,6 +222,47 @@ class Utility(object):
                 except ValueError:
                     pass
         return False
+
+
+class Logger(object):
+    SPELLING = list()
+    ERRORS = list()
+
+    def __init__(self):
+        """Static class, no init required"""
+        pass
+
+    @staticmethod
+    def log_spelling(text: str):
+        Logger.SPELLING.append(text)
+
+    @staticmethod
+    def log_error_or_warning(text: str):
+        print(text)
+        Logger.ERRORS.append(text)
+
+    @staticmethod
+    def report():
+        print('\n')
+        if len(Logger.SPELLING) > 0:
+            print('\nSpelling mistakes?')
+            print('\n'.join(Logger.SPELLING))
+            path = os.path.join(Constants.SCHEMA_ROOT, Constants.SPELLING_ERROR_REPORT)
+            with open(path, "w") as text_file:
+                text_file.write('\n'.join(Logger.SPELLING))
+        else:
+            print('No spelling errors found.')
+        if len(Logger.ERRORS) > 0:
+            print('\nErrors and warnings (summary):')
+            print('\n'.join(Logger.ERRORS))
+        else:
+            print('Success: No Errors or Warnings.')
+
+    @staticmethod
+    def error_abort(error_message: str):
+        Logger.log_error_or_warning(error_message)
+        Logger.report()
+        exit(-1)
 
 
 class EntityInfo(object):
@@ -249,6 +291,56 @@ class EntityInfo(object):
                self.patch_version is not None and \
                self.description is not None and \
                self.title is not None
+
+
+class OsduSpellChecker(object):
+    SYMBOLS = [',', '.', ';', '[', ']', '{', '}', '(', ')', '-', '_', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
+               "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…']
+
+    def __init__(self):
+        self.spell = SpellChecker(language='en', case_sensitive=False)
+        self.word_list = set()
+        self.curated_word_list = set()
+        self.dictionary_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, Constants.DICTIONARY)
+        self.rx = '[' + re.escape(''.join(self.SYMBOLS)) + ']'
+        if os.path.exists(self.dictionary_path):
+            with open(self.dictionary_path, "r") as text_file:
+                temp = text_file.read().splitlines()
+                self.word_list = set(temp)
+                self.curated_word_list = copy.deepcopy(temp)
+                self.spell.word_frequency.load_words(self.word_list)
+            with open(self.dictionary_path, "w") as text_file:
+                text_file.write('\n'.join(sorted(self.curated_word_list)))
+
+    def check_text(self, text):
+        errors = set()
+        if isinstance(text, str):
+            text = self.__remove_symbols(text)
+            words = text.split()
+            split_words = list()
+            for word in words:
+                split_words.extend(OsduSpellChecker.__camel_case_split(word))
+            errors = self.spell.unknown(split_words)
+            self.word_list.update(errors)
+        return errors
+
+    def __remove_symbols(self, text):
+        return re.sub(self.rx, ' ', text)
+
+    def export(self):
+        new_words = set()
+        for word in self.word_list:
+            if word not in self.curated_word_list:
+                new_words.add(word)
+        new_words = sorted(new_words)
+        new_path = self.dictionary_path.replace(Constants.DICTIONARY_EXT, Constants.DICTIONARY_NEW_WORDS_EXT)
+        with open(new_path, "w") as text_file:
+            text_file.write('\n'.join(new_words))
+
+    @staticmethod
+    def __camel_case_split(text):
+        words = re.sub(r'((?<=[a-z])[A-Z]|(?<!\A)[A-Z](?=[a-z]))', r' \1', text)
+        return words.split()
 
 
 class ProposalSheet(object):
@@ -342,7 +434,7 @@ class ProposalSheet(object):
         if len(message) == 0:
             message = self.__assert_header_consistency(message)
         if len(message) > 0:
-            exit('\n'.join(message))
+            Logger.error_abort('\n'.join(message))
 
     def __assert_header_consistency(self, message):
         self.entity_type = self.header_obj_values.get(ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_ENTITY_TYPE],
@@ -376,7 +468,7 @@ class ProposalRecord(object):
         self.spell = spell
         self.inclusion_validator = inclusion_validator
         if not isinstance(prp, dict):
-            exit('Error: invalid proposal record structure.')
+            Logger.error_abort('Error: invalid proposal record structure.')
         self.prp = prp
         self.title = self.__set_string(ExcelProposalParser.HDR_PRP_TIT)
         self.name = self.__set_string(ExcelProposalParser.HDR_PRP_NAM)
@@ -413,7 +505,7 @@ class ProposalRecord(object):
         errors.update(self.spell.check_text(self.description))
         errors.update(self.spell.check_text(self.title))
         if len(errors) > 0:
-            print('Spelling [{}]: {}'.format(self.name, ', '.join(errors)))
+            Logger.log_spelling('Spelling [{}]: {}'.format(self.name, ', '.join(errors)))
 
     def __set_boolean(self, idx, default=False):
         is_set, value = self.is_defined(self.prp, idx)
@@ -519,8 +611,9 @@ class ExcelProposalParser(object):
     ARRAY = 'array'
     VALIDATION_SHEET = 'Validation'
 
-    def __init__(self):
-        self.spell = OsduSpellChecker()
+    def __init__(self, spell_checker: OsduSpellChecker):
+        self.spell = spell_checker
+        self.current_workbook = ''
         self.schema = dict()
         self.array_prp = None
         self.rework = dict()
@@ -528,8 +621,9 @@ class ExcelProposalParser(object):
         self.pps = None  # proposed property sheet, parsed
         all_files = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT, search_expression='*.xlsx')
         for file in all_files:
-            if not os.path.basename(file).startswith('~'):
-                print('Working with {}'.format(os.path.basename(file)))
+            if not os.path.basename(file).startswith('~'):  # skip temporary, open Excel file
+                self.current_workbook = os.path.basename(file)
+                print('Working with {}'.format(self.current_workbook))
                 self.group_type = os.path.basename(os.path.dirname(file))
                 wb = openpyxl.load_workbook(filename=file, data_only=True)
                 main_entities = list()
@@ -553,7 +647,9 @@ class ExcelProposalParser(object):
         if self.VALIDATION_SHEET in sheets:
             sheets.remove(self.VALIDATION_SHEET)  # we don't process the hidden sheet
         else:
-            print('Warning: the workbook does not contain the (hidden) {} sheet.'.format(self.VALIDATION_SHEET))
+            Logger.log_error_or_warning(
+                'Warning: the workbook {} does not contain the (hidden) {} sheet.'.format(self.current_workbook,
+                                                                                          self.VALIDATION_SHEET))
         return sheets
 
     def __create_main_entity(self):
@@ -687,7 +783,7 @@ class ExcelProposalParser(object):
                 else:
                     self.__create_array_item_property_member(properties, proposal, prp_dict)
             elif proposal.type == self.ARRAY:
-                print('Warning: nested arrays not yet supported')
+                Logger.log_error_or_warning('Warning {}: nested arrays not yet supported'.format(self.current_workbook))
 
     def __create_array_item_property_member(self, properties, proposal, prp_dict):
         prp_dict[Constants.PROPERTIES] = properties
@@ -716,7 +812,8 @@ class ExcelProposalParser(object):
 
     def __validate_inclusion(self, name, entity_type):
         if '.' not in entity_type:
-            print('Warning: no schema version defined for {}'.format(entity_type))
+            Logger.log_error_or_warning(
+                'Warning {}: no schema version defined for {}'.format(self.current_workbook, entity_type))
             if entity_type.endswith(Constants.JSON_EXTENSION):
                 entity_type = entity_type.replace(Constants.JSON_EXTENSION, '')
             to_rework = self.rework.get(self.pps.authoring, dict())
@@ -729,7 +826,8 @@ class ExcelProposalParser(object):
                 if not entity_type.endswith(Constants.JSON_EXTENSION):
                     entity_type += Constants.JSON_EXTENSION
             else:
-                print('Warning: this schema version is unexpected: {}'.format(entity_type))
+                Logger.log_error_or_warning(
+                    'Warning {}: this schema version is unexpected: {}'.format(self.current_workbook, entity_type))
                 entity_type = entity_type.split('.')[0]
                 to_rework = self.rework.get(self.pps.authoring, dict())
                 to_rework[name] = entity_type
@@ -799,54 +897,6 @@ class ExcelProposalParser(object):
         return all_of
 
 
-class OsduSpellChecker(object):
-    SYMBOLS = [',', '.', ';', '[', ']', '{', '}', '(', ')', '-', '_', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
-               "'", '"', '=']
-
-    def __init__(self):
-        self.spell = SpellChecker(language='en', case_sensitive=False)
-        self.word_list = set()
-        self.curated_word_list = set()
-        self.dictionary_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, Constants.DICTIONARY)
-        self.rx = '[' + re.escape(''.join(self.SYMBOLS)) + ']'
-        if os.path.exists(self.dictionary_path):
-            with open(self.dictionary_path, "r") as text_file:
-                temp = text_file.read().splitlines()
-                self.word_list = set(temp)
-                self.curated_word_list = copy.deepcopy(temp)
-                self.spell.word_frequency.load_words(self.word_list)
-
-    def check_text(self, text):
-        errors = set()
-        if isinstance(text, str):
-            text = self.__remove_symbols(text)
-            words = text.split()
-            split_words = list()
-            for word in words:
-                split_words.extend(OsduSpellChecker.__camel_case_split(word))
-            errors = self.spell.unknown(split_words)
-            self.word_list.update(errors)
-        return errors
-
-    def __remove_symbols(self, text):
-        return re.sub(self.rx, ' ', text)
-
-    def export(self):
-        new_words = set()
-        for word in self.word_list:
-            if word not in self.curated_word_list:
-                new_words.add(word)
-        new_words = sorted(new_words)
-        new_path = self.dictionary_path.replace(Constants.DICTIONARY_EXT, Constants.DICTIONARY_NEW_WORDS_EXT)
-        with open(new_path, "w") as text_file:
-            text_file.write('\n'.join(new_words))
-
-    @staticmethod
-    def __camel_case_split(text):
-        words = re.sub(r'((?<=[a-z])[A-Z]|(?<!\A)[A-Z](?=[a-z]))', r' \1', text)
-        return words.split()
-
-
 class OsduSchemaComposer(object):
     """Scan proposals, transform them to Authoring schemas then compose them to Generated,
     complete OSDU compliant production schema."""
@@ -859,7 +909,8 @@ class OsduSchemaComposer(object):
                                  'no argument: generate all schemas',
                             default=None)
         arguments = parser.parse_args()
-        ExcelProposalParser()
+        self.spell = OsduSpellChecker()
+        ExcelProposalParser(self.spell)
         self.assert_file_name_uniqueness()
         self.entity_dependencies = dict()
         self.example_matches = self.__get_fixed_example_matches()
@@ -885,7 +936,7 @@ class OsduSchemaComposer(object):
             target = Utility.get_target_path(path, Constants.GENERATED_FOLDER[0])
             print('Processing {}'.format(Utility.get_relative_path(target)))
             if not self.entity_info.is_ok():
-                exit('Essential properties are missing in the schema: {}'.format(path))
+                Logger.error_abort('Essential properties are missing in the schema: {}'.format(path))
             if self.__chase_dependencies():
                 if self.entity_info.entity_type.startswith('Abstract'):
                     self.schema = self.raw_schema  # leave it untouched
@@ -894,15 +945,19 @@ class OsduSchemaComposer(object):
                     self.__add_resources()
                     self.__merge_data()
                 self.__test_patterns()
+                self.__check_spelling()
                 os.makedirs(os.path.dirname(target), exist_ok=True)
                 status = 'Generated'
                 Utility.save_json(self.schema, target)
                 self.__register_type(target)
             else:
                 status = 'Failed:  '
+                Logger.log_error_or_warning('{} {}'.format(status, Utility.get_relative_path(target)))
             print('{} {}'.format(status, Utility.get_relative_path(target)))
         self.__save_dependencies()
         self.__save_type_repo()
+        Logger.report()
+        self.spell.export()
 
     def __register_type(self, target):
         if self.entity_info.group_type != 'abstract':
@@ -919,7 +974,7 @@ class OsduSchemaComposer(object):
         record_kind = '{}:{}:{}'.format(Constants.MANIFEST_NAMESPACE, 'osdu', type_version.replace('.', ':', 1))
         print('\nGenerating {}'.format(Constants.TYPE_MANIFESTS.format(type_version)))
         if len(type_version) == 0:
-            exit('Error: no Type schema found.')
+            Logger.error_abort('Error: no Type schema found.')
         for entity, path in self.type_repo.items():
             schema = Utility.load_json(path)
             description = schema.get('description', 'No description provided.')
@@ -1060,7 +1115,7 @@ class OsduSchemaComposer(object):
             return os.path.basename(os.path.dirname(path))
         return None
 
-    def __chase_dependencies(self):
+    def __chase_dependencies(self) -> bool:
         my_dependencies = list()
         my_relations = list()
         self.__process(self.raw_schema, my_dependencies, my_relations, self.entity_info.entity_type)
@@ -1071,7 +1126,7 @@ class OsduSchemaComposer(object):
         for dep in my_dependencies:
             path = Utility.get_authoring_path(dep)
             if not os.path.isfile(path):
-                print('Error: referencing a non existing schema fragment: {}'.format(dep))
+                Logger.log_error_or_warning('Error: referencing a non existing schema fragment: {}'.format(dep))
                 return False
         return True
 
@@ -1108,7 +1163,8 @@ class OsduSchemaComposer(object):
     def __process_pattern(self, cardinality, my_relations, raw, root):
         group, entities = self.__entity_from_pattern(raw[Constants.PATTERN])
         if group is None and entities is None:
-            exit('Error: pattern for {} does not resolve: {}'.format(root, raw[Constants.PATTERN]))
+            Logger.error_abort(
+                'Error: pattern for {} does not resolve: {}'.format(root, raw[Constants.PATTERN]))
         if not isinstance(entities, list):
             if entities is None:
                 entities = []
@@ -1117,8 +1173,9 @@ class OsduSchemaComposer(object):
         for entity in entities:
             path_check = Utility.get_authoring_path(entity, False)
             if path_check is None and entity != Constants.ANY_OBJECT:
-                print('Error on entity {}, property {}: target entity {} is not defined as schema.'.format(
-                    self.entity_info.entity_type, root, entity))
+                Logger.log_error_or_warning(
+                    'Error on entity {}, property {}: target entity {} is not defined as schema.'.format(
+                        self.entity_info.entity_type, root, entity))
             my_relations.append(
                 {'name': root, 'targetGroup': group, 'targetEntity': entity, Constants.TYPE: 'relation',
                  'cardinality': cardinality})
@@ -1137,7 +1194,7 @@ class OsduSchemaComposer(object):
                     {'name': name, 'targetGroup': group, 'targetEntity': entity, Constants.TYPE: 'composition',
                      'cardinality': cardinality})
             else:
-                exit('Error: incorrect schema inclusion reference format: {}.'.format(value))
+                Logger.error_abort('Error: incorrect schema inclusion reference format: {}.'.format(value))
 
     @staticmethod
     def __is_array(value):
@@ -1188,7 +1245,7 @@ class OsduSchemaComposer(object):
                 if tag.startswith('x-osdu-'):
                     self.schema[tag] = prp
         except KeyError as err:
-            exit('Unexpected schema error: {}.'.format(str(err)))
+            Logger.error_abort('Unexpected schema error: {}.'.format(str(err)))
 
     def __set_id_pattern(self):
         return '{}{}\\/{}:{}$'.format(Constants.SRN_NAMESPACE_PREFIX_P, self.entity_info.group_type,
@@ -1217,7 +1274,27 @@ class OsduSchemaComposer(object):
                 else:
                     n_mismatches += 1
             if n_mismatches == 0 or n_matches == 0:
-                print('Warning: no examples matching this pattern: {}'.format(pattern))
+                Logger.log_error_or_warning('Warning: no examples matching this pattern: {}'.format(pattern))
+
+    def __check_spelling(self):
+        self.__traverse_schema_for_spelling(self.spell, self.schema, self.entity_info.entity_type, 'Root')
+
+    @staticmethod
+    def __traverse_schema_for_spelling(spell: OsduSpellChecker, schema, entity: str, key: str):
+        if isinstance(schema, dict):
+            title = schema.get(Constants.TITLE, None)
+            description = schema.get(Constants.DESCRIPTION, None)
+            errors = spell.check_text(key)
+            errors.update(spell.check_text(description))
+            errors.update(spell.check_text(title))
+            if len(errors) > 0:
+                Logger.log_spelling('Spelling [{} {}]: {}'.format(entity, key, ', '.join(errors)))
+
+            for key, value in schema.items():
+                OsduSchemaComposer.__traverse_schema_for_spelling(spell, value, entity, key)
+        elif isinstance(schema, list):
+            for value in schema:
+                OsduSchemaComposer.__traverse_schema_for_spelling(spell, value, entity, key)
 
     @staticmethod
     def __find_patterns(schema, patterns):
@@ -1267,12 +1344,14 @@ class OsduSchemaComposer(object):
             entity_path = path.split('/')[-1].replace(Constants.JSON_EXTENSION, '')
             group_path = path.split('/')[-2]
             if entity_id != entity_path:
-                print('Warning: inconsistent entity name in $id ({}) and file name ({}). '
-                      'The generated schema will use the file name derived entity.'.format(entity_id, entity_path))
+                Logger.log_error_or_warning('Warning: inconsistent entity name in $id ({}) and file name ({}). '
+                                            'The generated schema will use the file name derived entity.'.format(
+                    entity_id, entity_path))
             ei.entity_type = entity_path.split('.')[0]
             if group_id != group_path:
-                print('Warning: inconsistent group name in $id ({}) and file name({}). '
-                      'The generated schema will use the file name derived group.'.format(group_id, group_path))
+                Logger.log_error_or_warning('Warning: inconsistent group name in $id ({}) and file name({}). '
+                                            'The generated schema will use the file name derived group.'.format(
+                    group_id, group_path))
             ei.group_type = group_path
             ei.group_type_folder = group_path
             versions = entity_path.split('.')
@@ -1281,23 +1360,25 @@ class OsduSchemaComposer(object):
                 ei.minor_version = int(versions[-2])
                 ei.patch_version = int(versions[-1])
             except (ValueError, IndexError) as err:
-                exit('Error: Invalid version {} for schema in {}. {}'.format(entity_path, path, str(err)))
+                Logger.error_abort(
+                    'Error: Invalid version {} for schema in {}. {}'.format(entity_path, path, str(err)))
 
             # title
             if Constants.TITLE in schema:
                 ei.title = schema[Constants.TITLE]
             else:
                 ei.title = ei.entity_type
-                print('The title property is missing in the schema: {}'.format(ei.entity_type))
+                Logger.log_error_or_warning(
+                    'Warning: The title property is missing in the schema: {}'.format(ei.entity_type))
             # description
             if Constants.DESCRIPTION in schema:
                 ei.description = schema[Constants.DESCRIPTION]
             else:
                 ei.description = 'The {} entity. TODO: improve.'.format(ei.entity_type)
-                print("The entity's description is missing: {}".format(ei.entity_type))
+                Logger.log_error_or_warning("Warning: The entity's description is missing: {}".format(ei.entity_type))
             return ei
         else:
-            exit('Invalid entity type schema in {}.'.format(path))
+            Logger.error_abort('Invalid entity type schema in {}.'.format(path))
 
     @staticmethod
     def assert_file_name_uniqueness():
@@ -1313,7 +1394,7 @@ class OsduSchemaComposer(object):
             if len(value) > 1:
                 unique = OsduSchemaComposer.__check_whether_files_are_in_different_group_types(key, unique, value)
         if not unique:
-            exit('Error: entities must not exist in multiple folders.')
+            Logger.error_abort('Error: entities must not exist in multiple folders.')
 
     @staticmethod
     def __check_whether_files_are_in_different_group_types(key, unique, value):
@@ -1325,7 +1406,7 @@ class OsduSchemaComposer(object):
                 group_type = gt
             unique = unique and gt == group_type
             if gt != group_type:
-                print('Error: {} in {}'.format(key, ', '.join(value)))
+                Logger.log_error_or_warning('Error: {} in {}'.format(key, ', '.join(value)))
         return unique
 
 

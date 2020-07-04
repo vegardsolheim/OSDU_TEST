@@ -12,3 +12,4 @@ GitChecker.py
 
 # words, which have not passed spell checking
 /Proposals/osdu-spelling.new.dictionary
+osdu-spelling-error-report.txt
