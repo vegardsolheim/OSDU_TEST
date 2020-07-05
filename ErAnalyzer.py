@@ -546,7 +546,7 @@ class Report(object):
             info[pp] = self.__set_info_pattern_link(info, pp)
         elif i == self.EXAMPLE:
             info[pp] = html.escape(info[pp])
-        info[pp] = info[pp].replace('|', '&#124;')
+        info[pp] = info[pp].replace('\n', ' ').replace('\t', ' ').replace('|', '&#124;')
 
     def __set_info_pattern_link(self, info, pp):
         pattern = info[pp]
