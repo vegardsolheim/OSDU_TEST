@@ -26,6 +26,9 @@ class ErAnalyzer(object):
                             help='prioritize proposed over published reference values, e.g. "Published,Authoring"',
                             default='Published,Authoring')
         parser.add_argument('-g', action='store_true', help='generate png images from PlantUML files', default=False)
+        parser.add_argument('-ref_val_workbooks', action='store_true',
+                            help='Create not yet existing reference value workbooks for reference value types',
+                            default=False)
         parser.add_argument('-skip', type=str, help='include reference type relationships in E-R diagram',
                             default=None)
         arguments = parser.parse_args()
@@ -53,6 +56,8 @@ class ErAnalyzer(object):
             self.__generate_plant_uml_png()
 
         self.__create_reports(entities)
+        if arguments.ref_val_workbooks:
+            GenerateProposedReferenceValueWorkbooks()
         Logger.report(report_spelling=False)
 
     def __create_reports(self, entities):
@@ -823,10 +828,10 @@ class ReferenceValueProposalWorkbook(object):
     proposal workbook in the reference-values repo path (via environment REFERENCE_VALUES_REPO)."""
     XLS = '.xlsx'
     REVIEW_HDR = ['Action', 'Comment', '(COMPANY: insert comment)', 'State']
-    DEFAULT_HDR = ['ResourceID', 'Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1',
+    DEFAULT_HDR = ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1',
                    'EffectiveDateTime_1', 'TerminationDateTime_1', 'ID',
                    'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication', 'Revision']
-    DEFAULT_PRP = ['ResourceID', 'Name', 'AliasName', 'AliasNameTypeID', 'DefinitionOrganisationID',
+    DEFAULT_PRP = ['Name', 'AliasName', 'AliasNameTypeID', 'DefinitionOrganisationID',
                    'EffectiveDateTime', 'TerminationDateTime', 'ID',
                    'InactiveIndicator', 'Description', 'Code', 'AttributionAuthority', 'AttributionPublication',
                    'AttributionRevision']
@@ -871,7 +876,7 @@ class ReferenceValueProposalWorkbook(object):
                     dims[cell.column_letter] = max((dims.get(cell.column_letter, 0), len(str(cell.value)) + 1))
         for col, value in dims.items():
             self.ws.column_dimensions[col].width = value + 1
-        self.ws.freeze_panes = 'C2'
+        self.ws.freeze_panes = 'B2'
 
     def __header_style(self) -> NamedStyle:
         header = NamedStyle(name="header_set")
