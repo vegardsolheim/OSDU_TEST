@@ -53,6 +53,8 @@ class Constants(object):
     PATTERN = 'pattern'
     D_REF = '$ref'
     ITEMS = 'items'
+    CONST = 'const'
+    STRING = 'string'
     ALL_OF = 'allOf'
     TYPE = 'type'
     OBJECT = 'object'
@@ -167,21 +169,19 @@ class Utility(object):
         return target
 
     @staticmethod
-    def get_authoring_path(name, exit_on_error=True):
-        if name is None:
-            return None
-        name = Utility.make_json_extension(name)
-        path = Utility.find_file(name, Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
-        if path is None and exit_on_error:
-            Logger.error_abort('Error no file for entity with name {} found.'.format(name))
-        return path
+    def get_authoring_path(name: str, exit_on_error=True) -> Union[str, None]:
+        return Utility.__get_path_given_a_folder(name, Constants.AUTHORING_FOLDER, exit_on_error)
 
     @staticmethod
-    def get_generated_path(name, exit_on_error=True):
+    def get_generated_path(name, exit_on_error=True) -> Union[str, None]:
+        return Utility.__get_path_given_a_folder(name, Constants.GENERATED_FOLDER, exit_on_error)
+
+    @staticmethod
+    def __get_path_given_a_folder(name: str, folder_path: list, exit_on_error) -> Union[str, None]:
         if name is None:
             return None
         name = Utility.make_json_extension(name)
-        path = Utility.find_file(name, Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT)
+        path = Utility.find_file(name, folder_path, Constants.SCHEMA_ROOT)
         if path is None and exit_on_error:
             Logger.error_abort('Error no file for entity with name {} found.'.format(name))
         return path
@@ -242,7 +242,7 @@ class Logger(object):
         Logger.ERRORS.append(text)
 
     @staticmethod
-    def report():
+    def report(report_spelling=True):
         print('\n')
         if len(Logger.SPELLING) > 0:
             print('\nSpelling mistakes?')
@@ -250,7 +250,7 @@ class Logger(object):
             path = os.path.join(Constants.SCHEMA_ROOT, Constants.SPELLING_ERROR_REPORT)
             with open(path, "w") as text_file:
                 text_file.write('\n'.join(Logger.SPELLING))
-        else:
+        elif report_spelling:
             print('No spelling errors found.')
         if len(Logger.ERRORS) > 0:
             print('\nErrors and warnings (summary):')
@@ -298,6 +298,7 @@ class OsduSpellChecker(object):
                "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…']
 
     def __init__(self):
+        self.context = ''
         self.spell = SpellChecker(language='en', case_sensitive=False)
         self.word_list = set()
         self.curated_word_list = set()
@@ -307,10 +308,10 @@ class OsduSpellChecker(object):
             with open(self.dictionary_path, "r") as text_file:
                 temp = text_file.read().splitlines()
                 self.word_list = set(temp)
-                self.curated_word_list = copy.deepcopy(temp)
+                self.curated_word_list = sorted(list(self.word_list))
                 self.spell.word_frequency.load_words(self.word_list)
             with open(self.dictionary_path, "w") as text_file:
-                text_file.write('\n'.join(sorted(self.curated_word_list)))
+                text_file.write('\n'.join(self.curated_word_list))
 
     def check_text(self, text):
         errors = set()
@@ -505,7 +506,8 @@ class ProposalRecord(object):
         errors.update(self.spell.check_text(self.description))
         errors.update(self.spell.check_text(self.title))
         if len(errors) > 0:
-            Logger.log_spelling('Spelling [{}]: {}'.format(self.name, ', '.join(errors)))
+            Logger.log_spelling(
+                'Proposal {} Spelling [{}]: {}'.format(self.spell.context, self.name, ', '.join(errors)))
 
     def __set_boolean(self, idx, default=False):
         is_set, value = self.is_defined(self.prp, idx)
@@ -534,12 +536,19 @@ class ProposalRecord(object):
                 prp_dict[Constants.PROPERTIES] = dict()
                 excel_proposal_parser.import_from_sheet(prp_dict[Constants.PROPERTIES], self.referenced_obj)
             else:
-                self.create_pattern_or_dollar_ref(schema=prp_dict)
+                if self.type == ExcelProposalParser.ARRAY:
+                    if self.referenced_obj in ExcelProposalParser.PRIMITIVES:
+                        prp_dict[Constants.ITEMS] = {Constants.TYPE: self.referenced_obj}
+                    else:
+                        prp_dict[Constants.ITEMS] = {}
+                        self.create_pattern_or_dollar_ref(schema=prp_dict[Constants.ITEMS])
+                else:
+                    self.create_pattern_or_dollar_ref(schema=prp_dict)
             return self.required
 
     def __set_record_json_schema_properties(self, prp_dict):
         if self.constant:
-            prp_dict['const'] = self.constant
+            prp_dict[Constants.CONST] = self.constant
         else:
             prp_dict[Constants.TYPE] = self.type
         if self.title:
@@ -570,9 +579,16 @@ class ProposalRecord(object):
                 ref_obj = self.inclusion_validator(n, ref_obj)
                 schema[Constants.D_REF] = Constants.create_dollar_ref(ref_gty.lower(), ref_obj)
             else:
+                self.__set_item_type_if_unset(schema)
                 schema[Constants.PATTERN] = Constants.create_pattern(ref_gty, ref_obj)
         if prp is not None:
             prp[self.name] = schema
+
+    @staticmethod
+    def __set_item_type_if_unset(schema: dict):
+        is_not_const = schema.get(Constants.CONST, '') == ''
+        if is_not_const and Constants.TYPE not in schema:  # declare type as string
+            schema[Constants.TYPE] = Constants.STRING
 
     @staticmethod
     def is_defined(prp, idx):
@@ -767,6 +783,7 @@ class ExcelProposalParser(object):
             self.__add_array_member(prefix, p, prp_dict)
 
     def __add_nested_array_members(self, p, prp_dict):
+        self.spell.context = self.current_workbook
         proposal = ProposalRecord(p, self.__validate_inclusion, self.spell)
         properties = prp_dict.get(Constants.PROPERTIES, dict())
         if proposal.is_valid() and proposal.name:
@@ -777,7 +794,7 @@ class ExcelProposalParser(object):
         if proposal.is_valid() and proposal.name and prefix in proposal.name:
             if proposal.type in self.PRIMITIVES:
                 properties = prp_dict.get(Constants.PROPERTIES, dict())
-                if proposal.type == self.PRIMITIVES[0] \
+                if proposal.type == Constants.OBJECT \
                         or proposal.item_name == Constants.ITEMS:  # nested object or simple item
                     self.__create_array_item_type(p, properties, proposal, prp_dict)
                 else:
@@ -803,9 +820,10 @@ class ExcelProposalParser(object):
         if len(required) > 0:
             prp_dict[Constants.REQUIRED] = required
 
-    def __create_array_item_type(self, p, properties, proposal, prp_dict):
+    @staticmethod
+    def __create_array_item_type(p, properties, proposal, prp_dict):
         prp_dict[Constants.TYPE] = proposal.type
-        if proposal.type == self.PRIMITIVES[0]:
+        if proposal.type == Constants.OBJECT:
             prp_dict[Constants.PROPERTIES] = properties
         else:
             proposal.create_pattern_or_dollar_ref(proposal.item_name, p, None, prp_dict)
@@ -979,7 +997,7 @@ class OsduSchemaComposer(object):
             schema = Utility.load_json(path)
             description = schema.get('description', 'No description provided.')
             fnp = path.split(os.sep)[-1].split('.')
-            group_type = schema.get('properties', dict()).get('GroupType', dict()).get('const', 'Error')
+            group_type = schema.get('properties', dict()).get('GroupType', dict()).get(Constants.CONST, 'Error')
             schema_id = schema.get('$id', 'Not specified')
             schema_version = schema.get('$schema', 'http://json-schema.org/draft-07/schema#')
             schema_kind = '{}:osdu:{}:{}.{}.{}'.format(Constants.MANIFEST_NAMESPACE, entity, fnp[-4], fnp[-3], fnp[-2])
@@ -1221,7 +1239,7 @@ class OsduSchemaComposer(object):
         # take care of the required properties
         self.schema[Constants.REQUIRED] = self.resources[Constants.REQUIRED]
         # adjust group type and fix it
-        self.schema[Constants.PROPERTIES]['GroupType']['const'] = self.entity_info.group_type
+        self.schema[Constants.PROPERTIES]['GroupType'][Constants.CONST] = self.entity_info.group_type
         self.schema[Constants.PROPERTIES]['ID'][Constants.PATTERN] = self.__set_id_pattern()
         self.schema[Constants.PROPERTIES]['ID'][Constants.EXAMPLE] = self.__set_id_example()
         self.schema[Constants.PROPERTIES]['Kind'][Constants.EXAMPLE] = self.__set_kind_example()
@@ -1277,6 +1295,9 @@ class OsduSchemaComposer(object):
                 Logger.log_error_or_warning('Warning: no examples matching this pattern: {}'.format(pattern))
 
     def __check_spelling(self):
+        self.spell.context = '{}/{}.{}.{}.{}'.format(self.entity_info.group_type, self.entity_info.entity_type,
+                                                     self.entity_info.major_version, self.entity_info.minor_version,
+                                                     self.entity_info.patch_version)
         self.__traverse_schema_for_spelling(self.spell, self.schema, self.entity_info.entity_type, 'Root')
 
     @staticmethod
@@ -1288,7 +1309,8 @@ class OsduSchemaComposer(object):
             errors.update(spell.check_text(description))
             errors.update(spell.check_text(title))
             if len(errors) > 0:
-                Logger.log_spelling('Spelling [{} {}]: {}'.format(entity, key, ', '.join(errors)))
+                Logger.log_spelling(
+                    'Generated {} Spelling [{} {}]: {}'.format(spell.context, entity, key, ', '.join(errors)))
 
             for key, value in schema.items():
                 OsduSchemaComposer.__traverse_schema_for_spelling(spell, value, entity, key)

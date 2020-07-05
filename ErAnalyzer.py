@@ -10,7 +10,7 @@ import html
 import copy
 import openpyxl
 from openpyxl.styles import NamedStyle, Font, Border, Side
-from OsduSchemaComposer import Constants, Utility
+from OsduSchemaComposer import Constants, Utility, Logger
 
 
 class ErAnalyzer(object):
@@ -53,14 +53,13 @@ class ErAnalyzer(object):
             self.__generate_plant_uml_png()
 
         self.__create_reports(entities)
+        Logger.report(report_spelling=False)
 
     def __create_reports(self, entities):
         workbook_reader = ReferenceValueWorkbookReader(self.pub_proposed_priority)
         for entity in entities:
             print('Working on markdown for {}'.format(entity))
-            dependencies = None
-            if entity in self.entity_dependencies:
-                dependencies = self.entity_dependencies[entity]
+            dependencies = self.entity_dependencies.get(entity, None)
             Report(entity, dependencies, workbook_reader)
         Report.create_e_r_readme()
 
@@ -187,7 +186,7 @@ class ErAnalyzer(object):
                 relation_def = self.__relation(entity_name, target_entity, name, cardinality, rel_type)
                 self.__add_to_diagram(class_def, diagram, expand, rel_type, relation_def, target_entity)
             except KeyError as err:
-                print('Error for entity {}: {}'.format(entity, str(err)))
+                Logger.log_error_or_warning('Error for entity {}: {}'.format(entity, str(err)))
 
     def __add_to_diagram(self, class_def, diagram, expand, rel_type, relation_def, target_entity):
         add = (class_def not in diagram or relation_def not in diagram) and (rel_type == 'composition' or expand)
@@ -376,6 +375,7 @@ class Report(object):
                  'Format', 'Example']
     RELATIONSHIP = '{} &rarr; [{}]({})'
     RV_COLUMNS = ['Name', 'Code', 'Description', 'Authority', 'Publication']
+    CONTEXT = ''
 
     def __init__(self, entity: str, dependencies: dict, workbook_reader: ReferenceValueWorkbookReader):
         self.workbook_reader = workbook_reader
@@ -386,9 +386,10 @@ class Report(object):
         path = Utility.get_generated_path(entity)
         self.md_path = self.__make_md_path(path)
         if not os.path.isfile(path):
-            print('The entity {} does not exist: {}'.format(entity, path))
+            Logger.log_error_or_warning('The entity {} does not exist: {}'.format(entity, path))
             return
         schema = Utility.load_json(path)
+        self.CONTEXT = entity
         cumulative_name = ' '
         self.__process_schema(schema, cumulative_name, all_properties, ' ')
         self.__create_report(entity, schema, all_properties, path)
@@ -499,8 +500,12 @@ class Report(object):
             info = self.__compose_info(cumulative_name, parent_type, schema, parent_schema, required)
             all_properties.append(info)
         elif 'array' == typ:
-            items = schema['items']
-            self.__process_schema(items, cumulative_name + '[]', all_properties, parent_type, schema, required=required)
+            if 'items' not in schema:
+                Logger.log_error_or_warning('Error {} No item defined {}.'.format(self.CONTEXT, cumulative_name))
+            else:
+                items = schema['items']
+                self.__process_schema(items, cumulative_name + '[]', all_properties, parent_type, schema,
+                                      required=required)
 
     def __process_schema_properties(self, all_properties, cumulative_name, parent_type, schema):
         required = schema.get('required', None)
@@ -706,7 +711,7 @@ class Report(object):
             rel_path = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
             return rel_path
         else:
-            print('Error: no schema at {}.'.format(path))
+            Logger.log_error_or_warning('Error: no schema at {}.'.format(path))
         return None
 
     @staticmethod
@@ -818,7 +823,7 @@ class ReferenceValueProposalWorkbook(object):
     proposal workbook in the reference-values repo path (via environment REFERENCE_VALUES_REPO)."""
     XLS = '.xlsx'
     REVIEW_HDR = ['Action', 'Comment', '(COMPANY: insert comment)', 'State']
-    DEFAULT_HDR = ['ResourceID', 'Name', 'AliaseName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1',
+    DEFAULT_HDR = ['ResourceID', 'Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1',
                    'EffectiveDateTime_1', 'TerminationDateTime_1', 'ID',
                    'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication', 'Revision']
     DEFAULT_PRP = ['ResourceID', 'Name', 'AliasName', 'AliasNameTypeID', 'DefinitionOrganisationID',
@@ -881,7 +886,8 @@ class ReferenceValueProposalWorkbook(object):
             try:
                 self.wb.save(self.xls_path)
             except PermissionError:
-                print('Error: no permission to write {} - file opened in Excel?'.format(self.xls_path))
+                Logger.log_error_or_warning(
+                    'Error: no permission to write {} - file opened in Excel?'.format(self.xls_path))
 
 
 class GenerateProposedReferenceValueWorkbooks(object):
