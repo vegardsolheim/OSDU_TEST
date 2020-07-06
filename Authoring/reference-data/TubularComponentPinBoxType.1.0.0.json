@@ -1,8 +1,8 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/reference-data/TubularComponentCollarType.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/TubularComponentPinBoxType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "description": "The type of collar used to couple the tubular with another tubing string.",
-  "title": "TubularComponentCollarType",
+  "title": "TubularComponentPinBoxType",
   "type": "object",
   "allOf": [
     {

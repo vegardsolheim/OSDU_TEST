@@ -1,9 +1,15 @@
-# SeismicBinGrid
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# SeismicBinGrid 
 A representation of the surface positions for each subsurface node in a set of processed trace data work product components with common positions.  Different sampling (spacing) and extents (ranges) in the trace data may be handled by the same bin grid.
-* Link to [Authoring Schema SeismicBinGrid.1.0.0](../../Authoring/work-product-component/SeismicBinGrid.1.0.0.json)
-* Link to [Generated Schema SeismicBinGrid.1.0.0](../../Generated/work-product-component/SeismicBinGrid.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Link to &rarr; [Authoring Schema SeismicBinGrid.1.0.0](../../Authoring/work-product-component/SeismicBinGrid.1.0.0.json)
+* Link to &rarr; [Generated Schema SeismicBinGrid.1.0.0](../../Generated/work-product-component/SeismicBinGrid.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of SeismicBinGrid Properties (Version 1.0.0)
  
@@ -34,6 +40,14 @@ PersistableReferences[].PropertyValues[]|[AbstractMetaItem.1.0.0](../abstract/Ab
 PersistableReferences[].Uncertainty|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|number|optional|Uncertainty|The uncertainty of the values measured given the unit or CRS unit.|(No pattern)|(No format)|(No example)
 Source &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of SeismicBinGrid Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.Files[] &rarr; [File](../file/File.1.0.0.md)|[AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md)|string|optional|Files|The SRN which identifies this OSDU File resource.|^srn:&lt;namespace&gt;:file\/File:[^:]+:[0-9]*$ &rarr; [File](../file/File.1.0.0.md)|(No format)|(No example)
 Data.Artefacts[].RoleID &rarr; [ArtefactRole](../reference-data/ArtefactRole.1.0.0.md)|[AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md)|string|optional|Role Id|The SRN of this artefact's role.|^srn:&lt;namespace&gt;:reference-data\/ArtefactRole:[^:]+:[0-9]*$ &rarr; [ArtefactRole](../reference-data/ArtefactRole.1.0.0.md)|(No format)|(No example)
 Data.Artefacts[].ResourceTypeID &rarr; [File](../file/File.1.0.0.md)|[AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md)|string|optional|Resource Type Id|The SRN of the artefact's resource type.|^srn:&lt;namespace&gt;:file\/File:[^:]+:[0-9]*$ &rarr; [File](../file/File.1.0.0.md)|(No format)|(No example)
@@ -84,7 +98,7 @@ Data.GeoContexts[].PlayID &rarr; [Play](../master-data/Play.1.0.0.md)|[AbstractG
 Data.GeoContexts[].GeoTypeID &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)|[AbstractGeoPlayContext.1.0.0](../abstract/AbstractGeoPlayContext.1.0.0.md)|string|optional|Geo Type Id|The PlayType reference of the Play (via PlayID) for application convenience.|^srn:&lt;namespace&gt;:reference-data\/PlayType:[^:]+:[0-9]*$ &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)|(No format)|(No example)
 Data.GeoContexts[].ProspectID &rarr; [Prospect](../master-data/Prospect.1.0.0.md)|[AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md)|string|optional|Prospect Id|Reference to the prospect.|^srn:&lt;namespace&gt;:master-data\/Prospect:[^:]+:[0-9]*$ &rarr; [Prospect](../master-data/Prospect.1.0.0.md)|(No format)|(No example)
 Data.GeoContexts[].GeoTypeID &rarr; [ProspectType](../reference-data/ProspectType.1.0.0.md)|[AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md)|string|optional|Geo Type Id|The ProspectType reference of the Prospect (via ProspectID) for application convenience.|^srn:&lt;namespace&gt;:reference-data\/ProspectType:[^:]+:[0-9]*$ &rarr; [ProspectType](../reference-data/ProspectType.1.0.0.md)|(No format)|(No example)
-Data.SubmitterName|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Submitter Name|me of the person that first submitted the work product component to OSDU|(No pattern)|(No format)|(No example)
+Data.SubmitterName|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Submitter Name|Name of the person that first submitted the work product component to OSDU.|(No pattern)|(No format)|(No example)
 Data.BusinessActivities[]|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Business Activities|Business Activity|(No pattern)|(No format)|(No example)
 Data.AuthorIDs[]|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Author I Ds|Array of Authors' names of the work product component.  Could be a person or company entity.|(No pattern)|(No format)|(No example)
 Data.LineageAssertions[].ID|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Id|The object reference identifying the DIRECT, INDIRECT, REFERENCE dependency.|^srn:<namespace>:[A-Za-z-]+\/[A-Za-z0-9]+:[^:]+:[0-9]*$|(No format)|(No example)
@@ -124,7 +138,72 @@ Data.P6MapGridBearingOfBinGridJaxis|[AbstractBinGrid.1.0.0](../abstract/Abstract
 Data.P6BinNodeIncrementOnIaxis|[AbstractBinGrid.1.0.0](../abstract/AbstractBinGrid.1.0.0.md)|integer|optional|P6 Bin Node Increment On Iaxis|Increment (positive integer) for the inline coordinate. If not provided then 1 is assumed.  The bin grid definition is expected to have increment 1 and the increment stored with the SeismicTraceData (“inline increment”) takes precedence over the increment set at the BinGrid.  Alternatively the increments are allowed to be defined with the BinGrid, but this should be avoided to allow for variations in sampling in trace data sets.|(No pattern)|(No format)|(No example)
 Data.P6BinNodeIncrementOnJaxis|[AbstractBinGrid.1.0.0](../abstract/AbstractBinGrid.1.0.0.md)|integer|optional|P6 Bin Node Increment On Jaxis|Increment (positive integer) for the crossline coordinate. If not provided then 1 is assumed.  The bin grid definition is expected to have increment 1 and the increment stored with the SeismicTraceData (“crossline increment”) takes precedence over the increment set at the BinGrid. Alternatively the increments are allowed to be defined with the BinGrid, but this should be avoided to allow for variations in sampling in trace data sets.|(No pattern)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for SeismicAttributeType.1.0.0
+
+
+Status: Published
+
+
+Name|AttributionAuthority|AttributionPublication|AttributionRevision|Name|AttributionAuthority|AttributionPublication|AttributionRevision
+-----|-----|-----|-----|-----|-----|-----|-----
+Amplitude|OSDU|-|-|Amplitude|OSDU|-|-
+Phase|OSDU|-|-|Phase|OSDU|-|-
+Dip|OSDU|-|-|Dip|OSDU|-|-
+Azimuth|OSDU|-|-|Azimuth|OSDU|-|-
+Coherence|OSDU|-|-|Coherence|OSDU|-|-
+Curvature|OSDU|-|-|Curvature|OSDU|-|-
+Amplitude - Peak|OSDU|-|-|Amplitude - Peak|OSDU|-|-
+Amplitude - Average|OSDU|-|-|Amplitude - Average|OSDU|-|-
+Amplitude - Envelope|OSDU|-|-|Amplitude - Envelope|OSDU|-|-
+Amplitude - RMS|OSDU|-|-|Amplitude - RMS|OSDU|-|-
+Amplitude - Instantaneous|OSDU|-|-|Amplitude - Instantaneous|OSDU|-|-
+Frequency - Instantaneous|OSDU|-|-|Frequency - Instantaneous|OSDU|-|-
+Phase - Instantaneous|OSDU|-|-|Phase - Instantaneous|OSDU|-|-
+AVO - Intercept|OSDU|-|-|AVO - Intercept|OSDU|-|-
+AVO - Gradient|OSDU|-|-|AVO - Gradient|OSDU|-|-
+Time domain seismic data|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Time domain seismic data|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Uphole|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Uphole|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Sweep|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Sweep|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Timing|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Timing|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Waterbreak|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Waterbreak|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Near-field gun signature|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Near-field gun signature|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Far-field gun signature|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Far-field gun signature|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Seismic pressure sensor|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Seismic pressure sensor|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Multicomponent seismic sensor – Vertical component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Multicomponent seismic sensor – Vertical component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Multicomponent seismic sensor – Cross-line component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Multicomponent seismic sensor – Cross-line component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Multicomponent seismic sensor – In-line component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Multicomponent seismic sensor – In-line component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Rotated multicomponent seismic sensor – Vertical component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Rotated multicomponent seismic sensor – Vertical component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Rotated multicomponent seismic sensor – Transverse component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Rotated multicomponent seismic sensor – Transverse component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Rotated multicomponent seismic sensor – Radial component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Rotated multicomponent seismic sensor – Radial component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Vibrator reaction mass|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Vibrator reaction mass|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Vibrator baseplate|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Vibrator baseplate|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Vibrator estimated ground force|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Vibrator estimated ground force|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Vibrator reference|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Vibrator reference|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Time-velocity pairs|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Time-velocity pairs|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Time-depth pairs|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Time-depth pairs|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Depth-velocity pairs|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Depth-velocity pairs|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Depth domain seismic data|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Depth domain seismic data|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Gravity potential|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Gravity potential|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Electric field – Vertical component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Electric field – Vertical component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Electric field – Cross-line component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Electric field – Cross-line component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Electric field – In-line component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Electric field – In-line component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Rotated electric field – Vertical component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Rotated electric field – Vertical component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Rotated electric field – Transverse component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Rotated electric field – Transverse component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Rotated electric field – Radial component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Rotated electric field – Radial component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Magnetic field – Vertical component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Magnetic field – Vertical component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Magnetic field – Cross-line component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Magnetic field – Cross-line component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Magnetic field – In-line component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Magnetic field – In-line component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Rotated magnetic field – Vertical component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Rotated magnetic field – Vertical component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Rotated magnetic field – Transverse component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Rotated magnetic field – Transverse component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Rotated magnetic field – Radial component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Rotated magnetic field – Radial component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Rotational sensor – Pitch|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Rotational sensor – Pitch|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Rotational sensor – Roll|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Rotational sensor – Roll|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+Rotational sensor – Yaw|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|Rotational sensor – Yaw|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram SeismicBinGrid
@@ -132,5 +211,5 @@ Data.P6BinNodeIncrementOnJaxis|[AbstractBinGrid.1.0.0](../abstract/AbstractBinGr
 ![SeismicBinGrid.1.0.0](../_diagrams/work-product-component/SeismicBinGrid.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

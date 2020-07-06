@@ -1,9 +1,14 @@
-# AbstractAliasNames
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# AbstractAliasNames 
 A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference.
-* Link to [Authoring Schema AbstractAliasNames.1.0.0](../../Authoring/abstract/AbstractAliasNames.1.0.0.json)
-* Link to [Generated Schema AbstractAliasNames.1.0.0](../../Generated/abstract/AbstractAliasNames.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractAliasNames.1.0.0](../../Authoring/abstract/AbstractAliasNames.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractAliasNames.1.0.0](../../Generated/abstract/AbstractAliasNames.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of AbstractAliasNames Properties (Version 1.0.0)
  
@@ -15,7 +20,7 @@ DefinitionOrganisationID &rarr; [Organisation](../master-data/Organisation.1.0.0
 EffectiveDateTime| |string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No example)
 TerminationDateTime| |string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram AbstractAliasNames
@@ -23,5 +28,5 @@ TerminationDateTime| |string|optional|Termination Date Time|The data and time wh
 ![AbstractAliasNames.1.0.0](../_diagrams/abstract/AbstractAliasNames.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
