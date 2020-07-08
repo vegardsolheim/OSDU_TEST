@@ -12,7 +12,7 @@
       "type": "object",
       "properties": {
         "SeismicLineGeometries": {
-          "description": "The set of processing geometries comprising the 2D Interpretation Project (often referred to as survey in the context of an interpretation application).",
+          "description": "The set of processing geometries comprising the 2D Interpretation Survey (often referred to as survey in the context of an interpretation application but not a survey in the context of acquisition).",
           "type": "array",
           "items": {
             "type": "object",
