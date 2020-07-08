@@ -1,7 +1,7 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/master-data/Seismic2DInterpretationProject.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/Seismic2DInterpretationSurvey.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "Seismic2DInterpretationProject",
+  "title": "Seismic2DInterpretationSurvey",
   "description": "A collection of logical processed lines and trace datasets that represent an important and uniform set for interpretation.  Trace datasets are associated through Lineage, although a master collection of trace datasets are explicitly related through a child relationship.  It is not all of the datasets with common processing geometry, or all of the datasets from a processing project, or all of the datasets from an acquisition project because some are not suitable for interpretation.  It can be thought of a project as a master or authorized project but it is not an application project as the term project is typically used within interpretation systems.  Interpretation objects (horizons) are hung from an interpretation project to give context and to interpret spatial location.",
   "type": "object",
   "allOf": [
