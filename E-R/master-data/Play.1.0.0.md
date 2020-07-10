@@ -61,22 +61,6 @@ Data.TerminationDate| |string|optional|Termination Date|Date when a Play is no l
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-
-# Reference Values for PetroleumSystemElementType.1.0.0
-
-
-Status: Published
-
-
-Name|Name
------|-----
-Reservoir|Reservoir
-Source|Source
-Seal|Seal
-Geometry|Geometry
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
  
 # E-R Diagram Play
  

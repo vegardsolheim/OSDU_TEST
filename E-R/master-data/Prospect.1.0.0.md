@@ -61,25 +61,6 @@ Data.TerminationDate| |string|optional|Termination Date|Date when a Prospect is 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-
-# Reference Values for PropertyNameType.1.0.0
-
-
-Status: Published
-
-
-Name|Name
------|-----
-V0|V0
-Vnmo|Vnmo
-Vp|Vp
-Vs|Vs
-Delta|Delta
-Eta|Eta
-Epsilon|Epsilon
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
  
 # E-R Diagram Prospect
  

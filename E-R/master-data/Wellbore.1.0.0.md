@@ -156,21 +156,6 @@ Data.GeographicBottomHoleLocation.HeightAboveGroundLevelUOMID &rarr; [UnitOfMeas
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-
-# Reference Values for WellInterestType.1.0.0
-
-
-Status: Published
-
-
-Name|Description|AttributionAuthority|Name|Description|AttributionAuthority|Name|Description|AttributionAuthority
------|-----|-----|-----|-----|-----|-----|-----|-----
-Operated|Operated|OSDU|Operated|Operated|OSDU|Operated|Operated|OSDU
-Non Operated Joint Venture|Non Operated Joint Venture|OSDU|Non Operated Joint Venture|Non Operated Joint Venture|OSDU|Non Operated Joint Venture|Non Operated Joint Venture|OSDU
-Competitor|Competitor|OSDU|Competitor|Competitor|OSDU|Competitor|Competitor|OSDU
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
  
 # E-R Diagram Wellbore
  

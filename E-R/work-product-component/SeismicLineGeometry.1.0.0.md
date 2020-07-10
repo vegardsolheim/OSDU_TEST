@@ -145,23 +145,6 @@ Data.HasCMPIncreaseByOne| |boolean|optional|Has Cmp Increase By One|Indicates th
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-
-# Reference Values for SeismicHorizonType.1.0.0
-
-
-Status: Published
-
-
-Name|Name
------|-----
-Peak|Peak
-Trough|Trough
-Plus to Minus Zero Crossing|Plus to Minus Zero Crossing
-Minus to Plus Zero Crossing|Minus to Plus Zero Crossing
-Envelope|Envelope
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
  
 # E-R Diagram SeismicLineGeometry
  

@@ -111,23 +111,6 @@ Data.SeismicAcquisitionProjects[] &rarr; [SeismicAcquisitionProject](SeismicAcqu
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-
-# Reference Values for SeismicPickingType.1.0.0
-
-
-Status: Published
-
-
-Name|Name
------|-----
-Primary Seed|Primary Seed
-Interpolated Seed|Interpolated Seed
-Autotracked|Autotracked
-Mixed|Mixed
-Manual|Manual
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
  
 # E-R Diagram SeismicProcessingProject
  

@@ -180,25 +180,6 @@ Data.SeismicWaveTypeID &rarr; [SeismicWaveType](../reference-data/SeismicWaveTyp
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-
-# Reference Values for SeismicStackingType.1.0.0
-
-
-Status: Published
-
-
-Name|Name
------|-----
-Full Stack|Full Stack
-Partial Stack|Partial Stack
-Partial Stack - Offset|Partial Stack - Offset
-Partial Stack - Angle|Partial Stack - Angle
-Partial Stack - Azimuth|Partial Stack - Azimuth
-Diversity Stack|Diversity Stack
-Median Stack|Median Stack
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
  
 # E-R Diagram SeismicTraceData
  

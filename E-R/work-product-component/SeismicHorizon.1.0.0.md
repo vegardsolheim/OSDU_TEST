@@ -135,22 +135,6 @@ Data.SeismicTraceDataID[] &rarr; [SeismicTraceData](SeismicTraceData.1.0.0.md)| 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-
-# Reference Values for SeismicGeometryType.1.0.0
-
-
-Status: Published
-
-
-Name|Name
------|-----
-Borehole|Borehole
-2D|2D
-3D|3D
-4D|4D
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
  
 # E-R Diagram SeismicHorizon
  

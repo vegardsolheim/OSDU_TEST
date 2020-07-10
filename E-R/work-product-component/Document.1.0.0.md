@@ -113,21 +113,6 @@ Data.DocumentLanguage| |string|optional|Document Language|Document language as l
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-
-# Reference Values for DiscretizationSchemeType.1.0.0
-
-
-Status: Published
-
-
-Name|Name
------|-----
-Vertex|Vertex
-Center|Center
-Average|Average
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
  
 # E-R Diagram Document
  
