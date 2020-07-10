@@ -1,9 +1,15 @@
-# Seismic2DInterpretationProject
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# Seismic2DInterpretationProject 
 A collection of logical processed lines and trace datasets that represent an important and uniform set for interpretation.  Trace datasets are associated through Lineage, although a master collection of trace datasets are explicitly related through a child relationship.  It is not all of the datasets with common processing geometry, or all of the datasets from a processing project, or all of the datasets from an acquisition project because some are not suitable for interpretation.  It can be thought of a project as a master or authorized project but it is not an application project as the term project is typically used within interpretation systems.  Interpretation objects (horizons) are hung from an interpretation project to give context and to interpret spatial location.
-* Link to [Authoring Schema Seismic2DInterpretationProject.1.0.0](../../Authoring/master-data/Seismic2DInterpretationProject.1.0.0.json)
-* Link to [Generated Schema Seismic2DInterpretationProject.1.0.0](../../Generated/master-data/Seismic2DInterpretationProject.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Link to &rarr; [Authoring Schema Seismic2DInterpretationProject.1.0.0](../../Authoring/master-data/Seismic2DInterpretationProject.1.0.0.json)
+* Link to &rarr; [Generated Schema Seismic2DInterpretationProject.1.0.0](../../Generated/master-data/Seismic2DInterpretationProject.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of Seismic2DInterpretationProject Properties (Version 1.0.0)
  
@@ -46,6 +52,14 @@ FrameOfReference[].PersistableReference|[AbstractMetaItem.1.0.0](../abstract/Abs
 FrameOfReference[].PropertyNames[]|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|string|optional|AzimuthReference Property Names|The list of property names, to which this meta data item provides AzimuthReference context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like "Data.StructureA.PropertyB" to define a unique context.|(No pattern)|(No format)|[&quot;Bearing&quot;]
 Source &rarr; [Organisation](Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of Seismic2DInterpretationProject Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.ProjectID|[AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md)|string|optional|Project Id|A system-specified unique identifier of a Project.|(No pattern)|(No format)|(No example)
 Data.ProjectName|[AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md)|string|optional|Project Name|The common or preferred name of a Project.|(No pattern)|(No format)|(No example)
 Data.ProjectNames[].AliasName|[AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No example)
@@ -108,7 +122,7 @@ Data.ProjectState[].ProjectStateTypeID &rarr; [ProjectStateType](../reference-da
 Data.SeismicLineGeometries[].SeismicLineGeometryID &rarr; [SeismicLineGeometry](../work-product-component/SeismicLineGeometry.1.0.0.md)| |string|optional|Seismic Line Geometry Id|Reference to a 2D processing geometry associated with a particular seismic line used in interpretation.  Multiple datasets may refer to this geometry and support the interpretation.|^srn:&lt;namespace&gt;:work-product-component\/SeismicLineGeometry:[^:]+:[0-9]*$ &rarr; [SeismicLineGeometry](../work-product-component/SeismicLineGeometry.1.0.0.md)|(No format)|(No example)
 Data.SeismicLineGeometries[].SeismicLineName| |string|optional|Seismic Line Name|The distinct line name used by interpretation objects (horizons) in the Interpretation Project, which may differ from the name used in seismic line geometry.  This allows the line names in the project to be unique within the project even though the names may not be unique across all the projects that use the same line geometries.  The name used in a horizon pick is related to the appropriate geometry through this name.|(No pattern)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram Seismic2DInterpretationProject
@@ -116,5 +130,5 @@ Data.SeismicLineGeometries[].SeismicLineName| |string|optional|Seismic Line Name
 ![Seismic2DInterpretationProject.1.0.0](../_diagrams/master-data/Seismic2DInterpretationProject.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

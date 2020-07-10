@@ -1,9 +1,15 @@
-# Well
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# Well 
 The origin of a set of wellbores.
-* Link to [Authoring Schema Well.1.0.0](../../Authoring/master-data/Well.1.0.0.json)
-* Link to [Generated Schema Well.1.0.0](../../Generated/master-data/Well.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Link to &rarr; [Authoring Schema Well.1.0.0](../../Authoring/master-data/Well.1.0.0.json)
+* Link to &rarr; [Generated Schema Well.1.0.0](../../Generated/master-data/Well.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of Well Properties (Version 1.0.0)
  
@@ -46,6 +52,14 @@ FrameOfReference[].PersistableReference|[AbstractMetaItem.1.0.0](../abstract/Abs
 FrameOfReference[].PropertyNames[]|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|string|optional|AzimuthReference Property Names|The list of property names, to which this meta data item provides AzimuthReference context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like "Data.StructureA.PropertyB" to define a unique context.|(No pattern)|(No format)|[&quot;Bearing&quot;]
 Source &rarr; [Organisation](Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of Well Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.FacilityID|[AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md)|string|optional|Facility Id|A system-specified unique identifier of a Facility.|(No pattern)|(No format)|(No example)
 Data.FacilityTypeID &rarr; [FacilityType](../reference-data/FacilityType.1.0.0.md)|[AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md)|string|optional|Facility Type Id|The definition of a kind of capability to perform a business function or a service.|^srn:&lt;namespace&gt;:reference-data\/FacilityType:[^:]+:[0-9]*$ &rarr; [FacilityType](../reference-data/FacilityType.1.0.0.md)|(No format)|(No example)
 Data.FacilityOperator[].FacilityOperatorOrganisationID &rarr; [Organisation](Organisation.1.0.0.md)|[AbstractFacilityOperator.1.0.0](../abstract/AbstractFacilityOperator.1.0.0.md)|string|optional|Facility Operator Organisation Id|The company that currently operates, or previously operated the facility|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](Organisation.1.0.0.md)|(No format)|(No example)
@@ -114,7 +128,35 @@ Data.VerticalMeasurements[].VerticalReferenceID|[AbstractFacilityVerticalMeasure
 Data.VerticalMeasurements[].VerticalMeasurementDescription|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Measurement Description|Text which describes a vertical measurement in detail.|(No pattern)|(No format)|(No example)
 Data.InterestTypeID &rarr; [WellInterestType](../reference-data/WellInterestType.1.0.0.md)| |string|optional|Interest Type Id|Pre-defined reasons for interest in the well or information about the well.|^srn:&lt;namespace&gt;:reference-data\/WellInterestType:[^:]+:[0-9]*$ &rarr; [WellInterestType](../reference-data/WellInterestType.1.0.0.md)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for VerticalMeasurementType.1.0.0
+
+
+Status: Published
+
+
+Name|Description|AttributionAuthority|Name|Description|AttributionAuthority
+-----|-----|-----|-----|-----|-----
+Plug Back depth|The depth of the point the well was plugged back to when setting the casing or completing the well. [Source:PPDM]|OSDU|Plug Back depth|The depth of the point the well was plugged back to when setting the casing or completing the well. [Source:PPDM]|OSDU
+Total Depth|Total Depth|OSDU|Total Depth|Total Depth|OSDU
+Kelly Bushing|Position on along wellbore corresponding to rig&#x27;s kelly bushing.|OSDU|Kelly Bushing|Position on along wellbore corresponding to rig&#x27;s kelly bushing.|OSDU
+Rotary Table|Position on along wellbore corresponding to rig&#x27;s rotary table.|OSDU|Rotary Table|Position on along wellbore corresponding to rig&#x27;s rotary table.|OSDU
+Drill Floor|Position on along wellbore corresponding to rig&#x27;s drill floor.|OSDU|Drill Floor|Position on along wellbore corresponding to rig&#x27;s drill floor.|OSDU
+Mudline|Position on along wellbore corresponding to seabed.|OSDU|Mudline|Position on along wellbore corresponding to seabed.|OSDU
+Mean Sea Level|Position on along wellbore corresponding to mean local sea level.|OSDU|Mean Sea Level|Position on along wellbore corresponding to mean local sea level.|OSDU
+Lowest Astronomical Tide|Position on along wellbore corresponding to average low tide sea level.|OSDU|Lowest Astronomical Tide|Position on along wellbore corresponding to average low tide sea level.|OSDU
+Ground level|Position on along wellbore corresponding to onshore surface of ground.|OSDU|Ground level|Position on along wellbore corresponding to onshore surface of ground.|OSDU
+Casing Flange|Position on along wellbore corresponding to well head&#x27;s casing flange.|OSDU|Casing Flange|Position on along wellbore corresponding to well head&#x27;s casing flange.|OSDU
+Tubing Head|Position on along wellbore corresponding to well head&#x27;s tubing flange.|OSDU|Tubing Head|Position on along wellbore corresponding to well head&#x27;s tubing flange.|OSDU
+Ellipsoid Surface|Position on along wellbore corresponding to geodetic vertical origin.|OSDU|Ellipsoid Surface|Position on along wellbore corresponding to geodetic vertical origin.|OSDU
+Fluid Contact Surface|Position on along wellbore corresponding to top of fluid in wellbore.|OSDU|Fluid Contact Surface|Position on along wellbore corresponding to top of fluid in wellbore.|OSDU
+Kick Off Point|Position on along wellbore corresponding to intersection with parent wellbore.|OSDU|Kick Off Point|Position on along wellbore corresponding to intersection with parent wellbore.|OSDU
+Crown Valve|Also known as a swab valve. This is the uppermost valve on the vertical bore of the christmas tree above the flowing outlet, and is sometimes used as a reference point for wellbore measurements.|OSDU|Crown Valve|Also known as a swab valve. This is the uppermost valve on the vertical bore of the christmas tree above the flowing outlet, and is sometimes used as a reference point for wellbore measurements.|OSDU
+Arbitrary Point|Position measured from an arbitrary point |OSDU|Arbitrary Point|Position measured from an arbitrary point |OSDU
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram Well
@@ -122,5 +164,5 @@ Data.InterestTypeID &rarr; [WellInterestType](../reference-data/WellInterestType
 ![Well.1.0.0](../_diagrams/master-data/Well.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

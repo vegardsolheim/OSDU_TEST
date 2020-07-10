@@ -1857,6 +1857,22 @@
       }
     ]
   },
+  "PPFGCurveProbability.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "PPFGCurveProbability",
+    "group": "reference-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "PPFGCurveTransformModelType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -1978,6 +1994,13 @@
         "cardinality": "*",
         "name": "Curves.PPFGCurve_FamilyMnemonicID",
         "targetEntity": "PPFGCurveMnemonic",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Curves.PPFGCurve_ProbabilityID",
+        "targetEntity": "PPFGCurveProbability",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -3030,6 +3053,22 @@
       }
     ]
   },
+  "TectonicSettingType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TectonicSettingType",
+    "group": "reference-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "TubularAssembly.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
@@ -3143,8 +3182,8 @@
       },
       {
         "cardinality": "1",
-        "name": "TubularComponentCollarTypeID",
-        "targetEntity": "TubularComponentCollarType",
+        "name": "TubularComponentPinBoxTypeID",
+        "targetEntity": "TubularComponentPinBoxType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -3161,22 +3200,6 @@
         "targetEntity": "TubularComponentConnectionType",
         "targetGroup": "reference-data",
         "type": "relation"
-      }
-    ]
-  },
-  "TubularComponentCollarType.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "TubularComponentCollarType",
-    "group": "reference-data",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
       }
     ]
   },
@@ -3201,6 +3224,22 @@
       "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "TubularComponentGrade",
+    "group": "reference-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "TubularComponentPinBoxType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TubularComponentPinBoxType",
     "group": "reference-data",
     "relations": [
       {

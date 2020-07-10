@@ -1,9 +1,15 @@
-# File
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# File 
 The generic file entity.
-* Link to [Authoring Schema File.1.0.0](../../Authoring/file/File.1.0.0.json)
-* Link to [Generated Schema File.1.0.0](../../Generated/file/File.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Link to &rarr; [Authoring Schema File.1.0.0](../../Authoring/file/File.1.0.0.json)
+* Link to &rarr; [Generated Schema File.1.0.0](../../Generated/file/File.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of File Properties (Version 1.0.0)
  
@@ -46,6 +52,14 @@ FrameOfReference[].PersistableReference|[AbstractMetaItem.1.0.0](../abstract/Abs
 FrameOfReference[].PropertyNames[]|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|string|optional|AzimuthReference Property Names|The list of property names, to which this meta data item provides AzimuthReference context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like "Data.StructureA.PropertyB" to define a unique context.|(No pattern)|(No format)|[&quot;Bearing&quot;]
 Source &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of File Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.SchemaFormatTypeID &rarr; [SchemaFormatType](../reference-data/SchemaFormatType.1.0.0.md)| |string|optional|Schema Format Type Id|Schema Format Type ID|^srn:&lt;namespace&gt;:reference-data\/SchemaFormatType:[^:]+:[0-9]*$ &rarr; [SchemaFormatType](../reference-data/SchemaFormatType.1.0.0.md)|(No format)|(No example)
 Data.PreLoadFilePath| |string|optional|Pre Load File Path|File system path to the data file as it existed before loading to the data platform|(No pattern)|(No format)|(No example)
 Data.FileSource| |string|optional|File Source|URL or file path for the data in the file|(No pattern)|(No format)|(No example)
@@ -64,7 +78,26 @@ Data.VectorHeaderMapping[].UoM &rarr; [UnitOfMeasure](../reference-data/UnitOfMe
 Data.VectorHeaderMapping[].ScalarIndicator| |string|optional|Scalar Indicator|Enumerated string indicating whether to use the normal scalar field for scaling this field (STANDARD), no scaling (NOSCALE), or override scalar (OVERRIDE).  Default is current STANDARD (such as SEG-Y rev2).|(No pattern)|(No format)|(No example)
 Data.VectorHeaderMapping[].ScalarOverride| |number|optional|Scalar Override|Scalar value (as defined by standard) when a value present in the header needs to be overwritten for this value.|(No pattern)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for FeatureType.1.0.0
+
+
+Status: Published
+
+
+Name|AttributionAuthority|Name|AttributionAuthority|Name|AttributionAuthority
+-----|-----|-----|-----|-----|-----
+Base|OSDU|Base|OSDU|Base|OSDU
+Top|OSDU|Top|OSDU|Top|OSDU
+Fault|OSDU|Fault|OSDU|Fault|OSDU
+SeaFloor|OSDU|SeaFloor|OSDU|SeaFloor|OSDU
+Oil/water contact|OSDU|Oil/water contact|OSDU|Oil/water contact|OSDU
+Gas/Water Contact|OSDU|Gas/Water Contact|OSDU|Gas/Water Contact|OSDU
+Gas/Oil Contact|OSDU|Gas/Oil Contact|OSDU|Gas/Oil Contact|OSDU
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram File
@@ -72,5 +105,5 @@ Data.VectorHeaderMapping[].ScalarOverride| |number|optional|Scalar Override|Scal
 ![File.1.0.0](../_diagrams/file/File.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

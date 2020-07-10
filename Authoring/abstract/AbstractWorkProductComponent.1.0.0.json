@@ -42,7 +42,7 @@
     },
     "SubmitterName": {
       "type": "string",
-      "description": "me of the person that first submitted the work product component to OSDU"
+      "description": "Name of the person that first submitted the work product component to OSDU."
     },
     "BusinessActivities": {
       "type": "array",

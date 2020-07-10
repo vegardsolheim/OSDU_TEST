@@ -1,9 +1,15 @@
-# TubularComponent
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# TubularComponent 
 Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out.
-* Link to [Authoring Schema TubularComponent.1.0.0](../../Authoring/work-product-component/TubularComponent.1.0.0.json)
-* Link to [Generated Schema TubularComponent.1.0.0](../../Generated/work-product-component/TubularComponent.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Link to &rarr; [Authoring Schema TubularComponent.1.0.0](../../Authoring/work-product-component/TubularComponent.1.0.0.json)
+* Link to &rarr; [Generated Schema TubularComponent.1.0.0](../../Generated/work-product-component/TubularComponent.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of TubularComponent Properties (Version 1.0.0)
  
@@ -46,6 +52,14 @@ FrameOfReference[].PersistableReference|[AbstractMetaItem.1.0.0](../abstract/Abs
 FrameOfReference[].PropertyNames[]|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|string|optional|AzimuthReference Property Names|The list of property names, to which this meta data item provides AzimuthReference context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like "Data.StructureA.PropertyB" to define a unique context.|(No pattern)|(No format)|[&quot;Bearing&quot;]
 Source &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of TubularComponent Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.Files[] &rarr; [File](../file/File.1.0.0.md)|[AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md)|string|optional|Files|The SRN which identifies this OSDU File resource.|^srn:&lt;namespace&gt;:file\/File:[^:]+:[0-9]*$ &rarr; [File](../file/File.1.0.0.md)|(No format)|(No example)
 Data.Artefacts[].RoleID &rarr; [ArtefactRole](../reference-data/ArtefactRole.1.0.0.md)|[AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md)|string|optional|Role Id|The SRN of this artefact's role.|^srn:&lt;namespace&gt;:reference-data\/ArtefactRole:[^:]+:[0-9]*$ &rarr; [ArtefactRole](../reference-data/ArtefactRole.1.0.0.md)|(No format)|(No example)
 Data.Artefacts[].ResourceTypeID &rarr; [File](../file/File.1.0.0.md)|[AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md)|string|optional|Resource Type Id|The SRN of the artefact's resource type.|^srn:&lt;namespace&gt;:file\/File:[^:]+:[0-9]*$ &rarr; [File](../file/File.1.0.0.md)|(No format)|(No example)
@@ -96,7 +110,7 @@ Data.GeoContexts[].PlayID &rarr; [Play](../master-data/Play.1.0.0.md)|[AbstractG
 Data.GeoContexts[].GeoTypeID &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)|[AbstractGeoPlayContext.1.0.0](../abstract/AbstractGeoPlayContext.1.0.0.md)|string|optional|Geo Type Id|The PlayType reference of the Play (via PlayID) for application convenience.|^srn:&lt;namespace&gt;:reference-data\/PlayType:[^:]+:[0-9]*$ &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)|(No format)|(No example)
 Data.GeoContexts[].ProspectID &rarr; [Prospect](../master-data/Prospect.1.0.0.md)|[AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md)|string|optional|Prospect Id|Reference to the prospect.|^srn:&lt;namespace&gt;:master-data\/Prospect:[^:]+:[0-9]*$ &rarr; [Prospect](../master-data/Prospect.1.0.0.md)|(No format)|(No example)
 Data.GeoContexts[].GeoTypeID &rarr; [ProspectType](../reference-data/ProspectType.1.0.0.md)|[AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md)|string|optional|Geo Type Id|The ProspectType reference of the Prospect (via ProspectID) for application convenience.|^srn:&lt;namespace&gt;:reference-data\/ProspectType:[^:]+:[0-9]*$ &rarr; [ProspectType](../reference-data/ProspectType.1.0.0.md)|(No format)|(No example)
-Data.SubmitterName|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Submitter Name|me of the person that first submitted the work product component to OSDU|(No pattern)|(No format)|(No example)
+Data.SubmitterName|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Submitter Name|Name of the person that first submitted the work product component to OSDU.|(No pattern)|(No format)|(No example)
 Data.BusinessActivities[]|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Business Activities|Business Activity|(No pattern)|(No format)|(No example)
 Data.AuthorIDs[]|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Author I Ds|Array of Authors' names of the work product component.  Could be a person or company entity.|(No pattern)|(No format)|(No example)
 Data.LineageAssertions[].ID|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Id|The object reference identifying the DIRECT, INDIRECT, REFERENCE dependency.|^srn:<namespace>:[A-Za-z-]+\/[A-Za-z0-9]+:[^:]+:[0-9]*$|(No format)|(No example)
@@ -130,7 +144,7 @@ Data.TubularComponentTubingStrength| |number|optional|Tubular Component Tubing S
 Data.TubularComponentTubingStrengthUOM &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)| |string|optional|Tubular Component Tubing Strength Uom|UOM for Tubing Strength of the Tubular Component|^srn:&lt;namespace&gt;:reference-data\/UnitOfMeasure:[^:]+:[0-9]*$ &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No example)
 Data.PilotHoleSize| |number|optional|Pilot Hole Size|Size of the Pilot Hole|(No pattern)|(No format)|(No example)
 Data.PilotHoleSizeUOM &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)| |string|optional|Pilot Hole Size Uom|UOM for Pilot Hole Size|^srn:&lt;namespace&gt;:reference-data\/UnitOfMeasure:[^:]+:[0-9]*$ &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No example)
-Data.TubularComponentCollarTypeID &rarr; [TubularComponentCollarType](../reference-data/TubularComponentCollarType.1.0.0.md)| |number|optional|Tubular Component Collar Type Id|ID of Reference Object for type of collar used to couple the tubular with another tubing string.|^srn:&lt;namespace&gt;:reference-data\/TubularComponentCollarType:[^:]+:[0-9]*$ &rarr; [TubularComponentCollarType](../reference-data/TubularComponentCollarType.1.0.0.md)|(No format)|(No example)
+Data.TubularComponentPinBoxTypeID &rarr; [TubularComponentPinBoxType](../reference-data/TubularComponentPinBoxType.1.0.0.md)| |number|optional|Tubular Component Pin Box Type Id|ID of Reference Object for type of collar used to couple the tubular with another tubing string.|^srn:&lt;namespace&gt;:reference-data\/TubularComponentPinBoxType:[^:]+:[0-9]*$ &rarr; [TubularComponentPinBoxType](../reference-data/TubularComponentPinBoxType.1.0.0.md)|(No format)|(No example)
 Data.TubularComponentTopConnectionTypeID &rarr; [TubularComponentConnectionType](../reference-data/TubularComponentConnectionType.1.0.0.md)| |number|optional|Tubular Component Top Connection Type Id|Id of the Top Connection Type|^srn:&lt;namespace&gt;:reference-data\/TubularComponentConnectionType:[^:]+:[0-9]*$ &rarr; [TubularComponentConnectionType](../reference-data/TubularComponentConnectionType.1.0.0.md)|(No format)|(No example)
 Data.TubularComponentBottomConnectionTypeID &rarr; [TubularComponentConnectionType](../reference-data/TubularComponentConnectionType.1.0.0.md)| |number|optional|Tubular Component Bottom Connection Type Id|Id of the Bottom Connection Type|^srn:&lt;namespace&gt;:reference-data\/TubularComponentConnectionType:[^:]+:[0-9]*$ &rarr; [TubularComponentConnectionType](../reference-data/TubularComponentConnectionType.1.0.0.md)|(No format)|(No example)
 Data.TubularComponentTopMD| |number|optional|Tubular Component Top Md|The measured depth of the top from the specific component|(No pattern)|(No format)|(No example)
@@ -142,7 +156,7 @@ Data.PackerSetDepthTVD| |number|optional|Packer Set Depth Tvd|The depth the pack
 Data.ShoeDepthTVD| |number|optional|Shoe Depth Tvd| Depth of the tubing shoe measured from the surface.|(No pattern)|(No format)|(No example)
 Data.TrueVerticalDepthUOM &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)| |string|optional|True Vertical Depth Uom|UOM for Top, Base, Packer and Shoe Reported TVDs|^srn:&lt;namespace&gt;:reference-data\/UnitOfMeasure:[^:]+:[0-9]*$ &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram TubularComponent
@@ -150,5 +164,5 @@ Data.TrueVerticalDepthUOM &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure
 ![TubularComponent.1.0.0](../_diagrams/work-product-component/TubularComponent.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

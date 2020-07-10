@@ -1,9 +1,15 @@
-# GeoPoliticalEntity
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# GeoPoliticalEntity 
 A named geographical area which is defined and administered by an official entity.
-* Link to [Authoring Schema GeoPoliticalEntity.1.0.0](../../Authoring/master-data/GeoPoliticalEntity.1.0.0.json)
-* Link to [Generated Schema GeoPoliticalEntity.1.0.0](../../Generated/master-data/GeoPoliticalEntity.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Link to &rarr; [Authoring Schema GeoPoliticalEntity.1.0.0](../../Authoring/master-data/GeoPoliticalEntity.1.0.0.json)
+* Link to &rarr; [Generated Schema GeoPoliticalEntity.1.0.0](../../Generated/master-data/GeoPoliticalEntity.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of GeoPoliticalEntity Properties (Version 1.0.0)
  
@@ -46,6 +52,14 @@ FrameOfReference[].PersistableReference|[AbstractMetaItem.1.0.0](../abstract/Abs
 FrameOfReference[].PropertyNames[]|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|string|optional|AzimuthReference Property Names|The list of property names, to which this meta data item provides AzimuthReference context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like "Data.StructureA.PropertyB" to define a unique context.|(No pattern)|(No format)|[&quot;Bearing&quot;]
 Source &rarr; [Organisation](Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of GeoPoliticalEntity Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.GeoPoliticalEntityID| |string|optional|Geo Political Entity Id|A system generated unique identifier.|(No pattern)|(No format)|(No example)
 Data.TerminationDate| |string|optional|Termination Date|The date and time at which a given geopolitical entity is no longer in effect.|(No pattern)|date-time|(No example)
 Data.DisputedIndicator| |boolean|optional|Disputed Indicator|Indicates whether the GeoPolitical entity has a disputed status.|(No pattern)|(No format)|(No example)
@@ -61,7 +75,26 @@ Data.GeoPoliticalEntityNameAlias[].EffectiveDateTime|[AbstractAliasNames.1.0.0](
 Data.GeoPoliticalEntityNameAlias[].TerminationDateTime|[AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No example)
 Data.ParentGeoPoliticalEntityID &rarr; [GeoPoliticalEntity](GeoPoliticalEntity.1.0.0.md)| |string|optional|Parent Geo Political Entity Id|The identifier of the parent GeoPoliticalEntity, for example the GeoPoliticalEntity Texas has parent ID representing the GeoPoliticalEntity USA|^srn:&lt;namespace&gt;:master-data\/GeoPoliticalEntity:[^:]+:[0-9]*$ &rarr; [GeoPoliticalEntity](GeoPoliticalEntity.1.0.0.md)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for FeatureType.1.0.0
+
+
+Status: Published
+
+
+Name|AttributionAuthority|Name|AttributionAuthority|Name|AttributionAuthority|Name|AttributionAuthority
+-----|-----|-----|-----|-----|-----|-----|-----
+Base|OSDU|Base|OSDU|Base|OSDU|Base|OSDU
+Top|OSDU|Top|OSDU|Top|OSDU|Top|OSDU
+Fault|OSDU|Fault|OSDU|Fault|OSDU|Fault|OSDU
+SeaFloor|OSDU|SeaFloor|OSDU|SeaFloor|OSDU|SeaFloor|OSDU
+Oil/water contact|OSDU|Oil/water contact|OSDU|Oil/water contact|OSDU|Oil/water contact|OSDU
+Gas/Water Contact|OSDU|Gas/Water Contact|OSDU|Gas/Water Contact|OSDU|Gas/Water Contact|OSDU
+Gas/Oil Contact|OSDU|Gas/Oil Contact|OSDU|Gas/Oil Contact|OSDU|Gas/Oil Contact|OSDU
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram GeoPoliticalEntity
@@ -69,5 +102,5 @@ Data.ParentGeoPoliticalEntityID &rarr; [GeoPoliticalEntity](GeoPoliticalEntity.1
 ![GeoPoliticalEntity.1.0.0](../_diagrams/master-data/GeoPoliticalEntity.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

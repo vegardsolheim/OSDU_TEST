@@ -1,9 +1,15 @@
-# Field
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# Field 
 A mineral deposit that has been exploited for commercial purposes.
-* Link to [Authoring Schema Field.1.0.0](../../Authoring/master-data/Field.1.0.0.json)
-* Link to [Generated Schema Field.1.0.0](../../Generated/master-data/Field.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Link to &rarr; [Authoring Schema Field.1.0.0](../../Authoring/master-data/Field.1.0.0.json)
+* Link to &rarr; [Generated Schema Field.1.0.0](../../Generated/master-data/Field.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of Field Properties (Version 1.0.0)
  
@@ -46,6 +52,14 @@ FrameOfReference[].PersistableReference|[AbstractMetaItem.1.0.0](../abstract/Abs
 FrameOfReference[].PropertyNames[]|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|string|optional|AzimuthReference Property Names|The list of property names, to which this meta data item provides AzimuthReference context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like "Data.StructureA.PropertyB" to define a unique context.|(No pattern)|(No format)|[&quot;Bearing&quot;]
 Source &rarr; [Organisation](Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of Field Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.FieldID| |string|optional|Field Id|A system generated unique identifier.|(No pattern)|(No format)|(No example)
 Data.FieldName| |string|optional|Field Name|The name of the field, which may or may not coincide with a hydrocarbon field.|(No pattern)|(No format)|(No example)
 Data.FieldNameAlias[].AliasName|[AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No example)
@@ -57,7 +71,26 @@ Data.FieldDescription| |string|optional|Field Description|A textual description 
 Data.EffectiveDate| |string|optional|Effective Date|The date and time at which a given field becomes effective.|(No pattern)|date-time|(No example)
 Data.TerminationDate| |string|optional|Termination Date|The date and time at which a given field is no longer in effect.|(No pattern)|date-time|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for FeatureType.1.0.0
+
+
+Status: Published
+
+
+Name|AttributionAuthority|Name|AttributionAuthority
+-----|-----|-----|-----
+Base|OSDU|Base|OSDU
+Top|OSDU|Top|OSDU
+Fault|OSDU|Fault|OSDU
+SeaFloor|OSDU|SeaFloor|OSDU
+Oil/water contact|OSDU|Oil/water contact|OSDU
+Gas/Water Contact|OSDU|Gas/Water Contact|OSDU
+Gas/Oil Contact|OSDU|Gas/Oil Contact|OSDU
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram Field
@@ -65,5 +98,5 @@ Data.TerminationDate| |string|optional|Termination Date|The date and time at whi
 ![Field.1.0.0](../_diagrams/master-data/Field.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

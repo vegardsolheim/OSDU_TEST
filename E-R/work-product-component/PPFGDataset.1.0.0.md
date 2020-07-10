@@ -1,9 +1,15 @@
-# PPFGDataset
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# PPFGDataset 
 Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predicted (Pre-drill) and actual (Post-drill) depth-related variations in overburden stress, pore pressure, fracture pressure and minimum principal stress within a wellbore and conveys the range of uncertainty in these values given various plausible geological scenarios. PPFG predictions are fundamental inputs for well design and construction and estimates of pore and fracture pressure are typically provided to the well planning and execution teams.
-* Link to [Authoring Schema PPFGDataset.1.0.0](../../Authoring/work-product-component/PPFGDataset.1.0.0.json)
-* Link to [Generated Schema PPFGDataset.1.0.0](../../Generated/work-product-component/PPFGDataset.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Link to &rarr; [Authoring Schema PPFGDataset.1.0.0](../../Authoring/work-product-component/PPFGDataset.1.0.0.json)
+* Link to &rarr; [Generated Schema PPFGDataset.1.0.0](../../Generated/work-product-component/PPFGDataset.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of PPFGDataset Properties (Version 1.0.0)
  
@@ -46,6 +52,14 @@ FrameOfReference[].PersistableReference|[AbstractMetaItem.1.0.0](../abstract/Abs
 FrameOfReference[].PropertyNames[]|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|string|optional|AzimuthReference Property Names|The list of property names, to which this meta data item provides AzimuthReference context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like "Data.StructureA.PropertyB" to define a unique context.|(No pattern)|(No format)|[&quot;Bearing&quot;]
 Source &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of PPFGDataset Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.Files[] &rarr; [File](../file/File.1.0.0.md)|[AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md)|string|optional|Files|The SRN which identifies this OSDU File resource.|^srn:&lt;namespace&gt;:file\/File:[^:]+:[0-9]*$ &rarr; [File](../file/File.1.0.0.md)|(No format)|(No example)
 Data.Artefacts[].RoleID &rarr; [ArtefactRole](../reference-data/ArtefactRole.1.0.0.md)|[AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md)|string|optional|Role Id|The SRN of this artefact's role.|^srn:&lt;namespace&gt;:reference-data\/ArtefactRole:[^:]+:[0-9]*$ &rarr; [ArtefactRole](../reference-data/ArtefactRole.1.0.0.md)|(No format)|(No example)
 Data.Artefacts[].ResourceTypeID &rarr; [File](../file/File.1.0.0.md)|[AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md)|string|optional|Resource Type Id|The SRN of the artefact's resource type.|^srn:&lt;namespace&gt;:file\/File:[^:]+:[0-9]*$ &rarr; [File](../file/File.1.0.0.md)|(No format)|(No example)
@@ -96,7 +110,7 @@ Data.GeoContexts[].PlayID &rarr; [Play](../master-data/Play.1.0.0.md)|[AbstractG
 Data.GeoContexts[].GeoTypeID &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)|[AbstractGeoPlayContext.1.0.0](../abstract/AbstractGeoPlayContext.1.0.0.md)|string|optional|Geo Type Id|The PlayType reference of the Play (via PlayID) for application convenience.|^srn:&lt;namespace&gt;:reference-data\/PlayType:[^:]+:[0-9]*$ &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)|(No format)|(No example)
 Data.GeoContexts[].ProspectID &rarr; [Prospect](../master-data/Prospect.1.0.0.md)|[AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md)|string|optional|Prospect Id|Reference to the prospect.|^srn:&lt;namespace&gt;:master-data\/Prospect:[^:]+:[0-9]*$ &rarr; [Prospect](../master-data/Prospect.1.0.0.md)|(No format)|(No example)
 Data.GeoContexts[].GeoTypeID &rarr; [ProspectType](../reference-data/ProspectType.1.0.0.md)|[AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md)|string|optional|Geo Type Id|The ProspectType reference of the Prospect (via ProspectID) for application convenience.|^srn:&lt;namespace&gt;:reference-data\/ProspectType:[^:]+:[0-9]*$ &rarr; [ProspectType](../reference-data/ProspectType.1.0.0.md)|(No format)|(No example)
-Data.SubmitterName|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Submitter Name|me of the person that first submitted the work product component to OSDU|(No pattern)|(No format)|(No example)
+Data.SubmitterName|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Submitter Name|Name of the person that first submitted the work product component to OSDU.|(No pattern)|(No format)|(No example)
 Data.BusinessActivities[]|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Business Activities|Business Activity|(No pattern)|(No format)|(No example)
 Data.AuthorIDs[]|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Author I Ds|Array of Authors' names of the work product component.  Could be a person or company entity.|(No pattern)|(No format)|(No example)
 Data.LineageAssertions[].ID|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Id|The object reference identifying the DIRECT, INDIRECT, REFERENCE dependency.|^srn:<namespace>:[A-Za-z-]+\/[A-Za-z0-9]+:[^:]+:[0-9]*$|(No format)|(No example)
@@ -113,16 +127,20 @@ Data.Comment| |string|optional|Comment|Open comments from the calculation team|(
 Data.PPFGDataProcessingTypeID &rarr; [PPFGContextType](../reference-data/PPFGContextType.1.0.0.md)| |string|optional|Ppfg Data Processing Type Id|ID from the PPFGDataProcessingType that reflects level of processing the PPFG dataset went through|^srn:&lt;namespace&gt;:reference-data\/PPFGContextType:[^:]+:[0-9]*$ &rarr; [PPFGContextType](../reference-data/PPFGContextType.1.0.0.md)|(No format)|(No example)
 Data.ReferenceWellTrajectoryID &rarr; [WellboreTrajectory](WellboreTrajectory.1.0.0.md)| |string|optional|Reference Well Trajectory Id|Id of the Reference WellTrajectory used for TVD's calculation|^srn:&lt;namespace&gt;:work-product-component\/WellboreTrajectory:[^:]+:[0-9]*$ &rarr; [WellboreTrajectory](WellboreTrajectory.1.0.0.md)|(No format)|(No example)
 Data.ReferenceMD| |number|optional|Reference Md|Reference Measured Depth used for TVD's calculation|(No pattern)|(No format)|(No example)
+Data.TectonicSetting &rarr; [TectonicSettingType](../reference-data/TectonicSettingType.1.0.0.md)| |string|optional|Tectonic Setting|Tectonic Scenario Setting for Planning and Pore Pressure Practitioners. Built into interpretive curves. Can be, for example 'Strike Slip'|^srn:&lt;namespace&gt;:reference-data\/TectonicSettingType:[^:]+:[0-9]*$ &rarr; [TectonicSettingType](../reference-data/TectonicSettingType.1.0.0.md)|(No format)|(No example)
 Data.Curves[].PPFGCurve_MainFamilyID &rarr; [PPFGCurveMainFamily](../reference-data/PPFGCurveMainFamily.1.0.0.md)| |string|optional|Ppfg Curve_ Main Family Id|ID of the Main Family Type - which is the Geological Physical Quantity measured - Pore Pressure|^srn:&lt;namespace&gt;:reference-data\/PPFGCurveMainFamily:[^:]+:[0-9]*$ &rarr; [PPFGCurveMainFamily](../reference-data/PPFGCurveMainFamily.1.0.0.md)|(No format)|(No example)
-Data.Curves[].PPFGCurve_FamilyID &rarr; [PPFGCurveFamily](../reference-data/PPFGCurveFamily.1.0.0.md)| |string|optional|Ppfg Curve_ Family Id|ID of the PPFG Curve Family - which is the detailed Geological Physical Quantity Measured - such Pore Pressure in Shale (Most Likely Case)|^srn:&lt;namespace&gt;:reference-data\/PPFGCurveFamily:[^:]+:[0-9]*$ &rarr; [PPFGCurveFamily](../reference-data/PPFGCurveFamily.1.0.0.md)|(No format)|(No example)
+Data.Curves[].PPFGCurve_FamilyID &rarr; [PPFGCurveFamily](../reference-data/PPFGCurveFamily.1.0.0.md)| |string|optional|Ppfg Curve_ Family Id|ID of the PPFG Curve Family - which is the detailed Geological Physical Quantity Measured - such Pore Pressure in Shale|^srn:&lt;namespace&gt;:reference-data\/PPFGCurveFamily:[^:]+:[0-9]*$ &rarr; [PPFGCurveFamily](../reference-data/PPFGCurveFamily.1.0.0.md)|(No format)|(No example)
 Data.Curves[].PPFGCurve_FamilyMnemonicID &rarr; [PPFGCurveMnemonic](../reference-data/PPFGCurveMnemonic.1.0.0.md)| |string|optional|Ppfg Curve_ Family Mnemonic Id|ID of the mnemonic of the CurveFamily - which is the value as received either from Raw Providers or from Internal Processing team to reflect the detailed quantity measured.|^srn:&lt;namespace&gt;:reference-data\/PPFGCurveMnemonic:[^:]+:[0-9]*$ &rarr; [PPFGCurveMnemonic](../reference-data/PPFGCurveMnemonic.1.0.0.md)|(No format)|(No example)
+Data.Curves[].PPFGCurve_ProbabilityID &rarr; [PPFGCurveProbability](../reference-data/PPFGCurveProbability.1.0.0.md)| |string|optional|Ppfg Curve_ Probability Id|ID of the PPFG Curve probability - may be 'Most Likely Case'|^srn:&lt;namespace&gt;:reference-data\/PPFGCurveProbability:[^:]+:[0-9]*$ &rarr; [PPFGCurveProbability](../reference-data/PPFGCurveProbability.1.0.0.md)|(No format)|(No example)
 Data.Curves[].PPFGCurve_TransformModelTypeID &rarr; [PPFGCurveTransformModelType](../reference-data/PPFGCurveTransformModelType.1.0.0.md)| |string|optional|Ppfg Curve_ Transform Model Type Id|ID to the name of the empirical calibrated model used for pressure calculation from a petrophysical curve (sonic or resistivity logs) - such as 'Eaton' and  'Bowers',... |^srn:&lt;namespace&gt;:reference-data\/PPFGCurveTransformModelType:[^:]+:[0-9]*$ &rarr; [PPFGCurveTransformModelType](../reference-data/PPFGCurveTransformModelType.1.0.0.md)|(No format)|(No example)
 Data.Curves[].CurveIndexDimensionTypeID &rarr; [CurveIndexDimensionType](../reference-data/CurveIndexDimensionType.1.0.0.md)| |string|optional|Curve Index Dimension Type Id|ID to the object indicating reference index in length, time or perhaps even a (unitless) counter|^srn:&lt;namespace&gt;:reference-data\/CurveIndexDimensionType:[^:]+:[0-9]*$ &rarr; [CurveIndexDimensionType](../reference-data/CurveIndexDimensionType.1.0.0.md)|(No format)|(No example)
+Data.Curves[].GaugeType| |integer|optional|Gauge Type|Free text to describe the type of gauge used for the pressure measurement|(No pattern)|(No format)|(No example)
+Data.Curves[].PressureDatum| |number|optional|Pressure Datum|Reference used for Pressure Measurements.|(No pattern)|(No format)|(No example)
 Data.Curves[].IndexUOM &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)| |string|optional|Index Uom|Unit of Index [(m,ft,in,…) - (s,min,hours) - counter]|^srn:&lt;namespace&gt;:reference-data\/UnitOfMeasure:[^:]+:[0-9]*$ &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No example)
 Data.Curves[].StepIncrement| |integer|optional|Step Increment|Size (in index dimension) of the Step between two records - In some case, we may have irregular increments with depth records where this property is not applicable|(No pattern)|(No format)|(No example)
 Data.Curves[].CurveUOM &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)| |string|optional|Curve Uom|Unit of Measure of the Physical Quantity Measured by the curve|^srn:&lt;namespace&gt;:reference-data\/UnitOfMeasure:[^:]+:[0-9]*$ &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram PPFGDataset
@@ -130,5 +148,5 @@ Data.Curves[].CurveUOM &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.
 ![PPFGDataset.1.0.0](../_diagrams/work-product-component/PPFGDataset.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

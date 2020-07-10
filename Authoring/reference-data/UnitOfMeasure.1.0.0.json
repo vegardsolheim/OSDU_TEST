@@ -3,6 +3,10 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "UnitOfMeasure",
   "description": "Used to describe the unit of measures.",
+  "x-osdu-governance-authorities": [
+    "srn:<namespace>:reference-data/OrganisationType:Energistics"
+  ],
+  "x-osdu-governance-model": "OPEN",
   "type": "object",
   "allOf": [
     {

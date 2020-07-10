@@ -70,6 +70,11 @@
           "type": "number",
           "description": "Reference Measured Depth used for TVD's calculation"
         },
+        "TectonicSetting": {
+          "type": "string",
+          "pattern": "^srn:<namespace>:reference-data\\/TectonicSettingType:[^:]+:[0-9]*$",
+          "description": "Tectonic Scenario Setting for Planning and Pore Pressure Practitioners. Built into interpretive curves. Can be, for example 'Strike Slip'"
+        },
         "Curves": {
           "description": "Array of curve that constitutes the whole PPFG Dataset",
           "type": "array",
@@ -83,13 +88,18 @@
               },
               "PPFGCurve_FamilyID": {
                 "type": "string",
-                "description": "ID of the PPFG Curve Family - which is the detailed Geological Physical Quantity Measured - such Pore Pressure in Shale (Most Likely Case)",
+                "description": "ID of the PPFG Curve Family - which is the detailed Geological Physical Quantity Measured - such Pore Pressure in Shale",
                 "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveFamily:[^:]+:[0-9]*$"
               },
               "PPFGCurve_FamilyMnemonicID": {
                 "type": "string",
                 "description": "ID of the mnemonic of the CurveFamily - which is the value as received either from Raw Providers or from Internal Processing team to reflect the detailed quantity measured.",
                 "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveMnemonic:[^:]+:[0-9]*$"
+              },
+              "PPFGCurve_ProbabilityID": {
+                "type": "string",
+                "description": "ID of the PPFG Curve probability - may be 'Most Likely Case'",
+                "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveProbability:[^:]+:[0-9]*$"
               },
               "PPFGCurve_TransformModelTypeID": {
                 "type": "string",
@@ -100,6 +110,14 @@
                 "type": "string",
                 "description": "ID to the object indicating reference index in length, time or perhaps even a (unitless) counter",
                 "pattern": "^srn:<namespace>:reference-data\\/CurveIndexDimensionType:[^:]+:[0-9]*$"
+              },
+              "GaugeType": {
+                "type": "integer",
+                "description": "Free text to describe the type of gauge used for the pressure measurement"
+              },
+              "PressureDatum": {
+                "type": "number",
+                "description": "Reference used for Pressure Measurements."
               },
               "IndexUOM": {
                 "type": "string",

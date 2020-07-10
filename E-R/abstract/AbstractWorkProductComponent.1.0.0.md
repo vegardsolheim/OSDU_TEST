@@ -1,9 +1,14 @@
-# AbstractWorkProductComponent
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# AbstractWorkProductComponent 
 Generic reference object containing the universal properties of a Work Product Component for inclusion in data type specific Work Product Component objects
-* Link to [Authoring Schema AbstractWorkProductComponent.1.0.0](../../Authoring/abstract/AbstractWorkProductComponent.1.0.0.json)
-* Link to [Generated Schema AbstractWorkProductComponent.1.0.0](../../Generated/abstract/AbstractWorkProductComponent.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractWorkProductComponent.1.0.0](../../Authoring/abstract/AbstractWorkProductComponent.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractWorkProductComponent.1.0.0](../../Generated/abstract/AbstractWorkProductComponent.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of AbstractWorkProductComponent Properties (Version 1.0.0)
  
@@ -53,13 +58,13 @@ GeoContexts[].PlayID &rarr; [Play](../master-data/Play.1.0.0.md)|[AbstractGeoPla
 GeoContexts[].GeoTypeID &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)|[AbstractGeoPlayContext.1.0.0](AbstractGeoPlayContext.1.0.0.md)|string|optional|Geo Type Id|The PlayType reference of the Play (via PlayID) for application convenience.|^srn:&lt;namespace&gt;:reference-data\/PlayType:[^:]+:[0-9]*$ &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)|(No format)|(No example)
 GeoContexts[].ProspectID &rarr; [Prospect](../master-data/Prospect.1.0.0.md)|[AbstractGeoProspectContext.1.0.0](AbstractGeoProspectContext.1.0.0.md)|string|optional|Prospect Id|Reference to the prospect.|^srn:&lt;namespace&gt;:master-data\/Prospect:[^:]+:[0-9]*$ &rarr; [Prospect](../master-data/Prospect.1.0.0.md)|(No format)|(No example)
 GeoContexts[].GeoTypeID &rarr; [ProspectType](../reference-data/ProspectType.1.0.0.md)|[AbstractGeoProspectContext.1.0.0](AbstractGeoProspectContext.1.0.0.md)|string|optional|Geo Type Id|The ProspectType reference of the Prospect (via ProspectID) for application convenience.|^srn:&lt;namespace&gt;:reference-data\/ProspectType:[^:]+:[0-9]*$ &rarr; [ProspectType](../reference-data/ProspectType.1.0.0.md)|(No format)|(No example)
-SubmitterName| |string|optional|Submitter Name|me of the person that first submitted the work product component to OSDU|(No pattern)|(No format)|(No example)
+SubmitterName| |string|optional|Submitter Name|Name of the person that first submitted the work product component to OSDU.|(No pattern)|(No format)|(No example)
 BusinessActivities[]| |string|optional|Business Activities|Business Activity|(No pattern)|(No format)|(No example)
 AuthorIDs[]| |string|optional|Author I Ds|Array of Authors' names of the work product component.  Could be a person or company entity.|(No pattern)|(No format)|(No example)
 LineageAssertions[].ID| |string|optional|Id|The object reference identifying the DIRECT, INDIRECT, REFERENCE dependency.|^srn:<namespace>:[A-Za-z-]+\/[A-Za-z0-9]+:[^:]+:[0-9]*$|(No format)|(No example)
 LineageAssertions[].LineageRelationshipType &rarr; [LineageRelationshipType](../reference-data/LineageRelationshipType.1.0.0.md)| |string|optional|Lineage Relationship Type|Used by LineageAssertion to describe the nature of the line of descent of a work product component from a prior Resource, such as DIRECT, INDIRECT, REFERENCE.  It is not for proximity (number of nodes away), it is not to cover all the relationships in a full ontology or graph, and it is not to describe the type of activity that created the asserting WPC.  LineageAssertion does not encompass a full provenance, process history, or activity model.|^srn:&lt;namespace&gt;:reference-data\/LineageRelationshipType:[^:]+:[0-9]*$ &rarr; [LineageRelationshipType](../reference-data/LineageRelationshipType.1.0.0.md)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram AbstractWorkProductComponent
@@ -67,5 +72,5 @@ LineageAssertions[].LineageRelationshipType &rarr; [LineageRelationshipType](../
 ![AbstractWorkProductComponent.1.0.0](../_diagrams/abstract/AbstractWorkProductComponent.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

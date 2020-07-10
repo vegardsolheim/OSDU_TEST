@@ -1,9 +1,14 @@
-# Frame of Reference Meta Data Item
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# Frame of Reference Meta Data Item 
 A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context.
-* Link to [Authoring Schema AbstractMetaItem.1.0.0](../../Authoring/abstract/AbstractMetaItem.1.0.0.json)
-* Link to [Generated Schema AbstractMetaItem.1.0.0](../../Generated/abstract/AbstractMetaItem.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractMetaItem.1.0.0](../../Authoring/abstract/AbstractMetaItem.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractMetaItem.1.0.0](../../Generated/abstract/AbstractMetaItem.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of Frame of Reference Meta Data Item Properties (Version 1.0.0)
  
@@ -28,7 +33,7 @@ Name| |string|optional|AzimuthReference Name|The name of the CRS or the symbol/n
 PersistableReference| |string|required|AzimuthReference Persistable Reference|The self-contained, persistable reference string uniquely identifying AzimuthReference.|(No pattern)|(No format)|{&quot;code&quot;:&quot;TrueNorth&quot;,&quot;type&quot;:&quot;AZR&quot;}
 PropertyNames[]| |string|optional|AzimuthReference Property Names|The list of property names, to which this meta data item provides AzimuthReference context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like "Data.StructureA.PropertyB" to define a unique context.|(No pattern)|(No format)|[&quot;Bearing&quot;]
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram Frame of Reference Meta Data Item
@@ -36,5 +41,5 @@ PropertyNames[]| |string|optional|AzimuthReference Property Names|The list of pr
 ![AbstractMetaItem.1.0.0](../_diagrams/abstract/AbstractMetaItem.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

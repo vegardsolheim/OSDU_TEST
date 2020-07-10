@@ -1,9 +1,15 @@
-# SeismicProcessingProject
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# SeismicProcessingProject 
 A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (bin grid), which is a work product component.
-* Link to [Authoring Schema SeismicProcessingProject.1.0.0](../../Authoring/master-data/SeismicProcessingProject.1.0.0.json)
-* Link to [Generated Schema SeismicProcessingProject.1.0.0](../../Generated/master-data/SeismicProcessingProject.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Link to &rarr; [Authoring Schema SeismicProcessingProject.1.0.0](../../Authoring/master-data/SeismicProcessingProject.1.0.0.json)
+* Link to &rarr; [Generated Schema SeismicProcessingProject.1.0.0](../../Generated/master-data/SeismicProcessingProject.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of SeismicProcessingProject Properties (Version 1.0.0)
  
@@ -46,6 +52,14 @@ FrameOfReference[].PersistableReference|[AbstractMetaItem.1.0.0](../abstract/Abs
 FrameOfReference[].PropertyNames[]|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|string|optional|AzimuthReference Property Names|The list of property names, to which this meta data item provides AzimuthReference context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like "Data.StructureA.PropertyB" to define a unique context.|(No pattern)|(No format)|[&quot;Bearing&quot;]
 Source &rarr; [Organisation](Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of SeismicProcessingProject Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.ProjectID|[AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md)|string|optional|Project Id|A system-specified unique identifier of a Project.|(No pattern)|(No format)|(No example)
 Data.ProjectName|[AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md)|string|optional|Project Name|The common or preferred name of a Project.|(No pattern)|(No format)|(No example)
 Data.ProjectNames[].AliasName|[AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No example)
@@ -107,7 +121,24 @@ Data.ProjectState[].TerminationDateTime|[AbstractProject.1.0.0](../abstract/Abst
 Data.ProjectState[].ProjectStateTypeID &rarr; [ProjectStateType](../reference-data/ProjectStateType.1.0.0.md)|[AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md)|string|optional|Project State Type Id|The Project life cycle state from planning to completion.|^srn:&lt;namespace&gt;:reference-data\/ProjectStateType:[^:]+:[0-9]*$ &rarr; [ProjectStateType](../reference-data/ProjectStateType.1.0.0.md)|(No format)|(No example)
 Data.SeismicAcquisitionProjects[] &rarr; [SeismicAcquisitionProject](SeismicAcquisitionProject.1.0.0.md)| |string|optional|Seismic Acquisition Projects|List of seismic acquisition projects (surveys) that originated the underlying data used in Processing Project.  Trace data work product components have an explicit child relationship.  Other affiliated objects may use Lineage.|^srn:&lt;namespace&gt;:master-data\/SeismicAcquisitionProject:[^:]+:[0-9]*$ &rarr; [SeismicAcquisitionProject](SeismicAcquisitionProject.1.0.0.md)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for SeismicPickingType.1.0.0
+
+
+Status: Published
+
+
+Name|Name
+-----|-----
+Primary Seed|Primary Seed
+Interpolated Seed|Interpolated Seed
+Autotracked|Autotracked
+Mixed|Mixed
+Manual|Manual
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram SeismicProcessingProject
@@ -115,5 +146,5 @@ Data.SeismicAcquisitionProjects[] &rarr; [SeismicAcquisitionProject](SeismicAcqu
 ![SeismicProcessingProject.1.0.0](../_diagrams/master-data/SeismicProcessingProject.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

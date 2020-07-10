@@ -1,9 +1,15 @@
-# Organisation
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# Organisation 
 A legal or administrative body, institution, or company, or any of its divisions.
-* Link to [Authoring Schema Organisation.1.0.0](../../Authoring/master-data/Organisation.1.0.0.json)
-* Link to [Generated Schema Organisation.1.0.0](../../Generated/master-data/Organisation.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Link to &rarr; [Authoring Schema Organisation.1.0.0](../../Authoring/master-data/Organisation.1.0.0.json)
+* Link to &rarr; [Generated Schema Organisation.1.0.0](../../Generated/master-data/Organisation.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of Organisation Properties (Version 1.0.0)
  
@@ -46,6 +52,14 @@ FrameOfReference[].PersistableReference|[AbstractMetaItem.1.0.0](../abstract/Abs
 FrameOfReference[].PropertyNames[]|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|string|optional|AzimuthReference Property Names|The list of property names, to which this meta data item provides AzimuthReference context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like "Data.StructureA.PropertyB" to define a unique context.|(No pattern)|(No format)|[&quot;Bearing&quot;]
 Source &rarr; [Organisation](Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of Organisation Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.OrganisationID| |string|optional|Organisation Id|A system generated unique identifier.|(No pattern)|(No format)|(No example)
 Data.OrganisationName| |string|optional|Organisation Name|Text which identifies an organisation.|(No pattern)|(No format)|(No example)
 Data.OrganisationNameAlias[].AliasName|[AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No example)
@@ -60,7 +74,7 @@ Data.EffectiveDate| |string|optional|Effective Date|The date and time at which a
 Data.TerminationDate| |string|optional|Termination Date|The date and time at which a given organisation is no longer in effect.|(No pattern)|date-time|(No example)
 Data.OrganisationTypeID &rarr; [OrganisationType](../reference-data/OrganisationType.1.0.0.md)| |string|optional|Organisation Type Id|Category the organisational structure fits into. Possible values - Operating Unit, Operating sub Unit, A Business, A Department, Government Agency, etc.|^srn:&lt;namespace&gt;:reference-data\/OrganisationType:[^:]+:[0-9]*$ &rarr; [OrganisationType](../reference-data/OrganisationType.1.0.0.md)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram Organisation
@@ -68,5 +82,5 @@ Data.OrganisationTypeID &rarr; [OrganisationType](../reference-data/Organisation
 ![Organisation.1.0.0](../_diagrams/master-data/Organisation.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

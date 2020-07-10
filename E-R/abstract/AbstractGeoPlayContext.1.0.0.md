@@ -1,9 +1,14 @@
-# AbstractGeoPlayContext
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# AbstractGeoPlayContext 
 A single, typed Play entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties.
-* Link to [Authoring Schema AbstractGeoPlayContext.1.0.0](../../Authoring/abstract/AbstractGeoPlayContext.1.0.0.json)
-* Link to [Generated Schema AbstractGeoPlayContext.1.0.0](../../Generated/abstract/AbstractGeoPlayContext.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractGeoPlayContext.1.0.0](../../Authoring/abstract/AbstractGeoPlayContext.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractGeoPlayContext.1.0.0](../../Generated/abstract/AbstractGeoPlayContext.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of AbstractGeoPlayContext Properties (Version 1.0.0)
  
@@ -12,7 +17,7 @@ Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Forma
 PlayID &rarr; [Play](../master-data/Play.1.0.0.md)| |string|optional|Play Id|Reference to the play.|^srn:&lt;namespace&gt;:master-data\/Play:[^:]+:[0-9]*$ &rarr; [Play](../master-data/Play.1.0.0.md)|(No format)|(No example)
 GeoTypeID &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)| |string|optional|Geo Type Id|The PlayType reference of the Play (via PlayID) for application convenience.|^srn:&lt;namespace&gt;:reference-data\/PlayType:[^:]+:[0-9]*$ &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram AbstractGeoPlayContext
@@ -20,5 +25,5 @@ GeoTypeID &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)| |string|option
 ![AbstractGeoPlayContext.1.0.0](../_diagrams/abstract/AbstractGeoPlayContext.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

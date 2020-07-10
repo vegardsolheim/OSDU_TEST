@@ -1,9 +1,15 @@
-# Type
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# Type 
 The generic type entity.
-* Link to [Authoring Schema Type.1.0.0](../../Authoring/type/Type.1.0.0.json)
-* Link to [Generated Schema Type.1.0.0](../../Generated/type/Type.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Link to &rarr; [Authoring Schema Type.1.0.0](../../Authoring/type/Type.1.0.0.json)
+* Link to &rarr; [Generated Schema Type.1.0.0](../../Generated/type/Type.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of Type Properties (Version 1.0.0)
  
@@ -46,11 +52,19 @@ FrameOfReference[].PersistableReference|[AbstractMetaItem.1.0.0](../abstract/Abs
 FrameOfReference[].PropertyNames[]|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|string|optional|AzimuthReference Property Names|The list of property names, to which this meta data item provides AzimuthReference context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like "Data.StructureA.PropertyB" to define a unique context.|(No pattern)|(No format)|[&quot;Bearing&quot;]
 Source &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of Type Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.Description| |string|optional|Description|(No description)|(No pattern)|(No format)|(No example)
 Data.Schema| |string|optional|Schema|(No description)|(No pattern)|(No format)|(No example)
 Data.RequireKey| |boolean|optional|Require Key|(No description)|(No pattern)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram Type
@@ -58,5 +72,5 @@ Data.RequireKey| |boolean|optional|Require Key|(No description)|(No pattern)|(No
 ![Type.1.0.0](../_diagrams/type/Type.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

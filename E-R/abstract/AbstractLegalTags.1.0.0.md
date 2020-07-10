@@ -1,9 +1,14 @@
-# Legal Meta Data
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# Legal Meta Data 
 Legal meta data like legal tags, relevant other countries, legal status.
-* Link to [Authoring Schema AbstractLegalTags.1.0.0](../../Authoring/abstract/AbstractLegalTags.1.0.0.json)
-* Link to [Generated Schema AbstractLegalTags.1.0.0](../../Generated/abstract/AbstractLegalTags.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractLegalTags.1.0.0](../../Authoring/abstract/AbstractLegalTags.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractLegalTags.1.0.0](../../Generated/abstract/AbstractLegalTags.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of Legal Meta Data Properties (Version 1.0.0)
  
@@ -13,7 +18,7 @@ LegalTags[]| |string|required|Legal Tags|The list of legal tags.|(No pattern)|(N
 OtherRelevantDataCountries[] &rarr; [GeoPoliticalEntity](../master-data/GeoPoliticalEntity.1.0.0.md)| |string|required|Other Relevant Data Countries|The list of other relevant data countries.|^srn:&lt;namespace&gt;:master-data\/GeoPoliticalEntity:[^:]+:[0-9]*$ &rarr; [GeoPoliticalEntity](../master-data/GeoPoliticalEntity.1.0.0.md)|(No format)|(No example)
 Status &rarr; [LegalStatus](../reference-data/LegalStatus.1.0.0.md)| |string|optional|Legal Status|The legal status.|^srn:&lt;namespace&gt;:reference-data\/LegalStatus:[^:]+:[0-9]*$ &rarr; [LegalStatus](../reference-data/LegalStatus.1.0.0.md)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram Legal Meta Data
@@ -21,5 +26,5 @@ Status &rarr; [LegalStatus](../reference-data/LegalStatus.1.0.0.md)| |string|opt
 ![AbstractLegalTags.1.0.0](../_diagrams/abstract/AbstractLegalTags.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

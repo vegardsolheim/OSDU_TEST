@@ -1,9 +1,15 @@
-# WorkProduct
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# WorkProduct 
 A collection of work product components such as might be produced by a business activity and which is delivered to the data platform for loading.
-* Link to [Authoring Schema WorkProduct.1.0.0](../../Authoring/work-product/WorkProduct.1.0.0.json)
-* Link to [Generated Schema WorkProduct.1.0.0](../../Generated/work-product/WorkProduct.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Link to &rarr; [Authoring Schema WorkProduct.1.0.0](../../Authoring/work-product/WorkProduct.1.0.0.json)
+* Link to &rarr; [Generated Schema WorkProduct.1.0.0](../../Generated/work-product/WorkProduct.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of WorkProduct Properties (Version 1.0.0)
  
@@ -46,6 +52,14 @@ FrameOfReference[].PersistableReference|[AbstractMetaItem.1.0.0](../abstract/Abs
 FrameOfReference[].PropertyNames[]|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|string|optional|AzimuthReference Property Names|The list of property names, to which this meta data item provides AzimuthReference context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like "Data.StructureA.PropertyB" to define a unique context.|(No pattern)|(No format)|[&quot;Bearing&quot;]
 Source &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of WorkProduct Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.Components[]| |string|optional|Components|The SRN which identifies this OSDU Work Product Component resource.|^srn:<namespace>:work-product-component\/[A-Za-z0-9]+:[^:]+:[0-9]*$|(No format)|(No example)
 Data.IsExtendedLoad| |boolean|optional|Is Extended Load|A flag that indicates if the work product is undergoing an extended load.  It reflects the fact that the work product is in an early stage and may be updated before finalization.|(No pattern)|(No format)|(No example)
 Data.IsDiscoverable| |boolean|optional|Is Discoverable|A flag that indicates if the work product is searchable, which means covered in the search index.|(No pattern)|(No format)|(No example)
@@ -90,7 +104,25 @@ Data.LineageAssertions[].ID| |string|optional|Id|The object reference identifyin
 Data.LineageAssertions[].LineageRelationshipType &rarr; [LineageRelationshipType](../reference-data/LineageRelationshipType.1.0.0.md)| |string|optional|Lineage Relationship Type|Used by LineageAssertion to describe the nature of the line of descent of a work product from a prior Resource, such as DIRECT, INDIRECT, REFERENCE.  It is not for proximity (number of nodes away), it is not to cover all the relationships in a full ontology or graph, and it is not to describe the type of activity that created the asserting WP.  LineageAssertion does not encompass a full provenance, process history, or activity model.|^srn:&lt;namespace&gt;:reference-data\/LineageRelationshipType:[^:]+:[0-9]*$ &rarr; [LineageRelationshipType](../reference-data/LineageRelationshipType.1.0.0.md)|(No format)|(No example)
 Data.Annotations[]| |string|optional|Annotations|Array of Annotations|(No pattern)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for WordFormatType.1.0.0
+
+
+Status: Published
+
+
+Name|Description|Name|Description
+-----|-----|-----|-----
+INT|Signed two&#x27;s complement integer|INT|Signed two&#x27;s complement integer
+UINT|Unsigned integer|UINT|Unsigned integer
+FLOAT|IEEE Floating point|FLOAT|IEEE Floating point
+IBM_FLOAT|IBM Floating point|IBM_FLOAT|IBM Floating point
+ASCII|ASCII character|ASCII|ASCII character
+EBCDIC|EBCDIC character|EBCDIC|EBCDIC character
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram WorkProduct
@@ -98,5 +130,5 @@ Data.Annotations[]| |string|optional|Annotations|Array of Annotations|(No patter
 ![WorkProduct.1.0.0](../_diagrams/work-product/WorkProduct.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
