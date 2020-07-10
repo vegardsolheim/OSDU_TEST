@@ -21,7 +21,7 @@
         },
         "Seismic2DInterpretationSurveyID": {
           "type": "string",
-          "description": "For picks on 2D datasets, reference to the 2D interpretation survey (not the application project nor an acquisition survey) that supported this interpretation.  The seismic geometries (seismic line geometries) needed to interpret the location references are inferred through the ionterpretation survey.  The WPC SpatialArea may reflect the lines that have the horizon picked on it for shallow search purposes.  Only this or Seismic3DInterpretationSurveyID may be used, but not both.",
+          "description": "For picks on 2D datasets, reference to the 2D interpretation survey (not the application project nor an acquisition survey) that supported this interpretation.  The seismic geometries (seismic line geometries) needed to interpret the location references are inferred through the interpretation survey.  The WPC SpatialArea may reflect the lines that have the horizon picked on it for shallow search purposes.  Only this or Seismic3DInterpretationSurveyID may be used, but not both.",
           "pattern": "^srn:<namespace>:master-data\\/Seismic2DInterpretationSurvey:[^:]+:[0-9]*$"
         },
         "SeismicPickingTypeID": {
