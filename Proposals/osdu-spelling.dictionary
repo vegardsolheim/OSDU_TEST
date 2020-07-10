@@ -16,6 +16,7 @@ cmp
 cmpx
 cmpy
 codifies
+coord
 coring
 corings
 crossline
@@ -34,11 +35,13 @@ ebcdic
 endian
 endianness
 epsg
+esri
 favored
 freetext
 geochronological
 geoco
 geodetic
+geoid
 grav
 greencyn
 grouptype
@@ -49,6 +52,7 @@ iaxis
 increment
 inline
 inlines
+int32
 iogp
 jaxis
 jcgm
@@ -86,6 +90,7 @@ preferred2d
 preferred3d
 prestack
 proj
+projjson
 reprojected
 rev2
 rop
@@ -114,6 +119,7 @@ uomid
 url
 utc
 utils
+v0
 versioning
 vertexes
 vibroseis
@@ -124,9 +130,11 @@ wavelet
 wellbore
 wellbores
 wellpath
+wgs
 wiki
 wikipedia
 witsml
+wkt
 wlbr
 workflows
 www

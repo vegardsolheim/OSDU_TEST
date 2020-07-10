@@ -59,6 +59,8 @@ frame of reference context is carried forward.
    property names and provide the self-contained `PersistableReference` string.
 1. Comparison with the schema's property tags, it is possible to report missing
    items in the `FrameOfReference`.
+1. Individual unit of measure of CRS identifiers next to the property names are not 
+   longer required ad _can_ be removed from the schema.
 
 ## Property Tagging - Schema Level
 Properties, which are subject to frame of reference conversions are marked with
