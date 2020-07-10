@@ -7,10 +7,10 @@ skinparam class {
     BackgroundColor<<error>> Red
     packageStyle rectangle
 }
-package "Seismic3DInterpretationProject.1.0.0 Entity" <<rectangle>>
+package "Seismic3DInterpretationSurvey.1.0.0 Entity" <<rectangle>>
 {
-   class "Seismic3DInterpretationProject" <<master-data>>
-   note top of "Seismic3DInterpretationProject" : Class evaluated\nin this E-R diagram
+   class "Seismic3DInterpretationSurvey" <<master-data>>
+   note top of "Seismic3DInterpretationSurvey" : Class evaluated\nin this E-R diagram
    abstract class "AbstractProject" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
    class "Organisation" <<master-data>>
@@ -67,9 +67,9 @@ package "Seismic3DInterpretationProject.1.0.0 Entity" <<rectangle>>
    "AbstractProject" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
    "AbstractProject" *-- "*" "AbstractGeoContext" : "GeoContexts"
    "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecification.UnitOfMeasureID"
-   "Seismic3DInterpretationProject" *-- "1" "AbstractProject" : "allOf"
+   "Seismic3DInterpretationSurvey" *-- "1" "AbstractProject" : "allOf"
    class "SeismicBinGrid" <<work-product-component>>
-   "Seismic3DInterpretationProject" --> "1" "SeismicBinGrid" : "SeismicBinGridID"
+   "Seismic3DInterpretationSurvey" --> "1" "SeismicBinGrid" : "SeismicBinGridID"
    abstract class "AbstractWPCGroupType" <<abstract>>
    "SeismicBinGrid" *-- "1" "AbstractWPCGroupType" : "allOf"
    class "ArtefactRole" <<reference-data>>

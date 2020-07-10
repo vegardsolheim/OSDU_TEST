@@ -90,10 +90,10 @@ package "SeismicTraceData.1.0.0 Entity" <<rectangle>>
    "SeismicLineGeometry" --> "1" "NotionalSeismicLine" : "NotionalSeismicLineID"
    "NotionalSeismicLine" *-- "1" "AbstractWPCGroupType" : "allOf"
    "NotionalSeismicLine" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "Seismic2DInterpretationProject" <<master-data>>
-   "SeismicLineGeometry" --> "1" "Seismic2DInterpretationProject" : "Preferred2DInterpretationProjectID"
+   class "Seismic2DInterpretationSurvey" <<master-data>>
+   "SeismicLineGeometry" --> "1" "Seismic2DInterpretationSurvey" : "Preferred2DInterpretationSurveyID"
    abstract class "AbstractProject" <<abstract>>
-   "Seismic2DInterpretationProject" *-- "1" "AbstractProject" : "allOf"
+   "Seismic2DInterpretationSurvey" *-- "1" "AbstractProject" : "allOf"
    "AbstractProject" *-- "*" "AbstractAliasNames" : "ProjectNames"
    class "Currency" <<reference-data>>
    "AbstractProject" --> "*" "Currency" : "FundsAuthorization.CurrencyID"
@@ -104,7 +104,7 @@ package "SeismicTraceData.1.0.0 Entity" <<rectangle>>
    "AbstractProject" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
    "AbstractProject" *-- "*" "AbstractGeoContext" : "GeoContexts"
    "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecification.UnitOfMeasureID"
-   "Seismic2DInterpretationProject" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries.SeismicLineGeometryID"
+   "Seismic2DInterpretationSurvey" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries.SeismicLineGeometryID"
    "SeismicLineGeometry" --> "1" "HorizontalCRS" : "HorizontalCRSID"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "FirstLocation"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "LastLocation"
@@ -117,11 +117,11 @@ package "SeismicTraceData.1.0.0 Entity" <<rectangle>>
    class "SeismicProcessingProject" <<master-data>>
    "SeismicTraceData" --> "1" "SeismicProcessingProject" : "ProcessingProjectID"
    "SeismicProcessingProject" *-- "1" "AbstractProject" : "allOf"
-   class "Seismic3DInterpretationProject" <<master-data>>
-   "SeismicTraceData" --> "1" "Seismic3DInterpretationProject" : "Preferred3DInterpretationProjectID"
-   "Seismic3DInterpretationProject" *-- "1" "AbstractProject" : "allOf"
-   "Seismic3DInterpretationProject" --> "1" "SeismicBinGrid" : "SeismicBinGridID"
-   "SeismicTraceData" --> "1" "Seismic2DInterpretationProject" : "Preferred2DInterpretationProjectID"
+   class "Seismic3DInterpretationSurvey" <<master-data>>
+   "SeismicTraceData" --> "1" "Seismic3DInterpretationSurvey" : "Preferred3DInterpretationSurveyID"
+   "Seismic3DInterpretationSurvey" *-- "1" "AbstractProject" : "allOf"
+   "Seismic3DInterpretationSurvey" --> "1" "SeismicBinGrid" : "SeismicBinGridID"
+   "SeismicTraceData" --> "1" "Seismic2DInterpretationSurvey" : "Preferred2DInterpretationSurveyID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # SeismicProcessingProject 
-A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (bin grid), which is a work product component.
+A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (binning or bin grid), which is a work product component, although it typically defines a single binning.  A processing project may merge data from multiple field surveys, so it is not required to be equated to a single field survey.  Original processing and re-processing activities generate separate and independent processing projects.
 * Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema SeismicProcessingProject.1.0.0](../../Authoring/master-data/SeismicProcessingProject.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicProcessingProject.1.0.0](../../Generated/master-data/SeismicProcessingProject.1.0.0.json)

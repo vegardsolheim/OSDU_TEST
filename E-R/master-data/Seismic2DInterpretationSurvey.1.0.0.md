@@ -3,20 +3,20 @@
 
 [[_TOC_]]
 
-# Seismic2DInterpretationProject 
-A collection of logical processed lines and trace datasets that represent an important and uniform set for interpretation.  Trace datasets are associated through Lineage, although a master collection of trace datasets are explicitly related through a child relationship.  It is not all of the datasets with common processing geometry, or all of the datasets from a processing project, or all of the datasets from an acquisition project because some are not suitable for interpretation.  It can be thought of a project as a master or authorized project but it is not an application project as the term project is typically used within interpretation systems.  Interpretation objects (horizons) are hung from an interpretation project to give context and to interpret spatial location.
+# Seismic2DInterpretationSurvey 
+A seismic 2D interpretation survey is a collection of logical processed lines and associated trace datasets that represent an important and uniform set for interpretation.  It does not comprise all of the datasets with a common processing geometry, nor all of the lines/datasets from a processing project, nor all of the lines/datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include 2D lines and datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity.  Interpretation objects (horizons) are hung from an interpretation project to give context and to derive spatial location based on the processing geometry of the associated 2D lines. Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property.
 * Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
-* Link to &rarr; [Authoring Schema Seismic2DInterpretationProject.1.0.0](../../Authoring/master-data/Seismic2DInterpretationProject.1.0.0.json)
-* Link to &rarr; [Generated Schema Seismic2DInterpretationProject.1.0.0](../../Generated/master-data/Seismic2DInterpretationProject.1.0.0.json)
+* Link to &rarr; [Authoring Schema Seismic2DInterpretationSurvey.1.0.0](../../Authoring/master-data/Seismic2DInterpretationSurvey.1.0.0.json)
+* Link to &rarr; [Generated Schema Seismic2DInterpretationSurvey.1.0.0](../../Generated/master-data/Seismic2DInterpretationSurvey.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of Seismic2DInterpretationProject Properties (Version 1.0.0)
+## Table of Seismic2DInterpretationSurvey Properties (Version 1.0.0)
  
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----
-ID| |string|required|Entity ID|The SRN which identifies this OSDU resource object without version.|^srn:&lt;namespace&gt;:master-data\/Seismic2DInterpretationProject:[^:]+$ &rarr; [Seismic2DInterpretationProject](Seismic2DInterpretationProject.1.0.0.md)|(No format)|srn:&lt;namespace&gt;:master-data/Seismic2DInterpretationProject:fbe1386e-2d73-5650-873a-9b37b2820998
-Kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.|^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$|(No format)|namespace:osdu:Seismic2DInterpretationProject:2.7.112
+ID| |string|required|Entity ID|The SRN which identifies this OSDU resource object without version.|^srn:&lt;namespace&gt;:master-data\/Seismic2DInterpretationSurvey:[^:]+$ &rarr; [Seismic2DInterpretationSurvey](Seismic2DInterpretationSurvey.1.0.0.md)|(No format)|srn:&lt;namespace&gt;:master-data/Seismic2DInterpretationSurvey:0da7d639-85f3-5e1f-b4c6-ab5c778747e5
+Kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.|^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$|(No format)|namespace:osdu:Seismic2DInterpretationSurvey:2.7.112
 GroupType| |const string|required|Group Type|The OSDU GroupType assigned to this resource object.|master-data|(No format)|master-data
 Version| |number|required|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|1831253916104085
 ACL.Owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record.|(No pattern)|(No format)|(No example)
@@ -44,7 +44,7 @@ ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Seismic2DInterpretationProject Data Properties (Version 1.0.0)
+## Table of Seismic2DInterpretationSurvey Data Properties (Version 1.0.0)
 
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----
@@ -113,9 +113,9 @@ Data.SeismicLineGeometries[].SeismicLineName| |string|optional|Seismic Line Name
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
-# E-R Diagram Seismic2DInterpretationProject
+# E-R Diagram Seismic2DInterpretationSurvey
  
-![Seismic2DInterpretationProject.1.0.0](../_diagrams/master-data/Seismic2DInterpretationProject.1.0.0.png)
+![Seismic2DInterpretationSurvey.1.0.0](../_diagrams/master-data/Seismic2DInterpretationSurvey.1.0.0.png)
  
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
