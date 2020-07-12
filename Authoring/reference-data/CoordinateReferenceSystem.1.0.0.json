@@ -328,6 +328,86 @@
             }
           }
         },
+        "SourceCoordRefSystem": {
+          "title": "Source CRS",
+          "description": "The source CRS of a BoundCoordRefSystem. Only populated for CoordinateReferenceSystemType==BoundCoordRefSystem.",
+          "type": "object",
+          "properties": {
+            "AuthorityCode": {
+              "title": "Authority Code",
+              "description": "The SourceCoordRefSystem authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+              "type": "object",
+              "properties": {
+                "Authority": {
+                  "title": "Authority",
+                  "description": "The authority governing the 'Code'.",
+                  "type": "string",
+                  "example": "EPSG"
+                },
+                "Code": {
+                  "title": "Code",
+                  "description": "The code assigned by the 'Authority'.",
+                  "type": "integer",
+                  "format": "int32",
+                  "example": 23031
+                }
+              }
+            },
+            "Name": {
+              "title": "Base CRS Name.",
+              "type": "string",
+              "description": "The name of the base CRS.",
+              "example": "ED50 / UTM zone 31N"
+            },
+            "SourceCoordRefSystemID": {
+              "title": "SourceCoordRefSystem ID",
+              "type": "string",
+              "description": "The relationship to the source CoordinateRefSystem.",
+              "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
+              "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:ProjectedCrs_EPSG_23031:"
+            }
+          }
+        },
+        "TargetCoordRefSystem": {
+          "title": "Target CRS",
+          "description": "The target CRS of this bound CRS. Only populated for CoordinateReferenceSystemType==BoundCoordRefSystem.",
+          "type": "object",
+          "properties": {
+            "AuthorityCode": {
+              "title": "Authority Code",
+              "description": "The TargetCoordRefSystem authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+              "type": "object",
+              "properties": {
+                "Authority": {
+                  "title": "Authority",
+                  "description": "The authority governing the 'Code'.",
+                  "type": "string",
+                  "example": "EPSG"
+                },
+                "Code": {
+                  "title": "Code",
+                  "description": "The code assigned by the 'Authority'.",
+                  "type": "integer",
+                  "format": "int32",
+                  "example": 4326
+                }
+              }
+            },
+            "Name": {
+              "title": "Base CRS Name.",
+              "type": "string",
+              "description": "The name of the base CRS.",
+              "example": "WGS 84"
+            },
+            "TargetCoordRefSystemID": {
+              "title": "TargetCoordRefSystem ID",
+              "type": "string",
+              "description": "The relationship to the TargetCoordRefSystem.",
+              "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
+              "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCrs_EPSG_4326:"
+            }
+          }
+        },
         "Usage": {
           "title": "Usage",
           "description": "Contextual information about scope and extent/area of use.",

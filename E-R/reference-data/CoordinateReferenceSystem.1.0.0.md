@@ -53,42 +53,57 @@ Data.RevisionDate| |string|optional|CRS Revision Date|The revision date of this 
 Data.Kind| |string|optional|CRS Kind|The kind of CRS, e.g. bound, compound, derived, engineering, geocentric, geographic 2D, geographic 3D, projected, vertical.|(No pattern)|(No format)|(No example)
 Data.CodeAsNumber| |integer|optional|Code (int32)|The code as number as opposed to the Code defined as a string.|(No pattern)|int32|(No example)
 Data.CoordinateReferenceSystemType| |string|optional|CRS Type|The type of coordinate reference system. This is an enumeration of concrete sub-types.|(No pattern)|(No format)|(No example)
-Data.HorizontalCrs.Code| |integer|optional|Horizontal CRS Code|Horizontal CRS code number.|(No pattern)|int32|(No example)
-Data.HorizontalCrs.Name| |string|optional|Horizontal CRS Name.|The name of the HorizontalCrs.|(No pattern)|(No format)|(No example)
-Data.HorizontalCrs.HorizontalCrsID &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)| |string|optional|Horizontal CRS ID|The relationship to the HorizontalCrs.|^srn:&lt;namespace&gt;:reference-data\/CoordinateReferenceSystem:[^:]+:[0-9]*$ &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)|(No format)|(No example)
-Data.VerticalCrs.Code| |integer|optional|Vertical CRS Code|Vertical CRS code number.|(No pattern)|int32|(No example)
-Data.VerticalCrs.Name| |string|optional|Vertical CRS Name.|The name of the VerticalCrs.|(No pattern)|(No format)|(No example)
-Data.VerticalCrs.VerticalCrsID &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)| |string|optional|Vertical CRS ID|The relationship to the VerticalCrs.|^srn:&lt;namespace&gt;:reference-data\/CoordinateReferenceSystem:[^:]+:[0-9]*$ &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)|(No format)|(No example)
-Data.BaseCrs.Code| |integer|optional|Base CRS Code|Base CRS code number.|(No pattern)|int32|(No example)
-Data.BaseCrs.Name| |string|optional|Base CRS Name.|The name of the BaseCrs.|(No pattern)|(No format)|(No example)
-Data.BaseCrs.BaseCrsID &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)| |string|optional|Base CRS ID|The relationship to the BaseCrs.|^srn:&lt;namespace&gt;:reference-data\/CoordinateReferenceSystem:[^:]+:[0-9]*$ &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)|(No format)|(No example)
-Data.Transformation.Code| |integer|optional|Transformation Code|Transformation code number.|(No pattern)|int32|(No example)
-Data.Transformation.Name| |string|optional|Transformation Name.|The name of the Transformation.|(No pattern)|(No format)|(No example)
-Data.Datum.Code| |integer|optional|Datum Code|Datum code number.|(No pattern)|int32|(No example)
+Data.HorizontalCrs.AuthorityCode.Authority| |string|optional|Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
+Data.HorizontalCrs.AuthorityCode.Code| |integer|optional|Code|The code assigned by the 'Authority'.|(No pattern)|int32|32615
+Data.HorizontalCrs.Name| |string|optional|Horizontal CRS Name.|The name of the HorizontalCrs.|(No pattern)|(No format)|WGS 84 / UTM zone 15N
+Data.HorizontalCrs.HorizontalCrsID &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)| |string|optional|Horizontal CRS ID|The relationship to the HorizontalCrs.|^srn:&lt;namespace&gt;:reference-data\/CoordinateReferenceSystem:[^:]+:[0-9]*$ &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)|(No format)|srn:&lt;namespace&gt;:reference-data/CoordinateReferenceSystem:ProjectedCrs_EPSG_32615:
+Data.VerticalCrs.AuthorityCode.Authority| |string|optional|Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
+Data.VerticalCrs.AuthorityCode.Code| |integer|optional|Code|The code assigned by the 'Authority'.|(No pattern)|int32|5714
+Data.VerticalCrs.Name| |string|optional|Vertical CRS Name.|The name of the VerticalCrs.|(No pattern)|(No format)|Mean Sea Level
+Data.VerticalCrs.VerticalCrsID &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)| |string|optional|Vertical CRS ID|The relationship to the VerticalCrs.|^srn:&lt;namespace&gt;:reference-data\/CoordinateReferenceSystem:[^:]+:[0-9]*$ &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)|(No format)|srn:&lt;namespace&gt;:reference-data/CoordinateReferenceSystem:VerticalCrs_EPSG_5714:
+Data.BaseCrs.AuthorityCode.Authority| |string|optional|Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
+Data.BaseCrs.AuthorityCode.Code| |integer|optional|Code|The code assigned by the 'Authority'.|(No pattern)|int32|4230
+Data.BaseCrs.Name| |string|optional|Base CRS Name.|The name of the BaseCrs.|(No pattern)|(No format)|ED50
+Data.BaseCrs.BaseCrsID &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)| |string|optional|Base CRS ID|The relationship to the BaseCrs.|^srn:&lt;namespace&gt;:reference-data\/CoordinateReferenceSystem:[^:]+:[0-9]*$ &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)|(No format)|srn:&lt;namespace&gt;:reference-data/CoordinateReferenceSystem:GeodeticCrs_EPSG_4230:
+Data.Transformation.AuthorityCode.Authority| |string|optional|Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
+Data.Transformation.AuthorityCode.Code| |integer|optional|Code|The code assigned by the 'Authority'.|(No pattern)|int32|1613
+Data.Transformation.Name| |string|optional|Transformation Name.|The name of the Transformation.|(No pattern)|(No format)|ED50 to WGS 84 (24)
+Data.Datum.AuthorityCode.Authority| |string|optional|Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
+Data.Datum.AuthorityCode.Code| |integer|optional|Code|The code assigned by the 'Authority'.|(No pattern)|int32|6230
 Data.Datum.Name| |string|optional|Datum Name.|The name of the Datum.|(No pattern)|(No format)|(No example)
-Data.DatumEnsemble.Code| |integer|optional|DatumEnsemble Code|DatumEnsemble code number.|(No pattern)|int32|(No example)
-Data.DatumEnsemble.Name| |string|optional|DatumEnsemble Name.|The name of the DatumEnsemble.|(No pattern)|(No format)|(No example)
-Data.GeoidModels[].Code| |integer|optional|GeoidModel Code|GeoidModel code number.|(No pattern)|int32|(No example)
-Data.GeoidModels[].Name| |string|optional|GeoidModel Name.|The name of the GeoidModel.|(No pattern)|(No format)|(No example)
-Data.VelocityModels[].Code| |integer|optional|VelocityModels Code|VelocityModels code number.|(No pattern)|int32|(No example)
-Data.VelocityModels[].Name| |string|optional|VelocityModels Name.|The name of the VelocityModels.|(No pattern)|(No format)|(No example)
+Data.DatumEnsemble.AuthorityCode.Authority| |string|optional|Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
+Data.DatumEnsemble.AuthorityCode.Code| |integer|optional|Code|The code assigned by the 'Authority'.|(No pattern)|int32|6326
+Data.DatumEnsemble.Name| |string|optional|DatumEnsemble Name.|The name of the DatumEnsemble.|(No pattern)|(No format)|World Geodetic System 1984 ensemble
 Data.Projection.Code| |integer|optional|Projection Code|Projection code number.|(No pattern)|int32|(No example)
 Data.Projection.Name| |string|optional|Projection Name.|The name of the projection.|(No pattern)|(No format)|(No example)
-Data.BaseCoordRefSystem.Code| |integer|optional|Base CRS Code|Base CRS code number.|(No pattern)|int32|(No example)
-Data.BaseCoordRefSystem.Name| |string|optional|Base CRS Name.|The name of the base CRS.|(No pattern)|(No format)|(No example)
-Data.BaseCoordRefSystem.BaseCoordRefSystemID &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)| |string|optional|BaseCoordRefSystem ID|The relationship to the BaseCoordRefSystem.|^srn:&lt;namespace&gt;:reference-data\/CoordinateReferenceSystem:[^:]+:[0-9]*$ &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)|(No format)|(No example)
-Data.Usage.Code| |integer|optional|Usage Code|Usage code number.|(No pattern)|int32|(No example)
-Data.Usage.Name| |string|optional|Usage Name.|The name of the Usage.|(No pattern)|(No format)|(No example)
-Data.Usage.Extent.Code| |integer|optional|Extent Code|Extent code number.|(No pattern)|int32|(No example)
-Data.Usage.Extent.Name| |string|optional|Extent Name.|The name of the Extent.|(No pattern)|(No format)|(No example)
-Data.Usage.Extent.BoundingBoxSouthBoundLatitude| |number|optional|South Latitude|Southern latitude limit of the bounding box in degrees based on WGS 84|(No pattern)|(No format)|(No example)
-Data.Usage.Extent.BoundingBoxWestBoundLongitude| |number|optional|Wast Longitude|Western latitude limit of the bounding box in degrees based on WGS 84|(No pattern)|(No format)|(No example)
-Data.Usage.Extent.BoundingBoxEastBoundLongitude| |number|optional|East Longitude|Eastern latitude limit of the bounding box in degrees based on WGS 84|(No pattern)|(No format)|(No example)
-Data.Usage.Extent.BoundingBoxNorthBoundLatitude| |number|optional|North Latitude|Northern latitude limit of the bounding box in degrees based on WGS 84|(No pattern)|(No format)|(No example)
-Data.Usage.Scope.Code| |integer|optional|Scope Code|Scope code number.|(No pattern)|int32|(No example)
-Data.Usage.Scope.Name| |string|optional|Scope Name.|The name of the Scope.|(No pattern)|(No format)|(No example)
-Data.CoordSys.Code| |integer|optional|Coordinate System Code|Coordinate System code number.|(No pattern)|int32|(No example)
-Data.CoordSys.Name| |string|optional|Coordinate System Name.|The name of the Coordinate System.|(No pattern)|(No format)|(No example)
+Data.BaseCoordRefSystem.AuthorityCode.Authority| |string|optional|Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
+Data.BaseCoordRefSystem.AuthorityCode.Code| |integer|optional|Code|The code assigned by the 'Authority'.|(No pattern)|int32|4230
+Data.BaseCoordRefSystem.Name| |string|optional|Base CRS Name.|The name of the base CRS.|(No pattern)|(No format)|ED50
+Data.BaseCoordRefSystem.BaseCoordRefSystemID &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)| |string|optional|BaseCoordRefSystem ID|The relationship to the BaseCoordRefSystem.|^srn:&lt;namespace&gt;:reference-data\/CoordinateReferenceSystem:[^:]+:[0-9]*$ &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)|(No format)|srn:&lt;namespace&gt;:reference-data/CoordinateReferenceSystem:GeodeticCrs_EPSG_4230:
+Data.SourceCoordRefSystem.AuthorityCode.Authority| |string|optional|Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
+Data.SourceCoordRefSystem.AuthorityCode.Code| |integer|optional|Code|The code assigned by the 'Authority'.|(No pattern)|int32|23031
+Data.SourceCoordRefSystem.Name| |string|optional|Base CRS Name.|The name of the base CRS.|(No pattern)|(No format)|ED50 / UTM zone 31N
+Data.SourceCoordRefSystem.SourceCoordRefSystemID &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)| |string|optional|SourceCoordRefSystem ID|The relationship to the source CoordinateRefSystem.|^srn:&lt;namespace&gt;:reference-data\/CoordinateReferenceSystem:[^:]+:[0-9]*$ &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)|(No format)|srn:&lt;namespace&gt;:reference-data/CoordinateReferenceSystem:ProjectedCrs_EPSG_23031:
+Data.TargetCoordRefSystem.AuthorityCode.Authority| |string|optional|Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
+Data.TargetCoordRefSystem.AuthorityCode.Code| |integer|optional|Code|The code assigned by the 'Authority'.|(No pattern)|int32|4326
+Data.TargetCoordRefSystem.Name| |string|optional|Base CRS Name.|The name of the base CRS.|(No pattern)|(No format)|WGS 84
+Data.TargetCoordRefSystem.TargetCoordRefSystemID &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)| |string|optional|TargetCoordRefSystem ID|The relationship to the TargetCoordRefSystem.|^srn:&lt;namespace&gt;:reference-data\/CoordinateReferenceSystem:[^:]+:[0-9]*$ &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)|(No format)|srn:&lt;namespace&gt;:reference-data/CoordinateReferenceSystem:GeodeticCrs_EPSG_4326:
+Data.Usage.AuthorityCode.Authority| |string|optional|Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
+Data.Usage.AuthorityCode.Code| |integer|optional|Code|The code assigned by the 'Authority'.|(No pattern)|int32|6394
+Data.Usage.Name| |string|optional|Usage Name.|The name of the Usage.|(No pattern)|(No format)|Europe - 0°E to 6°E and ED50 by country
+Data.Usage.Extent.AuthorityCode.Authority| |string|optional|Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
+Data.Usage.Extent.AuthorityCode.Code| |integer|optional|Code|The code assigned by the 'Authority'.|(No pattern)|int32|1634
+Data.Usage.Extent.Name| |string|optional|Extent Name.|The name of the Extent.|(No pattern)|(No format)|Europe - 0°E to 6°E and ED50 by country
+Data.Usage.Extent.BoundingBoxSouthBoundLatitude| |number|optional|South Latitude|Southern latitude limit of the bounding box in degrees based on WGS 84|(No pattern)|(No format)|38.56
+Data.Usage.Extent.BoundingBoxWestBoundLongitude| |number|optional|Wast Longitude|Western latitude limit of the bounding box in degrees based on WGS 84|(No pattern)|(No format)|0.0
+Data.Usage.Extent.BoundingBoxEastBoundLongitude| |number|optional|East Longitude|Eastern latitude limit of the bounding box in degrees based on WGS 84|(No pattern)|(No format)|6.01
+Data.Usage.Extent.BoundingBoxNorthBoundLatitude| |number|optional|North Latitude|Northern latitude limit of the bounding box in degrees based on WGS 84|(No pattern)|(No format)|82.41
+Data.Usage.Scope.AuthorityCode.Authority| |string|optional|Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
+Data.Usage.Scope.AuthorityCode.Code| |integer|optional|Code|The code assigned by the 'Authority'.|(No pattern)|int32|1142
+Data.Usage.Scope.Name| |string|optional|Scope Name.|The name of the Scope.|(No pattern)|(No format)|Engineering survey, topographic mapping.
+Data.CoordSystem.AuthorityCode.Authority| |string|optional|Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
+Data.CoordSystem.AuthorityCode.Code| |integer|optional|Code|The code assigned by the 'Authority'.|(No pattern)|int32|4400
+Data.CoordSystem.Name| |string|optional|Coordinate System Name.|The name of the Coordinate System.|(No pattern)|(No format)|Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m.
 Data.PersistableReference| |string|optional|Persistable Reference|Used for export and actionable instructions to a conversion/transformation engine. It is initially based on Esri well-known text (WKT). Eventually, when Esri WKT are convertible into ISO WKT and vice versa, the definition can be replaced by https://proj.org/schemas/v0.2/projjson.schema.json.|(No pattern)|(No format)|(No example)
  
 [Back to Overview README](../README.md)
