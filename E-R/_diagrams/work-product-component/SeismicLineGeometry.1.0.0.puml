@@ -31,6 +31,8 @@ package "SeismicLineGeometry.1.0.0 Entity" <<rectangle>>
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCrsID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCrsID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCoordRefSystemID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCoordRefSystemID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCoordRefSystemID"
    abstract class "AbstractGeoContext" <<abstract>>
    abstract class "AbstractGeoPoliticalContext" <<abstract>>
    class "GeoPoliticalEntity" <<master-data>>

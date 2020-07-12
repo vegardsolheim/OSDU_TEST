@@ -21,6 +21,8 @@ package "AbstractMetaItem.1.0.0 Entity" <<rectangle>>
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCrsID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCrsID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCoordRefSystemID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCoordRefSystemID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCoordRefSystemID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

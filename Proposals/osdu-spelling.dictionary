@@ -6,6 +6,7 @@
 8bit
 affine
 autotracked
+bbox
 bha
 bicubic
 bioevent
@@ -42,6 +43,7 @@ geochronological
 geoco
 geodetic
 geoid
+geojson
 grav
 greencyn
 grouptype
@@ -54,6 +56,7 @@ inline
 inlines
 int32
 iogp
+iso19111
 jaxis
 jcgm
 jobpro
@@ -131,6 +134,7 @@ wellbore
 wellbores
 wellpath
 wgs
+wgs84
 wiki
 wikipedia
 witsml
