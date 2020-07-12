@@ -10,7 +10,7 @@ the geomatics community.
 
 # Use Case 1 - Global Map Visibility
 #### Reference Diagram Use Case 1 
-![](./GeomaticsUseCase1.png)
+![GeomaticsUseCase1](./GeomaticsUseCase1.png)
 ## (UC1-2,3) Interactions with Geodetic Definitions Catalog API
 After the initial ingestion (1), data have to be associated to a CRS reference
 so that the persisted, original coordinates are well defined and ready for coordinate 
@@ -30,7 +30,7 @@ The initial minimal catalog structure is proposed in the
 [CoordinateReferenceSystem](../../E-R/reference-data/CoordinateReferenceSystem.1.0.0.md).
 
 #### Class Diagram
-![](./CoordinateReferenceSystem.png)
+![Class Diagram CRS](./CoordinateReferenceSystem.png)
 
 The schema is inspired by the 
 [projjson model](https://github.com/OSGeo/PROJ/blob/b16b966b7484efd74a7364bd455ed3015d1009d6/data/projjson.schema.json#L222) and the 
@@ -40,7 +40,7 @@ is mostly taken from the GeoRepository API. The schema
 includes all properties of the specializations but individual records will 
 only hold the relevant values.
 
-#### Some deviations:
+#### Some deviations and Justifications
 * `BoundCoordRefSystem.BaseCoordRefSystem` &rarr; `BoundCoordRefSystem.SourceCoordRefSystem` <br/>using 
   ISO/projjson naming and leaving BaseCoordRefSystem free for the 
   geographic/geodetic CRS for projected CRSs
@@ -57,7 +57,7 @@ Two example CRS catalog records are presented
 * [a projected CRS, EPSG:23031](./CRS_23031_example.json)
 * [a bound CRS, EPSG:23031 bound to EPSG:1613](./CRS_23031024_example.json) 
 
-####  Roadmap CRS Catalog
+###  Roadmap CRS Catalog
 1. Add cartographic transformations (CT) as separate reference catalog type. This
    will enable CT selection support and CT customization. The approach can be as 
    superficial as in the `CoordinateReferenceSystem`reference type, i.e.
@@ -104,7 +104,18 @@ This is a stringified JSON structure containing Esri WKT (aka WKT1). This
 self-contained structure is accepted by the R3 open source geodetic engine
 implementation by INT using Apache SIS. The same self-contained structure 
 is also accepted by the proprietary Esri implementation (deployed by 
-Schlumberger). 
+Schlumberger).
+
+#### Operation Pipeline
+
+The `fromCRS` and `toCRS` self-contained `PersistableReference` strings enable
+the engine to perform the coordinate operation pipeline as described in UC2-3.2.c:
+1. De-projection from native CRS to native base geographic CRS (only if projected CRS)
+1. Transformation from native base geodetic CRS to canvas base geodetic CRS if the 
+   differ.
+   1. Either via bound-CRS transformations or
+   1. Via transformation identified by UC2-2.
+1. Projection to canvas CRS (only if projected CRS).
 
 #### (UC1-6, UC2-3,4) Roadmap Geodesy API
 1. Add a `convertPoint`/`convertGeoJson` to the Geodesy API signature that accepts
@@ -122,8 +133,31 @@ Schlumberger).
 
 # Use Case 2 - Local Map Generation
 #### Reference Diagram Use Case 2 
-![](./GeomaticsUseCase2.png)
+![GeomaticsUseCase2](./GeomaticsUseCase2.png)
 
 This use case relies on the already covered 
-1. Data tagging (UC2-1) to recover the native spatial reference of the data, which 
+1. Data tagging (UC2-1) to recover the native spatial reference of the data, 
+   [see (UC1-4) Tag Data with Spatial Context](GeomaticsOSDU.md#uc1-4-tag-data-with-spatial-context);
+1. Geodesy API usage/consumption, 
+   [see (UC1-6) Coordinate Operations Support](GeomaticsOSDU.md#uc1-6-coordinate-operations-support).
+   
+## (UC2-2) CT Selection
+This use case demands a new capability to select a direct transformation between
+two geodetic CRSs. It implies the existence of a reference data catalog for 
+cartographic transformations (this does not exist yet).
+
+#### Roadmap
+1. Add reference-data/CartographicTransformation, which corresponds to the EPSG
+   GeoRepository access to 
+   * single transformations
+     [Transformation Get](https://apps.epsg.org/api/swagger/ui/index#!/Transformation/Transformation_Get).
+   * concatenated transformations 
+     [ConcatenatedOperation Get](https://apps.epsg.org/api/swagger/ui/index#!/ConcatenatedOperation/ConcatenatedOperation_Get)
+   <br/>This catalog of `CartographicTransformation` must carry enough context to support the guided selection
+   required in (UC2-2) 
+1. A method must be developed to select a CT deterministically, given the 
+   source and target `GeodeticCoordRefSystem`.
+   * Derived from Usage? There are know cases where this fails.
+   * Fall-back to a prioritized list (governed by geomatics)? This implies 
+     another reference-data catalog.
    
