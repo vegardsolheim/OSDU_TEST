@@ -26,7 +26,6 @@ package "AbstractProject.1.0.0 Entity" <<rectangle>>
    "AbstractSpatialLocation" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCrsID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCrsID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCrsID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCoordRefSystemID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCoordRefSystemID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCoordRefSystemID"

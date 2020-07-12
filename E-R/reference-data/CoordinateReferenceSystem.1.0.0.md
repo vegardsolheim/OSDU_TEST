@@ -88,10 +88,6 @@ Data.VerticalCrs.AuthorityCode.Authority| |string|optional|Authority|The authori
 Data.VerticalCrs.AuthorityCode.Code| |integer|optional|Code|The code assigned by the 'Authority'.|(No pattern)|int32|5714
 Data.VerticalCrs.Name| |string|optional|Vertical CRS Name.|The name of the VerticalCrs.|(No pattern)|(No format)|Mean Sea Level
 Data.VerticalCrs.VerticalCrsID &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)| |string|optional|Vertical CRS ID|The relationship to the VerticalCrs.|^srn:&lt;namespace&gt;:reference-data\/CoordinateReferenceSystem:[^:]+:[0-9]*$ &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)|(No format)|srn:&lt;namespace&gt;:reference-data/CoordinateReferenceSystem:VerticalCrs_EPSG_5714:
-Data.BaseCrs.AuthorityCode.Authority| |string|optional|Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
-Data.BaseCrs.AuthorityCode.Code| |integer|optional|Code|The code assigned by the 'Authority'.|(No pattern)|int32|4230
-Data.BaseCrs.Name| |string|optional|Base CRS Name.|The name of the BaseCrs.|(No pattern)|(No format)|ED50
-Data.BaseCrs.BaseCrsID &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)| |string|optional|Base CRS ID|The relationship to the BaseCrs.|^srn:&lt;namespace&gt;:reference-data\/CoordinateReferenceSystem:[^:]+:[0-9]*$ &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)|(No format)|srn:&lt;namespace&gt;:reference-data/CoordinateReferenceSystem:GeodeticCrs_EPSG_4230:
 Data.Transformation.AuthorityCode.Authority| |string|optional|Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
 Data.Transformation.AuthorityCode.Code| |integer|optional|Code|The code assigned by the 'Authority'.|(No pattern)|int32|1613
 Data.Transformation.Name| |string|optional|Transformation Name.|The name of the Transformation.|(No pattern)|(No format)|ED50 to WGS 84 (24)

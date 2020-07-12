@@ -58,18 +58,18 @@ is enumerated to be:
 * `CompoundCoordRefSystem`
 * `DerivedCoordRefSystem`
 * `EngineeringCoordRefSystem`
-* `GeographicCoordRefSystem`
+* `GeodeticCoordRefSystem`
 * `ProjectedCoordRefSystem`
 * `VerticalCoordRefSystem`
 
-The type names are derived from the EPSG beta API, https://beta-api.epsg.org/api/swagger/ui/index#/.
+The type names are derived from the EPSG beta API, https://apps.epsg.org/api/swagger/ui/index#/.
 The `CoordinateReferenceSystem` schema is documented here:
 * [Documentation markdown](../../E-R/reference-data/CoordinateReferenceSystem.1.0.0.md)
 * [Authored schema](../../Authoring/reference-data/CoordinateReferenceSystem.1.0.0.json)
 
 An example record (what would be in the `Data` block) - the "ED50 / UTM zone 31N" - is provided 
 [here](CRS_23031_example.json). Relationships are navigable, provided they are filled in,
-e.g. for this projected CRS the relationship to the base CRS 4230.
+e.g. for this projected CRS the relationship to the `BaseCoordRefSystem` CRS 4230.
 
 ![](../../E-R/_diagrams/reference-data/CoordinateReferenceSystem.1.0.0.png)
 

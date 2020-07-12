@@ -245,46 +245,6 @@
                 }
               }
             },
-            "BaseCrs": {
-              "title": "Base CRS",
-              "description": "The Base CRS reference of a BoundCoordRefSystem. Only populated for CoordinateReferenceSystemType==BoundCoordRefSystem.",
-              "type": "object",
-              "properties": {
-                "AuthorityCode": {
-                  "title": "Authority Code",
-                  "description": "The BaseCrs authority code, corresponding to the ISO19111 ID and 'projjson' id.",
-                  "type": "object",
-                  "properties": {
-                    "Authority": {
-                      "title": "Authority",
-                      "description": "The authority governing the 'Code'.",
-                      "type": "string",
-                      "example": "EPSG"
-                    },
-                    "Code": {
-                      "title": "Code",
-                      "description": "The code assigned by the 'Authority'.",
-                      "type": "integer",
-                      "format": "int32",
-                      "example": 4230
-                    }
-                  }
-                },
-                "Name": {
-                  "title": "Base CRS Name.",
-                  "type": "string",
-                  "description": "The name of the BaseCrs.",
-                  "example": "ED50"
-                },
-                "BaseCrsID": {
-                  "title": "Base CRS ID",
-                  "type": "string",
-                  "description": "The relationship to the BaseCrs.",
-                  "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
-                  "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCrs_EPSG_4230:"
-                }
-              }
-            },
             "Transformation": {
               "title": "Bound Transformation",
               "description": "The Transformation bound to the BaseCRS in a BoundCoordRefSystem. Only populated for CoordinateReferenceSystemType==BoundCoordRefSystem.",

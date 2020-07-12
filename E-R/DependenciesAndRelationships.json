@@ -1018,13 +1018,6 @@
       },
       {
         "cardinality": "1",
-        "name": "BaseCrsID",
-        "targetEntity": "CoordinateReferenceSystem",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
         "name": "BaseCoordRefSystemID",
         "targetEntity": "CoordinateReferenceSystem",
         "targetGroup": "reference-data",
