@@ -129,6 +129,8 @@ package "PPFGDataset.1.0.0 Entity" <<rectangle>>
    "PPFGDataset" --> "*" "PPFGCurveFamily" : "Curves.PPFGCurve_FamilyID"
    class "PPFGCurveMnemonic" <<reference-data>>
    "PPFGDataset" --> "*" "PPFGCurveMnemonic" : "Curves.PPFGCurve_FamilyMnemonicID"
+   class "PPFGCurveProbability" <<reference-data>>
+   "PPFGDataset" --> "*" "PPFGCurveProbability" : "Curves.PPFGCurve_ProbabilityID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

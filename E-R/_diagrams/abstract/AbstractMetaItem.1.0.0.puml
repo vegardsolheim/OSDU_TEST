@@ -11,6 +11,16 @@ package "AbstractMetaItem.1.0.0 Entity" <<rectangle>>
 {
    abstract class "AbstractMetaItem" <<abstract>>
    note top of "AbstractMetaItem" : Class evaluated\nin this E-R diagram
+   class "UnitOfMeasure" <<reference-data>>
+   "AbstractMetaItem" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   class "CoordinateReferenceSystem" <<reference-data>>
+   "AbstractMetaItem" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCrsID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCrsID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCrsID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCoordRefSystemID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

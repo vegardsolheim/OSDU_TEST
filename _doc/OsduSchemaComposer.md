@@ -5,18 +5,30 @@ top level. The JSON schema does not allow a central definition and their re-use 
 individual schema definitions.
 
 Goals:
+* Parse OSDU review workbooks and extract an `Authoring` schema, see 
+  [Proposal](../Proposals) sub-folder structure. This will also parse and process
+  not yet approved schemas under development. **Make sure that those are not merged 
+  into the master branch.**
 * Avoid the repeated definition of standard properties in every concrete schema.
 * Enable a standardized schema structure via a template.
 * Let the schema author focus on the core properties of the domain object in question.
 * Minimal quality enforcement
   * Check referential integrity of `$ref` definitions and stop. 
   * Check presence of top-level title, description properties
+* Spell checking of property names, titles and descriptions. The dictionary 
+  containing the approved words is 
+  [located here: `osdu-spelling.dictionary`](../Proposals/osdu-spelling.dictionary).
+  All suspected spelling mistakes are 
+  [located here: `osdu-spelling.new.dictionary`](../Proposals/osdu-spelling.new.dictionary).
 
 These goals are achieved by running the [OsduSchemaComposer.py](../OsduSchemaComposer.py) 
 script. 
 
 If the script completes without serious errors, the documentation and E-R 
 diagrams can be updated by running the [ErAnalyzer.py](ErAnalyzer.md) script.
+
+Suspected spelling errors are saved in [`osdu-spelling-error-report.txt`](../osdu-spelling-error-report.txt).
+This file excluded from `git`.
 
 Finally, add any new entities created in Authoring, Generated and E-R folders to
 `git`.
@@ -37,16 +49,29 @@ optional arguments:
 ### Error messages
 Error message| reason
 -------------|-------
-Error loading JSON  {path}: {error}. | The schema file contains in valid JSON syntax. The offending file path and the JSON load error is appended to the message.
-Unexpected schema id: {$id}. | The `$id` could not be decoded to derive group-type, entity name and version. The `$d` is given in the error message.
-Invalid group-type {group-type} for {entity}. | The group-type is not one of the OSDU standard group-types. Incorrect group-type and entity name are given.
-Invalid version {version} for {entity}. | The version number is not a number. Incorrect version and entity name are given.
-Invalid entity type schema in {path}. | The `$id` is missing or the schema is not a JSON dictionary. The path is given.
-Essential properties are missing in the schema. | One or more of the following properties are missing group-type, entity, version (from `$id`), title, description.
-Unexpected schema error: {error} | Expected dictionary key not present; the missing key is reported.
-Error no file for entity with name {path} found. | A file is expected but missing. The path is given in the error message.
-Error no file for template {path} found. | A file for a schema template is not found. The path is given in the error message.
-Incorrect schema reference format: {path} | The version of the $ref target schema is not a number.
+Essential properties are missing in the schema {path} |Abort: Any of the following are missing: name, title, description, group-type, derived group-type-folder), entity name (from file name), semantic version numbers.
+Error loading JSON  {path}: {error}. | Abort: The schema file contains in valid JSON syntax. The offending file path and the JSON load error is appended to the message.
+Error: no Type schema found. | Abort: There is no Type entity schema found.
+Error: pattern for {propertyName} does not resolve: {pattern} | Abort: Relationship 'broken' because the target type identified by the pattern does not resolve to any existing schema.
+Error: incorrect schema inclusion reference format: {$ref value}. | Abort: The `$ref`value is malformed. No schema fragment to include is found.
+Unexpected schema error: {error} | Abort: Expected dictionary key not present; the missing key is reported.
+Error: Invalid version {entity} for schema in {path}. {error} | Abort: version could not be decoded from the file name
+Invalid entity type schema in {path}. | Abort: The `$id` is missing or the schema is not a JSON dictionary. The path is given.
+Error: entities must not exist in multiple folders. | Abort: An entity with same name is found in different group-type folders.
+**Non Fatal Errors or Warnings** | 
+Warning: the workbook {path} does not contain the (hidden) {validation} sheet. | The workbook does not contain the required 'Validation' sheet containing the values to validate against.
+Warning {workbook}: nested arrays not yet supported. | Currently a limitation for in-sheet nested array definitions. One level is allowed. Workaround: create a separate sheet and refer to a 'nested' referenced object.
+Warning {workbook}: no schema version defined for {entity} | Missing schema version.
+Warning {workbook}: this schema version is unexpected: {entity} | Schema version not as expected.
+Failed: {relative-path}: | Dependency chasing failed.
+Error: referencing a non existing schema fragment: {dependency} | Dependency was not found as schema definition.
+Error on entity {entity}, property {property}: target entity {target-entity} is not defined as schema. | Dependency was not found as schema definition.
+Warning: no examples matching this pattern: {}' | This relationship definition does not refer to a valid entity with an existing schema or enumeration.
+Warning: inconsistent entity name in $id ({id}) and file name ({file}). The generated schema will use the file name derived entity. | As explained.
+Warning: inconsistent group name in $id ({id}) and file name({file}). The generated schema will use the file name derived group. | As explained.
+Warning: The title property is missing in the schema: {entity} | Missing title.
+Warning: The entity's description is missing: {entity} | Missing description.
+Error: {entity} in {file-paths} | The same entity name/version exists in multiple group-type folders.
 
 # Schema Composition Sequence
 ![Successful sequence diagram for the script](OsduSchemaComposer.png) 

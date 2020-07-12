@@ -1,9 +1,14 @@
-# AbstractWPCGroupType
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# AbstractWPCGroupType 
 Generic reference object containing the universal grouptype properties of a Work Product Component for inclusion in data type specific Work Product Component objects
-* Link to [Authoring Schema AbstractWPCGroupType.1.0.0](../../Authoring/abstract/AbstractWPCGroupType.1.0.0.json)
-* Link to [Generated Schema AbstractWPCGroupType.1.0.0](../../Generated/abstract/AbstractWPCGroupType.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractWPCGroupType.1.0.0](../../Authoring/abstract/AbstractWPCGroupType.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractWPCGroupType.1.0.0](../../Generated/abstract/AbstractWPCGroupType.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of AbstractWPCGroupType Properties (Version 1.0.0)
  
@@ -16,7 +21,7 @@ Artefacts[].ResourceID &rarr; [File](../file/File.1.0.0.md)| |string|optional|Re
 IsExtendedLoad| |boolean|optional|Is Extended Load|A flag that indicates if the work product component is undergoing an extended load.  It reflects the fact that the work product component is in an early stage and may be updated before finalization.|(No pattern)|(No format)|(No example)
 IsDiscoverable| |boolean|optional|Is Discoverable|A flag that indicates if the work product component is searchable, which means covered in the search index.|(No pattern)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram AbstractWPCGroupType
@@ -24,5 +29,5 @@ IsDiscoverable| |boolean|optional|Is Discoverable|A flag that indicates if the w
 ![AbstractWPCGroupType.1.0.0](../_diagrams/abstract/AbstractWPCGroupType.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

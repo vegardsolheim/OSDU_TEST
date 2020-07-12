@@ -91,8 +91,8 @@
       "title": "Ancestry",
       "$ref": "../abstract/AbstractLegalParentList.1.0.0.json"
     },
-    "PersistableReferences": {
-      "description": "The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions.",
+    "FrameOfReference": {
+      "description": "The meta data section linking the named properties to self-contained definitions.",
       "title": "Frame of Reference Meta Data",
       "type": "array",
       "items": {
@@ -260,10 +260,10 @@
               "type": "string",
               "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
             },
-            "TubularComponentCollarTypeID": {
+            "TubularComponentPinBoxTypeID": {
               "description": "ID of Reference Object for type of collar used to couple the tubular with another tubing string.",
               "type": "number",
-              "pattern": "^srn:<namespace>:reference-data\\/TubularComponentCollarType:[^:]+:[0-9]*$"
+              "pattern": "^srn:<namespace>:reference-data\\/TubularComponentPinBoxType:[^:]+:[0-9]*$"
             },
             "TubularComponentTopConnectionTypeID": {
               "description": "Id of the Top Connection Type",

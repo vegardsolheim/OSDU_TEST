@@ -91,8 +91,8 @@
       "title": "Ancestry",
       "$ref": "../abstract/AbstractLegalParentList.1.0.0.json"
     },
-    "PersistableReferences": {
-      "description": "The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions.",
+    "FrameOfReference": {
+      "description": "The meta data section linking the named properties to self-contained definitions.",
       "title": "Frame of Reference Meta Data",
       "type": "array",
       "items": {
@@ -189,7 +189,7 @@
               "type": "string"
             },
             "LogServiceDateInterval": {
-              "description": "An interval built from two nasted values : StartDate and EndDate. It applies to the whole log services and may apply to composite logs as [start of the first run job] and [end of the last run job]Log Service Date",
+              "description": "An interval built from two nested values : StartDate and EndDate. It applies to the whole log services and may apply to composite logs as [start of the first run job] and [end of the last run job]Log Service Date",
               "type": "object",
               "properties": {
                 "StartDate": {

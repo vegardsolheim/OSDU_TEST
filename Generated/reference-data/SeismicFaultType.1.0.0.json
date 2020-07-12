@@ -2,7 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/SeismicFaultType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "SeismicFaultType",
-  "description": "Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(norm), Strke-slip.",
+  "description": "Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(norm), Strike-slip.",
   "type": "object",
   "properties": {
     "ID": {
@@ -91,8 +91,8 @@
       "title": "Ancestry",
       "$ref": "../abstract/AbstractLegalParentList.1.0.0.json"
     },
-    "PersistableReferences": {
-      "description": "The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions.",
+    "FrameOfReference": {
+      "description": "The meta data section linking the named properties to self-contained definitions.",
       "title": "Frame of Reference Meta Data",
       "type": "array",
       "items": {
