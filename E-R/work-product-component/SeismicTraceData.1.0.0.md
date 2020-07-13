@@ -124,8 +124,8 @@ Data.SeismicLineGeometryID &rarr; [SeismicLineGeometry](SeismicLineGeometry.1.0.
 Data.TraceRelationFileID &rarr; [File](../file/File.1.0.0.md)| |string|optional|Trace Relation File Id|The SRN of a file within the WPC that shows the relationship between trace index and CMP number if the trace data file CMP header is unreliable (for 2D).|^srn:&lt;namespace&gt;:file\/File:[^:]+:[0-9]*$ &rarr; [File](../file/File.1.0.0.md)|(No format)|(No example)
 Data.PrincipalAcquisitionProjectID &rarr; [SeismicAcquisitionProject](../master-data/SeismicAcquisitionProject.1.0.0.md)| |string|optional|Principal Acquisition Project Id|For most datasets, the acquisition project that generated the underlying field data.  For merges, probably absent (see processing project for set of acquisition projects used in processing this dataset).|^srn:&lt;namespace&gt;:master-data\/SeismicAcquisitionProject:[^:]+:[0-9]*$ &rarr; [SeismicAcquisitionProject](../master-data/SeismicAcquisitionProject.1.0.0.md)|(No format)|(No example)
 Data.ProcessingProjectID &rarr; [SeismicProcessingProject](../master-data/SeismicProcessingProject.1.0.0.md)| |string|optional|Processing Project Id|The processing project from which this trace dataset was produced.  Absent for field data.|^srn:&lt;namespace&gt;:master-data\/SeismicProcessingProject:[^:]+:[0-9]*$ &rarr; [SeismicProcessingProject](../master-data/SeismicProcessingProject.1.0.0.md)|(No format)|(No example)
-Data.Preferred3DInterpretationProjectID &rarr; [Seismic3DInterpretationProject](../master-data/Seismic3DInterpretationProject.1.0.0.md)| |string|optional|Preferred3D Interpretation Project Id|For a 3D volume (including linear subsets), SRN of the 3D Seismic Interpretation Project (aka Survey in interpretation systems) which can be considered the master for the area and of which this trace dataset is a privileged member.  It defines the set of trace datasets of a particular bin grid that form the best set for interpretation.|^srn:&lt;namespace&gt;:master-data\/Seismic3DInterpretationProject:[^:]+:[0-9]*$ &rarr; [Seismic3DInterpretationProject](../master-data/Seismic3DInterpretationProject.1.0.0.md)|(No format)|(No example)
-Data.Preferred2DInterpretationProjectID &rarr; [Seismic2DInterpretationProject](../master-data/Seismic2DInterpretationProject.1.0.0.md)| |string|optional|Preferred2D Interpretation Project Id|For a 2D line section, SRN of the 2D Seismic Interpretation Project (aka Survey in interpretation systems) which can be considered the master for the area and of which this trace dataset is a privileged member.  It defines the set of trace datasets of a particular cohesive set of 2D processing geometries in a survey area that form the best set for interpretation.|^srn:&lt;namespace&gt;:master-data\/Seismic2DInterpretationProject:[^:]+:[0-9]*$ &rarr; [Seismic2DInterpretationProject](../master-data/Seismic2DInterpretationProject.1.0.0.md)|(No format)|(No example)
+Data.Preferred3DInterpretationSurveyID &rarr; [Seismic3DInterpretationSurvey](../master-data/Seismic3DInterpretationSurvey.1.0.0.md)| |string|optional|Preferred3D Interpretation Survey Id|For a 3D volume (including linear subsets), SRN of the 3D Seismic Interpretation Survey which can be considered the master for the area and of which this trace dataset is a privileged member.  It defines the set of trace datasets of a particular bin grid that form the best set for interpretation (not an acquisition survey).|^srn:&lt;namespace&gt;:master-data\/Seismic3DInterpretationSurvey:[^:]+:[0-9]*$ &rarr; [Seismic3DInterpretationSurvey](../master-data/Seismic3DInterpretationSurvey.1.0.0.md)|(No format)|(No example)
+Data.Preferred2DInterpretationSurveyID &rarr; [Seismic2DInterpretationSurvey](../master-data/Seismic2DInterpretationSurvey.1.0.0.md)| |string|optional|Preferred2D Interpretation Survey Id|For a 2D line section, SRN of the 2D Seismic Interpretation Survey which can be considered the master for the area and of which this trace dataset is a privileged member.  It defines the set of trace datasets of a particular cohesive set of 2D processing geometries in a survey area that form the best set for interpretation (not an acquisition survey).|^srn:&lt;namespace&gt;:master-data\/Seismic2DInterpretationSurvey:[^:]+:[0-9]*$ &rarr; [Seismic2DInterpretationSurvey](../master-data/Seismic2DInterpretationSurvey.1.0.0.md)|(No format)|(No example)
 Data.SeismicTraceDataDimensionalityTypeID &rarr; [SeismicTraceDataDimensionalityType](../reference-data/SeismicTraceDataDimensionalityType.1.0.0.md)| |string|optional|Seismic Trace Data Dimensionality Type Id|The dimensionality of trace data sets (not as acquired but as in the dataset), such as 2D, 3D, 4D.|^srn:&lt;namespace&gt;:reference-data\/SeismicTraceDataDimensionalityType:[^:]+:[0-9]*$ &rarr; [SeismicTraceDataDimensionalityType](../reference-data/SeismicTraceDataDimensionalityType.1.0.0.md)|(No format)|(No example)
 Data.SeismicDomainTypeID &rarr; [SeismicDomainType](../reference-data/SeismicDomainType.1.0.0.md)| |string|optional|Seismic Domain Type Id|ID of the nature of the vertical axis in the trace data set, usually Depth or Time.|^srn:&lt;namespace&gt;:reference-data\/SeismicDomainType:[^:]+:[0-9]*$ &rarr; [SeismicDomainType](../reference-data/SeismicDomainType.1.0.0.md)|(No format)|(No example)
 Data.Seismic2DName| |string|optional|Seismic2D Name|2D line name or survey name for the 2D group|(No pattern)|(No format)|(No example)
@@ -177,25 +177,6 @@ Data.StackAzimuthRangeMin| |number|optional|Stack Azimuth Range Min|The stacking
 Data.StackOffsetRangeMax| |number|optional|Stack Offset Range Max|The stacking offset range maximum used during processing of this trace data set.|(No pattern)|(No format)|(No example)
 Data.StackOffsetRangeMin| |number|optional|Stack Offset Range Min|The stacking offset range minimum used during processing of this trace data set.|(No pattern)|(No format)|(No example)
 Data.SeismicWaveTypeID &rarr; [SeismicWaveType](../reference-data/SeismicWaveType.1.0.0.md)| |string|optional|Seismic Wave Type Id|The observed wave mode type in this trace data set (P, Sv, etc).|^srn:&lt;namespace&gt;:reference-data\/SeismicWaveType:[^:]+:[0-9]*$ &rarr; [SeismicWaveType](../reference-data/SeismicWaveType.1.0.0.md)|(No format)|(No example)
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for SeismicStackingType.1.0.0
-
-
-Status: Published
-
-
-Name|Name
------|-----
-Full Stack|Full Stack
-Partial Stack|Partial Stack
-Partial Stack - Offset|Partial Stack - Offset
-Partial Stack - Angle|Partial Stack - Angle
-Partial Stack - Azimuth|Partial Stack - Azimuth
-Diversity Stack|Diversity Stack
-Median Stack|Median Stack
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

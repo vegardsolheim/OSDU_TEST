@@ -94,24 +94,6 @@ Data.Annotations[]| |string|optional|Annotations|Array of Annotations|(No patter
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-
-# Reference Values for WordFormatType.1.0.0
-
-
-Status: Published
-
-
-Name|Description|Name|Description
------|-----|-----|-----
-INT|Signed two&#x27;s complement integer|INT|Signed two&#x27;s complement integer
-UINT|Unsigned integer|UINT|Unsigned integer
-FLOAT|IEEE Floating point|FLOAT|IEEE Floating point
-IBM_FLOAT|IBM Floating point|IBM_FLOAT|IBM Floating point
-ASCII|ASCII character|ASCII|ASCII character
-EBCDIC|EBCDIC character|EBCDIC|EBCDIC character
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
  
 # E-R Diagram WorkProduct
  

@@ -65,25 +65,6 @@ Data.ParentGeoPoliticalEntityID &rarr; [GeoPoliticalEntity](GeoPoliticalEntity.1
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-
-# Reference Values for FeatureType.1.0.0
-
-
-Status: Published
-
-
-Name|AttributionAuthority|Name|AttributionAuthority|Name|AttributionAuthority|Name|AttributionAuthority
------|-----|-----|-----|-----|-----|-----|-----
-Base|OSDU|Base|OSDU|Base|OSDU|Base|OSDU
-Top|OSDU|Top|OSDU|Top|OSDU|Top|OSDU
-Fault|OSDU|Fault|OSDU|Fault|OSDU|Fault|OSDU
-SeaFloor|OSDU|SeaFloor|OSDU|SeaFloor|OSDU|SeaFloor|OSDU
-Oil/water contact|OSDU|Oil/water contact|OSDU|Oil/water contact|OSDU|Oil/water contact|OSDU
-Gas/Water Contact|OSDU|Gas/Water Contact|OSDU|Gas/Water Contact|OSDU|Gas/Water Contact|OSDU
-Gas/Oil Contact|OSDU|Gas/Oil Contact|OSDU|Gas/Oil Contact|OSDU|Gas/Oil Contact|OSDU
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
  
 # E-R Diagram GeoPoliticalEntity
  

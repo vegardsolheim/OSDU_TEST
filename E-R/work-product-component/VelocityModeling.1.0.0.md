@@ -136,20 +136,6 @@ Data.BinGridID &rarr; [SeismicBinGrid](SeismicBinGrid.1.0.0.md)| |string|optiona
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-
-# Reference Values for VelocityDirectionType.1.0.0
-
-
-Status: Published
-
-
-Name|Name
------|-----
-Vertical|Vertical
-Dip-Azimuth|Dip-Azimuth
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
  
 # E-R Diagram VelocityModeling
  

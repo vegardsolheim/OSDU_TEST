@@ -7,10 +7,10 @@ skinparam class {
     BackgroundColor<<error>> Red
     packageStyle rectangle
 }
-package "Seismic2DInterpretationProject.1.0.0 Entity" <<rectangle>>
+package "Seismic2DInterpretationSurvey.1.0.0 Entity" <<rectangle>>
 {
-   class "Seismic2DInterpretationProject" <<master-data>>
-   note top of "Seismic2DInterpretationProject" : Class evaluated\nin this E-R diagram
+   class "Seismic2DInterpretationSurvey" <<master-data>>
+   note top of "Seismic2DInterpretationSurvey" : Class evaluated\nin this E-R diagram
    abstract class "AbstractProject" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
    class "Organisation" <<master-data>>
@@ -67,9 +67,9 @@ package "Seismic2DInterpretationProject.1.0.0 Entity" <<rectangle>>
    "AbstractProject" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
    "AbstractProject" *-- "*" "AbstractGeoContext" : "GeoContexts"
    "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecification.UnitOfMeasureID"
-   "Seismic2DInterpretationProject" *-- "1" "AbstractProject" : "allOf"
+   "Seismic2DInterpretationSurvey" *-- "1" "AbstractProject" : "allOf"
    class "SeismicLineGeometry" <<work-product-component>>
-   "Seismic2DInterpretationProject" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries.SeismicLineGeometryID"
+   "Seismic2DInterpretationSurvey" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries.SeismicLineGeometryID"
    abstract class "AbstractWPCGroupType" <<abstract>>
    "SeismicLineGeometry" *-- "1" "AbstractWPCGroupType" : "allOf"
    class "ArtefactRole" <<reference-data>>
@@ -88,7 +88,7 @@ package "Seismic2DInterpretationProject.1.0.0 Entity" <<rectangle>>
    "SeismicLineGeometry" --> "1" "NotionalSeismicLine" : "NotionalSeismicLineID"
    "NotionalSeismicLine" *-- "1" "AbstractWPCGroupType" : "allOf"
    "NotionalSeismicLine" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   "SeismicLineGeometry" --> "1" "Seismic2DInterpretationProject" : "Preferred2DInterpretationProjectID"
+   "SeismicLineGeometry" --> "1" "Seismic2DInterpretationSurvey" : "Preferred2DInterpretationSurveyID"
    "SeismicLineGeometry" --> "1" "HorizontalCRS" : "HorizontalCRSID"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "FirstLocation"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "LastLocation"
