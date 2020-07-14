@@ -17,18 +17,18 @@ package "Seismic2DInterpretationSurvey.1.0.0 Entity" <<rectangle>>
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
    abstract class "AbstractSpatialLocation" <<abstract>>
-   abstract class "AbstractCoordinates" <<abstract>>
+   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   abstract class "AbstractFeatureCollection" <<abstract>>
    class "QuantitativeAccuracyBand" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
-   "AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
-   class "VerticalCRS" <<reference-data>>
-   "AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
-   class "HorizontalCRS" <<reference-data>>
-   "AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
-   class "UnitOfMeasure" <<reference-data>>
-   "AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
-   class "UnitQuantity" <<reference-data>>
-   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "OriginalCoordinates"
+   "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+   class "CoordinateReferenceSystem" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCrsID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCrsID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCrsID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCoordRefSystemID"
    abstract class "AbstractGeoContext" <<abstract>>
    abstract class "AbstractGeoPoliticalContext" <<abstract>>
    class "GeoPoliticalEntity" <<master-data>>
@@ -66,7 +66,10 @@ package "Seismic2DInterpretationSurvey.1.0.0 Entity" <<rectangle>>
    "AbstractProject" --> "*" "ProjectRole" : "Personnel.ProjectRoleID"
    "AbstractProject" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
    "AbstractProject" *-- "*" "AbstractGeoContext" : "GeoContexts"
+   class "UnitOfMeasure" <<reference-data>>
    "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecification.UnitOfMeasureID"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "Seismic2DInterpretationSurvey" *-- "1" "AbstractProject" : "allOf"
    class "SeismicLineGeometry" <<work-product-component>>
    "Seismic2DInterpretationSurvey" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries.SeismicLineGeometryID"
@@ -89,6 +92,7 @@ package "Seismic2DInterpretationSurvey.1.0.0 Entity" <<rectangle>>
    "NotionalSeismicLine" *-- "1" "AbstractWPCGroupType" : "allOf"
    "NotionalSeismicLine" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "SeismicLineGeometry" --> "1" "Seismic2DInterpretationSurvey" : "Preferred2DInterpretationSurveyID"
+   class "HorizontalCRS" <<reference-data>>
    "SeismicLineGeometry" --> "1" "HorizontalCRS" : "HorizontalCRSID"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "FirstLocation"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "LastLocation"

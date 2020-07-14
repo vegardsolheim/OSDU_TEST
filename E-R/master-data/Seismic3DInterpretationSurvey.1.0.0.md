@@ -5,7 +5,6 @@
 
 # Seismic3DInterpretationSurvey 
 A seismic 3D interpretation survey is a collection of trace datasets with a common bin grid that are important for interpretation.  It does not comprise all of the datasets with a common bin grid, nor all of the datasets from a processing project, nor all of the datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity. Interpretation objects (horizons) are hung from an interpretation survey to give context and to derive spatial location based on the common bin grid.  Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema Seismic3DInterpretationSurvey.1.0.0](../../Authoring/master-data/Seismic3DInterpretationSurvey.1.0.0.json)
 * Link to &rarr; [Generated Schema Seismic3DInterpretationSurvey.1.0.0](../../Generated/master-data/Seismic3DInterpretationSurvey.1.0.0.json)
  

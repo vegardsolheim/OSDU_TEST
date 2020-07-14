@@ -1,9 +1,14 @@
-# GeoJSON FeatureCollection
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# GeoJSON FeatureCollection 
 GeoJSON feature collection as originally published in https://geojson.org/schema/FeatureCollection.json.
-* Link to [Authoring Schema AbstractFeatureCollection.1.0.0](../../Authoring/abstract/AbstractFeatureCollection.1.0.0.json)
-* Link to [Generated Schema AbstractFeatureCollection.1.0.0](../../Generated/abstract/AbstractFeatureCollection.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractFeatureCollection.1.0.0](../../Authoring/abstract/AbstractFeatureCollection.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractFeatureCollection.1.0.0](../../Generated/abstract/AbstractFeatureCollection.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of GeoJSON FeatureCollection Properties (Version 1.0.0)
  
@@ -52,7 +57,7 @@ features[].geometry.bbox[]| |number|optional|Bbox|(No description)|(No pattern)|
 features[].bbox[]| |number|optional|Bbox|(No description)|(No pattern)|(No format)|(No example)
 bbox[]| |number|optional|Bbox|(No description)|(No pattern)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram GeoJSON FeatureCollection
@@ -60,5 +65,5 @@ bbox[]| |number|optional|Bbox|(No description)|(No pattern)|(No format)|(No exam
 ![AbstractFeatureCollection.1.0.0](../_diagrams/abstract/AbstractFeatureCollection.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
