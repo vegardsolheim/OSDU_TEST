@@ -2331,11 +2331,11 @@
       }
     ]
   },
-  "Seismic2DInterpretationProject.1.0.0": {
+  "Seismic2DInterpretationSurvey.1.0.0": {
     "dependencies": [
       "AbstractProject.1.0.0"
     ],
-    "entity_name": "Seismic2DInterpretationProject",
+    "entity_name": "Seismic2DInterpretationSurvey",
     "group": "master-data",
     "relations": [
       {
@@ -2354,11 +2354,11 @@
       }
     ]
   },
-  "Seismic3DInterpretationProject.1.0.0": {
+  "Seismic3DInterpretationSurvey.1.0.0": {
     "dependencies": [
       "AbstractProject.1.0.0"
     ],
-    "entity_name": "Seismic3DInterpretationProject",
+    "entity_name": "Seismic3DInterpretationSurvey",
     "group": "master-data",
     "relations": [
       {
@@ -2589,15 +2589,15 @@
       },
       {
         "cardinality": "1",
-        "name": "Seismic3DInterpretationProjectID",
-        "targetEntity": "Seismic3DInterpretationProject",
+        "name": "Seismic3DInterpretationSurveyID",
+        "targetEntity": "Seismic3DInterpretationSurvey",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
-        "name": "Seismic2DInterpretationProjectID",
-        "targetEntity": "Seismic2DInterpretationProject",
+        "name": "Seismic2DInterpretationSurveyID",
+        "targetEntity": "Seismic2DInterpretationSurvey",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -2707,8 +2707,8 @@
       },
       {
         "cardinality": "1",
-        "name": "Preferred2DInterpretationProjectID",
-        "targetEntity": "Seismic2DInterpretationProject",
+        "name": "Preferred2DInterpretationSurveyID",
+        "targetEntity": "Seismic2DInterpretationSurvey",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -2889,15 +2889,15 @@
       },
       {
         "cardinality": "1",
-        "name": "Preferred3DInterpretationProjectID",
-        "targetEntity": "Seismic3DInterpretationProject",
+        "name": "Preferred3DInterpretationSurveyID",
+        "targetEntity": "Seismic3DInterpretationSurvey",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
-        "name": "Preferred2DInterpretationProjectID",
-        "targetEntity": "Seismic2DInterpretationProject",
+        "name": "Preferred2DInterpretationSurveyID",
+        "targetEntity": "Seismic2DInterpretationSurvey",
         "targetGroup": "master-data",
         "type": "relation"
       },

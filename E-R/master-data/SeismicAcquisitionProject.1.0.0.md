@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # SeismicAcquisitionProject 
-A seismic acquisition project is a type of business project that deploys resources to the field to record seismic data.  It may be referred to as a survey or program.  It is not the same as the geometry of the deployed equipment (nav), which is a work product component.
+A seismic acquisition project is a type of business project that deploys resources to the field to record seismic data.  It may be referred to as a field survey, acquisition survey, or field program.  It is not the same as the geometry of the deployed equipment (nav), which is a work product component.
 * Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema SeismicAcquisitionProject.1.0.0](../../Authoring/master-data/SeismicAcquisitionProject.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicAcquisitionProject.1.0.0](../../Generated/master-data/SeismicAcquisitionProject.1.0.0.json)

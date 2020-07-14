@@ -147,20 +147,6 @@ Data.Faults[].Interpreter| |string|optional|Interpreter|The person or team who i
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-
-# Reference Values for FacilityType.1.0.0
-
-
-Status: Published
-
-
-Name|Description|AttributionAuthority|Name|Description|AttributionAuthority
------|-----|-----|-----|-----|-----
-Well|A well is an actual or proposed hole in the ground, designed to exchange fluids between a subsurface reservoir and the surface (or another reservoir) or to enable the detection and measurement of rock properties.  A well may consist of zero, one, or more wellbores. [Source:PPDM]|PPDM|Well|A well is an actual or proposed hole in the ground, designed to exchange fluids between a subsurface reservoir and the surface (or another reservoir) or to enable the detection and measurement of rock properties.  A well may consist of zero, one, or more wellbores. [Source:PPDM]|PPDM
-Wellbore|A Wellbore is a path of drilled footage, from the Well (top/start) to a terminating point (bottom/end). [Source:PPDM]|PPDM|Wellbore|A Wellbore is a path of drilled footage, from the Well (top/start) to a terminating point (bottom/end). [Source:PPDM]|PPDM
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
  
 # E-R Diagram FaultSystem
  

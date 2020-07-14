@@ -297,6 +297,8 @@ class ReferenceValueWorkbookReader(object):
         self.state = ''
 
     def read_by_entity_name(self, entity: str):
+        self.header_set.clear()
+        self.table.clear()
         file_path = self.scanner.find_reference_value_workbook(entity)
         if os.path.isfile(file_path):
             self.read_by_file_path(file_path)

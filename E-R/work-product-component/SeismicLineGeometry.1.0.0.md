@@ -116,7 +116,7 @@ Data.AuthorIDs[]|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkPr
 Data.LineageAssertions[].ID|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Id|The object reference identifying the DIRECT, INDIRECT, REFERENCE dependency.|^srn:<namespace>:[A-Za-z-]+\/[A-Za-z0-9]+:[^:]+:[0-9]*$|(No format)|(No example)
 Data.LineageAssertions[].LineageRelationshipType &rarr; [LineageRelationshipType](../reference-data/LineageRelationshipType.1.0.0.md)|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Lineage Relationship Type|Used by LineageAssertion to describe the nature of the line of descent of a work product component from a prior Resource, such as DIRECT, INDIRECT, REFERENCE.  It is not for proximity (number of nodes away), it is not to cover all the relationships in a full ontology or graph, and it is not to describe the type of activity that created the asserting WPC.  LineageAssertion does not encompass a full provenance, process history, or activity model.|^srn:&lt;namespace&gt;:reference-data\/LineageRelationshipType:[^:]+:[0-9]*$ &rarr; [LineageRelationshipType](../reference-data/LineageRelationshipType.1.0.0.md)|(No format)|(No example)
 Data.NotionalSeismicLineID &rarr; [NotionalSeismicLine](NotionalSeismicLine.1.0.0.md)| |string|optional|Notional Seismic Line Id|SRN reference to the Line concept that comprises all the 2D geometries belonging to the same seismic transect, of which this one is a part.|^srn:&lt;namespace&gt;:work-product-component\/NotionalSeismicLine:[^:]+:[0-9]+$ &rarr; [NotionalSeismicLine](NotionalSeismicLine.1.0.0.md)|(No format)|(No example)
-Data.Preferred2DInterpretationProjectID &rarr; [Seismic2DInterpretationProject](../master-data/Seismic2DInterpretationProject.1.0.0.md)| |string|optional|Preferred2D Interpretation Project Id|Reference to the 2D Interpretation Project which collects the favored geometries in an area or survey.|^srn:&lt;namespace&gt;:master-data\/Seismic2DInterpretationProject:[^:]+:[0-9]*$ &rarr; [Seismic2DInterpretationProject](../master-data/Seismic2DInterpretationProject.1.0.0.md)|(No format)|(No example)
+Data.Preferred2DInterpretationSurveyID &rarr; [Seismic2DInterpretationSurvey](../master-data/Seismic2DInterpretationSurvey.1.0.0.md)| |string|optional|Preferred2D Interpretation Survey Id|Reference to the 2D Interpretation Survey which collects the favored geometries in an area or survey.|^srn:&lt;namespace&gt;:master-data\/Seismic2DInterpretationSurvey:[^:]+:[0-9]*$ &rarr; [Seismic2DInterpretationSurvey](../master-data/Seismic2DInterpretationSurvey.1.0.0.md)|(No format)|(No example)
 Data.HorizontalCRSID &rarr; [HorizontalCRS](../reference-data/HorizontalCRS.1.0.0.md)| |string|optional|Horizontal Crsid|Reference to CRS of CMP table File if absent from File or given ambiguously.|^srn:&lt;namespace&gt;:reference-data\/HorizontalCRS:[^:]+:[0-9]*$ &rarr; [HorizontalCRS](../reference-data/HorizontalCRS.1.0.0.md)|(No format)|(No example)
 Data.FirstCMP| |number|optional|First Cmp|Smallest CMP number in geometry definition.|(No pattern)|(No format)|(No example)
 Data.LastCMP| |number|optional|Last Cmp|Largest CMP number in geometry definition.|(No pattern)|(No format)|(No example)
@@ -154,23 +154,6 @@ Data.FirstStationLabel| |string|optional|First Station Label|Station label (such
 Data.LastStationLabel| |string|optional|Last Station Label|Station label (such as shot point name) corresponding to LastCMP|(No pattern)|(No format)|(No example)
 Data.HasMonotonicLabelling| |boolean|optional|Has Monotonic Labelling|Indicates that the station label (SP name) changes monotonically with respect to CMP.|(No pattern)|(No format)|(No example)
 Data.HasCMPIncreaseByOne| |boolean|optional|Has Cmp Increase By One|Indicates that CMP numbering increases regularly by 1.|(No pattern)|(No format)|(No example)
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for SeismicHorizonType.1.0.0
-
-
-Status: Published
-
-
-Name|Name
------|-----
-Peak|Peak
-Trough|Trough
-Plus to Minus Zero Crossing|Plus to Minus Zero Crossing
-Minus to Plus Zero Crossing|Minus to Plus Zero Crossing
-Envelope|Envelope
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

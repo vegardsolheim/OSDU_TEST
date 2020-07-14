@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # SeismicProcessingProject 
-A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (bin grid), which is a work product component.
+A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (binning or bin grid), which is a work product component, although it typically defines a single binning.  A processing project may merge data from multiple field surveys, so it is not required to be equated to a single field survey.  Original processing and re-processing activities generate separate and independent processing projects.
 * Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema SeismicProcessingProject.1.0.0](../../Authoring/master-data/SeismicProcessingProject.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicProcessingProject.1.0.0](../../Generated/master-data/SeismicProcessingProject.1.0.0.json)
@@ -120,23 +120,6 @@ Data.ProjectState[].EffectiveDateTime|[AbstractProject.1.0.0](../abstract/Abstra
 Data.ProjectState[].TerminationDateTime|[AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md)|string|optional|Termination Date Time|The date and time at which the state is no longer in effect.|(No pattern)|date-time|(No example)
 Data.ProjectState[].ProjectStateTypeID &rarr; [ProjectStateType](../reference-data/ProjectStateType.1.0.0.md)|[AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md)|string|optional|Project State Type Id|The Project life cycle state from planning to completion.|^srn:&lt;namespace&gt;:reference-data\/ProjectStateType:[^:]+:[0-9]*$ &rarr; [ProjectStateType](../reference-data/ProjectStateType.1.0.0.md)|(No format)|(No example)
 Data.SeismicAcquisitionProjects[] &rarr; [SeismicAcquisitionProject](SeismicAcquisitionProject.1.0.0.md)| |string|optional|Seismic Acquisition Projects|List of seismic acquisition projects (surveys) that originated the underlying data used in Processing Project.  Trace data work product components have an explicit child relationship.  Other affiliated objects may use Lineage.|^srn:&lt;namespace&gt;:master-data\/SeismicAcquisitionProject:[^:]+:[0-9]*$ &rarr; [SeismicAcquisitionProject](SeismicAcquisitionProject.1.0.0.md)|(No format)|(No example)
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for SeismicPickingType.1.0.0
-
-
-Status: Published
-
-
-Name|Name
------|-----
-Primary Seed|Primary Seed
-Interpolated Seed|Interpolated Seed
-Autotracked|Autotracked
-Mixed|Mixed
-Manual|Manual
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
