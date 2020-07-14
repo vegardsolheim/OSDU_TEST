@@ -1,9 +1,16 @@
-# FacilityEventType
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# FacilityEventType 
 Used to describe the type of facility events.
-* Link to [Authoring Schema FacilityEventType.1.0.0](../../Authoring/reference-data/FacilityEventType.1.0.0.json)
-* Link to [Generated Schema FacilityEventType.1.0.0](../../Generated/reference-data/FacilityEventType.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
+* Link to &rarr; [Authoring Schema FacilityEventType.1.0.0](../../Authoring/reference-data/FacilityEventType.1.0.0.json)
+* Link to &rarr; [Generated Schema FacilityEventType.1.0.0](../../Generated/reference-data/FacilityEventType.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of FacilityEventType Properties (Version 1.0.0)
  
@@ -34,6 +41,14 @@ PersistableReferences[].PropertyValues[]|[AbstractMetaItem.1.0.0](../abstract/Ab
 PersistableReferences[].Uncertainty|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|number|optional|Uncertainty|The uncertainty of the values measured given the unit or CRS unit.|(No pattern)|(No format)|(No example)
 Source &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of FacilityEventType Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No example)
 Data.NameAlias[].AliasName|[AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No example)
 Data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|^srn:&lt;namespace&gt;:reference-data\/AliasNameType:[^:]+:[0-9]*$ &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No example)
@@ -43,12 +58,51 @@ Data.NameAlias[].TerminationDateTime|[AbstractAliasNames.1.0.0](../abstract/Abst
 Data.ID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Id|Surrogate key to uniquely identify an instance in a domain list.|(No pattern)|(No format)|(No example)
 Data.InactiveIndicator|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|boolean|optional|Inactive Indicator|This is set to T (True) if the instance is no longer in use.|(No pattern)|(No format)|(No example)
 Data.Description|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Description|The text which describes a NAME TYPE in detail.|(No pattern)|(No format)|(No example)
-Data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Code|The abbreviation or mnemonic for a reference type if defined. Example: WELL amd WLBR.|(No pattern)|(No format)|(No example)
+Data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Code|The abbreviation or mnemonic for a reference type if defined. Example: WELL and WLBR.|(No pattern)|(No format)|(No example)
 Data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No example)
 Data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No example)
 Data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for FacilityEventType.1.0.0
+
+
+Status: Published
+
+
+Name|Description|AttributionAuthority
+-----|-----|-----
+Abandon|Date of abandoning the facility.|OSDU
+Decomissioned|Date of decomissioning the facility.|OSDU
+Plugged|Date of plugging activity.|OSDU
+Cancel|This is the Cancellation event|OSDU
+Closeout|Date data collected.|OSDU
+Completion|Date of completion.|OSDU
+Completion Report|Date of completion report of the wellbore (latest if there are re-completions).|OSDU
+End of Well Report|Date of end of well report for the wellbore.|OSDU
+Confidentiality Remove|Date that confidential information about the facility can be released outside the organisation. |OSDU
+Contract Date|Date that the contract was agreed for drilling the wellbore.|OSDU
+Last Completion|Date of installing the final completion in the wellbore.|OSDU
+On Injection|Date when the wellbore first reported injection.|OSDU
+On Production|Date the wellbore first went on production accounting hydrocarbons.|OSDU
+Permit|Date that the permit was issued.|OSDU
+Production Finish|Date of Production Finish|OSDU
+Production Start|Date of Production Start. When the well is flowing, but not on line. |OSDU
+Public Release|Date that  the wellbore data was released to the public.|OSDU
+Reentry|Date of re-entry of the wellbore with a drilling rig.|OSDU
+Report To Government|Date that the end of wellbore report was filed with the government.|OSDU
+Resume|Date of resuming activities after suspension.|OSDU
+Rig Release|Date of release of the drilling or workover rig following well operations. |OSDU
+Spud|Date the drillbit first penetrates the earth&#x27;s surface for a new well which may coincide with the drilling start of the well&#x27;s first wellbore.|OSDU
+Suspension|Date that the wellbore activities were suspended.|OSDU
+TD Reached|Date of reaching the total depth of the wellbore.|OSDU
+Workover Start|Start date of a workover event|OSDU
+Workover Finish|End date of a workover event|OSDU
+Shut-in|Date when well was temporarily closed to stop production.|OSDU
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram FacilityEventType
@@ -56,5 +110,5 @@ Data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractRefer
 ![FacilityEventType.1.0.0](../_diagrams/reference-data/FacilityEventType.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

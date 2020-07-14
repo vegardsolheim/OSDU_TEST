@@ -1,9 +1,14 @@
-# AbstractSpatialLocation
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# AbstractSpatialLocation 
 A geographic object which can be described by a set of points.
-* Link to [Authoring Schema AbstractSpatialLocation.1.0.0](../../Authoring/abstract/AbstractSpatialLocation.1.0.0.json)
-* Link to [Generated Schema AbstractSpatialLocation.1.0.0](../../Generated/abstract/AbstractSpatialLocation.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractSpatialLocation.1.0.0](../../Authoring/abstract/AbstractSpatialLocation.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractSpatialLocation.1.0.0](../../Generated/abstract/AbstractSpatialLocation.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of AbstractSpatialLocation Properties (Version 1.0.0)
  
@@ -105,7 +110,7 @@ SpatialParameterTypeID &rarr; [SpatialParameterType](../reference-data/SpatialPa
 SpatialGeometryTypeID &rarr; [SpatialGeometryType](../reference-data/SpatialGeometryType.1.0.0.md)| |string|optional|Spatial Geometry Type Id|Indicates the expected look of the SPATIAL_PARAMETER_TYPE, e.g. a point, a line, a polyline (e.g. coastline, made up of vertexes), an area, a volume. E.g. a Well Surface is a point (an identifiable feature in its own right), a coastline could be a polyline.|^srn:&lt;namespace&gt;:reference-data\/SpatialGeometryType:[^:]+:[0-9]*$ &rarr; [SpatialGeometryType](../reference-data/SpatialGeometryType.1.0.0.md)|(No format)|(No example)
 CoordinateReferenceSystemID &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)| |string|optional|CRS ID|The reference to coordinate reference system ID. The CRS is expected to sufficiently describe the spatial context, ideally withe compound CRS in 3D. 2D horizontal CRSs are implicitly associated with EPSG 5714 'MSL height'.|^srn:&lt;namespace&gt;:reference-data\/CoordinateReferenceSystem:[^:]+:[0-9]*$ &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram AbstractSpatialLocation
@@ -113,5 +118,5 @@ CoordinateReferenceSystemID &rarr; [CoordinateReferenceSystem](../reference-data
 ![AbstractSpatialLocation.1.0.0](../_diagrams/abstract/AbstractSpatialLocation.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

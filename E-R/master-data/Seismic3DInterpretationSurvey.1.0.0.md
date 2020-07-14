@@ -1,16 +1,22 @@
-# Seismic3DInterpretationProject
-A collection of trace datasets with a common bin grid that are important for interpretation.  Trace datasets and Horizons are associated through Lineage, although a master collection of trace datasets are explicitly related through a child relationship.  It is not all of the datasets with a common bin grid, or all of the datasets from a processing project, or all of the datasets from an acquisition project because some are not suitable for interpretation.  It can be thought of a project as a master or authorized project but it is not an application project as the term project is typically used within interpretation systems.  Interpretation objects (horizons) are hung from an interpretation project to give context and to interpret spatial location.
-* Link to [Authoring Schema Seismic3DInterpretationProject.1.0.0](../../Authoring/master-data/Seismic3DInterpretationProject.1.0.0.json)
-* Link to [Generated Schema Seismic3DInterpretationProject.1.0.0](../../Generated/master-data/Seismic3DInterpretationProject.1.0.0.json)
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# Seismic3DInterpretationSurvey 
+A seismic 3D interpretation survey is a collection of trace datasets with a common bin grid that are important for interpretation.  It does not comprise all of the datasets with a common bin grid, nor all of the datasets from a processing project, nor all of the datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity. Interpretation objects (horizons) are hung from an interpretation survey to give context and to derive spatial location based on the common bin grid.  Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Link to &rarr; [Authoring Schema Seismic3DInterpretationSurvey.1.0.0](../../Authoring/master-data/Seismic3DInterpretationSurvey.1.0.0.json)
+* Link to &rarr; [Generated Schema Seismic3DInterpretationSurvey.1.0.0](../../Generated/master-data/Seismic3DInterpretationSurvey.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of Seismic3DInterpretationProject Properties (Version 1.0.0)
+## Table of Seismic3DInterpretationSurvey Properties (Version 1.0.0)
  
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----
-ID| |string|required|Entity ID|The SRN which identifies this OSDU resource object without version.|^srn:&lt;namespace&gt;:master-data\/Seismic3DInterpretationProject:[^:]+$ &rarr; [Seismic3DInterpretationProject](Seismic3DInterpretationProject.1.0.0.md)|(No format)|srn:&lt;namespace&gt;:master-data/Seismic3DInterpretationProject:42f44d3b-14b3-5cde-865d-e6e3b841b338
-Kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.|^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$|(No format)|namespace:osdu:Seismic3DInterpretationProject:2.7.112
+ID| |string|required|Entity ID|The SRN which identifies this OSDU resource object without version.|^srn:&lt;namespace&gt;:master-data\/Seismic3DInterpretationSurvey:[^:]+$ &rarr; [Seismic3DInterpretationSurvey](Seismic3DInterpretationSurvey.1.0.0.md)|(No format)|srn:&lt;namespace&gt;:master-data/Seismic3DInterpretationSurvey:deea1101-cfb6-5da9-a26d-50aa5e726eb7
+Kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.|^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$|(No format)|namespace:osdu:Seismic3DInterpretationSurvey:2.7.112
 GroupType| |const string|required|Group Type|The OSDU GroupType assigned to this resource object.|master-data|(No format)|master-data
 Version| |number|required|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|1831253916104085
 ACL.Owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record.|(No pattern)|(No format)|(No example)
@@ -34,6 +40,14 @@ PersistableReferences[].PropertyValues[]|[AbstractMetaItem.1.0.0](../abstract/Ab
 PersistableReferences[].Uncertainty|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|number|optional|Uncertainty|The uncertainty of the values measured given the unit or CRS unit.|(No pattern)|(No format)|(No example)
 Source &rarr; [Organisation](Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of Seismic3DInterpretationSurvey Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.ProjectID|[AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md)|string|optional|Project Id|A system-specified unique identifier of a Project.|(No pattern)|(No format)|(No example)
 Data.ProjectName|[AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md)|string|optional|Project Name|The common or preferred name of a Project.|(No pattern)|(No format)|(No example)
 Data.ProjectNames[].AliasName|[AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No example)
@@ -175,13 +189,13 @@ Data.ProjectState[].TerminationDateTime|[AbstractProject.1.0.0](../abstract/Abst
 Data.ProjectState[].ProjectStateTypeID &rarr; [ProjectStateType](../reference-data/ProjectStateType.1.0.0.md)|[AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md)|string|optional|Project State Type Id|The Project life cycle state from planning to completion.|^srn:&lt;namespace&gt;:reference-data\/ProjectStateType:[^:]+:[0-9]*$ &rarr; [ProjectStateType](../reference-data/ProjectStateType.1.0.0.md)|(No format)|(No example)
 Data.SeismicBinGridID &rarr; [SeismicBinGrid](../work-product-component/SeismicBinGrid.1.0.0.md)| |string|optional|Seismic Bin Grid Id|A reference to the Bin Grid that all the associated traces and horizons are based on.|^srn:&lt;namespace&gt;:work-product-component\/SeismicBinGrid:[^:]+:[0-9]*$ &rarr; [SeismicBinGrid](../work-product-component/SeismicBinGrid.1.0.0.md)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
-# E-R Diagram Seismic3DInterpretationProject
+# E-R Diagram Seismic3DInterpretationSurvey
  
-![Seismic3DInterpretationProject.1.0.0](../_diagrams/master-data/Seismic3DInterpretationProject.1.0.0.png)
+![Seismic3DInterpretationSurvey.1.0.0](../_diagrams/master-data/Seismic3DInterpretationSurvey.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

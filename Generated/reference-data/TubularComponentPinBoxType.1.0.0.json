@@ -1,28 +1,28 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/master-data/Seismic3DInterpretationProject.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/TubularComponentPinBoxType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "Seismic3DInterpretationProject",
-  "description": "A collection of trace datasets with a common bin grid that are important for interpretation.  Trace datasets and Horizons are associated through Lineage, although a master collection of trace datasets are explicitly related through a child relationship.  It is not all of the datasets with a common bin grid, or all of the datasets from a processing project, or all of the datasets from an acquisition project because some are not suitable for interpretation.  It can be thought of a project as a master or authorized project but it is not an application project as the term project is typically used within interpretation systems.  Interpretation objects (horizons) are hung from an interpretation project to give context and to interpret spatial location.",
+  "title": "TubularComponentPinBoxType",
+  "description": "The type of collar used to couple the tubular with another tubing string.",
   "type": "object",
   "properties": {
     "ID": {
       "description": "The SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^srn:<namespace>:master-data\\/Seismic3DInterpretationProject:[^:]+$",
-      "example": "srn:<namespace>:master-data/Seismic3DInterpretationProject:42f44d3b-14b3-5cde-865d-e6e3b841b338"
+      "pattern": "^srn:<namespace>:reference-data\\/TubularComponentPinBoxType:[^:]+$",
+      "example": "srn:<namespace>:reference-data/TubularComponentPinBoxType:1cc7b1a3-7557-52db-a43d-e95df77c3718"
     },
     "Kind": {
       "description": "The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
       "pattern": "^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$",
-      "example": "namespace:osdu:Seismic3DInterpretationProject:2.7.112"
+      "example": "namespace:osdu:TubularComponentPinBoxType:2.7.112"
     },
     "GroupType": {
       "description": "The OSDU GroupType assigned to this resource object.",
       "title": "Group Type",
-      "const": "master-data"
+      "const": "reference-data"
     },
     "Version": {
       "description": "The version number of this OSDU resource; set by the framework.",
@@ -119,17 +119,7 @@
     "Data": {
       "allOf": [
         {
-          "$ref": "../abstract/AbstractProject.1.0.0.json"
-        },
-        {
-          "type": "object",
-          "properties": {
-            "SeismicBinGridID": {
-              "description": "A reference to the Bin Grid that all the associated traces and horizons are based on.",
-              "type": "string",
-              "pattern": "^srn:<namespace>:work-product-component\\/SeismicBinGrid:[^:]+:[0-9]*$"
-            }
-          }
+          "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
         },
         {
           "type": "object",

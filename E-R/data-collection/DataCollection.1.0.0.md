@@ -1,9 +1,15 @@
-# DataCollection
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# DataCollection 
 A data collection entity.
-* Link to [Authoring Schema DataCollection.1.0.0](../../Authoring/data-collection/DataCollection.1.0.0.json)
-* Link to [Generated Schema DataCollection.1.0.0](../../Generated/data-collection/DataCollection.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Link to &rarr; [Authoring Schema DataCollection.1.0.0](../../Authoring/data-collection/DataCollection.1.0.0.json)
+* Link to &rarr; [Generated Schema DataCollection.1.0.0](../../Generated/data-collection/DataCollection.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of DataCollection Properties (Version 1.0.0)
  
@@ -34,6 +40,14 @@ PersistableReferences[].PropertyValues[]|[AbstractMetaItem.1.0.0](../abstract/Ab
 PersistableReferences[].Uncertainty|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|number|optional|Uncertainty|The uncertainty of the values measured given the unit or CRS unit.|(No pattern)|(No format)|(No example)
 Source &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of DataCollection Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.Resources[]| |string|required|Resources|List of Resources|^srn:<namespace>:(?:work-product(?:-component)?&#124;data-collection)\/[A-Za-z0-9]+:[^:]+:[0-9]*$|(No format)|(No example)
 Data.Name| |string|required|Name|Name|(No pattern)|(No format)|(No example)
 Data.Description| |string|optional|Description|Description|(No pattern)|(No format)|(No example)
@@ -44,7 +58,7 @@ Data.AuthorIDs[]| |string|optional|Author I Ds|Array of Author IDs|(No pattern)|
 Data.OwnerID| |string|required|Owner Id|ID of the User who owns the Collection|(No pattern)|(No format)|(No example)
 Data.WorkSpaceID| |string|optional|Work Space Id|Collection Workspace|^srn:<namespace>:workspace\/[A-Za-z0-9]+:[^:]+:[0-9]*$|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram DataCollection
@@ -52,5 +66,5 @@ Data.WorkSpaceID| |string|optional|Work Space Id|Collection Workspace|^srn:<name
 ![DataCollection.1.0.0](../_diagrams/data-collection/DataCollection.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -1,23 +1,23 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/reference-data/TubularComponentCollarType.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/TectonicSettingType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "TubularComponentCollarType",
-  "description": "The type of collar used to couple the tubular with another tubing string.",
+  "title": "TectonicSettingType",
+  "description": "Reference object to offer a list of values to describe the Tectonic Setting - which is a scenario used for Planning and Pore Pressure Practitioners - such as 'Strike Slip'",
   "type": "object",
   "properties": {
     "ID": {
       "description": "The SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/TubularComponentCollarType:[^:]+$",
-      "example": "srn:<namespace>:reference-data/TubularComponentCollarType:b89878ee-e6ec-54cb-be6f-b0fb4412324c"
+      "pattern": "^srn:<namespace>:reference-data\\/TectonicSettingType:[^:]+$",
+      "example": "srn:<namespace>:reference-data/TectonicSettingType:a8fdf105-073d-582a-8265-49435daec255"
     },
     "Kind": {
       "description": "The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
       "pattern": "^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$",
-      "example": "namespace:osdu:TubularComponentCollarType:2.7.112"
+      "example": "namespace:osdu:TectonicSettingType:2.7.112"
     },
     "GroupType": {
       "description": "The OSDU GroupType assigned to this resource object.",

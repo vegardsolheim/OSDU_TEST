@@ -1,9 +1,14 @@
-# Frame of Reference Meta Data Item
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# Frame of Reference Meta Data Item 
 A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context.
-* Link to [Authoring Schema AbstractMetaItem.1.0.0](../../Authoring/abstract/AbstractMetaItem.1.0.0.json)
-* Link to [Generated Schema AbstractMetaItem.1.0.0](../../Generated/abstract/AbstractMetaItem.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractMetaItem.1.0.0](../../Authoring/abstract/AbstractMetaItem.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractMetaItem.1.0.0](../../Generated/abstract/AbstractMetaItem.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of Frame of Reference Meta Data Item Properties (Version 1.0.0)
  
@@ -16,7 +21,7 @@ PropertyNames[]| |string|optional|Property Names|The list of property names, to 
 PropertyValues[]| |string|optional|Property Values|The list of property values, to which this meta data item provides Unit/CRS context to. Typically a unit symbol is a value to a data structure; this symbol is then registered in this propertyValues array and the persistableReference provides the absolute reference.|(No pattern)|(No format)|[&quot;F&quot;, &quot;ftUS&quot;, &quot;deg&quot;]
 Uncertainty| |number|optional|Uncertainty|The uncertainty of the values measured given the unit or CRS unit.|(No pattern)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram Frame of Reference Meta Data Item
@@ -24,5 +29,5 @@ Uncertainty| |number|optional|Uncertainty|The uncertainty of the values measured
 ![AbstractMetaItem.1.0.0](../_diagrams/abstract/AbstractMetaItem.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

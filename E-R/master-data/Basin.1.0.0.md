@@ -1,9 +1,15 @@
-# Basin
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# Basin 
 A natural geographic area covering a single depositional system.
-* Link to [Authoring Schema Basin.1.0.0](../../Authoring/master-data/Basin.1.0.0.json)
-* Link to [Generated Schema Basin.1.0.0](../../Generated/master-data/Basin.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Link to &rarr; [Authoring Schema Basin.1.0.0](../../Authoring/master-data/Basin.1.0.0.json)
+* Link to &rarr; [Generated Schema Basin.1.0.0](../../Generated/master-data/Basin.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of Basin Properties (Version 1.0.0)
  
@@ -34,6 +40,14 @@ PersistableReferences[].PropertyValues[]|[AbstractMetaItem.1.0.0](../abstract/Ab
 PersistableReferences[].Uncertainty|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|number|optional|Uncertainty|The uncertainty of the values measured given the unit or CRS unit.|(No pattern)|(No format)|(No example)
 Source &rarr; [Organisation](Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of Basin Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.BasinID| |string|optional|Basin Id|A system generated unique identifier.|(No pattern)|(No format)|(No example)
 Data.BasinName| |string|optional|Basin Name|Name of the Basin.|(No pattern)|(No format)|(No example)
 Data.BasinNameAlias[].AliasName|[AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No example)
@@ -46,7 +60,7 @@ Data.ProspectFlag| |boolean|optional|Prospect Flag|Indicator showing whether the
 Data.BasinTypeID &rarr; [BasinType](../reference-data/BasinType.1.0.0.md)| |string|optional|Basin Type Id|High level classification of the geological characteristics of the Basin; for example, Foothills, Active Margin, Passive Margin, etc.|^srn:&lt;namespace&gt;:reference-data\/BasinType:[^:]+:[0-9]*$ &rarr; [BasinType](../reference-data/BasinType.1.0.0.md)|(No format)|(No example)
 Data.ParentBasinID &rarr; [Basin](Basin.1.0.0.md)| |string|optional|Parent Basin Id|Identifier of the parent Basin|^srn:&lt;namespace&gt;:master-data\/Basin:[^:]+:[0-9]*$ &rarr; [Basin](Basin.1.0.0.md)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram Basin
@@ -54,5 +68,5 @@ Data.ParentBasinID &rarr; [Basin](Basin.1.0.0.md)| |string|optional|Parent Basin
 ![Basin.1.0.0](../_diagrams/master-data/Basin.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

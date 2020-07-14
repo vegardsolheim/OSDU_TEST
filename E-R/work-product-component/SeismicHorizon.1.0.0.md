@@ -1,9 +1,15 @@
-# SeismicHorizon
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# SeismicHorizon 
 A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project.
-* Link to [Authoring Schema SeismicHorizon.1.0.0](../../Authoring/work-product-component/SeismicHorizon.1.0.0.json)
-* Link to [Generated Schema SeismicHorizon.1.0.0](../../Generated/work-product-component/SeismicHorizon.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Link to &rarr; [Authoring Schema SeismicHorizon.1.0.0](../../Authoring/work-product-component/SeismicHorizon.1.0.0.json)
+* Link to &rarr; [Generated Schema SeismicHorizon.1.0.0](../../Generated/work-product-component/SeismicHorizon.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of SeismicHorizon Properties (Version 1.0.0)
  
@@ -34,6 +40,14 @@ PersistableReferences[].PropertyValues[]|[AbstractMetaItem.1.0.0](../abstract/Ab
 PersistableReferences[].Uncertainty|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|number|optional|Uncertainty|The uncertainty of the values measured given the unit or CRS unit.|(No pattern)|(No format)|(No example)
 Source &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of SeismicHorizon Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.Files[] &rarr; [File](../file/File.1.0.0.md)|[AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md)|string|optional|Files|The SRN which identifies this OSDU File resource.|^srn:&lt;namespace&gt;:file\/File:[^:]+:[0-9]*$ &rarr; [File](../file/File.1.0.0.md)|(No format)|(No example)
 Data.Artefacts[].RoleID &rarr; [ArtefactRole](../reference-data/ArtefactRole.1.0.0.md)|[AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md)|string|optional|Role Id|The SRN of this artefact's role.|^srn:&lt;namespace&gt;:reference-data\/ArtefactRole:[^:]+:[0-9]*$ &rarr; [ArtefactRole](../reference-data/ArtefactRole.1.0.0.md)|(No format)|(No example)
 Data.Artefacts[].ResourceTypeID &rarr; [File](../file/File.1.0.0.md)|[AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md)|string|optional|Resource Type Id|The SRN of the artefact's resource type.|^srn:&lt;namespace&gt;:file\/File:[^:]+:[0-9]*$ &rarr; [File](../file/File.1.0.0.md)|(No format)|(No example)
@@ -244,13 +258,13 @@ Data.GeoContexts[].PlayID &rarr; [Play](../master-data/Play.1.0.0.md)|[AbstractG
 Data.GeoContexts[].GeoTypeID &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)|[AbstractGeoPlayContext.1.0.0](../abstract/AbstractGeoPlayContext.1.0.0.md)|string|optional|Geo Type Id|The PlayType reference of the Play (via PlayID) for application convenience.|^srn:&lt;namespace&gt;:reference-data\/PlayType:[^:]+:[0-9]*$ &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)|(No format)|(No example)
 Data.GeoContexts[].ProspectID &rarr; [Prospect](../master-data/Prospect.1.0.0.md)|[AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md)|string|optional|Prospect Id|Reference to the prospect.|^srn:&lt;namespace&gt;:master-data\/Prospect:[^:]+:[0-9]*$ &rarr; [Prospect](../master-data/Prospect.1.0.0.md)|(No format)|(No example)
 Data.GeoContexts[].GeoTypeID &rarr; [ProspectType](../reference-data/ProspectType.1.0.0.md)|[AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md)|string|optional|Geo Type Id|The ProspectType reference of the Prospect (via ProspectID) for application convenience.|^srn:&lt;namespace&gt;:reference-data\/ProspectType:[^:]+:[0-9]*$ &rarr; [ProspectType](../reference-data/ProspectType.1.0.0.md)|(No format)|(No example)
-Data.SubmitterName|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Submitter Name|me of the person that first submitted the work product component to OSDU|(No pattern)|(No format)|(No example)
+Data.SubmitterName|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Submitter Name|Name of the person that first submitted the work product component to OSDU.|(No pattern)|(No format)|(No example)
 Data.BusinessActivities[]|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Business Activities|Business Activity|(No pattern)|(No format)|(No example)
 Data.AuthorIDs[]|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Author I Ds|Array of Authors' names of the work product component.  Could be a person or company entity.|(No pattern)|(No format)|(No example)
 Data.LineageAssertions[].ID|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Id|The object reference identifying the DIRECT, INDIRECT, REFERENCE dependency.|^srn:<namespace>:[A-Za-z-]+\/[A-Za-z0-9]+:[^:]+:[0-9]*$|(No format)|(No example)
 Data.LineageAssertions[].LineageRelationshipType &rarr; [LineageRelationshipType](../reference-data/LineageRelationshipType.1.0.0.md)|[AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md)|string|optional|Lineage Relationship Type|Used by LineageAssertion to describe the nature of the line of descent of a work product component from a prior Resource, such as DIRECT, INDIRECT, REFERENCE.  It is not for proximity (number of nodes away), it is not to cover all the relationships in a full ontology or graph, and it is not to describe the type of activity that created the asserting WPC.  LineageAssertion does not encompass a full provenance, process history, or activity model.|^srn:&lt;namespace&gt;:reference-data\/LineageRelationshipType:[^:]+:[0-9]*$ &rarr; [LineageRelationshipType](../reference-data/LineageRelationshipType.1.0.0.md)|(No format)|(No example)
-Data.Seismic3DInterpretationProjectID &rarr; [Seismic3DInterpretationProject](../master-data/Seismic3DInterpretationProject.1.0.0.md)| |string|optional|Seismic3D Interpretation Project Id|For picks on 3D datasets, reference to  the 3D interpretation project (not the application project) that supported this interpretation.  The seismic geometry (bin grid) needed to interpret the location references is inferred through the project and no longer explicitly through this object.  The WPC SpatialArea may reflect the survey area that has the horizon picked on it for shallow search purposes.  Only this or Seismic2DInterpretationProjectID may be used, but not both.|^srn:&lt;namespace&gt;:master-data\/Seismic3DInterpretationProject:[^:]+:[0-9]*$ &rarr; [Seismic3DInterpretationProject](../master-data/Seismic3DInterpretationProject.1.0.0.md)|(No format)|(No example)
-Data.Seismic2DInterpretationProjectID &rarr; [Seismic2DInterpretationProject](../master-data/Seismic2DInterpretationProject.1.0.0.md)| |string|optional|Seismic2D Interpretation Project Id|For picks on 2D datasets, reference to either the 2D interpretation project (not the application project) that supported this interpretation.  The seismic geometries (seismic line geometries) needed to interpret the location references are inferred through the project.  The WPC SpatialArea may reflect the lines that have the horizon picked on it for shallow search purposes.  Only this or Seismic3DInterpretationProjectID may be used, but not both.|^srn:&lt;namespace&gt;:master-data\/Seismic2DInterpretationProject:[^:]+:[0-9]*$ &rarr; [Seismic2DInterpretationProject](../master-data/Seismic2DInterpretationProject.1.0.0.md)|(No format)|(No example)
+Data.Seismic3DInterpretationSurveyID &rarr; [Seismic3DInterpretationSurvey](../master-data/Seismic3DInterpretationSurvey.1.0.0.md)| |string|optional|Seismic3D Interpretation Survey Id|For picks on 3D datasets, reference to the 3D interpretation survey (not the application project nor an acquisition survey) that supported this interpretation.  The seismic geometry (bin grid) needed to interpret the location references is inferred through the interpretation survey and no longer explicitly through this object.  The WPC SpatialArea may reflect the survey area that has the horizon picked on it for shallow search purposes.  Only this or Seismic2DInterpretationSurveyID may be used, but not both.|^srn:&lt;namespace&gt;:master-data\/Seismic3DInterpretationSurvey:[^:]+:[0-9]*$ &rarr; [Seismic3DInterpretationSurvey](../master-data/Seismic3DInterpretationSurvey.1.0.0.md)|(No format)|(No example)
+Data.Seismic2DInterpretationSurveyID &rarr; [Seismic2DInterpretationSurvey](../master-data/Seismic2DInterpretationSurvey.1.0.0.md)| |string|optional|Seismic2D Interpretation Survey Id|For picks on 2D datasets, reference to the 2D interpretation survey (not the application project nor an acquisition survey) that supported this interpretation.  The seismic geometries (seismic line geometries) needed to interpret the location references are inferred through the interpretation survey.  The WPC SpatialArea may reflect the lines that have the horizon picked on it for shallow search purposes.  Only this or Seismic3DInterpretationSurveyID may be used, but not both.|^srn:&lt;namespace&gt;:master-data\/Seismic2DInterpretationSurvey:[^:]+:[0-9]*$ &rarr; [Seismic2DInterpretationSurvey](../master-data/Seismic2DInterpretationSurvey.1.0.0.md)|(No format)|(No example)
 Data.SeismicPickingTypeID &rarr; [SeismicPickingType](../reference-data/SeismicPickingType.1.0.0.md)| |string|optional|Seismic Picking Type Id|Picking method used for horizon e.g. Primary seed pick (seed), Interpolated seed pick (int), Autotracked seed pick (aut), Mixed, etc.|^srn:&lt;namespace&gt;:reference-data\/SeismicPickingType:[^:]+:[0-9]*$ &rarr; [SeismicPickingType](../reference-data/SeismicPickingType.1.0.0.md)|(No format)|(No example)
 Data.SeismicDomainTypeID &rarr; [SeismicDomainType](../reference-data/SeismicDomainType.1.0.0.md)| |string|optional|Seismic Domain Type Id|Vertical domain of faults.  E.g. Time, Depth|^srn:&lt;namespace&gt;:reference-data\/SeismicDomainType:[^:]+:[0-9]*$ &rarr; [SeismicDomainType](../reference-data/SeismicDomainType.1.0.0.md)|(No format)|(No example)
 Data.SeismicDomainUOM &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)| |string|optional|Seismic Domain Uom|Unit of measurement for vertical domain|^srn:&lt;namespace&gt;:reference-data\/UnitOfMeasure:[^:]+:[0-9]*$ &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No example)
@@ -279,7 +293,7 @@ Data.Remark| |string|optional|Remark|Optional comment providing thoughts from th
 Data.Interpreter| |string|optional|Interpreter|The person or team who interpreted the fault data.|(No pattern)|(No format)|(No example)
 Data.SeismicTraceDataID[] &rarr; [SeismicTraceData](SeismicTraceData.1.0.0.md)| |string|optional|Seismic Trace Data Id|Seismic Volumes picked against.  Only applies to 3D.|^srn:&lt;namespace&gt;:work-product-component\/SeismicTraceData:[^:]+:[0-9]*$ &rarr; [SeismicTraceData](SeismicTraceData.1.0.0.md)|(No format)|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram SeismicHorizon
@@ -287,5 +301,5 @@ Data.SeismicTraceDataID[] &rarr; [SeismicTraceData](SeismicTraceData.1.0.0.md)| 
 ![SeismicHorizon.1.0.0](../_diagrams/work-product-component/SeismicHorizon.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

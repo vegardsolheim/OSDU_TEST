@@ -1,9 +1,15 @@
-# Play
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# Play 
 A named area that likely contains a combination of certain geological factors making it prospective for mineral exploration. It is often considered to be a set of prospects with a common set of characteristics.
-* Link to [Authoring Schema Play.1.0.0](../../Authoring/master-data/Play.1.0.0.json)
-* Link to [Generated Schema Play.1.0.0](../../Generated/master-data/Play.1.0.0.json)
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Link to &rarr; [Authoring Schema Play.1.0.0](../../Authoring/master-data/Play.1.0.0.json)
+* Link to &rarr; [Generated Schema Play.1.0.0](../../Generated/master-data/Play.1.0.0.json)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 ## Table of Play Properties (Version 1.0.0)
  
@@ -34,6 +40,14 @@ PersistableReferences[].PropertyValues[]|[AbstractMetaItem.1.0.0](../abstract/Ab
 PersistableReferences[].Uncertainty|[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md)|number|optional|Uncertainty|The uncertainty of the values measured given the unit or CRS unit.|(No pattern)|(No format)|(No example)
 Source &rarr; [Organisation](Organisation.1.0.0.md)| |string|optional|Data Source|Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](Organisation.1.0.0.md)|(No format)|(No example)
 ExistenceKind &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)| |string|optional|Existence Kind|Where does this data resource sit in the cradle-to-grave span of its existence?|^srn:&lt;namespace&gt;:reference-data\/ExistenceKind:[^:]+:[0-9]*$ &rarr; [ExistenceKind](../reference-data/ExistenceKind.1.0.0.md)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of Play Data Properties (Version 1.0.0)
+
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
 Data.PlayID| |string|optional|Play Id|System generated unique identifier for a Play.|(No pattern)|(No format)|(No example)
 Data.PlayName| |string|optional|Play Name|Preferred name for a Play.|(No pattern)|(No format)|(No example)
 Data.PlayNameAlias[].AliasName|[AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No example)
@@ -45,7 +59,7 @@ Data.PlayDescription| |string|optional|Play Description|Textual description abou
 Data.EffectiveDate| |string|optional|Effective Date|Date when a Play goes into effect.|(No pattern)|date-time|(No example)
 Data.TerminationDate| |string|optional|Termination Date|Date when a Play is no longer in effect.|(No pattern)|date-time|(No example)
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
 # E-R Diagram Play
@@ -53,5 +67,5 @@ Data.TerminationDate| |string|optional|Termination Date|Date when a Play is no l
 ![Play.1.0.0](../_diagrams/master-data/Play.1.0.0.png)
  
  
-[Back to Overview README](../README.md)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

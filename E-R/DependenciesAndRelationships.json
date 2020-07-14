@@ -1848,6 +1848,22 @@
       }
     ]
   },
+  "PPFGCurveProbability.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "PPFGCurveProbability",
+    "group": "reference-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "PPFGCurveTransformModelType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -1969,6 +1985,13 @@
         "cardinality": "*",
         "name": "Curves.PPFGCurve_FamilyMnemonicID",
         "targetEntity": "PPFGCurveMnemonic",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Curves.PPFGCurve_ProbabilityID",
+        "targetEntity": "PPFGCurveProbability",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -2299,11 +2322,11 @@
       }
     ]
   },
-  "Seismic2DInterpretationProject.1.0.0": {
+  "Seismic2DInterpretationSurvey.1.0.0": {
     "dependencies": [
       "AbstractProject.1.0.0"
     ],
-    "entity_name": "Seismic2DInterpretationProject",
+    "entity_name": "Seismic2DInterpretationSurvey",
     "group": "master-data",
     "relations": [
       {
@@ -2322,11 +2345,11 @@
       }
     ]
   },
-  "Seismic3DInterpretationProject.1.0.0": {
+  "Seismic3DInterpretationSurvey.1.0.0": {
     "dependencies": [
       "AbstractProject.1.0.0"
     ],
-    "entity_name": "Seismic3DInterpretationProject",
+    "entity_name": "Seismic3DInterpretationSurvey",
     "group": "master-data",
     "relations": [
       {
@@ -2557,15 +2580,15 @@
       },
       {
         "cardinality": "1",
-        "name": "Seismic3DInterpretationProjectID",
-        "targetEntity": "Seismic3DInterpretationProject",
+        "name": "Seismic3DInterpretationSurveyID",
+        "targetEntity": "Seismic3DInterpretationSurvey",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
-        "name": "Seismic2DInterpretationProjectID",
-        "targetEntity": "Seismic2DInterpretationProject",
+        "name": "Seismic2DInterpretationSurveyID",
+        "targetEntity": "Seismic2DInterpretationSurvey",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -2675,8 +2698,8 @@
       },
       {
         "cardinality": "1",
-        "name": "Preferred2DInterpretationProjectID",
-        "targetEntity": "Seismic2DInterpretationProject",
+        "name": "Preferred2DInterpretationSurveyID",
+        "targetEntity": "Seismic2DInterpretationSurvey",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -2857,15 +2880,15 @@
       },
       {
         "cardinality": "1",
-        "name": "Preferred3DInterpretationProjectID",
-        "targetEntity": "Seismic3DInterpretationProject",
+        "name": "Preferred3DInterpretationSurveyID",
+        "targetEntity": "Seismic3DInterpretationSurvey",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
-        "name": "Preferred2DInterpretationProjectID",
-        "targetEntity": "Seismic2DInterpretationProject",
+        "name": "Preferred2DInterpretationSurveyID",
+        "targetEntity": "Seismic2DInterpretationSurvey",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -3021,6 +3044,22 @@
       }
     ]
   },
+  "TectonicSettingType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TectonicSettingType",
+    "group": "reference-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "TubularAssembly.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
@@ -3134,8 +3173,8 @@
       },
       {
         "cardinality": "1",
-        "name": "TubularComponentCollarTypeID",
-        "targetEntity": "TubularComponentCollarType",
+        "name": "TubularComponentPinBoxTypeID",
+        "targetEntity": "TubularComponentPinBoxType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -3152,22 +3191,6 @@
         "targetEntity": "TubularComponentConnectionType",
         "targetGroup": "reference-data",
         "type": "relation"
-      }
-    ]
-  },
-  "TubularComponentCollarType.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "TubularComponentCollarType",
-    "group": "reference-data",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
       }
     ]
   },
@@ -3192,6 +3215,22 @@
       "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "TubularComponentGrade",
+    "group": "reference-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "TubularComponentPinBoxType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TubularComponentPinBoxType",
     "group": "reference-data",
     "relations": [
       {
