@@ -5,10 +5,6 @@
 
 # CoordinateReferenceSystem 
 Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, EPSG standard number is available via the   "description": "Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
-* Reference value type, governance model: LOCAL
-* Link to &rarr; [Authoring Schema CoordinateReferenceSystem.1.0.0](../../Authoring/reference-data/CoordinateReferenceSystem.1.0.0.json)
-* Link to &rarr; [Generated Schema CoordinateReferenceSystem.1.0.0](../../Generated/reference-data/CoordinateReferenceSystem.1.0.0.json)
 * Link to &rarr; [Authoring Schema CoordinateReferenceSystem.1.0.0](../../Authoring/reference-data/CoordinateReferenceSystem.1.0.0.json)
 * Link to &rarr; [Generated Schema CoordinateReferenceSystem.1.0.0](../../Generated/reference-data/CoordinateReferenceSystem.1.0.0.json)
  
