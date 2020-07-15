@@ -26,7 +26,7 @@
     "Version": {
       "description": "The version number of this OSDU resource; set by the framework.",
       "title": "Version Number",
-      "type": "number",
+      "type": "integer",
       "format": "int64",
       "example": 1831253916104085
     },
@@ -113,6 +113,7 @@
     "LicenseState": {
       "description": "Indicates what kind of ownership Company has over data.",
       "title": "License State",
+      "type": "string",
       "pattern": "^srn:<namespace>:reference-data\\/LicenseState:[^:]+:[0-9]*$"
     }
   },

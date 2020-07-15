@@ -1,0 +1,38 @@
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# AbstractQualityMetric 
+Generic quality metric schema fragment containing the universal properties for data profiling and data metrics of OSDU objects.
+* Link to &rarr; [Authoring Schema AbstractQualityMetric.1.0.0](../../Authoring/abstract/AbstractQualityMetric.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractQualityMetric.1.0.0](../../Generated/abstract/AbstractQualityMetric.1.0.0.json)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+## Table of AbstractQualityMetric Properties (Version 1.0.0)
+ 
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----
+RunDateTime| |string|optional|Run Date Time|Run timestamp of the Business data quality ruleset.|(No pattern)|date-time|(No example)
+MetadataCountTotal| |number|optional|Metadata Count Total|Total number of metadata attributes for object in scope.|(No pattern)|(No format)|(No example)
+MetadataNull| |number|optional|Metadata Null|The count of total number where metadata is not populated.|(No pattern)|(No format)|(No example)
+MetadataCountFormat| |number|optional|Metadata Count Format|Total number of attributes defined in reference value lists.|(No pattern)|(No format)|(No example)
+MetadataFormat| |number|optional|Metadata Format|The count of total number where attribute follows the defined reference value lists.|(No pattern)|(No format)|(No example)
+MetadataCountPattern| |number|optional|Metadata Count Pattern|Total number of attributes with a pattern.|(No pattern)|(No format)|(No example)
+MetadataPattern| |number|optional|Metadata Pattern|The count of total number of attributes that follow pattern.|(No pattern)|(No format)|(No example)
+MetadataCountRequired| |number|optional|Metadata Count Required|Total number required attributes.|(No pattern)|(No format)|(No example)
+MetadataCountRequiredTrue| |number|optional|Metadata Count Required True|The count of required metadata that are not populated.|(No pattern)|(No format)|(No example)
+MetadataCountAdditionalProperties| |number|optional|Metadata Count Additional Properties|Total number of additional properties.|(No pattern)|(No format)|(No example)
+MetadataAdditionalPropertiesTrue| |number|optional|Metadata Additional Properties True|The count of total number of additional properties that are not populated.|(No pattern)|(No format)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram AbstractQualityMetric
+ 
+![AbstractQualityMetric.1.0.0](../_diagrams/abstract/AbstractQualityMetric.1.0.0.png)
+ 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 

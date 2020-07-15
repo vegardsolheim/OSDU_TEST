@@ -49,7 +49,7 @@ class Constants(object):
     DICTIONARY = 'osdu-spelling' + DICTIONARY_EXT
     DICTIONARY_NEW_WORDS_EXT = '.new' + DICTIONARY_EXT
     SPELLING_ERROR_REPORT = 'osdu-spelling-error-report.txt'
-    # Pattern related
+    # JSON schema keywords
     PATTERN = 'pattern'
     D_REF = '$ref'
     ITEMS = 'items'
@@ -58,11 +58,14 @@ class Constants(object):
     ALL_OF = 'allOf'
     TYPE = 'type'
     OBJECT = 'object'
+    ARRAY = 'array'
     EXAMPLE = 'example'
     PROPERTIES = 'properties'
     REQUIRED = 'required'
     TITLE = 'title'
     DESCRIPTION = 'description'
+    # special group-type
+    ABSTRACT = 'abstract'
     SRN_NAMESPACE_PREFIX = 'srn:<namespace>:'
     SRN_NAMESPACE_PREFIX_P = '^srn:<namespace>:'
     SLASH_SEPARATOR = '\\/'
@@ -411,6 +414,21 @@ class ProposalSheet(object):
                 if len(prp) > 0 and ExcelProposalParser.HDR_PRP[0] in prp:
                     self.__assert_ro_group_type_set(prp)
                     self.properties.append(prp)
+                    self.__inject_array_items_definitions(prp)
+
+    def __inject_array_items_definitions(self, prp: dict):
+        name = prp.get(ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_NAM], None)
+        array = prp.get(ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_TYP], '') == Constants.ARRAY
+        item_type = prp.get(ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_FMT], None)
+        if name and array and item_type:
+            p = copy.deepcopy(prp)
+            p[ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_NAM]] = '{}.{}'.format(name, Constants.ITEMS)
+            if item_type == Constants.ITEMS:
+                item_type = 'string'  # this will be a $ref or a relationship item
+            p[ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_TYP]] = item_type
+            p[ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_FMT]] = 'n/a'
+            p[ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_REQ]] = 'N'  # items are not required.
+            self.properties.append(p)
 
     @staticmethod
     def __check_and_set_value(name, prp, value):
@@ -536,7 +554,7 @@ class ProposalRecord(object):
                 prp_dict[Constants.PROPERTIES] = dict()
                 excel_proposal_parser.import_from_sheet(prp_dict[Constants.PROPERTIES], self.referenced_obj)
             else:
-                if self.type == ExcelProposalParser.ARRAY:
+                if self.type == Constants.ARRAY:
                     if self.referenced_obj in ExcelProposalParser.PRIMITIVES:
                         prp_dict[Constants.ITEMS] = {Constants.TYPE: self.referenced_obj}
                     else:
@@ -546,11 +564,22 @@ class ProposalRecord(object):
                     self.create_pattern_or_dollar_ref(schema=prp_dict)
             return self.required
 
+    def __is_dollar_ref(self) -> bool:
+        return self.referenced_obj_group_type == Constants.ABSTRACT
+
+    def __is_array(self) -> bool:
+        return self.type == Constants.ARRAY
+
     def __set_record_json_schema_properties(self, prp_dict):
         if self.constant:
             prp_dict[Constants.CONST] = self.constant
+        elif not self.__is_array() and self.__is_dollar_ref():
+            self.create_pattern_or_dollar_ref(schema=prp_dict)
         else:
             prp_dict[Constants.TYPE] = self.type
+
+        if self.item_name == Constants.ITEMS:  # this is a simple item definition, skip repetition of decoration
+            return
         if self.title:
             prp_dict[Constants.TITLE] = self.title
         if self.description:
@@ -573,7 +602,7 @@ class ProposalRecord(object):
         is_gty_set, ref_gty = self.is_defined(p, ExcelProposalParser.HDR_PRP_GRP)
         is_rov_set, ref_ver = self.is_defined(p, ExcelProposalParser.HDR_PRP_ROV)
         if is_rfo_set and is_gty_set:
-            if ref_gty.lower() == 'abstract':
+            if ref_gty.lower() == Constants.ABSTRACT:
                 if is_rfo_set:
                     ref_obj = '{}.{}'.format(ref_obj, ref_ver)
                 ref_obj = self.inclusion_validator(n, ref_obj)
@@ -624,7 +653,6 @@ class ExcelProposalParser(object):
     HDR_PRP_IDX = 12
     HDR_PRP_STS = 13
     PRIMITIVES = ['object', 'string', 'number', 'integer', 'boolean', 'const']
-    ARRAY = 'array'
     VALIDATION_SHEET = 'Validation'
 
     def __init__(self, spell_checker: OsduSpellChecker):
@@ -712,7 +740,7 @@ class ExcelProposalParser(object):
             if value.startswith('../'):
                 group_type = value.split('/')[1]
             else:
-                group_type = 'abstract'
+                group_type = Constants.ABSTRACT
             schema[key] = Constants.create_dollar_ref(group_type, latest_version[entity])
 
     def __create_schema(self):
@@ -736,7 +764,7 @@ class ExcelProposalParser(object):
         for p in self.pps.properties:
             proposal = ProposalRecord(p, self.__validate_inclusion, self.spell)
             if proposal.is_valid():
-                array = proposal.type == self.ARRAY or '.' in proposal.name
+                array = proposal.type == Constants.ARRAY or '.' in proposal.name
                 if proposal.name and proposal.type in self.PRIMITIVES and not array:
                     schema = dict()
                     required.extend(proposal.set_record(self, schema))
@@ -750,8 +778,8 @@ class ExcelProposalParser(object):
         for p in self.array_prp:
             t, n, tit, d = self.__extract_property_values(p)
             nested = self.__is_nested(p)
-            if n and t == self.ARRAY:
-                prp_dict[n] = {Constants.TYPE: 'array'}
+            if n and t == Constants.ARRAY:
+                prp_dict[n] = {Constants.TYPE: Constants.ARRAY}
                 if tit:
                     prp_dict[n][Constants.TITLE] = tit
                 if d:
@@ -778,7 +806,7 @@ class ExcelProposalParser(object):
                 self.__add_nested_array_members(p, prp_dict)
 
     def __add_array_properties(self, name, prp_dict):
-        prefix = name + '.items'
+        prefix = '{}.{}'.format(name, Constants.ITEMS)
         for p in self.pps.properties:
             self.__add_array_member(prefix, p, prp_dict)
 
@@ -799,13 +827,19 @@ class ExcelProposalParser(object):
                     self.__create_array_item_type(p, properties, proposal, prp_dict)
                 else:
                     self.__create_array_item_property_member(properties, proposal, prp_dict)
-            elif proposal.type == self.ARRAY:
+            elif proposal.type == Constants.ARRAY:
                 Logger.log_error_or_warning('Warning {}: nested arrays not yet supported'.format(self.current_workbook))
 
     def __create_array_item_property_member(self, properties, proposal, prp_dict):
         prp_dict[Constants.PROPERTIES] = properties
-        prp_dict[Constants.PROPERTIES][proposal.item_name] = dict()
         required = prp_dict.get(Constants.REQUIRED, list())
+        if proposal.item_name == Constants.ITEMS:
+            name = '.'.join(proposal.name.split('.')[:-1])
+            array_parent = properties.get(name, dict()).get(Constants.ITEMS, dict())
+            required.extend(proposal.set_record(self, array_parent))
+            return
+        else:
+            prp_dict[Constants.PROPERTIES][proposal.item_name] = dict()
         if self.__is_nested(proposal):
             rfo = proposal.referenced_obj
             prp_dict[Constants.PROPERTIES][proposal.item_name] = {Constants.TYPE: 'object'}
@@ -978,7 +1012,7 @@ class OsduSchemaComposer(object):
         self.spell.export()
 
     def __register_type(self, target):
-        if self.entity_info.group_type != 'abstract':
+        if self.entity_info.group_type != Constants.ABSTRACT:
             entity = self.entity_info.entity_type
             ref_target = self.type_repo.get(entity, target)
             if target >= ref_target:
@@ -1217,7 +1251,7 @@ class OsduSchemaComposer(object):
     @staticmethod
     def __is_array(value):
         if isinstance(value, dict):
-            return Constants.TYPE in value and value[Constants.TYPE] == 'array'
+            return Constants.TYPE in value and value[Constants.TYPE] == Constants.ARRAY
         return False
 
     def __customize(self):

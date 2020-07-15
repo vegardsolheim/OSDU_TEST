@@ -81,6 +81,7 @@ picklist
 plugback
 polyline
 poststack
+ppdm
 ppfg
 preferred2d
 preferred3d
@@ -90,6 +91,7 @@ reprojected
 rev2
 rop
 rulebase
+ruleset
 segy
 seismic2d
 seismic3d
