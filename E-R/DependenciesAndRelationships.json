@@ -64,6 +64,27 @@
       }
     ]
   },
+  "AbstractBusinessRule.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractBusinessRule",
+    "group": "abstract",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "DataRuleSets.DataRuleSetID",
+        "targetEntity": "QualityDataRuleSet",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DataRules.DataRuleID",
+        "targetEntity": "QualityDataRule",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractCoordinates.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractCoordinates",
@@ -540,6 +561,12 @@
         "type": "relation"
       }
     ]
+  },
+  "AbstractQualityMetric.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractQualityMetric",
+    "group": "abstract",
+    "relations": []
   },
   "AbstractReferenceType.1.0.0": {
     "dependencies": [
@@ -1069,6 +1096,53 @@
         "targetEntity": "AnyObject",
         "targetGroup": "workspace",
         "type": "relation"
+      }
+    ]
+  },
+  "DataQuality.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractBusinessRule.1.0.0",
+      "AbstractQualityMetric.1.0.0"
+    ],
+    "entity_name": "DataQuality",
+    "group": "work-product-component",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "EvaluatedRecordID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "(data-collection|master-data|work-product|work-product-component)",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BusinessRules",
+        "targetEntity": "AbstractBusinessRule.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "QualityMetric",
+        "targetEntity": "AbstractQualityMetric.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -2232,6 +2306,26 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      }
+    ]
+  },
+  "QualityDataRule.1.0.0": {
+    "dependencies": [],
+    "entity_name": "QualityDataRule",
+    "group": "reference-data",
+    "relations": []
+  },
+  "QualityDataRuleSet.1.0.0": {
+    "dependencies": [],
+    "entity_name": "QualityDataRuleSet",
+    "group": "reference-data",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "DataRules.DataRuleID",
+        "targetEntity": "QualityDataRule",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },
