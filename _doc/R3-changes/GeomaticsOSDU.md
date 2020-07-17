@@ -1,3 +1,4 @@
+<a name="TOC">Table of Contents</a>
 [[_TOC_]]
 
 # Geomatics OSDU 
@@ -32,6 +33,8 @@ The initial minimal catalog structure is proposed in the
 #### Class Diagram
 ![Class Diagram CRS](_diagrams/CoordinateReferenceSystem.png)
 
+[&rarr; Back to Table of Contents](#TOC)
+
 The schema is inspired by the 
 [projjson model](https://github.com/OSGeo/PROJ/blob/b16b966b7484efd74a7364bd455ed3015d1009d6/data/projjson.schema.json#L222) and the 
 EPSG GeoRepository generic [CoordRefSystem](https://apps.epsg.org/api/swagger/ui/index#!/CoordRefSystem/CoordRefSystem_Export)
@@ -56,6 +59,8 @@ only hold the relevant values.
 Two example CRS catalog records are presented 
 * [a projected CRS, EPSG:23031](./CRS_23031_example.json)
 * [a bound CRS, EPSG:23031 bound to EPSG:1613](./CRS_23031024_example.json) 
+
+[&rarr; Back to Table of Contents](#TOC)
 
 ###  Roadmap CRS Catalog
 1. Add cartographic transformations (CT) as separate reference catalog type. This
@@ -131,6 +136,8 @@ the engine to perform the coordinate operation pipeline as described in UC2-3.2.
      safe translations between ISO WKT &rarr; Esri WKT and Esri WKT  &rarr; 
      ISO WKT.
 
+[&rarr; Back to Table of Contents](#TOC)
+
 # Use Case 2 - Local Map Generation
 #### Reference Diagram Use Case 2 
 ![GeomaticsUseCase2](_diagrams/GeomaticsUseCase2.png)
@@ -162,17 +169,18 @@ cartographic transformations (this does not exist yet).
      another reference-data catalog.
    
 ****************************************
+[&rarr; Back to Table of Contents](#TOC)
 
 # Review
 
-## Jin Zhu 
+## Jin Zhu [Chevron]
    1. In [case 1](#use-case-1-global-map-visibility), if the
       good raw data already carries CRS context (if is early bound, it should also have 
       transformation for local datum and WGS84), that should be enough for normalization. 
       So why still need step 2&3 in here? then why a CRS catalog still needed? 
       Of course, a geodetic engine will be  still needed in here to run transformation.
-      * **Thomas Gehrmann:**  The use case is deliberately open to both preferences. I agree with 
-        Jin that UC1 2/3 can be skipped if the incoming CRS is complete enough - 
+      * **&rarr; Thomas Gehrmann:**  The use case is deliberately open to both preferences. I agree with 
+        Jin that UC1 2/3 can be skipped **_if_** the incoming CRS is complete enough - 
         yet Steinar prefers to have the corporate catalog consulted. UC2 2 is also 
         not required if you are happy with the CT from the bound CRS. In case you 
         are not, there is UC2 2. I would argue we have the options covered. 
@@ -182,8 +190,11 @@ cartographic transformations (this does not exist yet).
       first came out few years ago, it tries to pick up a transformation for users and 
       it didn't go well. There are circumstance that user wants to decide the 
       transformation selection.
-## Bert Kampes:
-   1. Thank you Jin Zhu for thinking through it already.  I do still need to read 
+
+[&rarr; Back to Table of Contents](#TOC)
+
+## Bert Kampes [Shell]:
+Thank you Jin Zhu for thinking through it already.  I do still need to read 
    through the use cases better, and the steps/actions, but I agree we have 
    momentum here to get through it now and we can work it concretely with these 
    example data flows (still in smaller work group in Skype meetings I'd say).  
@@ -192,23 +203,36 @@ cartographic transformations (this does not exist yet).
      configuration settings or topozones, particularly for creating things to 
      click on or select in earthview to be delivered based on the original 
      coordinates.  But it won't work with 100 possible transformations from 
-     A to B or not using polygon areas.
+     A to B or not using polygon areas. 
+     <br/><br/>
      From the description I gather it is seismic trace data (work product 
      component) with a p6/11 file, and that is a late binding definition with 
      IOGP common header, that I believe requires an implicit name and code 
-     (if EPSG) and explicit full definition.
+     (if EPSG) and explicit full definition. 
+     <br/>
+     **&rarr; Thomas Gehrmann [SLB]:** _P6/11 allows for the definition of a 
+     transformation. However, I would assume that this is rarely populated
+     and therefore of limited practical use. The definition is done using 
+     the `[HC,1,7,0]`  and `[HC,1,8,n]` records._
+     <br/><br/>
      The aim is standards and automatic ingest.  Your OSDU instance will 
      contain reference data, say "CRS objects".  For example maybe OSDU is 
      configured with all EPSG CRSs and CTs that were in the EPSG Dataset v10 
      on 2020-07-09.  Then an admin marked a number of those as not applicable 
      (not to be used, effectively hidden from view), and perhaps adds a few 
-     custom CRSs and CTs.  On ingest you have to tag the incoming data in the 
+     custom CRSs and CTs. <br/>**&rarr; Thomas Gehrmann [SLB]:** _This is an 
+     important statement because this complicates the synchronization with the 
+     EPSG registry contents. It means the universe must add this flag to the 
+     transformation (and CRS) catalogs 'this item is approved for OSDU use'. 
+     The EPSG deprecation mechanism cannot be used._  
+     On ingest you have to tag the incoming data in the 
      OSDU database with the CRS "common key" (SRN) (and other information that 
      is like "master data" or say "header data", context to the actual seismic 
      data). Say the file you get does not have an EPSG code, or the parameters 
      it quotes cannot be directly matched to any CRS in OSDU already 
      (i.e., it is not exact or significantly deviates from the entries in 
      OSDU reference data per some ruleset).  Then what do you do?  
+     <br/><br/> 
      Let's go for the positive first, say you find a good enough match.  
      Then you are done so far, you can create the SpatialLocation for the 
      seismic trace data.   So it is not successful.  To me that is full stop; 
@@ -219,7 +243,7 @@ cartographic transformations (this does not exist yet).
      has a trail; I would not as I like to control this tighter).
    * For 2, I'd argue early bound to WGS 84 is exactly the problem here.  
      You bind GDA94 data with a null transform to WGS 84, and you bind GDA2020 
-     data/project to WGS 84 with a null
+     data/project to WGS 84 with a `null`
      transform; but you know you need to shift it by 2m from GDA94 to GDA2020.  
      By CT selection algorithm that prefers a direct CT valid in the area in 
      which the data is you solve it automatically here, and in general. 
@@ -254,12 +278,16 @@ cartographic transformations (this does not exist yet).
      when writing apps), including their symbols and abbreviations, 
      meaning and source.  Does the OSDU have something like that for words 
      like above?
-     * **Thomas Gehrmann:**  we can create a glossary in this place.
-     * **Thomas Gehrmann:**  You are confirming the GDA94 GDA2020 challenge - and we are 
+     * ***&rarr; Thomas Gehrmann [SLB]:**  _We can create a glossary in this place._
+     * ***&rarr; Thomas Gehrmann [SLB]:**  _You are confirming the GDA94 GDA2020 challenge - and we are 
        suffering from this as we speak. It is a case for a 'selected' CT. 
        This is integrated in the UC2, but we need to work on the user experience.
+       I see that you have provided a detailed strategy in 
+       [POST 4](#bert-kampes-ct-selection-post-4)._
 
-## Steinar Vasshus
+[&rarr; Back to Table of Contents](#TOC)
+
+## Steinar Vasshus [Equinor]
    1. I agree with Jin that point 2 and 3 is not needed in UC1. However, checking 
    that the EPSG code exist in the "Geodetic repository"  is needed. <br/>
    __Ref point 2/UC1:__ <br/> 
@@ -277,6 +305,11 @@ cartographic transformations (this does not exist yet).
    Storing full CRSs with data makes it a data management problem in the future.
    Full CRS definitions are stored in the OSDU “Geodetic repository” maintained 
    by the geodesist. <br/>
+   **&rarr; Thomas Gehrmann [SLB]:** _This has the consequence that the 
+   Geodesy API gets tightly coupled to the specific Geodetic Repository.
+   The current implementation is decoupled. If the full description is
+   contained by the data the data stay self-contained and fully consumable 
+   across data partitions/tenants/joint venture OSDU instances._
    1. __UC2:__ <br/>
    When defining transformation paths between two CRSs my suggestion is to 
    look at how PROJ defines this. PROJ uses a concept called [Transformation 
@@ -287,9 +320,16 @@ cartographic transformations (this does not exist yet).
    regards to Geomatics. However, we should also look for ways of supporting
    SLB transitioning to a future OSDU geodetic repository.
    I'm going on holiday for the next weeks, and Branka Barisic will continue to 
-   represent Equinor's voice in  this forum.
+   represent Equinor's voice in  this forum. <br/>
+   **&rarr; Thomas Gehrmann [SLB]:** _Thank you for being open to a transition.
+   The disadvantages of distributed, repeated CRS descriptions are understood. 
+   The roadmap should address this and my suggestion is to acknowledge the
+   ultimate authority of the Geodetic Repository and regard the self-contained
+   CRS description attached to the data as a 'copy'._
 
-## Bert Kampes: Audit Trail - Post 1
+[&rarr; Back to Table of Contents](#TOC)
+
+## Bert Kampes [Shell]: Audit Trail - Post 1
    * I want to make an important point: <br/> __“Software shall create and retain 
      metadata records on any transactions that  manipulate coordinates. This 
      applies in particular to the recording of any coordinate transformations 
@@ -317,19 +357,23 @@ cartographic transformations (this does not exist yet).
      make sense. We do this at the moment with `CoordinateTransformation` using 
      the naming convention we apply (e.g., parse code 1241 for NAD27 to NAD83 
      out of “NAD27 / UTM zone 15N (ftUS) [1241_32065]”).
-     * **Thomas Gehrmann:**  The OSDU version of `AbstractSpatialLocation` does not have a
-       `CoordinateTransformation`.
-     * **Thomas Gehrmann:**  When using the 'Geodesy API' in its current incarnation, the response
-       contains a textual audit trail (example from boundCRS "PSAD56 * DMA-Ven [4248,1209]" 
-       to boundCRS "Trinidad
-        1903 * EOG-Tto Trin / Trinidad Grid [30200,10085]"): <br/>
+     * ***&rarr; Thomas Gehrmann [SLB]:**  _The OSDU version of 
+     `AbstractSpatialLocation` does not have a `CoordinateTransformation`. 
+     Neither is there a reference-data type for cartographic transformations._
+     * ***&rarr; Thomas Gehrmann [SLB]:**  _When using the 'Geodesy API' in 
+       its current incarnation, the response
+       contains a textual audit trail (example from boundCRS `PSAD56 * DMA-Ven [4248,1209]` 
+       to boundCRS `Trinidad
+        1903 * EOG-Tto Trin / Trinidad Grid [30200,10085]`):_ <br/>
   `"operationsApplied": [`<br/>
   `  "transformation GCS_Provisional_S_American_1956 to GCS_WGS_1984 using PSAD_1956_To_WGS_1984_9; 19 points successfully transformed",`<br/>
   `  "transformation GCS_WGS_1984 to GCS_Trinidad_1903 using Trinidad_1903_To_WGS_1984_2; 19 points successfully transformed",`<br/>
   `  "conversion from GCS_Trinidad_1903 to Trinidad_1903_Trinidad_Grid; 19 points converted"`<br/>
   `]`<br/>
 
-## Bert Kampes:  Original coordinates - Post 2
+[&rarr; Back to Table of Contents](#TOC)
+
+## Bert Kampes [Shell]:  Original coordinates - Post 2
    There is also a principle to retain the original coordinates (see also 
    [FrameOfReference](./FrameOfReference.md))
    1. Original coordinates, as received from the data supplier or data 
@@ -353,8 +397,22 @@ cartographic transformations (this does not exist yet).
       projects in NAD27 (regulatory CRS/used for license definitions), 
       indicating NADCON CT EPSG::1241 was applied. “WGS 84” does not 
       enter the equation. 
-  
-## Bert Kampes: QC on ingest - POST 3
+* **&rarr; Thomas Gehrmann [SLB]:**  _Does this impact the system or is this
+  'just' leading to a recommended practice? If we follow the recommended IOGP 
+  practice, data should be transformed to a static CRS using the data's epoch. 
+  This operation can only be executed if the epoch is known and the appropriate 
+  CT is selected. At the moment the Geodesy API implementation is not capable 
+  of doing this.<br/>
+  Assuming we can transform to a static CRS, is it correct to say that from 
+  then on, and particularly in [UC2](#use-case-2-local-map-generation), 
+  the system stays with static CRSs? <br/> 
+  Going back to the global map, [UC1](#use-case-1-global-map-visibility), 
+  the current epoch should be used (from static 
+  'native' CRS to dynamic WGS 84?_ 
+
+[&rarr; Back to Table of Contents](#TOC)
+ 
+## Bert Kampes [Shell]: QC on ingest - POST 3
    Referring again to 
    [FrameOfReference](./FrameOfReference.md). 
    This says: “Low Demand on Ingestion. It shall be possible to load data with 
@@ -363,12 +421,23 @@ cartographic transformations (this does not exist yet).
    to the OSDU corporate database. Unless  metadata is set that ensures the 
    data cannot be used and somehow it is ensured that there is follow up to 
    fix the data. The best way to ensure follow up is to block ingest. 
-   <br/><br/>
+   <br/>
+   <br/>
    We fix the data before or on ingest (with goal of automated ingest). 
    If the CRS is missing or not clear, or the CT
    that comes with the data is not in the list of approved CTs SDU, then 
    we block ingest. (rather than creating the CT automatically from the 
    definition of the incoming data set). 
+   <br/>
+   **&rarr; Thomas Gehrmann [SLB]:** _The OSDU ingestion pipeline may not always
+   load into OSDU data schemas directly (this is different from  OSDU R2 and 
+   SDU I presume). Nevertheless, the reference mechanism should be the same.
+   Incomplete references cause e.g. the normalization to fail. In 
+   [UC1](#use-case-1-global-map-visibility) this is 
+   [step 6](#uc1-6-uc2-34-consumed-by-geodesy-api). I addition, data quality 
+   rules can be set up using the OSDU [DataQuality](./DataQuality.md) model.
+   For the benefit of simplifying this scoped task, I suggest to defer this
+   to data quality management and curation._
    <br/><br/>
    We take that a step further. If data is manually loaded we ask the loader to
    set the CRS and possible the CT (that was applied) associated with the data. 
@@ -381,6 +450,8 @@ cartographic transformations (this does not exist yet).
    `AbstractSpatialLocation` QCRemarks string array (whether manually 
    loaded or automatically ingest going through the same QC module) and 
    applications in the platform should expose this information to end-users.
+   <br/>
+   **&rarr; Thomas Gehrmann [SLB]:** _._
    <br/><br/>
    Referring to Steinar’s case 
    * If EPSG::1134 (valid onshore only) was used 
@@ -389,7 +460,6 @@ cartographic transformations (this does not exist yet).
    OSDU catalog (i.e., associate the operator's scope and extent (bbox and 
    polygon) in ISO19111) to CT 1134 and draw the polygon bigger to allow 
    normal usage and the geodesy API to find it, if that is what is desired.
-   
    * If it was incorrectly using CT 1134, and undesired, then it gets caught on 
    ingest, and your geodesy team undoes the  incorrect transformation and 
    redoes it with an approved transformation (or make a QC remark if it 
@@ -399,34 +469,56 @@ cartographic transformations (this does not exist yet).
    system to create geodetic definitions.
    Note also The `AbstractSpatialLocation` currently uses a string and not a 
    string array for QCRemarks.
+   <br/>
+   **&rarr; Thomas Gehrmann [SLB]:** _You are making an important point,
+   which hasn't been explored enough. There are two cases in the scenario 
+   'EPSG:1134 is incorrect':_
+     * _The data have been subject to the EPSG:1134 transformation (e.g. 
+       data were originally delivered based on WGS 84, then transformed to
+       ED50 with EPSG:1134). This history was not captured in a machine 
+       readable form. The only contextual information is the 'current' CRS
+       bound to EPSG:1134.<br/>
+       To correct this mistake, the data must undergo a correction operation
+       EPSG:1134 &rarr; EPSG:4326 &rarr; EPSG:1612 in the Barents Sea example._
+     * _If the data were simply loaded incorrectly into the source system then
+       The correction operation is simply to swap out the CRS reference 
+       BoundCRS-EPSG:23031-EPSG:1134 with BoundCRS-EPSG:23031-EPSG:1612.
+       <br/>
+       I do not see any way to address this in a post-ingestion data correction
+       procedure - or a correction prior to ingestion. Alternative CRS 
+       definitions in the catalog and the Geodesy API for coordinate correction
+       operations are in the proposed system. We only lack the data manager 
+       application to trigger the operations._
+
+[&rarr; Back to Table of Contents](#TOC)
    
-## Bert Kampes: CT Selection - POST 4 
+## Bert Kampes [Shell]: CT Selection - POST 4 
    Responding to footnote 4 in the UC document; whether automatic selection of 
    the CT is possible, and whether it  requires human intervention.
-   <br/><br/>
+
    Let’s start by saying that in general it is possible. Key is to limit the 
    Operator approved CTs as subset considered, and to use the (Operator defined) 
    polygon Area of Use for the CT.
-   <br/><br/>
+
    But if there are two CTs, both with same or overlapping area, and essentially 
    a random decision by the operator to  use a specific CT for the particular 
    block, then (obviously) the computer cannot correctly pick the CT.
-   <br/><br/>
+
    But the same holds for early binding. The Data Loader has to make the 
    decision on load to bind the data to a CT, following some rules, like knowing 
    which CT is used. And if the original data comes from a legacy application that 
    is now in the OSDU platform, then the CoordinateTransformation should be set 
    probably, as described in earlier separate response.
-   <br/><br/>
+
    It is possible we add a “CT to WGS84” (to the mapping/normalization CRS) 
    to `AbstractSpatialLocation` – which can be  empty, then auto; can be filled 
    then used. But separates it from AppliedOperation or the “WGS 84 hub” for 
    delivering the data in a different CRS (e.g., ED50 to ETRS89 or GDA94 to GDA2020).
-   <br/><br/>
+
    As API functions I’d consider “/convert/points” which would automatically apply 
    the best CT (if there is at least 1), and “ct/select_best” which may return 2 
    in order (such that an UI could pop up a decision dialog, or a trail could be made).
-   <br/><br/>
+
    As algorithm I’d consider:
    1. Respect a previously applied CT, or force requested CT to be applied
       1. Apply CTpath to undo “operations_applied” even if it does not go to the 
@@ -516,3 +608,5 @@ on the method are that
    the area where the data is in; 
 1. Sorting seems based on accuracy, which 
    should be a last criterion, not first, because consistency is more important.
+   
+[&rarr; Back to Table of Contents](#TOC)
