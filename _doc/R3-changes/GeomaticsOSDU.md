@@ -470,7 +470,7 @@ Thank you Jin Zhu for thinking through it already.  I do still need to read
    string array for QCRemarks. <br/>
    **&rarr; Thomas Gehrmann [SLB]:** _Changed to string array:_
    [AbstractSpatialLocation.CoordinateQualityCheckRemarks](../../Authoring/abstract/AbstractSpatialLocation.1.0.0.json#L32)
-   <br/>
+   <br/><br/>
    **&rarr; Thomas Gehrmann [SLB]:** _You are making an important point,
    which hasn't been explored enough. There are two cases in the scenario 
    'EPSG:1134 is incorrect':_
