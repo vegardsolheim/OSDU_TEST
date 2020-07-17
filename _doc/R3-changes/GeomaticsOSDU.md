@@ -356,7 +356,7 @@ cartographic transformations (this does not exist yet).
   
 ## Bert Kampes: QC on ingest - POST 3
    Referring again to 
-   [FrameOfReference](https://gitlab.opengroup.org/osdu/data-definitions/schema/-/blob/FrameOfReference/_doc/R3-changes/FrameOfReference.md). 
+   [FrameOfReference](./FrameOfReference.md). 
    This says: “Low Demand on Ingestion. It shall be possible to load data with 
    incomplete or entirely absent Frame of Reference information.”
    I would perhaps load data as draft, or into a staging database/lake, but not 
