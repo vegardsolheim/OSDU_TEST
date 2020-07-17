@@ -122,6 +122,20 @@ the engine to perform the coordinate operation pipeline as described in UC2-3.2.
    1. Either via bound-CRS transformations or
    1. Via transformation identified by UC2-2.
 1. Projection to canvas CRS (only if projected CRS).
+1. Audit/Logging <br/>
+   The Geodesy API produces an audit log. Example for the an operation between
+   `PSAD56 * DMA-Ven [4248,1209]`  and boundCRS 
+   `Trinidad 1903 * EOG-Tto Trin / Trinidad Grid [30200,10085]`:
+
+```json
+{
+  "operationsApplied": [
+    "transformation GCS_Provisional_S_American_1956 to GCS_WGS_1984 using PSAD_1956_To_WGS_1984_9; 19 points successfully transformed",
+    "transformation GCS_WGS_1984 to GCS_Trinidad_1903 using Trinidad_1903_To_WGS_1984_2; 19 points successfully transformed",
+    "conversion from GCS_Trinidad_1903 to Trinidad_1903_Trinidad_Grid; 19 points converted"
+  ]
+}
+```
 
 #### (UC1-6, UC2-3,4) Roadmap Geodesy API
 1. Add a `convertPoint`/`convertGeoJson` to the Geodesy API signature that accepts
@@ -610,4 +624,17 @@ on the method are that
 1. Sorting seems based on accuracy, which 
    should be a last criterion, not first, because consistency is more important.
    
+**&rarr; Thomas Gehrmann [SLB]:** _Thank you Bert. I wonder whether a more primitive 
+approach can get us running earlier:_
+* [UC1 Global Map](#use-case-1-global-map-visibility) is covered 'good enough' 
+  with the Bound CRS. I would consider 
+* [UC2 Local Map](#use-case-2-local-map-generation) will greatly benefit from 
+  using direct transformations. If we associate a look-up table for <br/>
+  `source CRS, map CRS` &rarr; `direct CT` <br/>
+  and gave the geodesist the chance to populate this table - is that acceptable?
+  Generally the list should be fairly short given scoped context of the local map.
+  With Bound CRS in use, the fallback/default could be <br/>
+  `DataBound_CRS.CT` &rarr; `WGS 84` &rarr; `MapBound_CRS.CT` <br/>
+  as concatenated CT.
+
 [&rarr; Back to Table of Contents](#TOC)
