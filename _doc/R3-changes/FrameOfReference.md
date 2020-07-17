@@ -233,6 +233,7 @@ found mentioned in one of the `AbstractMetaItem` members in
       "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":3.14159265358979,\"c\":180.0,\"d\":0.0},\"symbol\":\"dega\",\"baseMeasurement\":{\"ancestry\":\"A\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "UnitOfMeasureID": "srn:<namespace>:reference-data/UnitOfMeasure:Energistics_UoM_dega:",
       "PropertyNames": [
+        "Dip",
         "Azimuth"
       ]
     },
@@ -288,6 +289,21 @@ Example in words:
    * `"Y": 59.0` dega
    * `"Z": 15` m
 1. The `Iterations` value is not altered.
+
+It should be noted that a 'good normalizer' would return the normalized record
+with an altered `FrameOfReference` block, where all `PersistableReference`
+values are swapped out with the normalized `PersistableReference`. Example for 
+the `Dip` and `Azimuth` Unit AbstractMetaItem:
+
+```
+Before Normalization:
+"{\"abcd\":{\"a\":0.0,\"b\":3.14159265358979,\"c\":180.0,\"d\":0.0},\"symbol\":\"dega\",\"baseMeasurement\":{\"ancestry\":\"A\",\"type\":\"UM\"},\"type\":\"UAD\"}"
+After Normalization:
+"{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"rad\",\"baseMeasurement\":{\"ancestry\":\"A\",\"type\":\"UM\"},\"type\":\"USO\"}"
+```
+
+This would ensure that repeated normalizations will not alter the values 
+again. 
 
 # Optimizations
 1. Currently the `PersistableReference` is required by the
