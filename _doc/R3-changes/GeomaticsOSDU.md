@@ -451,8 +451,6 @@ Thank you Jin Zhu for thinking through it already.  I do still need to read
    `AbstractSpatialLocation` QCRemarks string array (whether manually 
    loaded or automatically ingest going through the same QC module) and 
    applications in the platform should expose this information to end-users.
-   <br/>
-   **&rarr; Thomas Gehrmann [SLB]:** _._
    <br/><br/>
    Referring to Steinar’s case 
    * If EPSG::1134 (valid onshore only) was used 
@@ -469,7 +467,9 @@ Thank you Jin Zhu for thinking through it already.  I do still need to read
    I could imagine a geodesy admin tool flag whether to block or enable the 
    system to create geodetic definitions.
    Note also The `AbstractSpatialLocation` currently uses a string and not a 
-   string array for QCRemarks.
+   string array for QCRemarks. <br/>
+   **&rarr; Thomas Gehrmann [SLB]:** _Changed to string array:_
+   [AbstractSpatialLocation.CoordinateQualityCheckRemarks](../../Authoring/abstract/AbstractSpatialLocation.1.0.0.json#L32)
    <br/>
    **&rarr; Thomas Gehrmann [SLB]:** _You are making an important point,
    which hasn't been explored enough. There are two cases in the scenario 

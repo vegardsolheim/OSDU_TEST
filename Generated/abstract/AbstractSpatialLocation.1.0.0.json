@@ -29,9 +29,12 @@
       "type": "string",
       "format": "date-time"
     },
-    "CoordinateQualityCheckRemark": {
-      "description": "Freetext remark on Quality Check.",
-      "type": "string"
+    "CoordinateQualityCheckRemarks": {
+      "description": "Freetext remarks on Quality Check.",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
     },
     "OriginalCoordinates": {
       "description": "The original location (Point, MultiPoint, LineString, MultiLineString, Polygon or MultiPolygon).",
