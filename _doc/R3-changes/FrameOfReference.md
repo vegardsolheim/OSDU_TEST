@@ -487,11 +487,29 @@ The Geodetic API response contains the following audit log:
    <br/>
    **Thomas Gehrmann [SLB]:** _Please understand that there is a difference
    between raw ingested records, which don't even comply with the OSDU entity
-   schemas. These raw data will never be directly consumed by applications.
+   schemas, and OSDU entity schemas. These raw data will never be directly 
+   consumed by applications.
    It is my understanding that the `ResourceCurationStatus`, which is part 
    of **every** record, is used to filter out records not ready for consumption.
    To enforce this we have two mechanisms, (1) to set up eventually automated
    [quality management rules](DataQuality.md) 
    and (2) role based entitlements. The latter is 
    an initiative, which is still ongoing._
-
+1. Also potentially something to add to text on normalization or consider: 
+   is it possible that the ring orientation and "ring order" of multi polygons 
+   needs to be normalized, or the plotting order?  For example in a bin grid 
+   4 corner points are stored for a rectangle with the WPC, but not in a 
+   drawing order, but defining axis 1 as A>B and axis 2 as A>C, then the 
+   last point is complementing. During normalization and for visualization 
+   (if bin grids are visualized, I am not sure why except for a geodesist- 
+   I'd show the outline of the trace data) then during normalization the 
+   order would be changed probably (we do).
+   <br/>
+   **Thomas Gehrmann [SLB]:** _The ring order means something. And 
+   GeoJSON/AnyCrsGeoJSON has adopted the standard rule. The ABCD points in
+   [AbstractBinGrid](../../E-R/abstract/AbstractBinGrid.1.0.0.md) must 
+   conform to the same convention. This is according to the 
+   [correction to the GeoJSON standard rfc7946](https://www.rfc-editor.org/errata/rfc7946) 
+   "A linear ring MUST follow the right-hand rule 
+   with respect to the area it bounds, i.e., exterior rings are clockwise, 
+   and holes are counterclockwise."._
