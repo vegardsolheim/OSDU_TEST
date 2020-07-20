@@ -20,7 +20,7 @@ consumers remember to convert data before using them. Instead, the ecosystem mus
 offer a service, which provides a normalized view.
 * Unit of Measure &rarr; base unit, usually the SI base unit {scale=1.0, offset=0.0} 
   or {A=0, B=1, C=1, D=0}
-* Coordinate Reference System  &rarr; EPSG 4326 (2D) or EPSG 4326 + EPSG 5714 (3D) 
+* Coordinate Reference System  &rarr; "WGS 84" EPSG:4326 (2D) or "WGS 84" EPSG:4326 + "MSL height" EPSG:5714 (3D) 
 * Date or Date Time and time zone  &rarr; UTC
 * Azimuth Reference  &rarr; True North
 
@@ -73,23 +73,27 @@ the `x-osdu-frame-of-reference`:
     `"x-osdu-frame-of-reference": "UOM:"`
 * Coordinate Reference System
   * The property is tagged by<br>
-    `"x-osdu-frame-of-reference": "CRS"` for structured spatial structures, e.g.
+    `"x-osdu-frame-of-reference": "CRS:"` for structured spatial structures, e.g.
     `AbstractAnyCrsFeatureCollection` (see work in progress in
     [AbstractSpatialLocation branch](https://gitlab.opengroup.org/osdu/data-definitions/schema/-/blob/AbstractSpatialLocation/E-R/abstract/AbstractAnyCrsFeatureCollection.1.0.0.md)).
   * Not so much relevant to OSDU schemas: native schemas may carry coordinates as 
-    individual properties. In this case the tagging identifies the axis:
-    * `"x-osdu-frame-of-reference": "CRS:X"` for first coordinate, e.g.. 
+    individual properties. These properties need to be grouped, representing
+    e.g. multiple locations or the same location with different references. The 
+    instructions to the normalizer are built as follows: (1) key ´CRS´, followed by 
+    (2) a sequence number grouping the coordinates belonging to the same location, 
+    followed by (3) the axis identifier. The elements are separated by the colon `:`
+    * `"x-osdu-frame-of-reference": "CRS:0:X"` for first coordinate, e.g.. 
       X, East, Longitude. 
-      __Note:__ The unit is implicitly defined via the CRS.
-    * `"x-osdu-frame-of-reference": "CRS:Y"` for second coordinate, e.g. 
+      __Note:__ The unit is defined via the CRS.
+    * `"x-osdu-frame-of-reference": "CRS:0:Y"` for second coordinate, e.g. 
       Y, North, Latitude.
-      __Note:__ The unit is implicitly defined via the CRS.
-    * `"x-osdu-frame-of-reference": "CRS:Z-Elevation"` for the third 
-      coordinate as elevation 
-      (upwards positive). __Note:__ The unit is implicitly defined via 
-      the CRS if the CRS is a 3D. For 2D CRSs the Z-unit can be declared 
+      __Note:__ The unit is defined via the CRS.
+    * `"x-osdu-frame-of-reference": "CRS:0:Z-Height"` for the third 
+      coordinate as height 
+      (upwards positive). __Note:__ The unit is defined via 
+      the CRS if the CRS is a 3D. For 2D CRSs the Z-unit must be declared 
       via a separate `Unit` item in the record.
-    * `"x-osdu-frame-of-reference": "CRS:Z-Depth"` for the third coordinate
+    * `"x-osdu-frame-of-reference": "CRS:0:Z-Depth"` for the third coordinate
       as depth 
       (downwards positive). __Note:__ The unit is implicitly defined via 
       the CRS if the CRS is a 3D. For 2D CRSs the Z-unit can be declared 
@@ -135,17 +139,17 @@ the `x-osdu-frame-of-reference`:
     "X": {
       "description": "x is Easting or Longitude.",
       "type": "number",
-      "x-osdu-frame-of-reference": "CRS:X"
+      "x-osdu-frame-of-reference": "CRS:0:X"
     },
     "Y": {
       "description": "y is Northing or Latitude.",
       "type": "number",
-      "x-osdu-frame-of-reference": "CRS:Y"
+      "x-osdu-frame-of-reference": "CRS:0:Y"
     },
     "Z": {
-      "description": "Z as elevation, positive upwards.",
+      "description": "Z as height, positive upwards.",
       "type": "number",
-      "x-osdu-frame-of-reference": "CRS:Z-Elevation"
+      "x-osdu-frame-of-reference": "CRS:0:Z-Height"
     },
     "Iterations": {
       "description": "Number of iterations required. (Example of a property without frame of reference requirements.",
@@ -162,8 +166,8 @@ With this schema the record value example (`Data` block, here omitted for brevit
   "MeasurementTime": "2019-04-02  17:25",
   "Dip": 5,
   "Azimuth": 225,
-  "X": 640738.0298781245,
-  "Y": 6542631.853116875,
+  "X": 658017.24,
+  "Y": 6542464.14,
   "Z": 49.21,
   "Iterations": 11.5
 }
@@ -203,8 +207,8 @@ found mentioned in one of the `AbstractMetaItem` members in
     "MeasurementTime": "2019-04-02  17:25",
     "Dip": 5,
     "Azimuth": 225,
-    "X": 640738.0298781245,
-    "Y": 6542631.853116875,
+    "X": 658017.24,
+    "Y": 6542464.14,
     "Z": 49.21,
     "Iterations": 11.5
   },
@@ -233,15 +237,14 @@ found mentioned in one of the `AbstractMetaItem` members in
       "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":3.14159265358979,\"c\":180.0,\"d\":0.0},\"symbol\":\"dega\",\"baseMeasurement\":{\"ancestry\":\"A\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "UnitOfMeasureID": "srn:<namespace>:reference-data/UnitOfMeasure:Energistics_UoM_dega:",
       "PropertyNames": [
-        "Dip",
         "Azimuth"
       ]
     },
     {
       "Kind": "CRS",
-      "Name": "WGS 84 / UTM zone 31N",
-      "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32615\"},\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"name\":\"WGS_1984_UTM_Zone_31N\",\"wkt\":\"PROJCS[\\\"WGS_1984_UTM_Zone_15N\\\",GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",32631]]\"}",
-      "CoordinateReferenceSystemID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:EPSG=32631:",
+      "Name": "ED50 * EPSG-Nor S62 2001 / UTM zone 31N [23031,1613]",
+      "PersistableReference": "{\"lateBoundCRS\":{\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\",\"ver\":\"PE_10_3_1\",\"name\":\"ED_1950_UTM_Zone_31N\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_24\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-90.365],PARAMETER[\\\"Y_Axis_Translation\\\",-101.13],PARAMETER[\\\"Z_Axis_Translation\\\",-123.384],PARAMETER[\\\"X_Axis_Rotation\\\",0.333],PARAMETER[\\\"Y_Axis_Rotation\\\",0.077],PARAMETER[\\\"Z_Axis_Rotation\\\",0.894],PARAMETER[\\\"Scale_Difference\\\",1.994],AUTHORITY[\\\"EPSG\\\",1613]]\",\"ver\":\"PE_10_3_1\",\"name\":\"ED_1950_To_WGS_1984_24\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1613\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"ED50 * EPSG-Nor S62 2001 / UTM zone 31N [23031,1613]\",\"authCode\":{\"auth\":\"SLB\",\"code\":\"23031024\"},\"type\":\"EBC\"}",
+      "CoordinateReferenceSystemID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:SLB=23031024:",
       "PropertyNames": [
         "X",
         "Y",
@@ -282,28 +285,36 @@ Example in words:
    and would appear normalized as 3.9269908170 rad. The normalized
    reference is TrueNorth, which means no rotation is applied.
 1. The `X`, `Y` and `Z` values get their context from
-   `FrameOfReference[3]`; `Z` gets additional context from 
+   `FrameOfReference[3]`; 
+   `Z` gets additional context from 
    `FrameOfReference[1]` because the CRS is only 2D and implies only
-   `X` and `Y`. The normalized values would be:
-   * `"X": 5.45` dega
-   * `"Y": 59.0` dega
+   `X` and `Y`. See [details below](#CRS_Operation). 
+   The normalized values would be:
+   * `"X": 5.748556725798516` dega
+   * `"Y": 58.99057196925515` dega
    * `"Z": 15` m
 1. The `Iterations` value is not altered.
 
-It should be noted that a 'good normalizer' would return the normalized record
-with an altered `FrameOfReference` block, where all `PersistableReference`
-values are swapped out with the normalized `PersistableReference`. Example for 
-the `Dip` and `Azimuth` Unit AbstractMetaItem:
+<a name="CRS_Operation">Details about the CRS normalization operation</a>:
 
-```
-Before Normalization:
-"{\"abcd\":{\"a\":0.0,\"b\":3.14159265358979,\"c\":180.0,\"d\":0.0},\"symbol\":\"dega\",\"baseMeasurement\":{\"ancestry\":\"A\",\"type\":\"UM\"},\"type\":\"UAD\"}"
-After Normalization:
-"{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"rad\",\"baseMeasurement\":{\"ancestry\":\"A\",\"type\":\"UM\"},\"type\":\"USO\"}"
+`FrameOfReference[3]` declares 
+`"ED50 * EPSG-Nor S62 2001 / UTM zone 31N [23031,1613]"` as 
+coordinate reference system. This is a Bound CRS, i.e. a CRS bound 
+to a transformation to WGS 84. The CRS 
+`"ED50 * EPSG-Nor S62 2001 / UTM zone 31N [23031,1613]"` 
+is based on ED50 and requires a transformation to WGS 84. The bound
+CT EPSG:1613 is available for this operation.
+
+The Geodetic API response contains the following audit log:
+```json
+{
+  "operationsApplied": [
+    "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted",
+    "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 1 points successfully transformed"
+  ]
+}
 ```
 
-This would ensure that repeated normalizations will not alter the values 
-again. 
 
 # Optimizations
 1. Currently the `PersistableReference` is required by the
@@ -341,3 +352,164 @@ again.
 }
 ```
 
+# Review
+## Doug Gregory [Chevron]
+1. The Dip property is missing in the `PropertyNames` list for the dega unit item, 
+   `FrameOfReference[2]`. <br/>
+    **Thomas Gehrmann [SLB]:** _This has now been fixed._
+
+## Bert Kampes [Shell]
+1. for CRS; note although bingrid is not modeled as engineering CRS directly in 
+   OSDU, though it has p6 parameters (I preferred ABCD tiepoints in both spaces), 
+   it does use AbstractCoordinates for inline, crossline (in that order).  If 
+   coordinates are replaced by AnyCrsGeoJSON - how do we deal with inl,xln; and 
+   perhaps more generic with plant coordinates. (very generically, wellbore local 
+   coordinates are engineering CRS and be seen as a derived (from) projected CRS, 
+   but not modeled as such as it seems simpler the way it is done traditionally.
+   <br/>
+   **Thomas Gehrmann [SLB]:** _The inl,xln are separate arrays as declared in
+   [AbstractBinGrid](../../E-R/abstract/AbstractBinGrid.1.0.0.md), see 
+   `AbstractBinGrid.ABCDBinGridLocalCoordinates`, which refer to simple
+   [AbstractCoordinates](../../E-R/abstract/AbstractCoordinates.1.0.0.md).
+   The same can be done for wellbore local engineering coordinates._
+2. There is a comment "for 2D CRS the Z-unit...".  That comes across slightly 
+   weird, what would Z be or be referenced to? For a height property with a entity, 
+   maybe ground level or waterdepths with a survey at given 2D location, maybe 
+   that should be seen as a measurement or an attribute and not as 1D or 3rd 
+   coordinate. But in any case if it is relative distance, e.g. positive from 
+   MSL surface, in a user specified unit, then there should be properties also 
+   for unit and the vertical reference surface when storing the original frame 
+   of reference?  In P7 we first had groundlevel, waterdepth, zero-depth points 
+   as attributes with the well(bore) but ended up simpler making them all 3D 
+   point locations in a CRS with 3 coordinates.  It certainly is not current 
+   practice to tag datasets with the vertical CRS, because many people seem to 
+   think there is only 1 elevation (like many people perhaps used to think there 
+   is only one lat,lon) but it would be good if we have the opportunity to move 
+   away from not specifying the vertical datum or assuming some undefined MSL 
+   even though that may work for many applications that are fine with consistency 
+   to decimeters).
+   <br/>
+   **Thomas Gehrmann [SLB]:** _This all depends on the CRS dimension. The 
+   vertical reference is either explicitly by the vertical CRS in the compound
+   2D + 1D CRS or implicitly by MSL height EPSG:5714. Then the 3rd coordinate 
+   refers to that reference. This does not allow for value relative to a local 
+   ground level.
+   If data referring to local vertical datums need to be stored then they should 
+   not be modelled as 3D coordinate but rather a 2D coordinate and a separate
+   vertical value - as e.g. in [Well](../../E-R/master-data/Well.1.0.0.md), 
+   `Data.VerticalMeasurements[]` as  
+   [AbstractFacilityVerticalMeasurement](../../E-R/abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)._
+3. CRS: "unit is implicitly defined"; I'd say either identified, but rather 
+   "the unit is (explicitly?) defined by the CRS".  In any case, if we have the 
+   CRS object with full explicit definition available in SDU, one property would 
+   be it CS, which axes would have the unit.  If a more thin reference data with 
+   CRS Name, (codespace::)Code, ..., then it would be smart to also include 
+   "Unit" so it is easily accessible (as Energistics symbol assuming that is the 
+   SRN for units). CRS:Z-Elevation.  Need to land on Z-Height or Z-Elevation.  
+   In EPSG it is Height; I am not sure about ISO. The "E" for East and 
+   Elevation perhaps, or the potential confusion of a building elevation 
+   (the facade); though I admit as non-native English speaker I tend to use 
+   elevation meaning from the vertical reference surface.  Also conscious 
+   that drilling community used things like DFE, GLE commonly and they 
+   "sound good".
+   <br/>
+   **Thomas Gehrmann [SLB]:** _I replaced Elevation with Height to be EPSG-IOGP
+   consistent._
+4. the example shows bad practice with 10 decimal places for "X" and "Y" in 
+   original frame of reference  (3 is plenty  for storing projected coordinates 
+   in OSDU, 4 perhaps or some iterations when computing.  My argument is also 
+   that we should not increase internet traffic), but then normalized example 
+   in dega shows 2 and 0 decimal places.  Assuming these are WGS 84 lat,lon, 
+   we should store/show them to 8 decimal places (for mm), possibly 9; but 
+   not 15 as one often sees in geojson or so to absurd levels.  The engine 
+   should do this rounding, for anycrs format should recommend or force this.
+   The Data shows the XYZ, the "example in words" shows XYZ as numbers 
+   (normalized?) but I don't see the relation between them how they would 
+   have been normalized; should this not be a real example?
+   If it needs to be trackable how the normalization was done from original 
+   frame to new frame, then the CT must be recorded that was used 
+   (assuming no boundCRSs in OSDU).
+   <br/>
+   **Thomas Gehrmann [SLB]:** _Changed. The example is of course made up. It
+   is now the location of my home office in ED50 UTM31 in cm precision. 
+   I did not change the resolution of the converted values. 
+   I'd rather leave the rounding 
+   to the consumers. These values are coming out of the Geodesy API._
+5. in IOGP we had some discussions on PI.  We landed on 15 decimal places 
+   if I recall correctly.  I did not understand why but it was important 
+   somehow to WKT.  Your example for degree conversion uses 15 significant 
+   figures, 14 dp, which I am fine with - i just wondered if there was a 
+   standard for writing out pi in energistics or unit ABCD factors (and why 
+   use 15 figures if a double may be 15/16).
+   <br/>
+   **Thomas Gehrmann [SLB]:** _The 'standard' is practically given by 
+   the JSON serialization as controlled by the library in use. Typically
+   they do not round to avoid round-tripping issues.
+   The Energistics unit of measure catalog comes
+   with a symbolic `PI`; at some point you need to convert this into a number
+   to perform conversions. The current list can be found in 
+   [UnitOfMeasure](../../E-R/reference-data/UnitOfMeasure.1.0.0.md#reference-values-for-unitofmeasure100) 
+   (Please be patient while the large table loads.)
+   technically the JSON serialization uses a default precision._   
+6. Optimizations: certainly I support the notion of unitID and CRS_ID 
+   (and CT_ID) - these are very stable; and it can happen to have a custom 
+   ID for a unit (like we have "unknown" I believe for specific circumstance) 
+   or operators may have custom CRS - the ID is in my mind the way to go.  
+   For UnitID, I understand we use the Energistics as "hub" in the UoM service 
+   and use the Energistics symbol as ID, e.g., "ft[US]" as string to identify 
+   the thing that is "US survey foot" with certain ABCD factors to the base 
+   unit.  I was not sure if ID implied an integer or can be a string, and can 
+   then be energistics symbols?
+   <br/>
+   **Thomas Gehrmann [SLB]:**  _My assumption is that we use Energistics. The 
+   UnitOfMeasure catalog is extensible and it is very well possible to load the 
+   EPSG unit aliases._
+7. @Phil Summerfield [ExxonMobil] Low demand on ingestion.  I do like this, 
+   but it would be good to discuss. Typically we'd say it is required to have 
+   the CRS and coordinates checked before entering in a corporate database.  
+   OSDU seems opposite - put it all in a lake, tag it, and then have some 
+   protection against it being used. Maybe counting on other processes to fix 
+   the data ("enrichment"), but then certain other properties or information 
+   can be automated or used.  Is there no draft area, staging area? It seems 
+   concerning to me to just put data in, with adage garbage in, garbage out 
+   (though I can imagine applications that work fine analyzing a lot of data 
+   where 5% of locations is random, and still coming to a useful analysis; 
+   if we manage our operator data I'd require we know the accurate locations 
+   of our assets we are responsible for.  How does this work in OSDU?  is the 
+   phrase "low demand on ingestion" just a phrase, or a strong principle? 
+   Does it apply to coordinates of operator assets that have HSE implications?   
+   It might be helpful to have some examples here, as it reads a bit 
+   concerning - though I can see it if labeled clearly and prevented from 
+   being used until it is "enriched" - in my experience those "after processes" 
+   have a hard time to work; better to get it right first time, like software 
+   documentation, it generally does not get done after the program is 
+   written... Same for coordinate QC.
+   <br/>
+   **Thomas Gehrmann [SLB]:** _Please understand that there is a difference
+   between raw ingested records, which don't even comply with the OSDU entity
+   schemas, and OSDU entity schemas. These raw data will never be directly 
+   consumed by applications.
+   It is my understanding that the `ResourceCurationStatus`, which is part 
+   of **every** record, is used to filter out records not ready for consumption.
+   To enforce this we have two mechanisms, (1) to set up eventually automated
+   [quality management rules](DataQuality.md) 
+   and (2) role based entitlements. The latter is 
+   an initiative, which is still ongoing._
+1. Also potentially something to add to text on normalization or consider: 
+   is it possible that the ring orientation and "ring order" of multi polygons 
+   needs to be normalized, or the plotting order?  For example in a bin grid 
+   4 corner points are stored for a rectangle with the WPC, but not in a 
+   drawing order, but defining axis 1 as A>B and axis 2 as A>C, then the 
+   last point is complementing. During normalization and for visualization 
+   (if bin grids are visualized, I am not sure why except for a geodesist- 
+   I'd show the outline of the trace data) then during normalization the 
+   order would be changed probably (we do).
+   <br/>
+   **Thomas Gehrmann [SLB]:** _The ring order means something. And 
+   GeoJSON/AnyCrsGeoJSON has adopted the standard rule. The ABCD points in
+   [AbstractBinGrid](../../E-R/abstract/AbstractBinGrid.1.0.0.md) must 
+   conform to the same convention. This is according to the 
+   [correction to the GeoJSON standard rfc7946](https://www.rfc-editor.org/errata/rfc7946) 
+   "A linear ring MUST follow the right-hand rule 
+   with respect to the area it bounds, i.e., exterior rings are clockwise, 
+   and holes are counterclockwise."._
