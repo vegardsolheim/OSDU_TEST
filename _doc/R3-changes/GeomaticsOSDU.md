@@ -4,8 +4,8 @@
 
 # Geomatics OSDU 
 
-The [two Use Cases](https://opensdu.slack.com/files/ULQSRA3CK/F016UGV5QUT/geomaticsusecase.docx)
-(posted on Slack) are the foundation for this solution analysis. 
+The [two Use Cases](./_documents/GeomaticsUseCase.pdf)
+(originally posted on Slack) are the foundation for this solution analysis. 
 The proposal tries to sketch a short-term feasible implementation, which allows
 an iterative development towards a more ideal implementation addressing the desires of 
 the geomatics community.
