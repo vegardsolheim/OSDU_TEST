@@ -237,7 +237,8 @@ found mentioned in one of the `AbstractMetaItem` members in
       "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":3.14159265358979,\"c\":180.0,\"d\":0.0},\"symbol\":\"dega\",\"baseMeasurement\":{\"ancestry\":\"A\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "UnitOfMeasureID": "srn:<namespace>:reference-data/UnitOfMeasure:Energistics_UoM_dega:",
       "PropertyNames": [
-        "Azimuth"
+        "Azimuth",
+        "Dip"
       ]
     },
     {
