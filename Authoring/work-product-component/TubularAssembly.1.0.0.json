@@ -28,10 +28,6 @@
           "description": "In case of multi-nesting of assemblies, the 'point' is the Measured Depth of the top of the assembly though with PBRs the Suspension Point may not be the top.",
           "type": "number"
         },
-        "Source": {
-          "description": "The individual, company, state, or government agency designated as the source of information for this row.",
-          "type": "string"
-        },
         "ExpiryDate": {
           "description": "The date that the data in this row was no longer active or in effect.",
           "type": "string",
