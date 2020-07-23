@@ -5,6 +5,7 @@
 
 # DataQuality 
 A meaningful description of this DataQuality WorkProductComponent.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema DataQuality.1.0.0](../../Authoring/work-product-component/DataQuality.1.0.0.json)
 * Link to &rarr; [Generated Schema DataQuality.1.0.0](../../Generated/work-product-component/DataQuality.1.0.0.json)
  

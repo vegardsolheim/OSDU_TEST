@@ -138,10 +138,6 @@
               "description": "Identifier of the Assembly the component is taking part on.",
               "pattern": "^srn:<namespace>:work-product-component\\/TubularAssembly:[^:]+:[0-9]*$"
             },
-            "Source": {
-              "description": "The individual, company, state, or government agency designated as the source of information for this row.",
-              "type": "string"
-            },
             "ExpiryDate": {
               "description": "The date that the data in this row was no longer active or in effect.",
               "type": "string",

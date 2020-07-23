@@ -6,8 +6,8 @@
   "type": "object",
   "allOf": [
     {
-      "$ref": "../reference-data/AbstractReferenceType.1.0.0.json"
-    },
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    }
   ]
 }
 
