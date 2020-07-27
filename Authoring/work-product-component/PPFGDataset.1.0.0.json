@@ -82,7 +82,7 @@
             "type": "object",
             "properties": {
               "CurveID": {
-                "description": "The ID of the Well Log Curve",
+                "description": "The ID of the PPFG Curve",
                 "type": "string"
               },
               "PPFGCurve_MainFamilyID": {
