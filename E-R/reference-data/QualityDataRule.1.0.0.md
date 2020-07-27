@@ -5,6 +5,7 @@
 
 # QualityDataRule 
 Generic reference object quality rule
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema QualityDataRule.1.0.0](../../Authoring/reference-data/QualityDataRule.1.0.0.json)
 * Link to &rarr; [Generated Schema QualityDataRule.1.0.0](../../Generated/reference-data/QualityDataRule.1.0.0.json)
  
