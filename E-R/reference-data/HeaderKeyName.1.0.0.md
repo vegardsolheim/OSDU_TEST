@@ -75,30 +75,24 @@ Status: Published
 
 Name|Description
 -----|-----
-CMPX|X coordinate of bin center
-CMPY|Y coordinate of bin center
-SRCX|X coordinate of energy source
-SRCY|Y coordinate of energy source
+CDPX|X coordinate of bin center
+CDPY|Y coordinate of bin center
+SOUX|X coordinate of energy source
+SOUY|Y coordinate of energy source
 RECX|X coordinate of receiver
 RECY|Y coordinate of receiver
-CMP|Bin number for 2D
+RECELEV|Receiver elevation
+SOUELEV|Source ground elevation
+SOUZ|Source depth
+RECWATERZ|Receiver water depth
+SOUWATERZ|Source water depth
+CDP|Bin number for 2D
 SP|Shotpoint number
 INLINE|Inline coordinate of bin center
 CROSSLINE|Crossline coordinate of bin center
 XYSCALAR|Scalar for position coordinates
 ZSCALAR|Scalar for elevations
 SPSCALAR|Scalar for Shotpoint number
-NSAMP|Number of samples
-SAMPINT|Sample interval
-STARTTIME|The time associated with the first sample, often the delay recording time.
-TIMEDATUM|Elevation at zero time, usually referenced to MSL.
-RECELEV|Receiver elevation
-SRCELEV|Source ground elevation
-SRCZ|Source depth
-RECWATERZ|Receiver water depth
-SRCWATERZ|Source water depth
-DATUMELEVSRC|Elevation of vertical datum at source, referenced to geodetic dataum of CRS
-DATUMELEVREC|Elevation of vertical datum at receiver, referenced to geodetic dataum of CRS
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -110,3 +104,6 @@ DATUMELEVREC|Elevation of vertical datum at receiver, referenced to geodetic dat
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+# Copyright Notice
+_**Copyright 2020, The Open Group**_ <br/>
+_Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

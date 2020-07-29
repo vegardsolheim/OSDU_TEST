@@ -77,17 +77,10 @@ Name|Description
 -----|-----
 INT|Signed two&#x27;s complement integer
 UINT|Unsigned integer
-IEEE_FLOAT|IEEE Floating point
+FLOAT|IEEE Floating point
 IBM_FLOAT|IBM Floating point
-ASCII|ASCII character (only - cannot represent additional unicodes)
+ASCII|ASCII character
 EBCDIC|EBCDIC character
-UTF-8|Unicode character of 1-4 bytes
-UTF-16|Unicode character of 2 or 4 bytes
-UTF-32|Unicode character of 4 bytes
-UCS-2|Universal character of 2 bytes
-NATIVE|Word format is non-standard but follows the rules of the file&#x27;s format specification and is deduced from context
-FIXED_POINT_GAIN|Fixed point using one byte to hold binary gain values.
-FIXED_POINT|Signed integer using a sign bit
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -99,3 +92,6 @@ FIXED_POINT|Signed integer using a sign bit
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+# Copyright Notice
+_**Copyright 2020, The Open Group**_ <br/>
+_Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._
