@@ -73,12 +73,11 @@ Data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractRefer
 Status: Published
 
 
-Name|Description
------|-----
-Seismic Acquisition|A type of business project that deploys resources to the field to record seismic data.
-Seismic Processing|A type of business project which manages the creation of processed seismic work products.
-Seismic 3D Interpretation|A collection of trace datasets with a common bin grid that are important for interpretation and which may capture the archiving of a master or authorized project activity.
-Seismic 2D Interpretation|A collection of logical processed lines and associated trace datasets that represent an important and uniform set for interpretation and which may capture the archiving of a master or authorized project activity.
+Name
+-----
+Seismic Acquisition
+Seismic Processing
+Seismic Interpretation
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -90,3 +89,6 @@ Seismic 2D Interpretation|A collection of logical processed lines and associated
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+# Copyright Notice
+_**Copyright 2020, The Open Group**_ <br/>
+_Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

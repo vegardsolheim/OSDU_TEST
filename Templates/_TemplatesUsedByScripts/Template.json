@@ -1,4 +1,5 @@
 {
+  "x-osdu-license": "",
   "$id": "https://schema.osdu.opengroup.org/json/$$group-type-folder$$/$$EntityType$$.$$version$$.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "$$EntityType$$",

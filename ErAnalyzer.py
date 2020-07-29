@@ -441,6 +441,10 @@ class Report(object):
             lines.append('![{}]({})'.format(entity, png))
             lines.append(' ')
             self.__back_to_overview(lines)
+        lines.append('# Copyright Notice')
+        license_text = schema.get(Constants.LICENSE_KEY, 'Error retrieving license text.').split('\\n')
+        lines.append('_**{}**_ <br/>'.format(license_text[0].strip()))
+        lines.append('_{}_'.format(license_text[-1].strip()))
         Report.__save_md(lines, md_path)
 
     def __report_type_meta(self, entity: str) -> list:
