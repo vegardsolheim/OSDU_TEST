@@ -81,6 +81,10 @@
           "items": {
             "type": "object",
             "properties": {
+              "CurveID": {
+                "description": "The ID of the PPFG Curve",
+                "type": "string"
+              },
               "PPFGCurve_MainFamilyID": {
                 "type": "string",
                 "description": "ID of the Main Family Type - which is the Geological Physical Quantity measured - Pore Pressure",

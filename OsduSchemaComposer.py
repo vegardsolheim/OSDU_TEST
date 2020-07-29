@@ -7,6 +7,7 @@ import uuid
 import re
 import pathlib
 import openpyxl
+import datetime
 from typing import Union
 # noinspection PyPackageRequirements
 from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
@@ -26,6 +27,8 @@ class Constants(object):
     ER_FOLDER = ['E-R']
     DIAGRAMS_FOLDER = '_diagrams'
     RESOURCES = 'AbstractResource.json'
+    LICENSE_TEXT = 'License.txt'
+    LICENSE_KEY = 'x-osdu-license'
     GROUP_TYPES = [
         'master-data',
         'work-product',
@@ -201,8 +204,8 @@ class Utility(object):
         return name
 
     @staticmethod
-    def get_template_path(name, script=False):
-        if not name.endswith(Constants.JSON_EXTENSION):
+    def get_template_path(name, script=False, ignore_extension=False):
+        if not name.endswith(Constants.JSON_EXTENSION) and not ignore_extension:
             name += Constants.JSON_EXTENSION
         if script:
             dir_parts = Constants.SCRIPTS_TEMPLATES_FOLDER
@@ -791,6 +794,16 @@ class ExcelProposalParser(object):
                     self.import_from_sheet(prp_dict[n][Constants.ITEMS], rfo)
                 else:
                     self.__add_array_properties(n, prp_dict[n][Constants.ITEMS])
+                    self.__set_decorators(p, prp_dict[n])
+
+    def __set_decorators(self, p: dict, prp_dict: dict):
+        proposal = ProposalRecord(p, self.__validate_inclusion, self.spell)
+        if proposal.example:
+            prp_dict[Constants.EXAMPLE] = proposal.example
+        if proposal.is_derived:
+            prp_dict[Constants.OSDU_DERIVED_TAG] = True
+        if not proposal.is_indexed:
+            prp_dict[Constants.OSDU_SKIP_INDEXING_TAG] = True
 
     def __is_nested(self, p):
         if isinstance(p, ProposalRecord):
@@ -819,7 +832,7 @@ class ExcelProposalParser(object):
 
     def __add_array_member(self, prefix, p, prp_dict):
         proposal = ProposalRecord(p, self.__validate_inclusion, self.spell)
-        if proposal.is_valid() and proposal.name and prefix in proposal.name:
+        if proposal.is_valid() and proposal.name and (prefix in proposal.name or proposal.name in prefix):
             if proposal.type in self.PRIMITIVES:
                 properties = prp_dict.get(Constants.PROPERTIES, dict())
                 if proposal.type == Constants.OBJECT \
@@ -828,7 +841,7 @@ class ExcelProposalParser(object):
                 else:
                     self.__create_array_item_property_member(properties, proposal, prp_dict)
             elif proposal.type == Constants.ARRAY:
-                Logger.log_error_or_warning('Warning {}: nested arrays not yet supported'.format(self.current_workbook))
+                proposal.create_pattern_or_dollar_ref(proposal.item_name, p, None, prp_dict)
 
     def __create_array_item_property_member(self, properties, proposal, prp_dict):
         prp_dict[Constants.PROPERTIES] = properties
@@ -966,13 +979,14 @@ class OsduSchemaComposer(object):
         self.assert_file_name_uniqueness()
         self.entity_dependencies = dict()
         self.example_matches = self.__get_fixed_example_matches()
+        self.license_text = 'Error: License text not loaded'
         # load template and abstract resources
         self.schema = dict()
         self.type_repo = dict()
         self.type_manifests = list()
         self.template_schema = Utility.load_json(Utility.get_template_path(Constants.TEMPLATE, True))
         self.resources = Utility.load_json(Utility.get_template_path(Constants.RESOURCES, True))
-
+        self.__set_license_text()
         self.do_one = arguments.e is not None
         if self.do_one:
             all_files = list()
@@ -991,7 +1005,7 @@ class OsduSchemaComposer(object):
                 Logger.error_abort('Essential properties are missing in the schema: {}'.format(path))
             if self.__chase_dependencies():
                 if self.entity_info.entity_type.startswith('Abstract'):
-                    self.schema = self.raw_schema  # leave it untouched
+                    self.__customize_abstract()
                 else:
                     self.__customize()
                     self.__add_resources()
@@ -1010,6 +1024,19 @@ class OsduSchemaComposer(object):
         self.__save_type_repo()
         Logger.report()
         self.spell.export()
+
+    def __customize_abstract(self):
+        self.schema = {Constants.LICENSE_KEY: self.license_text}
+        for k, v in self.raw_schema.items():  # leave it untouched
+            self.schema[k] = v
+
+    def __set_license_text(self):
+        license_txt = Utility.get_template_path(Constants.LICENSE_TEXT, True, ignore_extension=True)
+        with open(license_txt, "r", encoding='utf-8') as text_file:
+            license_text = text_file.readlines()
+        year = str(datetime.date.today().year)
+        self.license_text = license_text[0].replace('YYYY', year)
+        self.template_schema[Constants.LICENSE_KEY] = self.license_text
 
     def __register_type(self, target):
         if self.entity_info.group_type != Constants.ABSTRACT:

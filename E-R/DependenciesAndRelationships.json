@@ -751,6 +751,22 @@
       }
     ]
   },
+  "ActualIndicatorType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ActualIndicatorType",
+    "group": "reference-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "Agreement.1.0.0": {
     "dependencies": [],
     "entity_name": "Agreement",

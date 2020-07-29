@@ -28,10 +28,6 @@
           "description": "In case of multi-nesting of assemblies, the 'point' is the Measured Depth of the top of the assembly though with PBRs the Suspension Point may not be the top.",
           "type": "number"
         },
-        "Source": {
-          "description": "The individual, company, state, or government agency designated as the source of information for this row.",
-          "type": "string"
-        },
         "ExpiryDate": {
           "description": "The date that the data in this row was no longer active or in effect.",
           "type": "string",
@@ -83,10 +79,10 @@
           "description": "Indicates if the Assembly is activated or not",
           "type": "boolean"
         },
-        "ActualIndicator": {
-          "description": "Indicates if the Assembly is planned or concrete.",
+        "ActualIndicatorId": {
+          "description": "Id to the reference object that indicates if the Assembly is planned, concrete or any other relevant status.",
           "type": "string",
-          "pattern": "^PLANNED|ACTUAL$"
+          "pattern": "^srn:<namespace>:reference-data\\/ActualIndicatorType:[^:]+:[0-9]*$"
         },
         "TubularDirection": {
           "description": "Defines whether the sequence of child tubular components runs either top to bottom, or bottom to top.",
