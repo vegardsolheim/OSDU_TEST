@@ -1,0 +1,104 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/<Some>GenericEntity.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "<Some>GenericEntity",
+  "description": "A meaningful description of this <Some>GenericEntity.",
+  "type": "object",
+  "properties": {
+
+{
+  "LegalTagDto": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string",
+        "example": "Slb-Private-EHCData",
+        "description": "The name of the LegalTag."
+      },
+      "description": {
+        "type": "string",
+        "description": "The description of the LegalTag."
+      },
+      "properties": {
+        "type": "object",
+        "required": [
+          "contractId",
+          "countryOfOrigin",
+          "dataType",
+          "exportClassification",
+          "originator",
+          "personalData",
+          "securityClassification"
+        ],
+        "properties": {
+          "countryOfOrigin": {
+            "type": "array",
+            "example": "US",
+            "description": "The ISO Alpha 2 country code(s) of where the data relates to.",
+            "items": {
+              "type": "string"
+            }
+          },
+          "contractId": {
+            "type": "string",
+            "example": "No Contract Related",
+            "description": "The Id of the physical contract associated with the data being ingested."
+          },
+          "expirationDate": {
+            "type": "string",
+            "example": "2025-12-25T00:00:00.000Z",
+            "description": "The optional expiration date of the contract in the format YYYY-MM-DD"
+          },
+          "originator": {
+            "type": "string",
+            "example": "Schlumberger",
+            "description": "The company who owns the data."
+          },
+          "dataType": {
+            "type": "string",
+            "example": "Third Party Data",
+            "description": "The type of data being ingested."
+          },
+          "securityClassification": {
+            "type": "string",
+            "example": "Private",
+            "description": "The security classification of the data."
+          },
+          "personalData": {
+            "type": "string",
+            "example": "No Personal Data",
+            "description": "Whether the data contains any personally identifiable data."
+          },
+          "exportClassification": {
+            "type": "string",
+            "example": "EAR99",
+            "description": "The ECCN value of the data if one applies."
+          }
+        },
+        "description": "LegalTag properties"
+      }
+    },
+    "description": "Represents a single LegalTag.",
+    "example": {
+      "name": "public-usa-dataset-1",
+      "description": "A LegalTag used for demonstration purposes.",
+      "properties": {
+        "countryOfOrigin": [
+          "US"
+        ],
+        "contractId": "No Contract Related",
+        "expirationDate": "2099-01-01T00:00:00.000Z",
+        "originator": "SLB",
+        "dataType": "Public Domain Data",
+        "securityClassification": "Public",
+        "personalData": "No Personal Data",
+        "exportClassification": "Not - Technical Data"
+      }
+    }
+  }
+}
+
+
+  },
+  "required": []
+}
