@@ -2,7 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/CoordinateReferenceSystem.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "CoordinateReferenceSystem",
-  "description": "Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, EPSG standard number is available via the   \"description\": \"Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents.",
+  "description": "Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents.",
   "type": "object",
   "allOf": [
     {
@@ -43,33 +43,33 @@
           "title": "CRS Type",
           "description": "The type of coordinate reference system. This is an enumeration of concrete sub-types.",
           "enum": [
-            "BoundCoordRefSystem",
-            "CompoundCoordRefSystem",
-            "DerivedCoordRefSystem",
-            "EngineeringCoordRefSystem",
-            "GeodeticCoordRefSystem",
-            "ProjectedCoordRefSystem",
-            "VerticalCoordRefSystem"
+            "BoundCRS",
+            "CompoundCRS",
+            "DerivedCRS",
+            "EngineeringCRS",
+            "GeodeticCRS",
+            "ProjectedCRS",
+            "VerticalCRS"
           ]
         },
-        "HorizontalCrs": {
+        "HorizontalCRS": {
           "title": "Horizontal CRS",
-          "description": "The horizontal CRS reference of a CompoundCoordRefSystem. Only populated for CoordinateReferenceSystemType==CompoundCoordRefSystem.",
+          "description": "The horizontal CRS reference of a CompoundCRS. Only populated for CoordinateReferenceSystemType==CompoundCRS.",
           "type": "object",
           "properties": {
             "AuthorityCode": {
-              "title": "Authority Code",
+              "title": "Horizontal CRS Authority Code",
               "description": "The HorizontalCrs authority code, corresponding to the ISO19111 ID and 'projjson' id.",
               "type": "object",
               "properties": {
                 "Authority": {
-                  "title": "Authority",
+                  "title": "Horizontal CRS Authority",
                   "description": "The authority governing the 'Code'.",
                   "type": "string",
                   "example": "EPSG"
                 },
                 "Code": {
-                  "title": "Code",
+                  "title": "Horizontal CRS Code",
                   "description": "The code assigned by the 'Authority'.",
                   "type": "integer",
                   "format": "int32",
@@ -83,8 +83,8 @@
               "description": "The name of the HorizontalCrs.",
               "example": "WGS 84 / UTM zone 15N"
             },
-            "HorizontalCrsID": {
-              "title": "Horizontal CRS ID",
+            "HorizontalCRSID": {
+              "title": "Horizontal CRS Reference",
               "type": "string",
               "description": "The relationship to the HorizontalCrs.",
               "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
@@ -92,24 +92,24 @@
             }
           }
         },
-        "VerticalCrs": {
+        "VerticalCRS": {
           "title": "Vertical CRS",
-          "description": "The vertical CRS reference of a CompoundCoordRefSystem. Only populated for CoordinateReferenceSystemType==CompoundCoordRefSystem.",
+          "description": "The vertical CRS reference of a CompoundCRS. Only populated for CoordinateReferenceSystemType==CompoundCRS.",
           "type": "object",
           "properties": {
             "AuthorityCode": {
-              "title": "Authority Code",
+              "title": "Vertical CRS Authority Code",
               "description": "The VerticalCrs authority code, corresponding to the ISO19111 ID and 'projjson' id.",
               "type": "object",
               "properties": {
                 "Authority": {
-                  "title": "Authority",
+                  "title": "Vertical CRS Authority",
                   "description": "The authority governing the 'Code'.",
                   "type": "string",
                   "example": "EPSG"
                 },
                 "Code": {
-                  "title": "Code",
+                  "title": "Vertical CRS Code",
                   "description": "The code assigned by the 'Authority'.",
                   "type": "integer",
                   "format": "int32",
@@ -123,8 +123,8 @@
               "description": "The name of the VerticalCrs.",
               "example": "Mean Sea Level"
             },
-            "VerticalCrsID": {
-              "title": "Vertical CRS ID",
+            "VerticalCRSID": {
+              "title": "Vertical CRS Reference",
               "type": "string",
               "description": "The relationship to the VerticalCrs.",
               "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
@@ -134,22 +134,22 @@
         },
         "Transformation": {
           "title": "Bound Transformation",
-          "description": "The Transformation bound to the BaseCRS in a BoundCoordRefSystem. Only populated for CoordinateReferenceSystemType==BoundCoordRefSystem.",
+          "description": "The Transformation bound to the BaseCRS in a BoundCRS. Only populated for CoordinateReferenceSystemType==BoundCRS.",
           "type": "object",
           "properties": {
             "AuthorityCode": {
-              "title": "Authority Code",
+              "title": "Transformation Authority Code",
               "description": "The Transformation authority code, corresponding to the ISO19111 ID and 'projjson' id.",
               "type": "object",
               "properties": {
                 "Authority": {
-                  "title": "Authority",
+                  "title": "Transformation Authority",
                   "description": "The authority governing the 'Code'.",
                   "type": "string",
                   "example": "EPSG"
                 },
                 "Code": {
-                  "title": "Code",
+                  "title": "Transformation Code",
                   "description": "The code assigned by the 'Authority'.",
                   "type": "integer",
                   "format": "int32",
@@ -167,22 +167,22 @@
         },
         "Datum": {
           "title": "Datum",
-          "description": "The datum of a this CoordRefSystem. Only populated for CoordinateReferenceSystemType in [GeographicCoordRefSystem, VerticalCoordRefSystem, EngineeringCoordRefSystem].",
+          "description": "The datum of a this CRS. Only populated for CoordinateReferenceSystemType in [GeographicCRS, VerticalCRS, EngineeringCRS].",
           "type": "object",
           "properties": {
             "AuthorityCode": {
-              "title": "Authority Code",
+              "title": "Datum Authority Code",
               "description": "The Datum authority code, corresponding to the ISO19111 ID and 'projjson' id.",
               "type": "object",
               "properties": {
                 "Authority": {
-                  "title": "Authority",
+                  "title": "Datum Authority",
                   "description": "The authority governing the 'Code'.",
                   "type": "string",
                   "example": "EPSG"
                 },
                 "Code": {
-                  "title": "Code",
+                  "title": "Datum Code",
                   "description": "The code assigned by the 'Authority'.",
                   "type": "integer",
                   "format": "int32",
@@ -199,22 +199,22 @@
         },
         "DatumEnsemble": {
           "title": "DatumEnsemble",
-          "description": "The DatumEnsemble for the CoordRefSystem's datum. Only populated for GeographicCoordRefSystem.",
+          "description": "The DatumEnsemble for the CRS's datum. Only populated for GeographicCRS.",
           "type": "object",
           "properties": {
             "AuthorityCode": {
-              "title": "Authority Code",
+              "title": "DatumEnsemble Authority Code",
               "description": "The DatumEnsemble authority code, corresponding to the ISO19111 ID and 'projjson' id.",
               "type": "object",
               "properties": {
                 "Authority": {
-                  "title": "Authority",
+                  "title": "DatumEnsemble Authority",
                   "description": "The authority governing the 'Code'.",
                   "type": "string",
                   "example": "EPSG"
                 },
                 "Code": {
-                  "title": "Code",
+                  "title": "DatumEnsemble Code",
                   "description": "The code assigned by the 'Authority'.",
                   "type": "integer",
                   "format": "int32",
@@ -232,40 +232,55 @@
         },
         "Projection": {
           "title": "Projection",
-          "description": "The projection of a ProjectedCoordRefSystem. Only populated for CoordinateReferenceSystemType==ProjectedCoordRefSystem.",
-          "type": "object",
-          "properties": {
-            "Code": {
-              "title": "Projection Code",
-              "type": "integer",
-              "format": "int32",
-              "description": "Projection code number."
-            },
-            "Name": {
-              "title": "Projection Name.",
-              "type": "string",
-              "description": "The name of the projection."
-            }
-          }
-        },
-        "BaseCoordRefSystem": {
-          "title": "Base CRS",
-          "description": "The base geographic CRS of this projected CRS. Only populated for CoordinateReferenceSystemType==ProjectedCoordRefSystem.",
+          "description": "The projection of a ProjectedCRS. Only populated for CoordinateReferenceSystemType==ProjectedCRS.",
           "type": "object",
           "properties": {
             "AuthorityCode": {
-              "title": "Authority Code",
-              "description": "The BaseCoordRefSystem authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+              "title": "Projection Authority Code",
+              "description": "The DatumEnsemble authority code, corresponding to the ISO19111 ID and 'projjson' id.",
               "type": "object",
               "properties": {
                 "Authority": {
-                  "title": "Authority",
+                  "title": "Projection Authority",
                   "description": "The authority governing the 'Code'.",
                   "type": "string",
                   "example": "EPSG"
                 },
                 "Code": {
-                  "title": "Code",
+                  "title": "Projection Code",
+                  "description": "The code assigned by the 'Authority'.",
+                  "type": "integer",
+                  "format": "int32",
+                  "example": 16031
+                }
+              }
+            },
+            "Name": {
+              "title": "Projection Name.",
+              "type": "string",
+              "description": "The name of the projection.",
+              "example": "UTM zone 31N"
+            }
+          }
+        },
+        "BaseCRS": {
+          "title": "Base CRS",
+          "description": "The base geographic CRS of this projected CRS. Only populated for CoordinateReferenceSystemType==ProjectedCRS.",
+          "type": "object",
+          "properties": {
+            "AuthorityCode": {
+              "title": "Base CRS Authority Code",
+              "description": "The BaseCRS authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+              "type": "object",
+              "properties": {
+                "Authority": {
+                  "title": "Base CRS Authority",
+                  "description": "The authority governing the 'Code'.",
+                  "type": "string",
+                  "example": "EPSG"
+                },
+                "Code": {
+                  "title": "Base CRS Code",
                   "description": "The code assigned by the 'Authority'.",
                   "type": "integer",
                   "format": "int32",
@@ -279,33 +294,33 @@
               "description": "The name of the base CRS.",
               "example": "ED50"
             },
-            "BaseCoordRefSystemID": {
-              "title": "BaseCoordRefSystem ID",
+            "BaseCRSID": {
+              "title": "BaseCRS Reference",
               "type": "string",
-              "description": "The relationship to the BaseCoordRefSystem.",
+              "description": "The relationship to the BaseCRS.",
               "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
               "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCrs_EPSG_4230:"
             }
           }
         },
-        "SourceCoordRefSystem": {
+        "SourceCRS": {
           "title": "Source CRS",
-          "description": "The source CRS of a BoundCoordRefSystem. Only populated for CoordinateReferenceSystemType==BoundCoordRefSystem.",
+          "description": "The source CRS of a BoundCRS. Only populated for CoordinateReferenceSystemType==BoundCRS.",
           "type": "object",
           "properties": {
             "AuthorityCode": {
-              "title": "Authority Code",
-              "description": "The SourceCoordRefSystem authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+              "title": "Source CRS Authority Code",
+              "description": "The SourceCRS authority code, corresponding to the ISO19111 ID and 'projjson' id.",
               "type": "object",
               "properties": {
                 "Authority": {
-                  "title": "Authority",
+                  "title": "Source CRS Authority",
                   "description": "The authority governing the 'Code'.",
                   "type": "string",
                   "example": "EPSG"
                 },
                 "Code": {
-                  "title": "Code",
+                  "title": "Source CRS Code",
                   "description": "The code assigned by the 'Authority'.",
                   "type": "integer",
                   "format": "int32",
@@ -314,13 +329,13 @@
               }
             },
             "Name": {
-              "title": "Base CRS Name.",
+              "title": "Source CRS Name.",
               "type": "string",
-              "description": "The name of the base CRS.",
+              "description": "The name of the Source CRS.",
               "example": "ED50 / UTM zone 31N"
             },
-            "SourceCoordRefSystemID": {
-              "title": "SourceCoordRefSystem ID",
+            "SourceCRSID": {
+              "title": "Source CRS Reference",
               "type": "string",
               "description": "The relationship to the source CoordinateRefSystem.",
               "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
@@ -328,24 +343,24 @@
             }
           }
         },
-        "TargetCoordRefSystem": {
+        "TargetCRS": {
           "title": "Target CRS",
-          "description": "The target CRS of this bound CRS. Only populated for CoordinateReferenceSystemType==BoundCoordRefSystem.",
+          "description": "The target CRS of this bound CRS. Only populated for CoordinateReferenceSystemType==BoundCRS.",
           "type": "object",
           "properties": {
             "AuthorityCode": {
-              "title": "Authority Code",
-              "description": "The TargetCoordRefSystem authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+              "title": "Target CRS Authority Code",
+              "description": "The TargetCRS authority code, corresponding to the ISO19111 ID and 'projjson' id.",
               "type": "object",
               "properties": {
                 "Authority": {
-                  "title": "Authority",
+                  "title": "Target CRS Authority",
                   "description": "The authority governing the 'Code'.",
                   "type": "string",
                   "example": "EPSG"
                 },
                 "Code": {
-                  "title": "Code",
+                  "title": "Target CRS Code",
                   "description": "The code assigned by the 'Authority'.",
                   "type": "integer",
                   "format": "int32",
@@ -354,162 +369,166 @@
               }
             },
             "Name": {
-              "title": "Base CRS Name.",
+              "title": "Target CRS Name.",
               "type": "string",
               "description": "The name of the base CRS.",
               "example": "WGS 84"
             },
-            "TargetCoordRefSystemID": {
-              "title": "TargetCoordRefSystem ID",
+            "TargetCRSID": {
+              "title": "Target CRS Reference",
               "type": "string",
-              "description": "The relationship to the TargetCoordRefSystem.",
+              "description": "The relationship to the TargetCRS.",
               "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
               "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCrs_EPSG_4326:"
             }
           }
         },
-        "Usage": {
-          "title": "Usage",
+        "Usages": {
+          "title": "Usages",
           "description": "Contextual information about scope and extent/area of use.",
-          "type": "object",
-          "properties": {
-            "AuthorityCode": {
-              "title": "Authority Code",
-              "description": "The Usage authority code, corresponding to the ISO19111 ID and 'projjson' id.",
-              "type": "object",
-              "properties": {
-                "Authority": {
-                  "title": "Authority",
-                  "description": "The authority governing the 'Code'.",
-                  "type": "string",
-                  "example": "EPSG"
-                },
-                "Code": {
-                  "title": "Code",
-                  "description": "The code assigned by the 'Authority'.",
-                  "type": "integer",
-                  "format": "int32",
-                  "example": 6394
-                }
-              }
-            },
-            "Name": {
-              "title": "Usage Name.",
-              "type": "string",
-              "description": "The name of the Usage.",
-              "example": "Europe - 0°E to 6°E and ED50 by country"
-            },
-            "Extent": {
-              "title": "Extent",
-              "description": "Extent or area of use information.",
-              "type": "object",
-              "properties": {
-                "AuthorityCode": {
-                  "title": "Authority Code",
-                  "description": "The Extent authority code, corresponding to the ISO19111 ID and 'projjson' id.",
-                  "type": "object",
-                  "properties": {
-                    "Authority": {
-                      "title": "Authority",
-                      "description": "The authority governing the 'Code'.",
-                      "type": "string",
-                      "example": "EPSG"
-                    },
-                    "Code": {
-                      "title": "Code",
-                      "description": "The code assigned by the 'Authority'.",
-                      "type": "integer",
-                      "format": "int32",
-                      "example": 1634
-                    }
+          "type": "array",
+          "items": {
+            "title": "Usage",
+            "description": "Scope and extent information about the described transformation.",
+            "type": "object",
+            "properties": {
+              "AuthorityCode": {
+                "title": "Usage Authority Code",
+                "description": "The Usage authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+                "type": "object",
+                "properties": {
+                  "Authority": {
+                    "title": "Usage Authority",
+                    "description": "The authority governing the 'Code'.",
+                    "type": "string",
+                    "example": "EPSG"
+                  },
+                  "Code": {
+                    "title": "Usage Code",
+                    "description": "The code assigned by the 'Authority'.",
+                    "type": "integer",
+                    "format": "int32",
+                    "example": 6394
                   }
-                },
-                "Name": {
-                  "title": "Extent Name.",
-                  "type": "string",
-                  "description": "The name of the Extent.",
-                  "example": "Europe - 0°E to 6°E and ED50 by country"
-                },
-                "Description": {},
-                "BoundingBoxSouthBoundLatitude": {
-                  "title": "South Latitude",
-                  "description": "Southern latitude limit of the bounding box in degrees based on WGS 84",
-                  "type": "number",
-                  "example": 38.56
-                },
-                "BoundingBoxWestBoundLongitude": {
-                  "title": "Wast Longitude",
-                  "description": "Western latitude limit of the bounding box in degrees based on WGS 84",
-                  "type": "number",
-                  "example": 0.0
-                },
-                "BoundingBoxEastBoundLongitude": {
-                  "title": "East Longitude",
-                  "description": "Eastern latitude limit of the bounding box in degrees based on WGS 84",
-                  "type": "number",
-                  "example": 6.01
-                },
-                "BoundingBoxNorthBoundLatitude": {
-                  "title": "North Latitude",
-                  "description": "Northern latitude limit of the bounding box in degrees based on WGS 84",
-                  "type": "number",
-                  "example": 82.41
                 }
-              }
-            },
-            "Scope": {
-              "title": "Scope",
-              "description": "",
-              "type": "object",
-              "properties": {
-                "AuthorityCode": {
-                  "title": "Authority Code",
-                  "description": "The Scope authority code, corresponding to the ISO19111 ID and 'projjson' id.",
-                  "type": "object",
-                  "properties": {
-                    "Authority": {
-                      "title": "Authority",
-                      "description": "The authority governing the 'Code'.",
-                      "type": "string",
-                      "example": "EPSG"
-                    },
-                    "Code": {
-                      "title": "Code",
-                      "description": "The code assigned by the 'Authority'.",
-                      "type": "integer",
-                      "format": "int32",
-                      "example": 1142
+              },
+              "Name": {
+                "title": "Usage Name.",
+                "type": "string",
+                "description": "The name of the Usage.",
+                "example": "Europe - 0°E to 6°E and ED50 by country"
+              },
+              "Extent": {
+                "title": "Extent",
+                "description": "Extent or area of use information.",
+                "type": "object",
+                "properties": {
+                  "AuthorityCode": {
+                    "title": "Extent Authority Code",
+                    "description": "The Extent authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+                    "type": "object",
+                    "properties": {
+                      "Authority": {
+                        "title": "Extent Authority",
+                        "description": "The authority governing the 'Code'.",
+                        "type": "string",
+                        "example": "EPSG"
+                      },
+                      "Code": {
+                        "title": "Extent Code",
+                        "description": "The code assigned by the 'Authority'.",
+                        "type": "integer",
+                        "format": "int32",
+                        "example": 1634
+                      }
                     }
+                  },
+                  "Name": {
+                    "title": "Extent Name.",
+                    "type": "string",
+                    "description": "The name of the Extent.",
+                    "example": "Europe - 0°E to 6°E and ED50 by country"
+                  },
+                  "BoundingBoxSouthBoundLatitude": {
+                    "title": "South Latitude",
+                    "description": "Southern latitude limit of the bounding box in degrees based on WGS 84",
+                    "type": "number",
+                    "example": 38.56
+                  },
+                  "BoundingBoxWestBoundLongitude": {
+                    "title": "West Longitude",
+                    "description": "Western latitude limit of the bounding box in degrees based on WGS 84",
+                    "type": "number",
+                    "example": 0.0
+                  },
+                  "BoundingBoxEastBoundLongitude": {
+                    "title": "East Longitude",
+                    "description": "Eastern latitude limit of the bounding box in degrees based on WGS 84",
+                    "type": "number",
+                    "example": 6.01
+                  },
+                  "BoundingBoxNorthBoundLatitude": {
+                    "title": "North Latitude",
+                    "description": "Northern latitude limit of the bounding box in degrees based on WGS 84",
+                    "type": "number",
+                    "example": 82.41
                   }
-                },
-                "Name": {
-                  "title": "Scope Name.",
-                  "type": "string",
-                  "description": "The name of the Scope.",
-                  "example": "Engineering survey, topographic mapping."
+                }
+              },
+              "Scope": {
+                "title": "Scope",
+                "description": "",
+                "type": "object",
+                "properties": {
+                  "AuthorityCode": {
+                    "title": "Scope Authority Code",
+                    "description": "The Scope authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+                    "type": "object",
+                    "properties": {
+                      "Authority": {
+                        "title": "Scope Authority",
+                        "description": "The authority governing the 'Code'.",
+                        "type": "string",
+                        "example": "EPSG"
+                      },
+                      "Code": {
+                        "title": "Scope Code",
+                        "description": "The code assigned by the 'Authority'.",
+                        "type": "integer",
+                        "format": "int32",
+                        "example": 1142
+                      }
+                    }
+                  },
+                  "Name": {
+                    "title": "Scope Name.",
+                    "type": "string",
+                    "description": "The name of the Scope.",
+                    "example": "Engineering survey, topographic mapping."
+                  }
                 }
               }
             }
           }
         },
-        "CoordSystem": {
+        "CoordinateSystem": {
           "title": "Coordinate System",
           "description": "The coordinate system defining the dimension and individual axes used by the CRS.",
           "type": "object",
           "properties": {
             "AuthorityCode": {
-              "title": "Authority Code",
+              "title": "CoordinateSystem Authority Code",
               "description": "The CoordSys authority code, corresponding to the ISO19111 ID and 'projjson' id.",
               "type": "object",
               "properties": {
                 "Authority": {
-                  "title": "Authority",
+                  "title": "CoordinateSystem Authority",
                   "description": "The authority governing the 'Code'.",
                   "type": "string",
                   "example": "EPSG"
                 },
                 "Code": {
-                  "title": "Code",
+                  "title": "CoordinateSystem Code",
                   "description": "The code assigned by the 'Authority'.",
                   "type": "integer",
                   "format": "int32",
