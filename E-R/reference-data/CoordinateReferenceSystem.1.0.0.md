@@ -130,11 +130,3 @@ Data.PersistableReference| |string|optional|Persistable Reference|Used for expor
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram CoordinateReferenceSystem
- 
-![CoordinateReferenceSystem.1.0.0](../_diagrams/reference-data/CoordinateReferenceSystem.1.0.0.png)
- 
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
