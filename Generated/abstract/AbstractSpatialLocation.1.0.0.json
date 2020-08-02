@@ -37,14 +37,28 @@
         "type": "string"
       }
     },
-    "OriginalCoordinates": {
-      "description": "The original location (Point, MultiPoint, LineString, MultiLineString, Polygon or MultiPolygon).",
-      "$ref": "AbstractAnyCrsFeatureCollection.1.0.0.json"
+    "AsIngestedCoordinates": {
+      "title": "As Ingested Coordinates",
+      "description": "The original or 'as ingested' coordinates (Point, MultiPoint, LineString, MultiLineString, Polygon or MultiPolygon). The data structure is similar to GeoJSON FeatureCollection, however in a CRS context explicitly defined within the AbstractAnyCrsFeatureCollection.",
+      "$ref": "AbstractAnyCrsFeatureCollection.1.0.0.json",
+      "x-osdu-frame-of-reference": "CRS:"
     },
     "Wgs84Coordinates": {
-      "description": "The normalized coordinates (Point, MultiPoint, LineString, MultiLineString, Polygon or MultiPolygon) based on WGS 84 (EPSG:4326 for 2-dimensional coordinates, EPSG:4979 for 3-dimensional coordinates).",
-      "$comment": "https://geojson.org/schema/FeatureCollection.json",
+      "title": "WGS 84 Coordinates",
+      "description": "The normalized coordinates (Point, MultiPoint, LineString, MultiLineString, Polygon or MultiPolygon) based on WGS 84 (EPSG:4326 for 2-dimensional coordinates, EPSG:4326 + EPSG:5714 (MSL) for 3-dimensional coordinates). This derived coordinate representation is intended for global discoverability only. The schema of this substructure is identical to the GeoJSON FeatureCollection https://geojson.org/schema/FeatureCollection.json.",
       "$ref": "AbstractFeatureCollection.1.0.0.json"
+    },
+    "OperationsApplied": {
+      "title": "Operations Applied",
+      "description": "The audit trail of operations applied to the coordinates from the original state to the current state. The list may contain operations applied prior to ingestion as well as the operations applied to produce the Wgs84Coordinates. The text elements refer to ESRI style CRS and Transformation names, which may have to be translated to EPSG standard names.",
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "example": [
+        "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted",
+        "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 1 points successfully transformed"
+      ]
     },
     "SpatialParameterTypeID": {
       "description": "A type of spatial representation of an object, often general (e.g. an Outline, which could be applied to Field, Reservoir, Facility, etc.) or sometimes specific (e.g. Onshore Outline, State Offshore Outline, Federal Offshore Outline, 3 spatial representations that may be used by Countries).",
@@ -58,7 +72,7 @@
     },
     "CoordinateReferenceSystemID": {
       "title": "CRS ID",
-      "description": "The reference to coordinate reference system ID. The CRS is expected to sufficiently describe the spatial context, ideally withe compound CRS in 3D. 2D horizontal CRSs are implicitly associated with EPSG 5714 'MSL height'.",
+      "description": "The reference to coordinate reference system ID. The CRS is expected to sufficiently describe the spatial context, ideally with a compound CRS in 3D. 2D horizontal CRSs are implicitly associated with EPSG 5714 'MSL height'.",
       "type": "string",
       "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$"
     }

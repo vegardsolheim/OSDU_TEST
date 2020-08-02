@@ -38,8 +38,9 @@
     },
     "AsIngestedCoordinates": {
       "title": "As Ingested Coordinates",
-      "description": "The original or 'as ingested' location (Point, MultiPoint, LineString, MultiLineString, Polygon or MultiPolygon). The data structure is similar to GeoJSON FeatureCollection, however in a CRS context explicitly defined within the AbstractAnyCrsFeatureCollection.",
-      "$ref": "AbstractAnyCrsFeatureCollection.1.0.0.json"
+      "description": "The original or 'as ingested' coordinates (Point, MultiPoint, LineString, MultiLineString, Polygon or MultiPolygon). The data structure is similar to GeoJSON FeatureCollection, however in a CRS context explicitly defined within the AbstractAnyCrsFeatureCollection.",
+      "$ref": "AbstractAnyCrsFeatureCollection.1.0.0.json",
+      "x-osdu-frame-of-reference": "CRS:"
     },
     "Wgs84Coordinates": {
       "title": "WGS 84 Coordinates",

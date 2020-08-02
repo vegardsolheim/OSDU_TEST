@@ -85,11 +85,12 @@ Data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractRefer
 Status: Published
 
 
-Name
------
-Seismic Acquisition
-Seismic Processing
-Seismic Interpretation
+Name|Description
+-----|-----
+Seismic Acquisition|A type of business project that deploys resources to the field to record seismic data.
+Seismic Processing|A type of business project which manages the creation of processed seismic work products.
+Seismic 3D Interpretation|A collection of trace datasets with a common bin grid that are important for interpretation and which may capture the archiving of a master or authorized project activity.
+Seismic 2D Interpretation|A collection of logical processed lines and associated trace datasets that represent an important and uniform set for interpretation and which may capture the archiving of a master or authorized project activity.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

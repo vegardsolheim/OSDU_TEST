@@ -620,7 +620,7 @@
       },
       {
         "cardinality": "1",
-        "name": "OriginalCoordinates",
+        "name": "AsIngestedCoordinates",
         "targetEntity": "AbstractAnyCrsFeatureCollection.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
