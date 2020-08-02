@@ -92,8 +92,8 @@
       "title": "Ancestry",
       "$ref": "../abstract/AbstractLegalParentList.1.0.0.json"
     },
-    "PersistableReferences": {
-      "description": "The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions.",
+    "FrameOfReference": {
+      "description": "The meta data section linking the named properties to self-contained definitions.",
       "title": "Frame of Reference Meta Data",
       "type": "array",
       "items": {

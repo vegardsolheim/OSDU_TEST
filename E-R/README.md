@@ -64,6 +64,7 @@
    * [CompressionMethodType.1.0.0](reference-data/CompressionMethodType.1.0.0.md)
    * [ContractorType.1.0.0](reference-data/ContractorType.1.0.0.md)
    * [CoordinateReferenceSystem.1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md)
+   * [CoordinateTransformation.1.0.0](reference-data/CoordinateTransformation.1.0.0.md)
    * [Currency.1.0.0](reference-data/Currency.1.0.0.md)
    * [CurveIndexDimensionType.1.0.0](reference-data/CurveIndexDimensionType.1.0.0.md)
    * [DimensionType.1.0.0](reference-data/DimensionType.1.0.0.md)
