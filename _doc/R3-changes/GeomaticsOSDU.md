@@ -45,10 +45,10 @@ includes all properties of the specializations but individual records will
 only hold the relevant values.
 
 #### Some deviations and Justifications
-* `BoundCoordRefSystem.BaseCoordRefSystem` &rarr; `BoundCoordRefSystem.SourceCoordRefSystem` <br/>using 
-  ISO/projjson naming and leaving BaseCoordRefSystem free for the 
+* `BoundCRS.BaseCRS` &rarr; `BoundCRS.SourceCRS` <br/>using 
+  ISO/projjson naming and leaving BaseCRS free for the 
   geographic/geodetic CRS for projected CRSs
-* Added `BoundCoordRefSystem.TargetCoordRefSystem` - which is the target GeodeticCoordRefSystem
+* Added `BoundCRS.TargetCRS` - which is the target GeodeticCRS
   declared in the `BoundCrs.Transformation`
 * `AuthorityCode` is used throughout following ISO19111 ID. This is done to be able 
   to use the authority as a namespace separation for customizations.
@@ -178,7 +178,7 @@ cartographic transformations (this does not exist yet).
    <br/>This catalog of `CartographicTransformation` must carry enough context to support the guided selection
    required in (UC2-2) 
 1. A method must be developed to select a CT deterministically, given the 
-   source and target `GeodeticCoordRefSystem`.
+   source and target `GeodeticCRS`.
    * Derived from Usage? There are know cases where this fails.
    * Fall-back to a prioritized list (governed by geomatics)? This implies 
      another reference-data catalog.

@@ -6,19 +6,19 @@ skinparam class {
 abstract class "CoordinateReferenceSystem" <<abstract>>
 abstract class "CoordinateReferenceSystem" as CoordinateReferenceSystem1 <<abstract>>
 
-"CoordinateReferenceSystem" <|-- "BoundCoordRefSystem"
-"CoordinateReferenceSystem" <|-- "CompoundCoordRefSystem"
-"CoordinateReferenceSystem" <|-- "GeodeticCoordRefSystem"
-"CoordinateReferenceSystem" <|-- "ProjectedCoordRefSystem"
-"CoordinateReferenceSystem" <|-- "VerticalCoordRefSystem"
-"CoordinateReferenceSystem" <|-- "DerivedCoordRefSystem"
-"CoordinateReferenceSystem" <|-- "EngineeringCoordRefSystem"
+"CoordinateReferenceSystem" <|-- "BoundCRS"
+"CoordinateReferenceSystem" <|-- "CompoundCRS"
+"CoordinateReferenceSystem" <|-- "GeodeticCRS"
+"CoordinateReferenceSystem" <|-- "ProjectedCRS"
+"CoordinateReferenceSystem" <|-- "VerticalCRS"
+"CoordinateReferenceSystem" <|-- "DerivedCRS"
+"CoordinateReferenceSystem" <|-- "EngineeringCRS"
 
-"CompoundCoordRefSystem" --> "1" "CoordinateReferenceSystem1" : "HorizontalCrsID"
-"CompoundCoordRefSystem" --> "1" "CoordinateReferenceSystem1" : "VerticalCrsID"
-"ProjectedCoordRefSystem" --> "1" "CoordinateReferenceSystem1" : "BaseCoordRefSystemID"
-"BoundCoordRefSystem" --> "1" "CoordinateReferenceSystem1" : "BaseCoordRefSystemID"
-"BoundCoordRefSystem" --> "1" "CoordinateReferenceSystem1" : "SourceCoordRefSystemID"
-"BoundCoordRefSystem" --> "1" "CoordinateReferenceSystem1" : "TargetCoordRefSystemID"
+"CompoundCRS" --> "1" "CoordinateReferenceSystem1" : "HorizontalCrsID"
+"CompoundCRS" --> "1" "CoordinateReferenceSystem1" : "VerticalCrsID"
+"ProjectedCRS" --> "1" "CoordinateReferenceSystem1" : "BaseCRSID"
+"BoundCRS" --> "1" "CoordinateReferenceSystem1" : "BaseCRSID"
+"BoundCRS" --> "1" "CoordinateReferenceSystem1" : "SourceCRSID"
+"BoundCRS" --> "1" "CoordinateReferenceSystem1" : "TargetCRSID"
 
 @enduml
