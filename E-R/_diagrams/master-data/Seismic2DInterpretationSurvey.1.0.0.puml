@@ -93,8 +93,7 @@ package "Seismic2DInterpretationSurvey.1.0.0 Entity" <<rectangle>>
    "NotionalSeismicLine" *-- "1" "AbstractWPCGroupType" : "allOf"
    "NotionalSeismicLine" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "SeismicLineGeometry" --> "1" "Seismic2DInterpretationSurvey" : "Preferred2DInterpretationSurveyID"
-   class "HorizontalCRS" <<reference-data>>
-   "SeismicLineGeometry" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+   "SeismicLineGeometry" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "FirstLocation"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "LastLocation"
 }

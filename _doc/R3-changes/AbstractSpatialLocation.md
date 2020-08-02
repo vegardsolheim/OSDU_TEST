@@ -51,8 +51,8 @@ The changes are based on an analysis prepared by Thomas Gehrmann published on
 # CoordinateReferenceSystem
 We need a bridge head to integrate with an EPSG repository - currently assumed to be outside
 of OSDU. The current types 
-* [HorizontalCRS](../../Authoring/reference-data/HorizontalCRS.1.0.0.json) and
-* [VerticalCRS](../../Authoring/reference-data/VerticalCRS.1.0.0.json) 
+* [HorizontalCRS](https://gitlab.opengroup.org/osdu/data-definitions/schema/-/blob/de6133fefdc86aefea366dbdc1694a61013540a8/Authoring/reference-data/HorizontalCRS.1.0.0.json) and
+* [VerticalCRS](https://gitlab.opengroup.org/osdu/data-definitions/schema/-/blob/de6133fefdc86aefea366dbdc1694a61013540a8/Authoring/reference-data/VerticalCRS.1.0.0.json) 
 
 carry no contents, except code and name. This is not enough to feed the spatial engines.
 Therefore the CoordinateReferenceSystem type has been created, which aims to serve the 

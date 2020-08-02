@@ -71,8 +71,7 @@ package "FaultSystem.1.0.0 Entity" <<rectangle>>
    "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
    "FaultSystem" *-- "1" "AbstractWPCGroupType" : "allOf"
    "FaultSystem" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "HorizontalCRS" <<reference-data>>
-   "FaultSystem" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+   "FaultSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    class "SeismicBinGrid" <<work-product-component>>
    "FaultSystem" --> "1" "SeismicBinGrid" : "BinGridID"
    "SeismicBinGrid" *-- "1" "AbstractWPCGroupType" : "allOf"

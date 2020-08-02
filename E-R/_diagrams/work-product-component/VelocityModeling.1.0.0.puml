@@ -77,8 +77,7 @@ package "VelocityModeling.1.0.0 Entity" <<rectangle>>
    "VelocityModeling" --> "*" "UnitOfMeasure" : "PropertyUOMID"
    class "UnitQuantity" <<reference-data>>
    "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
-   class "HorizontalCRS" <<reference-data>>
-   "VelocityModeling" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+   "VelocityModeling" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    class "VelocityAnalysisMethod" <<reference-data>>
    "VelocityModeling" --> "1" "VelocityAnalysisMethod" : "VelocityAnalysisMethodID"
    class "SeismicBinGrid" <<work-product-component>>

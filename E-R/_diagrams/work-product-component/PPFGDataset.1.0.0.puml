@@ -94,8 +94,7 @@ package "PPFGDataset.1.0.0 Entity" <<rectangle>>
    "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
    class "UnitQuantity" <<reference-data>>
    "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
-   class "VerticalCRS" <<reference-data>>
-   "Well" --> "1" "VerticalCRS" : "DefaultVerticalCRSID"
+   "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
    abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "Well" *-- "*" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements"
    class "VerticalMeasurementPath" <<reference-data>>
@@ -113,7 +112,7 @@ package "PPFGDataset.1.0.0 Entity" <<rectangle>>
    "Wellbore" --> "1" "Well" : "WellID"
    "Wellbore" *-- "*" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
-   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalCRS" : "VerticalCRSID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReason"
    "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"

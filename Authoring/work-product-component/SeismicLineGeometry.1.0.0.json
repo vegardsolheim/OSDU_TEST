@@ -27,7 +27,7 @@
         "HorizontalCRSID": {
           "description": "Reference to CRS of CMP table File if absent from File or given ambiguously.",
           "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/HorizontalCRS:[^:]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$"
         },
         "FirstCMP": {
           "type": "number",

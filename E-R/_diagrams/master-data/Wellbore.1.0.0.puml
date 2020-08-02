@@ -105,11 +105,10 @@ package "Wellbore.1.0.0 Entity" <<rectangle>>
    class "Well" <<master-data>>
    "Wellbore" --> "1" "Well" : "WellID"
    "Well" *-- "1" "AbstractFacility" : "allOf"
-   class "VerticalCRS" <<reference-data>>
-   "Well" --> "1" "VerticalCRS" : "DefaultVerticalCRSID"
+   "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
    "Well" *-- "*" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
-   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalCRS" : "VerticalCRSID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
    "Wellbore" *-- "*" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReason"

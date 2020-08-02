@@ -159,7 +159,7 @@
             "HorizontalCRSID": {
               "type": "string",
               "description": "The CRS for surface coordinates used in fault locations if not specified in File.",
-              "pattern": "^srn:<namespace>:reference-data\\/HorizontalCRS:[^:]+:[0-9]*$"
+              "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$"
             },
             "BinGridID": {
               "type": "string",

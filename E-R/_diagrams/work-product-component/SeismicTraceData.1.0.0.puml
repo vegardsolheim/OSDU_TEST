@@ -84,8 +84,7 @@ package "SeismicTraceData.1.0.0 Entity" <<rectangle>>
    abstract class "AbstractCoordinates" <<abstract>>
    "AbstractBinGrid" *-- "*" "AbstractCoordinates" : "ABCDBinGridLocalCoordinates"
    "AbstractBinGrid" *-- "1" "AbstractSpatialLocation" : "ABCDBinGridSpatialLocation"
-   class "HorizontalCRS" <<reference-data>>
-   "SeismicTraceData" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+   "SeismicTraceData" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    class "SeismicLineGeometry" <<work-product-component>>
    "SeismicTraceData" --> "1" "SeismicLineGeometry" : "SeismicLineGeometryID"
    "SeismicLineGeometry" *-- "1" "AbstractWPCGroupType" : "allOf"
@@ -112,7 +111,7 @@ package "SeismicTraceData.1.0.0 Entity" <<rectangle>>
    class "UnitQuantity" <<reference-data>>
    "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "Seismic2DInterpretationSurvey" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries.SeismicLineGeometryID"
-   "SeismicLineGeometry" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+   "SeismicLineGeometry" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "FirstLocation"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "LastLocation"
    "SeismicTraceData" --> "1" "File" : "TraceRelationFileID"

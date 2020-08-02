@@ -96,8 +96,7 @@ package "SeismicLineGeometry.1.0.0 Entity" <<rectangle>>
    class "UnitQuantity" <<reference-data>>
    "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "Seismic2DInterpretationSurvey" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries.SeismicLineGeometryID"
-   class "HorizontalCRS" <<reference-data>>
-   "SeismicLineGeometry" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+   "SeismicLineGeometry" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "FirstLocation"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "LastLocation"
 }

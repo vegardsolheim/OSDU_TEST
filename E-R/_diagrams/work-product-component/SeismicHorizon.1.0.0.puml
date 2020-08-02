@@ -109,8 +109,7 @@ package "SeismicHorizon.1.0.0 Entity" <<rectangle>>
    "NotionalSeismicLine" *-- "1" "AbstractWPCGroupType" : "allOf"
    "NotionalSeismicLine" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "SeismicLineGeometry" --> "1" "Seismic2DInterpretationSurvey" : "Preferred2DInterpretationSurveyID"
-   class "HorizontalCRS" <<reference-data>>
-   "SeismicLineGeometry" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+   "SeismicLineGeometry" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "FirstLocation"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "LastLocation"
    class "VelocityModeling" <<work-product-component>>
@@ -120,7 +119,7 @@ package "SeismicHorizon.1.0.0 Entity" <<rectangle>>
    class "InterpolationMethod" <<reference-data>>
    "VelocityModeling" --> "1" "InterpolationMethod" : "InterpolationMethodID"
    "VelocityModeling" --> "*" "UnitOfMeasure" : "PropertyUOMID"
-   "VelocityModeling" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+   "VelocityModeling" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    class "VelocityAnalysisMethod" <<reference-data>>
    "VelocityModeling" --> "1" "VelocityAnalysisMethod" : "VelocityAnalysisMethodID"
    "VelocityModeling" --> "1" "SeismicBinGrid" : "BinGridID"
@@ -130,7 +129,7 @@ package "SeismicHorizon.1.0.0 Entity" <<rectangle>>
    "SeismicTraceData" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "SeismicTraceData" *-- "1" "AbstractSpatialLocation" : "LiveTraceOutline"
    "SeismicTraceData" --> "1" "SeismicBinGrid" : "BinGridID"
-   "SeismicTraceData" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+   "SeismicTraceData" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    "SeismicTraceData" --> "1" "SeismicLineGeometry" : "SeismicLineGeometryID"
    "SeismicTraceData" --> "1" "File" : "TraceRelationFileID"
    class "SeismicAcquisitionProject" <<master-data>>
