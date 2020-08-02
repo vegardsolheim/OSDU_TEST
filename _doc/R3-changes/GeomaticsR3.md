@@ -58,6 +58,7 @@ available.
 [&rarr; Back to Table of Contents](#TOC)
 
 # Geo-Spatial Representation 
+This addresses [Use Case 1, step 4](./GeomaticsOSDU.md#uc1-4-tag-data-with-spatial-context).
 The standard representation of geo-spatial data is
 [`AbstractSpatialLocation`](../../E-R/abstract/AbstractSpatialLocation.1.0.0.md).
 It relies on GeoJSON and GeoJSON-like schemas capable of holding
@@ -102,6 +103,10 @@ The alterations are:
 [&rarr; Back to Table of Contents](#TOC)
 
 # Geodesy API (Engine)
+
+The Geodesy API supports 
+[Use Case 1, step 6](./GeomaticsOSDU.md#uc1-6-coordinate-operations-support) and
+[Use Case 2, step 3,4](./GeomaticsOSDU.md#uc1-6-uc2-34-consumed-by-geodesy-api).
 
 The current Geodesy API (powered by [Apache SIS](https://sis.apache.org/))
 consumes the "complete, self-contained, persistable reference strings" 
