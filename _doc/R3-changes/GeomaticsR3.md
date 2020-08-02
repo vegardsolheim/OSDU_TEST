@@ -55,6 +55,8 @@ ESRI WKT is generally accepted by many spatial engine implementations.
 This ESRI WKT dependency can be overcome once solid forward and backwards translations are 
 available. 
 
+[&rarr; Back to Table of Contents](#TOC)
+
 # Geo-Spatial Representation 
 The standard representation of geo-spatial data is
 [`AbstractSpatialLocation`](../../E-R/abstract/AbstractSpatialLocation.1.0.0.md).
@@ -97,6 +99,8 @@ The alterations are:
     * `AnyCrsPolygon`
     * `AnyCrsMultiPolygon`
    
+[&rarr; Back to Table of Contents](#TOC)
+
 # Geodesy API (Engine)
 
 The current Geodesy API (powered by [Apache SIS](https://sis.apache.org/))
@@ -104,7 +108,7 @@ consumes the "complete, self-contained, persistable reference strings"
 containing ESRI WKT. It is independent of the CRS catalog until the
 WKT translation issues are resolved, see [Coupling to Geodetic API](#coupling_to_geodetic_api).
 
-# Capabilities
+## Capabilities
 The API offers
 1. point conversion `/convert`
 1. GeoJSON `AbstractAnyCrsFeatureCollection` &harr; `AbstractFeatureCollection`
@@ -112,7 +116,7 @@ The API offers
 1. MD, Inclination, Azimuth Trajectory computations, including azimuth, scale and 
    optionally coning correction (LMP) using `/convertTrajectory`
    
-# Limitations
+## Limitations
 The API (see [Capabilities](#capabilities)) operates with two CRS definitions, 
 one defining the source `fromCRS` and one for the target `toCRS`. This works
 well with BoundCRS or late-bound CRS based on the same GeodeticCRS. 
@@ -127,3 +131,5 @@ transformation takes precedence over any bound transformation.
 
 The Apache SIS engine implementation only supports EPSG standard transformations
 and depend on this being defined in the ESRI WKT, e.g. `AUTHORITY[\"EPSG\",1613]]`
+
+[&rarr; Back to Table of Contents](#TOC)

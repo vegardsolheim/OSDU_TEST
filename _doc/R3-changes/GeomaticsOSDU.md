@@ -182,7 +182,13 @@ cartographic transformations (this does not exist yet).
    * Derived from Usage? There are know cases where this fails.
    * Fall-back to a prioritized list (governed by geomatics)? This implies 
      another reference-data catalog.
-   
+
+[&rarr; Back to Table of Contents](#TOC)
+
+# Summary R3 Changes
+The summary of proposed changes in R3 is compiled separately in 
+[Summary of Geomatics relevant Changes in R3](./GeomaticsR3.md).
+
 ****************************************
 [&rarr; Back to Table of Contents](#TOC)
 
