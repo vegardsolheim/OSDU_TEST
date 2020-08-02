@@ -19,24 +19,31 @@ The changes are based on an analysis prepared by Thomas Gehrmann published on
   ([markdown](../../E-R/abstract/AbstractSpatialLocation.1.0.0.md), 
   [schema](../../Authoring/abstract/AbstractSpatialLocation.1.0.0.json)):
     1. add new properties to `AbstractSpatialLocation`:
-       1. `OriginalCoordinates` referring to `AbstractAnyCrsFeatureCollection` to hold data in
-           their original spatial context;
+       1. `AsIngestedCoordinates` referring to `AbstractAnyCrsFeatureCollection` to hold data in
+           their original spatial context as ingested - allowing to capture a coordinate operation 
+           history prior to ingestion in `OperationsApplied`;
        1. `Wgs84Coordinates` referring to `AbstractFeatureCollection` to hold normalized
            coordinates.
-       1. `CoordinateRefernecSystemID` referring to `CoordinateReferenceSystem`, which 
-           is a member of the new reference catalog type (the CRS catalog). This replaces the 
-           explicit `HorizontalCRSID` and `VerticalCRSID`.  
+       1. `OperationsApplied` capturing the human readable audit trail of operations applied
+          to the coordinates up to `Wgs84Coordinates`, potentially including operations prior to 
+          ingestion.
+       1. `CoordinateReferenceSystemID` referring to `CoordinateReferenceSystem`, which 
+          is a member of the new reference catalog type (the CRS catalog). This replaces the 
+          explicit `HorizontalCRSID` and `VerticalCRSID`. 
     2. Remove the following properties
        1. `Elevation` - this single value is covered by the 3rd dimension of the 
-          `OriginalCoordinates` or
+          `AsIngestedCoordinates` or
           `Wgs84Coordinates`.
        1. `HeightAboveGroundLevel`- this single value is covered by the 3rd dimension of the 
           `OriginalCoordinates` or
           `Wgs84Coordinates`.
        1. `HeightAboveGroundLevelUOMID` - this reference is covered by 
-          `OriginalCoordinates.persistableReferenceUnitZ`
-       1. `HorizontalCRSID` - superseded by `CoordinateRefernecSystemID`.
-       1. `VerticalCRSID` - superseded by `CoordinateRefernecSystemID`.
+          `AsIngestedCoordinates.persistableReferenceUnitZ`
+       1. `HorizontalCRSID` - superseded by `CoordinateReferenceSystemID`.
+       1. `VerticalCRSID` - superseded by `CoordinateReferenceSystemID`. In cases where records 
+          have populated  `HorizontalCRSID` and `VerticalCRSID` it is expected that the 
+          `CoordinateReferenceSystemID` is of type `CompoundCRS`, which in turn contains a 
+          horizontal and a vertical CRS.
       
 ## E-R diagram for `AbstractSpatialLocation`
 ![](../../E-R/_diagrams/abstract/AbstractSpatialLocation.1.0.0.png)
@@ -54,13 +61,13 @@ generalization CoordinateReferenceSystem in EPSG terms.
 At the moment all top-level properties of the specializations are aggregated. Only the 
 relevant properties are populated depending on the `CoordinateReferenceSystemType`, which 
 is enumerated to be: 
-* `BoundCoordRefSystem`
-* `CompoundCoordRefSystem`
-* `DerivedCoordRefSystem`
-* `EngineeringCoordRefSystem`
-* `GeodeticCoordRefSystem`
-* `ProjectedCoordRefSystem`
-* `VerticalCoordRefSystem`
+* `BoundCRS`
+* `CompoundCRS`
+* `DerivedCRS`
+* `EngineeringCRS`
+* `GeodeticCRS`
+* `ProjectedCRS`
+* `VerticalCRS`
 
 The type names are derived from the EPSG beta API, https://apps.epsg.org/api/swagger/ui/index#/.
 The `CoordinateReferenceSystem` schema is documented here:
@@ -69,7 +76,7 @@ The `CoordinateReferenceSystem` schema is documented here:
 
 An example record (what would be in the `Data` block) - the "ED50 / UTM zone 31N" - is provided 
 [here](CRS_23031_example.json). Relationships are navigable, provided they are filled in,
-e.g. for this projected CRS the relationship to the `BaseCoordRefSystem` CRS 4230.
+e.g. for this projected CRS the relationship to the `BaseCRS` CRS 4230.
 
 ![](../../E-R/_diagrams/reference-data/CoordinateReferenceSystem.1.0.0.png)
 
@@ -96,6 +103,6 @@ e.g. for this projected CRS the relationship to the `BaseCoordRefSystem` CRS 423
     `FeatureCollection`?
 * 'Constant' elevation - is there a use case for 2-dimensional geometries, which have a constant
   elevation?
-* Height versus elevation: Is is acceptable to require that the 3rd coordinate (vertical) is 
+* Height versus elevation: Is it acceptable to require that the 3rd coordinate (vertical) is 
   in reference to the vertical CRS in the compound CRS associated with the geometry? This is
   carried conversion-ready in the `AbstractAnyCrsFeatureCollection.persistableReferenceCRS`?.  

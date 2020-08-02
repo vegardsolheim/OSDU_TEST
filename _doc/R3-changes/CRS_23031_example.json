@@ -1,9 +1,9 @@
 [
   {
-    "ID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:ProjectedCoordRefSystem_EPSG_23031:",
+    "ID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:ProjectedCRS_EPSG_23031:",
     "Data": {
       "NameSpace": "EPSG",
-      "CoordinateReferenceSystemType": "ProjectedCoordRefSystem",
+      "CoordinateReferenceSystemType": "ProjectedCRS",
       "Kind": "projected",
       "Code": "23031",
       "CodeAsNumber": 23031,
@@ -13,13 +13,13 @@
       "InformationSource": null,
       "RevisionDate": "2005-05-27T00:00:00",
       "AttributionRevision": "2005.180",
-      "BaseCoordRefSystem": {
+      "BaseCRS": {
         "AuthorityCode": {
           "Authority": "EPSG",
           "Code": 4230
         },
         "Name": "ED50",
-        "BaseCoordRefSystemID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCoordRefSystem_EPSG_4230:"
+        "BaseCRSID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCRS_EPSG_4230:"
       },
       "Projection": {
         "AuthorityCode": {

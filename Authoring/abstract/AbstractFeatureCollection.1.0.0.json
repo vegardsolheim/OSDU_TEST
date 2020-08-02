@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractFeatureCollection.1.0.0.json",
-  "description": "GeoJSON feature collection as originally published in https://geojson.org/schema/FeatureCollection.json.",
+  "description": "GeoJSON feature collection as originally published in https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude first, followed by Latitude, optionally height above MSL (EPSG:5714) as third coordinate.",
   "title": "GeoJSON FeatureCollection",
   "type": "object",
   "required": [

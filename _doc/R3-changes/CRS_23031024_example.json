@@ -1,9 +1,9 @@
 [
   {
-    "ID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:BoundCoordRefSystem_SLB_23031024:",
+    "ID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:BoundCRS_SLB_23031024:",
     "Data": {
       "NameSpace": "SLB",
-      "CoordinateReferenceSystemType": "ProjectedCoordRefSystem",
+      "CoordinateReferenceSystemType": "ProjectedCRS",
       "Kind": "projected",
       "Code": "23031024",
       "CodeAsNumber": 23031024,
@@ -11,29 +11,29 @@
       "Description": "Early bound ED50 / UTM zone 31N to ",
       "DataSource": "SLB",
       "InformationSource": null,
-      "BaseCoordRefSystem": {
+      "BaseCRS": {
         "AuthorityCode": {
           "Authority": "EPSG",
           "Code": 4230
         },
         "Name": "ED50",
-        "BaseCoordRefSystemID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCoordRefSystem_EPSG_4230:"
+        "BaseCRSID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCRS_EPSG_4230:"
       },
-      "SourceCoordRefSystem": {
+      "SourceCRS": {
         "AuthorityCode": {
           "Authority": "EPSG",
           "Code": 23031
         },
         "Name": "ED50 / UTM zone 31N",
-        "BaseCoordRefSystemID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:ProjectedCoordRefSystem_EPSG_23031:"
+        "BaseCRSID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:ProjectedCRS_EPSG_23031:"
       },
-      "TargetCoordRefSystem": {
+      "TargetCRS": {
         "AuthorityCode": {
           "Authority": "EPSG",
           "Code": 4326
         },
         "Name": "WGS 84",
-        "BaseCoordRefSystemID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCoordRefSystem_EPSG_4326:"
+        "BaseCRSID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCRS_EPSG_4326:"
       },
       "Transformation": {
         "AuthorityCode": {
