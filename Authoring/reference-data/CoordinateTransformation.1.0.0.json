@@ -290,7 +290,13 @@
                     "title": "Extent Name.",
                     "type": "string",
                     "description": "The name of the Extent.",
-                    "example": "Europe - 0°E to 6°E and ED50 by country"
+                    "example": "Norway - North Sea - offshore south of 62°N"
+                  },
+                  "Description": {
+                    "title": "Extent Description.",
+                    "type": "string",
+                    "description": "The description of the Extent.",
+                    "example": "Norway - North Sea - offshore south of 62°N"
                   },
                   "BoundingBoxSouthBoundLatitude": {
                     "title": "South Latitude",
@@ -299,7 +305,7 @@
                     "example": 56.08
                   },
                   "BoundingBoxWestBoundLongitude": {
-                    "title": "Wast Longitude",
+                    "title": "West Longitude",
                     "description": "Western latitude limit of the bounding box in degrees based on WGS 84",
                     "type": "number",
                     "example": 1.37
@@ -366,7 +372,7 @@
               "example": 56.08
             },
             "BoundingBoxWestBoundLongitude": {
-              "title": "Wast Longitude",
+              "title": "West Longitude",
               "description": "Western latitude limit of the preferred bounding box in degrees based on WGS 84",
               "type": "number",
               "example": 1.37
@@ -382,6 +388,18 @@
               "description": "Northern latitude limit of the preferred bounding box in degrees based on WGS 84",
               "type": "number",
               "example": 62.0
+            },
+            "Name": {
+              "title": "Transformation BoundingBox Name.",
+              "type": "string",
+              "description": "The name of the BoundingBox.",
+              "example": "Norway - North Sea - offshore south of 62°N"
+            },
+            "Description": {
+              "title": "Transformation BoundingBox Description.",
+              "type": "string",
+              "description": "The description of the Bounding Box.",
+              "example": "Norway - North Sea - offshore south of 62°N"
             }
           }
         },

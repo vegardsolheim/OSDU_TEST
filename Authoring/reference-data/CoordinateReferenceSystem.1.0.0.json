@@ -544,6 +544,49 @@
             }
           }
         },
+        "BoundingBox": {
+          "title": "CRS Bounding Box",
+          "description": "The preferred (indexed) bounding box selecting one of the extents in Usages.",
+          "type": "object",
+          "properties": {
+            "BoundingBoxSouthBoundLatitude": {
+              "title": "South Latitude",
+              "description": "Southern latitude limit of the preferred bounding box in degrees based on WGS 84",
+              "type": "number",
+              "example": 56.08
+            },
+            "BoundingBoxWestBoundLongitude": {
+              "title": "West Longitude",
+              "description": "Western latitude limit of the preferred bounding box in degrees based on WGS 84",
+              "type": "number",
+              "example": 1.37
+            },
+            "BoundingBoxEastBoundLongitude": {
+              "title": "East Longitude",
+              "description": "Eastern latitude limit of the preferred bounding box in degrees based on WGS 84",
+              "type": "number",
+              "example": 11.14
+            },
+            "BoundingBoxNorthBoundLatitude": {
+              "title": "North Latitude",
+              "description": "Northern latitude limit of the preferred bounding box in degrees based on WGS 84",
+              "type": "number",
+              "example": 62.0
+            },
+            "Name": {
+              "title": "CRS BoundingBox Name.",
+              "type": "string",
+              "description": "The name of the CRS BoundingBox.",
+              "example": "Europe - 0°E to 6°E and ED50 by country"
+            },
+            "Description": {
+              "title": "CRS Bounding Box Description.",
+              "type": "string",
+              "description": "The description of the CRS BoundingBox.",
+              "example": "Europe - between 0°E and 6°E - Andorra; Denmark (North Sea); Germany offshore; Netherlands offshore; Norway including Svalbard - onshore and offshore; Spain - onshore (mainland and Balearic Islands); United Kingdom (UKCS) offshore."
+            }
+          }
+        },
         "PersistableReference": {
           "title": "Persistable Reference",
           "description": "Used for export and actionable instructions to a conversion/transformation engine. It is initially based on Esri well-known text (WKT). Eventually, when Esri WKT are convertible into ISO WKT and vice versa, the definition can be replaced by https://proj.org/schemas/v0.2/projjson.schema.json.",

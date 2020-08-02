@@ -5,7 +5,7 @@
 # Summary of Geomatics relevant Changes in R3
 
 ## Catalogs
-OSDU R3 will not mirror the full EPSG GeoRepository data model. 
+OSDU R3 will _**not**_ mirror the full EPSG GeoRepository data model. 
 Instead two catalogs are introduced:
 ### CoordinateReferenceSystem
 *  [`CoordinateReferenceSystem`](../../E-R/reference-data/CoordinateReferenceSystem.1.0.0.md)
@@ -46,7 +46,7 @@ The coupling points to `CoordinateReferenceSystem` are via
 * [`VelocityModeling.HorizontalCRSID`](../../E-R/work-product-component/VelocityModeling.1.0.0.md)
 
 ### Coupling to Geodetic API
-The Geodetic API does not yet depend on the CRS descriptions in the catalog records.
+The Geodetic API _**does not**_ yet depend on the CRS descriptions in the catalog records.
 Instead `CoordinateReferenceSystem` and `CoordinateTransform` contain
 a complete, self-contained, engine-consumable CRS or transform definitions.
 The definition uses ESRI WKT to ensure backwards compatibility with legacy systems.
@@ -54,6 +54,11 @@ ESRI WKT is generally accepted by many spatial engine implementations.
 
 This ESRI WKT dependency can be overcome once solid forward and backwards translations are 
 available. 
+
+### Catalog Contents
+OSDU will not deliver contents for the CoordinateReferenceSystem and 
+CoordinateTransformation catalogs, except examples. This allows operators 
+to populate the catalogs withe their own naming and usage recommendations.
 
 [&rarr; Back to Table of Contents](#TOC)
 

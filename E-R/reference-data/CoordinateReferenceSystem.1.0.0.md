@@ -129,6 +129,12 @@ Data.Usages[].Scope.Name| |string|optional|Scope Name.|The name of the Scope.|(N
 Data.CoordinateSystem.AuthorityCode.Authority| |string|optional|CoordinateSystem Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
 Data.CoordinateSystem.AuthorityCode.Code| |integer|optional|CoordinateSystem Code|The code assigned by the 'Authority'.|(No pattern)|int32|4400
 Data.CoordinateSystem.Name| |string|optional|Coordinate System Name.|The name of the Coordinate System.|(No pattern)|(No format)|Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m.
+Data.BoundingBox.BoundingBoxSouthBoundLatitude| |number|optional|South Latitude|Southern latitude limit of the preferred bounding box in degrees based on WGS 84|(No pattern)|(No format)|56.08
+Data.BoundingBox.BoundingBoxWestBoundLongitude| |number|optional|West Longitude|Western latitude limit of the preferred bounding box in degrees based on WGS 84|(No pattern)|(No format)|1.37
+Data.BoundingBox.BoundingBoxEastBoundLongitude| |number|optional|East Longitude|Eastern latitude limit of the preferred bounding box in degrees based on WGS 84|(No pattern)|(No format)|11.14
+Data.BoundingBox.BoundingBoxNorthBoundLatitude| |number|optional|North Latitude|Northern latitude limit of the preferred bounding box in degrees based on WGS 84|(No pattern)|(No format)|62.0
+Data.BoundingBox.Name| |string|optional|CRS BoundingBox Name.|The name of the CRS BoundingBox.|(No pattern)|(No format)|Europe - 0°E to 6°E and ED50 by country
+Data.BoundingBox.Description| |string|optional|CRS Bounding Box Description.|The description of the CRS BoundingBox.|(No pattern)|(No format)|Europe - between 0°E and 6°E - Andorra; Denmark (North Sea); Germany offshore; Netherlands offshore; Norway including Svalbard - onshore and offshore; Spain - onshore (mainland and Balearic Islands); United Kingdom (UKCS) offshore.
 Data.PersistableReference| |string|optional|Persistable Reference|Used for export and actionable instructions to a conversion/transformation engine. It is initially based on Esri well-known text (WKT). Eventually, when Esri WKT are convertible into ISO WKT and vice versa, the definition can be replaced by https://proj.org/schemas/v0.2/projjson.schema.json.|(No pattern)|(No format)|(No example)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
