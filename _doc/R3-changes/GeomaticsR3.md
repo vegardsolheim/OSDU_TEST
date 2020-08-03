@@ -39,11 +39,11 @@ The coupling points to `CoordinateReferenceSystem` are via
 * [`AbstractSpatialLocation.CoordinateReferenceSystemID`](../../E-R/abstract/AbstractSpatialLocation.1.0.0.md)
 * [`AbstractMetaItem.CoordinateReferenceSystemID`](../../E-R/abstract/AbstractMetaItem.1.0.0.md)
 * [`AbstractFacilityVerticalMeasurement.VerticalCRSID`](../../E-R/abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)
-* [`Well.DefaultVerticalCRSID`](../../E-R/master-data/Well.1.0.0.md)
-* [`FaultSystem.HorizontalCRSID`](../../E-R/work-product-component/FaultSystem.1.0.0.md)
-* [`SeismicLineGeometry.HorizontalCRSID`](../../E-R/work-product-component/SeismicLineGeometry.1.0.0.md)
-* [`SeismicTraceData.HorizontalCRSID`](../../E-R/work-product-component/SeismicTraceData.1.0.0.md)
-* [`VelocityModeling.HorizontalCRSID`](../../E-R/work-product-component/VelocityModeling.1.0.0.md)
+* [`Well.Data.DefaultVerticalCRSID`](../../E-R/master-data/Well.1.0.0.md)
+* [`FaultSystem.Data.HorizontalCRSID`](../../E-R/work-product-component/FaultSystem.1.0.0.md)
+* [`SeismicLineGeometry.Data.HorizontalCRSID`](../../E-R/work-product-component/SeismicLineGeometry.1.0.0.md)
+* [`SeismicTraceData.Data.HorizontalCRSID`](../../E-R/work-product-component/SeismicTraceData.1.0.0.md)
+* [`VelocityModeling.Data.HorizontalCRSID`](../../E-R/work-product-component/VelocityModeling.1.0.0.md)
 
 ### Coupling to Geodetic API
 The Geodetic API _**does not**_ yet depend on the CRS descriptions in the catalog records.
