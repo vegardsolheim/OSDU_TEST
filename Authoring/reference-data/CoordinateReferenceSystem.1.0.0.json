@@ -232,7 +232,7 @@
         },
         "Projection": {
           "title": "Projection",
-          "description": "The projection of a ProjectedCRS. Only populated for CoordinateReferenceSystemType==ProjectedCRS.",
+          "description": "The projection operation of a ProjectedCRS. Only populated for CoordinateReferenceSystemType==ProjectedCRS.",
           "type": "object",
           "properties": {
             "AuthorityCode": {
