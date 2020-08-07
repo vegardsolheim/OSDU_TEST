@@ -554,8 +554,7 @@ class ProposalRecord(object):
         if isinstance(prp_dict, dict):
             self.__set_record_json_schema_properties(prp_dict)
             if self.referenced_obj_group_type == Constants.GROUP_TYPES[-1]:  # nested
-                prp_dict[Constants.PROPERTIES] = dict()
-                excel_proposal_parser.import_from_sheet(prp_dict[Constants.PROPERTIES], self.referenced_obj)
+                excel_proposal_parser.import_from_sheet(prp_dict, self.referenced_obj)
             else:
                 if self.type == Constants.ARRAY:
                     if self.referenced_obj in ExcelProposalParser.PRIMITIVES:
@@ -668,7 +667,7 @@ class ExcelProposalParser(object):
         self.pps = None  # proposed property sheet, parsed
         all_files = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT, search_expression='*.xlsx')
         for file in all_files:
-            if not os.path.basename(file).startswith('~'):  # skip temporary, open Excel file
+            if not os.path.basename(file).startswith('~'):
                 self.current_workbook = os.path.basename(file)
                 print('Working with {}'.format(self.current_workbook))
                 self.group_type = os.path.basename(os.path.dirname(file))
