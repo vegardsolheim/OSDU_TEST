@@ -69,6 +69,7 @@ Two example CRS catalog records are presented
    superficial as in the `CoordinateReferenceSystem`reference type, i.e.
    linking an internal reference ID to an actionable transformation definition
    (`PersistableReference`).
+   * Done: [CoordinateTransformation](../../E-R/reference-data/CoordinateTransformation.1.0.0.md)
 1. Add the rest of the EPSG/ISO data model for spatial references to the 
    `reference-data` definitions.
 1. Provide synchronization from the EPSG GeoRepository to the OSDU reference 

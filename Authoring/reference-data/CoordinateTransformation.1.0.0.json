@@ -61,11 +61,10 @@
             }
           }
         },
-        "NameSpace": {
-          "title": "Transformation NameSpace",
-          "description": "The namespace or authority name governing this Transformation definition, e.g. EPSG for contents from the EPSG Geodetic Parameter Set.",
-          "type": "string",
-          "example": "EPSG"
+        "CodeSpace": {
+          "title": "Transformation CodeSpace",
+          "description": "The namespace or authority name governing this Transformation definition, e.g. EPSG for contents from the EPSG Geodetic Parameter Dataset.",
+          "type": "string"
         },
         "ConcatenatedTransformations": {
           "title": "Concatenated Transformation List",
@@ -360,46 +359,132 @@
             }
           }
         },
-        "BoundingBox": {
-          "title": "Transformation Bounding Box",
-          "description": "The preferred (indexed) bounding box selecting one of the extents in Usages.",
+        "PreferredUsage": {
+          "title": "Preferred Usage",
+          "description": "Scope and extent information about the described transformation.",
           "type": "object",
           "properties": {
-            "BoundingBoxSouthBoundLatitude": {
-              "title": "South Latitude",
-              "description": "Southern latitude limit of the preferred bounding box in degrees based on WGS 84",
-              "type": "number",
-              "example": 56.08
-            },
-            "BoundingBoxWestBoundLongitude": {
-              "title": "West Longitude",
-              "description": "Western latitude limit of the preferred bounding box in degrees based on WGS 84",
-              "type": "number",
-              "example": 1.37
-            },
-            "BoundingBoxEastBoundLongitude": {
-              "title": "East Longitude",
-              "description": "Eastern latitude limit of the preferred bounding box in degrees based on WGS 84",
-              "type": "number",
-              "example": 11.14
-            },
-            "BoundingBoxNorthBoundLatitude": {
-              "title": "North Latitude",
-              "description": "Northern latitude limit of the preferred bounding box in degrees based on WGS 84",
-              "type": "number",
-              "example": 62.0
+            "AuthorityCode": {
+              "title": "Preferred Usage Authority Code",
+              "description": "The Preferred Usage authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+              "type": "object",
+              "properties": {
+                "Authority": {
+                  "title": "Preferred Usage Authority",
+                  "description": "The authority governing the 'Code'.",
+                  "type": "string",
+                  "example": "EPSG"
+                },
+                "Code": {
+                  "title": "Preferred Usage Code",
+                  "description": "The code assigned by the 'Authority'.",
+                  "type": "integer",
+                  "format": "int32",
+                  "example": 6394
+                }
+              }
             },
             "Name": {
-              "title": "Transformation BoundingBox Name.",
+              "title": "Preferred Usage Name.",
               "type": "string",
-              "description": "The name of the BoundingBox.",
-              "example": "Norway - North Sea - offshore south of 62°N"
+              "description": "The name of the Usage.",
+              "example": "Europe - 0°E to 6°E and ED50 by country"
             },
-            "Description": {
-              "title": "Transformation BoundingBox Description.",
-              "type": "string",
-              "description": "The description of the Bounding Box.",
-              "example": "Norway - North Sea - offshore south of 62°N"
+            "Extent": {
+              "title": "Preferred Extent",
+              "description": "Extent or area of use information.",
+              "type": "object",
+              "properties": {
+                "AuthorityCode": {
+                  "title": "Preferred Extent Authority Code",
+                  "description": "The Preferred Extent authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+                  "type": "object",
+                  "properties": {
+                    "Authority": {
+                      "title": "Preferred Extent Authority",
+                      "description": "The authority governing the 'Code'.",
+                      "type": "string",
+                      "example": "EPSG"
+                    },
+                    "Code": {
+                      "title": "Preferred Extent Code",
+                      "description": "The code assigned by the 'Authority'.",
+                      "type": "integer",
+                      "format": "int32",
+                      "example": 2334
+                    }
+                  }
+                },
+                "Name": {
+                  "title": "Preferred Extent Name.",
+                  "type": "string",
+                  "description": "The name of the Extent.",
+                  "example": "Norway - North Sea - offshore south of 62°N"
+                },
+                "Description": {
+                  "title": "Preferred Extent Description.",
+                  "type": "string",
+                  "description": "The description of the Extent.",
+                  "example": "Norway - North Sea - offshore south of 62°N"
+                },
+                "BoundingBoxSouthBoundLatitude": {
+                  "title": "Preferred Extent South Latitude",
+                  "description": "Southern latitude limit of the bounding box in degrees based on WGS 84",
+                  "type": "number",
+                  "example": 56.08
+                },
+                "BoundingBoxWestBoundLongitude": {
+                  "title": "Preferred Extent West Longitude",
+                  "description": "Western latitude limit of the bounding box in degrees based on WGS 84",
+                  "type": "number",
+                  "example": 1.37
+                },
+                "BoundingBoxEastBoundLongitude": {
+                  "title": "Preferred Extent East Longitude",
+                  "description": "Eastern latitude limit of the bounding box in degrees based on WGS 84",
+                  "type": "number",
+                  "example": 11.14
+                },
+                "BoundingBoxNorthBoundLatitude": {
+                  "title": "Preferred Extent North Latitude",
+                  "description": "Northern latitude limit of the bounding box in degrees based on WGS 84",
+                  "type": "number",
+                  "example": 62.0
+                }
+              }
+            },
+            "Scope": {
+              "title": "Preferred Scope",
+              "description": "",
+              "type": "object",
+              "properties": {
+                "AuthorityCode": {
+                  "title": "Preferred Scope Authority Code",
+                  "description": "The Scope authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+                  "type": "object",
+                  "properties": {
+                    "Authority": {
+                      "title": "Preferred Scope Authority",
+                      "description": "The authority governing the 'Code'.",
+                      "type": "string",
+                      "example": "EPSG"
+                    },
+                    "Code": {
+                      "title": "Preferred Scope Code",
+                      "description": "The code assigned by the 'Authority'.",
+                      "type": "integer",
+                      "format": "int32",
+                      "example": 1253
+                    }
+                  }
+                },
+                "Name": {
+                  "title": "Preferred Scope Name.",
+                  "type": "string",
+                  "description": "The name of the Scope.",
+                  "example": "Approximation at the 1m level."
+                }
+              }
             }
           }
         },
