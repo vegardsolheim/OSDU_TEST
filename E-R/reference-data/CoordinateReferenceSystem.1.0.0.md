@@ -96,8 +96,8 @@ Data.Datum.Name| |string|optional|Datum Name.|The name of the Datum.|(No pattern
 Data.DatumEnsemble.AuthorityCode.Authority| |string|optional|DatumEnsemble Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
 Data.DatumEnsemble.AuthorityCode.Code| |integer|optional|DatumEnsemble Code|The code assigned by the 'Authority'.|(No pattern)|int32|6326
 Data.DatumEnsemble.Name| |string|optional|DatumEnsemble Name.|The name of the DatumEnsemble.|(No pattern)|(No format)|World Geodetic System 1984 ensemble
-Data.Projection.AuthorityCode.Authority| |string|optional|Projection Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
-Data.Projection.AuthorityCode.Code| |integer|optional|Projection Code|The code assigned by the 'Authority'.|(No pattern)|int32|16031
+Data.Projection.AuthorityCode.Authority| |string|optional|Projection Operation Authority|The projection operation  authority governing the 'Code'.|(No pattern)|(No format)|EPSG
+Data.Projection.AuthorityCode.Code| |integer|optional|Projection Operation Code|The projection operation code assigned by the 'Authority'.|(No pattern)|int32|16031
 Data.Projection.Name| |string|optional|Projection Name.|The name of the projection.|(No pattern)|(No format)|UTM zone 31N
 Data.BaseCRS.AuthorityCode.Authority| |string|optional|Base CRS Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
 Data.BaseCRS.AuthorityCode.Code| |integer|optional|Base CRS Code|The code assigned by the 'Authority'.|(No pattern)|int32|4230

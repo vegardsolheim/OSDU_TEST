@@ -236,19 +236,19 @@
           "type": "object",
           "properties": {
             "AuthorityCode": {
-              "title": "Projection Authority Code",
+              "title": "Projection Operation Authority Code",
               "description": "The DatumEnsemble authority code, corresponding to the ISO19111 ID and 'projjson' id.",
               "type": "object",
               "properties": {
                 "Authority": {
-                  "title": "Projection Authority",
-                  "description": "The authority governing the 'Code'.",
+                  "title": "Projection Operation Authority",
+                  "description": "The projection operation  authority governing the 'Code'.",
                   "type": "string",
                   "example": "EPSG"
                 },
                 "Code": {
-                  "title": "Projection Code",
-                  "description": "The code assigned by the 'Authority'.",
+                  "title": "Projection Operation Code",
+                  "description": "The projection operation code assigned by the 'Authority'.",
                   "type": "integer",
                   "format": "int32",
                   "example": 16031
