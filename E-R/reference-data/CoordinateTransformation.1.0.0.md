@@ -5,8 +5,6 @@
 
 # CoordinateTransformation 
 Used to describe a coordinate operation between two geodetic CRSs. The type is identified by CoordinateTransformationType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
-* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema CoordinateTransformation.1.0.0](../../Authoring/reference-data/CoordinateTransformation.1.0.0.json)
 * Link to &rarr; [Generated Schema CoordinateTransformation.1.0.0](../../Generated/reference-data/CoordinateTransformation.1.0.0.json)
  
@@ -81,7 +79,7 @@ Data.Accuracy| |number|optional|Transformation Accuracy|The accuracy of the tran
 Data.Method.AuthorityCode.Authority| |string|optional|Method Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
 Data.Method.AuthorityCode.Code| |integer|optional|Method Code|EPSG Method code in case of CoordinateTransformationType == Transformation|(No pattern)|(No format)|9606
 Data.Method.Name| |string|optional|Transformation Method Name|The Transformation method name; "Concatenated" for CoordinateTransformationType == ConcatenatedOperation; EPSG method code and name for CoordinateTransformationType == Transformation.|(No pattern)|(No format)|Position Vector transformation (geog2D domain)
-Data.NameSpace| |string|optional|Transformation NameSpace|The namespace or authority name governing this Transformation definition, e.g. EPSG for contents from the EPSG Geodetic Parameter Set.|(No pattern)|(No format)|EPSG
+Data.CodeSpace| |string|optional|Transformation CodeSpace|The namespace or authority name governing this Transformation definition, e.g. EPSG for contents from the EPSG Geodetic Parameter Dataset.|(No pattern)|(No format)|(No example)
 Data.ConcatenatedTransformations[].AuthorityCode.Authority| |string|optional|Transformation Authority|The transformation authority governing the 'Code'.|(No pattern)|(No format)|EPSG
 Data.ConcatenatedTransformations[].AuthorityCode.Code| |integer|optional|Transformation Code|The transformation code assigned by the 'Authority'.|(No pattern)|int32|1613
 Data.ConcatenatedTransformations[].Name| |string|optional|Transformation Name|The Transformation name as part of this concatenated operation list.|(No pattern)|(No format)|Position Vector transformation (geog2D domain)
@@ -100,8 +98,8 @@ Data.TargetCRS.AuthorityCode.Code| |integer|optional|Target CRS Code|The code as
 Data.TargetCRS.Name| |string|optional|Target CRS Name.|The name of the target CRS.|(No pattern)|(No format)|WGS 84
 Data.TargetCRS.TargetCRSID &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)| |string|optional|Target CRS Reference|The relationship to the target CRS.|^srn:&lt;namespace&gt;:reference-data\/CoordinateReferenceSystem:[^:]+:[0-9]*$ &rarr; [CoordinateReferenceSystem](CoordinateReferenceSystem.1.0.0.md)|(No format)|srn:&lt;namespace&gt;:reference-data/CoordinateReferenceSystem:GeodeticCrs_EPSG_4326:
 Data.Usages[].AuthorityCode.Authority| |string|optional|Usage Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
-Data.Usages[].AuthorityCode.Code| |integer|optional|Usage Code|The code assigned by the 'Authority'.|(No pattern)|int32|8534
-Data.Usages[].Name| |string|optional|Usage Name.|The name of the Usage.|(No pattern)|(No format)|Norway - North Sea - offshore south of 62°N
+Data.Usages[].AuthorityCode.Code| |integer|optional|Usage Code|The code assigned by the 'Authority'.|(No pattern)|int32|6394
+Data.Usages[].Name| |string|optional|Usage Name.|The name of the Usage.|(No pattern)|(No format)|Europe - 0°E to 6°E and ED50 by country
 Data.Usages[].Extent.AuthorityCode.Authority| |string|optional|Extent Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
 Data.Usages[].Extent.AuthorityCode.Code| |integer|optional|Extent Code|The code assigned by the 'Authority'.|(No pattern)|int32|2334
 Data.Usages[].Extent.Name| |string|optional|Extent Name.|The name of the Extent.|(No pattern)|(No format)|Norway - North Sea - offshore south of 62°N
@@ -113,12 +111,20 @@ Data.Usages[].Extent.BoundingBoxNorthBoundLatitude| |number|optional|North Latit
 Data.Usages[].Scope.AuthorityCode.Authority| |string|optional|Scope Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
 Data.Usages[].Scope.AuthorityCode.Code| |integer|optional|Scope Code|The code assigned by the 'Authority'.|(No pattern)|int32|1253
 Data.Usages[].Scope.Name| |string|optional|Scope Name.|The name of the Scope.|(No pattern)|(No format)|Approximation at the 1m level.
-Data.BoundingBox.BoundingBoxSouthBoundLatitude| |number|optional|South Latitude|Southern latitude limit of the preferred bounding box in degrees based on WGS 84|(No pattern)|(No format)|56.08
-Data.BoundingBox.BoundingBoxWestBoundLongitude| |number|optional|West Longitude|Western latitude limit of the preferred bounding box in degrees based on WGS 84|(No pattern)|(No format)|1.37
-Data.BoundingBox.BoundingBoxEastBoundLongitude| |number|optional|East Longitude|Eastern latitude limit of the preferred bounding box in degrees based on WGS 84|(No pattern)|(No format)|11.14
-Data.BoundingBox.BoundingBoxNorthBoundLatitude| |number|optional|North Latitude|Northern latitude limit of the preferred bounding box in degrees based on WGS 84|(No pattern)|(No format)|62.0
-Data.BoundingBox.Name| |string|optional|Transformation BoundingBox Name.|The name of the BoundingBox.|(No pattern)|(No format)|Norway - North Sea - offshore south of 62°N
-Data.BoundingBox.Description| |string|optional|Transformation BoundingBox Description.|The description of the Bounding Box.|(No pattern)|(No format)|Norway - North Sea - offshore south of 62°N
+Data.PreferredUsage.AuthorityCode.Authority| |string|optional|Preferred Usage Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
+Data.PreferredUsage.AuthorityCode.Code| |integer|optional|Preferred Usage Code|The code assigned by the 'Authority'.|(No pattern)|int32|6394
+Data.PreferredUsage.Name| |string|optional|Preferred Usage Name.|The name of the Usage.|(No pattern)|(No format)|Europe - 0°E to 6°E and ED50 by country
+Data.PreferredUsage.Extent.AuthorityCode.Authority| |string|optional|Preferred Extent Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
+Data.PreferredUsage.Extent.AuthorityCode.Code| |integer|optional|Preferred Extent Code|The code assigned by the 'Authority'.|(No pattern)|int32|2334
+Data.PreferredUsage.Extent.Name| |string|optional|Preferred Extent Name.|The name of the Extent.|(No pattern)|(No format)|Norway - North Sea - offshore south of 62°N
+Data.PreferredUsage.Extent.Description| |string|optional|Preferred Extent Description.|The description of the Extent.|(No pattern)|(No format)|Norway - North Sea - offshore south of 62°N
+Data.PreferredUsage.Extent.BoundingBoxSouthBoundLatitude| |number|optional|Preferred Extent South Latitude|Southern latitude limit of the bounding box in degrees based on WGS 84|(No pattern)|(No format)|56.08
+Data.PreferredUsage.Extent.BoundingBoxWestBoundLongitude| |number|optional|Preferred Extent West Longitude|Western latitude limit of the bounding box in degrees based on WGS 84|(No pattern)|(No format)|1.37
+Data.PreferredUsage.Extent.BoundingBoxEastBoundLongitude| |number|optional|Preferred Extent East Longitude|Eastern latitude limit of the bounding box in degrees based on WGS 84|(No pattern)|(No format)|11.14
+Data.PreferredUsage.Extent.BoundingBoxNorthBoundLatitude| |number|optional|Preferred Extent North Latitude|Northern latitude limit of the bounding box in degrees based on WGS 84|(No pattern)|(No format)|62.0
+Data.PreferredUsage.Scope.AuthorityCode.Authority| |string|optional|Preferred Scope Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
+Data.PreferredUsage.Scope.AuthorityCode.Code| |integer|optional|Preferred Scope Code|The code assigned by the 'Authority'.|(No pattern)|int32|1253
+Data.PreferredUsage.Scope.Name| |string|optional|Preferred Scope Name.|The name of the Scope.|(No pattern)|(No format)|Approximation at the 1m level.
 Data.PersistableReference| |string|optional|Persistable Reference|Used for export and actionable instructions to a conversion/transformation engine. It is initially based on Esri well-known text (WKT). Eventually, when Esri WKT are convertible into ISO WKT and vice versa, the definition can be replaced by https://proj.org/schemas/v0.2/projjson.schema.json.|(No pattern)|(No format)|{&quot;authCode&quot;:{&quot;auth&quot;:&quot;EPSG&quot;,&quot;code&quot;:&quot;1613&quot;},&quot;type&quot;:&quot;ST&quot;,&quot;ver&quot;:&quot;PE_10_3_1&quot;,&quot;name&quot;:&quot;ED_1950_To_WGS_1984_24&quot;,&quot;wkt&quot;:&quot;GEOGTRAN[\&quot;ED_1950_To_WGS_1984_24\&quot;,GEOGCS[\&quot;GCS_European_1950\&quot;,DATUM[\&quot;D_European_1950\&quot;,SPHEROID[\&quot;International_1924\&quot;,6378388.0,297.0]],PRIMEM[\&quot;Greenwich\&quot;,0.0],UNIT[\&quot;Degree\&quot;,0.0174532925199433]],GEOGCS[\&quot;GCS_WGS_1984\&quot;,DATUM[\&quot;D_WGS_1984\&quot;,SPHEROID[\&quot;WGS_1984\&quot;,6378137.0,298.257223563]],PRIMEM[\&quot;Greenwich\&quot;,0.0],UNIT[\&quot;Degree\&quot;,0.0174532925199433]],METHOD[\&quot;Position_Vector\&quot;],PARAMETER[\&quot;X_Axis_Translation\&quot;,-90.365],PARAMETER[\&quot;Y_Axis_Translation\&quot;,-101.13],PARAMETER[\&quot;Z_Axis_Translation\&quot;,-123.384],PARAMETER[\&quot;X_Axis_Rotation\&quot;,0.333],PARAMETER[\&quot;Y_Axis_Rotation\&quot;,0.077],PARAMETER[\&quot;Z_Axis_Rotation\&quot;,0.894],PARAMETER[\&quot;Scale_Difference\&quot;,1.994],AUTHORITY[\&quot;EPSG\&quot;,1613]]&quot;}
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
