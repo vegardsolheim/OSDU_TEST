@@ -126,9 +126,9 @@
         {
           "type": "object",
           "properties": {
-            "NameSpace": {
-              "title": "CRS NameSpace",
-              "description": "The namespace or authority name governing this CRS definition, e.g. EPSG for contents from the EPSG Geodetic Parameter Set.",
+            "CodeSpace": {
+              "title": "CRS CodeSpace",
+              "description": "The namespace or authority name governing this CRS definition, e.g. EPSG for contents from the EPSG Geodetic Parameter Dataset.",
               "type": "string"
             },
             "InformationSource": {
@@ -504,7 +504,7 @@
               "type": "array",
               "items": {
                 "title": "Usage",
-                "description": "Scope and extent information about the described transformation.",
+                "description": "Scope and extent information about the described CRS.",
                 "type": "object",
                 "properties": {
                   "AuthorityCode": {
@@ -659,46 +659,126 @@
                 }
               }
             },
-            "BoundingBox": {
-              "title": "CRS Bounding Box",
-              "description": "The preferred (indexed) bounding box selecting one of the extents in Usages.",
+            "PreferredUsage": {
+              "title": "Preferred Usage",
+              "description": "Scope and extent information about the described CRS.",
               "type": "object",
               "properties": {
-                "BoundingBoxSouthBoundLatitude": {
-                  "title": "South Latitude",
-                  "description": "Southern latitude limit of the preferred bounding box in degrees based on WGS 84",
-                  "type": "number",
-                  "example": 56.08
-                },
-                "BoundingBoxWestBoundLongitude": {
-                  "title": "West Longitude",
-                  "description": "Western latitude limit of the preferred bounding box in degrees based on WGS 84",
-                  "type": "number",
-                  "example": 1.37
-                },
-                "BoundingBoxEastBoundLongitude": {
-                  "title": "East Longitude",
-                  "description": "Eastern latitude limit of the preferred bounding box in degrees based on WGS 84",
-                  "type": "number",
-                  "example": 11.14
-                },
-                "BoundingBoxNorthBoundLatitude": {
-                  "title": "North Latitude",
-                  "description": "Northern latitude limit of the preferred bounding box in degrees based on WGS 84",
-                  "type": "number",
-                  "example": 62.0
+                "AuthorityCode": {
+                  "title": "Preferred Usage Authority Code",
+                  "description": "The Usage authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+                  "type": "object",
+                  "properties": {
+                    "Authority": {
+                      "title": "Preferred Usage Authority",
+                      "description": "The authority governing the 'Code'.",
+                      "type": "string",
+                      "example": "EPSG"
+                    },
+                    "Code": {
+                      "title": "Preferred Usage Code",
+                      "description": "The code assigned by the 'Authority'.",
+                      "type": "integer",
+                      "format": "int32",
+                      "example": 6394
+                    }
+                  }
                 },
                 "Name": {
-                  "title": "CRS BoundingBox Name.",
+                  "title": "Preferred Usage Name.",
                   "type": "string",
-                  "description": "The name of the CRS BoundingBox.",
+                  "description": "The name of the Usage.",
                   "example": "Europe - 0\u00b0E to 6\u00b0E and ED50 by country"
                 },
-                "Description": {
-                  "title": "CRS Bounding Box Description.",
-                  "type": "string",
-                  "description": "The description of the CRS BoundingBox.",
-                  "example": "Europe - between 0\u00b0E and 6\u00b0E - Andorra; Denmark (North Sea); Germany offshore; Netherlands offshore; Norway including Svalbard - onshore and offshore; Spain - onshore (mainland and Balearic Islands); United Kingdom (UKCS) offshore."
+                "Extent": {
+                  "title": "Preferred Extent",
+                  "description": "Extent or area of use information.",
+                  "type": "object",
+                  "properties": {
+                    "AuthorityCode": {
+                      "title": "Preferred Extent Authority Code",
+                      "description": "The Extent authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+                      "type": "object",
+                      "properties": {
+                        "Authority": {
+                          "title": "Preferred Extent Authority",
+                          "description": "The authority governing the 'Code'.",
+                          "type": "string",
+                          "example": "EPSG"
+                        },
+                        "Code": {
+                          "title": "Preferred Extent Code",
+                          "description": "The code assigned by the 'Authority'.",
+                          "type": "integer",
+                          "format": "int32",
+                          "example": 1634
+                        }
+                      }
+                    },
+                    "Name": {
+                      "title": "Preferred Extent Name.",
+                      "type": "string",
+                      "description": "The name of the Extent.",
+                      "example": "Europe - 0\u00b0E to 6\u00b0E and ED50 by country"
+                    },
+                    "BoundingBoxSouthBoundLatitude": {
+                      "title": "Preferred South Latitude",
+                      "description": "Southern latitude limit of the bounding box in degrees based on WGS 84",
+                      "type": "number",
+                      "example": 38.56
+                    },
+                    "BoundingBoxWestBoundLongitude": {
+                      "title": "Preferred West Longitude",
+                      "description": "Western latitude limit of the bounding box in degrees based on WGS 84",
+                      "type": "number",
+                      "example": 0.0
+                    },
+                    "BoundingBoxEastBoundLongitude": {
+                      "title": "Preferred East Longitude",
+                      "description": "Eastern latitude limit of the bounding box in degrees based on WGS 84",
+                      "type": "number",
+                      "example": 6.01
+                    },
+                    "BoundingBoxNorthBoundLatitude": {
+                      "title": "Preferred North Latitude",
+                      "description": "Northern latitude limit of the bounding box in degrees based on WGS 84",
+                      "type": "number",
+                      "example": 82.41
+                    }
+                  }
+                },
+                "Scope": {
+                  "title": "Preferred Scope",
+                  "description": "",
+                  "type": "object",
+                  "properties": {
+                    "AuthorityCode": {
+                      "title": "Preferred Scope Authority Code",
+                      "description": "The Scope authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+                      "type": "object",
+                      "properties": {
+                        "Authority": {
+                          "title": "Preferred Scope Authority",
+                          "description": "The authority governing the 'Code'.",
+                          "type": "string",
+                          "example": "EPSG"
+                        },
+                        "Code": {
+                          "title": "Preferred Scope Code",
+                          "description": "The code assigned by the 'Authority'.",
+                          "type": "integer",
+                          "format": "int32",
+                          "example": 1142
+                        }
+                      }
+                    },
+                    "Name": {
+                      "title": "Preferred Scope Name.",
+                      "type": "string",
+                      "description": "The name of the Scope.",
+                      "example": "Engineering survey, topographic mapping."
+                    }
+                  }
                 }
               }
             },

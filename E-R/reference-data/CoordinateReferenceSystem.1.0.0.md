@@ -5,8 +5,6 @@
 
 # CoordinateReferenceSystem 
 Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
-* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema CoordinateReferenceSystem.1.0.0](../../Authoring/reference-data/CoordinateReferenceSystem.1.0.0.json)
 * Link to &rarr; [Generated Schema CoordinateReferenceSystem.1.0.0](../../Generated/reference-data/CoordinateReferenceSystem.1.0.0.json)
  
@@ -75,7 +73,7 @@ Data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.
 Data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No example)
 Data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No example)
 Data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No example)
-Data.NameSpace| |string|optional|CRS NameSpace|The namespace or authority name governing this CRS definition, e.g. EPSG for contents from the EPSG Geodetic Parameter Set.|(No pattern)|(No format)|(No example)
+Data.CodeSpace| |string|optional|CRS CodeSpace|The namespace or authority name governing this CRS definition, e.g. EPSG for contents from the EPSG Geodetic Parameter Dataset.|(No pattern)|(No format)|(No example)
 Data.InformationSource| |string|optional|CRS InformationSource|The InformationSource providing the CRS definition if different from AttributionAuthority.|(No pattern)|(No format)|(No example)
 Data.RevisionDate| |string|optional|CRS Revision Date|The revision date of this CRS.|(No pattern)|date-time|(No example)
 Data.Kind| |string|optional|CRS Kind|The kind of CRS, e.g. bound, compound, derived, engineering, geocentric, geographic 2D, geographic 3D, projected, vertical.|(No pattern)|(No format)|(No example)
@@ -129,12 +127,19 @@ Data.Usages[].Scope.Name| |string|optional|Scope Name.|The name of the Scope.|(N
 Data.CoordinateSystem.AuthorityCode.Authority| |string|optional|CoordinateSystem Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
 Data.CoordinateSystem.AuthorityCode.Code| |integer|optional|CoordinateSystem Code|The code assigned by the 'Authority'.|(No pattern)|int32|4400
 Data.CoordinateSystem.Name| |string|optional|Coordinate System Name.|The name of the Coordinate System.|(No pattern)|(No format)|Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m.
-Data.BoundingBox.BoundingBoxSouthBoundLatitude| |number|optional|South Latitude|Southern latitude limit of the preferred bounding box in degrees based on WGS 84|(No pattern)|(No format)|56.08
-Data.BoundingBox.BoundingBoxWestBoundLongitude| |number|optional|West Longitude|Western latitude limit of the preferred bounding box in degrees based on WGS 84|(No pattern)|(No format)|1.37
-Data.BoundingBox.BoundingBoxEastBoundLongitude| |number|optional|East Longitude|Eastern latitude limit of the preferred bounding box in degrees based on WGS 84|(No pattern)|(No format)|11.14
-Data.BoundingBox.BoundingBoxNorthBoundLatitude| |number|optional|North Latitude|Northern latitude limit of the preferred bounding box in degrees based on WGS 84|(No pattern)|(No format)|62.0
-Data.BoundingBox.Name| |string|optional|CRS BoundingBox Name.|The name of the CRS BoundingBox.|(No pattern)|(No format)|Europe - 0°E to 6°E and ED50 by country
-Data.BoundingBox.Description| |string|optional|CRS Bounding Box Description.|The description of the CRS BoundingBox.|(No pattern)|(No format)|Europe - between 0°E and 6°E - Andorra; Denmark (North Sea); Germany offshore; Netherlands offshore; Norway including Svalbard - onshore and offshore; Spain - onshore (mainland and Balearic Islands); United Kingdom (UKCS) offshore.
+Data.PreferredUsage.AuthorityCode.Authority| |string|optional|Preferred Usage Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
+Data.PreferredUsage.AuthorityCode.Code| |integer|optional|Preferred Usage Code|The code assigned by the 'Authority'.|(No pattern)|int32|6394
+Data.PreferredUsage.Name| |string|optional|Preferred Usage Name.|The name of the Usage.|(No pattern)|(No format)|Europe - 0°E to 6°E and ED50 by country
+Data.PreferredUsage.Extent.AuthorityCode.Authority| |string|optional|Preferred Extent Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
+Data.PreferredUsage.Extent.AuthorityCode.Code| |integer|optional|Preferred Extent Code|The code assigned by the 'Authority'.|(No pattern)|int32|1634
+Data.PreferredUsage.Extent.Name| |string|optional|Preferred Extent Name.|The name of the Extent.|(No pattern)|(No format)|Europe - 0°E to 6°E and ED50 by country
+Data.PreferredUsage.Extent.BoundingBoxSouthBoundLatitude| |number|optional|Preferred South Latitude|Southern latitude limit of the bounding box in degrees based on WGS 84|(No pattern)|(No format)|38.56
+Data.PreferredUsage.Extent.BoundingBoxWestBoundLongitude| |number|optional|Preferred West Longitude|Western latitude limit of the bounding box in degrees based on WGS 84|(No pattern)|(No format)|0.0
+Data.PreferredUsage.Extent.BoundingBoxEastBoundLongitude| |number|optional|Preferred East Longitude|Eastern latitude limit of the bounding box in degrees based on WGS 84|(No pattern)|(No format)|6.01
+Data.PreferredUsage.Extent.BoundingBoxNorthBoundLatitude| |number|optional|Preferred North Latitude|Northern latitude limit of the bounding box in degrees based on WGS 84|(No pattern)|(No format)|82.41
+Data.PreferredUsage.Scope.AuthorityCode.Authority| |string|optional|Preferred Scope Authority|The authority governing the 'Code'.|(No pattern)|(No format)|EPSG
+Data.PreferredUsage.Scope.AuthorityCode.Code| |integer|optional|Preferred Scope Code|The code assigned by the 'Authority'.|(No pattern)|int32|1142
+Data.PreferredUsage.Scope.Name| |string|optional|Preferred Scope Name.|The name of the Scope.|(No pattern)|(No format)|Engineering survey, topographic mapping.
 Data.PersistableReference| |string|optional|Persistable Reference|Used for export and actionable instructions to a conversion/transformation engine. It is initially based on Esri well-known text (WKT). Eventually, when Esri WKT are convertible into ISO WKT and vice versa, the definition can be replaced by https://proj.org/schemas/v0.2/projjson.schema.json.|(No pattern)|(No format)|(No example)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
