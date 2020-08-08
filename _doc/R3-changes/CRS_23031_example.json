@@ -53,13 +53,28 @@
           }
         }
       ],
-      "BoundingBox": {
-        "Description": "Europe - between 0°E and 6°E - Andorra; Denmark (North Sea); Germany offshore; Netherlands offshore; Norway including Svalbard - onshore and offshore; Spain - onshore (mainland and Balearic Islands); United Kingdom (UKCS) offshore.",
-        "BoundingBoxSouthBoundLatitude": 38.56,
-        "BoundingBoxWestBoundLongitude": 0,
-        "BoundingBoxEastBoundLongitude": 6.01,
-        "BoundingBoxNorthBoundLatitude": 82.41,
-        "Name": "Europe - 0°E to 6°E and ED50 by country"
+      "PreferredUsage": {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 6394
+        },
+        "Name": "Europe - 0°E to 6°E and ED50 by country",
+        "ScopeDetails": "Engineering survey, topographic mapping.",
+        "Scope": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 1142
+          },
+          "Name": "Engineering survey, topographic mapping."
+        },
+        "Extent": {
+          "Description": "Europe - between 0°E and 6°E - Andorra; Denmark (North Sea); Germany offshore; Netherlands offshore; Norway including Svalbard - onshore and offshore; Spain - onshore (mainland and Balearic Islands); United Kingdom (UKCS) offshore.",
+          "BoundingBoxSouthBoundLatitude": 38.56,
+          "BoundingBoxWestBoundLongitude": 0,
+          "BoundingBoxEastBoundLongitude": 6.01,
+          "BoundingBoxNorthBoundLatitude": 82.41,
+          "Name": "Europe - 0°E to 6°E and ED50 by country"
+        }
       },
       "CoordSys": {
         "AuthorityCode": {
