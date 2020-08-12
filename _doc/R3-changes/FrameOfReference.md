@@ -353,6 +353,120 @@ The Geodetic API response contains the following audit log:
 }
 ```
 
+# Detailed Change Log
+Replace explicit relationships to `reference-data/UnitOfMeasure` paired with values, instead 
+tag the value (type number) with the `x-osdu-frame-of-reference` tag, constrain the UnitQuantity 
+where possible.
+
+There are a number of occurrences of  `reference-data/UnitOfMeasure` references in arrays. This means 
+that it is possible that a value with the same name is assigned to different units belonging to 
+potentially different unit quantities. These relationships are kept unchanged.
+
+## abstract GroupType
+No changes here due to `UnitOfMeasure` relationships occurring in arrays. Schemas with references to 
+`UnitOfReference` below:
+* [AbstractFacilityVerticalMeasurement](../../Authoring/abstract/AbstractFacilityVerticalMeasurement.1.0.0.json)
+* [AbstractFacilitySpecification](../../Authoring/abstract/AbstractFacilitySpecification.1.0.0.json)
+* [AbstractProject](../../Authoring/abstract/AbstractProject.1.0.0.json)
+* [AbstractSpatialLocation](../../Authoring/abstract/AbstractSpatialLocation.1.0.0.json) (itself used in arrays)
+* [AbstractMetaItem](../../Authoring/abstract/AbstractMetaItem.1.0.0.json) - this _**must**_ carry the reference.
+## file GroupType
+1. [File](../../Authoring/file/File.1.0.0.json)
+   * unchanged: `UoM` - in array
+## master-data GroupType
+1. [SeismicAcquisitionProject](../../Authoring/master-data/SeismicAcquisitionProject.1.0.0.json) <br/>Changes
+   * `ShotpointIncrementDistance` &rarr; `UOM:length`
+   * `SourceArraySeparationDistance` &rarr; `UOM:length`
+   * `SampleInterval` &rarr; `UOM:time` - acquisition is always in time.
+   * `RecordLength` &rarr; `UOM:time` - acquisition is always in time.
+   * `ShootingAzimuthAngle` &rarr; `UOM:plane angle`
+   * `CableLength` &rarr; `UOM:length`
+   * `CableSpacingDistance` &rarr; `UOM:length`
+   * `MinOffsetDistance` &rarr; `UOM:length`
+   * `MaxOffsetDistance` &rarr; `UOM:length`
+## reference-data
+1. [ParameterType](../../Authoring/reference-data/ParameterType.1.0.0.json)
+   * unchanged: `DefaultUnitOfMeasureID` - default, does not apply to values.
+   * `ParameterTypeDefaultValueQuantity` &rarr; `UOM:` - unconstrained, implicitly via `QuantityTypeID`
+   * `ParameterTypeDefaultValueDate` &rarr; `DateTime`
+   * `ParameterTypeDefaultValueTime` &rarr; `DateTime`
+   * `ParameterTypeDefaultValueDateTime`  &rarr; `DateTime`
+   * `ParameterTypeMaximumValueQuantity` &rarr; `UOM:` - unconstrained, implicitly via `QuantityTypeID`
+   *  `ParameterTypeMinimumValueQuantity` &rarr; `UOM:` - unconstrained, implicitly via `QuantityTypeID`
+## work-product-component GroupType
+1. [FaultSystem](../../Authoring/work-product-component/FaultSystem.1.0.0.json)
+   * `VerticalDatumOffset` &rarr; `UOM:length`
+   * `ReplacementVelocity` &rarr; `UOM:velocity`
+   * unchanged: `SeismicDomainUOM` - in array
+   * unchanged: `SeismicFaultLength`/`SeismicFaultLengthUOM`
+   * unchanged: `SeismicFaultSurfaceArea`/`SeismicFaultSurfaceAreaUOM`
+   * unchanged: `VerticalFaultDipAngle`/`VerticalFaultDipAngleUOM`
+   * unchanged: `FaultHeaveNumber`/`FaultHeaveNumberUOM`
+   * unchanged: `FaultNetSlipNumber`/`FaultNetSlipNumberUOM`
+   * unchanged: `StratigraphicFaultOffset`/`StratigraphicFaultOffsetUOM`
+1. [PPFGDataset](../../Authoring/work-product-component/PPFGDataset.1.0.0.json)
+   * unchanged: `IndexUOM` - in array
+   * unchanged: `CurveUOM` - in array
+1. [SeismicHorizon](../../Authoring/work-product-component/SeismicHorizon.1.0.0.json)
+   * unchanged: `SeismicDomainUOM`
+   * `VerticalDatumOffset` &rarr; `UOM:length`
+   * `ReplacementVelocity` &rarr; `UOM:velocity`
+   * unchanged: `SeismicAttributeUOM`
+1. [SeismicTraceData](../../Authoring/work-product-component/SeismicTraceData.1.0.0.json)
+   * unchanged: `TraceDomainUOM`
+   * `VerticalDatumOffset` &rarr; `UOM:length`
+   * `ReplacementVelocity` &rarr; `UOM:velocity`
+   * `StartTime` &rarr; `UOM:time`   
+   * `EndTime` &rarr; `UOM:time`   
+   * `StartDepth` &rarr; `UOM:length`   
+   * `EndDepth` &rarr; `UOM:length`
+   * unchanged: `SampleInterval` - there is no generic way a normalizer can figure out that `TraceDomainUOM`
+     applies.
+   * unchanged: `TraceLength` - there is no generic way a normalizer can figure out that `TraceDomainUOM`
+     applies.
+1. [TubularAssembly](../../Authoring/work-product-component/TubularAssembly.1.0.0.json)`
+   * `TubularAssemblyNominalSize` &rarr; `UOM:length`
+   * `TubularAssemblyTotalLength` &rarr; `UOM:length`
+   * `DriftDiameter` &rarr; `UOM:length`
+   * `MinimumInnerDiameter` &rarr; `UOM:length`
+   * `PilotHoleSize` &rarr; `UOM:length`
+   * `SeaFloorPenetrationLength` &rarr; `UOM:length`
+   * `AssemblyTopMD` &rarr; `UOM:length`
+   * `AssemblyBaseMD` &rarr; `UOM:length`
+   * `AssemblyTopReportedTVD` &rarr; `UOM:length`
+   * `AssemblyBaseReportedTVD` &rarr; `UOM:length`
+1. [VelocityModeling](../../Authoring/work-product-component/VelocityModeling.1.0.0.json)
+   * unchanged: `PropertyUOMID`
+   * unchanged: `SeismicDomainUOM`
+   * `VerticalDatumOffset` &rarr; `UOM:length`
+   * `ReplacementVelocity` &rarr; `UOM:velocity`
+   * unchanged: `RecordLength` - there is no generic way a normalizer can figure out that `SeismicDomainUOM`
+     applies.    
+1. [WellboreMarker](../../Authoring/work-product-component/WellboreMarker.1.0.0.json)
+`WellboreMarker` implies homogeneous units per value (-column): implied by the `DepthUnit`. However,
+it doesn't define the units for plane angle and geologic age.
+   * `DepthUnit` _**removed**_. 
+   * `MarkerMeasuredDepth` &rarr; `UOM:length`
+   * `MarkerDate` &rarr; `DateTime`
+   * `PositiveVerticalDelta` &rarr; `UOM:length`
+   * `NegativeVerticalDelta` &rarr; `UOM:length`
+   * `SurfaceDipAngle` &rarr; `UOM:plane angle`
+   * `SurfaceDipAzimuth` &rarr; `UOM:plane angle`   
+   * `GeologicalAge` &rarr; `UOM:geologic age` - this UnitQuantity does not exist in Energistics. 
+     This is to avoid normalization into seconds. My suggestion is to use a base unit of millions 
+     of years, which cannot be correctly converted to seconds anyway. **_Action:_** decide and add 
+     custom UnitQuantity and corresponding UnitOfMeasure instances Ma, ka with base unit Ma. 
+1. [WellboreTrajectory](../../Authoring/work-product-component/WellboreTrajectory.1.0.0.json)
+   * This entity is being prepared in a separate branch. To ease the merge the 
+     processing of `TopDepthMD`/`TopDepthMDUnitID` is postponed.
+1. [WellLog](../../Authoring/work-product-component/WellLog.1.0.0.json)
+   * `TopMeasuredDepth`.`Depth` &rarr; `UOM:length` this is non-standard. Should this be flattened?. 
+      `UnitOfMeasure` kept for the moment.
+   * `BottomMeasuredDepth`.`Depth` &rarr; `UOM:length` this is non-standard. Should this be flattened?. 
+      `UnitOfMeasure` kept for the moment.
+   * unchanged: `DepthUnit` in the Curves array
+   * unchanged: `CurveUnit` in the Curves array
+   
 # Review
 ## Doug Gregory [Chevron]
 1. The Dip property is missing in the `PropertyNames` list for the dega unit item, 
