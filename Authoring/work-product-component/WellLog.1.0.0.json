@@ -29,7 +29,8 @@
           "type": "object",
           "properties": {
             "Depth": {
-              "type": "number"
+              "type": "number",
+              "x-osdu-frame-of-reference": "UOM:length"
             },
             "UnitOfMeasure": {
               "type": "string",
@@ -42,7 +43,8 @@
           "type": "object",
           "properties": {
             "Depth": {
-              "type": "number"
+              "type": "number",
+              "x-osdu-frame-of-reference": "UOM:length"
             },
             "UnitOfMeasure": {
               "type": "string",

@@ -119,19 +119,23 @@
         },
         "StartTime": {
           "type": "number",
-          "description": "The sample axis value in the vertical dimension at which Time formatted data starts. Use SeismicDomainType to know which of time or depth pairs is the actual range vs. what is estimated."
+          "description": "The sample axis value in the vertical dimension at which Time formatted data starts. Use SeismicDomainType to know which of time or depth pairs is the actual range vs. what is estimated.",
+          "x-osdu-frame-of-reference": "UOM:time"
         },
         "EndTime": {
           "type": "number",
-          "description": "The sample axis value in the vertical dimension at which Time formatted data starts. Use SeismicDomainType to know which of time or depth pairs is the actual range vs. what is estimated."
+          "description": "The sample axis value in the vertical dimension at which Time formatted data starts. Use SeismicDomainType to know which of time or depth pairs is the actual range vs. what is estimated.",
+          "x-osdu-frame-of-reference": "UOM:time"
         },
         "StartDepth": {
           "type": "number",
-          "description": "The sample axis value in the vertical dimension at which Depth formatted data starts. Use SeismicDomainType to know which of time or depth pairs is the actual range vs. what is estimated."
+          "description": "The sample axis value in the vertical dimension at which Depth formatted data starts. Use SeismicDomainType to know which of time or depth pairs is the actual range vs. what is estimated.",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "EndDepth": {
           "type": "number",
-          "description": "The sample axis value in the vertical dimension at which Depth formatted data ends. Use SeismicDomainType to know which of time or depth pairs is the actual range vs. what is estimated."
+          "description": "The sample axis value in the vertical dimension at which Depth formatted data ends. Use SeismicDomainType to know which of time or depth pairs is the actual range vs. what is estimated.",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "TraceCount": {
           "type": "integer",
@@ -188,12 +192,8 @@
         },
         "VerticalDatumOffset": {
           "type": "number",
-          "description": "Datum value, the elevation of zero time/depth on the vertical axis in the domain of SeismicDomainType relative to the vertical reference datum used (usually MSL). Positive is upward from zero elevation to seismic datum)."
-        },
-        "VerticalDatumUOM": {
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
-          "description": "Unit of measure for vertical datum"
+          "description": "Datum value, the elevation of zero time/depth on the vertical axis in the domain of SeismicDomainType relative to the vertical reference datum used (usually MSL). Positive is upward from zero elevation to seismic datum).",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "VerticalMeasurementTypeID": {
           "type": "string",
@@ -202,12 +202,8 @@
         },
         "ReplacementVelocity": {
           "type": "number",
-          "description": "Value used to produce vertical static shifts in data"
-        },
-        "ReplacementVelocityUOM": {
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
-          "description": "Replacement Velocity Unit of Measure"
+          "description": "Value used to produce vertical static shifts in data",
+          "x-osdu-frame-of-reference": "UOM:velocity"
         },
         "ShiftApplied": {
           "type": "string",

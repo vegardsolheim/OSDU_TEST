@@ -41,12 +41,8 @@
         },
         "VerticalDatumOffset": {
           "type": "number",
-          "description": "Vertical reference datum points are stored in"
-        },
-        "VerticalDatumUOM": {
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
-          "description": "Unit of Measurement for vertical reference datum points are stored in"
+          "description": "Vertical reference datum points are stored in.",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "VerticalMeasurementTypeID": {
           "type": "string",
@@ -55,12 +51,8 @@
         },
         "ReplacementVelocity": {
           "type": "number",
-          "description": "Value used to produce vertical static shifts in data"
-        },
-        "ReplacementVelocityUOM": {
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
-          "description": "Replacement Velocity Unit of Measure"
+          "description": "Value used to produce vertical static shifts in data",
+          "x-osdu-frame-of-reference": "UOM:velocity"
         },
         "SeismicHorizonTypeID": {
           "type": "string",
