@@ -30,7 +30,15 @@
     "dependencies": [],
     "entity_name": "AbstractAnyCrsFeatureCollection",
     "group": "abstract",
-    "relations": []
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "CoordinateReferenceSystemID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
   },
   "AbstractBinGrid.1.0.0": {
     "dependencies": [
@@ -1517,6 +1525,43 @@
         "targetEntity": "CompressionMethodType",
         "targetGroup": "reference-data",
         "type": "relation"
+      }
+    ]
+  },
+  "File.1.1.0": {
+    "dependencies": [
+      "AbstractMetaItem.1.0.0"
+    ],
+    "entity_name": "File",
+    "group": "file",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "SchemaFormatTypeID",
+        "targetEntity": "SchemaFormatType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EncodingFormatTypeID",
+        "targetEntity": "EncodingFormatType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CompressionMethodTypeID",
+        "targetEntity": "CompressionMethodType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "FrameOfReference",
+        "targetEntity": "AbstractMetaItem.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
