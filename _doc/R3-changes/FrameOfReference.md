@@ -353,7 +353,7 @@ The Geodetic API response contains the following audit log:
 }
 ```
 
-# Detailed Change Log
+# Detailed Change Log: "UOM reference removal"
 Replace explicit relationships to `reference-data/UnitOfMeasure` paired with values, instead 
 tag the value (type number) with the `x-osdu-frame-of-reference` tag, constrain the UnitQuantity 
 where possible.
@@ -370,6 +370,11 @@ No changes here due to `UnitOfMeasure` relationships occurring in arrays. Schema
 * [AbstractProject](../../Authoring/abstract/AbstractProject.1.0.0.json)
 * [AbstractSpatialLocation](../../Authoring/abstract/AbstractSpatialLocation.1.0.0.json) (itself used in arrays)
 * [AbstractMetaItem](../../Authoring/abstract/AbstractMetaItem.1.0.0.json) - this _**must**_ carry the reference.
+* Added [AbstractPersistableReference](../../Authoring/abstract/AbstractPersistableReference.1.0.0.json).
+  This structure is not included anywhere in OSDU schemas; the schema is relevant to Frame Of Reference because
+  it is used in string-serialized form as `persistableReference`, e.g. in
+  [AbstractMetaItem](../../Authoring/abstract/AbstractMetaItem.1.0.0.json).
+
 ## file GroupType
 1. [File](../../Authoring/file/File.1.0.0.json)
    * unchanged: `UoM` - in array
@@ -466,7 +471,8 @@ it doesn't define the units for plane angle and geologic age.
       `UnitOfMeasure` kept for the moment.
    * unchanged: `DepthUnit` in the Curves array
    * unchanged: `CurveUnit` in the Curves array
-   
+
+
 # Review
 ## Doug Gregory [Chevron]
 1. The Dip property is missing in the `PropertyNames` list for the dega unit item, 
