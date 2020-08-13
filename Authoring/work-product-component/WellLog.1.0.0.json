@@ -25,32 +25,16 @@
           "pattern": "^srn:<namespace>:reference-data\\/LogType:[^:]+:[0-9]*$"
         },
         "TopMeasuredDepth": {
-          "description": "OSDU Native Top Measured Depth of the Well Log - will be updated",
-          "type": "object",
-          "properties": {
-            "Depth": {
-              "type": "number",
-              "x-osdu-frame-of-reference": "UOM:length"
-            },
-            "UnitOfMeasure": {
-              "type": "string",
-              "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
-            }
-          }
+          "title": "Top Measured Depth",
+          "description": "OSDU Native Top Measured Depth of the Well Log.",
+          "type": "number",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "BottomMeasuredDepth": {
-          "description": "OSDU Native Bottom Measured Depth of the Well Log- will be updated",
-          "type": "object",
-          "properties": {
-            "Depth": {
-              "type": "number",
-              "x-osdu-frame-of-reference": "UOM:length"
-            },
-            "UnitOfMeasure": {
-              "type": "string",
-              "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
-            }
-          }
+          "title": "Bottom Measured Depth",
+          "description": "OSDU Native Bottom Measured Depth of the Well Log.",
+          "type": "number",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "ServiceCompanyID": {
           "description": "Service Company ID",
