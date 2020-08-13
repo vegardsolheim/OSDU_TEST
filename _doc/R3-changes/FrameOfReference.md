@@ -465,10 +465,10 @@ it doesn't define the units for plane angle and geologic age.
    * This entity is being prepared in a separate branch. To ease the merge the 
      processing of `TopDepthMD`/`TopDepthMDUnitID` is postponed.
 1. [WellLog](../../Authoring/work-product-component/WellLog.1.0.0.json)
-   * `TopMeasuredDepth`.`Depth` &rarr; `UOM:length` this is non-standard. Should this be flattened?. 
-      `UnitOfMeasure` kept for the moment.
-   * `BottomMeasuredDepth`.`Depth` &rarr; `UOM:length` this is non-standard. Should this be flattened?. 
-      `UnitOfMeasure` kept for the moment.
+   * `TopMeasuredDepth` &rarr; `UOM:length` this was a nested Depth, UnitOfMeasure pair, which has been 
+     simplified after a [Slack poll](https://opensdu.slack.com/archives/CDYMJMCTG/p1597310100304400). 
+   * `BottomMeasuredDepth` &rarr; `UOM:length` this was a nested Depth, UnitOfMeasure pair, which has been 
+     simplified after a [Slack poll](https://opensdu.slack.com/archives/CDYMJMCTG/p1597310100304400).
    * unchanged: `DepthUnit` in the Curves array
    * unchanged: `CurveUnit` in the Curves array
 
