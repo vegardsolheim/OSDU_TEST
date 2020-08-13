@@ -2,21 +2,24 @@
 skinparam class {
     BackgroundColor<<master-data>> LightSalmon
     BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightBlue
     BackgroundColor<<reference-data>> LightSteelBlue
+    BackgroundColor<<TemplateUsedByScript>> LightBlue
     BackgroundColor<<reference-value>> Turquoise
     BackgroundColor<<error>> Red
 }
-abstract class "AbstractResource" <<reference-data>>
-note top of "AbstractResource" : Class evaluated\nin this E-R diagram
-abstract class "AbstractAccessControlList" <<reference-data>>
-abstract class "AbstractLegalTags" <<reference-data>>
-abstract class "AbstractLegalParentList" <<reference-data>>
-abstract class "AbstractMetaItem" <<reference-data>>
-"AbstractResource" *-- "1" "AbstractAccessControlList" : "acl"
-"AbstractResource" *-- "1" "AbstractLegalTags" : "legal"
+abstract class "SystemProperties" <<TemplateUsedByScript>>
+note top of "SystemProperties" : Class evaluated\nin this E-R diagram
+abstract class "AbstractAccessControlList" <<abstract>>
+abstract class "AbstractLegalTags" <<abstract>>
+abstract class "AbstractLegalParentList" <<abstract>>
+abstract class "AbstractMetaItem" <<abstract>>
+"SystemProperties" *-- "1" "AbstractAccessControlList" : "acl"
+"SystemProperties" *-- "1" "AbstractLegalTags" : "legal"
 class "OSDURegion" <<reference-data>>
-"AbstractResource" --> "1" "OSDURegion" : "ResourceHomeRegionID"
-abstract class "AbstractAliasNames" <<reference-data>>
+"SystemProperties" --> "1" "OSDURegion" : "resourceHomeRegionID"
+"SystemProperties" --> "*" "OSDURegion" : "resourceHostRegionIDs"
+abstract class "AbstractAliasNames" <<abstract>>
 "OSDURegion" *-- "*" "AbstractAliasNames" : "OSDURegionNameAlias"
 class "AliasNameType" <<reference-value>>
 "AbstractAliasNames" --> "1" "AliasNameType" : "AliasNameTypeID"
@@ -32,6 +35,6 @@ class "OrganisationType" <<reference-value>>
 class "AliasNameTypeClass" <<reference-data>>
 "AliasNameType" --> "1" "AliasNameTypeClass" : "AliasNameTypeClassID"
 "AliasNameTypeClass" *-- "1" "AbstractReferenceType" : ""
-"AbstractResource" *-- "1" "AbstractLegalParentList" : "ancestry"
-"AbstractResource" *-- "*" "AbstractMetaItem" : "PersistableReferences"
+"SystemProperties" *-- "1" "AbstractLegalParentList" : "ancestry"
+"SystemProperties" *-- "*" "AbstractMetaItem" : "meta"
 @enduml

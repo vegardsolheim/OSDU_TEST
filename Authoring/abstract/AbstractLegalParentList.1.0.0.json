@@ -2,10 +2,10 @@
   "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractLegalParentList.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Parent List",
-  "description": "A list of entity IDs in the data ecosystem, which act as legal parents to the current entity.",
+  "description": "A list of entity IDs in the data ecosystem, which act as legal parents to the current entity. This structure is included by the SystemProperties \"ancestry\", which is part of all OSDU records. Not extensible.",
   "type": "object",
   "properties": {
-    "Parents": {
+    "parents": {
       "description": "An array of none, one or many entity references in the data ecosystem, which identify the source of data in the legal sense. Example: the 'parents' will be queried when e.g. the subscription of source data services is terminated; access to the derivatives is also terminated.",
       "items": {
         "type": "string"
@@ -14,5 +14,6 @@
       "title": "Parents",
       "type": "array"
     }
-  }
+  },
+  "additionalProperties": false
 }

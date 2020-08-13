@@ -14,7 +14,7 @@ shall preserve data in their native context
 It is the data loader's responsibility to populate data records with this context. 
 If this is not possible the data become unavailable to general workflows.
 
-### Enable Cross-computation, Comparability, Analytics-Ready
+### Enable Cross-computation, Comparability, Analytics-Readiness
 The first principle is an obstacle to consumers. It is error prone to expect that
 consumers remember to convert data before using them. Instead, the ecosystem must
 offer a service, which provides a normalized view.
@@ -53,12 +53,12 @@ frame of reference context is carried forward.
 ![Sketch](FrameOfReference.png)
 1. Schemas contain tags, which identify properties that are subject to frame of 
    reference conversions. The __Normalizer__ consumes the tags to ensure completeness.
-1. The record contains a `FrameOfReference` block outside the Data block, which aggregates 
+1. The record contains a `meta` block outside the `data` block, which aggregates 
    the Frame of reference definitions. The definitions 
    ([AbstractMetaItem](../../E-R/abstract/AbstractMetaItem.1.0.0.md)) link to the record
    property names and provide the self-contained `PersistableReference` string.
 1. Comparison with the schema's property tags, it is possible to report missing
-   items in the `FrameOfReference`.
+   items in the `meta`.
 1. Individual unit of measure of CRS identifiers next to the property names are not 
    longer required ad _can_ be removed from the schema.
 
@@ -108,7 +108,7 @@ the `x-osdu-frame-of-reference`:
     must be declared in the record with a `Unit` item in addition
     to the `AzimuthReference`.
  
- The tags added to the schema are later associated with the record level 
+ The tags added to the schema are later associated with the record level `meta`
  FrameOfReference definitions to let the __Normalizer__ perform the 
  normalization work and validate completeness.
  
@@ -159,7 +159,7 @@ the `x-osdu-frame-of-reference`:
 }
 ```
 #### Example 2: Record Values
-With this schema the record value example (`Data` block, here omitted for brevity)
+With this schema the record value example (`data` block, here omitted for brevity)
 ```json
 {
   "Porosity": 12.3,
@@ -176,15 +176,15 @@ With this schema the record value example (`Data` block, here omitted for brevit
 enables the __Normalizer__ find the relevant Frame of Reference information in the 
 _and_ validate that enough context is provided.
 
-## `FrameOfReference` Block, Record Level
+## `meta` Block, Record Level
 The purpose of this schema component is to enable the association of a 
 unit, CRS, date-time or azimuth to a named property in the record.
 
 This schema fragment is included as part of the 
-[AbstractResource](../../Templates/_TemplatesUsedByScripts/AbstractResource.json),
+[SystemProperties](../../Templates/_TemplatesUsedByScripts/SystemProperties.json),
 which is included in _all_ entity schemas.
 
-The `FrameOfReference` property refers to an array of 
+The `meta` property (Frame of Reference) refers to an array of 
 [AbstractMetaItem](../../E-R/abstract/AbstractMetaItem.1.0.0.md), which
 is a `oneOf` construct defining 
 * Unit of Measure  &rarr;  Kind `UOM`
@@ -196,13 +196,13 @@ Given the Example 2: Record Values, it is known that `Porosity`,
 `MeasurementTime`, `Dip`, `Azimuth`, `X`, `Y`, `Z` are subject to 
 frame of reference normalization. Each of the properties must be 
 found mentioned in one of the `AbstractMetaItem` members in 
-`FrameOfReference`.
+`meta`.
 
-#### Example 3: Record with `FrameOfReference`
+#### Example 3: Record with `meta` as FrameOfReference definition
 
 ```json
 {
-  "Data": {
+  "data": {
     "Porosity": 12.3,
     "MeasurementTime": "2019-04-02  17:25",
     "Dip": 5,
@@ -212,59 +212,59 @@ found mentioned in one of the `AbstractMetaItem` members in
     "Z": 49.21,
     "Iterations": 11.5
   },
-  "FrameOfReference": [
+  "meta": [
     {
-      "Kind": "Unit",
-      "Name": "%",
-      "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.01,\"c\":1.0,\"d\":0.0},\"symbol\":\"%\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "UnitOfMeasureID": "srn:<namespace>:reference-data/UnitOfMeasure:Energistics_UoM_%25:",
-      "PropertyNames": [
+      "kind": "Unit",
+      "name": "%",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.01,\"c\":1.0,\"d\":0.0},\"symbol\":\"%\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "srn:<namespace>:reference-data/UnitOfMeasure:Energistics_UoM_%25:",
+      "propertyNames": [
         "Porosity"
       ]
     },
     {
-      "Kind": "Unit",
-      "Name": "ft",
-      "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.3048,\"c\":1.0,\"d\":0.0},\"symbol\":\"ft\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "UnitOfMeasureID": "srn:<namespace>:reference-data/UnitOfMeasure:Energistics_UoM_ft:",
-      "PropertyNames": [
+      "kind": "Unit",
+      "name": "ft",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.3048,\"c\":1.0,\"d\":0.0},\"symbol\":\"ft\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "srn:<namespace>:reference-data/UnitOfMeasure:Energistics_UoM_ft:",
+      "propertyNames": [
         "Z"
       ]
     },
     {
-      "Kind": "Unit",
-      "Name": "dega",
-      "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":3.14159265358979,\"c\":180.0,\"d\":0.0},\"symbol\":\"dega\",\"baseMeasurement\":{\"ancestry\":\"A\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "UnitOfMeasureID": "srn:<namespace>:reference-data/UnitOfMeasure:Energistics_UoM_dega:",
-      "PropertyNames": [
+      "kind": "Unit",
+      "name": "dega",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":3.14159265358979,\"c\":180.0,\"d\":0.0},\"symbol\":\"dega\",\"baseMeasurement\":{\"ancestry\":\"A\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "srn:<namespace>:reference-data/UnitOfMeasure:Energistics_UoM_dega:",
+      "propertyNames": [
         "Azimuth",
         "Dip"
       ]
     },
     {
-      "Kind": "CRS",
-      "Name": "ED50 * EPSG-Nor S62 2001 / UTM zone 31N [23031,1613]",
-      "PersistableReference": "{\"lateBoundCRS\":{\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\",\"ver\":\"PE_10_3_1\",\"name\":\"ED_1950_UTM_Zone_31N\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_24\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-90.365],PARAMETER[\\\"Y_Axis_Translation\\\",-101.13],PARAMETER[\\\"Z_Axis_Translation\\\",-123.384],PARAMETER[\\\"X_Axis_Rotation\\\",0.333],PARAMETER[\\\"Y_Axis_Rotation\\\",0.077],PARAMETER[\\\"Z_Axis_Rotation\\\",0.894],PARAMETER[\\\"Scale_Difference\\\",1.994],AUTHORITY[\\\"EPSG\\\",1613]]\",\"ver\":\"PE_10_3_1\",\"name\":\"ED_1950_To_WGS_1984_24\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1613\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"ED50 * EPSG-Nor S62 2001 / UTM zone 31N [23031,1613]\",\"authCode\":{\"auth\":\"SLB\",\"code\":\"23031024\"},\"type\":\"EBC\"}",
-      "CoordinateReferenceSystemID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:SLB=23031024:",
-      "PropertyNames": [
+      "kind": "CRS",
+      "name": "ED50 * EPSG-Nor S62 2001 / UTM zone 31N [23031,1613]",
+      "persistableReference": "{\"lateBoundCRS\":{\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\",\"ver\":\"PE_10_3_1\",\"name\":\"ED_1950_UTM_Zone_31N\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_24\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-90.365],PARAMETER[\\\"Y_Axis_Translation\\\",-101.13],PARAMETER[\\\"Z_Axis_Translation\\\",-123.384],PARAMETER[\\\"X_Axis_Rotation\\\",0.333],PARAMETER[\\\"Y_Axis_Rotation\\\",0.077],PARAMETER[\\\"Z_Axis_Rotation\\\",0.894],PARAMETER[\\\"Scale_Difference\\\",1.994],AUTHORITY[\\\"EPSG\\\",1613]]\",\"ver\":\"PE_10_3_1\",\"name\":\"ED_1950_To_WGS_1984_24\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1613\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"ED50 * EPSG-Nor S62 2001 / UTM zone 31N [23031,1613]\",\"authCode\":{\"auth\":\"SLB\",\"code\":\"23031024\"},\"type\":\"EBC\"}",
+      "coordinateReferenceSystemID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:SLB=23031024:",
+      "propertyNames": [
         "X",
         "Y",
         "Z"
       ]
     },
     {
-      "Kind": "DateTime",
-      "Name": "UTC-ISO8601",
-      "PersistableReference": "{\"format\":\"yyyy-MM-dd  HH:mm\",\"timeZone\":\"UTC\",\"type\":\"DTM\"}",
-      "PropertyNames": [
+      "kind": "DateTime",
+      "name": "UTC-ISO8601",
+      "persistableReference": "{\"format\":\"yyyy-MM-dd  HH:mm\",\"timeZone\":\"UTC\",\"type\":\"DTM\"}",
+      "propertyNames": [
         "MeasurementTime"
       ]
     },
     {
-      "Kind": "AzimuthReference",
-      "Name": "TN",
-      "PersistableReference": "{\"code\":\"TrueNorth\",\"type\":\"AZR\"}",
-      "PropertyNames": [
+      "kind": "AzimuthReference",
+      "name": "TN",
+      "persistableReference": "{\"code\":\"TrueNorth\",\"type\":\"AZR\"}",
+      "propertyNames": [
         "Azimuth"
       ]
     }
@@ -273,22 +273,22 @@ found mentioned in one of the `AbstractMetaItem` members in
 ```
 
 Example in words:
-1. The `Porosity` value 12.3 gets its context from `FrameOfReference[0]` 
+1. The `Porosity` value 12.3 gets its context from `meta[0]` 
    and would appear normalized as 0.123 Euc.
 1. The `MeasurementTime` value "2019-04-02  17:25 gets its context from
-   `FrameOfReference[4]` 
+   `meta[4]` 
    and would appear normalized as "2019-04-02T17:25:00Z"
 1. The `Dip` value 5 gets its context from
-   `FrameOfReference[2]` 
+   `meta[2]` 
    and would appear normalized as 0.0872664626 rad.
 1. The `Azimuth` value 225 gets it context from 
-   `FrameOfReference[2]` and `FrameOfReference[5]`
+   `meta[2]` and `meta[5]`
    and would appear normalized as 3.9269908170 rad. The normalized
    reference is TrueNorth, which means no rotation is applied.
 1. The `X`, `Y` and `Z` values get their context from
-   `FrameOfReference[3]`; 
+   `meta[3]`; 
    `Z` gets additional context from 
-   `FrameOfReference[1]` because the CRS is only 2D and implies only
+   `meta[1]` because the CRS is only 2D and implies only
    `X` and `Y`. See [details below](#CRS_Operation). 
    The normalized values would be:
    * `"X": 5.748556725798516` dega
@@ -298,7 +298,7 @@ Example in words:
 
 <a name="CRS_Operation">Details about the CRS normalization operation</a>:
 
-`FrameOfReference[3]` declares 
+`meta[3]` declares 
 `"ED50 * EPSG-Nor S62 2001 / UTM zone 31N [23031,1613]"` as 
 coordinate reference system. This is a Bound CRS, i.e. a CRS bound 
 to a transformation to WGS 84. The CRS 
@@ -318,25 +318,25 @@ The Geodetic API response contains the following audit log:
 
 
 # Optimizations
-1. Currently the `PersistableReference` is required by the
+1. Currently the `persistableReference` is required by the
    OpenDataEcosystem. It guarantees that the data context is 
    _always_ accessible and self-contained because it is embedded
    in the data record. Over time this requirement can be replaced
-   by ID references to reference-data (represented by `UnitOfMeasureID`
-   and `CoordinateReferenceSystemID`). This reduces the size of the 
-   `FrameOfReference` but introduces the risk that the references 
+   by ID references to reference-data (represented by `unitOfMeasureID`
+   and `coordinateReferenceSystemID`). This reduces the size of the 
+   `meta` but introduces the risk that the references 
    become unresolvable during data sharing.
-1. The `FrameOfReference` definition allows maximum flexibility and 
+1. The  `meta`  Frame of Reference definition allows maximum flexibility and 
    variability. Often data sources deliver data in a consistent 
-   `FrameOfReference`, which means the definition can be externalized.
+   Frame of Reference, which means the definition can be externalized.
    This can be achieved by creating reference-data type, e.g.
    `reference-data/FrameOfReference.1.0.0` and create an alternative 
-   reference from [AbstractResource](../../Templates/_TemplatesUsedByScripts/AbstractResource.json), 
+   reference from [SystemProperties](../../Templates/_TemplatesUsedByScripts/SystemProperties.json), 
    as described below:
    
 ```json
 {
-    "FrameOfReference": {
+    "meta": {
       "description": "The meta data section linking the named properties to self-contained definitions. If this property is empty, the FrameOfReferenceID property must be populated.",
       "title": "Frame of Reference Meta Data",
       "type": "array",
@@ -344,9 +344,9 @@ The Geodetic API response contains the following audit log:
         "$ref": "../abstract/AbstractMetaItem.1.0.0.json"
       }
     },
-    "FrameOfReferenceID": {
+    "frameOfReferenceID": {
       "description": "In case of shared FrameOfReference definitions, this reference identifies the record ID containing the FrameOfReference definition to be applied to this record. If this property is empty or absent, the FrameOfReference array must be populated.",
-      "title": "FrameOfReference ID",
+      "title": "Frame Of Reference ID",
       "type": "string",
       "pattern": "^srn:<namespace>:reference-data\\/FrameOfReference:[^:]+:[0-9]*$"
     }
@@ -476,7 +476,7 @@ it doesn't define the units for plane angle and geologic age.
 # Review
 ## Doug Gregory [Chevron]
 1. The Dip property is missing in the `PropertyNames` list for the dega unit item, 
-   `FrameOfReference[2]`. <br/>
+   `meta[2]`. <br/>
     **Thomas Gehrmann [SLB]:** _This has now been fixed._
 
 ## Bert Kampes [Shell]
