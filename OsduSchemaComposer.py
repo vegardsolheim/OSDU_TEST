@@ -67,6 +67,7 @@ class Constants(object):
     TYPE = 'type'
     OBJECT = 'object'
     ARRAY = 'array'
+    FORMAT = 'format'
     EXAMPLE = 'example'
     PROPERTIES = 'properties'
     REQUIRED = 'required'
@@ -358,6 +359,7 @@ class OsduSpellChecker(object):
 class ProposalSheet(object):
     NO_STATE = 'NOT APPROVED!'
     NO_VERSION = 'NoVersion'
+    IGNORE_PROPERTY = [NO_STATE, 'Rejected', 'Deferred', 'Move', 'Remove']
 
     def __init__(self, sheet, sheet_name, group_type):
         self.sheet = sheet
@@ -394,7 +396,7 @@ class ProposalSheet(object):
 
     def __get_obj_properties(self, row_no):
         for name, column in self.headers_obj.items():
-            value = self.sheet.cell(row_no, column).value
+            value = self.__get_cell_value_cleaned(column, row_no)
             self.__check_and_set_value(name, self.header_obj_values, value)
 
     def __read_prp_headers(self):
@@ -417,12 +419,26 @@ class ProposalSheet(object):
             if row_no > ExcelProposalParser.HDR_PRP_ROW:
                 prp = dict()
                 for name, column in self.headers_prp.items():
-                    value = self.sheet.cell(row_no, column).value
+                    value = self.__get_cell_value_cleaned(column, row_no)
                     self.__check_and_set_value(name, prp, value)
                 if len(prp) > 0 and ExcelProposalParser.HDR_PRP[0] in prp:
                     self.__assert_ro_group_type_set(prp)
-                    self.properties.append(prp)
-                    self.__inject_array_items_definitions(prp)
+                    if self.__add_this_property(prp):
+                        self.properties.append(prp)
+                        self.__inject_array_items_definitions(prp)
+
+    def __add_this_property(self, prp):
+        add = prp.get(ExcelProposalParser.STATE, self.NO_STATE) not in self.IGNORE_PROPERTY
+        if add:  # change was approved, now see whether it was removed/moved, then don't add
+            add = prp.get(ExcelProposalParser.ACTION, self.NO_STATE) not in self.IGNORE_PROPERTY
+        return add
+
+    def __get_cell_value_cleaned(self, column, row_no):
+        cell = self.sheet.cell(row_no, column)
+        value = cell.value
+        if cell.font.strike:
+            value = 'strike: {}'.format(value)
+        return value
 
     def __inject_array_items_definitions(self, prp: dict):
         name = prp.get(ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_NAM], None)
@@ -432,7 +448,7 @@ class ProposalSheet(object):
             p = copy.deepcopy(prp)
             p[ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_NAM]] = '{}.{}'.format(name, Constants.ITEMS)
             if item_type == Constants.ITEMS:
-                item_type = 'string'  # this will be a $ref or a relationship item
+                item_type = 'string'  # this will be a $ref or a relationship schema
             p[ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_TYP]] = item_type
             p[ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_FMT]] = 'n/a'
             p[ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_REQ]] = 'N'  # items are not required.
@@ -585,7 +601,7 @@ class ProposalRecord(object):
         else:
             prp_dict[Constants.TYPE] = self.type
 
-        if self.item_name == Constants.ITEMS:  # this is a simple item definition, skip repetition of decoration
+        if self.item_name == Constants.ITEMS:  # this is a simple schema definition, skip repetition of decoration
             return
         if self.title:
             prp_dict[Constants.TITLE] = self.title
@@ -644,7 +660,7 @@ class ExcelProposalParser(object):
     HDR_DESCRIPTION = 3
     HDR_GROUP_TYPE = 4
     HDR_PRP = ['Name', 'Title', 'Description', 'Type', 'Format', 'Constant', 'Example', 'Referenced Object',
-               'RO Version', 'RO Group Type', 'Is Required?', 'Is Derived?', 'Is Indexed?', 'State']
+               'RO Version', 'RO Group Type', 'Is Required?', 'Is Derived?', 'Is Indexed?', 'State', 'Action']
     HDR_PRP_NAM = 0
     HDR_PRP_TIT = 1
     HDR_PRP_DSC = 2
@@ -659,8 +675,12 @@ class ExcelProposalParser(object):
     HDR_PRP_DRV = 11
     HDR_PRP_IDX = 12
     HDR_PRP_STS = 13
+    HDR_PRP_ACT = 14
+    STATE = HDR_PRP[HDR_PRP_STS]
+    ACTION = HDR_PRP[HDR_PRP_ACT]
     PRIMITIVES = ['object', 'string', 'number', 'integer', 'boolean', 'const']
     VALIDATION_SHEET = 'Validation'
+    PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
 
     def __init__(self, spell_checker: OsduSpellChecker):
         self.spell = spell_checker
@@ -672,7 +692,7 @@ class ExcelProposalParser(object):
         self.pps = None  # proposed property sheet, parsed
         all_files = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT, search_expression='*.xlsx')
         for file in all_files:
-            if not os.path.basename(file).startswith('~'):
+            if not os.path.basename(file).startswith('~') and self.PROPOSAL_TEMPLATE not in file:
                 self.current_workbook = os.path.basename(file)
                 print('Working with {}'.format(self.current_workbook))
                 self.group_type = os.path.basename(os.path.dirname(file))
