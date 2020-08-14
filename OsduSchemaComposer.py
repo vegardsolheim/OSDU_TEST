@@ -34,6 +34,7 @@ class Constants(object):
     SYS_ID = 'id'
     SYS_KIND = 'kind'
     SYS_DATA = 'data'
+    SYS_LEGAL = 'legal'
     GROUP_TYPES = [
         'master-data',
         'work-product',
@@ -1073,6 +1074,8 @@ class OsduSchemaComposer(object):
     def __save_type_repo(self):
         if Constants.REFERENCE_VALUES_REPO is None:
             return
+        grp_type_constant = 'GroupType'
+        manifest_constant = 'Manifest'
         type_version = pathlib.Path(self.type_repo.get('Type', '')).as_posix().split('/')[-1].replace(
             Constants.JSON_EXTENSION, '')
         record_kind = '{}:{}:{}'.format(Constants.MANIFEST_NAMESPACE, 'osdu', type_version.replace('.', ':', 1))
@@ -1118,7 +1121,8 @@ class OsduSchemaComposer(object):
                             Constants.TYPE_MANIFESTS.format(type_version))
         # provide a decent sorting in the array by group-type and name
         self.type_manifests = sorted(self.type_manifests,
-                                     key=lambda x: x['Manifest']['Data']['GroupType'] + x['Manifest']['Data']['Name'])
+                                     key=lambda x: x[manifest_constant][Constants.SYS_DATA][grp_type_constant] +
+                                                   x[manifest_constant][Constants.SYS_DATA]['Name'])
         Utility.save_json(self.type_manifests, path)
         print('Generated {}'.format(path))
 
@@ -1164,21 +1168,21 @@ class OsduSchemaComposer(object):
     def __make_manifest(record, record_kind):
         type_id = '{}type/Type:{}'.format(Constants.MANIFEST_SRN_NAMESPACE, record['Name'])
         manifest = {
-            "Kind": record_kind,
-            'ID': type_id,
-            'GroupType': 'type',  # fixed to type
-            'Legal': {'LegalTags': Constants.LEGAL_TAGS,
-                      'OtherRelevantDataCountries': Constants.OTHER_RELEVANT_COUNTRIES
-                      },
-            'Data': record
+            Constants.SYS_KIND: record_kind,
+            Constants.SYS_ID: type_id,
+            Constants.SYS_GROUP_TYPE: 'type',  # fixed to type
+            Constants.SYS_LEGAL: {'legaltags': Constants.LEGAL_TAGS,
+                                  'otherRelevantDataCountries': Constants.OTHER_RELEVANT_COUNTRIES
+                                  },
+            Constants.SYS_DATA: record
         }
         return {"Kind": record_kind, 'Manifest': manifest}
 
     @staticmethod
     def __is_schema_a_type(schema):
         try:
-            for prp in schema['properties']['Data']['allOf']:
-                if '$ref' in prp and 'AbstractReferenceType' in prp['$ref']:
+            for prp in schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF]:
+                if Constants.D_REF in prp and 'AbstractReferenceType' in prp[Constants.D_REF]:
                     return True
             return False
         except KeyError:
@@ -1334,7 +1338,8 @@ class OsduSchemaComposer(object):
     def __merge_data(self):
         try:
             if Constants.ALL_OF in self.raw_schema:  # simple, just copy
-                self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF] = self.raw_schema[Constants.ALL_OF]
+                self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF] = self.raw_schema[
+                    Constants.ALL_OF]
             else:  # flattened structure - to enable ExtensionProperties, we need to inject an "allOf"
                 individuals = {Constants.TYPE: Constants.OBJECT,
                                Constants.PROPERTIES: self.raw_schema[Constants.PROPERTIES]}
@@ -1425,7 +1430,7 @@ class OsduSchemaComposer(object):
             'authority:namespace:SomeEntity:2.7.112',  # Kind
             'YES', 'NO', 'PLANNED', 'ACTUAL', 'TOPDOWN', 'BOTTOMUP', 'OPENHOLE', 'CASEDHOLE', 'CEMENTEDHOLE',
             'REGULAR', 'DISCRETE', 'SOURCE',
-            'some.body@organisation.net', # email as in acl
+            'some.body@organisation.net',  # email as in acl
             'XX',  # 2-letter country code as in legal
             'XXX'  # matches nothing
         ]

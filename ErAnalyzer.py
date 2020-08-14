@@ -990,7 +990,7 @@ class ExtractPropertyList(object):
         return sorted(list(self.property_set))
 
     def property_data_list(self) -> list:
-        data_only = [x for x in self.property_set if x.startswith('Data')]
+        data_only = [x for x in self.property_set if x.startswith(Constants.SYS_DATA)]
         return sorted(data_only)
 
 
@@ -1086,7 +1086,7 @@ class GenerateProposedReferenceValueWorkbooks(object):
         for file in files:
             entity = os.path.splitext(os.path.basename(file))[0]
             existing.add(entity)
-        files = Utility.find_files(['Proposed'], Constants.REFERENCE_VALUES_REPO,
+        files = Utility.find_files(['Authoring'], Constants.REFERENCE_VALUES_REPO,
                                    search_expression='*' + ReferenceValueProposalWorkbook.XLS)
         for file in files:
             entity = os.path.splitext(os.path.basename(file))[0]
@@ -1163,7 +1163,7 @@ class ReferenceValueRepoScanner(object):
             catalog = dict()
             raw_catalog = Utility.load_json(path)
             for item in raw_catalog:
-                data = item.get('Manifest', dict()).get('Data', dict())
+                data = item.get('Manifest', dict()).get(Constants.SYS_DATA, dict())
                 key = data.get('SchemaKind', None)
                 if key:
                     catalog[key] = data
