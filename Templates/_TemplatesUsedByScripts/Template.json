@@ -6,7 +6,7 @@
   "description": "To be replaced by the EntityData description.",
   "type": "object",
   "properties": {
-    "Data": {
+    "data": {
       "allOf": []
     }
   },
