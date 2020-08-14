@@ -1,0 +1,27 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<error>> Red
+    packageStyle rectangle
+}
+package "AbstractPersistableReference.1.0.0 Entity" <<rectangle>>
+{
+   abstract class "AbstractPersistableReference" <<abstract>>
+   note top of "AbstractPersistableReference" : Class evaluated\nin this E-R diagram
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<abstract>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\nto many
+   class ReferenceEntity << reference-data >>
+   WorkProductComponent --> "1" ReferenceEntity: Named relationship\nto one
+}
+@enduml

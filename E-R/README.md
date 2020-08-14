@@ -97,6 +97,7 @@
    * [ObligationType.1.0.0](reference-data/ObligationType.1.0.0.md)
    * [OperatingEnvironment.1.0.0](reference-data/OperatingEnvironment.1.0.0.md)
    * [OrganisationType.1.0.0](reference-data/OrganisationType.1.0.0.md)
+   * [OsduJsonExtensions.1.0.0](reference-data/OsduJsonExtensions.1.0.0.md)
    * [PPFGContextType.1.0.0](reference-data/PPFGContextType.1.0.0.md)
    * [PPFGCurveFamily.1.0.0](reference-data/PPFGCurveFamily.1.0.0.md)
    * [PPFGCurveMainFamily.1.0.0](reference-data/PPFGCurveMainFamily.1.0.0.md)

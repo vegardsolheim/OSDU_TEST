@@ -1933,6 +1933,22 @@
       }
     ]
   },
+  "OsduJsonExtensions.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "OsduJsonExtensions",
+    "group": "reference-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "PPFGContextType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"

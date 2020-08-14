@@ -12,10 +12,10 @@ A single, typed field entity reference, which is 'abstracted' to AbstractGeoCont
  
 ## Table of AbstractGeoFieldContext Properties (Version 1.0.0)
  
-Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
------|-----|-----|-----|-----|-----|-----|-----|-----
-FieldID &rarr; [Field](../master-data/Field.1.0.0.md)| |string|optional|Field Id|Reference to Field.|^srn:&lt;namespace&gt;:master-data\/Field:[^:]+:[0-9]*$ &rarr; [Field](../master-data/Field.1.0.0.md)|(No format)|(No example)
-GeoTypeID| |const string|optional|Geo Type Id|The fixed type 'Field' for this AbstractGeoFieldContext.|Field|(No format)|Field
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
+FieldID &rarr; [Field](../master-data/Field.1.0.0.md)| |string|optional|Field Id|Reference to Field.|^srn:&lt;namespace&gt;:master-data\/Field:[^:]+:[0-9]*$ &rarr; [Field](../master-data/Field.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No example)
+GeoTypeID| |const string|optional|Geo Type Id|The fixed type 'Field' for this AbstractGeoFieldContext.|Field|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|Field
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

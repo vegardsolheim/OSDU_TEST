@@ -12,11 +12,11 @@ The organisation that was responsible for a facility at some point in time.
  
 ## Table of AbstractFacilityOperator Properties (Version 1.0.0)
  
-Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
------|-----|-----|-----|-----|-----|-----|-----|-----
-FacilityOperatorOrganisationID &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Facility Operator Organisation Id|The company that currently operates, or previously operated the facility|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No example)
-EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the facility operator becomes effective.|(No pattern)|date-time|(No example)
-TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the facility operator is no longer in effect.|(No pattern)|date-time|(No example)
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
+FacilityOperatorOrganisationID &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Facility Operator Organisation Id|The company that currently operates, or previously operated the facility|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No example)
+EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the facility operator becomes effective.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No example)
+TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the facility operator is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No example)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
