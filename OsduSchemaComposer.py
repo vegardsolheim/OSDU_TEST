@@ -15,6 +15,7 @@ from spellchecker import SpellChecker  # this is weird but the package is called
 
 class Constants(object):
     JSON_EXTENSION = '.json'
+    UTF8 = 'utf-8'
     SCHEMA_ROOT = os.path.abspath(os.path.dirname(__file__))
     TEMPLATE = 'Template.json'
     TEMPLATES_FOLDER = ['Templates']
@@ -26,9 +27,13 @@ class Constants(object):
     REFERENCE_VALUES_REPO = os.getenv('REFERENCE_VALUES_REPO')
     ER_FOLDER = ['E-R']
     DIAGRAMS_FOLDER = '_diagrams'
-    RESOURCES = 'AbstractResource.json'
+    RESOURCES = 'SystemProperties.json'
     LICENSE_TEXT = 'License.txt'
     LICENSE_KEY = 'x-osdu-license'
+    SYS_GROUP_TYPE = 'groupType'  # system property tag
+    SYS_ID = 'id'
+    SYS_KIND = 'kind'
+    SYS_DATA = 'data'
     GROUP_TYPES = [
         'master-data',
         'work-product',
@@ -146,7 +151,7 @@ class Utility(object):
     def load_json(path):
         """Load a JSON file given as path"""
         try:
-            with open(path, "r", encoding='utf-8') as text_file:
+            with open(path, "r", encoding=Constants.UTF8) as text_file:
                 j_obj = json.load(text_file)
             return j_obj
         except json.decoder.JSONDecodeError as err:
@@ -156,7 +161,7 @@ class Utility(object):
     def save_json(schema, path, sort_keys=False):
         """Save a JSON schema to a file given as path"""
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding='utf-8') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             json.dump(schema, text_file, sort_keys=sort_keys, indent=2)
 
     @staticmethod
@@ -254,7 +259,7 @@ class Logger(object):
             print('\nSpelling mistakes?')
             print('\n'.join(Logger.SPELLING))
             path = os.path.join(Constants.SCHEMA_ROOT, Constants.SPELLING_ERROR_REPORT)
-            with open(path, "w", encoding='utf-8') as text_file:
+            with open(path, "w", encoding=Constants.UTF8) as text_file:
                 text_file.write('\n'.join(Logger.SPELLING))
         elif report_spelling:
             print('No spelling errors found.')
@@ -311,12 +316,12 @@ class OsduSpellChecker(object):
         self.dictionary_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, Constants.DICTIONARY)
         self.rx = '[' + re.escape(''.join(self.SYMBOLS)) + ']'
         if os.path.exists(self.dictionary_path):
-            with open(self.dictionary_path, "r", encoding='utf-8') as text_file:
+            with open(self.dictionary_path, "r", encoding=Constants.UTF8) as text_file:
                 temp = text_file.read().splitlines()
                 self.word_list = set(temp)
                 self.curated_word_list = sorted(list(self.word_list))
                 self.spell.word_frequency.load_words(self.word_list)
-            with open(self.dictionary_path, "w", encoding='utf-8') as text_file:
+            with open(self.dictionary_path, "w", encoding=Constants.UTF8) as text_file:
                 text_file.write('\n'.join(self.curated_word_list))
 
     def check_text(self, text):
@@ -341,7 +346,7 @@ class OsduSpellChecker(object):
                 new_words.add(word)
         new_words = sorted(new_words)
         new_path = self.dictionary_path.replace(Constants.DICTIONARY_EXT, Constants.DICTIONARY_NEW_WORDS_EXT)
-        with open(new_path, "w", encoding='utf-8') as text_file:
+        with open(new_path, "w", encoding=Constants.UTF8) as text_file:
             text_file.write('\n'.join(new_words))
 
     @staticmethod
@@ -1031,7 +1036,7 @@ class OsduSchemaComposer(object):
 
     def __set_license_text(self):
         license_txt = Utility.get_template_path(Constants.LICENSE_TEXT, True, ignore_extension=True)
-        with open(license_txt, "r", encoding='utf-8') as text_file:
+        with open(license_txt, "r", encoding=Constants.UTF8) as text_file:
             license_text = text_file.readlines()
         year = str(datetime.date.today().year)
         self.license_text = license_text[0].replace('YYYY', year)
@@ -1285,39 +1290,39 @@ class OsduSchemaComposer(object):
         schema_as_string = schema_as_string.replace('$$group-type-folder$$', self.entity_info.group_type_folder)
         schema_as_string = schema_as_string.replace('$$EntityType$$', self.entity_info.entity_type)
         schema_as_string = schema_as_string.replace('$$version$$', str(self.entity_info.version()))
-        self.schema = json.loads(schema_as_string, encoding='utf-8')
+        self.schema = json.loads(schema_as_string, encoding=Constants.UTF8)
         self.schema[Constants.DESCRIPTION] = self.entity_info.description
         if self.raw_schema and Constants.OSDU_REVIEW_STATUS in self.raw_schema:
             self.schema[Constants.OSDU_REVIEW_STATUS] = self.raw_schema[Constants.OSDU_REVIEW_STATUS]
 
     def __add_resources(self):
-        data = self.schema[Constants.PROPERTIES]['Data']
-        self.schema[Constants.PROPERTIES].pop('Data')
+        data = self.schema[Constants.PROPERTIES][Constants.SYS_DATA]
+        self.schema[Constants.PROPERTIES].pop(Constants.SYS_DATA)
 
         for key, resource in self.resources[Constants.PROPERTIES].items():
             self.schema[Constants.PROPERTIES][key] = resource
         # take care of the required properties
         self.schema[Constants.REQUIRED] = self.resources[Constants.REQUIRED]
         # adjust group type and fix it
-        self.schema[Constants.PROPERTIES]['GroupType'][Constants.CONST] = self.entity_info.group_type
-        self.schema[Constants.PROPERTIES]['ID'][Constants.PATTERN] = self.__set_id_pattern()
-        self.schema[Constants.PROPERTIES]['ID'][Constants.EXAMPLE] = self.__set_id_example()
-        self.schema[Constants.PROPERTIES]['Kind'][Constants.EXAMPLE] = self.__set_kind_example()
-        self.schema[Constants.PROPERTIES]['Data'] = data
+        self.schema[Constants.PROPERTIES][Constants.SYS_GROUP_TYPE][Constants.CONST] = self.entity_info.group_type
+        self.schema[Constants.PROPERTIES][Constants.SYS_ID][Constants.PATTERN] = self.__set_id_pattern()
+        self.schema[Constants.PROPERTIES][Constants.SYS_ID][Constants.EXAMPLE] = self.__set_id_example()
+        self.schema[Constants.PROPERTIES][Constants.SYS_KIND][Constants.EXAMPLE] = self.__set_kind_example()
+        self.schema[Constants.PROPERTIES][Constants.SYS_DATA] = data
 
     def __merge_data(self):
         try:
             if Constants.ALL_OF in self.raw_schema:  # simple, just copy
-                self.schema[Constants.PROPERTIES]['Data'][Constants.ALL_OF] = self.raw_schema[Constants.ALL_OF]
+                self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF] = self.raw_schema[Constants.ALL_OF]
             else:  # flattened structure - to enable ExtensionProperties, we need to inject an "allOf"
                 individuals = {Constants.TYPE: Constants.OBJECT,
                                Constants.PROPERTIES: self.raw_schema[Constants.PROPERTIES]}
                 if Constants.REQUIRED in self.raw_schema:
                     individuals[Constants.REQUIRED] = self.raw_schema[Constants.REQUIRED]
-                self.schema[Constants.PROPERTIES]['Data'][Constants.ALL_OF].append(individuals)
+                self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF].append(individuals)
             extensions = {Constants.TYPE: Constants.OBJECT,
                           Constants.PROPERTIES: {'ExtensionProperties': Constants.EMPTY_OBJECT}}
-            self.schema[Constants.PROPERTIES]['Data'][Constants.ALL_OF].append(extensions)
+            self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF].append(extensions)
             # copy x-osdu tags
             for tag, prp in self.raw_schema.items():
                 if tag.startswith('x-osdu-'):
@@ -1399,6 +1404,8 @@ class OsduSchemaComposer(object):
             'authority:namespace:SomeEntity:2.7.112',  # Kind
             'YES', 'NO', 'PLANNED', 'ACTUAL', 'TOPDOWN', 'BOTTOMUP', 'OPENHOLE', 'CASEDHOLE', 'CEMENTEDHOLE',
             'REGULAR', 'DISCRETE', 'SOURCE',
+            'some.body@organisation.net', # email as in acl
+            'XX',  # 2-letter country code as in legal
             'XXX'  # matches nothing
         ]
         all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
