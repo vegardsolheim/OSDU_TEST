@@ -8,7 +8,7 @@
       "title": "FrameOfReferenceUOM",
       "type": "object",
       "properties": {
-        "Kind": {
+        "kind": {
           "title": "UOM Reference Kind",
           "description": "The kind of reference, 'Unit' for FrameOfReferenceUOM.",
           "const": "Unit"
