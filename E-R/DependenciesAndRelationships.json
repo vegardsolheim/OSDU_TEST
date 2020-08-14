@@ -453,19 +453,25 @@
     "relations": [
       {
         "cardinality": "1",
-        "name": "UnitOfMeasureID",
+        "name": "unitOfMeasureID",
         "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
-        "name": "CoordinateReferenceSystemID",
+        "name": "coordinateReferenceSystemID",
         "targetEntity": "CoordinateReferenceSystem",
         "targetGroup": "reference-data",
         "type": "relation"
       }
     ]
+  },
+  "AbstractPersistableReference.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractPersistableReference",
+    "group": "abstract",
+    "relations": []
   },
   "AbstractProject.1.0.0": {
     "dependencies": [
