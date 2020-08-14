@@ -451,7 +451,9 @@ In array:
    * `StackOffsetRangeMax` &rarr; `UOM:length`
    * `StackOffsetRangeMin` &rarr; `UOM:length`
    * `SampleInterval` &rarr; `UOM_via_property:TraceDomainUOM`
+   * `ShiftApplied` &rarr; `UOM_via_property:TraceDomainUOM`
    * `TraceLength` &rarr; `UOM_via_property:TraceDomainUOM`
+   
      applies.
 1. [TubularAssembly](../../Authoring/work-product-component/TubularAssembly.1.0.0.json)`
    * `TubularAssemblyNominalSize` &rarr; `UOM:length`
