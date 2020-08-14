@@ -107,7 +107,8 @@
         },
         "SampleInterval": {
           "type": "number",
-          "description": "Vertical sampling interval of data"
+          "description": "Vertical sampling interval of data.",
+          "x-osdu-frame-of-reference": "UOM_via_property:TraceDomainUOM"
         },
         "SampleCount": {
           "type": "integer",
@@ -143,7 +144,8 @@
         },
         "TraceLength": {
           "type": "number",
-          "description": "Maximum trace length calculated using depth or time start and end points as appropriate according to SeismicDomainType."
+          "description": "Maximum trace length calculated using depth or time start and end points as appropriate according to SeismicDomainType.",
+          "x-osdu-frame-of-reference": "UOM_via_property:TraceDomainUOM"
         },
         "TraceDomainUOM": {
           "type": "string",
@@ -255,35 +257,43 @@
         },
         "RangeAmplitudeMax": {
           "type": "number",
-          "description": "The actual maximum amplitude value found in the dataset."
+          "description": "The actual maximum amplitude value found in the dataset.",
+          "x-osdu-frame-of-reference": "UOM:"
         },
         "RangeAmplitudeMin": {
           "type": "number",
-          "description": "The actual minimum amplitude value found in the dataset."
+          "description": "The actual minimum amplitude value found in the dataset.",
+          "x-osdu-frame-of-reference": "UOM:"
         },
         "StackAngleRangeMax": {
           "type": "number",
-          "description": "The stacking angle range maximum used during processing of this trace data set."
+          "description": "The stacking angle range maximum used during processing of this trace data set.",
+          "x-osdu-frame-of-reference": "UOM:plane angle"
         },
         "StackAngleRangeMin": {
           "type": "number",
-          "description": "The stacking angle range minimum used during processing of this trace data set."
+          "description": "The stacking angle range minimum used during processing of this trace data set.",
+          "x-osdu-frame-of-reference": "UOM:plane angle"
         },
         "StackAzimuthRangeMax": {
           "type": "number",
-          "description": "The stacking azimuth range maximum used during processing of this trace data set."
+          "description": "The stacking azimuth range maximum used during processing of this trace data set.",
+          "x-osdu-frame-of-reference": "UOM:plane angle"
         },
         "StackAzimuthRangeMin": {
           "type": "number",
-          "description": "The stacking azimuth range minimum used during processing of this trace data set."
+          "description": "The stacking azimuth range minimum used during processing of this trace data set.",
+          "x-osdu-frame-of-reference": "UOM:plane angle"
         },
         "StackOffsetRangeMax": {
           "type": "number",
-          "description": "The stacking offset range maximum used during processing of this trace data set."
+          "description": "The stacking offset range maximum used during processing of this trace data set.",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "StackOffsetRangeMin": {
           "type": "number",
-          "description": "The stacking offset range minimum used during processing of this trace data set."
+          "description": "The stacking offset range minimum used during processing of this trace data set.",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "SeismicWaveTypeID": {
           "type": "string",

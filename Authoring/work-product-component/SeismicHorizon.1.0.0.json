@@ -99,15 +99,18 @@
               },
               "SeismicAttributeMaxNumber": {
                 "type": "number",
-                "description": "Max value of attribute"
+                "description": "Max value of attribute",
+                "x-osdu-frame-of-reference": "UOM_via_property:SeismicAttributeUOM"
               },
               "SeismicAttributeMinNumber": {
                 "type": "number",
-                "description": "Min value of attribute"
+                "description": "Min value of attribute",
+                "x-osdu-frame-of-reference": "UOM_via_property:SeismicAttributeUOM"
               },
               "SeismicAttributeMeanNumber": {
                 "type": "number",
-                "description": "Mean value of attribute"
+                "description": "Mean value of attribute",
+                "x-osdu-frame-of-reference": "UOM_via_property:SeismicAttributeUOM"
               }
             }
           }

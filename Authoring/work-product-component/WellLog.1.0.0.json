@@ -112,7 +112,8 @@
               "DateStamp": {
                 "description": "Date curve was created in the database",
                 "type": "string",
-                "format": "date-time"
+                "format": "date-time",
+                "x-osdu-frame-of-reference": "DateTime"
               },
               "CurveVersion": {
                 "description": "The Version of the Log Curve.",
@@ -145,11 +146,13 @@
               },
               "TopDepth": {
                 "type": "number",
-                "description": "Top Depth"
+                "description": "Top Depth",
+                "x-osdu-frame-of-reference": "UOM_via_property:DepthUnit"
               },
               "BaseDepth": {
                 "type": "number",
-                "description": "Base Depth"
+                "description": "Base Depth",
+                "x-osdu-frame-of-reference": "UOM_via_property:DepthUnit"
               },
               "DepthUnit": {
                 "description": "Unit of Measure for Top and Base depth",

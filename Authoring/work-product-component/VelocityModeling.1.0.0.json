@@ -126,7 +126,8 @@
         },
         "RecordLength": {
           "type": "number",
-          "description": "Total depth or time covered by velocity model.  In units of SeismicDomainUoM."
+          "description": "Total depth or time covered by velocity model.  In units of SeismicDomainUoM.",
+          "x-osdu-frame-of-reference": "UOM_via_property:SeismicDomainUoM"
         },
         "HorizontalCRSID": {
           "type": "string",

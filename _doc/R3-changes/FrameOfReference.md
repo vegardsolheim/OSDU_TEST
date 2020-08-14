@@ -71,6 +71,11 @@ the `x-osdu-frame-of-reference`:
     constraint.
   * Unconstrained properties are tagged with<br>
     `"x-osdu-frame-of-reference": "UOM:"`
+  * Properties in arrays may get their context from a UnitOfMeasure reference from
+    a sibling property. <br/>
+    `"x-osdu-frame-of-reference": UOM_via_property:UnitOfMeasureID` <br/>
+    where `UnitOfMeasureID` is the property name containing the unit reference.
+    This option is currently not yet supported by the normalizer.
 * Coordinate Reference System
   * The property is tagged by<br>
     `"x-osdu-frame-of-reference": "CRS:"` for structured spatial structures, e.g.
@@ -360,15 +365,21 @@ where possible.
 
 There are a number of occurrences of  `reference-data/UnitOfMeasure` references in arrays. This means 
 that it is possible that a value with the same name is assigned to different units belonging to 
-potentially different unit quantities. These relationships are kept unchanged.
+potentially different unit quantities. These relationships are kept unchanged. However, properties, 
+which depend on the nexted, variable unit context are marked with `UOM_via_property:` followed by
+the property name holding the unit reference.
 
 ## abstract GroupType
-No changes here due to `UnitOfMeasure` relationships occurring in arrays. Schemas with references to 
-`UnitOfReference` below:
-* [AbstractFacilityVerticalMeasurement](../../Authoring/abstract/AbstractFacilityVerticalMeasurement.1.0.0.json)
-* [AbstractFacilitySpecification](../../Authoring/abstract/AbstractFacilitySpecification.1.0.0.json)
-* [AbstractProject](../../Authoring/abstract/AbstractProject.1.0.0.json)
-* [AbstractSpatialLocation](../../Authoring/abstract/AbstractSpatialLocation.1.0.0.json) (itself used in arrays)
+1. [AbstractFacilitySpecification](../../Authoring/abstract/AbstractFacilitySpecification.1.0.0.json)
+   * `FacilitySpecificationQuantity` &rarr; `UOM_via_property:UnitOfMeasureID` 
+1. [AbstractFacilityVerticalMeasurement](../../Authoring/abstract/AbstractFacilityVerticalMeasurement.1.0.0.json)
+   * `VerticalMeasurement` &rarr; `UOM_via_property:VerticalMeasurementUnitOfMeasureID"`
+1. [AbstractProject](../../Authoring/abstract/AbstractProject.1.0.0.json)
+   * `ProjectSpecificationQuantity` &rarr; `UOM_via_property:UnitOfMeasureID`
+1. [AbstractSpatialLocation](../../Authoring/abstract/AbstractSpatialLocation.1.0.0.json) (itself used in arrays)
+   * `HeightAboveGroundLevel` &rarr; `UOM_via_property:HeightAboveGroundLevelUOMID`
+  
+Special cases:
 * [AbstractMetaItem](../../Authoring/abstract/AbstractMetaItem.1.0.0.json) - this _**must**_ carry the reference.
 * Added [AbstractPersistableReference](../../Authoring/abstract/AbstractPersistableReference.1.0.0.json).
   This structure is not included anywhere in OSDU schemas; the schema is relevant to Frame Of Reference because
@@ -391,32 +402,38 @@ No changes here due to `UnitOfMeasure` relationships occurring in arrays. Schema
    * `MaxOffsetDistance` &rarr; `UOM:length`
 ## reference-data
 1. [ParameterType](../../Authoring/reference-data/ParameterType.1.0.0.json)
-   * unchanged: `DefaultUnitOfMeasureID` - default, does not apply to values.
-   * `ParameterTypeDefaultValueQuantity` &rarr; `UOM:` - unconstrained, implicitly via `QuantityTypeID`
+   * unchanged: `DefaultUnitOfMeasureID`
+   * `ParameterTypeDefaultValueQuantity` &rarr; `UOM_via_property:DefaultUnitOfMeasureID` 
    * `ParameterTypeDefaultValueDate` &rarr; `DateTime`
    * `ParameterTypeDefaultValueTime` &rarr; `DateTime`
    * `ParameterTypeDefaultValueDateTime`  &rarr; `DateTime`
-   * `ParameterTypeMaximumValueQuantity` &rarr; `UOM:` - unconstrained, implicitly via `QuantityTypeID`
-   *  `ParameterTypeMinimumValueQuantity` &rarr; `UOM:` - unconstrained, implicitly via `QuantityTypeID`
+   * `ParameterTypeMaximumValueQuantity` &rarr; `UOM_via_property:DefaultUnitOfMeasureID`
+   * `ParameterTypeMinimumValueQuantity` &rarr; `UOM_via_property:DefaultUnitOfMeasureID`
 ## work-product-component GroupType
 1. [FaultSystem](../../Authoring/work-product-component/FaultSystem.1.0.0.json)
    * `VerticalDatumOffset` &rarr; `UOM:length`
    * `ReplacementVelocity` &rarr; `UOM:velocity`
+   
+In array:
+   * `SeismicFaultLength` &rarr; `UOM_via_property:SeismicFaultLengthUOM`
+   * `SeismicFaultSurfaceArea` &rarr; `UOM_via_property:SeismicFaultSurfaceAreaUOM`
+   * `VerticalFaultDipAngle` &rarr; `UOM_via_property:VerticalFaultDipAngleUOM`
+   * `FaultHeaveNumber` &rarr; `UOM_via_property:FaultHeaveNumberUOM`
+   * `FaultNetSlipNumber` &rarr; `UOM_via_property:FaultNetSlipNumberUOM`
+   * `StratigraphicFaultOffset` &rarr; `UOM_via_property:StratigraphicFaultOffsetUOM`
    * unchanged: `SeismicDomainUOM` - in array
-   * unchanged: `SeismicFaultLength`/`SeismicFaultLengthUOM`
-   * unchanged: `SeismicFaultSurfaceArea`/`SeismicFaultSurfaceAreaUOM`
-   * unchanged: `VerticalFaultDipAngle`/`VerticalFaultDipAngleUOM`
-   * unchanged: `FaultHeaveNumber`/`FaultHeaveNumberUOM`
-   * unchanged: `FaultNetSlipNumber`/`FaultNetSlipNumberUOM`
-   * unchanged: `StratigraphicFaultOffset`/`StratigraphicFaultOffsetUOM`
 1. [PPFGDataset](../../Authoring/work-product-component/PPFGDataset.1.0.0.json)
+   * `StepIncrement` &rarr; `UOM_via_property:IndexUOM` - in array
+   * `PressureDatum` &rarr; `UOM:pressure` - in array, assumed same for all curves.
    * unchanged: `IndexUOM` - in array
    * unchanged: `CurveUOM` - in array
 1. [SeismicHorizon](../../Authoring/work-product-component/SeismicHorizon.1.0.0.json)
    * unchanged: `SeismicDomainUOM`
    * `VerticalDatumOffset` &rarr; `UOM:length`
    * `ReplacementVelocity` &rarr; `UOM:velocity`
-   * unchanged: `SeismicAttributeUOM`
+   * `SeismicAttributeMaxNumber` &rarr; `UOM_via_property:SeismicAttributeUOM`
+   * `SeismicAttributeMinNumber` &rarr; `UOM_via_property:SeismicAttributeUOM`
+   * `SeismicAttributeMeanNumber` &rarr; `UOM_via_property:SeismicAttributeUOM`
 1. [SeismicTraceData](../../Authoring/work-product-component/SeismicTraceData.1.0.0.json)
    * unchanged: `TraceDomainUOM`
    * `VerticalDatumOffset` &rarr; `UOM:length`
@@ -425,9 +442,16 @@ No changes here due to `UnitOfMeasure` relationships occurring in arrays. Schema
    * `EndTime` &rarr; `UOM:time`   
    * `StartDepth` &rarr; `UOM:length`   
    * `EndDepth` &rarr; `UOM:length`
-   * unchanged: `SampleInterval` - there is no generic way a normalizer can figure out that `TraceDomainUOM`
-     applies.
-   * unchanged: `TraceLength` - there is no generic way a normalizer can figure out that `TraceDomainUOM`
+   * `RangeAmplitudeMax` &rarr; `UOM:`
+   * `RangeAmplitudeMin` &rarr; `UOM:`
+   * `StackAngleRangeMax` &rarr; `UOM:plane angle`
+   * `StackAngleRangeMin` &rarr; `UOM:plane angle`
+   * `StackAzimuthRangeMax` &rarr; `UOM:plane angle`
+   * `StackAzimuthRangeMin` &rarr; `UOM:plane angle`
+   * `StackOffsetRangeMax` &rarr; `UOM:length`
+   * `StackOffsetRangeMin` &rarr; `UOM:length`
+   * `SampleInterval` &rarr; `UOM_via_property:TraceDomainUOM`
+   * `TraceLength` &rarr; `UOM_via_property:TraceDomainUOM`
      applies.
 1. [TubularAssembly](../../Authoring/work-product-component/TubularAssembly.1.0.0.json)`
    * `TubularAssemblyNominalSize` &rarr; `UOM:length`
@@ -445,7 +469,7 @@ No changes here due to `UnitOfMeasure` relationships occurring in arrays. Schema
    * unchanged: `SeismicDomainUOM`
    * `VerticalDatumOffset` &rarr; `UOM:length`
    * `ReplacementVelocity` &rarr; `UOM:velocity`
-   * unchanged: `RecordLength` - there is no generic way a normalizer can figure out that `SeismicDomainUOM`
+   * `RecordLength` &rarr; `UOM_via_property:SeismicDomainUoM`
      applies.    
 1. [WellboreMarker](../../Authoring/work-product-component/WellboreMarker.1.0.0.json)
 `WellboreMarker` implies homogeneous units per value (-column): implied by the `DepthUnit`. However,
@@ -469,6 +493,9 @@ it doesn't define the units for plane angle and geologic age.
      simplified after a [Slack poll](https://opensdu.slack.com/archives/CDYMJMCTG/p1597310100304400). 
    * `BottomMeasuredDepth` &rarr; `UOM:length` this was a nested Depth, UnitOfMeasure pair, which has been 
      simplified after a [Slack poll](https://opensdu.slack.com/archives/CDYMJMCTG/p1597310100304400).
+   * `DateStamp` &rarr; `DateTime`
+   * `BaseDepth` &rarr; `UOM_via_property:DepthUnit`
+   * `TopDepth` &rarr; `UOM_via_property:DepthUnit`
    * unchanged: `DepthUnit` in the Curves array
    * unchanged: `CurveUnit` in the Curves array
 
