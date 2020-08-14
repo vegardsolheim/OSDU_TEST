@@ -231,12 +231,13 @@
                     "pattern": "^srn:<namespace>:reference-data\\/CurveIndexDimensionType:[^:]+:[0-9]*$"
                   },
                   "GaugeType": {
-                    "type": "integer",
+                    "type": "string",
                     "description": "Free text to describe the type of gauge used for the pressure measurement"
                   },
                   "PressureDatum": {
                     "type": "number",
-                    "description": "Reference used for Pressure Measurements."
+                    "description": "Reference used for Pressure Measurements.",
+                    "x-osdu-frame-of-reference": "UOM:pressure"
                   },
                   "IndexUOM": {
                     "type": "string",
@@ -244,8 +245,9 @@
                     "description": "Unit of Index [(m,ft,in,\u2026) - (s,min,hours) - counter]"
                   },
                   "StepIncrement": {
-                    "type": "integer",
-                    "description": "Size (in index dimension) of the Step between two records - In some case, we may have irregular increments with depth records where this property is not applicable"
+                    "type": "number",
+                    "description": "Size (in index dimension) of the Step between two records - In some case, we may have irregular increments with depth records where this property is not applicable",
+                    "x-osdu-frame-of-reference": "UOM_via_property:IndexUOM"
                   },
                   "CurveUOM": {
                     "type": "string",

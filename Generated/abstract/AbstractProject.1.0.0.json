@@ -156,7 +156,8 @@
           },
           "ProjectSpecificationQuantity": {
             "description": "The value for the specified parameter type.",
-            "type": "number"
+            "type": "number",
+            "x-osdu-frame-of-reference": "UOM_via_property:UnitOfMeasureID"
           },
           "ProjectSpecificationDateTime": {
             "description": "The actual date and time value of the parameter.  ISO format permits specification of time or date only.",

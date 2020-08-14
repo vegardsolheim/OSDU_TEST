@@ -203,7 +203,8 @@
                   },
                   "SeismicFaultLength": {
                     "type": "number",
-                    "description": "Maximum linear dimension measured along strike of the slip surface"
+                    "description": "Maximum linear dimension measured along strike of the slip surface",
+                    "x-osdu-frame-of-reference": "UOM_via_property:SeismicFaultLengthUOM"
                   },
                   "SeismicFaultLengthUOM": {
                     "type": "string",
@@ -212,7 +213,8 @@
                   },
                   "SeismicFaultSurfaceArea": {
                     "type": "number",
-                    "description": "Surface Area of the Fault Plane"
+                    "description": "Surface Area of the Fault Plane",
+                    "x-osdu-frame-of-reference": "UOM_via_property:SeismicFaultSurfaceAreaUOM"
                   },
                   "SeismicFaultSurfaceAreaUOM": {
                     "type": "string",
@@ -221,7 +223,8 @@
                   },
                   "VerticalFaultDipAngle": {
                     "type": "number",
-                    "description": "Maximum vertical angle of fault"
+                    "description": "Maximum vertical angle of fault",
+                    "x-osdu-frame-of-reference": "UOM_via_property:VerticalFaultDipAngleUOM"
                   },
                   "VerticalFaultDipAngleUOM": {
                     "type": "string",
@@ -230,7 +233,8 @@
                   },
                   "FaultHeaveNumber": {
                     "type": "number",
-                    "description": "Maximum stratigraphic heave, the apparent horizontal component of the net-slip."
+                    "description": "Maximum stratigraphic heave, the apparent horizontal component of the net-slip.",
+                    "x-osdu-frame-of-reference": "UOM_via_property:FaultHeaveNumberUOM"
                   },
                   "FaultHeaveNumberUOM": {
                     "type": "string",
@@ -239,7 +243,8 @@
                   },
                   "FaultNetSlipNumber": {
                     "type": "number",
-                    "description": "Net (average) Slip"
+                    "description": "Net (average) Slip",
+                    "x-osdu-frame-of-reference": "UOM_via_property:FaultNetSlipNumberUOM"
                   },
                   "FaultNetSlipNumberUOM": {
                     "type": "string",
@@ -248,7 +253,8 @@
                   },
                   "StratigraphicFaultOffset": {
                     "type": "number",
-                    "description": "Maximum vertical offset of faulted strata."
+                    "description": "Maximum vertical offset of faulted strata.",
+                    "x-osdu-frame-of-reference": "UOM_via_property:StratigraphicFaultOffsetUOM"
                   },
                   "StratigraphicFaultOffsetUOM": {
                     "type": "string",
