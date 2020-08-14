@@ -382,12 +382,15 @@ class Report(object):
     DESCRIPTION = 5
     PATTERN = 6
     FORMAT = 7
-    EXAMPLE = 8
+    FOR = 8
+    SKIP_IDX = 9
+    DERIVED = 10
+    EXAMPLE = 11
     COLUMNS = ['cumulativeName', 'parentType', 'type', 'required', 'title', 'description', 'pattern', 'format',
-               'example']
+               Constants.OSDU_FOR_TAG, Constants.OSDU_SKIP_INDEXING_TAG, Constants.OSDU_DERIVED_TAG, 'example']
     COLUMN_HS = ['Cumulative Name', 'Parent Type', 'Value Type', 'Required?', 'Title', 'Description',
                  'Pattern',
-                 'Format', 'Example']
+                 'Format', 'Frame of Reference', 'Skipped for Indexing', 'Derived', 'Example']
     RIGHT_ARROW_SEPARATOR = ' &rarr; '
     RELATIONSHIP = '{}' + RIGHT_ARROW_SEPARATOR + '[{}]({})'
     RV_COLUMNS = ['Name', 'Code', 'Description', 'Authority', 'Publication']
@@ -695,10 +698,17 @@ class Report(object):
                 if pp == 'type' and 'const' in schema:
                     self.__set_info_const(info, schema)
                 elif pp not in info:
-                    info[pp] = '(No {})'.format(Report.COLUMN_HS[i].lower())
+                    info[pp] = Report.__there_is_nothing_here(pp, i)
             self.__post_process_info_column(i, info, pp)
         self.__make_link(info)
         return info
+
+    @staticmethod
+    def __there_is_nothing_here(pp: str, i: int) -> str:
+        t = ''
+        if pp == Constants.OSDU_DERIVED_TAG or pp == Constants.OSDU_SKIP_INDEXING_TAG:
+            t = 't'
+        return '(No{} {})'.format(t, Report.COLUMN_HS[i].lower())
 
     def __post_process_info_column(self, i, info, pp):
         if info[pp] == '':
@@ -706,7 +716,7 @@ class Report(object):
         if i == self.PATTERN:
             info[pp] = self.__set_info_pattern_link(info, pp)
         elif i == self.EXAMPLE:
-            info[pp] = html.escape(info[pp])
+            info[pp] = html.escape(info[pp]).replace('&quot;', '\\"')
         info[pp] = info[pp].replace('\n', ' ').replace('\t', ' ').replace('|', '&#124;')
 
     def __set_info_pattern_link(self, info, pp):
@@ -749,6 +759,11 @@ class Report(object):
             info[pp] = schema[pp][0]
         elif isinstance(schema[pp], dict):
             info[pp] = json.dumps(schema[pp])
+        elif isinstance(schema[pp], bool):
+            if schema[pp]:
+                info[pp] = 'Yes'
+            else:
+                info[pp] = 'No'
         elif not isinstance(schema[pp], str):
             info[pp] = json.dumps(schema[pp])
         else:

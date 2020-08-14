@@ -85,6 +85,7 @@ class Constants(object):
     DOLLAR_ID = 'https://schema.osdu.opengroup.org/json/{}/{}.{}.json'
     SCHEMA_FILE_NAME = '{}.{}.json'
     JSON_SCHEMA_VERSION = "http://json-schema.org/draft-07/schema#"
+    OSDU_FOR_TAG = 'x-osdu-frame-of-reference'
     OSDU_DERIVED_TAG = 'x-osdu-is-derived'
     OSDU_SKIP_INDEXING_TAG = 'x-osdu-skip-indexing'
     OSDU_REVIEW_STATUS = 'x-osdu-review-status'
