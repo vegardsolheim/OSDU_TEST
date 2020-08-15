@@ -5,6 +5,7 @@
 
 # Type 
 The generic type entity.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema Type.1.0.0](../../Authoring/type/Type.1.0.0.json)
 * Link to &rarr; [Generated Schema Type.1.0.0](../../Generated/type/Type.1.0.0.json)
  

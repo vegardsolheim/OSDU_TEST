@@ -5,6 +5,8 @@
 
 # ActualIndicatorType 
 Object that describes the actual planning status of an object - such as Tubular Assembly - to indicate if it is planned, concrete, prototyped or any other relevant status.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ActualIndicatorType.1.0.0](../../Authoring/reference-data/ActualIndicatorType.1.0.0.json)
 * Link to &rarr; [Generated Schema ActualIndicatorType.1.0.0](../../Generated/reference-data/ActualIndicatorType.1.0.0.json)
  
