@@ -12,9 +12,9 @@ A list of entity IDs in the data ecosystem, which act as legal parents to the cu
  
 ## Table of Parent List Properties (Version 1.0.0)
  
-Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Example
------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
-parents[]| |string|optional|Parents|An array of none, one or many entity references in the data ecosystem, which identify the source of data in the legal sense. Example: the 'parents' will be queried when e.g. the subscription of source data services is terminated; access to the derivatives is also terminated.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|[]
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
+parents[]| |string|optional|Parents|An array of none, one or many entity references in the data ecosystem, which identify the source of data in the legal sense. Example: the 'parents' will be queried when e.g. the subscription of source data services is terminated; access to the derivatives is also terminated.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|[]
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

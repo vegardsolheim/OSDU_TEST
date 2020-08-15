@@ -12,9 +12,9 @@ The schema for PersistableReferences of various specializations. The all variant
  
 ## Table of Persistable Reference Properties (Version 1.0.0)
  
-Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Example
------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
-type| |string|required|Type of Persistable Reference|The type identifier and discriminator, fixed for a specific type'.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No example)
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
+type| |string|required|Type of Persistable Reference|The type identifier and discriminator, fixed for a specific type'.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

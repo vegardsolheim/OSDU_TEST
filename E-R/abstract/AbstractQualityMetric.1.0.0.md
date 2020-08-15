@@ -12,19 +12,19 @@ Generic quality metric schema fragment containing the universal properties for d
  
 ## Table of AbstractQualityMetric Properties (Version 1.0.0)
  
-Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Example
------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
-RunDateTime| |string|optional|Run Date Time|Run timestamp of the Business data quality ruleset.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No example)
-MetadataCountTotal| |number|optional|Metadata Count Total|Total number of metadata attributes for object in scope.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No example)
-MetadataNull| |number|optional|Metadata Null|The count of total number where metadata is not populated.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No example)
-MetadataCountFormat| |number|optional|Metadata Count Format|Total number of attributes defined in reference value lists.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No example)
-MetadataFormat| |number|optional|Metadata Format|The count of total number where attribute follows the defined reference value lists.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No example)
-MetadataCountPattern| |number|optional|Metadata Count Pattern|Total number of attributes with a pattern.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No example)
-MetadataPattern| |number|optional|Metadata Pattern|The count of total number of attributes that follow pattern.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No example)
-MetadataCountRequired| |number|optional|Metadata Count Required|Total number required attributes.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No example)
-MetadataCountRequiredTrue| |number|optional|Metadata Count Required True|The count of required metadata that are not populated.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No example)
-MetadataCountAdditionalProperties| |number|optional|Metadata Count Additional Properties|Total number of additional properties.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No example)
-MetadataAdditionalPropertiesTrue| |number|optional|Metadata Additional Properties True|The count of total number of additional properties that are not populated.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No example)
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
+RunDateTime| |string|optional|Run Date Time|Run timestamp of the Business data quality ruleset.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+MetadataCountTotal| |number|optional|Metadata Count Total|Total number of metadata attributes for object in scope.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+MetadataNull| |number|optional|Metadata Null|The count of total number where metadata is not populated.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+MetadataCountFormat| |number|optional|Metadata Count Format|Total number of attributes defined in reference value lists.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+MetadataFormat| |number|optional|Metadata Format|The count of total number where attribute follows the defined reference value lists.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+MetadataCountPattern| |number|optional|Metadata Count Pattern|Total number of attributes with a pattern.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+MetadataPattern| |number|optional|Metadata Pattern|The count of total number of attributes that follow pattern.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+MetadataCountRequired| |number|optional|Metadata Count Required|Total number required attributes.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+MetadataCountRequiredTrue| |number|optional|Metadata Count Required True|The count of required metadata that are not populated.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+MetadataCountAdditionalProperties| |number|optional|Metadata Count Additional Properties|Total number of additional properties.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+MetadataAdditionalPropertiesTrue| |number|optional|Metadata Additional Properties True|The count of total number of additional properties that are not populated.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
