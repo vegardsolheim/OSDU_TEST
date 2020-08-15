@@ -387,10 +387,11 @@ class Report(object):
     DERIVED = 10
     EXAMPLE = 11
     COLUMNS = ['cumulativeName', 'parentType', 'type', 'required', 'title', 'description', 'pattern', 'format',
-               Constants.OSDU_FOR_TAG, Constants.OSDU_SKIP_INDEXING_TAG, Constants.OSDU_DERIVED_TAG, 'example']
+               Constants.OSDU_FOR_TAG, Constants.OSDU_SKIP_INDEXING_TAG, Constants.OSDU_DERIVED_TAG,
+               Constants.X_NATURAL_KEY, 'example']
     COLUMN_HS = ['Cumulative Name', 'Parent Type', 'Value Type', 'Required?', 'Title', 'Description',
                  'Pattern',
-                 'Format', 'Frame of Reference', 'Skipped for Indexing', 'Derived', 'Example']
+                 'Format', 'Frame of Reference', 'Skipped for Indexing', 'Derived', 'Natural key', 'Example']
     RIGHT_ARROW_SEPARATOR = ' &rarr; '
     RELATIONSHIP = '{}' + RIGHT_ARROW_SEPARATOR + '[{}]({})'
     RV_COLUMNS = ['Name', 'Code', 'Description', 'Authority', 'Publication']

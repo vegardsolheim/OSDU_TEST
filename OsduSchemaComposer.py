@@ -86,16 +86,17 @@ class Constants(object):
     DOLLAR_ID = 'https://schema.osdu.opengroup.org/json/{}/{}.{}.json'
     SCHEMA_FILE_NAME = '{}.{}.json'
     JSON_SCHEMA_VERSION = "http://json-schema.org/draft-07/schema#"
+    # Manifest constants
+    LEGAL_TAGS = ['$$LegalTagToBeDefined$$']
+    OTHER_RELEVANT_COUNTRIES = ['$$US$$']  # example, to be passed via env
+    MANIFEST_NAMESPACE = 'osdu'  # Namespace or authority
+    MANIFEST_SRN_NAMESPACE = 'srn:{}:'.format(MANIFEST_NAMESPACE)
+    DEFAULT_AUTHORITY = ['srn:osdu:reference-data/OrganisationType:osdu']
+    # JSON extension tags
     OSDU_FOR_TAG = 'x-osdu-frame-of-reference'
     OSDU_DERIVED_TAG = 'x-osdu-is-derived'
     OSDU_SKIP_INDEXING_TAG = 'x-osdu-skip-indexing'
     OSDU_REVIEW_STATUS = 'x-osdu-review-status'
-    # Manifest constants
-    LEGAL_TAGS = ['$$LegalTagToBeDefined$$']
-    OTHER_RELEVANT_COUNTRIES = ['$$srn:osdu:master-data/OSDURegion:US$$']  # example, to be passed via env
-    MANIFEST_NAMESPACE = 'osdu'  # Namespace or authority
-    MANIFEST_SRN_NAMESPACE = 'srn:{}:'.format(MANIFEST_NAMESPACE)
-    DEFAULT_AUTHORITY = ['srn:osdu:reference-data/OrganisationType:osdu']
     X_GOVERNANCE_MODEL = 'x-osdu-governance-model'
     X_GOVERNANCE_AUTHORITIES = 'x-osdu-governance-authorities'
     X_NATURAL_KEY = 'x-osdu-natural-key'
@@ -1086,7 +1087,8 @@ class OsduSchemaComposer(object):
             schema = Utility.load_json(path)
             description = schema.get('description', 'No description provided.')
             fnp = path.split(os.sep)[-1].split('.')
-            group_type = schema.get('properties', dict()).get('GroupType', dict()).get(Constants.CONST, 'Error')
+            group_type = schema.get('properties', dict()).get(Constants.SYS_GROUP_TYPE, dict()).get(Constants.CONST,
+                                                                                                    'Error')
             schema_id = schema.get('$id', 'Not specified')
             schema_version = schema.get('$schema', 'http://json-schema.org/draft-07/schema#')
             schema_kind = '{}:osdu:{}:{}.{}.{}'.format(Constants.MANIFEST_NAMESPACE, entity, fnp[-4], fnp[-3], fnp[-2])

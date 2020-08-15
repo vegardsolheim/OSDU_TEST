@@ -12,6 +12,7 @@
     },
     "ProjectName": {
       "description": "The common or preferred name of a Project.",
+      "x-osdu-natural-key": 0,
       "type": "string"
     },
     "ProjectNames": {
