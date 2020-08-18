@@ -170,13 +170,13 @@ two geodetic CRSs. It implies the existence of a reference data catalog for
 cartographic transformations (this does not exist yet).
 
 #### Roadmap
-1. Add reference-data/CartographicTransformation, which corresponds to the EPSG
+1. Add reference-data/CoordinateTransformation, which corresponds to the EPSG
    GeoRepository access to 
    * single transformations
      [Transformation Get](https://apps.epsg.org/api/swagger/ui/index#!/Transformation/Transformation_Get).
    * concatenated transformations 
      [ConcatenatedOperation Get](https://apps.epsg.org/api/swagger/ui/index#!/ConcatenatedOperation/ConcatenatedOperation_Get)
-   <br/>This catalog of `CartographicTransformation` must carry enough context to support the guided selection
+   <br/>This catalog of `CoordinateTransformation` must carry enough context to support the guided selection
    required in (UC2-2) 
 1. A method must be developed to select a CT deterministically, given the 
    source and target `GeodeticCRS`.
