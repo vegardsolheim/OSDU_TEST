@@ -16,24 +16,17 @@ package "TubularAssembly.1.0.0 Entity" <<rectangle>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
    class "File" <<file>>
    "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceTypeID"
-   abstract class "AbstractMetaItem" <<abstract>>
-   "File" *-- "*" "AbstractMetaItem" : "FrameOfReference"
-   class "UnitOfMeasure" <<reference-data>>
-   "AbstractMetaItem" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
-   class "UnitQuantity" <<reference-data>>
-   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
+   abstract class "AbstractWorkProductComponent" <<abstract>>
+   abstract class "AbstractSpatialLocation" <<abstract>>
+   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
    class "CoordinateReferenceSystem" <<reference-data>>
-   "AbstractMetaItem" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
+   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
-   "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
-   abstract class "AbstractWorkProductComponent" <<abstract>>
-   abstract class "AbstractSpatialLocation" <<abstract>>
-   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
-   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
    abstract class "AbstractFeatureCollection" <<abstract>>
    class "QuantitativeAccuracyBand" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"

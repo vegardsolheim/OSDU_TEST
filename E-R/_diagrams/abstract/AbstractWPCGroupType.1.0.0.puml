@@ -15,19 +15,6 @@ package "AbstractWPCGroupType.1.0.0 Entity" <<rectangle>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
    class "File" <<file>>
    "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceTypeID"
-   abstract class "AbstractMetaItem" <<abstract>>
-   "File" *-- "*" "AbstractMetaItem" : "FrameOfReference"
-   class "UnitOfMeasure" <<reference-data>>
-   "AbstractMetaItem" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
-   class "UnitQuantity" <<reference-data>>
-   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
-   class "CoordinateReferenceSystem" <<reference-data>>
-   "AbstractMetaItem" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
    "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

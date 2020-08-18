@@ -92,10 +92,6 @@ package "Wellbore.1.0.0 Entity" <<rectangle>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
    class "File" <<file>>
    "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceTypeID"
-   abstract class "AbstractMetaItem" <<abstract>>
-   "File" *-- "*" "AbstractMetaItem" : "FrameOfReference"
-   "AbstractMetaItem" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
-   "AbstractMetaItem" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
    "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
    abstract class "AbstractWorkProductComponent" <<abstract>>
    "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
