@@ -12,12 +12,12 @@ The business rule is a collection of one or more data rule sets with their run s
  
 ## Table of AbstractBusinessRule Properties (Version 1.0.0)
  
-Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Example
------|-----|-----|-----|-----|-----|-----|-----|-----
-DataRuleSets[].DataRuleSetID &rarr; [QualityDataRuleSet](../reference-data/QualityDataRuleSet.1.0.0.md)| |string|optional|Data Rule Set Id|The relationship to the QualityDataRuleSet.|^srn:&lt;namespace&gt;:reference-data\/QualityDataRuleSet:[^:]+:[0-9]*$ &rarr; [QualityDataRuleSet](../reference-data/QualityDataRuleSet.1.0.0.md)|(No format)|(No example)
-DataRuleSets[].DataRuleSetRunStatus| |boolean|optional|Data Rule Set Run Status|True if data ruleset rule has passed, False if data ruleset rule dit not pass.|(No pattern)|(No format)|(No example)
-DataRules[].DataRuleID &rarr; [QualityDataRule](../reference-data/QualityDataRule.1.0.0.md)| |string|optional|Data Rule Id|The relationship to the individual QualityDataRule.|^srn:&lt;namespace&gt;:reference-data\/QualityDataRule:[^:]+:[0-9]*$ &rarr; [QualityDataRule](../reference-data/QualityDataRule.1.0.0.md)|(No format)|(No example)
-DataRules[].DataRuleRunStatus| |boolean|optional|Data Rule Run Status|True if data rule has passed, False if data rule did not pass.|(No pattern)|(No format)|(No example)
+Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
+-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
+DataRuleSets[].DataRuleSetID &rarr; [QualityDataRuleSet](../reference-data/QualityDataRuleSet.1.0.0.md)| |string|optional|Data Rule Set Id|The relationship to the QualityDataRuleSet.|^srn:&lt;namespace&gt;:reference-data\/QualityDataRuleSet:[^:]+:[0-9]*$ &rarr; [QualityDataRuleSet](../reference-data/QualityDataRuleSet.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+DataRuleSets[].DataRuleSetRunStatus| |boolean|optional|Data Rule Set Run Status|True if data ruleset rule has passed, False if data ruleset rule dit not pass.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+DataRules[].DataRuleID &rarr; [QualityDataRule](../reference-data/QualityDataRule.1.0.0.md)| |string|optional|Data Rule Id|The relationship to the individual QualityDataRule.|^srn:&lt;namespace&gt;:reference-data\/QualityDataRule:[^:]+:[0-9]*$ &rarr; [QualityDataRule](../reference-data/QualityDataRule.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+DataRules[].DataRuleRunStatus| |boolean|optional|Data Rule Run Status|True if data rule has passed, False if data rule did not pass.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

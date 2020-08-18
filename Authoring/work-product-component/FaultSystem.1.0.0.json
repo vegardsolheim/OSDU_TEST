@@ -53,12 +53,8 @@
         },
         "VerticalDatumOffset": {
           "type": "number",
-          "description": "Datum value, the elevation of zero time/depth on the vertical axis in the domain of seismicdomaintype relative to the vertical reference datum used (usually MSL). Positive is upward from zero elevation to seismic datum)."
-        },
-        "VerticalDatumUOM": {
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
-          "description": "Unit of measure for vertical datum"
+          "description": "Datum value, the elevation of zero time/depth on the vertical axis in the domain of seismicdomaintype relative to the vertical reference datum used (usually MSL). Positive is upward from zero elevation to seismic datum).",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "VerticalMeasurementTypeID": {
           "type": "string",
@@ -67,12 +63,8 @@
         },
         "ReplacementVelocity": {
           "type": "number",
-          "description": "Value used to produce vertical static shifts in data"
-        },
-        "ReplacementVelocityUOM": {
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
-          "description": "Replacement Velocity Unit of Measure"
+          "description": "Value used to produce vertical static shifts in data",
+          "x-osdu-frame-of-reference": "UOM:velocity"
         },
         "Faults": {
           "type": "array",
@@ -96,7 +88,8 @@
               },
               "SeismicFaultLength": {
                 "type": "number",
-                "description": "Maximum linear dimension measured along strike of the slip surface"
+                "description": "Maximum linear dimension measured along strike of the slip surface",
+                "x-osdu-frame-of-reference": "UOM_via_property:SeismicFaultLengthUOM"
               },
               "SeismicFaultLengthUOM": {
                 "type": "string",
@@ -105,7 +98,8 @@
               },
               "SeismicFaultSurfaceArea": {
                 "type": "number",
-                "description": "Surface Area of the Fault Plane"
+                "description": "Surface Area of the Fault Plane",
+                "x-osdu-frame-of-reference": "UOM_via_property:SeismicFaultSurfaceAreaUOM"
               },
               "SeismicFaultSurfaceAreaUOM": {
                 "type": "string",
@@ -114,7 +108,8 @@
               },
               "VerticalFaultDipAngle": {
                 "type": "number",
-                "description": "Maximum vertical angle of fault"
+                "description": "Maximum vertical angle of fault",
+                "x-osdu-frame-of-reference": "UOM_via_property:VerticalFaultDipAngleUOM"
               },
               "VerticalFaultDipAngleUOM": {
                 "type": "string",
@@ -123,7 +118,8 @@
               },
               "FaultHeaveNumber": {
                 "type": "number",
-                "description": "Maximum stratigraphic heave, the apparent horizontal component of the net-slip."
+                "description": "Maximum stratigraphic heave, the apparent horizontal component of the net-slip.",
+                "x-osdu-frame-of-reference": "UOM_via_property:FaultHeaveNumberUOM"
               },
               "FaultHeaveNumberUOM": {
                 "type": "string",
@@ -132,7 +128,8 @@
               },
               "FaultNetSlipNumber": {
                 "type": "number",
-                "description": "Net (average) Slip"
+                "description": "Net (average) Slip",
+                "x-osdu-frame-of-reference": "UOM_via_property:FaultNetSlipNumberUOM"
               },
               "FaultNetSlipNumberUOM": {
                 "type": "string",
@@ -141,7 +138,8 @@
               },
               "StratigraphicFaultOffset": {
                 "type": "number",
-                "description": "Maximum vertical offset of faulted strata."
+                "description": "Maximum vertical offset of faulted strata.",
+                "x-osdu-frame-of-reference": "UOM_via_property:StratigraphicFaultOffsetUOM"
               },
               "StratigraphicFaultOffsetUOM": {
                 "type": "string",

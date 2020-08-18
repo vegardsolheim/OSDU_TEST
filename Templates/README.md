@@ -14,8 +14,8 @@ This section of the repository contains:
    1. for `work-product-components` types
       * entities based on [work-product-component](work-product-component/WorkProductComponent.1.0.0.json)
  1. **Script Resources**: The definition of the main entity properties, which _all_ entities must carry. These shared
-    properties are defined in [AbstractResource.json](_TemplatesUsedByScripts/AbstractResource.json)
-    [Relationships from base properties](./_doc/AbstractResource.md)
+    properties are defined in [SystemProperties.json](_TemplatesUsedByScripts/SystemProperties.json)
+    [Relationships from system properties](./_doc/SystemProperties.md)
  
  Once the starter kit entities are customized the consumable schema in the `Generated` folder can be 
  generated. Here the process involving the [OsduSchemaComposer](../_doc/OsduSchemaComposer.md):

@@ -12,11 +12,11 @@ package "AbstractMetaItem.1.0.0 Entity" <<rectangle>>
    abstract class "AbstractMetaItem" <<abstract>>
    note top of "AbstractMetaItem" : Class evaluated\nin this E-R diagram
    class "UnitOfMeasure" <<reference-data>>
-   "AbstractMetaItem" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
+   "AbstractMetaItem" --> "1" "UnitOfMeasure" : "unitOfMeasureID"
    class "UnitQuantity" <<reference-data>>
    "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    class "CoordinateReferenceSystem" <<reference-data>>
-   "AbstractMetaItem" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
+   "AbstractMetaItem" --> "1" "CoordinateReferenceSystem" : "coordinateReferenceSystemID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"

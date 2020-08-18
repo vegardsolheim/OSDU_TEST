@@ -17,69 +17,63 @@ class AuthoredEntity <<Authoring>>
 }
 
 abstract class AbstractResource  <<Template>> {
-  ID: string
-  Kind: string
-  GroupType: enum
-  Version: integer; format: int64
-  ACL: AbstractAccessControlList
-  Legal: AbstractLegalTags
-  ResourceHomeRegionID: OSDURegion
-  ResourceHostRegionIDs: array<OSDURegion>
-  ResourceObjectCreationDateTime: string; format: date-time
-  ResourceVersionCreationDateTime: string; format: date-time
-  ResourceCurationStatus: enum
-  ResourceLifecycleStatus: enum
-  ResourceSecurityClassification: enum
-  Ancestry: AbstractLegalParentList
-  PersistableReferences: array<AbstractMetaItem>
-  Source: Organisation
-  ExistenceKind: enum
-  LicenseState: enum
+  id: string
+  kind: string
+  groupType: enum
+  version: integer; format: int64
+  acl: AbstractAccessControlList
+  legal: AbstractLegalTags
+  resourceHomeRegionID: OSDURegion
+  resourceHostRegionIDs: array<OSDURegion>
+  resourceObjectCreationDateTime: string; format: date-time
+  resourceVersionCreationDateTime: string; format: date-time
+  resourceCurationStatus: ResourceCurationStatus
+  resourceLifecycleStatus: ResourceLifecycleStatus
+  resourceSecurityClassification: ResourceSecurityClassification
+  ancestry: AbstractLegalParentList
+  meta: array<AbstractMetaItem>
+  source: Organisation
+  existenceKind: ExistenceKind
+  licenseState: LicenseState
   ---
   required: [
-    "ID",
-    "Kind",
-    "GroupType",
-    "Version",
-    "Legal",
-    "ResourceObjectCreationDateTime",
-    "ResourceVersionCreationDateTime"
+    "kind",
+    "groupType",
+    "legal",
+    "meta"
   ]
   ---
   additionalProperties: false
 }
 
 class GeneratedEntity {
-  ID: string
-  Kind: string
-  GroupType: enum
-  Version: integer; format: int64
-  ACL: AbstractAccessControlList
-  Legal: AbstractLegalTags
-  ResourceHomeRegionID: OSDURegion
-  ResourceHostRegionIDs: array<OSDURegion>
-  ResourceObjectCreationDateTime: string; format: date-time
-  ResourceVersionCreationDateTime: string; format: date-time
-  ResourceCurationStatus: enum
-  ResourceLifecycleStatus: enum
-  ResourceSecurityClassification: enum
-  Ancestry: AbstractLegalParentList
-  PersistableReferences: array<AbstractMetaItem>
-  Source: Organisation
-  ExistenceKind: enum
-  LicenseState: enum
-  Data: "allOf" [
+  id: string
+  kind: string
+  groupType: enum
+  version: integer; format: int64
+  acl: AbstractAccessControlList
+  legal: AbstractLegalTags
+  resourceHomeRegionID: OSDURegion
+  resourceHostRegionIDs: array<OSDURegion>
+  resourceObjectCreationDateTime: string; format: date-time
+  resourceVersionCreationDateTime: string; format: date-time
+  resourceCurationStatus: ResourceCurationStatus
+  resourceLifecycleStatus: ResourceLifecycleStatus
+  resourceSecurityClassification: ResourceSecurityClassification
+  ancestry: AbstractLegalParentList
+  meta: array<AbstractMetaItem>
+  source: Organisation
+  existenceKind: ExistenceKind
+  licenseState: LicenseState
+  data: "allOf" [
 
   ]
   ---
   required: [
-    "ID",
-    "Kind",
-    "GroupType",
-    "Version",
-    "Legal",
-    "ResourceObjectCreationDateTime",
-    "ResourceVersionCreationDateTime"
+    "kind",
+    "groupType",
+    "legal",
+    "meta"
   ]
   ---
   additionalProperties: false
@@ -99,7 +93,7 @@ note on link
   <img:https://www.python.org/static/community_logos/python-powered-w-70x28.png>
   <b><size:18>OsduSchemaComposer.py</size></b>
   merge properties
-  into Data as "allOf" member
+  into "data" as "allOf" member
 endnote
 
 AbstractResource .right.> GeneratedEntity

@@ -17,7 +17,8 @@
     },
     "VerticalMeasurement": {
       "description": "The value of the elevation or depth. Depth is positive downwards from a vertical reference or geodetic datum along a path, which can be vertical; elevation is positive upwards from a geodetic datum along a vertical path. Either can be negative.",
-      "type": "number"
+      "type": "number",
+      "x-osdu-frame-of-reference": "UOM_via_property:VerticalMeasurementUnitOfMeasureID"
     },
     "TerminationDateTime": {
       "description": "The date and time at which a vertical measurement instance is no longer in effect.",

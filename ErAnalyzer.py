@@ -8,6 +8,7 @@ import sys
 import subprocess
 import html
 import copy
+import parse
 import openpyxl
 from openpyxl.styles import NamedStyle, Font, Border, Side
 from OsduSchemaComposer import Constants, Utility, Logger
@@ -31,8 +32,12 @@ class ErAnalyzer(object):
                             default=False)
         parser.add_argument('-skip', type=str, help='include reference type relationships in E-R diagram',
                             default=None)
+        parser.add_argument('-review_template', type=str, help='create a property list for review proposal workbooks. '
+                                                               'The value is an entity name.',
+                            default=None)
         arguments = parser.parse_args()
         self.entity_dependencies = Utility.load_json(self.__dependency_file())
+        self.generate_review_proposal = arguments.review_template
         self.skip_filter = None
         self.main_entity = None
         self.group_type = None
@@ -65,7 +70,7 @@ class ErAnalyzer(object):
         for entity in entities:
             print('Working on markdown for {}'.format(entity))
             dependencies = self.entity_dependencies.get(entity, None)
-            Report(entity, dependencies, workbook_reader)
+            Report(entity, dependencies, workbook_reader, self.generate_review_proposal)
         Report.create_e_r_readme()
 
     @staticmethod
@@ -371,24 +376,34 @@ class Report(object):
     BASE_TYPES = ['string', 'integer', 'number', 'boolean']
     CUM_NAME = 0
     PARENT_TYPE = 1
+    VALUE_TYPE = 2
     REQUIRED = 3
     TITLE = 4
+    DESCRIPTION = 5
     PATTERN = 6
-    EXAMPLE = 8
+    FORMAT = 7
+    FOR = 8
+    SKIP_IDX = 9
+    DERIVED = 10
+    EXAMPLE = 11
     COLUMNS = ['cumulativeName', 'parentType', 'type', 'required', 'title', 'description', 'pattern', 'format',
-               'example']
+               Constants.OSDU_FOR_TAG, Constants.OSDU_SKIP_INDEXING_TAG, Constants.OSDU_DERIVED_TAG,
+               Constants.X_NATURAL_KEY, 'example']
     COLUMN_HS = ['Cumulative Name', 'Parent Type', 'Value Type', 'Required?', 'Title', 'Description',
                  'Pattern',
-                 'Format', 'Example']
-    RELATIONSHIP = '{} &rarr; [{}]({})'
+                 'Format', 'Frame of Reference', 'Skipped for Indexing', 'Derived', 'Natural key', 'Example']
+    RIGHT_ARROW_SEPARATOR = ' &rarr; '
+    RELATIONSHIP = '{}' + RIGHT_ARROW_SEPARATOR + '[{}]({})'
     RV_COLUMNS = ['Name', 'Code', 'Description', 'Authority', 'Publication']
     CONTEXT = ''
+    NA = 'n/a'
 
-    def __init__(self, entity: str, dependencies: dict, workbook_reader: ReferenceValueWorkbookReader):
+    def __init__(self, entity: str, dependencies: dict, workbook_reader: ReferenceValueWorkbookReader,
+                 generate_review_proposal: str):
+        self.generate_review_proposal = generate_review_proposal
         self.workbook_reader = workbook_reader
         self.dependencies = dependencies
         self.entity = entity
-        self.all_structures = list()
         all_properties = list()
         path = Utility.get_generated_path(entity)
         self.md_path = self.__make_md_path(path)
@@ -397,8 +412,19 @@ class Report(object):
             return
         schema = Utility.load_json(path)
         self.CONTEXT = entity
+        self.all_structures_as_sheets = {entity: []}
+        self.current_structure = entity
         cumulative_name = ' '
         self.__process_schema(schema, cumulative_name, all_properties, ' ')
+        if self.__need_review_proposal():
+            self.__process_schema_proposal(schema, cumulative_name, entity)
+            proposal_path = self.md_path + '.csv'
+            print('Creating Review Proposal csv: {}'.format(proposal_path))
+            with open(proposal_path, "w", encoding='utf-8') as text_file:
+                for key, value in self.all_structures_as_sheets.items():
+                    text_file.write('Sheet: {}\n'.format(key))
+                    for item in value:
+                        text_file.write('\t'.join(item) + '\n')
         self.__create_report(entity, schema, all_properties, path)
 
     def __create_report(self, entity, schema, all_properties, path):
@@ -447,6 +473,35 @@ class Report(object):
         lines.append('_{}_'.format(license_text[-1].strip()))
         Report.__save_md(lines, md_path)
 
+    def __need_review_proposal(self) -> bool:
+        return self.generate_review_proposal and self.generate_review_proposal in self.entity
+
+    def __reference_object_from_pattern(self, schema: dict, name: str):
+        ref_obj = 'n/a'
+        ref_obj_ver = 'n/a'
+        ref_obj_gt = 'n/a'
+        pattern = schema.get(Constants.PATTERN, None)
+        child_type = schema.get(Constants.ITEMS, dict()).get(Constants.TYPE, None)
+        d_ref = schema.get(Constants.D_REF, None)
+        entity_type = None
+        typ = schema.get(Constants.TYPE, None)
+        if pattern is not None and '/' in pattern:
+            entity_type = self.__extract_entity_type_from_pattern(pattern)
+        elif typ == Constants.ARRAY and child_type == Constants.OBJECT:
+            ref_obj = name
+            ref_obj_gt = 'nested'
+        elif d_ref is not None:
+            entity_type = d_ref.split('/')[-1].replace(Constants.JSON_EXTENSION, '')
+        if entity_type is not None:
+            file_name = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(entity_type)
+            if file_name:
+                fmt = '{}.{}.{}.{}.{}'
+                parts = parse.parse(fmt, os.path.basename(file_name))
+                ref_obj = parts[0]
+                ref_obj_ver = '.'.join(list(parts)[1:4])
+                ref_obj_gt = os.path.basename(os.path.dirname(file_name))
+        return ref_obj, ref_obj_ver, ref_obj_gt
+
     def __report_type_meta(self, entity: str) -> list:
         lines = list()
         catalog = self.workbook_reader.scanner.find_type_catalog_entry(entity)
@@ -468,7 +523,7 @@ class Report(object):
 
     @staticmethod
     def __data_block_begins(prev_cum_id: str, current_cum_id: str) -> bool:
-        return not prev_cum_id.startswith('Data.') and current_cum_id.startswith('Data.')
+        return not prev_cum_id.startswith(Constants.SYS_DATA) and current_cum_id.startswith(Constants.SYS_DATA)
 
     @staticmethod
     def __add_table_header(lines, headers):
@@ -512,7 +567,7 @@ class Report(object):
             all_properties.append(info)
         elif 'array' == typ:
             if 'items' not in schema:
-                Logger.log_error_or_warning('Error {} No item defined {}.'.format(self.CONTEXT, cumulative_name))
+                Logger.log_error_or_warning('Error {} No schema defined {}.'.format(self.CONTEXT, cumulative_name))
             else:
                 items = schema['items']
                 self.__process_schema(items, cumulative_name + '[]', all_properties, parent_type, schema,
@@ -524,7 +579,106 @@ class Report(object):
             p_name = self.__make_cumulative_name(cumulative_name, key)
             self.__process_schema(value, p_name, all_properties, parent_type, required=required)
 
-    def __compose_info(self, cumulative_name, parent_type, schema, parent_schema, required):
+    def __process_schema_proposal(self, schema, cumulative_name, parent_type, parent_schema=None,
+                                  required=None, counter=0):
+        if isinstance(schema, dict):
+            if 'properties' in schema:
+                self.__process_schema_proposal_properties(cumulative_name, schema)
+            elif 'type' in schema or 'const' in schema:
+                self.__process_schema_proposal_type(cumulative_name, parent_schema, parent_type,
+                                                    required, schema, counter)
+            elif 'allOf' in schema or 'oneOf' in schema or 'anyOf' in schema:
+                self.__process_schema_proposal_of(cumulative_name, parent_type, required, schema)
+            elif '$ref' in schema:
+                ref_schema = self.__get_referenced_schema(schema['$ref'])
+                if ref_schema is not None:
+                    parent_type = self.__get_referenced_entity(schema['$ref'])
+                    self.__add_proposal_row(counter, cumulative_name, parent_schema, parent_type, required, schema)
+
+    def __process_schema_proposal_of(self, cumulative_name, parent_type, required, schema):
+        for what_of in ['allOf', 'anyOf', 'oneOf']:
+            if what_of in schema:
+                for item in schema[what_of]:
+                    self.__process_schema_proposal(item, cumulative_name, parent_type,
+                                                   required=required)
+
+    def __process_schema_proposal_type(self, cumulative_name, parent_schema, parent_type, required,
+                                       schema, counter):
+        typ = schema.get('type', None)
+        if typ in self.BASE_TYPES or 'const' in schema:
+            self.__add_proposal_row(counter, cumulative_name, parent_schema, parent_type, required, schema)
+        elif 'array' == typ:
+            if 'items' not in schema:
+                Logger.log_error_or_warning('Error {} No schema defined {}.'.format(self.CONTEXT, cumulative_name))
+            else:
+                self.__add_proposal_row(counter, cumulative_name, parent_schema, parent_type, required, schema)
+                items = schema['items']
+                self.__process_schema_proposal(items, cumulative_name + '[]', parent_type, schema,
+                                               required=required)
+
+    def __add_proposal_row(self, counter, cumulative_name, parent_schema, parent_type, required, schema):
+        if self.__need_review_proposal():
+            proposal = self.__compose_proposal_row(cumulative_name, parent_type, schema, parent_schema, required,
+                                                   counter)
+            target = self.all_structures_as_sheets.get(parent_type, list())
+            if len(proposal) > 0:
+                target.append(proposal)
+                self.all_structures_as_sheets[parent_type] = target
+
+    def __process_schema_proposal_properties(self, cumulative_name, schema):
+        required = schema.get('required', None)
+        counter = 0
+        parts = cumulative_name.split('.')
+        if len(parts) < 2:
+            parent_type = self.CONTEXT
+        else:
+            parent_type = parts[-1].replace('[]', '')
+        for key, value in schema['properties'].items():
+            p_name = self.__make_cumulative_name(cumulative_name, key)
+            counter += 1
+            self.__process_schema_proposal(value, p_name, parent_type,
+                                           required=required, counter=counter)
+
+    def __compose_proposal_row(self, cumulative_name, parent_type, schema, parent_schema, required, counter) -> list:
+        if not cumulative_name.startswith(Constants.SYS_DATA):
+            return []
+        name = cumulative_name.split('.')[-1].replace('[]', '')
+        ref_obj, ref_obj_ver, ref_obj_gt = self.__reference_object_from_pattern(schema, name)
+        p_type = schema.get(Constants.TYPE, Constants.OBJECT)  # Default for $ref is object
+        parts = list()
+        parts.append(str(counter))
+        parts.append(name)  # name - leaf node name = name_components[-1]
+        parts.append(schema.get(Constants.TITLE, self.__camel_case_split(name)))  # title
+        parts.append(schema.get(Constants.DESCRIPTION, '-'))  # description
+        parts.append(p_type)  # Type
+        parts.append(schema.get(Constants.FORMAT, 'n/a'))  # Format
+        parts.append(schema.get('const', 'n/a'))  # Constant
+        parts.append(schema.get(Constants.EXAMPLE, 'n/a'))  # Example
+        parts.append('The Open Group')  # Attribution Authority
+        parts.append('The OSDU Data Platform')  # Publication
+        parts.append('Evergreen')  # Revision
+        parts.append(ref_obj)
+        parts.append(ref_obj_ver)
+        parts.append(ref_obj_gt)
+        parts.append('n/a')  # Existing standard
+        parts.append(self.__boolean_to_y_n(self.__is_required(required, name)))  # is required
+        parts.append(self.__boolean_to_y_n(schema.get(Constants.OSDU_DERIVED_TAG, False)))  # is derived
+        parts.append(self.__boolean_to_y_n(not schema.get(Constants.OSDU_SKIP_INDEXING_TAG, False)))  # indexing
+        parts.append('No Change')  # Proposal action
+        parts.append('High')  # Priority
+        parts.append('')  # Proposal
+        parts.append('OSDU Data Definition')  # Operators
+        return parts
+
+    @staticmethod
+    def __boolean_to_y_n(flag: bool) -> str:
+        if flag:
+            return 'Y'
+        else:
+            return 'N'
+
+    def __compose_info(self, cumulative_name: str, parent_type: str, schema: dict, parent_schema: str,
+                       required) -> dict:
         title = cumulative_name.split('.')[-1].replace('[]', '')
         is_required = self.__is_required(required, title)
         title = Report.__camel_case_split(title)
@@ -545,10 +699,17 @@ class Report(object):
                 if pp == 'type' and 'const' in schema:
                     self.__set_info_const(info, schema)
                 elif pp not in info:
-                    info[pp] = '(No {})'.format(Report.COLUMN_HS[i].lower())
+                    info[pp] = Report.__there_is_nothing_here(pp, i)
             self.__post_process_info_column(i, info, pp)
         self.__make_link(info)
         return info
+
+    @staticmethod
+    def __there_is_nothing_here(pp: str, i: int) -> str:
+        t = ''
+        if pp == Constants.OSDU_DERIVED_TAG or pp == Constants.OSDU_SKIP_INDEXING_TAG:
+            t = 't'
+        return '(No{} {})'.format(t, Report.COLUMN_HS[i].lower())
 
     def __post_process_info_column(self, i, info, pp):
         if info[pp] == '':
@@ -556,7 +717,7 @@ class Report(object):
         if i == self.PATTERN:
             info[pp] = self.__set_info_pattern_link(info, pp)
         elif i == self.EXAMPLE:
-            info[pp] = html.escape(info[pp])
+            info[pp] = html.escape(info[pp]).replace('&quot;', '\\"')
         info[pp] = info[pp].replace('\n', ' ').replace('\t', ' ').replace('|', '&#124;')
 
     def __set_info_pattern_link(self, info, pp):
@@ -599,6 +760,11 @@ class Report(object):
             info[pp] = schema[pp][0]
         elif isinstance(schema[pp], dict):
             info[pp] = json.dumps(schema[pp])
+        elif isinstance(schema[pp], bool):
+            if schema[pp]:
+                info[pp] = 'Yes'
+            else:
+                info[pp] = 'No'
         elif not isinstance(schema[pp], str):
             info[pp] = json.dumps(schema[pp])
         else:
@@ -825,7 +991,7 @@ class ExtractPropertyList(object):
         return sorted(list(self.property_set))
 
     def property_data_list(self) -> list:
-        data_only = [x for x in self.property_set if x.startswith('Data')]
+        data_only = [x for x in self.property_set if x.startswith(Constants.SYS_DATA)]
         return sorted(data_only)
 
 
@@ -921,7 +1087,7 @@ class GenerateProposedReferenceValueWorkbooks(object):
         for file in files:
             entity = os.path.splitext(os.path.basename(file))[0]
             existing.add(entity)
-        files = Utility.find_files(['Proposed'], Constants.REFERENCE_VALUES_REPO,
+        files = Utility.find_files(['Authoring'], Constants.REFERENCE_VALUES_REPO,
                                    search_expression='*' + ReferenceValueProposalWorkbook.XLS)
         for file in files:
             entity = os.path.splitext(os.path.basename(file))[0]
@@ -998,7 +1164,7 @@ class ReferenceValueRepoScanner(object):
             catalog = dict()
             raw_catalog = Utility.load_json(path)
             for item in raw_catalog:
-                data = item.get('Manifest', dict()).get('Data', dict())
+                data = item.get('Manifest', dict()).get(Constants.SYS_DATA, dict())
                 key = data.get('SchemaKind', None)
                 if key:
                     catalog[key] = data

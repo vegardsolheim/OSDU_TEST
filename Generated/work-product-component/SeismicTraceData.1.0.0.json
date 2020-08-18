@@ -6,49 +6,49 @@
   "description": "A single logical dataset containing seismic samples.",
   "type": "object",
   "properties": {
-    "ID": {
-      "description": "The SRN which identifies this OSDU resource object without version.",
+    "id": {
+      "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
       "pattern": "^srn:<namespace>:work-product-component\\/SeismicTraceData:[^:]+$",
       "example": "srn:<namespace>:work-product-component/SeismicTraceData:1f855537-dea8-5b2a-a6d6-63fc9a0bbac1"
     },
-    "Kind": {
+    "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
       "pattern": "^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "namespace:osdu:SeismicTraceData:2.7.112"
     },
-    "GroupType": {
-      "description": "The OSDU GroupType assigned to this resource object.",
+    "groupType": {
+      "description": "The OSDU group-type assigned to this resource object.",
       "title": "Group Type",
       "const": "work-product-component"
     },
-    "Version": {
+    "version": {
       "description": "The version number of this OSDU resource; set by the framework.",
       "title": "Version Number",
       "type": "integer",
       "format": "int64",
-      "example": 1831253916104085
+      "example": 1562066009929332
     },
-    "ACL": {
+    "acl": {
       "description": "The access control tags associated with this entity.",
       "title": "Access Control List",
       "$ref": "../abstract/AbstractAccessControlList.1.0.0.json"
     },
-    "Legal": {
-      "description": "The entity's legal tags and compliance status.",
+    "legal": {
+      "description": "The entity's legal tags and compliance status. The actual contents associated with the legal tags is managed by the Compliance Service.",
       "title": "Legal Tags",
       "$ref": "../abstract/AbstractLegalTags.1.0.0.json"
     },
-    "ResourceHomeRegionID": {
+    "resourceHomeRegionID": {
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
       "title": "Resource Home Region ID",
       "type": "string",
       "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
     },
-    "ResourceHostRegionIDs": {
+    "resourceHostRegionIDs": {
       "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
       "title": "Resource Host Region ID",
       "type": "array",
@@ -57,68 +57,68 @@
         "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
       }
     },
-    "ResourceObjectCreationDateTime": {
+    "resourceObjectCreationDateTime": {
       "description": "Timestamp of the time at which Version 1 of this OSDU resource object was originated.",
       "title": "Resource Object Creation DateTime",
       "type": "string",
       "format": "date-time"
     },
-    "ResourceVersionCreationDateTime": {
+    "resourceVersionCreationDateTime": {
       "description": "Timestamp of the time when the current version of this resource entered the OSDU.",
       "title": "Resource Version Creation DateTime",
       "type": "string",
       "format": "date-time"
     },
-    "ResourceCurationStatus": {
+    "resourceCurationStatus": {
       "description": "Describes the current Curation status.",
       "title": "Resource Curation Status",
       "type": "string",
       "pattern": "^srn:<namespace>:reference-data\\/ResourceCurationStatus:[^:]+:[0-9]*$"
     },
-    "ResourceLifecycleStatus": {
+    "resourceLifecycleStatus": {
       "description": "Describes the current Resource Lifecycle status.",
       "title": "Resource Lifecycle Status",
       "type": "string",
       "pattern": "^srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[^:]+:[0-9]*$"
     },
-    "ResourceSecurityClassification": {
+    "resourceSecurityClassification": {
       "description": "Classifies the security level of the resource.",
       "title": "Resource Security Classification",
       "type": "string",
       "pattern": "^srn:<namespace>:reference-data\\/ResourceSecurityClassification:[^:]+:[0-9]*$"
     },
-    "Ancestry": {
+    "ancestry": {
       "description": "The links to data, which constitute the inputs.",
       "title": "Ancestry",
       "$ref": "../abstract/AbstractLegalParentList.1.0.0.json"
     },
-    "FrameOfReference": {
-      "description": "The meta data section linking the named properties to self-contained definitions.",
+    "meta": {
+      "description": "The Frame of Reference meta data section linking the named properties to self-contained definitions.",
       "title": "Frame of Reference Meta Data",
       "type": "array",
       "items": {
         "$ref": "../abstract/AbstractMetaItem.1.0.0.json"
       }
     },
-    "Source": {
+    "source": {
       "description": "Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.",
       "title": "Data Source",
       "type": "string",
       "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
     },
-    "ExistenceKind": {
+    "existenceKind": {
       "description": "Where does this data resource sit in the cradle-to-grave span of its existence?",
       "title": "Existence Kind",
       "type": "string",
       "pattern": "^srn:<namespace>:reference-data\\/ExistenceKind:[^:]+:[0-9]*$"
     },
-    "LicenseState": {
+    "licenseState": {
       "description": "Indicates what kind of ownership Company has over data.",
       "title": "License State",
       "type": "string",
       "pattern": "^srn:<namespace>:reference-data\\/LicenseState:[^:]+:[0-9]*$"
     },
-    "Data": {
+    "data": {
       "allOf": [
         {
           "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
@@ -222,7 +222,8 @@
             },
             "SampleInterval": {
               "type": "number",
-              "description": "Vertical sampling interval of data"
+              "description": "Vertical sampling interval of data.",
+              "x-osdu-frame-of-reference": "UOM_via_property:TraceDomainUOM"
             },
             "SampleCount": {
               "type": "integer",
@@ -234,19 +235,23 @@
             },
             "StartTime": {
               "type": "number",
-              "description": "The sample axis value in the vertical dimension at which Time formatted data starts. Use SeismicDomainType to know which of time or depth pairs is the actual range vs. what is estimated."
+              "description": "The sample axis value in the vertical dimension at which Time formatted data starts. Use SeismicDomainType to know which of time or depth pairs is the actual range vs. what is estimated.",
+              "x-osdu-frame-of-reference": "UOM:time"
             },
             "EndTime": {
               "type": "number",
-              "description": "The sample axis value in the vertical dimension at which Time formatted data starts. Use SeismicDomainType to know which of time or depth pairs is the actual range vs. what is estimated."
+              "description": "The sample axis value in the vertical dimension at which Time formatted data starts. Use SeismicDomainType to know which of time or depth pairs is the actual range vs. what is estimated.",
+              "x-osdu-frame-of-reference": "UOM:time"
             },
             "StartDepth": {
               "type": "number",
-              "description": "The sample axis value in the vertical dimension at which Depth formatted data starts. Use SeismicDomainType to know which of time or depth pairs is the actual range vs. what is estimated."
+              "description": "The sample axis value in the vertical dimension at which Depth formatted data starts. Use SeismicDomainType to know which of time or depth pairs is the actual range vs. what is estimated.",
+              "x-osdu-frame-of-reference": "UOM:length"
             },
             "EndDepth": {
               "type": "number",
-              "description": "The sample axis value in the vertical dimension at which Depth formatted data ends. Use SeismicDomainType to know which of time or depth pairs is the actual range vs. what is estimated."
+              "description": "The sample axis value in the vertical dimension at which Depth formatted data ends. Use SeismicDomainType to know which of time or depth pairs is the actual range vs. what is estimated.",
+              "x-osdu-frame-of-reference": "UOM:length"
             },
             "TraceCount": {
               "type": "integer",
@@ -254,7 +259,8 @@
             },
             "TraceLength": {
               "type": "number",
-              "description": "Maximum trace length calculated using depth or time start and end points as appropriate according to SeismicDomainType."
+              "description": "Maximum trace length calculated using depth or time start and end points as appropriate according to SeismicDomainType.",
+              "x-osdu-frame-of-reference": "UOM_via_property:TraceDomainUOM"
             },
             "TraceDomainUOM": {
               "type": "string",
@@ -303,12 +309,8 @@
             },
             "VerticalDatumOffset": {
               "type": "number",
-              "description": "Datum value, the elevation of zero time/depth on the vertical axis in the domain of SeismicDomainType relative to the vertical reference datum used (usually MSL). Positive is upward from zero elevation to seismic datum)."
-            },
-            "VerticalDatumUOM": {
-              "type": "string",
-              "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
-              "description": "Unit of measure for vertical datum"
+              "description": "Datum value, the elevation of zero time/depth on the vertical axis in the domain of SeismicDomainType relative to the vertical reference datum used (usually MSL). Positive is upward from zero elevation to seismic datum).",
+              "x-osdu-frame-of-reference": "UOM:length"
             },
             "VerticalMeasurementTypeID": {
               "type": "string",
@@ -317,16 +319,13 @@
             },
             "ReplacementVelocity": {
               "type": "number",
-              "description": "Value used to produce vertical static shifts in data"
-            },
-            "ReplacementVelocityUOM": {
-              "type": "string",
-              "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
-              "description": "Replacement Velocity Unit of Measure"
+              "description": "Value used to produce vertical static shifts in data",
+              "x-osdu-frame-of-reference": "UOM:velocity"
             },
             "ShiftApplied": {
-              "type": "string",
-              "description": "Indicates how much the data has been shifted from the Vertical Datum (seismic reference datum) in the domain and units of SeismicDomainType and in the sense that a positive number causes a sample to move downward in physical space (lower elevation)."
+              "type": "number",
+              "description": "Indicates how much the data has been shifted from the Vertical Datum (seismic reference datum) in the domain and units of SeismicDomainType and in the sense that a positive number causes a sample to move downward in physical space (lower elevation).",
+              "x-osdu-frame-of-reference": "UOM_via_property:TraceDomainUOM"
             },
             "Precision": {
               "description": "Sample data format in terms of sample value precision 8bit Integer, 16bit Floating Point etc.",
@@ -374,35 +373,43 @@
             },
             "RangeAmplitudeMax": {
               "type": "number",
-              "description": "The actual maximum amplitude value found in the dataset."
+              "description": "The actual maximum amplitude value found in the dataset.",
+              "x-osdu-frame-of-reference": "UOM:"
             },
             "RangeAmplitudeMin": {
               "type": "number",
-              "description": "The actual minimum amplitude value found in the dataset."
+              "description": "The actual minimum amplitude value found in the dataset.",
+              "x-osdu-frame-of-reference": "UOM:"
             },
             "StackAngleRangeMax": {
               "type": "number",
-              "description": "The stacking angle range maximum used during processing of this trace data set."
+              "description": "The stacking angle range maximum used during processing of this trace data set.",
+              "x-osdu-frame-of-reference": "UOM:plane angle"
             },
             "StackAngleRangeMin": {
               "type": "number",
-              "description": "The stacking angle range minimum used during processing of this trace data set."
+              "description": "The stacking angle range minimum used during processing of this trace data set.",
+              "x-osdu-frame-of-reference": "UOM:plane angle"
             },
             "StackAzimuthRangeMax": {
               "type": "number",
-              "description": "The stacking azimuth range maximum used during processing of this trace data set."
+              "description": "The stacking azimuth range maximum used during processing of this trace data set.",
+              "x-osdu-frame-of-reference": "UOM:plane angle"
             },
             "StackAzimuthRangeMin": {
               "type": "number",
-              "description": "The stacking azimuth range minimum used during processing of this trace data set."
+              "description": "The stacking azimuth range minimum used during processing of this trace data set.",
+              "x-osdu-frame-of-reference": "UOM:plane angle"
             },
             "StackOffsetRangeMax": {
               "type": "number",
-              "description": "The stacking offset range maximum used during processing of this trace data set."
+              "description": "The stacking offset range maximum used during processing of this trace data set.",
+              "x-osdu-frame-of-reference": "UOM:length"
             },
             "StackOffsetRangeMin": {
               "type": "number",
-              "description": "The stacking offset range minimum used during processing of this trace data set."
+              "description": "The stacking offset range minimum used during processing of this trace data set.",
+              "x-osdu-frame-of-reference": "UOM:length"
             },
             "SeismicWaveTypeID": {
               "type": "string",
@@ -424,13 +431,10 @@
     }
   },
   "required": [
-    "ID",
-    "Kind",
-    "GroupType",
-    "Version",
-    "Legal",
-    "ResourceObjectCreationDateTime",
-    "ResourceVersionCreationDateTime"
+    "kind",
+    "acl",
+    "groupType",
+    "legal"
   ],
   "additionalProperties": false
 }

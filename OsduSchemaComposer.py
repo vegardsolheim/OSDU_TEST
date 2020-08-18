@@ -15,6 +15,7 @@ from spellchecker import SpellChecker  # this is weird but the package is called
 
 class Constants(object):
     JSON_EXTENSION = '.json'
+    UTF8 = 'utf-8'
     SCHEMA_ROOT = os.path.abspath(os.path.dirname(__file__))
     TEMPLATE = 'Template.json'
     TEMPLATES_FOLDER = ['Templates']
@@ -26,9 +27,14 @@ class Constants(object):
     REFERENCE_VALUES_REPO = os.getenv('REFERENCE_VALUES_REPO')
     ER_FOLDER = ['E-R']
     DIAGRAMS_FOLDER = '_diagrams'
-    RESOURCES = 'AbstractResource.json'
+    RESOURCES = 'SystemProperties.json'
     LICENSE_TEXT = 'License.txt'
     LICENSE_KEY = 'x-osdu-license'
+    SYS_GROUP_TYPE = 'groupType'  # system property tag
+    SYS_ID = 'id'
+    SYS_KIND = 'kind'
+    SYS_DATA = 'data'
+    SYS_LEGAL = 'legal'
     GROUP_TYPES = [
         'master-data',
         'work-product',
@@ -62,6 +68,7 @@ class Constants(object):
     TYPE = 'type'
     OBJECT = 'object'
     ARRAY = 'array'
+    FORMAT = 'format'
     EXAMPLE = 'example'
     PROPERTIES = 'properties'
     REQUIRED = 'required'
@@ -79,15 +86,17 @@ class Constants(object):
     DOLLAR_ID = 'https://schema.osdu.opengroup.org/json/{}/{}.{}.json'
     SCHEMA_FILE_NAME = '{}.{}.json'
     JSON_SCHEMA_VERSION = "http://json-schema.org/draft-07/schema#"
-    OSDU_DERIVED_TAG = 'x-osdu-is-derived'
-    OSDU_SKIP_INDEXING_TAG = 'x-osdu-skip-indexing'
-    OSDU_REVIEW_STATUS = 'x-osdu-review-status'
     # Manifest constants
     LEGAL_TAGS = ['$$LegalTagToBeDefined$$']
-    OTHER_RELEVANT_COUNTRIES = ['$$srn:osdu:master-data/OSDURegion:US$$']  # example, to be passed via env
+    OTHER_RELEVANT_COUNTRIES = ['$$US$$']  # example, to be passed via env
     MANIFEST_NAMESPACE = 'osdu'  # Namespace or authority
     MANIFEST_SRN_NAMESPACE = 'srn:{}:'.format(MANIFEST_NAMESPACE)
     DEFAULT_AUTHORITY = ['srn:osdu:reference-data/OrganisationType:osdu']
+    # JSON extension tags
+    OSDU_FOR_TAG = 'x-osdu-frame-of-reference'
+    OSDU_DERIVED_TAG = 'x-osdu-is-derived'
+    OSDU_SKIP_INDEXING_TAG = 'x-osdu-skip-indexing'
+    OSDU_REVIEW_STATUS = 'x-osdu-review-status'
     X_GOVERNANCE_MODEL = 'x-osdu-governance-model'
     X_GOVERNANCE_AUTHORITIES = 'x-osdu-governance-authorities'
     X_NATURAL_KEY = 'x-osdu-natural-key'
@@ -146,7 +155,7 @@ class Utility(object):
     def load_json(path):
         """Load a JSON file given as path"""
         try:
-            with open(path, "r", encoding='utf-8') as text_file:
+            with open(path, "r", encoding=Constants.UTF8) as text_file:
                 j_obj = json.load(text_file)
             return j_obj
         except json.decoder.JSONDecodeError as err:
@@ -156,7 +165,7 @@ class Utility(object):
     def save_json(schema, path, sort_keys=False):
         """Save a JSON schema to a file given as path"""
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding='utf-8') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             json.dump(schema, text_file, sort_keys=sort_keys, indent=2)
 
     @staticmethod
@@ -254,7 +263,7 @@ class Logger(object):
             print('\nSpelling mistakes?')
             print('\n'.join(Logger.SPELLING))
             path = os.path.join(Constants.SCHEMA_ROOT, Constants.SPELLING_ERROR_REPORT)
-            with open(path, "w", encoding='utf-8') as text_file:
+            with open(path, "w", encoding=Constants.UTF8) as text_file:
                 text_file.write('\n'.join(Logger.SPELLING))
         elif report_spelling:
             print('No spelling errors found.')
@@ -311,12 +320,12 @@ class OsduSpellChecker(object):
         self.dictionary_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, Constants.DICTIONARY)
         self.rx = '[' + re.escape(''.join(self.SYMBOLS)) + ']'
         if os.path.exists(self.dictionary_path):
-            with open(self.dictionary_path, "r", encoding='utf-8') as text_file:
+            with open(self.dictionary_path, "r", encoding=Constants.UTF8) as text_file:
                 temp = text_file.read().splitlines()
                 self.word_list = set(temp)
                 self.curated_word_list = sorted(list(self.word_list))
                 self.spell.word_frequency.load_words(self.word_list)
-            with open(self.dictionary_path, "w", encoding='utf-8') as text_file:
+            with open(self.dictionary_path, "w", encoding=Constants.UTF8) as text_file:
                 text_file.write('\n'.join(self.curated_word_list))
 
     def check_text(self, text):
@@ -341,7 +350,7 @@ class OsduSpellChecker(object):
                 new_words.add(word)
         new_words = sorted(new_words)
         new_path = self.dictionary_path.replace(Constants.DICTIONARY_EXT, Constants.DICTIONARY_NEW_WORDS_EXT)
-        with open(new_path, "w", encoding='utf-8') as text_file:
+        with open(new_path, "w", encoding=Constants.UTF8) as text_file:
             text_file.write('\n'.join(new_words))
 
     @staticmethod
@@ -353,6 +362,7 @@ class OsduSpellChecker(object):
 class ProposalSheet(object):
     NO_STATE = 'NOT APPROVED!'
     NO_VERSION = 'NoVersion'
+    IGNORE_PROPERTY = [NO_STATE, 'Rejected', 'Deferred', 'Move', 'Remove']
 
     def __init__(self, sheet, sheet_name, group_type):
         self.sheet = sheet
@@ -389,7 +399,7 @@ class ProposalSheet(object):
 
     def __get_obj_properties(self, row_no):
         for name, column in self.headers_obj.items():
-            value = self.sheet.cell(row_no, column).value
+            value = self.__get_cell_value_cleaned(column, row_no)
             self.__check_and_set_value(name, self.header_obj_values, value)
 
     def __read_prp_headers(self):
@@ -412,12 +422,26 @@ class ProposalSheet(object):
             if row_no > ExcelProposalParser.HDR_PRP_ROW:
                 prp = dict()
                 for name, column in self.headers_prp.items():
-                    value = self.sheet.cell(row_no, column).value
+                    value = self.__get_cell_value_cleaned(column, row_no)
                     self.__check_and_set_value(name, prp, value)
                 if len(prp) > 0 and ExcelProposalParser.HDR_PRP[0] in prp:
                     self.__assert_ro_group_type_set(prp)
-                    self.properties.append(prp)
-                    self.__inject_array_items_definitions(prp)
+                    if self.__add_this_property(prp):
+                        self.properties.append(prp)
+                        self.__inject_array_items_definitions(prp)
+
+    def __add_this_property(self, prp):
+        add = prp.get(ExcelProposalParser.STATE, self.NO_STATE) not in self.IGNORE_PROPERTY
+        if add:  # change was approved, now see whether it was removed/moved, then don't add
+            add = prp.get(ExcelProposalParser.ACTION, self.NO_STATE) not in self.IGNORE_PROPERTY
+        return add
+
+    def __get_cell_value_cleaned(self, column, row_no):
+        cell = self.sheet.cell(row_no, column)
+        value = cell.value
+        if cell.font.strike:
+            value = 'strike: {}'.format(value)
+        return value
 
     def __inject_array_items_definitions(self, prp: dict):
         name = prp.get(ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_NAM], None)
@@ -427,7 +451,7 @@ class ProposalSheet(object):
             p = copy.deepcopy(prp)
             p[ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_NAM]] = '{}.{}'.format(name, Constants.ITEMS)
             if item_type == Constants.ITEMS:
-                item_type = 'string'  # this will be a $ref or a relationship item
+                item_type = 'string'  # this will be a $ref or a relationship schema
             p[ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_TYP]] = item_type
             p[ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_FMT]] = 'n/a'
             p[ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_REQ]] = 'N'  # items are not required.
@@ -580,7 +604,7 @@ class ProposalRecord(object):
         else:
             prp_dict[Constants.TYPE] = self.type
 
-        if self.item_name == Constants.ITEMS:  # this is a simple item definition, skip repetition of decoration
+        if self.item_name == Constants.ITEMS:  # this is a simple schema definition, skip repetition of decoration
             return
         if self.title:
             prp_dict[Constants.TITLE] = self.title
@@ -639,7 +663,7 @@ class ExcelProposalParser(object):
     HDR_DESCRIPTION = 3
     HDR_GROUP_TYPE = 4
     HDR_PRP = ['Name', 'Title', 'Description', 'Type', 'Format', 'Constant', 'Example', 'Referenced Object',
-               'RO Version', 'RO Group Type', 'Is Required?', 'Is Derived?', 'Is Indexed?', 'State']
+               'RO Version', 'RO Group Type', 'Is Required?', 'Is Derived?', 'Is Indexed?', 'State', 'Action']
     HDR_PRP_NAM = 0
     HDR_PRP_TIT = 1
     HDR_PRP_DSC = 2
@@ -654,8 +678,12 @@ class ExcelProposalParser(object):
     HDR_PRP_DRV = 11
     HDR_PRP_IDX = 12
     HDR_PRP_STS = 13
+    HDR_PRP_ACT = 14
+    STATE = HDR_PRP[HDR_PRP_STS]
+    ACTION = HDR_PRP[HDR_PRP_ACT]
     PRIMITIVES = ['object', 'string', 'number', 'integer', 'boolean', 'const']
     VALIDATION_SHEET = 'Validation'
+    PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
 
     def __init__(self, spell_checker: OsduSpellChecker):
         self.spell = spell_checker
@@ -667,7 +695,7 @@ class ExcelProposalParser(object):
         self.pps = None  # proposed property sheet, parsed
         all_files = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT, search_expression='*.xlsx')
         for file in all_files:
-            if not os.path.basename(file).startswith('~'):
+            if not os.path.basename(file).startswith('~') and self.PROPOSAL_TEMPLATE not in file:
                 self.current_workbook = os.path.basename(file)
                 print('Working with {}'.format(self.current_workbook))
                 self.group_type = os.path.basename(os.path.dirname(file))
@@ -1031,7 +1059,7 @@ class OsduSchemaComposer(object):
 
     def __set_license_text(self):
         license_txt = Utility.get_template_path(Constants.LICENSE_TEXT, True, ignore_extension=True)
-        with open(license_txt, "r", encoding='utf-8') as text_file:
+        with open(license_txt, "r", encoding=Constants.UTF8) as text_file:
             license_text = text_file.readlines()
         year = str(datetime.date.today().year)
         self.license_text = license_text[0].replace('YYYY', year)
@@ -1047,6 +1075,8 @@ class OsduSchemaComposer(object):
     def __save_type_repo(self):
         if Constants.REFERENCE_VALUES_REPO is None:
             return
+        grp_type_constant = 'GroupType'
+        manifest_constant = 'Manifest'
         type_version = pathlib.Path(self.type_repo.get('Type', '')).as_posix().split('/')[-1].replace(
             Constants.JSON_EXTENSION, '')
         record_kind = '{}:{}:{}'.format(Constants.MANIFEST_NAMESPACE, 'osdu', type_version.replace('.', ':', 1))
@@ -1057,7 +1087,8 @@ class OsduSchemaComposer(object):
             schema = Utility.load_json(path)
             description = schema.get('description', 'No description provided.')
             fnp = path.split(os.sep)[-1].split('.')
-            group_type = schema.get('properties', dict()).get('GroupType', dict()).get(Constants.CONST, 'Error')
+            group_type = schema.get('properties', dict()).get(Constants.SYS_GROUP_TYPE, dict()).get(Constants.CONST,
+                                                                                                    'Error')
             schema_id = schema.get('$id', 'Not specified')
             schema_version = schema.get('$schema', 'http://json-schema.org/draft-07/schema#')
             schema_kind = '{}:osdu:{}:{}.{}.{}'.format(Constants.MANIFEST_NAMESPACE, entity, fnp[-4], fnp[-3], fnp[-2])
@@ -1092,7 +1123,8 @@ class OsduSchemaComposer(object):
                             Constants.TYPE_MANIFESTS.format(type_version))
         # provide a decent sorting in the array by group-type and name
         self.type_manifests = sorted(self.type_manifests,
-                                     key=lambda x: x['Manifest']['Data']['GroupType'] + x['Manifest']['Data']['Name'])
+                                     key=lambda x: x[manifest_constant][Constants.SYS_DATA][grp_type_constant] +
+                                                   x[manifest_constant][Constants.SYS_DATA]['Name'])
         Utility.save_json(self.type_manifests, path)
         print('Generated {}'.format(path))
 
@@ -1138,21 +1170,21 @@ class OsduSchemaComposer(object):
     def __make_manifest(record, record_kind):
         type_id = '{}type/Type:{}'.format(Constants.MANIFEST_SRN_NAMESPACE, record['Name'])
         manifest = {
-            "Kind": record_kind,
-            'ID': type_id,
-            'GroupType': 'type',  # fixed to type
-            'Legal': {'LegalTags': Constants.LEGAL_TAGS,
-                      'OtherRelevantDataCountries': Constants.OTHER_RELEVANT_COUNTRIES
-                      },
-            'Data': record
+            Constants.SYS_KIND: record_kind,
+            Constants.SYS_ID: type_id,
+            Constants.SYS_GROUP_TYPE: 'type',  # fixed to type
+            Constants.SYS_LEGAL: {'legaltags': Constants.LEGAL_TAGS,
+                                  'otherRelevantDataCountries': Constants.OTHER_RELEVANT_COUNTRIES
+                                  },
+            Constants.SYS_DATA: record
         }
         return {"Kind": record_kind, 'Manifest': manifest}
 
     @staticmethod
     def __is_schema_a_type(schema):
         try:
-            for prp in schema['properties']['Data']['allOf']:
-                if '$ref' in prp and 'AbstractReferenceType' in prp['$ref']:
+            for prp in schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF]:
+                if Constants.D_REF in prp and 'AbstractReferenceType' in prp[Constants.D_REF]:
                     return True
             return False
         except KeyError:
@@ -1285,39 +1317,40 @@ class OsduSchemaComposer(object):
         schema_as_string = schema_as_string.replace('$$group-type-folder$$', self.entity_info.group_type_folder)
         schema_as_string = schema_as_string.replace('$$EntityType$$', self.entity_info.entity_type)
         schema_as_string = schema_as_string.replace('$$version$$', str(self.entity_info.version()))
-        self.schema = json.loads(schema_as_string, encoding='utf-8')
+        self.schema = json.loads(schema_as_string, encoding=Constants.UTF8)
         self.schema[Constants.DESCRIPTION] = self.entity_info.description
         if self.raw_schema and Constants.OSDU_REVIEW_STATUS in self.raw_schema:
             self.schema[Constants.OSDU_REVIEW_STATUS] = self.raw_schema[Constants.OSDU_REVIEW_STATUS]
 
     def __add_resources(self):
-        data = self.schema[Constants.PROPERTIES]['Data']
-        self.schema[Constants.PROPERTIES].pop('Data')
+        data = self.schema[Constants.PROPERTIES][Constants.SYS_DATA]
+        self.schema[Constants.PROPERTIES].pop(Constants.SYS_DATA)
 
         for key, resource in self.resources[Constants.PROPERTIES].items():
             self.schema[Constants.PROPERTIES][key] = resource
         # take care of the required properties
         self.schema[Constants.REQUIRED] = self.resources[Constants.REQUIRED]
         # adjust group type and fix it
-        self.schema[Constants.PROPERTIES]['GroupType'][Constants.CONST] = self.entity_info.group_type
-        self.schema[Constants.PROPERTIES]['ID'][Constants.PATTERN] = self.__set_id_pattern()
-        self.schema[Constants.PROPERTIES]['ID'][Constants.EXAMPLE] = self.__set_id_example()
-        self.schema[Constants.PROPERTIES]['Kind'][Constants.EXAMPLE] = self.__set_kind_example()
-        self.schema[Constants.PROPERTIES]['Data'] = data
+        self.schema[Constants.PROPERTIES][Constants.SYS_GROUP_TYPE][Constants.CONST] = self.entity_info.group_type
+        self.schema[Constants.PROPERTIES][Constants.SYS_ID][Constants.PATTERN] = self.__set_id_pattern()
+        self.schema[Constants.PROPERTIES][Constants.SYS_ID][Constants.EXAMPLE] = self.__set_id_example()
+        self.schema[Constants.PROPERTIES][Constants.SYS_KIND][Constants.EXAMPLE] = self.__set_kind_example()
+        self.schema[Constants.PROPERTIES][Constants.SYS_DATA] = data
 
     def __merge_data(self):
         try:
             if Constants.ALL_OF in self.raw_schema:  # simple, just copy
-                self.schema[Constants.PROPERTIES]['Data'][Constants.ALL_OF] = self.raw_schema[Constants.ALL_OF]
+                self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF] = self.raw_schema[
+                    Constants.ALL_OF]
             else:  # flattened structure - to enable ExtensionProperties, we need to inject an "allOf"
                 individuals = {Constants.TYPE: Constants.OBJECT,
                                Constants.PROPERTIES: self.raw_schema[Constants.PROPERTIES]}
                 if Constants.REQUIRED in self.raw_schema:
                     individuals[Constants.REQUIRED] = self.raw_schema[Constants.REQUIRED]
-                self.schema[Constants.PROPERTIES]['Data'][Constants.ALL_OF].append(individuals)
+                self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF].append(individuals)
             extensions = {Constants.TYPE: Constants.OBJECT,
                           Constants.PROPERTIES: {'ExtensionProperties': Constants.EMPTY_OBJECT}}
-            self.schema[Constants.PROPERTIES]['Data'][Constants.ALL_OF].append(extensions)
+            self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF].append(extensions)
             # copy x-osdu tags
             for tag, prp in self.raw_schema.items():
                 if tag.startswith('x-osdu-'):
@@ -1399,6 +1432,8 @@ class OsduSchemaComposer(object):
             'authority:namespace:SomeEntity:2.7.112',  # Kind
             'YES', 'NO', 'PLANNED', 'ACTUAL', 'TOPDOWN', 'BOTTOMUP', 'OPENHOLE', 'CASEDHOLE', 'CEMENTEDHOLE',
             'REGULAR', 'DISCRETE', 'SOURCE',
+            'some.body@organisation.net',  # email as in acl
+            'XX',  # 2-letter country code as in legal
             'XXX'  # matches nothing
         ]
         all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)

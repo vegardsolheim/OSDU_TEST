@@ -473,19 +473,25 @@
     "relations": [
       {
         "cardinality": "1",
-        "name": "UnitOfMeasureID",
+        "name": "unitOfMeasureID",
         "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
-        "name": "CoordinateReferenceSystemID",
+        "name": "coordinateReferenceSystemID",
         "targetEntity": "CoordinateReferenceSystem",
         "targetGroup": "reference-data",
         "type": "relation"
       }
     ]
+  },
+  "AbstractPersistableReference.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractPersistableReference",
+    "group": "abstract",
+    "relations": []
   },
   "AbstractProject.1.0.0": {
     "dependencies": [
@@ -1951,6 +1957,22 @@
       "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "OrganisationType",
+    "group": "reference-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "OsduJsonExtensions.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "OsduJsonExtensions",
     "group": "reference-data",
     "relations": [
       {
