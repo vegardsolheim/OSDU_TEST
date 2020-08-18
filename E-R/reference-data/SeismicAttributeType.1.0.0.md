@@ -5,6 +5,8 @@
 
 # SeismicAttributeType 
 Describes the meaning of the seismic sample measurements such as amplitude, phase, dip, azimuth.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema SeismicAttributeType.1.0.0](../../Authoring/reference-data/SeismicAttributeType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicAttributeType.1.0.0](../../Generated/reference-data/SeismicAttributeType.1.0.0.json)
  

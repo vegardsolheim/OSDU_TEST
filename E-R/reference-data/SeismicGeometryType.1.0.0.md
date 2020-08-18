@@ -5,6 +5,8 @@
 
 # SeismicGeometryType 
 Standard values for the general geometrical layout of the seismic acquisition survey.  This is an hierarchical value.  The top value is like 2D, 3D, 4D, Borehole, Passive.  The second value is like NATS, WATS, Brick, Crosswell.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema SeismicGeometryType.1.0.0](../../Authoring/reference-data/SeismicGeometryType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicGeometryType.1.0.0](../../Generated/reference-data/SeismicGeometryType.1.0.0.json)
  

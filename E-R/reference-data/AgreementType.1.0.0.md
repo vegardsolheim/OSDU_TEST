@@ -5,6 +5,8 @@
 
 # AgreementType 
 Used to describe the type of agreements.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema AgreementType.1.0.0](../../Authoring/reference-data/AgreementType.1.0.0.json)
 * Link to &rarr; [Generated Schema AgreementType.1.0.0](../../Generated/reference-data/AgreementType.1.0.0.json)
  

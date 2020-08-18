@@ -5,6 +5,8 @@
 
 # CalculationMethodType 
 Used to describe the type of calculation methods.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema CalculationMethodType.1.0.0](../../Authoring/reference-data/CalculationMethodType.1.0.0.json)
 * Link to &rarr; [Generated Schema CalculationMethodType.1.0.0](../../Generated/reference-data/CalculationMethodType.1.0.0.json)
  

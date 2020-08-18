@@ -5,6 +5,8 @@
 
 # VerticalMeasurementPath 
 Used to describe the vertical measurement paths.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema VerticalMeasurementPath.1.0.0](../../Authoring/reference-data/VerticalMeasurementPath.1.0.0.json)
 * Link to &rarr; [Generated Schema VerticalMeasurementPath.1.0.0](../../Generated/reference-data/VerticalMeasurementPath.1.0.0.json)
  

@@ -5,6 +5,8 @@
 
 # SeismicDomainType 
 Nature of the vertical axis in the trace data set, usually Depth or Time.  Indicates which pair of start/end values in trace data is the reliable, precise pair.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema SeismicDomainType.1.0.0](../../Authoring/reference-data/SeismicDomainType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicDomainType.1.0.0](../../Generated/reference-data/SeismicDomainType.1.0.0.json)
  

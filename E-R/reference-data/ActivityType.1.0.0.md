@@ -5,6 +5,8 @@
 
 # ActivityType 
 Used to describe the type of activity the data results - such as RunActivity, PullActivity,...
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ActivityType.1.0.0](../../Authoring/reference-data/ActivityType.1.0.0.json)
 * Link to &rarr; [Generated Schema ActivityType.1.0.0](../../Generated/reference-data/ActivityType.1.0.0.json)
  

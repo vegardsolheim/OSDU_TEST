@@ -5,6 +5,7 @@
 
 # WellLog 
 
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema WellLog.1.0.0](../../Authoring/work-product-component/WellLog.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLog.1.0.0](../../Generated/work-product-component/WellLog.1.0.0.json)
  

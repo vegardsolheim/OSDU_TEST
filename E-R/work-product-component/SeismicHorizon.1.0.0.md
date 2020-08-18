@@ -5,6 +5,7 @@
 
 # SeismicHorizon 
 A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema SeismicHorizon.1.0.0](../../Authoring/work-product-component/SeismicHorizon.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicHorizon.1.0.0](../../Generated/work-product-component/SeismicHorizon.1.0.0.json)
  

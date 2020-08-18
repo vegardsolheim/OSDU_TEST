@@ -5,6 +5,8 @@
 
 # HeaderKeyName 
 Reference data for header names of standard fields used in storage file formats, such as CDPX, INLINE in SEGY.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema HeaderKeyName.1.0.0](../../Authoring/reference-data/HeaderKeyName.1.0.0.json)
 * Link to &rarr; [Generated Schema HeaderKeyName.1.0.0](../../Generated/reference-data/HeaderKeyName.1.0.0.json)
  

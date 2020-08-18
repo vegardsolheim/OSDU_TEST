@@ -5,6 +5,8 @@
 
 # OperatingEnvironment 
 Used to describe the operating environments, e.g. for well facilities or seismic acquisition.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema OperatingEnvironment.1.0.0](../../Authoring/reference-data/OperatingEnvironment.1.0.0.json)
 * Link to &rarr; [Generated Schema OperatingEnvironment.1.0.0](../../Generated/reference-data/OperatingEnvironment.1.0.0.json)
  

@@ -5,6 +5,8 @@
 
 # MaterialType 
 Used to describe the type of materials.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema MaterialType.1.0.0](../../Authoring/reference-data/MaterialType.1.0.0.json)
 * Link to &rarr; [Generated Schema MaterialType.1.0.0](../../Generated/reference-data/MaterialType.1.0.0.json)
  

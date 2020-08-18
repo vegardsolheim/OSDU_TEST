@@ -5,6 +5,8 @@
 
 # GeoPoliticalEntityType 
 Used to describe the type of geopolitical entities.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema GeoPoliticalEntityType.1.0.0](../../Authoring/reference-data/GeoPoliticalEntityType.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoPoliticalEntityType.1.0.0](../../Generated/reference-data/GeoPoliticalEntityType.1.0.0.json)
  

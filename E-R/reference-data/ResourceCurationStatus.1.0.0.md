@@ -5,6 +5,8 @@
 
 # ResourceCurationStatus 
 Used to describe the resource curation statuses.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ResourceCurationStatus.1.0.0](../../Authoring/reference-data/ResourceCurationStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema ResourceCurationStatus.1.0.0](../../Generated/reference-data/ResourceCurationStatus.1.0.0.json)
  

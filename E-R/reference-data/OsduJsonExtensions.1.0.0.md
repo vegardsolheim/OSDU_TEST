@@ -5,6 +5,8 @@
 
 # OsduJsonExtensions 
 These records build the catalog of OSDU JSON extensions tags, which are known to the system.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema OsduJsonExtensions.1.0.0](../../Authoring/reference-data/OsduJsonExtensions.1.0.0.json)
 * Link to &rarr; [Generated Schema OsduJsonExtensions.1.0.0](../../Generated/reference-data/OsduJsonExtensions.1.0.0.json)
  

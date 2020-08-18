@@ -5,6 +5,8 @@
 
 # SeismicStackingType 
 Class of trace stacking state - the dimension stacked along, like partial (offset), full, angle, azimuth.  May be qualified with range indicator such as Near, Mid, Far.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema SeismicStackingType.1.0.0](../../Authoring/reference-data/SeismicStackingType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicStackingType.1.0.0](../../Generated/reference-data/SeismicStackingType.1.0.0.json)
  

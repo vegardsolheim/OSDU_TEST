@@ -5,6 +5,8 @@
 
 # SeismicFilteringType 
 Class of final applied filters, for ex. high cut, low cut, spiking deconvolution, multiple elimination.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema SeismicFilteringType.1.0.0](../../Authoring/reference-data/SeismicFilteringType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicFilteringType.1.0.0](../../Generated/reference-data/SeismicFilteringType.1.0.0.json)
  

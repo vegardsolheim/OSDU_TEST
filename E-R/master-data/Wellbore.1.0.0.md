@@ -5,6 +5,7 @@
 
 # Wellbore 
 A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema Wellbore.1.0.0](../../Authoring/master-data/Wellbore.1.0.0.json)
 * Link to &rarr; [Generated Schema Wellbore.1.0.0](../../Generated/master-data/Wellbore.1.0.0.json)
  

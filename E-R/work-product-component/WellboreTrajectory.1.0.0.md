@@ -5,6 +5,7 @@
 
 # WellboreTrajectory 
 
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema WellboreTrajectory.1.0.0](../../Authoring/work-product-component/WellboreTrajectory.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreTrajectory.1.0.0](../../Generated/work-product-component/WellboreTrajectory.1.0.0.json)
  

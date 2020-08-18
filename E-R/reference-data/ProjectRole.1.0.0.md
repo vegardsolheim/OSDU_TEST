@@ -5,6 +5,8 @@
 
 # ProjectRole 
 The role of an individual supporting a Project, such as Project Manager, Party Chief, Client Representative, Senior Observer.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ProjectRole.1.0.0](../../Authoring/reference-data/ProjectRole.1.0.0.json)
 * Link to &rarr; [Generated Schema ProjectRole.1.0.0](../../Generated/reference-data/ProjectRole.1.0.0.json)
  

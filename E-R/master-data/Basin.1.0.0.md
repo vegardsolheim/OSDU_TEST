@@ -5,6 +5,7 @@
 
 # Basin 
 A natural geographic area covering a single depositional system.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema Basin.1.0.0](../../Authoring/master-data/Basin.1.0.0.json)
 * Link to &rarr; [Generated Schema Basin.1.0.0](../../Generated/master-data/Basin.1.0.0.json)
  

@@ -5,6 +5,8 @@
 
 # PPFGDataProcessingType 
 Describes the level of processing the whole PPFG dataset went through
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PPFGDataProcessingType.1.0.0](../../Authoring/reference-data/PPFGDataProcessingType.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGDataProcessingType.1.0.0](../../Generated/reference-data/PPFGDataProcessingType.1.0.0.json)
  

@@ -5,6 +5,8 @@
 
 # LogType 
 Used to describe the type of logs.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema LogType.1.0.0](../../Authoring/reference-data/LogType.1.0.0.json)
 * Link to &rarr; [Generated Schema LogType.1.0.0](../../Generated/reference-data/LogType.1.0.0.json)
  

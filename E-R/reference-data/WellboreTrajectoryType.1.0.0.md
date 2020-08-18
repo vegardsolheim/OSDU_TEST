@@ -5,6 +5,8 @@
 
 # WellboreTrajectoryType 
 Used to describe the type of wellbore trajectories.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema WellboreTrajectoryType.1.0.0](../../Authoring/reference-data/WellboreTrajectoryType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreTrajectoryType.1.0.0](../../Generated/reference-data/WellboreTrajectoryType.1.0.0.json)
  

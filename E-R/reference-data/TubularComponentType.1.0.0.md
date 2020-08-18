@@ -5,6 +5,8 @@
 
 # TubularComponentType 
 Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular).
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TubularComponentType.1.0.0](../../Authoring/reference-data/TubularComponentType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularComponentType.1.0.0](../../Generated/reference-data/TubularComponentType.1.0.0.json)
  

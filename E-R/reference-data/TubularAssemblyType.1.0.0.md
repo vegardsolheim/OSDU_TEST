@@ -5,6 +5,8 @@
 
 # TubularAssemblyType 
 Used to describe the type of tubular assemblies.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TubularAssemblyType.1.0.0](../../Authoring/reference-data/TubularAssemblyType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularAssemblyType.1.0.0](../../Generated/reference-data/TubularAssemblyType.1.0.0.json)
  

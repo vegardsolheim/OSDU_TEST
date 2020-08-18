@@ -5,6 +5,8 @@
 
 # FacilityStateType 
 Used to describe the type of facility states.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema FacilityStateType.1.0.0](../../Authoring/reference-data/FacilityStateType.1.0.0.json)
 * Link to &rarr; [Generated Schema FacilityStateType.1.0.0](../../Generated/reference-data/FacilityStateType.1.0.0.json)
  

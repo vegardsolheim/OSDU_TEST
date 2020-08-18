@@ -5,6 +5,8 @@
 
 # SeismicPickingType 
 Picking method used for horizons, faults, and other feature types, such as Primary seed pick (seed), Interpolated seed pick (int), Autotracked seed pick (aut), Mixed.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema SeismicPickingType.1.0.0](../../Authoring/reference-data/SeismicPickingType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicPickingType.1.0.0](../../Generated/reference-data/SeismicPickingType.1.0.0.json)
  

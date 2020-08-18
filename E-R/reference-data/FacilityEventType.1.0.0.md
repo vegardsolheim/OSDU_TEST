@@ -5,6 +5,8 @@
 
 # FacilityEventType 
 Used to describe the type of facility events.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema FacilityEventType.1.0.0](../../Authoring/reference-data/FacilityEventType.1.0.0.json)
 * Link to &rarr; [Generated Schema FacilityEventType.1.0.0](../../Generated/reference-data/FacilityEventType.1.0.0.json)
  

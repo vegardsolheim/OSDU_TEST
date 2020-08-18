@@ -5,6 +5,8 @@
 
 # ExistenceKind 
 ExistenceKind describes at which stage the instance is in the cradle-to-grave span of its existence. Typical values are: "Proposed", "Planned", "Active", "Inactive", "Marked for Disposal".
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ExistenceKind.1.0.0](../../Authoring/reference-data/ExistenceKind.1.0.0.json)
 * Link to &rarr; [Generated Schema ExistenceKind.1.0.0](../../Generated/reference-data/ExistenceKind.1.0.0.json)
  

@@ -5,6 +5,7 @@
 
 # Field 
 A mineral deposit that has been exploited for commercial purposes.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema Field.1.0.0](../../Authoring/master-data/Field.1.0.0.json)
 * Link to &rarr; [Generated Schema Field.1.0.0](../../Generated/master-data/Field.1.0.0.json)
  

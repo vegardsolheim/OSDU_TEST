@@ -5,6 +5,7 @@
 
 # File 
 The generic file entity.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema File.1.0.0](../../Authoring/file/File.1.0.0.json)
 * Link to &rarr; [Generated Schema File.1.0.0](../../Generated/file/File.1.0.0.json)
  

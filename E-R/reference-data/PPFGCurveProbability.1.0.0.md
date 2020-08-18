@@ -5,6 +5,8 @@
 
 # PPFGCurveProbability 
 The PPFG Curve Family reflects the level of probability associated to the Curve - defined by any company - could be 'Most Likely', 'Min Case',...
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PPFGCurveProbability.1.0.0](../../Authoring/reference-data/PPFGCurveProbability.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGCurveProbability.1.0.0](../../Generated/reference-data/PPFGCurveProbability.1.0.0.json)
  

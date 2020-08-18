@@ -5,6 +5,8 @@
 
 # LineageRelationshipType 
 Used by LineageAssertion to describe the nature of the line of descent of a work product component from a prior Resource, such as DIRECT, INDIRECT, REFERENCE.  It is not for proximity (number of nodes away), it is not to cover all the relationships in a full ontology or graph, and it is not to describe the type of activity that created the asserting Work Product or Work Product Component.  LineageAssertion does not encompass a full provenance, process history, or activity model.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema LineageRelationshipType.1.0.0](../../Authoring/reference-data/LineageRelationshipType.1.0.0.json)
 * Link to &rarr; [Generated Schema LineageRelationshipType.1.0.0](../../Generated/reference-data/LineageRelationshipType.1.0.0.json)
  

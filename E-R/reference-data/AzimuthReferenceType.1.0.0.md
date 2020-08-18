@@ -5,6 +5,8 @@
 
 # AzimuthReferenceType 
 Used to describe the type of azimuth references.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema AzimuthReferenceType.1.0.0](../../Authoring/reference-data/AzimuthReferenceType.1.0.0.json)
 * Link to &rarr; [Generated Schema AzimuthReferenceType.1.0.0](../../Generated/reference-data/AzimuthReferenceType.1.0.0.json)
  

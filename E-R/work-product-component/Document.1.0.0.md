@@ -5,6 +5,7 @@
 
 # Document 
 
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema Document.1.0.0](../../Authoring/work-product-component/Document.1.0.0.json)
 * Link to &rarr; [Generated Schema Document.1.0.0](../../Generated/work-product-component/Document.1.0.0.json)
  

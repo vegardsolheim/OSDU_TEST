@@ -5,6 +5,7 @@
 
 # VelocityModeling 
 An earth model describing seismic velocities.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema VelocityModeling.1.0.0](../../Authoring/work-product-component/VelocityModeling.1.0.0.json)
 * Link to &rarr; [Generated Schema VelocityModeling.1.0.0](../../Generated/work-product-component/VelocityModeling.1.0.0.json)
  

@@ -5,6 +5,8 @@
 
 # GeologicalFormation 
 Used to describe the type of geological formations.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema GeologicalFormation.1.0.0](../../Authoring/reference-data/GeologicalFormation.1.0.0.json)
 * Link to &rarr; [Generated Schema GeologicalFormation.1.0.0](../../Generated/reference-data/GeologicalFormation.1.0.0.json)
  

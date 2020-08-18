@@ -5,6 +5,8 @@
 
 # ObjectiveType 
 Purpose or intended use of a work product component, such as Stacking, Depth Migration, Time Migration, Time-depth Conversion.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ObjectiveType.1.0.0](../../Authoring/reference-data/ObjectiveType.1.0.0.json)
 * Link to &rarr; [Generated Schema ObjectiveType.1.0.0](../../Generated/reference-data/ObjectiveType.1.0.0.json)
  

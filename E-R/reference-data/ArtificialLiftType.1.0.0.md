@@ -5,6 +5,8 @@
 
 # ArtificialLiftType 
 Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 'Submersible Pump',...
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ArtificialLiftType.1.0.0](../../Authoring/reference-data/ArtificialLiftType.1.0.0.json)
 * Link to &rarr; [Generated Schema ArtificialLiftType.1.0.0](../../Generated/reference-data/ArtificialLiftType.1.0.0.json)
  

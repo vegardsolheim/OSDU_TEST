@@ -5,6 +5,8 @@
 
 # DiscretizationSchemeType 
 Describes geometrically where in a discretized cell representation of a velocity number field the value applies, such as vertex, cell center, average across cell.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema DiscretizationSchemeType.1.0.0](../../Authoring/reference-data/DiscretizationSchemeType.1.0.0.json)
 * Link to &rarr; [Generated Schema DiscretizationSchemeType.1.0.0](../../Generated/reference-data/DiscretizationSchemeType.1.0.0.json)
  

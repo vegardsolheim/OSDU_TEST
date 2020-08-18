@@ -5,6 +5,8 @@
 
 # FacilityType 
 Used to describe the type of facilities.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema FacilityType.1.0.0](../../Authoring/reference-data/FacilityType.1.0.0.json)
 * Link to &rarr; [Generated Schema FacilityType.1.0.0](../../Generated/reference-data/FacilityType.1.0.0.json)
  

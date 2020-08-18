@@ -5,6 +5,8 @@
 
 # WellDatumType 
 Used to describe the type of well datums.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema WellDatumType.1.0.0](../../Authoring/reference-data/WellDatumType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellDatumType.1.0.0](../../Generated/reference-data/WellDatumType.1.0.0.json)
  

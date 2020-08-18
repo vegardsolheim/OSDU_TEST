@@ -5,6 +5,7 @@
 
 # SeismicTraceData 
 A single logical dataset containing seismic samples.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema SeismicTraceData.1.0.0](../../Authoring/work-product-component/SeismicTraceData.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceData.1.0.0](../../Generated/work-product-component/SeismicTraceData.1.0.0.json)
  

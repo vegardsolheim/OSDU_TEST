@@ -5,6 +5,8 @@
 
 # ResourceLifecycleStatus 
 Used to describe the resource lifecycle statuses, where the resource is in the process to ingest and release it.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ResourceLifecycleStatus.1.0.0](../../Authoring/reference-data/ResourceLifecycleStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema ResourceLifecycleStatus.1.0.0](../../Generated/reference-data/ResourceLifecycleStatus.1.0.0.json)
  

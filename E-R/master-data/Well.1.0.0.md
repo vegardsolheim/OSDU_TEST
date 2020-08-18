@@ -5,6 +5,7 @@
 
 # Well 
 The origin of a set of wellbores.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema Well.1.0.0](../../Authoring/master-data/Well.1.0.0.json)
 * Link to &rarr; [Generated Schema Well.1.0.0](../../Generated/master-data/Well.1.0.0.json)
  

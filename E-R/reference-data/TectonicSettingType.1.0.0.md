@@ -5,6 +5,8 @@
 
 # TectonicSettingType 
 Reference object to offer a list of values to describe the Tectonic Setting - which is a scenario used for Planning and Pore Pressure Practitioners - such as 'Strike Slip'
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TectonicSettingType.1.0.0](../../Authoring/reference-data/TectonicSettingType.1.0.0.json)
 * Link to &rarr; [Generated Schema TectonicSettingType.1.0.0](../../Generated/reference-data/TectonicSettingType.1.0.0.json)
  

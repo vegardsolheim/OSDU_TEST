@@ -5,6 +5,7 @@
 
 # Organisation 
 A legal or administrative body, institution, or company, or any of its divisions.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema Organisation.1.0.0](../../Authoring/master-data/Organisation.1.0.0.json)
 * Link to &rarr; [Generated Schema Organisation.1.0.0](../../Generated/master-data/Organisation.1.0.0.json)
  

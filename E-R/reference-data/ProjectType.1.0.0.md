@@ -5,6 +5,8 @@
 
 # ProjectType 
 Kind of business project, such as Seismic Acquisition, Seismic Processing, Seismic Interpretation.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ProjectType.1.0.0](../../Authoring/reference-data/ProjectType.1.0.0.json)
 * Link to &rarr; [Generated Schema ProjectType.1.0.0](../../Generated/reference-data/ProjectType.1.0.0.json)
  

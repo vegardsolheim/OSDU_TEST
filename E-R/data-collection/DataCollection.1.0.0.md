@@ -5,6 +5,7 @@
 
 # DataCollection 
 A data collection entity.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema DataCollection.1.0.0](../../Authoring/data-collection/DataCollection.1.0.0.json)
 * Link to &rarr; [Generated Schema DataCollection.1.0.0](../../Generated/data-collection/DataCollection.1.0.0.json)
  

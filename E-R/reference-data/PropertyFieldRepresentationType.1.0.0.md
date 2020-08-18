@@ -5,6 +5,8 @@
 
 # PropertyFieldRepresentationType 
 The type of topology used to represent the discrete velocity observations, such as Grid or Mesh.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PropertyFieldRepresentationType.1.0.0](../../Authoring/reference-data/PropertyFieldRepresentationType.1.0.0.json)
 * Link to &rarr; [Generated Schema PropertyFieldRepresentationType.1.0.0](../../Generated/reference-data/PropertyFieldRepresentationType.1.0.0.json)
  

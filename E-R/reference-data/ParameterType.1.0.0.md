@@ -5,6 +5,8 @@
 
 # ParameterType 
 Used to describe the type of parameters.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ParameterType.1.0.0](../../Authoring/reference-data/ParameterType.1.0.0.json)
 * Link to &rarr; [Generated Schema ParameterType.1.0.0](../../Generated/reference-data/ParameterType.1.0.0.json)
  

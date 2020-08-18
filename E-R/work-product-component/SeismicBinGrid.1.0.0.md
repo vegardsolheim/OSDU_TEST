@@ -5,6 +5,7 @@
 
 # SeismicBinGrid 
 A representation of the surface positions for each subsurface node in a set of processed trace data work product components with common positions.  Different sampling (spacing) and extents (ranges) in the trace data may be handled by the same bin grid.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema SeismicBinGrid.1.0.0](../../Authoring/work-product-component/SeismicBinGrid.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicBinGrid.1.0.0](../../Generated/work-product-component/SeismicBinGrid.1.0.0.json)
  

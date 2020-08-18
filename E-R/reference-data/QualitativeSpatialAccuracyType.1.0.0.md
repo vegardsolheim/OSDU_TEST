@@ -5,6 +5,8 @@
 
 # QualitativeSpatialAccuracyType 
 Used to describe the type of spatial accuracies.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema QualitativeSpatialAccuracyType.1.0.0](../../Authoring/reference-data/QualitativeSpatialAccuracyType.1.0.0.json)
 * Link to &rarr; [Generated Schema QualitativeSpatialAccuracyType.1.0.0](../../Generated/reference-data/QualitativeSpatialAccuracyType.1.0.0.json)
  

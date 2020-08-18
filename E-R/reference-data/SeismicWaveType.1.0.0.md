@@ -5,6 +5,8 @@
 
 # SeismicWaveType 
 The observed wave mode type in this trace data set (P, Sv, etc).
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema SeismicWaveType.1.0.0](../../Authoring/reference-data/SeismicWaveType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicWaveType.1.0.0](../../Generated/reference-data/SeismicWaveType.1.0.0.json)
  

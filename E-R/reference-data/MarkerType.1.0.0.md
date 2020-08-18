@@ -5,6 +5,8 @@
 
 # MarkerType 
 Used to describe the type of markers.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema MarkerType.1.0.0](../../Authoring/reference-data/MarkerType.1.0.0.json)
 * Link to &rarr; [Generated Schema MarkerType.1.0.0](../../Generated/reference-data/MarkerType.1.0.0.json)
  

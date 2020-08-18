@@ -5,6 +5,8 @@
 
 # PropertyNameType 
 Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
+* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PropertyNameType.1.0.0](../../Authoring/reference-data/PropertyNameType.1.0.0.json)
 * Link to &rarr; [Generated Schema PropertyNameType.1.0.0](../../Generated/reference-data/PropertyNameType.1.0.0.json)
  
