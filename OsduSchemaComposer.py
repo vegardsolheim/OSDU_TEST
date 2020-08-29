@@ -35,6 +35,7 @@ class Constants(object):
     SYS_KIND = 'kind'
     SYS_DATA = 'data'
     SYS_LEGAL = 'legal'
+    SYS_ACL = 'acl'
     GROUP_TYPES = [
         'master-data',
         'work-product',
@@ -76,8 +77,8 @@ class Constants(object):
     DESCRIPTION = 'description'
     # special group-type
     ABSTRACT = 'abstract'
-    SRN_NAMESPACE_PREFIX = 'srn:<namespace>:'
-    SRN_NAMESPACE_PREFIX_P = '^srn:<namespace>:'
+    SRN_NAMESPACE_PREFIX = 'srn:<namespace>'
+    SRN_NAMESPACE_PREFIX_P = '^srn:<namespace>'
     SLASH_SEPARATOR = '\\/'
     ANY_PATTERN = '[^:]+'
     ANY_VERSION_OR_NONE = '[0-9]*$'
@@ -87,11 +88,15 @@ class Constants(object):
     SCHEMA_FILE_NAME = '{}.{}.json'
     JSON_SCHEMA_VERSION = "http://json-schema.org/draft-07/schema#"
     # Manifest constants
-    LEGAL_TAGS = ['$$LegalTagToBeDefined$$']
-    OTHER_RELEVANT_COUNTRIES = ['$$US$$']  # example, to be passed via env
+    LEGAL_TAGS = ['$$LEGAL_TAG$$']
+    OTHER_RELEVANT_COUNTRIES = [
+        '$$ISO_3166_ALPHA_2_CODE$$']  # same as in reference-values repository (ManifestGenerator.py)
     MANIFEST_NAMESPACE = 'osdu'  # Namespace or authority
-    MANIFEST_SRN_NAMESPACE = 'srn:{}:'.format(MANIFEST_NAMESPACE)
+    MANIFEST_SRN_NAMESPACE = '$$srn:NAMESPACE$$'  # same as in reference-values repository (ManifestGenerator.py)
     DEFAULT_AUTHORITY = ['srn:osdu:reference-data/OrganisationType:osdu']
+    DEFAULT_SRN_NAMESPACE = 'srn:osdu'
+    DATA_OWNERS_GROUP = '$$DATA_OWNERS_GROUP$$'
+    DATA_VIEWERS_GROUP = '$$DATA_VIEWERS_GROUP$$'
     # JSON extension tags
     OSDU_FOR_TAG = 'x-osdu-frame-of-reference'
     OSDU_DERIVED_TAG = 'x-osdu-is-derived'
@@ -103,7 +108,7 @@ class Constants(object):
 
     @staticmethod
     def create_pattern(group_type, entity_type):
-        fmt = Constants.SRN_NAMESPACE_PREFIX_P + '{}' + Constants.SLASH_SEPARATOR + '{}:' + \
+        fmt = Constants.SRN_NAMESPACE_PREFIX_P + ':{}' + Constants.SLASH_SEPARATOR + '{}:' + \
               Constants.ANY_PATTERN + ':' + Constants.ANY_VERSION_OR_NONE
         return fmt.format(group_type, entity_type)
 
@@ -1076,7 +1081,6 @@ class OsduSchemaComposer(object):
         if Constants.REFERENCE_VALUES_REPO is None:
             return
         grp_type_constant = 'GroupType'
-        manifest_constant = 'Manifest'
         type_version = pathlib.Path(self.type_repo.get('Type', '')).as_posix().split('/')[-1].replace(
             Constants.JSON_EXTENSION, '')
         record_kind = '{}:{}:{}'.format(Constants.MANIFEST_NAMESPACE, 'osdu', type_version.replace('.', ':', 1))
@@ -1101,8 +1105,9 @@ class OsduSchemaComposer(object):
                 for key in sorted(natural_keys_dict.keys()):
                     natural_keys.append(natural_keys_dict[key])
             for i, aut in enumerate(governance_authorities):
-                governance_authorities[i] = aut.replace(Constants.SRN_NAMESPACE_PREFIX,
-                                                        Constants.MANIFEST_SRN_NAMESPACE)
+                governance_authorities[i] = aut.replace(Constants.DEFAULT_SRN_NAMESPACE,
+                                                        Constants.MANIFEST_SRN_NAMESPACE).replace(
+                    Constants.SRN_NAMESPACE_PREFIX, Constants.MANIFEST_SRN_NAMESPACE)
             data_record = {
                 'Name': entity,
                 'Description': description,
@@ -1123,8 +1128,8 @@ class OsduSchemaComposer(object):
                             Constants.TYPE_MANIFESTS.format(type_version))
         # provide a decent sorting in the array by group-type and name
         self.type_manifests = sorted(self.type_manifests,
-                                     key=lambda x: x[manifest_constant][Constants.SYS_DATA][grp_type_constant] +
-                                                   x[manifest_constant][Constants.SYS_DATA]['Name'])
+                                     key=lambda x: x[Constants.SYS_DATA][grp_type_constant] +
+                                                   x[Constants.SYS_DATA]['Name'])
         Utility.save_json(self.type_manifests, path)
         print('Generated {}'.format(path))
 
@@ -1168,7 +1173,7 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __make_manifest(record, record_kind):
-        type_id = '{}type/Type:{}'.format(Constants.MANIFEST_SRN_NAMESPACE, record['Name'])
+        type_id = '{}:type/Type:{}'.format(Constants.MANIFEST_SRN_NAMESPACE, record['Name'])
         manifest = {
             Constants.SYS_KIND: record_kind,
             Constants.SYS_ID: type_id,
@@ -1176,9 +1181,10 @@ class OsduSchemaComposer(object):
             Constants.SYS_LEGAL: {'legaltags': Constants.LEGAL_TAGS,
                                   'otherRelevantDataCountries': Constants.OTHER_RELEVANT_COUNTRIES
                                   },
+            Constants.SYS_ACL :  {'owners': [Constants.DATA_OWNERS_GROUP], 'viewers': [Constants.DATA_VIEWERS_GROUP]},
             Constants.SYS_DATA: record
         }
-        return {"Kind": record_kind, 'Manifest': manifest}
+        return manifest
 
     @staticmethod
     def __is_schema_a_type(schema):
@@ -1201,7 +1207,7 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __entity_from_pattern(pattern):
-        parts = pattern.replace(Constants.SRN_NAMESPACE_PREFIX_P, '').split(Constants.SLASH_SEPARATOR)
+        parts = pattern.replace(Constants.SRN_NAMESPACE_PREFIX_P + ':', '').split(Constants.SLASH_SEPARATOR)
         if len(parts) >= 2:
             group = parts[0]
             if group in [Constants.ANY_GROUP_PATTERN, Constants.ANY_PATTERN]:
@@ -1359,13 +1365,13 @@ class OsduSchemaComposer(object):
             Logger.error_abort('Unexpected schema error: {}.'.format(str(err)))
 
     def __set_id_pattern(self):
-        return '{}{}\\/{}:{}$'.format(Constants.SRN_NAMESPACE_PREFIX_P, self.entity_info.group_type,
+        return '{}:{}\\/{}:{}$'.format(Constants.SRN_NAMESPACE_PREFIX_P, self.entity_info.group_type,
                                       self.entity_info.entity_type, Constants.ANY_PATTERN)
 
     def __set_id_example(self):
         guid = uuid.uuid5(uuid.NAMESPACE_URL, 'Unique{}/{}'.format(self.entity_info.group_type,
                                                                    self.entity_info.entity_type))  # deterministic guid
-        return '{}{}/{}:{}'.format(Constants.SRN_NAMESPACE_PREFIX, self.entity_info.group_type,
+        return '{}:{}/{}:{}'.format(Constants.SRN_NAMESPACE_PREFIX, self.entity_info.group_type,
                                    self.entity_info.entity_type, guid)
 
     def __set_kind_example(self):
@@ -1446,7 +1452,7 @@ class OsduSchemaComposer(object):
         entity = os.path.basename(file_name).replace(Constants.JSON_EXTENSION, '').split('.')[0]
         group = os.path.basename(os.path.dirname(file_name))
         guid = uuid.uuid5(uuid.NAMESPACE_URL, '{}/{}'.format(group, entity))  # deterministic guid
-        example = '{}{}/{}:UniqueName-{}'.format(Constants.SRN_NAMESPACE_PREFIX, group, entity, guid)
+        example = '{}:{}/{}:UniqueName-{}'.format(Constants.SRN_NAMESPACE_PREFIX, group, entity, guid)
         return [example, example + ':123456', '_invalid_' + example, '_invalid' + example + ':123456']
 
     @staticmethod
