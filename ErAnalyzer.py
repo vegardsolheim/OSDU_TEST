@@ -341,7 +341,10 @@ class ReferenceValueWorkbookReader(object):
             for item in self.table:
                 elements = list()
                 for key in self.headers:
-                    elements.append(item.get(key, '-'))
+                    value = item.get(key, '-')
+                    if '[]' in key:
+                        value = ', '.join(value.split('|'))
+                    elements.append(value)
                 lines.append('|'.join(elements))
         return lines
 
@@ -1031,8 +1034,8 @@ class ReferenceValueProposalWorkbook(object):
                 self.ws.cell(1, i + 1, hdr).style = header
                 last_col = i
             for d_prp in data_prp:
-                prp = d_prp.split('.')[-1]
-                if prp not in self.DEFAULT_PRP:
+                prp = d_prp.split('.', 1)[-1]
+                if prp not in self.DEFAULT_PRP and not prp.startswith('NameAlias[]'):
                     last_col += 1
                     self.ws.cell(1, last_col + 1, prp).style = header
             for hdr in self.REVIEW_HDR:
@@ -1164,9 +1167,13 @@ class ReferenceValueRepoScanner(object):
             catalog = dict()
             raw_catalog = Utility.load_json(path)
             for item in raw_catalog:
-                data = item.get('Manifest', dict()).get(Constants.SYS_DATA, dict())
+                data = item.get(Constants.SYS_DATA, dict())
                 key = data.get('SchemaKind', None)
                 if key:
+                    g_a = data.get('GovernanceAuthorities', [])
+                    for i, aut in enumerate(g_a):
+                        g_a[i] = aut.replace(Constants.MANIFEST_SRN_NAMESPACE,
+                                             Constants.DEFAULT_SRN_NAMESPACE)
                     catalog[key] = data
         return catalog
 
