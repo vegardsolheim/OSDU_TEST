@@ -8,6 +8,7 @@
   "properties": {
     "Name": {
       "description": "The name of the entity instance.",
+      "x-osdu-natural-key": 1,
       "type": "string"
     },
     "NameAlias": {
@@ -31,6 +32,7 @@
     },
     "Code": {
       "description": "The abbreviation or mnemonic for a reference type if defined. Example: WELL and WLBR.",
+      "x-osdu-natural-key": 0,
       "type": "string"
     },
     "AttributionAuthority": {

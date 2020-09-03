@@ -6,49 +6,49 @@
   "description": "Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops.",
   "type": "object",
   "properties": {
-    "ID": {
-      "description": "The SRN which identifies this OSDU resource object without version.",
+    "id": {
+      "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
       "pattern": "^srn:<namespace>:work-product-component\\/WellboreMarker:[^:]+$",
       "example": "srn:<namespace>:work-product-component/WellboreMarker:0b603d34-edb8-5ff1-9a53-1e1490e30ac3"
     },
-    "Kind": {
+    "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
       "pattern": "^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "namespace:osdu:WellboreMarker:2.7.112"
     },
-    "GroupType": {
-      "description": "The OSDU GroupType assigned to this resource object.",
+    "groupType": {
+      "description": "The OSDU group-type assigned to this resource object.",
       "title": "Group Type",
       "const": "work-product-component"
     },
-    "Version": {
+    "version": {
       "description": "The version number of this OSDU resource; set by the framework.",
       "title": "Version Number",
       "type": "integer",
       "format": "int64",
-      "example": 1831253916104085
+      "example": 1562066009929332
     },
-    "ACL": {
+    "acl": {
       "description": "The access control tags associated with this entity.",
       "title": "Access Control List",
       "$ref": "../abstract/AbstractAccessControlList.1.0.0.json"
     },
-    "Legal": {
-      "description": "The entity's legal tags and compliance status.",
+    "legal": {
+      "description": "The entity's legal tags and compliance status. The actual contents associated with the legal tags is managed by the Compliance Service.",
       "title": "Legal Tags",
       "$ref": "../abstract/AbstractLegalTags.1.0.0.json"
     },
-    "ResourceHomeRegionID": {
+    "resourceHomeRegionID": {
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
       "title": "Resource Home Region ID",
       "type": "string",
       "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
     },
-    "ResourceHostRegionIDs": {
+    "resourceHostRegionIDs": {
       "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
       "title": "Resource Host Region ID",
       "type": "array",
@@ -57,68 +57,68 @@
         "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
       }
     },
-    "ResourceObjectCreationDateTime": {
+    "resourceObjectCreationDateTime": {
       "description": "Timestamp of the time at which Version 1 of this OSDU resource object was originated.",
       "title": "Resource Object Creation DateTime",
       "type": "string",
       "format": "date-time"
     },
-    "ResourceVersionCreationDateTime": {
+    "resourceVersionCreationDateTime": {
       "description": "Timestamp of the time when the current version of this resource entered the OSDU.",
       "title": "Resource Version Creation DateTime",
       "type": "string",
       "format": "date-time"
     },
-    "ResourceCurationStatus": {
+    "resourceCurationStatus": {
       "description": "Describes the current Curation status.",
       "title": "Resource Curation Status",
       "type": "string",
       "pattern": "^srn:<namespace>:reference-data\\/ResourceCurationStatus:[^:]+:[0-9]*$"
     },
-    "ResourceLifecycleStatus": {
+    "resourceLifecycleStatus": {
       "description": "Describes the current Resource Lifecycle status.",
       "title": "Resource Lifecycle Status",
       "type": "string",
       "pattern": "^srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[^:]+:[0-9]*$"
     },
-    "ResourceSecurityClassification": {
+    "resourceSecurityClassification": {
       "description": "Classifies the security level of the resource.",
       "title": "Resource Security Classification",
       "type": "string",
       "pattern": "^srn:<namespace>:reference-data\\/ResourceSecurityClassification:[^:]+:[0-9]*$"
     },
-    "Ancestry": {
+    "ancestry": {
       "description": "The links to data, which constitute the inputs.",
       "title": "Ancestry",
       "$ref": "../abstract/AbstractLegalParentList.1.0.0.json"
     },
-    "PersistableReferences": {
-      "description": "The meta data section linking the 'unitKey', 'crsKey' to self-contained definitions.",
+    "meta": {
+      "description": "The Frame of Reference meta data section linking the named properties to self-contained definitions.",
       "title": "Frame of Reference Meta Data",
       "type": "array",
       "items": {
         "$ref": "../abstract/AbstractMetaItem.1.0.0.json"
       }
     },
-    "Source": {
+    "source": {
       "description": "Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.",
       "title": "Data Source",
       "type": "string",
       "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
     },
-    "ExistenceKind": {
+    "existenceKind": {
       "description": "Where does this data resource sit in the cradle-to-grave span of its existence?",
       "title": "Existence Kind",
       "type": "string",
       "pattern": "^srn:<namespace>:reference-data\\/ExistenceKind:[^:]+:[0-9]*$"
     },
-    "LicenseState": {
+    "licenseState": {
       "description": "Indicates what kind of ownership Company has over data.",
       "title": "License State",
       "type": "string",
       "pattern": "^srn:<namespace>:reference-data\\/LicenseState:[^:]+:[0-9]*$"
     },
-    "Data": {
+    "data": {
       "allOf": [
         {
           "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
@@ -133,11 +133,6 @@
               "type": "string",
               "description": "Wellbore ID",
               "pattern": "^srn:<namespace>:master-data\\/Wellbore:[^:]+:[0-9]*$"
-            },
-            "DepthUnit": {
-              "type": "string",
-              "description": "Unit of Measure of the Depth",
-              "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
             },
             "VerticalMeasurementID": {
               "type": "string",
@@ -154,12 +149,14 @@
                   },
                   "MarkerMeasuredDepth": {
                     "type": "number",
-                    "description": "The depth at which the Marker was noted."
+                    "description": "The depth at which the Marker was noted.",
+                    "x-osdu-frame-of-reference": "UOM:length"
                   },
                   "MarkerDate": {
                     "description": "Timestamp of the date and time when the when the Marker was interpreted.",
                     "type": "string",
-                    "format": "date-time"
+                    "format": "date-time",
+                    "x-osdu-frame-of-reference": "DateTime"
                   },
                   "MarkerObservationNumber": {
                     "type": "number",
@@ -185,19 +182,23 @@
                   },
                   "PositiveVerticalDelta": {
                     "type": "number",
-                    "description": "The distance vertically above the Marker position that marks the limit of the high confidence range for the Marker pick."
+                    "description": "The distance vertically above the Marker position that marks the limit of the high confidence range for the Marker pick.",
+                    "x-osdu-frame-of-reference": "UOM:length"
                   },
                   "NegativeVerticalDelta": {
                     "type": "number",
-                    "description": "The distance vertically below the Marker position that marks the limit of the high confidence range for the Marker pick."
+                    "description": "The distance vertically below the Marker position that marks the limit of the high confidence range for the Marker pick.",
+                    "x-osdu-frame-of-reference": "UOM:length"
                   },
                   "SurfaceDipAngle": {
                     "type": "number",
-                    "description": "Dip angle for the Wellbore Marker."
+                    "description": "Dip angle for the Wellbore Marker.",
+                    "x-osdu-frame-of-reference": "UOM:plane angle"
                   },
                   "SurfaceDipAzimuth": {
                     "type": "number",
-                    "description": "Dip azimuth for the Wellbore Marker."
+                    "description": "Dip azimuth for the Wellbore Marker.",
+                    "x-osdu-frame-of-reference": "UOM:plane angle"
                   },
                   "Missing": {
                     "type": "string",
@@ -205,7 +206,8 @@
                   },
                   "GeologicalAge": {
                     "type": "string",
-                    "description": "Associated geological age"
+                    "description": "Associated geological age",
+                    "x-osdu-frame-of-reference": "UOM:geologic time"
                   }
                 }
               }
@@ -225,13 +227,10 @@
     }
   },
   "required": [
-    "ID",
-    "Kind",
-    "GroupType",
-    "Version",
-    "Legal",
-    "ResourceObjectCreationDateTime",
-    "ResourceVersionCreationDateTime"
+    "kind",
+    "acl",
+    "groupType",
+    "legal"
   ],
   "additionalProperties": false
 }
