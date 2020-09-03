@@ -19,11 +19,6 @@
           "description": "Wellbore ID",
           "pattern": "^srn:<namespace>:master-data\\/Wellbore:[^:]+:[0-9]*$"
         },
-        "DepthUnit": {
-          "type": "string",
-          "description": "Unit of Measure of the Depth",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
-        },
         "VerticalMeasurementID": {
           "type": "string",
           "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all marker measured depths of the wellbore marker Markers array."
@@ -39,12 +34,14 @@
               },
               "MarkerMeasuredDepth": {
                 "type": "number",
-                "description": "The depth at which the Marker was noted."
+                "description": "The depth at which the Marker was noted.",
+                "x-osdu-frame-of-reference": "UOM:length"
               },
               "MarkerDate": {
                 "description": "Timestamp of the date and time when the when the Marker was interpreted.",
                 "type": "string",
-                "format": "date-time"
+                "format": "date-time",
+                "x-osdu-frame-of-reference": "DateTime"
               },
               "MarkerObservationNumber": {
                 "type": "number",
@@ -70,19 +67,23 @@
               },
               "PositiveVerticalDelta": {
                 "type": "number",
-                "description": "The distance vertically above the Marker position that marks the limit of the high confidence range for the Marker pick."
+                "description": "The distance vertically above the Marker position that marks the limit of the high confidence range for the Marker pick.",
+                "x-osdu-frame-of-reference": "UOM:length"
               },
               "NegativeVerticalDelta": {
                 "type": "number",
-                "description": "The distance vertically below the Marker position that marks the limit of the high confidence range for the Marker pick."
+                "description": "The distance vertically below the Marker position that marks the limit of the high confidence range for the Marker pick.",
+                "x-osdu-frame-of-reference": "UOM:length"
               },
               "SurfaceDipAngle": {
                 "type": "number",
-                "description": "Dip angle for the Wellbore Marker."
+                "description": "Dip angle for the Wellbore Marker.",
+                "x-osdu-frame-of-reference": "UOM:plane angle"
               },
               "SurfaceDipAzimuth": {
                 "type": "number",
-                "description": "Dip azimuth for the Wellbore Marker."
+                "description": "Dip azimuth for the Wellbore Marker.",
+                "x-osdu-frame-of-reference": "UOM:plane angle"
               },
               "Missing": {
                 "type": "string",
@@ -90,7 +91,8 @@
               },
               "GeologicalAge": {
                 "type": "string",
-                "description": "Associated geological age"
+                "description": "Associated geological age",
+                "x-osdu-frame-of-reference": "UOM:geologic time"
               }
             }
           }

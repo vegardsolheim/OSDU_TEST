@@ -25,30 +25,16 @@
           "pattern": "^srn:<namespace>:reference-data\\/LogType:[^:]+:[0-9]*$"
         },
         "TopMeasuredDepth": {
-          "description": "OSDU Native Top Measured Depth of the Well Log - will be updated",
-          "type": "object",
-          "properties": {
-            "Depth": {
-              "type": "number"
-            },
-            "UnitOfMeasure": {
-              "type": "string",
-              "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
-            }
-          }
+          "title": "Top Measured Depth",
+          "description": "OSDU Native Top Measured Depth of the Well Log.",
+          "type": "number",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "BottomMeasuredDepth": {
-          "description": "OSDU Native Bottom Measured Depth of the Well Log- will be updated",
-          "type": "object",
-          "properties": {
-            "Depth": {
-              "type": "number"
-            },
-            "UnitOfMeasure": {
-              "type": "string",
-              "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
-            }
-          }
+          "title": "Bottom Measured Depth",
+          "description": "OSDU Native Bottom Measured Depth of the Well Log.",
+          "type": "number",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "ServiceCompanyID": {
           "description": "Service Company ID",
@@ -126,7 +112,8 @@
               "DateStamp": {
                 "description": "Date curve was created in the database",
                 "type": "string",
-                "format": "date-time"
+                "format": "date-time",
+                "x-osdu-frame-of-reference": "DateTime"
               },
               "CurveVersion": {
                 "description": "The Version of the Log Curve.",
@@ -159,11 +146,13 @@
               },
               "TopDepth": {
                 "type": "number",
-                "description": "Top Depth"
+                "description": "Top Depth",
+                "x-osdu-frame-of-reference": "UOM_via_property:DepthUnit"
               },
               "BaseDepth": {
                 "type": "number",
-                "description": "Base Depth"
+                "description": "Base Depth",
+                "x-osdu-frame-of-reference": "UOM_via_property:DepthUnit"
               },
               "DepthUnit": {
                 "description": "Unit of Measure for Top and Base depth",

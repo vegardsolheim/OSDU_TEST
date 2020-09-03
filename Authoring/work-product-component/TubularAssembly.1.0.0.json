@@ -91,83 +91,53 @@
         },
         "TubularAssemblyNominalSize": {
           "description": "Nominal size (diameter) describing the whole assembly, e.g. 9.625\", 12.25",
-          "type": "number"
-        },
-        "TubularAssemblyNominalSizeUOM": {
-          "description": "UOM for Tubular Assembly Nominal Size",
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+          "type": "number",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "TubularAssemblyTotalLength": {
           "description": "Total Length of the whole assembly.",
-          "type": "number"
-        },
-        "TubularAssemblyTotalLengthUOM": {
-          "description": "UOM for Tubular Assembly Total Length",
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+          "type": "number",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "DriftDiameter": {
           "description": "The drift diameter is the inside diameter (ID) that the pipe manufacturer guarantees per specifications. Note that the nominal inside diameter is not the same as the drift diameter but is always slightly larger. The drift diameter is used by the well planner to determine what size tools or casing strings can later be run through the casing, whereas the nominal inside diameter is used for fluid volume calculations such as mud circulating times and cement slurry placement calculations.",
-          "type": "number"
-        },
-        "DriftDiameterUOM": {
-          "description": "UOM for Drift Diameter",
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+          "type": "number",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "MinimumInnerDiameter": {
           "description": "This is the minimum inner diameter of the whole assembly.",
-          "type": "number"
-        },
-        "MinimumInnerDiameterUOM": {
-          "description": "UOM for Minimum Inner Diameter",
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+          "type": "number",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "PilotHoleSize": {
           "description": "Diameter of the Pilot Hole",
-          "type": "number"
-        },
-        "PilotHoleSizeUOM": {
-          "description": "UOM for Pilot Hole Size",
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+          "type": "number",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "SeaFloorPenetrationLength": {
           "description": "the distance that the assembly has penetrated below the surface of the sea floor.",
-          "type": "number"
-        },
-        "SeaFloorPenetrationLengthUOM": {
-          "description": "UOM for Length of Sea Floor Penetration",
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+          "type": "number",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "AssemblyTopMD": {
           "description": "The measured depth of the top from the whole assembly",
-          "type": "number"
+          "type": "number",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "AssemblyBaseMD": {
           "description": "The measured depth of the base from the whole assembly",
-          "type": "number"
-        },
-        "MeasuredDepthUOM": {
-          "description": "UOM for Top and Base MDs",
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+          "type": "number",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "AssemblyTopReportedTVD": {
           "description": "Depth of the top of the Assembly measured from the Well-Head",
-          "type": "number"
+          "type": "number",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "AssemblyBaseReportedTVD": {
           "description": "Depth of the base of the Assembly measured from the Well-Head",
-          "type": "number"
-        },
-        "TrueVerticalDepthUOM": {
-          "description": "UOM for Top and Base Reported TVDs",
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+          "type": "number",
+          "x-osdu-frame-of-reference": "UOM:length"
         }
       }
     }

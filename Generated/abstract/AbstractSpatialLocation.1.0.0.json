@@ -67,7 +67,8 @@
     },
     "HeightAboveGroundLevel": {
       "description": "The height of the measured coordinates above the ground.",
-      "type": "number"
+      "type": "number",
+      "x-osdu-frame-of-reference": "UOM_via_property:HeightAboveGroundLevelUOMID"
     },
     "HeightAboveGroundLevelUOMID": {
       "description": "Unit of Measure for the height above ground level.",

@@ -126,7 +126,8 @@
         },
         "RecordLength": {
           "type": "number",
-          "description": "Total depth or time covered by velocity model.  In units of SeismicDomainUoM."
+          "description": "Total depth or time covered by velocity model.  In units of SeismicDomainUoM.",
+          "x-osdu-frame-of-reference": "UOM_via_property:SeismicDomainUoM"
         },
         "HorizontalCRSID": {
           "type": "string",
@@ -144,12 +145,8 @@
         },
         "VerticalDatumOffset": {
           "type": "number",
-          "description": "Datum value, the elevation of zero time/depth on the vertical axis in the domain of seismicdomaintype relative to the vertical reference datum used (usually MSL). Positive is upward from zero elevation to seismic datum)."
-        },
-        "VerticalDatumUOM": {
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
-          "description": "Unit of measure for vertical datum"
+          "description": "Datum value, the elevation of zero time/depth on the vertical axis in the domain of seismicdomaintype relative to the vertical reference datum used (usually MSL). Positive is upward from zero elevation to seismic datum).",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "VerticalMeasurementTypeID": {
           "type": "string",
@@ -158,12 +155,8 @@
         },
         "ReplacementVelocity": {
           "type": "number",
-          "description": "Value used to produce vertical static shifts in data"
-        },
-        "ReplacementVelocityUOM": {
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
-          "description": "Replacement Velocity Unit of Measure"
+          "description": "Value used to produce vertical static shifts in data",
+          "x-osdu-frame-of-reference": "UOM:velocity"
         },
         "BinGridID": {
           "type": "string",
