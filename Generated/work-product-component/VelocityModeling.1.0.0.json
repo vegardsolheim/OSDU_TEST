@@ -101,7 +101,7 @@
       }
     },
     "source": {
-      "description": "Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.",
+      "description": "The entity that produced the record, or from which it is received; could be an organization, agency, system, internal team, or individual. For informational purposes only, the list of sources is not governed.",
       "title": "Data Source",
       "type": "string"
     },
