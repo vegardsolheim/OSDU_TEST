@@ -41,8 +41,10 @@ Compose a complete OSDU compliant production schema(s).
 
 optional arguments:
   -h, --help  show this help message and exit
-  -e E        The entity name to compose (must match a file name with the same
-              name); no argument: generate all schemas
+  -e E          The entity name to compose (must match a file name with the
+                same name); no argument: generate all schemas
+  -speculative  Create speculative schema definitions from proposals,
+                independent of review status.
 
 ```
 
@@ -60,7 +62,6 @@ Invalid entity type schema in {path}. | Abort: The `$id` is missing or the schem
 Error: entities must not exist in multiple folders. | Abort: An entity with same name is found in different group-type folders.
 **Non Fatal Errors or Warnings** | 
 Warning: the workbook {path} does not contain the (hidden) {validation} sheet. | The workbook does not contain the required 'Validation' sheet containing the values to validate against.
-Warning {workbook}: nested arrays not yet supported. | Currently a limitation for in-sheet nested array definitions. One level is allowed. Workaround: create a separate sheet and refer to a 'nested' referenced object.
 Warning {workbook}: no schema version defined for {entity} | Missing schema version.
 Warning {workbook}: this schema version is unexpected: {entity} | Schema version not as expected.
 Failed: {relative-path}: | Dependency chasing failed.

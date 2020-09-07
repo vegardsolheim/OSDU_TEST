@@ -105,6 +105,7 @@ class Constants(object):
     X_GOVERNANCE_MODEL = 'x-osdu-governance-model'
     X_GOVERNANCE_AUTHORITIES = 'x-osdu-governance-authorities'
     X_NATURAL_KEY = 'x-osdu-natural-key'
+    PROPOSAL_SPECULATIVE_PROPERTY_CREATION = False  # this is not a constant, set by OsduSchemaComposer arguments
 
     @staticmethod
     def create_pattern(group_type, entity_type):
@@ -436,7 +437,8 @@ class ProposalSheet(object):
                         self.__inject_array_items_definitions(prp)
 
     def __add_this_property(self, prp):
-        add = prp.get(ExcelProposalParser.STATE, self.NO_STATE) not in self.IGNORE_PROPERTY
+        add = Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION or \
+              prp.get(ExcelProposalParser.STATE, self.NO_STATE) not in self.IGNORE_PROPERTY
         if add:  # change was approved, now see whether it was removed/moved, then don't add
             add = prp.get(ExcelProposalParser.ACTION, self.NO_STATE) not in self.IGNORE_PROPERTY
         return add
@@ -1005,7 +1007,12 @@ class OsduSchemaComposer(object):
                             help='The entity name to compose (must match a file name with the same name); '
                                  'no argument: generate all schemas',
                             default=None)
+        parser.add_argument('-speculative', action='store_true',
+                            help='Create speculative schema definitions from proposals, independent of review status.',
+                            default=False)
         arguments = parser.parse_args()
+        # create schema properties independent of review state?
+        Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION = arguments.speculative
         self.spell = OsduSpellChecker()
         ExcelProposalParser(self.spell)
         self.assert_file_name_uniqueness()
