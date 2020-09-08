@@ -46,6 +46,8 @@ class Constants(object):
         'type',
         'nested'
     ]
+    REFERENCE_DATA_GROUP_TYPE = GROUP_TYPES[3]  # watch that reference-data stays
+    NESTED = GROUP_TYPES[7]  # watch that nested stays
     ANY_OBJECT = 'AnyObject'
     ANY_GROUP = 'AnyGroupType'
     EMPTY_OBJECT = {'type': 'object',
@@ -105,6 +107,8 @@ class Constants(object):
     X_GOVERNANCE_MODEL = 'x-osdu-governance-model'
     X_GOVERNANCE_AUTHORITIES = 'x-osdu-governance-authorities'
     X_NATURAL_KEY = 'x-osdu-natural-key'
+    WORKBOOK_ARRAY_SEPARATOR = '|'
+    SKIP_THIS = 'ProposalTest'
     PROPOSAL_SPECULATIVE_PROPERTY_CREATION = False  # this is not a constant, set by OsduSchemaComposer arguments
 
     @staticmethod
@@ -478,7 +482,8 @@ class ProposalSheet(object):
 
     def __assert_headers(self):
         message = list()
-        if len(ExcelProposalParser.HDR_OBJ) != len(self.headers_obj):
+        group_type = self.header_obj_values.get(ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_GROUP_TYPE], 'None')
+        if group_type != Constants.NESTED and len(ExcelProposalParser.HDR_OBJ) != len(self.headers_obj):
             message.append(
                 'Not all entity type headers found. Expected: {}'.format(', '.join(ExcelProposalParser.HDR_OBJ)))
         if len(ExcelProposalParser.HDR_PRP) != len(self.headers_prp):
@@ -543,6 +548,7 @@ class ProposalRecord(object):
         self.is_derived = self.__set_boolean(ExcelProposalParser.HDR_PRP_DRV)
         self.format = self.__set_string(ExcelProposalParser.HDR_PRP_FMT)
         self.is_indexed = self.__set_boolean(ExcelProposalParser.HDR_PRP_IDX, True)
+        self.frame_of_reference = self.__set_string(ExcelProposalParser.HDR_PRP_FOR, None)
         if self.__set_boolean(ExcelProposalParser.HDR_PRP_REQ):
             self.required = [self.name]
         else:
@@ -584,7 +590,7 @@ class ProposalRecord(object):
     def set_record(self, excel_proposal_parser, prp_dict):
         if isinstance(prp_dict, dict):
             self.__set_record_json_schema_properties(prp_dict)
-            if self.referenced_obj_group_type == Constants.GROUP_TYPES[-1]:  # nested
+            if self.referenced_obj_group_type == Constants.NESTED:
                 excel_proposal_parser.import_from_sheet(prp_dict, self.referenced_obj)
             else:
                 if self.type == Constants.ARRAY:
@@ -623,6 +629,8 @@ class ProposalRecord(object):
             prp_dict[Constants.OSDU_DERIVED_TAG] = True
         if not self.is_indexed:
             prp_dict[Constants.OSDU_SKIP_INDEXING_TAG] = True
+        if self.frame_of_reference:
+            prp_dict[Constants.OSDU_FOR_TAG] = self.frame_of_reference
 
     def create_pattern_or_dollar_ref(self, n=None, p=None, prp=None, schema=None):
         if schema is None:
@@ -663,14 +671,18 @@ class ProposalRecord(object):
 class ExcelProposalParser(object):
     HDR_OBJ_ROW = 1
     HDR_PRP_ROW = 4
-    HDR_OBJ = ['Version', 'Object Name', 'Title', 'Description', 'Group Type']
+    HDR_OBJ = ['Version', 'Object Name', 'Title', 'Description', 'Group Type',
+               'Governance Model', 'Governance Authorities']
     HDR_VERSION = 0
     HDR_ENTITY_TYPE = 1
     HDR_TITLE = 2
     HDR_DESCRIPTION = 3
     HDR_GROUP_TYPE = 4
+    HDR_GOV_MODEL = 5
+    HDR_GOV_AUTHORITIES = 6
     HDR_PRP = ['Name', 'Title', 'Description', 'Type', 'Format', 'Constant', 'Example', 'Referenced Object',
-               'RO Version', 'RO Group Type', 'Is Required?', 'Is Derived?', 'Is Indexed?', 'State', 'Action']
+               'RO Version', 'RO Group Type', 'Is Required?', 'Is Derived?', 'Is Indexed?', 'State', 'Action',
+               'Frame of Reference']
     HDR_PRP_NAM = 0
     HDR_PRP_TIT = 1
     HDR_PRP_DSC = 2
@@ -686,6 +698,7 @@ class ExcelProposalParser(object):
     HDR_PRP_IDX = 12
     HDR_PRP_STS = 13
     HDR_PRP_ACT = 14
+    HDR_PRP_FOR = 15
     STATE = HDR_PRP[HDR_PRP_STS]
     ACTION = HDR_PRP[HDR_PRP_ACT]
     PRIMITIVES = ['object', 'string', 'number', 'integer', 'boolean', 'const']
@@ -794,7 +807,8 @@ class ExcelProposalParser(object):
         tit = p.get(self.HDR_PRP[self.HDR_PRP_TIT], None)
         dsc = p.get(self.HDR_PRP[self.HDR_PRP_DSC], None)
         typ = p.get(self.HDR_PRP[self.HDR_PRP_TYP], 'None').lower()
-        return typ, nam, tit, dsc
+        frf = p.get(self.HDR_PRP[self.HDR_PRP_FOR], None)
+        return typ, nam, tit, dsc, frf
 
     def __add_properties(self, prp):
         required = list()
@@ -813,7 +827,7 @@ class ExcelProposalParser(object):
 
     def __add_arrays(self, prp_dict):
         for p in self.array_prp:
-            t, n, tit, d = self.__extract_property_values(p)
+            t, n, tit, d, frf = self.__extract_property_values(p)
             nested = self.__is_nested(p)
             if n and t == Constants.ARRAY:
                 prp_dict[n] = {Constants.TYPE: Constants.ARRAY}
@@ -838,12 +852,14 @@ class ExcelProposalParser(object):
             prp_dict[Constants.OSDU_DERIVED_TAG] = True
         if not proposal.is_indexed:
             prp_dict[Constants.OSDU_SKIP_INDEXING_TAG] = True
+        if proposal.frame_of_reference:
+            prp_dict[Constants.OSDU_FOR_TAG] = proposal.frame_of_reference
 
     def __is_nested(self, p):
         if isinstance(p, ProposalRecord):
-            nested = p.group_type == Constants.GROUP_TYPES[-1]
+            nested = p.group_type == Constants.NESTED
         else:
-            nested = p[self.HDR_PRP[self.HDR_PRP_GRP]] == Constants.GROUP_TYPES[-1]
+            nested = p[self.HDR_PRP[self.HDR_PRP_GRP]] == Constants.NESTED
         return nested
 
     def import_from_sheet(self, prp_dict, rfo):
@@ -934,7 +950,11 @@ class ExcelProposalParser(object):
         return entity_type
 
     def __create_entity_schema_header(self):
+        gov_model = self.pps.header_obj_values.get(self.HDR_OBJ[self.HDR_GOV_MODEL])
+        gov_authorities = self.pps.header_obj_values.get(self.HDR_OBJ[self.HDR_GOV_AUTHORITIES])
         self.schema = {Constants.OSDU_REVIEW_STATUS: self.pps.approval_state,
+                       Constants.X_GOVERNANCE_MODEL: gov_model,
+                       Constants.X_GOVERNANCE_AUTHORITIES: gov_model,
                        '$id': Constants.DOLLAR_ID.format(self.group_type, self.pps.entity_type, self.sem_version),
                        '$schema': Constants.JSON_SCHEMA_VERSION,
                        Constants.TITLE: self.pps.header_obj_values.get(self.HDR_OBJ[self.HDR_TITLE],
@@ -944,6 +964,29 @@ class ExcelProposalParser(object):
                                                                                  self.pps.entity_type)),
                        Constants.TYPE: Constants.OBJECT
                        }
+        self.__set_governance(gov_model, gov_authorities)
+
+    def __set_governance(self, gov_model, gov_authorities):
+        if gov_model is None:
+            self.schema = self.__delete_schema_key(self.schema, Constants.X_GOVERNANCE_MODEL)
+        else:
+            self.schema[Constants.X_GOVERNANCE_MODEL] = gov_model.upper()
+        if gov_authorities is None or not isinstance(gov_authorities, str):
+            self.schema = self.__delete_schema_key(self.schema, Constants.X_GOVERNANCE_AUTHORITIES)
+        else:
+            authorities = list()
+            org_codes = gov_authorities.split(Constants.WORKBOOK_ARRAY_SEPARATOR)
+            for org in org_codes:
+                authorities.append('{}:{}/Organisation:{}'.format(Constants.DEFAULT_SRN_NAMESPACE,
+                                                                  Constants.REFERENCE_DATA_GROUP_TYPE,
+                                                                  org))
+            self.schema[Constants.X_GOVERNANCE_AUTHORITIES] = authorities
+
+    @staticmethod
+    def __delete_schema_key(schema: dict, key: str) -> dict:
+        scratch = schema
+        del scratch[key]
+        return scratch
 
     def __create_group_type_common_schema(self, sheet_group_type):
         all_of = self.__default_all_of(sheet_group_type)
@@ -1095,6 +1138,8 @@ class OsduSchemaComposer(object):
         if len(type_version) == 0:
             Logger.error_abort('Error: no Type schema found.')
         for entity, path in self.type_repo.items():
+            if entity.startswith(Constants.SKIP_THIS):
+                continue
             schema = Utility.load_json(path)
             description = schema.get('description', 'No description provided.')
             fnp = path.split(os.sep)[-1].split('.')
@@ -1111,10 +1156,7 @@ class OsduSchemaComposer(object):
             if len(natural_keys_dict) > 0:
                 for key in sorted(natural_keys_dict.keys()):
                     natural_keys.append(natural_keys_dict[key])
-            for i, aut in enumerate(governance_authorities):
-                governance_authorities[i] = aut.replace(Constants.DEFAULT_SRN_NAMESPACE,
-                                                        Constants.MANIFEST_SRN_NAMESPACE).replace(
-                    Constants.SRN_NAMESPACE_PREFIX, Constants.MANIFEST_SRN_NAMESPACE)
+            self.__customize_governance_authorities(governance_authorities)
             data_record = {
                 'Name': entity,
                 'Description': description,
@@ -1139,6 +1181,13 @@ class OsduSchemaComposer(object):
                                                    x[Constants.SYS_DATA]['Name'])
         Utility.save_json(self.type_manifests, path)
         print('Generated {}'.format(path))
+
+    @staticmethod
+    def __customize_governance_authorities(governance_authorities):
+        for i, aut in enumerate(governance_authorities):
+            governance_authorities[i] = aut.replace(Constants.DEFAULT_SRN_NAMESPACE,
+                                                    Constants.MANIFEST_SRN_NAMESPACE).replace(
+                Constants.SRN_NAMESPACE_PREFIX, Constants.MANIFEST_SRN_NAMESPACE)
 
     @staticmethod
     def __extract_natural_keys(schema: Union[dict, list, str], natural_keys: dict, nested_path=None):
@@ -1188,7 +1237,7 @@ class OsduSchemaComposer(object):
             Constants.SYS_LEGAL: {'legaltags': Constants.LEGAL_TAGS,
                                   'otherRelevantDataCountries': Constants.OTHER_RELEVANT_COUNTRIES
                                   },
-            Constants.SYS_ACL :  {'owners': [Constants.DATA_OWNERS_GROUP], 'viewers': [Constants.DATA_VIEWERS_GROUP]},
+            Constants.SYS_ACL: {'owners': [Constants.DATA_OWNERS_GROUP], 'viewers': [Constants.DATA_VIEWERS_GROUP]},
             Constants.SYS_DATA: record
         }
         return manifest
@@ -1239,6 +1288,8 @@ class OsduSchemaComposer(object):
         return None
 
     def __chase_dependencies(self) -> bool:
+        if self.entity_info.entity_version().startswith(Constants.SKIP_THIS):
+            return True
         my_dependencies = list()
         my_relations = list()
         self.__process(self.raw_schema, my_dependencies, my_relations, self.entity_info.entity_type)
@@ -1373,13 +1424,13 @@ class OsduSchemaComposer(object):
 
     def __set_id_pattern(self):
         return '{}:{}\\/{}:{}$'.format(Constants.SRN_NAMESPACE_PREFIX_P, self.entity_info.group_type,
-                                      self.entity_info.entity_type, Constants.ANY_PATTERN)
+                                       self.entity_info.entity_type, Constants.ANY_PATTERN)
 
     def __set_id_example(self):
         guid = uuid.uuid5(uuid.NAMESPACE_URL, 'Unique{}/{}'.format(self.entity_info.group_type,
                                                                    self.entity_info.entity_type))  # deterministic guid
         return '{}:{}/{}:{}'.format(Constants.SRN_NAMESPACE_PREFIX, self.entity_info.group_type,
-                                   self.entity_info.entity_type, guid)
+                                    self.entity_info.entity_type, guid)
 
     def __set_kind_example(self):
         return 'namespace:osdu:{}:2.7.112'.format(self.entity_info.entity_type)

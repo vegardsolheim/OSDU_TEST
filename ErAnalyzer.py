@@ -68,9 +68,10 @@ class ErAnalyzer(object):
     def __create_reports(self, entities):
         workbook_reader = ReferenceValueWorkbookReader(self.pub_proposed_priority)
         for entity in entities:
-            print('Working on markdown for {}'.format(entity))
-            dependencies = self.entity_dependencies.get(entity, None)
-            Report(entity, dependencies, workbook_reader, self.generate_review_proposal)
+            if not entity.startswith(Constants.SKIP_THIS):
+                print('Working on markdown for {}'.format(entity))
+                dependencies = self.entity_dependencies.get(entity, None)
+                Report(entity, dependencies, workbook_reader, self.generate_review_proposal)
         Report.create_e_r_readme()
 
     @staticmethod
@@ -117,6 +118,8 @@ class ErAnalyzer(object):
         return sorted(entities)
 
     def __create_single_e_r(self, entity):
+        if entity.startswith(Constants.SKIP_THIS):
+            return
         if entity not in self.entity_dependencies:
             exit('Entity {} not found in {}'.format(entity, Utility.get_relative_path(self.__dependency_file())))
         self.main_entity = entity
@@ -1168,6 +1171,9 @@ class ReferenceValueRepoScanner(object):
             raw_catalog = Utility.load_json(path)
             for item in raw_catalog:
                 data = item.get(Constants.SYS_DATA, dict())
+                name = data.get('Name', '')
+                if name.startswith(Constants.SKIP_THIS):
+                    continue
                 key = data.get('SchemaKind', None)
                 if key:
                     g_a = data.get('GovernanceAuthorities', [])
