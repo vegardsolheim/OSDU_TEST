@@ -659,13 +659,6 @@
         "targetEntity": "SpatialGeometryType",
         "targetGroup": "reference-data",
         "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "CoordinateReferenceSystemID",
-        "targetEntity": "CoordinateReferenceSystem",
-        "targetGroup": "reference-data",
-        "type": "relation"
       }
     ]
   },
