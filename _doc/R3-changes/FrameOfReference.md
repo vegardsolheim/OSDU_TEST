@@ -79,8 +79,7 @@ the `x-osdu-frame-of-reference`:
 * Coordinate Reference System
   * The property is tagged by<br>
     `"x-osdu-frame-of-reference": "CRS:"` for structured spatial structures, e.g.
-    `AbstractAnyCrsFeatureCollection` (see work in progress in
-    [AbstractSpatialLocation branch](https://gitlab.opengroup.org/osdu/data-definitions/schema/-/blob/AbstractSpatialLocation/E-R/abstract/AbstractAnyCrsFeatureCollection.1.0.0.md)).
+    [`AbstractAnyCrsFeatureCollection`](../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.0.0.md).
   * Not so much relevant to OSDU schemas: native schemas may carry coordinates as 
     individual properties. These properties need to be grouped, representing
     e.g. multiple locations or the same location with different references. The 
