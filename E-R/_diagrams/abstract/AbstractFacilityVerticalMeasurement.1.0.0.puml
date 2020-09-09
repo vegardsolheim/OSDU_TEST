@@ -41,7 +41,6 @@ package "AbstractFacilityVerticalMeasurement.1.0.0 Entity" <<rectangle>>
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
    abstract class "AbstractFeatureCollection" <<abstract>>
    "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   "AbstractSpatialLocation" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
    abstract class "AbstractGeoContext" <<abstract>>
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts"
