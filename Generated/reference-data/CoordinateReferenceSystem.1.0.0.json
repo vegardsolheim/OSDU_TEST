@@ -275,7 +275,7 @@
                   "title": "BoundCRS Transformation Reference",
                   "type": "string",
                   "description": "The relationship to the bound transformation.",
-                  "pattern": "^srn:<namespace>:reference-data\\/CoordinateTransformation:Transformation[^:]+:[0-9]*$",
+                  "pattern": "^srn:<namespace>:reference-data\\/CoordinateTransformation:[^:]+:[0-9]*$",
                   "example": "srn:<namespace>:reference-data/CoordinateTransformation:Transformation.EPSG.1613:"
                 }
               }
