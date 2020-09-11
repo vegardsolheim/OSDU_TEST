@@ -1,7 +1,7 @@
 [
   {
-    "ID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:ProjectedCRS_EPSG_23031:",
-    "Data": {
+    "id": "srn:<namespace>:reference-data/CoordinateReferenceSystem:ProjectedCRS.EPSG.23031:",
+    "data": {
       "NameSpace": "EPSG",
       "CoordinateReferenceSystemType": "ProjectedCRS",
       "Kind": "projected",
@@ -19,7 +19,7 @@
           "Code": 4230
         },
         "Name": "ED50",
-        "BaseCRSID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCRS_EPSG_4230:"
+        "BaseCRSID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:"
       },
       "Projection": {
         "AuthorityCode": {
