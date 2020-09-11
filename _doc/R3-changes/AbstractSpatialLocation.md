@@ -2,8 +2,8 @@
 
 # AbstractSpatialLocation
 
-The changes are based on an analysis prepared by Thomas Gehrmann published on 
-[OSDU's Slack channel for geomatics](https://opensdu.slack.com/files/ULQSRA3CK/F012SQ1MHL7/spatialgeometry.pdf).
+The changes are based on an analysis prepared by Thomas Gehrmann originally published on 
+[OSDU's Slack channel for geomatics](_documents/SpatialGeometry.pdf).
 
 ## Changes
 1. Added to `CoordinateReferenceSystem` as a reference type 
@@ -44,6 +44,37 @@ The changes are based on an analysis prepared by Thomas Gehrmann published on
           have populated  `HorizontalCRSID` and `VerticalCRSID` it is expected that the 
           `CoordinateReferenceSystemID` is of type `CompoundCRS`, which in turn contains a 
           horizontal and a vertical CRS.
+  1. `SpatialGeometryTypeID` <br/>
+     In principle the relationship to the reference value type
+     [SpatialGeometryType](../../E-R/reference-data/SpatialGeometryType.1.0.0.md) stays unchanged.
+     However, the values need to be revised. 
+     1. Current `SpatialGeometryType` values with actions:
+         * `Point` (unchanged)
+         * `MultiPoint` (unchanged) 
+         * `Line` gets deprecated, superseded by &rarr; `LineString`
+         * `MultiLine` gets deprecated, superseded by &rarr; `MultiLineString`
+         * `MultiLine Segment` gets deprecated, superseded by &rarr; `MultiLineString`
+         * `Ring` gets deprecated, superseded by &rarr; `Polygon`. GeoJSON polygons are rings.
+         * `Polygon` (unchanged)
+         * `MultiPolygon` (unchanged)
+     1. The purpose of `SpatialGeometryTypeID` changes slightly: 
+         * The `SpatialGeometryType` value promises consumers what kind of features can be 
+           expected in the 
+           [AbstractFeatureCollection](../../E-R/abstract/AbstractFeatureCollection.1.0.0.md)
+           and in the 
+           [AbstractAnyCrsFeatureCollection](../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.0.0.md).
+           The latter uses the corresponding types prefixed by `AnyCrs`, example
+           `MultiLineString` in `AbstractFeatureCollection` becomes `AnyCrsMultiLineString` in 
+           `AbstractAnyCrsFeatureCollection`
+     1. The use of the type `GeometryCollection` in OSDU is strongly discouraged as feature geometry 
+        type. This is a stronger statement than the cautious use recommended in the  
+        [GeoJSON standard](https://tools.ietf.org/html/rfc7946#section-3.1.8). Many
+        consumers are known to only handle homogeneous feature collections.
+     1. The consistency between the `SpatialGeometryTypeID` value and the 
+        `AbstractFeatureCollection` and `AbstractAnyCrsFeatureCollection` is not enforced.
+        Detecting potential mismatches between the type identifier and the actual data contents
+        is left to a data quality process. 
+
       
 ## E-R diagram for `AbstractSpatialLocation`
 ![](../../E-R/_diagrams/abstract/AbstractSpatialLocation.1.0.0.png)
@@ -86,7 +117,7 @@ e.g. for this projected CRS the relationship to the `BaseCRS` CRS 4230.
   assumed yes because _references_ to `CoordinateReferenceSystem` go via an OSDU ID. The level 
   of detail _behind_ the top-level `CoordinateReferenceSystem` is hidden, e.g. Ellipsoid, etc.
 * Contrary to the recommendation in the 
-  [analysis](https://opensdu.slack.com/files/ULQSRA3CK/F012SQ1MHL7/spatialgeometry.pdf) the 
+  [analysis](_documents/SpatialGeometry.pdf) the 
   `SpatialLocationCoordinatesDate` has not been moved into the `AbstractAnyCrsFeatureCollection`. 
   This is due to the unclear usage pattern **In which operation is the epoch required?** 
   * Case 1: vintage WGS 84 measurements require the correct epoch to be transformed to the local
@@ -94,13 +125,6 @@ e.g. for this projected CRS the relationship to the `BaseCRS` CRS 4230.
     which doesn't carry the epoch.
   * Case 2: data based on local datum need to be transformed to normalized coordinates based on
     WGS 84 using today's epoch and not the original epoch (acquisition time).
-* Combinations of shape types (`Point`, `MultiPoint`, `LineString`, `MultiLineString`, `Polygon`, 
-  `MultiPolygon`): 
-  During the meeting it was mentioned that many downstream processes require homogeneous types. 
-  * Also the latest GeoJSON standard discourages the use of GeometryCollection. 
-  * However, it is still possible to combine multiple `Features` with different types in he same 
-    `FeatureCollection`. Would it be better to standardize on a single `Feature` instead of a 
-    `FeatureCollection`?
 * 'Constant' elevation - is there a use case for 2-dimensional geometries, which have a constant
   elevation?
 * Height versus elevation: Is it acceptable to require that the 3rd coordinate (vertical) is 
