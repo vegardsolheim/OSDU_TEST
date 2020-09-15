@@ -30,6 +30,9 @@ Instead two catalogs are introduced:
    * `Transformation` aka single coordinate operations
    * `ConcatenatedOperation`, i.e. a chained sequence of single transformations.
  
+Please consider the catalog entities above as part of the Frame of Reference definition.
+The details are explained in a separate [FrameOfReference documentation](FrameOfReference.md) 
+ 
 ### Coupling to data Model  
 The two types provide the complete relationship surface to the rest of the
 OSDU data schema. The full EPSG data model can be introduced without changing
@@ -94,7 +97,12 @@ data structure from GeoJSON a copy of GeoJSON has been defined as
 [`AbstractAnyCrsFeatureCollection`](../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.0.0.md).  
 The alterations are:
 1. `AbstractAnyCrsFeatureCollection.persistableReferenceCRS` contains the
-   complete, self-contained, engine-consumable CRS
+   complete, self-contained, engine-consumable CRS. There is a sibling
+   `CoordinateReferenceSystemID`, which represents the catalog reference.
+1. optional `AbstractAnyCrsFeatureCollection.persistableReferenceVerticalCRS`
+   referring to an explicit vertical CRS avoiding the creating of CompoundCRS.
+   There is a sibling `VerticalCoordinateReferenceSystemID`, which represents 
+   the catalog reference for the optional VerticalCRS ID.
 1. `AbstractAnyCrsFeatureCollection.persistableReferenceUnitZ` for an optional 
    definition of the third coordinate's unit if only a 2D CRS is provided.
 1. Disambiguated values for the geometry types:
@@ -104,6 +112,8 @@ The alterations are:
     * `AnyCrsMultiLineString`
     * `AnyCrsPolygon`
     * `AnyCrsMultiPolygon`
+
+Details in [this change documentation](AbstractSpatialLocation.md).
    
 [&rarr; Back to Table of Contents](#TOC)
 
