@@ -22,11 +22,6 @@
         "$ref": "AbstractAliasNames.1.0.0.json"
       }
     },
-    "ProjectTypeID": {
-      "description": "The identifier of a reference value for a kind of business project, such as Seismic Acquisition, Seismic Processing, Seismic Interpretation.",
-      "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ProjectType:[^:]+:[0-9]*$"
-    },
     "Purpose": {
       "description": "Description of the objectives of a Project.",
       "type": "string"
