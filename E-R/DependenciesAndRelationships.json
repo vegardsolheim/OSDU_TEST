@@ -517,13 +517,6 @@
         "type": "composition"
       },
       {
-        "cardinality": "1",
-        "name": "ProjectTypeID",
-        "targetEntity": "ProjectType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
         "cardinality": "*",
         "name": "FundsAuthorization.CurrencyID",
         "targetEntity": "Currency",
@@ -2289,22 +2282,6 @@
       "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "ProjectStateType",
-    "group": "reference-data",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "ProjectType.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "ProjectType",
     "group": "reference-data",
     "relations": [
       {
