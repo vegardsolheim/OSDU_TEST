@@ -27,9 +27,9 @@ The changes are based on an analysis prepared by Thomas Gehrmann originally publ
        1. `OperationsApplied` capturing the human readable audit trail of operations applied
           to the coordinates up to `Wgs84Coordinates`, potentially including operations prior to 
           ingestion.
-       1. `CoordinateReferenceSystemID` referring to `CoordinateReferenceSystem`, which 
-          is a member of the new reference catalog type (the CRS catalog). This replaces the 
-          explicit `HorizontalCRSID` and `VerticalCRSID`. 
+       1. Relation to the coordinate reference system  are added to AbstractAnyCrsFeatureCollection as
+          `AbstractAnyCrsFeatureCollection.CoordinateReferenceSystemID` and 
+          `AsIngestedCoordinates.VerticalCoordinateReferenceSystemID`. 
     2. Remove the following properties
        1. `Elevation` - this single value is covered by the 3rd dimension of the 
           `AsIngestedCoordinates` or
@@ -39,11 +39,11 @@ The changes are based on an analysis prepared by Thomas Gehrmann originally publ
           `Wgs84Coordinates`.
        1. `HeightAboveGroundLevelUOMID` - this reference is covered by 
           `AsIngestedCoordinates.persistableReferenceUnitZ`
-       1. `HorizontalCRSID` - superseded by `CoordinateReferenceSystemID`.
-       1. `VerticalCRSID` - superseded by `CoordinateReferenceSystemID`. In cases where records 
-          have populated  `HorizontalCRSID` and `VerticalCRSID` it is expected that the 
-          `CoordinateReferenceSystemID` is of type `CompoundCRS`, which in turn contains a 
-          horizontal and a vertical CRS.
+       1. `HorizontalCRSID` - superseded by `AsIngestedCoordinates.CoordinateReferenceSystemID`.
+       1. `VerticalCRSID` - superseded by `AsIngestedCoordinates.VerticalCoordinateReferenceSystemID`. 
+           If `AsIngestedCoordinates.CoordinateReferenceSystemID` refers to a `CompoundCRS` with an 
+           explicit reference to a vertical CRS, the 
+           `AsIngestedCoordinates.VerticalCoordinateReferenceSystemID` can stay empty.
   1. `SpatialGeometryTypeID` <br/>
      In principle the relationship to the reference value type
      [SpatialGeometryType](../../E-R/reference-data/SpatialGeometryType.1.0.0.md) stays unchanged.
@@ -112,7 +112,7 @@ e.g. for this projected CRS the relationship to the `BaseCRS` CRS 4230.
 ![](../../E-R/_diagrams/reference-data/CoordinateReferenceSystem.1.0.0.png)
 
 
-# Open Questions
+# Questions and Answers 
 * Is the CoordinateReferenceSystem bridge to the EPSG repository good enough? The answer is 
   assumed yes because _references_ to `CoordinateReferenceSystem` go via an OSDU ID. The level 
   of detail _behind_ the top-level `CoordinateReferenceSystem` is hidden, e.g. Ellipsoid, etc.
@@ -126,7 +126,8 @@ e.g. for this projected CRS the relationship to the `BaseCRS` CRS 4230.
   * Case 2: data based on local datum need to be transformed to normalized coordinates based on
     WGS 84 using today's epoch and not the original epoch (acquisition time).
 * 'Constant' elevation - is there a use case for 2-dimensional geometries, which have a constant
-  elevation?
+  elevation? No.
 * Height versus elevation: Is it acceptable to require that the 3rd coordinate (vertical) is 
   in reference to the vertical CRS in the compound CRS associated with the geometry? This is
   carried conversion-ready in the `AbstractAnyCrsFeatureCollection.persistableReferenceCRS`?.  
+  Yes.
