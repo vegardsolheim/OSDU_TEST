@@ -101,22 +101,15 @@
       }
     },
     "source": {
-      "description": "Where did the data resource originate? This could be many kinds of entities, such as company, agency, team or individual.",
+      "description": "The entity that produced the record, or from which it is received; could be an organization, agency, system, internal team, or individual. For informational purposes only, the list of sources is not governed.",
       "title": "Data Source",
-      "type": "string",
-      "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
+      "type": "string"
     },
     "existenceKind": {
       "description": "Where does this data resource sit in the cradle-to-grave span of its existence?",
       "title": "Existence Kind",
       "type": "string",
       "pattern": "^srn:<namespace>:reference-data\\/ExistenceKind:[^:]+:[0-9]*$"
-    },
-    "licenseState": {
-      "description": "Indicates what kind of ownership Company has over data.",
-      "title": "License State",
-      "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/LicenseState:[^:]+:[0-9]*$"
     },
     "data": {
       "allOf": [

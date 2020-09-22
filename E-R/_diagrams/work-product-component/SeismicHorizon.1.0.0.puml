@@ -19,18 +19,25 @@ package "SeismicHorizon.1.0.0 Entity" <<rectangle>>
    "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
    abstract class "AbstractWorkProductComponent" <<abstract>>
    abstract class "AbstractSpatialLocation" <<abstract>>
-   abstract class "AbstractCoordinates" <<abstract>>
+   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   class "CoordinateReferenceSystem" <<reference-data>>
+   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   class "CoordinateTransformation" <<reference-data>>
+   "CoordinateReferenceSystem" --> "1" "CoordinateTransformation" : "TransformationID"
+   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations.TransformationID"
+   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
+   abstract class "AbstractFeatureCollection" <<abstract>>
    class "QuantitativeAccuracyBand" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
-   "AbstractSpatialLocation" *-- "*" "AbstractCoordinates" : "Coordinates"
-   class "VerticalCRS" <<reference-data>>
-   "AbstractSpatialLocation" --> "1" "VerticalCRS" : "VerticalCRSID"
-   class "HorizontalCRS" <<reference-data>>
-   "AbstractSpatialLocation" --> "1" "HorizontalCRS" : "HorizontalCRSID"
-   class "UnitOfMeasure" <<reference-data>>
-   "AbstractSpatialLocation" --> "1" "UnitOfMeasure" : "HeightAboveGroundLevelUOMID"
-   class "UnitQuantity" <<reference-data>>
-   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "AsIngestedCoordinates"
+   "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
    abstract class "AbstractGeoContext" <<abstract>>
    abstract class "AbstractGeoPoliticalContext" <<abstract>>
    class "GeoPoliticalEntity" <<master-data>>
@@ -83,13 +90,17 @@ package "SeismicHorizon.1.0.0 Entity" <<rectangle>>
    "AbstractProject" --> "*" "ProjectRole" : "Personnel.ProjectRoleID"
    "AbstractProject" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
    "AbstractProject" *-- "*" "AbstractGeoContext" : "GeoContexts"
+   class "UnitOfMeasure" <<reference-data>>
    "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecification.UnitOfMeasureID"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    class "SeismicBinGrid" <<work-product-component>>
    "Seismic3DInterpretationSurvey" --> "1" "SeismicBinGrid" : "SeismicBinGridID"
    "SeismicBinGrid" *-- "1" "AbstractWPCGroupType" : "allOf"
    "SeismicBinGrid" *-- "1" "AbstractWorkProductComponent" : "allOf"
    abstract class "AbstractBinGrid" <<abstract>>
    "SeismicBinGrid" *-- "1" "AbstractBinGrid" : "allOf"
+   abstract class "AbstractCoordinates" <<abstract>>
    "AbstractBinGrid" *-- "*" "AbstractCoordinates" : "ABCDBinGridLocalCoordinates"
    "AbstractBinGrid" *-- "1" "AbstractSpatialLocation" : "ABCDBinGridSpatialLocation"
    class "Seismic2DInterpretationSurvey" <<master-data>>
@@ -104,7 +115,7 @@ package "SeismicHorizon.1.0.0 Entity" <<rectangle>>
    "NotionalSeismicLine" *-- "1" "AbstractWPCGroupType" : "allOf"
    "NotionalSeismicLine" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "SeismicLineGeometry" --> "1" "Seismic2DInterpretationSurvey" : "Preferred2DInterpretationSurveyID"
-   "SeismicLineGeometry" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+   "SeismicLineGeometry" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "FirstLocation"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "LastLocation"
    class "VelocityModeling" <<work-product-component>>
@@ -114,7 +125,7 @@ package "SeismicHorizon.1.0.0 Entity" <<rectangle>>
    class "InterpolationMethod" <<reference-data>>
    "VelocityModeling" --> "1" "InterpolationMethod" : "InterpolationMethodID"
    "VelocityModeling" --> "*" "UnitOfMeasure" : "PropertyUOMID"
-   "VelocityModeling" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+   "VelocityModeling" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    class "VelocityAnalysisMethod" <<reference-data>>
    "VelocityModeling" --> "1" "VelocityAnalysisMethod" : "VelocityAnalysisMethodID"
    "VelocityModeling" --> "1" "SeismicBinGrid" : "BinGridID"
@@ -124,7 +135,7 @@ package "SeismicHorizon.1.0.0 Entity" <<rectangle>>
    "SeismicTraceData" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "SeismicTraceData" *-- "1" "AbstractSpatialLocation" : "LiveTraceOutline"
    "SeismicTraceData" --> "1" "SeismicBinGrid" : "BinGridID"
-   "SeismicTraceData" --> "1" "HorizontalCRS" : "HorizontalCRSID"
+   "SeismicTraceData" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    "SeismicTraceData" --> "1" "SeismicLineGeometry" : "SeismicLineGeometryID"
    "SeismicTraceData" --> "1" "File" : "TraceRelationFileID"
    class "SeismicAcquisitionProject" <<master-data>>

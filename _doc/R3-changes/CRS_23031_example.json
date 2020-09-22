@@ -1,0 +1,99 @@
+[
+  {
+    "id": "srn:<namespace>:reference-data/CoordinateReferenceSystem:ProjectedCRS.EPSG.23031:",
+    "data": {
+      "NameSpace": "EPSG",
+      "CoordinateReferenceSystemType": "ProjectedCRS",
+      "Kind": "projected",
+      "Code": "23031",
+      "CodeAsNumber": 23031,
+      "Name": "ED50 / UTM zone 31N",
+      "Description": null,
+      "DataSource": "EPSG",
+      "InformationSource": null,
+      "RevisionDate": "2005-05-27T00:00:00",
+      "AttributionRevision": "2005.180",
+      "BaseCRS": {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 4230
+        },
+        "Name": "ED50",
+        "BaseCRSID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:"
+      },
+      "Projection": {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 16031
+        },
+        "Name": "UTM zone 31N"
+      },
+      "Usage": [
+        {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6394
+          },
+          "Name": "Europe - 0°E to 6°E and ED50 by country",
+          "ScopeDetails": "Engineering survey, topographic mapping.",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1142
+            },
+            "Name": "Engineering survey, topographic mapping."
+          },
+          "Extent": {
+            "Description": "Europe - between 0°E and 6°E - Andorra; Denmark (North Sea); Germany offshore; Netherlands offshore; Norway including Svalbard - onshore and offshore; Spain - onshore (mainland and Balearic Islands); United Kingdom (UKCS) offshore.",
+            "BoundingBoxSouthBoundLatitude": 38.56,
+            "BoundingBoxWestBoundLongitude": 0,
+            "BoundingBoxEastBoundLongitude": 6.01,
+            "BoundingBoxNorthBoundLatitude": 82.41,
+            "Name": "Europe - 0°E to 6°E and ED50 by country"
+          }
+        }
+      ],
+      "PreferredUsage": {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 6394
+        },
+        "Name": "Europe - 0°E to 6°E and ED50 by country",
+        "ScopeDetails": "Engineering survey, topographic mapping.",
+        "Scope": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 1142
+          },
+          "Name": "Engineering survey, topographic mapping."
+        },
+        "Extent": {
+          "Description": "Europe - between 0°E and 6°E - Andorra; Denmark (North Sea); Germany offshore; Netherlands offshore; Norway including Svalbard - onshore and offshore; Spain - onshore (mainland and Balearic Islands); United Kingdom (UKCS) offshore.",
+          "BoundingBoxSouthBoundLatitude": 38.56,
+          "BoundingBoxWestBoundLongitude": 0,
+          "BoundingBoxEastBoundLongitude": 6.01,
+          "BoundingBoxNorthBoundLatitude": 82.41,
+          "Name": "Europe - 0°E to 6°E and ED50 by country"
+        }
+      },
+      "CoordSys": {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 4400
+        },
+        "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m."
+      },
+      "NameAlias": [
+        {
+          "AliasName": "(ES_ED50 / UTM - see alias remarks)",
+          "DefinitionOrganisationID": "srn:<namespace>:master-data/Organisation:EuroGeographics"
+        },
+        {
+          "AliasName": "ED_1950_UTM_Zone_31N",
+          "DefinitionOrganisationID": "srn:<namespace>:master-data/Organisation:ESRI"
+        }
+      ],
+      "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"name\":\"ED50 / UTM zone 31N\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\\n\"}"
+    }
+  }
+]

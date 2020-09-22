@@ -26,6 +26,27 @@
       }
     ]
   },
+  "AbstractAnyCrsFeatureCollection.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractAnyCrsFeatureCollection",
+    "group": "abstract",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "CoordinateReferenceSystemID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalCoordinateReferenceSystemID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractBinGrid.1.0.0": {
     "dependencies": [
       "AbstractCoordinates.1.0.0",
@@ -282,11 +303,17 @@
       {
         "cardinality": "1",
         "name": "VerticalCRSID",
-        "targetEntity": "VerticalCRS",
+        "targetEntity": "CoordinateReferenceSystem",
         "targetGroup": "reference-data",
         "type": "relation"
       }
     ]
+  },
+  "AbstractFeatureCollection.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractFeatureCollection",
+    "group": "abstract",
+    "relations": []
   },
   "AbstractGeoBasinContext.1.0.0": {
     "dependencies": [],
@@ -490,13 +517,6 @@
         "type": "composition"
       },
       {
-        "cardinality": "1",
-        "name": "ProjectTypeID",
-        "targetEntity": "ProjectType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
         "cardinality": "*",
         "name": "FundsAuthorization.CurrencyID",
         "targetEntity": "Currency",
@@ -592,7 +612,8 @@
   },
   "AbstractSpatialLocation.1.0.0": {
     "dependencies": [
-      "AbstractCoordinates.1.0.0"
+      "AbstractAnyCrsFeatureCollection.1.0.0",
+      "AbstractFeatureCollection.1.0.0"
     ],
     "entity_name": "AbstractSpatialLocation",
     "group": "abstract",
@@ -612,9 +633,16 @@
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "Coordinates",
-        "targetEntity": "AbstractCoordinates.1.0.0",
+        "cardinality": "1",
+        "name": "AsIngestedCoordinates",
+        "targetEntity": "AbstractAnyCrsFeatureCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "Wgs84Coordinates",
+        "targetEntity": "AbstractFeatureCollection.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -629,27 +657,6 @@
         "cardinality": "1",
         "name": "SpatialGeometryTypeID",
         "targetEntity": "SpatialGeometryType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "VerticalCRSID",
-        "targetEntity": "VerticalCRS",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "HorizontalCRSID",
-        "targetEntity": "HorizontalCRS",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "HeightAboveGroundLevelUOMID",
-        "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
       }
@@ -1061,6 +1068,13 @@
       },
       {
         "cardinality": "1",
+        "name": "TransformationID",
+        "targetEntity": "CoordinateTransformation",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "BaseCRSID",
         "targetEntity": "CoordinateReferenceSystem",
         "targetGroup": "reference-data",
@@ -1426,7 +1440,7 @@
       {
         "cardinality": "1",
         "name": "HorizontalCRSID",
-        "targetEntity": "HorizontalCRS",
+        "targetEntity": "CoordinateReferenceSystem",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -1587,22 +1601,6 @@
       "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "HeaderKeyName",
-    "group": "reference-data",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "HorizontalCRS.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "HorizontalCRS",
     "group": "reference-data",
     "relations": [
       {
@@ -2295,22 +2293,6 @@
       }
     ]
   },
-  "ProjectType.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "ProjectType",
-    "group": "reference-data",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
   "PropertyFieldRepresentationType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -2891,7 +2873,7 @@
       {
         "cardinality": "1",
         "name": "HorizontalCRSID",
-        "targetEntity": "HorizontalCRS",
+        "targetEntity": "CoordinateReferenceSystem",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -3031,7 +3013,7 @@
       {
         "cardinality": "1",
         "name": "HorizontalCRSID",
-        "targetEntity": "HorizontalCRS",
+        "targetEntity": "CoordinateReferenceSystem",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -3566,7 +3548,7 @@
       {
         "cardinality": "1",
         "name": "HorizontalCRSID",
-        "targetEntity": "HorizontalCRS",
+        "targetEntity": "CoordinateReferenceSystem",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -3598,22 +3580,6 @@
       "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "VelocityType",
-    "group": "reference-data",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "VerticalCRS.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "VerticalCRS",
     "group": "reference-data",
     "relations": [
       {
@@ -3691,7 +3657,7 @@
       {
         "cardinality": "1",
         "name": "DefaultVerticalCRSID",
-        "targetEntity": "VerticalCRS",
+        "targetEntity": "CoordinateReferenceSystem",
         "targetGroup": "reference-data",
         "type": "relation"
       },

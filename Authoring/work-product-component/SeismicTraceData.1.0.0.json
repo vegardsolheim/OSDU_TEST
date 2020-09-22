@@ -26,7 +26,7 @@
         "HorizontalCRSID": {
           "description": "Coordinate reference system of positions in trace header, which matches what is described in BinGrid but is repeated here for convenience and in case bin grid is not defined.  In case of conflict with Bin Grid, this value applies to the coordinates as written into CMPX, CMPY headers. Nevertheless, Bin Grid should be used for mapping purposes.",
           "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/HorizontalCRS:[^:]+:[0-9]*$"
+          "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$"
         },
         "SeismicLineGeometryID": {
           "type": "string",

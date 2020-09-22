@@ -1,0 +1,24 @@
+@startuml
+skinparam class {
+    BackgroundColor<<abstract>> LightSteelBlue
+}
+
+abstract class "CoordinateReferenceSystem" <<abstract>>
+abstract class "CoordinateReferenceSystem" as CoordinateReferenceSystem1 <<abstract>>
+
+"CoordinateReferenceSystem" <|-- "BoundCRS"
+"CoordinateReferenceSystem" <|-- "CompoundCRS"
+"CoordinateReferenceSystem" <|-- "GeodeticCRS"
+"CoordinateReferenceSystem" <|-- "ProjectedCRS"
+"CoordinateReferenceSystem" <|-- "VerticalCRS"
+"CoordinateReferenceSystem" <|-- "DerivedCRS"
+"CoordinateReferenceSystem" <|-- "EngineeringCRS"
+
+"CompoundCRS" --> "1" "CoordinateReferenceSystem1" : "HorizontalCrsID"
+"CompoundCRS" --> "1" "CoordinateReferenceSystem1" : "VerticalCrsID"
+"ProjectedCRS" --> "1" "CoordinateReferenceSystem1" : "BaseCRSID"
+"BoundCRS" --> "1" "CoordinateReferenceSystem1" : "BaseCRSID"
+"BoundCRS" --> "1" "CoordinateReferenceSystem1" : "SourceCRSID"
+"BoundCRS" --> "1" "CoordinateReferenceSystem1" : "TargetCRSID"
+
+@enduml

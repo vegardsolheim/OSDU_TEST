@@ -88,7 +88,7 @@
               "type": "string",
               "description": "The relationship to the HorizontalCrs.",
               "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
-              "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:ProjectedCrs_EPSG_32615:"
+              "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:ProjectedCRS.EPSG.32615:"
             }
           }
         },
@@ -128,7 +128,7 @@
               "type": "string",
               "description": "The relationship to the VerticalCrs.",
               "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
-              "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:VerticalCrs_EPSG_5714:"
+              "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:VerticalCRS.EPSG.5714:"
             }
           }
         },
@@ -162,6 +162,13 @@
               "type": "string",
               "description": "The name of the Transformation.",
               "example": "ED50 to WGS 84 (24)"
+            },
+            "TransformationID": {
+              "title": "BoundCRS Transformation Reference",
+              "type": "string",
+              "description": "The relationship to the bound transformation.",
+              "pattern": "^srn:<namespace>:reference-data\\/CoordinateTransformation:[^:]+:[0-9]*$",
+              "example": "srn:<namespace>:reference-data/CoordinateTransformation:Transformation.EPSG.1613:"
             }
           }
         },
@@ -299,7 +306,7 @@
               "type": "string",
               "description": "The relationship to the BaseCRS.",
               "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
-              "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCrs_EPSG_4230:"
+              "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:"
             }
           }
         },
@@ -339,7 +346,7 @@
               "type": "string",
               "description": "The relationship to the source CoordinateRefSystem.",
               "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
-              "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:ProjectedCrs_EPSG_23031:"
+              "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:ProjectedCRS.EPSG.23031:"
             }
           }
         },
@@ -379,7 +386,7 @@
               "type": "string",
               "description": "The relationship to the TargetCRS.",
               "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
-              "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCrs_EPSG_4326:"
+              "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4326:"
             }
           }
         },

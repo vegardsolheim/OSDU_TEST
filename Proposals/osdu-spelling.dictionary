@@ -7,6 +7,7 @@
 affine
 aou
 autotracked
+bbox
 bha
 bicubic
 bioevent
@@ -29,6 +30,7 @@ curation
 datums
 ddmmyyyy
 deconvolution
+discoverability
 discretization
 discretized
 dotnet
@@ -48,6 +50,7 @@ geochronological
 geoco
 geodetic
 geoid
+geojson
 grav
 greencyn
 grouptype
@@ -117,6 +120,7 @@ seismicdomaintype
 semver
 serialized
 shotpoint
+southing
 spline
 stringified
 superclass
@@ -148,7 +152,9 @@ wavelet
 wellbore
 wellbores
 wellpath
+westing
 wgs
+wgs84
 wiki
 wikipedia
 witsml

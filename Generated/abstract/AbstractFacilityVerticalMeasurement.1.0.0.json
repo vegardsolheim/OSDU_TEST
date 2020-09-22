@@ -53,7 +53,7 @@
     "VerticalCRSID": {
       "description": "Vertical CRS. It is expected that a Vertical CRS or a Vertical Reference is provided, but not both.",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/VerticalCRS:[^:]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$"
     },
     "VerticalReferenceID": {
       "description": "The reference point from which the vertical measurement is made. Must resolve ultimately to a vertical CRS. It is expected that a Vertical CRS or a Vertical Reference is provided, but not both.",
