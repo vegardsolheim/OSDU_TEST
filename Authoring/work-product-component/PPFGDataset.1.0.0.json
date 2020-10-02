@@ -122,7 +122,7 @@
               },
               "CurveLithologyID": {
                 "type": "string",
-                "pattern": "^srn:<namespace>:reference-data\/TBD",
+                "pattern": "^srn:<namespace>:reference-data\/PPFGLithoType:[^:]+:[0-9]*$",
                 "description": "ID of the lithological unit represented by the curve"
               },
               "CurveTransformModelTypeID": {
