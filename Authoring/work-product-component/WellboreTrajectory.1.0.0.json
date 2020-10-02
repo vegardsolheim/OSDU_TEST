@@ -1,8 +1,9 @@
 {
+  "x-osdu-review-status": "NOT APPROVED!",
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreTrajectory.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "WellboreTrajectory",
-  "description": "",
+  "title": "Wellbore Trajectory",
+  "description": "Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space.",
   "type": "object",
   "allOf": [
     {
@@ -16,50 +17,123 @@
       "properties": {
         "ServiceCompanyID": {
           "type": "string",
-          "description": "Name of the Survey Company",
+          "title": "Service Company",
+          "description": "Name of the Survey Company.",
           "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
         },
         "WellboreID": {
           "type": "string",
-          "description": "Wellbore ID",
+          "title": "Wellbore",
+          "description": "A unique name, code or number designated to the Wellbore.",
           "pattern": "^srn:<namespace>:master-data\\/Wellbore:[^:]+:[0-9]*$"
         },
-        "TopDepthMD": {
+        "TopDepthMeasuredDepth": {
           "type": "number",
-          "description": "Top Measured Depth"
+          "title": "Survey Top Measured Depth",
+          "description": "Measured depth in wellbore where the directional survey starts. This should equal the minimum station measured depth for this directional survey, regardless of whether the surveyed station represents an actual surveyed MD or not."
         },
-        "TopDepthMDUnitID": {
+        "MeasuredDepthUnitID": {
           "type": "string",
-          "description": "Unit of Measure of the Top Measured Depth",
+          "title": "Survey Top Measured Depth UoM",
+          "description": "Unit of Measure of the Survey Top Measured Depths.",
           "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
         },
         "AzimuthReferenceType": {
           "type": "string",
-          "description": "Azimuth Reference Type",
+          "title": "Azimuth Reference Type",
+          "description": "The North reference of the trajectory used to define the azimuth angular measurement values. For example, True North, Grid North, Magnetic North.",
           "pattern": "^srn:<namespace>:reference-data\\/AzimuthReferenceType:[^:]+:[0-9]*$"
         },
         "CalculationMethodType": {
           "type": "string",
-          "description": "Calculation Method Type",
+          "title": "Calculation Method Type",
+          "description": "Calculation Method Type used to compute the TVD, X OFFSET, Y OFFSET and DOG LEG SEVERITY values for this Directional Survey. For example, Radius of Curvature, Minimum Curvature, Balanced Tangential, etc.",
           "pattern": "^srn:<namespace>:reference-data\\/CalculationMethodType:[^:]+:[0-9]*$"
         },
-        "CorrectionType": {
+        "ProjectedCRSID": {
           "type": "string",
-          "description": "Information or type of corrections done for the trajectory data, like magnetic interference etc."
+          "title": "Projected Coordinate Reference System ID",
+          "description": "Coordinate Reference System defining the Projection of the station EASTING and NORTHING values. If  type is \"Grid North\" and EASTING and NORTHING attributes are stored, clearly identifying their projection is required."
         },
-        "SourceType/SurveyTool": {
-          "type": "string",
-          "description": "Use case: Search for surveys taken post-drilling operations (example Gyro), or during drilling (MWD)"
+        "ActiveID": {
+          "type": "boolean",
+          "title": "Active Survey Indicator",
+          "description": "A flag indicating if the survey is currently active or valid within his lifecycle stage, not necessarily the definitive survey."
         },
-        "MapProjection": {
+        "SurveyType": {
           "type": "string",
-          "description": "When AzimuthReferenceType is Grid, capture the map projection used to create that grid"
+          "title": "Directional Survey Type",
+          "description": "The type of this directional survey.  For example a \"Directional Survey\" where MD, Inclination and Azimuth are all measured or a \"Position Log\" where Inclination and Azimuth are both null and only MD, TVD and X/Y Offsets are available) - or \"Full Survey\" where everything is fully filled-up, depth-inclination-azimuth."
         },
-        "Declination": {
+        "AcquisitionDate": {
+          "type": "number",
+          "title": "Effective Date",
+          "description": "The date that the survey data was acquired on the field."
+        },
+        "GeographicCRSID": {
           "type": "string",
-          "description": "When AzimuthReferenceType is Grid, need to know the declination angle at that point on the globe."
+          "title": "Geographic Coordinate Reference System",
+          "description": "Coordinate Reference System defining the Geodetic Datum of the station LATITUDE and LONGITUDE values. If LATITUDE and LONGITUDE attributes are stored, clearly identifying their Datum is required."
+        },
+        "AcquisitionRemark": {
+          "type": "string",
+          "title": "Survey Remark",
+          "description": "Remarks related to acquisition context which is not the same as Description which is a summary of the work-product-component."
+        },
+        "SurveyReferenceIdentifier": {
+          "type": "string",
+          "title": "Survey Reference Identifier",
+          "description": "Unique or Distinctive Survey Reference Number, Job Number, File Number, Identifier, Label, Name, etc. as indicated on a directional survey report, file, etc.  Use this attribute to allow correlation of the data in this Directional Survey back to the original source document, file, etc."
+        },
+        "SurveyToolTypeId": {
+          "type": "string",
+          "title": "Type of the Survey Tool",
+          "description": "The type of tool or equipment used to acquire this Directional Survey.  For example, gyroscopic, magnetic, MWD, totco, acid bottle, etc. Follow OWSG reference data and support the ISCWSA survey tool definitions."
+        },
+        "SurveyVersion": {
+          "type": "string",
+          "title": "Survey Version",
+          "description": "The version of the wellbore survey deliverable received from the service provider - as given by this provider"
+        },
+        "ExtrapolatedMeasuredDepth": {
+          "type": "number",
+          "title": "Extrapolated Measured Depth",
+          "description": "The measured depth to which the survey segment was extrapolated."
+        },
+        "BaseDepthMeasuredDepth": {
+          "type": "number",
+          "title": "Survey Base Measured Depth",
+          "description": "Measured depth within the wellbore of the LAST surveyed station with recorded data.  If a stored survey has been extrapolated to a deeper depth than the last surveyed station then that is the extrapolated measured depth and not the survey base depth."
+        },
+        "TieMeasuredDepth": {
+          "type": "number",
+          "title": "Tie Measured Depth",
+          "description": "Tie-point depth measured along the wellbore from the measurement reference datum to the survey station - where tie point is the place on the originating survey where the current survey intersect it."
+        },
+        "SurveyPermanentDatumElevation": {
+          "type": "number",
+          "title": "Reported Survey Permanent datum elevation",
+          "description": "The reported elevation of the permanent datum. This should be the same as the well, but in rare cases it may be different."
+        },
+        "SurveyDatum": {
+          "type": "string",
+          "title": "Reported Survey Datum",
+          "description": "The datum from which survey depths are measured. The point at which survey depth equals zero, e.g. Kelly bushing."
+        },
+        "SurveyDatumElevation": {
+          "type": "number",
+          "title": "Reported Survey Datum Elevation",
+          "description": "The elevation of the reported survey datum. \"In rare cases the survey datum is below the permanent datum (eg subsea wellhead), then to use a negative value for the elevation, because it is an elevation and not a depth for this property.\""
         }
-      }
+      },
+      "required": [
+        "WellboreID",
+        "TopDepthMeasuredDepth",
+        "BaseDepthMeasuredDepth",
+        "TieMeasuredDepth",
+        "SurveyPermanentDatumElevation",
+        "SurveyDatumElevation"
+      ]
     }
   ]
 }
