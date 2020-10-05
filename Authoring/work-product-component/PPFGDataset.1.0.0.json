@@ -49,11 +49,11 @@
           "description": "Id of the Reference WellTrajectory used for TVD's calculation"
         },
         "OffsetWellboreIDs": {
-          "description": "IDs of the offset Wellbores included in the context and calculations of this PPFG data set"         
+          "description": "IDs of the offset Wellbores included in the context and calculations of this PPFG data set",         
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "^srn:<namespace>:master-data\\/Wellbore:[^:]+:[0-9]*$",
+            "pattern": "^srn:<namespace>:master-data\\/Wellbore:[^:]+:[0-9]*$"
             }
          },
         "PrimaryReferenceCurveID": {
