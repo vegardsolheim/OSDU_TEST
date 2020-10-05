@@ -3,7 +3,7 @@
 ## Relation to `reference-values` Repository
 
 Reference values are managed in a separate GitLab repository, current location
-[here](https://gitlab.opengroup.org/osdu/data-definitions/reference-values/-/tree/master).
+[here](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/tree/master).
 
 Given `AliasNameType.1.0.0` as example the schema repository definitions
 

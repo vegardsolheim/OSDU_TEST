@@ -19,7 +19,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^[A-Z]{2,2}$"
+        "pattern": "^[A-Z]{2}$"
       }
     },
     "status": {
@@ -30,7 +30,7 @@
     }
   },
   "required": [
-    "legalTags",
+    "legaltags",
     "otherRelevantDataCountries"
   ],
   "additionalProperties": false
