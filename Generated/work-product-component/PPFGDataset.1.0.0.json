@@ -134,7 +134,7 @@
             },
             "RecordDate": {
               "type": "string",
-              "description": "The date that the PPFG data set was created by the PPFG practitioner or contactor",
+              "description": "The date that the PPFG data set was created by the PPFG practitioner or contractor",
               "format": "date-time"
             },
             "ContextTypeID": {
@@ -200,12 +200,12 @@
                     "type": "string"
                   },
                   "CurveName": {
-                    "description": "The orginal or as supplied PPFG curve name. Intended to hold historical or legacy information",
+                    "description": "The original or as supplied PPFG curve name. Intended to hold historical or legacy information",
                     "type": "string"
                   },
                   "CurveMainFamilyID": {
                     "type": "string",
-                    "description": "ID of the Main Family Type of the PPFG quantity measured, for example 'Pore Pressure'. Primarly used for high level curve classification",
+                    "description": "ID of the Main Family Type of the PPFG quantity measured, for example 'Pore Pressure'. Primarily used for high level curve classification",
                     "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveMainFamily:[^:]+:[0-9]*$"
                   },
                   "CurveFamilyID": {

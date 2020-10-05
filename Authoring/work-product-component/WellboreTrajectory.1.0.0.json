@@ -1,5 +1,4 @@
 {
-  "x-osdu-review-status": "NOT APPROVED!",
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreTrajectory.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Wellbore Trajectory",
@@ -30,13 +29,8 @@
         "TopDepthMeasuredDepth": {
           "type": "number",
           "title": "Survey Top Measured Depth",
-          "description": "Measured depth in wellbore where the directional survey starts. This should equal the minimum station measured depth for this directional survey, regardless of whether the surveyed station represents an actual surveyed MD or not."
-        },
-        "MeasuredDepthUnitID": {
-          "type": "string",
-          "title": "Survey Top Measured Depth UoM",
-          "description": "Unit of Measure of the Survey Top Measured Depths.",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+          "description": "Measured depth in wellbore where the directional survey starts. This should equal the minimum station measured depth for this directional survey, regardless of whether the surveyed station represents an actual surveyed MD or not.",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "AzimuthReferenceType": {
           "type": "string",
@@ -53,7 +47,9 @@
         "ProjectedCRSID": {
           "type": "string",
           "title": "Projected Coordinate Reference System ID",
-          "description": "Coordinate Reference System defining the Projection of the station EASTING and NORTHING values. If  type is \"Grid North\" and EASTING and NORTHING attributes are stored, clearly identifying their projection is required."
+          "description": "Coordinate Reference System defining the Projection of the station EASTING and NORTHING values. If  type is \"Grid North\" and EASTING and NORTHING attributes are stored, clearly identifying their projection is required.",
+          "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
+          "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:ProjectedCRS.EPSG.32615:"
         },
         "ActiveID": {
           "type": "boolean",
@@ -66,14 +62,17 @@
           "description": "The type of this directional survey.  For example a \"Directional Survey\" where MD, Inclination and Azimuth are all measured or a \"Position Log\" where Inclination and Azimuth are both null and only MD, TVD and X/Y Offsets are available) - or \"Full Survey\" where everything is fully filled-up, depth-inclination-azimuth."
         },
         "AcquisitionDate": {
-          "type": "number",
+          "type": "string",
+          "format": "date-time",
           "title": "Effective Date",
           "description": "The date that the survey data was acquired on the field."
         },
         "GeographicCRSID": {
           "type": "string",
           "title": "Geographic Coordinate Reference System",
-          "description": "Coordinate Reference System defining the Geodetic Datum of the station LATITUDE and LONGITUDE values. If LATITUDE and LONGITUDE attributes are stored, clearly identifying their Datum is required."
+          "description": "Coordinate Reference System defining the Geodetic Datum of the station LATITUDE and LONGITUDE values. If LATITUDE and LONGITUDE attributes are stored, clearly identifying their Datum is required.",
+          "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
+          "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4326:"
         },
         "AcquisitionRemark": {
           "type": "string",
@@ -88,7 +87,7 @@
         "SurveyToolTypeId": {
           "type": "string",
           "title": "Type of the Survey Tool",
-          "description": "The type of tool or equipment used to acquire this Directional Survey.  For example, gyroscopic, magnetic, MWD, totco, acid bottle, etc. Follow OWSG reference data and support the ISCWSA survey tool definitions."
+          "description": "The type of tool or equipment used to acquire this Directional Survey.  For example, gyroscopic, magnetic, MWD, TOTCO, acid bottle, etc. Follow OWSG reference data and support the ISCWSA survey tool definitions."
         },
         "SurveyVersion": {
           "type": "string",
@@ -98,22 +97,26 @@
         "ExtrapolatedMeasuredDepth": {
           "type": "number",
           "title": "Extrapolated Measured Depth",
-          "description": "The measured depth to which the survey segment was extrapolated."
+          "description": "The measured depth to which the survey segment was extrapolated.",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "BaseDepthMeasuredDepth": {
           "type": "number",
           "title": "Survey Base Measured Depth",
-          "description": "Measured depth within the wellbore of the LAST surveyed station with recorded data.  If a stored survey has been extrapolated to a deeper depth than the last surveyed station then that is the extrapolated measured depth and not the survey base depth."
+          "description": "Measured depth within the wellbore of the LAST surveyed station with recorded data.  If a stored survey has been extrapolated to a deeper depth than the last surveyed station then that is the extrapolated measured depth and not the survey base depth.",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "TieMeasuredDepth": {
           "type": "number",
           "title": "Tie Measured Depth",
-          "description": "Tie-point depth measured along the wellbore from the measurement reference datum to the survey station - where tie point is the place on the originating survey where the current survey intersect it."
+          "description": "Tie-point depth measured along the wellbore from the measurement reference datum to the survey station - where tie point is the place on the originating survey where the current survey intersect it.",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "SurveyPermanentDatumElevation": {
           "type": "number",
           "title": "Reported Survey Permanent datum elevation",
-          "description": "The reported elevation of the permanent datum. This should be the same as the well, but in rare cases it may be different."
+          "description": "The reported elevation of the permanent datum. This should be the same as the well, but in rare cases it may be different.",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "SurveyDatum": {
           "type": "string",
@@ -123,7 +126,8 @@
         "SurveyDatumElevation": {
           "type": "number",
           "title": "Reported Survey Datum Elevation",
-          "description": "The elevation of the reported survey datum. \"In rare cases the survey datum is below the permanent datum (eg subsea wellhead), then to use a negative value for the elevation, because it is an elevation and not a depth for this property.\""
+          "description": "The elevation of the reported survey datum. \"In rare cases the survey datum is below the permanent datum (eg subsea wellhead), then to use a negative value for the elevation, because it is an elevation and not a depth for this property.\"",
+          "x-osdu-frame-of-reference": "UOM:length"
         }
       },
       "required": [
