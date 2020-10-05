@@ -117,7 +117,7 @@
               },
               "CurveDataProcessingTypeID": {
                 "type": "string",
-                "pattern": "^srn:<namespace>:reference-data\\/PPFGProcessingType:[^:]+:[0-9]*$",
+                "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveProcessingType:[^:]+:[0-9]*$",
                 "description": "ID of the type and level of processing that has been applied to the curve. An array of curve processing operations that have been applied, for example 'Smoothed', 'Calibrated', etc"
               },
               "CurveLithologyID": {
