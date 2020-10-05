@@ -122,21 +122,21 @@ package "PPFGDataset.1.0.0 Entity" <<rectangle>>
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReason"
    "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
-   "WellboreTrajectory" --> "1" "UnitOfMeasure" : "TopDepthMDUnitID"
+   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
+   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
    "PPFGDataset" --> "1" "Wellbore" : "WellboreID"
-   "PPFGDataset" --> "1" "Organisation" : "AuthorID"
    "PPFGDataset" --> "1" "Organisation" : "ServiceCompanyID"
    "PPFGDataset" --> "1" "WellboreTrajectory" : "ReferenceWellTrajectoryID"
    class "PPFGCurveMainFamily" <<reference-data>>
-   "PPFGDataset" --> "*" "PPFGCurveMainFamily" : "Curves.PPFGCurve_MainFamilyID"
+   "PPFGDataset" --> "*" "PPFGCurveMainFamily" : "Curves.CurveMainFamilyID"
    class "PPFGCurveFamily" <<reference-data>>
-   "PPFGDataset" --> "*" "PPFGCurveFamily" : "Curves.PPFGCurve_FamilyID"
+   "PPFGDataset" --> "*" "PPFGCurveFamily" : "Curves.CurveFamilyID"
    class "PPFGCurveMnemonic" <<reference-data>>
-   "PPFGDataset" --> "*" "PPFGCurveMnemonic" : "Curves.PPFGCurve_FamilyMnemonicID"
+   "PPFGDataset" --> "*" "PPFGCurveMnemonic" : "Curves.CurveFamilyMnemonicID"
    class "PPFGCurveProbability" <<reference-data>>
-   "PPFGDataset" --> "*" "PPFGCurveProbability" : "Curves.PPFGCurve_ProbabilityID"
+   "PPFGDataset" --> "*" "PPFGCurveProbability" : "Curves.CurveProbabilityID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>
