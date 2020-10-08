@@ -1,0 +1,60 @@
+[
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicDomainType:Time",
+    "kind": "osdu:osdu:SeismicDomainType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-30T23:24:56Z",
+    "resourceVersionCreationDateTime": "2020-09-30T23:24:56Z",
+    "source": "Workbook Published/SeismicDomainType.1.0.0.xlsx; commit SHA 59321cb6.",
+    "data": {
+      "Name": "Time",
+      "Description": "Vertical dimension is in seismic time (ambiguous in one-way or two-way)",
+      "Code": "Time"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicDomainType:Depth",
+    "kind": "osdu:osdu:SeismicDomainType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-30T23:24:56Z",
+    "resourceVersionCreationDateTime": "2020-09-30T23:24:56Z",
+    "source": "Workbook Published/SeismicDomainType.1.0.0.xlsx; commit SHA 59321cb6.",
+    "data": {
+      "Name": "Depth",
+      "Description": "Vertical dimension is in converted or imaged depth below datum.",
+      "Code": "Depth"
+    }
+  }
+]

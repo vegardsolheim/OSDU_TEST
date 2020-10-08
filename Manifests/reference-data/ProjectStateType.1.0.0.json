@@ -1,0 +1,234 @@
+[
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/ProjectStateType:Prop",
+    "kind": "osdu:osdu:ProjectStateType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
+    "resourceVersionCreationDateTime": "2020-09-29T18:40:17Z",
+    "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
+    "data": {
+      "Name": "Proposal",
+      "Description": "Under consideration for action.",
+      "Code": "Prop"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/ProjectStateType:Plan",
+    "kind": "osdu:osdu:ProjectStateType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
+    "resourceVersionCreationDateTime": "2020-09-29T18:40:17Z",
+    "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
+    "data": {
+      "Name": "Planning",
+      "Description": "Provisionally accepted while details are fleshed out.",
+      "Code": "Plan"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/ProjectStateType:Proc",
+    "kind": "osdu:osdu:ProjectStateType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
+    "resourceVersionCreationDateTime": "2020-09-29T18:40:17Z",
+    "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
+    "data": {
+      "Name": "Procurement",
+      "Description": "Funding approved and materiel and personnel getting acquired.",
+      "Code": "Proc"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/ProjectStateType:Reg",
+    "kind": "osdu:osdu:ProjectStateType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
+    "resourceVersionCreationDateTime": "2020-09-29T18:40:17Z",
+    "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
+    "data": {
+      "Name": "Regulatory",
+      "Description": "Government approvals in progress.",
+      "Code": "Reg"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/ProjectStateType:Mob",
+    "kind": "osdu:osdu:ProjectStateType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
+    "resourceVersionCreationDateTime": "2020-09-29T18:40:17Z",
+    "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
+    "data": {
+      "Name": "Mobilization",
+      "Description": "Execution approved and getting staged.",
+      "Code": "Mob"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/ProjectStateType:Exec",
+    "kind": "osdu:osdu:ProjectStateType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
+    "resourceVersionCreationDateTime": "2020-09-29T18:40:17Z",
+    "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
+    "data": {
+      "Name": "Execution",
+      "Description": "Project underway.",
+      "Code": "Exec"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/ProjectStateType:Demob",
+    "kind": "osdu:osdu:ProjectStateType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
+    "resourceVersionCreationDateTime": "2020-09-29T18:40:17Z",
+    "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
+    "data": {
+      "Name": "Demobilization",
+      "Description": "Project goals completed or terminated and execution components getting removed.",
+      "Code": "Demob"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/ProjectStateType:Postmort",
+    "kind": "osdu:osdu:ProjectStateType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
+    "resourceVersionCreationDateTime": "2020-09-29T18:40:17Z",
+    "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
+    "data": {
+      "Name": "Postmortem",
+      "Description": "Execution completed and under review.",
+      "Code": "Postmort"
+    }
+  }
+]

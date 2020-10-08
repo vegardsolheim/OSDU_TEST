@@ -1,0 +1,234 @@
+[
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicMigrationType:Timemig",
+    "kind": "osdu:osdu:SeismicMigrationType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
+    "resourceVersionCreationDateTime": "2020-09-30T23:47:12Z",
+    "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
+    "data": {
+      "Name": "Poststack Time",
+      "Description": "Imaging with approximately flat earth assumption applied to stacked traces",
+      "Code": "TimeMig"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicMigrationType:Depthmig",
+    "kind": "osdu:osdu:SeismicMigrationType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
+    "resourceVersionCreationDateTime": "2020-09-30T23:47:12Z",
+    "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
+    "data": {
+      "Name": "Poststack Depth",
+      "Description": "Imaging with lateral velocity gradients applied to stacked traces",
+      "Code": "DepthMig"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicMigrationType:Pstm",
+    "kind": "osdu:osdu:SeismicMigrationType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
+    "resourceVersionCreationDateTime": "2020-09-30T23:47:12Z",
+    "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
+    "data": {
+      "Name": "Prestack Time",
+      "Description": "Imaging with approximately flat earth assumption applied to gathers",
+      "Code": "PSTM"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicMigrationType:Psdm",
+    "kind": "osdu:osdu:SeismicMigrationType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
+    "resourceVersionCreationDateTime": "2020-09-30T23:47:12Z",
+    "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
+    "data": {
+      "Name": "Prestack Depth",
+      "Description": "Imaging with lateral velocity gradients applied to gathers",
+      "Code": "PSDM"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicMigrationType:Timemig-Kirch",
+    "kind": "osdu:osdu:SeismicMigrationType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
+    "resourceVersionCreationDateTime": "2020-09-30T23:47:12Z",
+    "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
+    "data": {
+      "Name": "Poststack Time - Kirchhoff",
+      "Description": "Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm",
+      "Code": "TimeMig-Kirch"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicMigrationType:Depthmig-Kirch",
+    "kind": "osdu:osdu:SeismicMigrationType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
+    "resourceVersionCreationDateTime": "2020-09-30T23:47:12Z",
+    "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
+    "data": {
+      "Name": "Poststack Depth - Kirchhoff",
+      "Description": "Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm",
+      "Code": "DepthMig-Kirch"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicMigrationType:Pstm-Kirch",
+    "kind": "osdu:osdu:SeismicMigrationType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
+    "resourceVersionCreationDateTime": "2020-09-30T23:47:12Z",
+    "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
+    "data": {
+      "Name": "Prestack Time - Kirchhoff",
+      "Description": "Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm",
+      "Code": "PSTM-Kirch"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicMigrationType:Psdm-Kirch",
+    "kind": "osdu:osdu:SeismicMigrationType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
+    "resourceVersionCreationDateTime": "2020-09-30T23:47:12Z",
+    "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
+    "data": {
+      "Name": "Prestack Depth - Kirchhoff",
+      "Description": "Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm",
+      "Code": "PSDM-Kirch"
+    }
+  }
+]

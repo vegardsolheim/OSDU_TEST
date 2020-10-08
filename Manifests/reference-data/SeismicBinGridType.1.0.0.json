@@ -1,0 +1,89 @@
+[
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicBinGridType:Proc",
+    "kind": "osdu:osdu:SeismicBinGridType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-30T00:02:19Z",
+    "resourceVersionCreationDateTime": "2020-09-30T00:02:19Z",
+    "source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 94044dfc.",
+    "data": {
+      "Name": "Processing",
+      "Description": "Created by data processing activity.",
+      "Code": "Proc"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicBinGridType:Acq",
+    "kind": "osdu:osdu:SeismicBinGridType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-30T00:02:19Z",
+    "resourceVersionCreationDateTime": "2020-09-30T00:02:19Z",
+    "source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 94044dfc.",
+    "data": {
+      "Name": "Acquisition",
+      "Description": "Created based on nominal acquistion design.",
+      "Code": "Acq"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicBinGridType:Vel",
+    "kind": "osdu:osdu:SeismicBinGridType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-30T00:02:19Z",
+    "resourceVersionCreationDateTime": "2020-09-30T00:02:19Z",
+    "source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 94044dfc.",
+    "data": {
+      "Name": "Velocity",
+      "Description": "Created brom velocity modeling.",
+      "Code": "Vel"
+    }
+  }
+]

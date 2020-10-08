@@ -1,0 +1,218 @@
+[
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/InterpolationMethod:LinearInSpace",
+    "kind": "osdu:osdu:InterpolationMethod.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Linear In Space"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/InterpolationMethod:BicubicSpline",
+    "kind": "osdu:osdu:InterpolationMethod.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Bicubic Spline"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/InterpolationMethod:LinearInTime",
+    "kind": "osdu:osdu:InterpolationMethod.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Linear In Time"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/InterpolationMethod:Trilinear",
+    "kind": "osdu:osdu:InterpolationMethod.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Trilinear"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/InterpolationMethod:HorizonBased",
+    "kind": "osdu:osdu:InterpolationMethod.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Horizon Based"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/InterpolationMethod:ConstantVerticallyUp",
+    "kind": "osdu:osdu:InterpolationMethod.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Constant Vertically Up"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/InterpolationMethod:ConstantVerticallyDown",
+    "kind": "osdu:osdu:InterpolationMethod.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Constant Vertically Down"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/InterpolationMethod:ConstantVerticallyMidway",
+    "kind": "osdu:osdu:InterpolationMethod.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Constant Vertically Midway"
+    }
+  }
+]

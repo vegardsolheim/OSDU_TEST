@@ -1,0 +1,118 @@
+[
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicTraceDataDimensionType:1D",
+    "kind": "osdu:osdu:SeismicTraceDataDimensionType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-30T23:19:59Z",
+    "resourceVersionCreationDateTime": "2020-09-30T23:19:59Z",
+    "source": "Workbook Published/SeismicTraceDataDimensionType.1.0.0.xlsx; commit SHA 33dc5dcd.",
+    "data": {
+      "Name": "1D",
+      "Description": "Trace dataset represents a single depth point (e.g. seismogram)",
+      "Code": "1D"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicTraceDataDimensionType:2D",
+    "kind": "osdu:osdu:SeismicTraceDataDimensionType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-30T23:19:59Z",
+    "resourceVersionCreationDateTime": "2020-09-30T23:19:59Z",
+    "source": "Workbook Published/SeismicTraceDataDimensionType.1.0.0.xlsx; commit SHA 33dc5dcd.",
+    "data": {
+      "Name": "2D",
+      "Description": "Trace dataset represents depth points along a line (e.g. section)",
+      "Code": "2D"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicTraceDataDimensionType:3D",
+    "kind": "osdu:osdu:SeismicTraceDataDimensionType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-30T23:19:59Z",
+    "resourceVersionCreationDateTime": "2020-09-30T23:19:59Z",
+    "source": "Workbook Published/SeismicTraceDataDimensionType.1.0.0.xlsx; commit SHA 33dc5dcd.",
+    "data": {
+      "Name": "3D",
+      "Description": "Trace dataset represents  depth points across a plane (e.g. volume)",
+      "Code": "3D"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicTraceDataDimensionType:4D",
+    "kind": "osdu:osdu:SeismicTraceDataDimensionType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-30T23:19:59Z",
+    "resourceVersionCreationDateTime": "2020-09-30T23:19:59Z",
+    "source": "Workbook Published/SeismicTraceDataDimensionType.1.0.0.xlsx; commit SHA 33dc5dcd.",
+    "data": {
+      "Name": "4D",
+      "Description": "Trace dataset represents depth points with time lapse",
+      "Code": "4D"
+    }
+  }
+]

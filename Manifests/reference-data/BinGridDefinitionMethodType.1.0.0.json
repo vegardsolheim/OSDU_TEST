@@ -1,0 +1,60 @@
+[
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/BinGridDefinitionMethodType:4Corner",
+    "kind": "osdu:osdu:BinGridDefinitionMethodType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-30T23:10:54Z",
+    "resourceVersionCreationDateTime": "2020-09-30T23:10:54Z",
+    "source": "Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 1e28e1ae.",
+    "data": {
+      "Name": "4 Corner Points",
+      "Description": "Grid defined in metadata by ABCD properties",
+      "Code": "4Corner"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/BinGridDefinitionMethodType:P6",
+    "kind": "osdu:osdu:BinGridDefinitionMethodType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-30T23:10:54Z",
+    "resourceVersionCreationDateTime": "2020-09-30T23:10:54Z",
+    "source": "Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 1e28e1ae.",
+    "data": {
+      "Name": "P6",
+      "Description": "Grid defined in metadata by SEG P6 properties",
+      "Code": "P6"
+    }
+  }
+]

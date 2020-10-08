@@ -1,0 +1,363 @@
+import datetime
+import html
+import json
+import os
+import openpyxl
+import re
+from git import Repo, Commit
+
+
+class Constants(object):
+    COMMIT = 'commit'
+    DATE = 'date'
+    SHA = 'sha'
+    PATH = 'path'
+    MANIFEST = 'manifest'
+    # relevant folders
+    AUTHORING = 'Authoring'
+    PUBLISHED = 'Published'
+    MANIFESTS = 'Manifests'
+    REF_DATA = 'reference-data'
+    README = 'README.md'
+    JSON = '.json'
+    # schema symbols
+    ARRAY = '[]'
+    NESTED = '.'
+    ARRAY_LIST_SEPARATOR = '|'
+    # constants to be replaced
+    SRN_NAMESPACE_PREFIX = '$$srn:NAMESPACE$$'
+    SRN_NAMESPACE_PREFIX_VALUE = SRN_NAMESPACE_PREFIX
+    SCHEMA_AUTHORITY_SOURCE = 'osdu:osdu'
+    SCHEMA_AUTHORITY_SOURCE_VALUE = SCHEMA_AUTHORITY_SOURCE
+    DATA_OWNERS_GROUP = '$$DATA_OWNERS_GROUP$$'
+    DATA_OWNERS_GROUP_VALUE = DATA_OWNERS_GROUP
+    DATA_VIEWERS_GROUP = '$$DATA_VIEWERS_GROUP$$'
+    DATA_VIEWERS_GROUP_VALUE = DATA_VIEWERS_GROUP
+    ISO_3166_ALPHA_2_CODE = '$$ISO_3166_ALPHA_2_CODE$$'
+    ISO_3166_ALPHA_2_CODE_VALUE = ISO_3166_ALPHA_2_CODE
+    LEGAL_TAG = '$$LEGAL_TAG$$'
+    LEGAL_TAG_VALUE = LEGAL_TAG
+    TAGS_TO_SWAP = [SRN_NAMESPACE_PREFIX, SCHEMA_AUTHORITY_SOURCE, DATA_OWNERS_GROUP, DATA_VIEWERS_GROUP,
+                    ISO_3166_ALPHA_2_CODE, LEGAL_TAG]
+    VALUES_FOR_TAGS = []
+    # composed, fixed values
+    ACL = {'owners': [DATA_OWNERS_GROUP], 'viewers': [DATA_VIEWERS_GROUP]}
+    LEGAL = {'legalTags': [LEGAL_TAG], 'otherRelevantDataCountries': [ISO_3166_ALPHA_2_CODE]}
+    UTF8 = 'utf-8'
+    # exclusions
+    EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State']
+    EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx']
+    #
+    UNIT = 'Unit'
+    SYMBOLS = [',', ';', '[', ']', '{', '}', '(', ')', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
+               "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…']
+    RX = '[' + re.escape(''.join(SYMBOLS)) + ']'
+
+    def __init__(self):
+        value = os.getenv('SRN_NAMESPACE')
+        if value is not None:
+            Constants.SRN_NAMESPACE_PREFIX_VALUE = value
+        value = os.getenv('SCHEMA_AUTHORITY_SOURCE')
+        if value is not None:
+            Constants.SCHEMA_AUTHORITY_SOURCE_VALUE = value
+        value = os.getenv('DATA_OWNERS_GROUP')
+        if value is not None:
+            Constants.DATA_OWNERS_GROUP_VALUE = value
+        value = os.getenv('DATA_VIEWERS_GROUP')
+        if value is not None:
+            Constants.DATA_VIEWERS_GROUP_VALUE = value
+        value = os.getenv('ISO_3166_ALPHA_2_CODE')
+        if value is not None:
+            Constants.ISO_3166_ALPHA_2_CODE_VALUE = value
+        value = os.getenv('LEGAL_TAG')
+        if value is not None:
+            Constants.LEGAL_TAG_VALUE = value
+        Constants.VALUES_FOR_TAGS = [Constants.SRN_NAMESPACE_PREFIX_VALUE, Constants.SCHEMA_AUTHORITY_SOURCE_VALUE,
+                                     Constants.DATA_OWNERS_GROUP_VALUE, Constants.DATA_VIEWERS_GROUP_VALUE,
+                                     Constants.ISO_3166_ALPHA_2_CODE_VALUE, Constants.LEGAL_TAG_VALUE]
+
+
+class WorkbookReader(object):
+    DEFAULT_HDR = ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1',
+                   'EffectiveDateTime_1', 'TerminationDateTime_1', 'ID',
+                   'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication', 'Revision']
+    DEFAULT_PRP = ['Name', 'AliasName', 'AliasNameTypeID', 'DefinitionOrganisationID',
+                   'EffectiveDateTime', 'TerminationDateTime', 'ID',
+                   'InactiveIndicator', 'Description', 'Code', 'AttributionAuthority', 'AttributionPublication',
+                   'AttributionRevision']
+    CODE = 9
+    ID = 6
+    NAME = 0
+
+    def __init__(self, file_path: str):
+        self.path = file_path
+        self.wb = None
+        self.entity = None
+        self.state = None
+        self.headers = None
+        self.header_set = None
+        self.table = None
+        self.read_by_file_path(file_path)
+
+    def read_by_file_path(self, file_path: str):
+        self.wb = openpyxl.load_workbook(filename=file_path, data_only=True)
+        self.entity = os.path.splitext(os.path.basename(file_path))[0]
+        self.state = os.path.basename(os.path.dirname(file_path))
+        self.headers = list()
+        self.header_set = set()
+        self.table = list()
+        look_up = dict()
+        for i, row in enumerate(self.wb.active):
+            if i == 0:
+                self.__create_columns_look_up(look_up, row)
+            else:
+                record = dict()
+                for cell in row:
+                    if cell.value is not None:
+                        col_name = look_up[cell.column].strip()
+                        self.header_set.add(col_name)
+                        record[col_name] = cell.value
+                if len(record) > 0:
+                    self.table.append(record)
+
+    def is_ok(self) -> bool:
+        ok = self.table is not None and len(self.table) > 0
+        return ok
+
+    @staticmethod
+    def __create_columns_look_up(look_up: dict, row: tuple):
+        for cell in row:
+            if cell.value is not None:
+                value = cell.value
+                if value in WorkbookReader.DEFAULT_HDR:
+                    i = WorkbookReader.DEFAULT_HDR.index(cell.value)
+                    value = WorkbookReader.DEFAULT_PRP[i]
+                look_up[value] = cell.column
+                look_up[cell.column] = value
+
+
+class ManifestGenerator(object):
+    def __init__(self):
+        Constants()  # initialize constants using the environment
+        self.entity = None
+        self.scanner = GitScanner()
+        self.data = self.scanner.data
+        self.process()
+        self.report()
+
+    def process(self):
+        for key, data in self.data.items():
+            d, folder = self.__get_folder_and_record(data)
+            if Constants.PATH in d:
+                print('Reading {}...'.format(os.path.basename(d[Constants.PATH])))
+                path = d[Constants.PATH]
+                date = d[Constants.DATE]
+                reader = WorkbookReader(file_path=path)
+                if reader.is_ok():
+                    self.entity = reader.entity
+                    fn = '{}{}'.format(reader.entity, Constants.JSON)
+                    m_file = os.path.join(Constants.MANIFESTS, Constants.REF_DATA, fn)
+                    self.__create_manifest_records(reader, m_file, date, d[Constants.SHA])
+                    print('Generated {}.'.format(os.path.basename(m_file)))
+                    d[Constants.MANIFEST] = m_file
+                else:
+                    print('No manifest created - empty workbook.')
+
+    def __create_manifest_records(self, reader: WorkbookReader, file_path: str, date: datetime, sha: str):
+        records = list()
+        for row in reader.table:
+            identity = self.__make_id(reader, row)
+            data = self.__create_data_block(row)
+            records.append(self.__create_manifest_record(reader.entity, identity, data, date, reader.path, sha))
+        records = self.__swap_placeholders(records)
+        self.__save_json(file_path, records)
+
+    @staticmethod
+    def __create_data_block(row: dict) -> dict:
+        result = dict()
+        for key, value in row.items():
+            if key not in Constants.EXCLUDED_COLUMNS:
+                if Constants.ARRAY in key:
+                    result[key.replace(Constants.ARRAY, '')] = ManifestGenerator.__extract_array_elements(value)
+                else:
+                    result[key] = value
+        return result
+
+    @staticmethod
+    def __extract_array_elements(value: str) -> list:
+        result = value.split(Constants.ARRAY_LIST_SEPARATOR)
+        return result
+
+    @staticmethod
+    def __create_manifest_record(kind: str, identity: str, data: dict, date: datetime, path: str, sha: str) -> dict:
+        t = date.isoformat() + 'Z'
+        manifest = {
+            'id': identity,
+            'kind': '{}:{}'.format(Constants.SCHEMA_AUTHORITY_SOURCE, kind),
+            'groupType': 'reference-data',
+            'acl': Constants.ACL,
+            'legal': Constants.LEGAL,
+            'resourceObjectCreationDateTime': t,
+            'resourceVersionCreationDateTime': t,
+            'source': 'Workbook {}; commit SHA {}.'.format(path, sha),
+            'data': data
+        }
+        return manifest
+
+    @staticmethod
+    def __make_id(reader: WorkbookReader, row: dict) -> str:
+        column = reader.DEFAULT_PRP[reader.ID]
+        is_unit = Constants.UNIT in reader.entity
+        id_candidate = row.get(column, row.get(column.lower()))
+        if id_candidate is None or is_unit:  # if is_unit take the code
+            id_candidate = row.get(reader.DEFAULT_PRP[reader.CODE],  # priority Code
+                                   row.get(reader.DEFAULT_PRP[reader.NAME], None))  # take Name
+        if id_candidate is None:
+            print('Error: workbook row did not yield an id: {}'.format(reader.entity))
+            exit(-1)
+        else:
+            proposed = id_candidate
+            id_candidate = ManifestGenerator.__make_id_make_storage_compliant(id_candidate, is_unit)
+            regex = '^[\\.\\w-]+$'
+            f = re.compile(regex)
+            matches = f.search(id_candidate) is not None
+            if not matches:
+                print('Error: Entity: {} invalid id; code: "{}"  generated id: "{}"'.format(reader.entity, proposed,
+                                                                                            id_candidate))
+                exit(-1)
+        return '{}:{}/{}:{}'.format(Constants.SRN_NAMESPACE_PREFIX, Constants.REF_DATA,
+                                    reader.entity.split('.')[0], id_candidate)
+
+    @staticmethod
+    def __make_id_make_storage_compliant(candidate: str, is_unit: bool) -> str:
+        value = candidate
+        if is_unit:
+            value = value.replace('%', 'percent')
+            value = value.replace('/', '-per-')
+            value = value.replace('[', '-').replace(']', '')
+            value = value.replace('(', '_').replace(')', '_')
+            value = value.replace(' ', '.')
+        else:
+            value = re.sub(Constants.RX, ' ', value)  # replace fancy symbols with blanks
+            value = value.replace('–', '-')  # pretty dash to simple dash
+            parts = value.split(' ')
+            for i, part in enumerate(parts):
+                parts[i] = part.title()
+            value = ''.join(parts)
+        return value
+
+    def report(self):
+        lines = list()
+        lines.append('# List of Reference Value Manifests')
+        lines.append('Last commit SHA on this branch "{}" `{}`.'.format(self.scanner.active_branch,
+                                                                        self.scanner.last_commit_sha))
+        lines.append('')
+        lines.append('')
+        header = ['Reference Value Type (Schema Version)', 'Source Folder', 'Commit SHA', 'Status', 'Workbook',
+                  'Manifest']
+        lines.append('|'.join(header))
+        separator = ['-----', '-----', '-----', '-----', '-----', '-----']
+        lines.append('|'.join(separator))
+        for key, data in self.data.items():
+            d, folder = self.__get_folder_and_record(data)
+            if d is not None:
+                if Constants.PATH in d:
+                    r_p = os.path.join('..', d[Constants.PATH])
+                    wb_link = '&rarr; [{}]({})'.format(key, r_p)
+                else:
+                    wb_link = 'Workbook path not found'
+                if Constants.MANIFEST in d:
+                    r_p = os.path.join('..', d[Constants.MANIFEST])
+                    k = os.path.basename(d[Constants.MANIFEST])
+                    mf_link = '&rarr; [{}]({})'.format(k, r_p)
+                else:
+                    mf_link = 'Empty workbook, no manifest file.'
+                parts = [key.replace('.xlsx', ''), folder,
+                         '`{}`'.format(d.get(Constants.SHA, 'SHA not found')),
+                         d.get(Constants.COMMIT, 'commit status not found'),
+                         wb_link, mf_link]
+                lines.append('|'.join(parts))
+        path = os.path.join(Constants.MANIFESTS, Constants.README)
+        self.__save_md(lines, path)
+
+    @staticmethod
+    def __get_folder_and_record(data):
+        if Constants.PUBLISHED in data:
+            d = data[Constants.PUBLISHED]
+            folder = Constants.PUBLISHED
+        elif Constants.AUTHORING in data:
+            d = data[Constants.AUTHORING]
+            folder = Constants.AUTHORING
+        else:
+            d = None
+            folder = None
+        return d, folder
+
+    @staticmethod
+    def __save_md(lines, path):
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding='utf-8') as text_file:
+            text_file.writelines('\n'.join(lines))
+
+    @staticmethod
+    def __save_json(path, records, sort_keys=False):
+        """Save a JSON schema to a file given as path"""
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
+            json.dump(records, text_file, sort_keys=sort_keys, indent=2)
+
+    @staticmethod
+    def __swap_placeholders(records: list) -> list:
+        serialized = json.dumps(records, indent=0)
+        for idx, tag in enumerate(Constants.TAGS_TO_SWAP):
+            swap = Constants.VALUES_FOR_TAGS[idx]
+            if tag != swap:
+                serialized = serialized.replace(tag, swap)
+        return json.loads(serialized)
+
+
+class GitScanner(object):
+    def __init__(self):
+        print('Scanning repository', end='')
+        self.data = dict()
+        self.repo = Repo()
+        self.last_commit_sha = self.repo.git.rev_parse(self.repo.head.object.hexsha, short=8)
+        self.active_branch = self.repo.active_branch
+        self.uncommitted = list()
+        for item in self.repo.index.diff(None):
+            self.uncommitted.append(item.a_path)
+
+        for (_path, _stage), entry in self.repo.index.entries.items():
+            folder, workbook = self.__get_folder_and_workbook(_path)
+            if folder and workbook and workbook not in Constants.EXCLUDED_WORKBOOKS:
+                print('.', end='')
+                data = self.data.get(workbook, dict())
+                data[folder] = dict()
+                if _path in self.uncommitted:
+                    status = 'Uncommitted changes'
+                else:
+                    status = 'Committed'
+                data[folder][Constants.COMMIT] = status
+                log = self.repo.git.log(_path)
+                if len(log) > 0:
+                    commit_id = self.repo.git.log(_path).splitlines()[0].split(' ')[-1]
+                    commit = self.repo.commit(commit_id)
+                    data[folder][Constants.DATE] = datetime.datetime.fromtimestamp(commit.committed_date)
+                    sha = self.repo.git.rev_parse(commit_id, short=8)
+                    data[folder][Constants.SHA] = sha
+                    data[folder][Constants.PATH] = _path
+                    self.data[workbook] = data
+        print('Finished scanning the repository.\n')
+
+    @staticmethod
+    def __get_folder_and_workbook(rel_path):
+        folder = None
+        workbook = None
+        if rel_path.endswith('.xlsx'):
+            folder = os.path.dirname(rel_path)
+            workbook = os.path.basename(rel_path)
+        return folder, workbook
+
+
+if __name__ == '__main__':
+    mg = ManifestGenerator()

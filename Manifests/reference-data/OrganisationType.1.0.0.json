@@ -1,0 +1,147 @@
+[
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/OrganisationType:OrganisationUnit",
+    "kind": "osdu:osdu:OrganisationType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Organisation Unit",
+      "Description": "Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit). ",
+      "AttributionAuthority": "OSDU"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/OrganisationType:GovernmentAgency",
+    "kind": "osdu:osdu:OrganisationType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Government Agency",
+      "Description": "An organization performing an official governmental function. \u00a0",
+      "AttributionAuthority": "OSDU"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/OrganisationType:AcademicInstitution",
+    "kind": "osdu:osdu:OrganisationType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Academic Institution",
+      "Description": "Institution of higher learning.",
+      "AttributionAuthority": "OSDU"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/OrganisationType:IndustryOrganization",
+    "kind": "osdu:osdu:OrganisationType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Industry Organization",
+      "Description": "Association of industry companies for benefit of common good.",
+      "AttributionAuthority": "OSDU"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/OrganisationType:Non-GovernmentalOrganization",
+    "kind": "osdu:osdu:OrganisationType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Non-governmental Organization",
+      "Description": "Not-for-profit private agency.",
+      "AttributionAuthority": "OSDU"
+    }
+  }
+]

@@ -1,0 +1,11 @@
+# Python virtualenv
+/venv/
+
+# PyCharm/IntellIJ
+.idea
+
+# cache
+/__pycache__/
+
+# Excel opened spreadsheet temporary files
+*/*/~$*.xls*

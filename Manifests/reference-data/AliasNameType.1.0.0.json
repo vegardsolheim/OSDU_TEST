@@ -1,0 +1,377 @@
+[
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/AliasNameType:RegulatoryIdentifier",
+    "kind": "osdu:osdu:AliasNameType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Regulatory Identifier ",
+      "Description": "The identifier assigned and used by the regulatory agency that permitted the facility (e.g. well, wellbore, completion).",
+      "AttributionAuthority": "OSDU"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/AliasNameType:CommonName",
+    "kind": "osdu:osdu:AliasNameType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Common Name",
+      "Description": "A common name by which a person, company, or other entity is known.",
+      "AttributionAuthority": "OSDU"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/AliasNameType:SubscriptionWellName",
+    "kind": "osdu:osdu:AliasNameType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Subscription Well Name",
+      "Description": "Well name supplied by subcription organisation. ",
+      "AttributionAuthority": "OSDU"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/AliasNameType:LeaseIdentifier",
+    "kind": "osdu:osdu:AliasNameType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Lease Identifier",
+      "Description": "A name usually associated with the lease or block, the leaseholder, or other entity associated with the lease.",
+      "AttributionAuthority": "OSDU"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/AliasNameType:LocalLanguageName",
+    "kind": "osdu:osdu:AliasNameType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Local Language Name",
+      "Description": "Local Language Name",
+      "AttributionAuthority": "OSDU"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/AliasNameType:PreferredName",
+    "kind": "osdu:osdu:AliasNameType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Preferred Name",
+      "Description": "Preferreed name assigned by the firm. ",
+      "AttributionAuthority": "OSDU"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/AliasNameType:RegulatoryName",
+    "kind": "osdu:osdu:AliasNameType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Regulatory Name",
+      "Description": "The name assigned and used by the regulatory agency that permitted the facility (e.g. well).",
+      "AttributionAuthority": "OSDU"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/AliasNameType:ShortName",
+    "kind": "osdu:osdu:AliasNameType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Short Name",
+      "AttributionAuthority": "OSDU"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/AliasNameType:UniqueIdentifier",
+    "kind": "osdu:osdu:AliasNameType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Unique Identifier",
+      "Description": "Unique company identifier tagged to an object throughout it's lifecycle. (e.g. well, wellbore) ",
+      "AttributionAuthority": "OSDU"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/AliasNameType:ProjectNumber",
+    "kind": "osdu:osdu:AliasNameType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Project Number",
+      "Description": "This is the number by which a project is known.",
+      "AttributionAuthority": "OSDU"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/AliasNameType:WellboreNumber",
+    "kind": "osdu:osdu:AliasNameType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Wellbore Number",
+      "AttributionAuthority": "OSDU"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/AliasNameType:IndustryName",
+    "kind": "osdu:osdu:AliasNameType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Industry Name",
+      "Description": "Name from industry standard register. ",
+      "AttributionAuthority": "OSDU"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/AliasNameType:IndustryCode",
+    "kind": "osdu:osdu:AliasNameType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Industry Code",
+      "Description": "Short identifier from industry standard register",
+      "AttributionAuthority": "OSDU"
+    }
+  }
+]
