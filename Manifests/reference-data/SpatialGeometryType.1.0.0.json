@@ -1,0 +1,226 @@
+[
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SpatialGeometryType:Point",
+    "kind": "osdu:osdu:SpatialGeometryType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Point",
+      "Description": "Point"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SpatialGeometryType:Multipoint",
+    "kind": "osdu:osdu:SpatialGeometryType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "MultiPoint",
+      "Description": "MultiPoint"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SpatialGeometryType:Line",
+    "kind": "osdu:osdu:SpatialGeometryType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Line",
+      "Description": "Line"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SpatialGeometryType:Multiline",
+    "kind": "osdu:osdu:SpatialGeometryType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "MultiLine",
+      "Description": "MultiLine"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SpatialGeometryType:MultilineSegment",
+    "kind": "osdu:osdu:SpatialGeometryType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "MultiLine Segment",
+      "Description": "Geometry PolylineSegment defines a homogeneous segment of a Geometry Polyline. Each Geometry PolylineSegment shall be in, at most, one Geometry Polyline (adapted from ISO/TC 211)."
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SpatialGeometryType:Ring",
+    "kind": "osdu:osdu:SpatialGeometryType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Ring",
+      "Description": "A Geometry Ring is a closed curve made of one or several Geometry Polylines connected in a cycle. The EndPoint of each Geometry Polyline in the sequence is the StartPoint of the next Geometry Polyline in the sequence (adapted from ISO/TC 211). Geometry Polylines in a Geometry Ring do not intersect each other."
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SpatialGeometryType:Polygon",
+    "kind": "osdu:osdu:SpatialGeometryType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Polygon",
+      "Description": "Polygon"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SpatialGeometryType:Multipolygon",
+    "kind": "osdu:osdu:SpatialGeometryType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "MultiPolygon",
+      "Description": "MultiPolygon"
+    }
+  }
+]

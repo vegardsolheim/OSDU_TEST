@@ -1,0 +1,118 @@
+[
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/ContractorType:Record",
+    "kind": "osdu:osdu:ContractorType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-29T18:23:11Z",
+    "resourceVersionCreationDateTime": "2020-09-29T18:23:11Z",
+    "source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA e0f7b7c5.",
+    "data": {
+      "Name": "Recording",
+      "Description": "Performs data acquistion",
+      "Code": "Record"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/ContractorType:Lineclear",
+    "kind": "osdu:osdu:ContractorType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-29T18:23:11Z",
+    "resourceVersionCreationDateTime": "2020-09-29T18:23:11Z",
+    "source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA e0f7b7c5.",
+    "data": {
+      "Name": "Line Clearing",
+      "Description": "Prepares onshore swath access",
+      "Code": "LineClear"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/ContractorType:Position",
+    "kind": "osdu:osdu:ContractorType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-29T18:23:11Z",
+    "resourceVersionCreationDateTime": "2020-09-29T18:23:11Z",
+    "source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA e0f7b7c5.",
+    "data": {
+      "Name": "Positioning",
+      "Description": "Establishes location of surface equipment",
+      "Code": "Position"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/ContractorType:Dataproc",
+    "kind": "osdu:osdu:ContractorType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-29T18:23:11Z",
+    "resourceVersionCreationDateTime": "2020-09-29T18:23:11Z",
+    "source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA e0f7b7c5.",
+    "data": {
+      "Name": "Data Processing",
+      "Description": "Transforms data",
+      "Code": "DataProc"
+    }
+  }
+]

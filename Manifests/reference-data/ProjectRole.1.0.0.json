@@ -1,0 +1,118 @@
+[
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/ProjectRole:Projmgr",
+    "kind": "osdu:osdu:ProjectRole.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-29T18:29:35Z",
+    "resourceVersionCreationDateTime": "2020-09-29T18:29:35Z",
+    "source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.",
+    "data": {
+      "Name": "Project Manager",
+      "Description": "Leads project on behalf of operator.",
+      "Code": "ProjMgr"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/ProjectRole:Partychief",
+    "kind": "osdu:osdu:ProjectRole.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-29T18:29:35Z",
+    "resourceVersionCreationDateTime": "2020-09-29T18:29:35Z",
+    "source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.",
+    "data": {
+      "Name": "Party Chief",
+      "Description": "Leads crew responsible for execution.",
+      "Code": "PartyChief"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/ProjectRole:Clientrep",
+    "kind": "osdu:osdu:ProjectRole.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-29T18:29:35Z",
+    "resourceVersionCreationDateTime": "2020-09-29T18:29:35Z",
+    "source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.",
+    "data": {
+      "Name": "Client Representative",
+      "Description": "Primary liason between contractor and operator.",
+      "Code": "ClientRep"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/ProjectRole:Snrobs",
+    "kind": "osdu:osdu:ProjectRole.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-09-29T18:29:35Z",
+    "resourceVersionCreationDateTime": "2020-09-29T18:29:35Z",
+    "source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.",
+    "data": {
+      "Name": "Senior Observer",
+      "Description": "Leads team responsible for recording (data acquisition).",
+      "Code": "SnrObs"
+    }
+  }
+]

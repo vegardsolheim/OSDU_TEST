@@ -1,0 +1,245 @@
+[
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/VelocityType:Rms",
+    "kind": "osdu:osdu:VelocityType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "RMS"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/VelocityType:Average",
+    "kind": "osdu:osdu:VelocityType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Average"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/VelocityType:Interval",
+    "kind": "osdu:osdu:VelocityType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Interval"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/VelocityType:Instantaneous",
+    "kind": "osdu:osdu:VelocityType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Instantaneous"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/VelocityType:Stacking",
+    "kind": "osdu:osdu:VelocityType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Stacking"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/VelocityType:Migration",
+    "kind": "osdu:osdu:VelocityType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Migration"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/VelocityType:Apparent",
+    "kind": "osdu:osdu:VelocityType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Apparent"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/VelocityType:Nmo",
+    "kind": "osdu:osdu:VelocityType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "NMO"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/VelocityType:Dix",
+    "kind": "osdu:osdu:VelocityType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Dix"
+    }
+  }
+]

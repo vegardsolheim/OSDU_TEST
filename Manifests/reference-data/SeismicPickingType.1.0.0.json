@@ -1,0 +1,137 @@
+[
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicPickingType:PrimarySeed",
+    "kind": "osdu:osdu:SeismicPickingType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Primary Seed"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicPickingType:InterpolatedSeed",
+    "kind": "osdu:osdu:SeismicPickingType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Interpolated Seed"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicPickingType:Autotracked",
+    "kind": "osdu:osdu:SeismicPickingType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Autotracked"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicPickingType:Mixed",
+    "kind": "osdu:osdu:SeismicPickingType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Mixed"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/SeismicPickingType:Manual",
+    "kind": "osdu:osdu:SeismicPickingType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Manual"
+    }
+  }
+]

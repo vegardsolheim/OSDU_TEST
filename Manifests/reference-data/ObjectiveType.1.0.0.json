@@ -1,0 +1,110 @@
+[
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/ObjectiveType:Stacking",
+    "kind": "osdu:osdu:ObjectiveType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Stacking"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/ObjectiveType:DepthMigration",
+    "kind": "osdu:osdu:ObjectiveType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Depth Migration"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/ObjectiveType:TimeMigration",
+    "kind": "osdu:osdu:ObjectiveType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Time Migration"
+    }
+  },
+  {
+    "id": "$$srn:NAMESPACE$$:reference-data/ObjectiveType:TimeDepthConversion",
+    "kind": "osdu:osdu:ObjectiveType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+    "source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "data": {
+      "Name": "Time Depth Conversion"
+    }
+  }
+]
