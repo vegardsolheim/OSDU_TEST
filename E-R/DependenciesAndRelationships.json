@@ -3260,6 +3260,20 @@
       },
       {
         "cardinality": "1",
+        "name": "ParentWellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentAssemblyID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "TubularAssemblyTypeID",
         "targetEntity": "TubularAssemblyType",
         "targetGroup": "reference-data",
@@ -3290,6 +3304,13 @@
         "cardinality": "1",
         "name": "LinerTypeID",
         "targetEntity": "LinerType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ActualIndicatorID",
+        "targetEntity": "ActualIndicatorType",
         "targetGroup": "reference-data",
         "type": "relation"
       }
@@ -3335,6 +3356,34 @@
       },
       {
         "cardinality": "1",
+        "name": "ParentWellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentAssemblyID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ManufacturerID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SectionTypeID",
+        "targetEntity": "SectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "TubularComponentTypeID",
         "targetEntity": "TubularComponentType",
         "targetGroup": "reference-data",
@@ -3344,6 +3393,13 @@
         "cardinality": "1",
         "name": "TubularComponentMaterialTypeID",
         "targetEntity": "MaterialType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentTubingGradeID",
+        "targetEntity": "TubularComponentGrade",
         "targetGroup": "reference-data",
         "type": "relation"
       },
