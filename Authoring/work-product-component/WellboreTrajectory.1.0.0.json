@@ -112,23 +112,10 @@
           "description": "Tie-point depth measured along the wellbore from the measurement reference datum to the survey station - where tie point is the place on the originating survey where the current survey intersect it.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
-        "SurveyPermanentDatumElevation": {
-          "type": "number",
-          "title": "Reported Survey Permanent datum elevation",
-          "description": "The reported elevation of the permanent datum. This should be the same as the well, but in rare cases it may be different.",
-          "x-osdu-frame-of-reference": "UOM:length"
-        },
-        "SurveyDatum": {
+        "VerticalMeasurementID": {
           "type": "string",
-          "title": "Reported Survey Datum",
-          "description": "The datum from which survey depths are measured. The point at which survey depth equals zero, e.g. Kelly bushing."
+          "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all marker measured depths of the wellbore marker Markers array."
         },
-        "SurveyDatumElevation": {
-          "type": "number",
-          "title": "Reported Survey Datum Elevation",
-          "description": "The elevation of the reported survey datum. \"In rare cases the survey datum is below the permanent datum (eg subsea wellhead), then to use a negative value for the elevation, because it is an elevation and not a depth for this property.\"",
-          "x-osdu-frame-of-reference": "UOM:length"
-        }
       },
       "required": [
         "WellboreID",
