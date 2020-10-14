@@ -222,16 +222,14 @@
             },
             "VerticalMeasurementID": {
               "type": "string",
-              "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all marker measured depths of the wellbore marker Markers array."
+              "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all survey stations measured depths."
             }
           },
           "required": [
             "WellboreID",
             "TopDepthMeasuredDepth",
             "BaseDepthMeasuredDepth",
-            "TieMeasuredDepth",
-            "SurveyPermanentDatumElevation",
-            "SurveyDatumElevation"
+            "VerticalMeasurementID"
           ]
         },
         {
