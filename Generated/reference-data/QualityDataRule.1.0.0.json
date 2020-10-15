@@ -114,6 +114,9 @@
     "data": {
       "allOf": [
         {
+          "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+        },
+        {
           "type": "object",
           "properties": {
             "ExternalRuleID": {
@@ -171,5 +174,9 @@
     "groupType",
     "legal"
   ],
-  "additionalProperties": false
+  "additionalProperties": false,
+  "x-osdu-governance-authorities": [
+    "srn:<namespace>:reference-data/OrganisationType:osdu"
+  ],
+  "x-osdu-governance-model": "LOCAL"
 }
