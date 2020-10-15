@@ -75,7 +75,7 @@
           "type": "string",
           "pattern": "^YES|NO$"
         },
-        "IsActive": {
+        "ActiveIndicator": {
           "description": "Indicates if the Assembly is activated or not",
           "type": "boolean"
         },
