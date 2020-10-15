@@ -51,7 +51,7 @@
           "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
           "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:ProjectedCRS.EPSG.32615:"
         },
-        "ActiveID": {
+        "ActiveIndicator": {
           "type": "boolean",
           "title": "Active Survey Indicator",
           "description": "A flag indicating if the survey is currently active or valid within his lifecycle stage, not necessarily the definitive survey."
