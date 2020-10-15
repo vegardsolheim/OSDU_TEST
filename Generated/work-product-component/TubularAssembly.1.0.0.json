@@ -122,12 +122,12 @@
         {
           "type": "object",
           "properties": {
-            "ParentWellboreId": {
+            "ParentWellboreID": {
               "type": "string",
               "description": "Identifier of the wellbore the Component is standing in.",
               "pattern": "^srn:<namespace>:master-data\\/Wellbore:[^:]+:[0-9]*$"
             },
-            "ParentAssemblyId": {
+            "ParentAssemblyID": {
               "type": "string",
               "description": "Optional - Identifier of the parent assembly (in case of side-track, multi-nesting,\u2026) - The Concentric Tubular model is used to identify the Assembly that an Assembly sits inside e.g. Surface Casing set inside Conductor, Tubing set inside Production Casing, a Bumper Spring set inside a Production Tubing Profile Nipple, Liner set inside Casing, etc. This is needed to enable a Digital Well Sketch application to understand relationships between Assemblies and their parent Wellbores.",
               "pattern": "^srn:<namespace>:work-product-component\\/TubularAssembly:[^:]+:[0-9]*$"
@@ -187,7 +187,7 @@
               "description": "Indicates if the Assembly is activated or not",
               "type": "boolean"
             },
-            "ActualIndicatorId": {
+            "ActualIndicatorID": {
               "description": "Id to the reference object that indicates if the Assembly is planned, concrete or any other relevant status.",
               "type": "string",
               "pattern": "^srn:<namespace>:reference-data\\/ActualIndicatorType:[^:]+:[0-9]*$"

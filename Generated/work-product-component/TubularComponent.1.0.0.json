@@ -122,12 +122,12 @@
         {
           "type": "object",
           "properties": {
-            "ParentWellboreId": {
+            "ParentWellboreID": {
               "type": "string",
               "description": "Identifier of the wellbore the Component is standing in.",
               "pattern": "^srn:<namespace>:master-data\\/Wellbore:[^:]+:[0-9]*$"
             },
-            "ParentAssemblyId": {
+            "ParentAssemblyID": {
               "type": "string",
               "description": "Identifier of the Assembly the component is taking part on.",
               "pattern": "^srn:<namespace>:work-product-component\\/TubularAssembly:[^:]+:[0-9]*$"
@@ -175,12 +175,12 @@
               "type": "number",
               "x-osdu-frame-of-reference": "UOM:length"
             },
-            "ManufacturerId": {
+            "ManufacturerID": {
               "type": "string",
               "description": "Unique identifier for the manufacturer of this equipment.",
               "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
             },
-            "SectionTypeId": {
+            "SectionTypeID": {
               "description": "Identifier of the Section Type.",
               "type": "string",
               "pattern": "^srn:<namespace>:reference-data\\/SectionType:[^:]+:[0-9]*$"
@@ -195,7 +195,7 @@
               "type": "string",
               "pattern": "^srn:<namespace>:reference-data\\/MaterialType:[^:]+:[0-9]*$"
             },
-            "TubularComponentTubingGradeId": {
+            "TubularComponentTubingGradeID": {
               "description": "Id of tubing grade - eg. the tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing.",
               "type": "string",
               "pattern": "^srn:<namespace>:reference-data\\/TubularComponentGrade:[^:]+:[0-9]*$"

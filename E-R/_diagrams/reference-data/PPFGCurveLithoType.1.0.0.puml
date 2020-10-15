@@ -7,17 +7,17 @@ skinparam class {
     BackgroundColor<<error>> Red
     packageStyle rectangle
 }
-package "ProjectType.1.0.0 Entity" <<rectangle>>
+package "PPFGCurveLithoType.1.0.0 Entity" <<rectangle>>
 {
-   class "ProjectType" <<reference-value>>
-   note top of "ProjectType" : Class evaluated\nin this E-R diagram
+   class "PPFGCurveLithoType" <<reference-value>>
+   note top of "PPFGCurveLithoType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
    class "Organisation" <<master-data>>
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
    "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
-   "ProjectType" *-- "1" "AbstractReferenceType" : "allOf"
+   "PPFGCurveLithoType" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

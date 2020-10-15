@@ -12,6 +12,7 @@ bha
 bicubic
 bioevent
 bipm
+bushing
 cdpx
 checkshot
 cmp
@@ -54,6 +55,7 @@ geojson
 grav
 greencyn
 grouptype
+gyroscopic
 hh24
 horz
 hti
@@ -65,6 +67,7 @@ inline
 inlines
 int32
 iogp
+iscwsa
 iso19111
 jaxis
 jcgm
@@ -90,6 +93,7 @@ northing
 noscale
 orthorhombic
 osdu
+owsg
 parameterization
 parameterized
 persistable
@@ -125,11 +129,14 @@ spline
 stringified
 superclass
 timestamp
+totco
 transect
 trilinear
 tti
 tubulars
 tvd
+tvdss
+twt
 uad
 uint
 underbalance

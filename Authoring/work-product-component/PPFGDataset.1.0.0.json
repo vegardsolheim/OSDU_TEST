@@ -24,28 +24,15 @@
           "pattern": "^srn:<namespace>:master-data\\/Wellbore:[^:]+:[0-9]*$",
           "description": "ID from the Wellbore where the PPFG Work Product Component was recorded"
         },
-        "PPFGHeaderDate": {
+        "RecordDate": {
           "type": "string",
-          "description": "Actual Date the PPFG's record was made",
+          "description": "The date that the PPFG data set was created by the PPFG practitioner or contractor",
           "format": "date-time"
         },
-        "PPFGHeaderName": {
-          "type": "string",
-          "description": "Actual Name of the PPFG dataset as recorded on field"
-        },
-        "PPFGCalculationVersion": {
-          "type": "string",
-          "description": "Version of the calculation PPFG dataset"
-        },
-        "PPFGContextTypeID": {
+        "ContextTypeID": {
           "type": "string",
           "pattern": "^srn:<namespace>:reference-data\\/PPFGContextType:[^:]+:[0-9]*$",
-          "description": "ID from the PPFGContextType that reflects the context of the PPFG acquired data (Pre-Drill, Post-Drill,...)"
-        },
-        "AuthorID": {
-          "description": "Name of the Team and/or Third Parties that worked on the calculation",
-          "type": "string",
-          "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
+          "description": "ID that reflects the context of the PPFG  data set, for example 'Pre-Drill' or 'Post-Drill'"
         },
         "ServiceCompanyID": {
           "description": "ID of the service Company that acquired the PPFG",
@@ -56,24 +43,43 @@
           "description": "Open comments from the calculation team",
           "type": "string"
         },
-        "PPFGDataProcessingTypeID": {
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/PPFGContextType:[^:]+:[0-9]*$",
-          "description": "ID from the PPFGDataProcessingType that reflects level of processing the PPFG dataset went through"
-        },
         "ReferenceWellTrajectoryID": {
           "type": "string",
           "pattern": "^srn:<namespace>:work-product-component\\/WellboreTrajectory:[^:]+:[0-9]*$",
           "description": "Id of the Reference WellTrajectory used for TVD's calculation"
         },
-        "ReferenceMD": {
-          "type": "number",
-          "description": "Reference Measured Depth used for TVD's calculation"
+        "OffsetWellboreIDs": {
+          "description": "IDs of the offset Wellbores included in the context and calculations of this PPFG data set",         
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^srn:<namespace>:master-data\\/Wellbore:[^:]+:[0-9]*$"
+            }
+         },
+        "PrimaryReferenceCurveID": {
+          "type": "string",
+          "description": "ID of the PPFG curve that is the primary reference or index. Derived from the PPFG curve ID "
+        },
+        "PrimaryReferenceType": {
+          "type": "string",
+          "description": "The type of the primary reference, for example 'TVDSS',  'MD' , 'TWT'"
+        },
+        "AbsentValueCharacters": {
+          "type": "string",
+          "description": "The characters that represent absent curve values in this data set, for example  '-999', 'NULL', '0', etc. Typically for legacy data "
         },
         "TectonicSetting": {
           "type": "string",
           "pattern": "^srn:<namespace>:reference-data\\/TectonicSettingType:[^:]+:[0-9]*$",
           "description": "Tectonic Scenario Setting for Planning and Pore Pressure Practitioners. Built into interpretive curves. Can be, for example 'Strike Slip'"
+        },
+        "GaugeType": {
+          "type": "string",
+          "description": "Free text to describe the type of gauge used for the pressure measurement"
+        },
+        "VerticalMeasurementID": {
+          "type": "string",
+          "description": "References an entry in the Vertical Measurement array for the Wellbore identified which defines the vertical reference pressure datum for the related PPFG curves in this data set. The pressure datum is used to calculate the average pressure gradient in"
         },
         "Curves": {
           "description": "Array of curve that constitutes the whole PPFG Dataset",
@@ -85,59 +91,52 @@
                 "description": "The ID of the PPFG Curve",
                 "type": "string"
               },
-              "PPFGCurve_MainFamilyID": {
+              "CurveName": {
+              "description": "The original or as supplied PPFG curve name. Intended to hold historical or legacy information",
+              "type": "string"
+              },
+              "CurveMainFamilyID": {
                 "type": "string",
-                "description": "ID of the Main Family Type - which is the Geological Physical Quantity measured - Pore Pressure",
+                "description": "ID of the Main Family Type of the PPFG quantity measured, for example 'Pore Pressure'. Primarily used for high level curve classification",
                 "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveMainFamily:[^:]+:[0-9]*$"
               },
-              "PPFGCurve_FamilyID": {
+              "CurveFamilyID": {
                 "type": "string",
-                "description": "ID of the PPFG Curve Family - which is the detailed Geological Physical Quantity Measured - such Pore Pressure in Shale",
+                "description": "ID of the PPFG Curve Family of the PPFG quantity measured, for example 'Pore Pressure from Corrected Drilling Exponent'. An individual curve that belongs to a Main Family",
                 "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveFamily:[^:]+:[0-9]*$"
               },
-              "PPFGCurve_FamilyMnemonicID": {
+              "CurveFamilyMnemonicID": {
                 "type": "string",
-                "description": "ID of the mnemonic of the CurveFamily - which is the value as received either from Raw Providers or from Internal Processing team to reflect the detailed quantity measured.",
+                "description": "ID of the mnemonic of the Curve Family which is the value as received either from external providers or from internal processing team, for example 'PP DxC'",
                 "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveMnemonic:[^:]+:[0-9]*$"
               },
-              "PPFGCurve_ProbabilityID": {
+              "CurveProbabilityID": {
                 "type": "string",
-                "description": "ID of the PPFG Curve probability - may be 'Most Likely Case'",
+                "description": "ID of the PPFG Curve probability, for example 'Most Likely Case' and 'P50'",
                 "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveProbability:[^:]+:[0-9]*$"
               },
-              "PPFGCurve_TransformModelTypeID": {
+              "CurveDataProcessingTypeID": {
+                "description": "IDs of the type and level of processing that has been applied to the curve. An array of curve processing operations that have been applied, for example 'Smoothed', 'Calibrated', etc",
+                "type": "array",
+                "items": {
+                    "type": "string",
+                    "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveProcessingType:[^:]+:[0-9]*$"
+                }
+              },
+              "CurveLithologyID": {
                 "type": "string",
-                "description": "ID to the name of the empirical calibrated model used for pressure calculation from a petrophysical curve (sonic or resistivity logs) - such as 'Eaton' and  'Bowers',... ",
+                "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveLithoType:[^:]+:[0-9]*$",
+                "description": "ID of the lithological unit represented by the curve"
+              },
+              "CurveTransformModelTypeID": {
+                "type": "string",
+                "description": "ID of the empirical calibrated model used for pressure calculations from a petrophysical curve (sonic or resistivity logs), for example 'Eaton' and  'Bowers',... ",
                 "pattern": "^srn:<namespace>:reference-data\\/PPFGCurveTransformModelType:[^:]+:[0-9]*$"
-              },
-              "CurveIndexDimensionTypeID": {
-                "type": "string",
-                "description": "ID to the object indicating reference index in length, time or perhaps even a (unitless) counter",
-                "pattern": "^srn:<namespace>:reference-data\\/CurveIndexDimensionType:[^:]+:[0-9]*$"
-              },
-              "GaugeType": {
-                "type": "string",
-                "description": "Free text to describe the type of gauge used for the pressure measurement"
-              },
-              "PressureDatum": {
-                "type": "number",
-                "description": "Reference used for Pressure Measurements.",
-                "x-osdu-frame-of-reference": "UOM:pressure"
-              },
-              "IndexUOM": {
-                "type": "string",
-                "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
-                "description": "Unit of Index [(m,ft,in,\u2026) - (s,min,hours) - counter]"
-              },
-              "StepIncrement": {
-                "type": "number",
-                "description": "Size (in index dimension) of the Step between two records - In some case, we may have irregular increments with depth records where this property is not applicable",
-                "x-osdu-frame-of-reference": "UOM_via_property:IndexUOM"
               },
               "CurveUOM": {
                 "type": "string",
                 "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
-                "description": "Unit of Measure of the Physical Quantity Measured by the curve"
+                "description": "Unit of Measure of the Physical Quantity Measured by the curve. An ID to relevant unit of measure reference"
               }
             }
           }

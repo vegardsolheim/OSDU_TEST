@@ -3,27 +3,27 @@
 
 [[_TOC_]]
 
-# ProjectType 
-Kind of business project, such as Seismic Acquisition, Seismic Processing, Seismic Interpretation.
+# PPFGCurveProcessingType 
+Describes the level of processing each PPFG curve went through
 * Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Authoring Schema ProjectType.1.0.0](../../Authoring/reference-data/ProjectType.1.0.0.json)
-* Link to &rarr; [Generated Schema ProjectType.1.0.0](../../Generated/reference-data/ProjectType.1.0.0.json)
+* Link to &rarr; [Authoring Schema PPFGCurveProcessingType.1.0.0](../../Authoring/reference-data/PPFGCurveProcessingType.1.0.0.json)
+* Link to &rarr; [Generated Schema PPFGCurveProcessingType.1.0.0](../../Generated/reference-data/PPFGCurveProcessingType.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ProjectType Properties (Version 1.0.0)
+## Table of PPFGCurveProcessingType Properties (Version 1.0.0)
  
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
-id &rarr; [ProjectType](ProjectType.1.0.0.md)| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|^srn:&lt;namespace&gt;:reference-data\/ProjectType:[^:]+$ &rarr; [ProjectType](ProjectType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|srn:<namespace>:reference-data/ProjectType:836868dd-00c3-5bfb-ac1e-4d63b09a782a
-kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.|^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|namespace:osdu:ProjectType:2.7.112
+id &rarr; [PPFGCurveProcessingType](PPFGCurveProcessingType.1.0.0.md)| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|^srn:&lt;namespace&gt;:reference-data\/PPFGCurveProcessingType:[^:]+$ &rarr; [PPFGCurveProcessingType](PPFGCurveProcessingType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|srn:<namespace>:reference-data/PPFGCurveProcessingType:3d63af4d-da7c-5aaa-a44a-034b11b989e5
+kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.|^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|namespace:osdu:PPFGCurveProcessingType:2.7.112
 groupType| |const string|required|Group Type|The OSDU group-type assigned to this resource object.|reference-data|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|reference-data
 version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|1562066009929332
 acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|^[a-zA-Z0-9_+&*-]+(?:\.[a-zA-Z0-9_+&*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 acl.viewers[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Viewers|The list of viewers to which this data record is accessible/visible/discoverable formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|^[a-zA-Z0-9_+&*-]+(?:\.[a-zA-Z0-9_+&*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-legal.legaltags[]|[AbstractLegalTags.1.0.0](../abstract/AbstractLegalTags.1.0.0.md)|string|optional|Legal Tags|The list of legal tags, which resolve to legal properties (like country of origin, export classification code, etc.) and rules with the help of the Compliance Service.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-legal.otherRelevantDataCountries[]|[AbstractLegalTags.1.0.0](../abstract/AbstractLegalTags.1.0.0.md)|string|required|Other Relevant Data Countries|The list of other relevant data countries as an array of two-letter country codes, see https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2.|^[A-Z]{2,2}$|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+legal.legaltags[]|[AbstractLegalTags.1.0.0](../abstract/AbstractLegalTags.1.0.0.md)|string|required|Legal Tags|The list of legal tags, which resolve to legal properties (like country of origin, export classification code, etc.) and rules with the help of the Compliance Service.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+legal.otherRelevantDataCountries[]|[AbstractLegalTags.1.0.0](../abstract/AbstractLegalTags.1.0.0.md)|string|required|Other Relevant Data Countries|The list of other relevant data countries as an array of two-letter country codes, see https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2.|^[A-Z]{2}$|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 legal.status &rarr; [LegalStatus](LegalStatus.1.0.0.md)|[AbstractLegalTags.1.0.0](../abstract/AbstractLegalTags.1.0.0.md)|string|optional|Legal Status|The legal status. Set by the system after evaluation against the compliance rules associated with the "legaltags" using the Compliance Service.|^srn:&lt;namespace&gt;:reference-data\/LegalStatus:[^:]+:[0-9]*$ &rarr; [LegalStatus](LegalStatus.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 resourceHomeRegionID &rarr; [OSDURegion](OSDURegion.1.0.0.md)| |string|optional|Resource Home Region ID|The name of the home [cloud environment] region for this OSDU resource object.|^srn:&lt;namespace&gt;:reference-data\/OSDURegion:[^:]+:[0-9]*$ &rarr; [OSDURegion](OSDURegion.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 resourceHostRegionIDs[] &rarr; [OSDURegion](OSDURegion.1.0.0.md)| |string|optional|Resource Host Region ID|The name of the host [cloud environment] region(s) for this OSDU resource object.|^srn:&lt;namespace&gt;:reference-data\/OSDURegion:[^:]+:[0-9]*$ &rarr; [OSDURegion](OSDURegion.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
@@ -57,7 +57,7 @@ existenceKind &rarr; [ExistenceKind](ExistenceKind.1.0.0.md)| |string|optional|E
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ProjectType Data Properties (Version 1.0.0)
+## Table of PPFGCurveProcessingType Data Properties (Version 1.0.0)
 
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
@@ -77,26 +77,10 @@ data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractRefer
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-
-# Reference Values for ProjectType.1.0.0
-
-
-Status: Published
-
-
-Name|Description
------|-----
-Seismic Acquisition|A type of business project that deploys resources to the field to record seismic data.
-Seismic Processing|A type of business project which manages the creation of processed seismic work products.
-Seismic 3D Interpretation|A collection of trace datasets with a common bin grid that are important for interpretation and which may capture the archiving of a master or authorized project activity.
-Seismic 2D Interpretation|A collection of logical processed lines and associated trace datasets that represent an important and uniform set for interpretation and which may capture the archiving of a master or authorized project activity.
  
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+# E-R Diagram PPFGCurveProcessingType
  
- 
-# E-R Diagram ProjectType
- 
-![ProjectType.1.0.0](../_diagrams/reference-data/ProjectType.1.0.0.png)
+![PPFGCurveProcessingType.1.0.0](../_diagrams/reference-data/PPFGCurveProcessingType.1.0.0.png)
  
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

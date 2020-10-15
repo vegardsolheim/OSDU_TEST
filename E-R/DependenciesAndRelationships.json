@@ -1979,6 +1979,22 @@
       }
     ]
   },
+  "PPFGCurveLithoType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "PPFGCurveLithoType",
+    "group": "reference-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "PPFGCurveMainFamily.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -2027,11 +2043,11 @@
       }
     ]
   },
-  "PPFGCurveTransformModelType.1.0.0": {
+  "PPFGCurveProcessingType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
     ],
-    "entity_name": "PPFGCurveTransformModelType",
+    "entity_name": "PPFGCurveProcessingType",
     "group": "reference-data",
     "relations": [
       {
@@ -2043,11 +2059,11 @@
       }
     ]
   },
-  "PPFGDataProcessingType.1.0.0": {
+  "PPFGCurveTransformModelType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
     ],
-    "entity_name": "PPFGDataProcessingType",
+    "entity_name": "PPFGCurveTransformModelType",
     "group": "reference-data",
     "relations": [
       {
@@ -2097,16 +2113,9 @@
       },
       {
         "cardinality": "1",
-        "name": "PPFGContextTypeID",
+        "name": "ContextTypeID",
         "targetEntity": "PPFGContextType",
         "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "AuthorID",
-        "targetEntity": "Organisation",
-        "targetGroup": "master-data",
         "type": "relation"
       },
       {
@@ -2118,13 +2127,6 @@
       },
       {
         "cardinality": "1",
-        "name": "PPFGDataProcessingTypeID",
-        "targetEntity": "PPFGContextType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
         "name": "ReferenceWellTrajectoryID",
         "targetEntity": "WellboreTrajectory",
         "targetGroup": "work-product-component",
@@ -2132,43 +2134,50 @@
       },
       {
         "cardinality": "*",
-        "name": "Curves.PPFGCurve_MainFamilyID",
+        "name": "Curves.CurveMainFamilyID",
         "targetEntity": "PPFGCurveMainFamily",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "Curves.PPFGCurve_FamilyID",
+        "name": "Curves.CurveFamilyID",
         "targetEntity": "PPFGCurveFamily",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "Curves.PPFGCurve_FamilyMnemonicID",
+        "name": "Curves.CurveFamilyMnemonicID",
         "targetEntity": "PPFGCurveMnemonic",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "Curves.PPFGCurve_ProbabilityID",
+        "name": "Curves.CurveProbabilityID",
         "targetEntity": "PPFGCurveProbability",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "Curves.PPFGCurve_TransformModelTypeID",
-        "targetEntity": "PPFGCurveTransformModelType",
+        "name": "Curves.CurveDataProcessingTypeID",
+        "targetEntity": "PPFGCurveProcessingType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "Curves.CurveIndexDimensionTypeID",
-        "targetEntity": "CurveIndexDimensionType",
+        "name": "Curves.CurveLithologyID",
+        "targetEntity": "PPFGCurveLithoType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Curves.CurveTransformModelTypeID",
+        "targetEntity": "PPFGCurveTransformModelType",
         "targetGroup": "reference-data",
         "type": "relation"
       }
@@ -3251,6 +3260,20 @@
       },
       {
         "cardinality": "1",
+        "name": "ParentWellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentAssemblyID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "TubularAssemblyTypeID",
         "targetEntity": "TubularAssemblyType",
         "targetGroup": "reference-data",
@@ -3281,6 +3304,13 @@
         "cardinality": "1",
         "name": "LinerTypeID",
         "targetEntity": "LinerType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ActualIndicatorID",
+        "targetEntity": "ActualIndicatorType",
         "targetGroup": "reference-data",
         "type": "relation"
       }
@@ -3326,6 +3356,34 @@
       },
       {
         "cardinality": "1",
+        "name": "ParentWellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentAssemblyID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ManufacturerID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SectionTypeID",
+        "targetEntity": "SectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "TubularComponentTypeID",
         "targetEntity": "TubularComponentType",
         "targetGroup": "reference-data",
@@ -3335,6 +3393,13 @@
         "cardinality": "1",
         "name": "TubularComponentMaterialTypeID",
         "targetEntity": "MaterialType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularComponentTubingGradeID",
+        "targetEntity": "TubularComponentGrade",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -3940,8 +4005,15 @@
       },
       {
         "cardinality": "1",
-        "name": "TopDepthMDUnitID",
-        "targetEntity": "UnitOfMeasure",
+        "name": "ProjectedCRSID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "GeographicCRSID",
+        "targetEntity": "CoordinateReferenceSystem",
         "targetGroup": "reference-data",
         "type": "relation"
       }

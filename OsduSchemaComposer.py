@@ -1311,7 +1311,10 @@ class OsduSchemaComposer(object):
         if isinstance(raw, dict):
             if Constants.D_REF in raw:
                 self.__process_d_ref(cardinality, my_dependencies, my_relations, raw, root)
-            elif Constants.PATTERN in raw and root.endswith('ID'):
+            elif Constants.PATTERN in raw and root.lower().endswith('id'):
+                if not root.endswith('ID'):
+                    Logger.log_error_or_warning(
+                        'Warning: Non OSDU standard, property should end with ID: {}'.format(root))
                 self.__process_pattern(cardinality, my_relations, raw, root)
             else:
                 self.__process_items_and_properties(array, my_dependencies, my_relations, raw, root)

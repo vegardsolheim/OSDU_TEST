@@ -3,21 +3,21 @@
 
 [[_TOC_]]
 
-# PPFGDataProcessingType 
-Describes the level of processing the whole PPFG dataset went through
+# PPFGCurveLithoType 
+Reflects the lithological unit a PPFG curve is representing
 * Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Authoring Schema PPFGDataProcessingType.1.0.0](../../Authoring/reference-data/PPFGDataProcessingType.1.0.0.json)
-* Link to &rarr; [Generated Schema PPFGDataProcessingType.1.0.0](../../Generated/reference-data/PPFGDataProcessingType.1.0.0.json)
+* Link to &rarr; [Authoring Schema PPFGCurveLithoType.1.0.0](../../Authoring/reference-data/PPFGCurveLithoType.1.0.0.json)
+* Link to &rarr; [Generated Schema PPFGCurveLithoType.1.0.0](../../Generated/reference-data/PPFGCurveLithoType.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of PPFGDataProcessingType Properties (Version 1.0.0)
+## Table of PPFGCurveLithoType Properties (Version 1.0.0)
  
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
-id &rarr; [PPFGDataProcessingType](PPFGDataProcessingType.1.0.0.md)| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|^srn:&lt;namespace&gt;:reference-data\/PPFGDataProcessingType:[^:]+$ &rarr; [PPFGDataProcessingType](PPFGDataProcessingType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|srn:<namespace>:reference-data/PPFGDataProcessingType:08d7b6e4-0dd9-5bee-86c7-a098b03e4cba
-kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.|^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|namespace:osdu:PPFGDataProcessingType:2.7.112
+id &rarr; [PPFGCurveLithoType](PPFGCurveLithoType.1.0.0.md)| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|^srn:&lt;namespace&gt;:reference-data\/PPFGCurveLithoType:[^:]+$ &rarr; [PPFGCurveLithoType](PPFGCurveLithoType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|srn:<namespace>:reference-data/PPFGCurveLithoType:be213411-b462-5eae-90dc-93545f33d002
+kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.|^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|namespace:osdu:PPFGCurveLithoType:2.7.112
 groupType| |const string|required|Group Type|The OSDU group-type assigned to this resource object.|reference-data|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|reference-data
 version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|1562066009929332
 acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|^[a-zA-Z0-9_+&*-]+(?:\.[a-zA-Z0-9_+&*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
@@ -57,7 +57,7 @@ existenceKind &rarr; [ExistenceKind](ExistenceKind.1.0.0.md)| |string|optional|E
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PPFGDataProcessingType Data Properties (Version 1.0.0)
+## Table of PPFGCurveLithoType Data Properties (Version 1.0.0)
 
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
@@ -78,9 +78,9 @@ data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractRefer
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
-# E-R Diagram PPFGDataProcessingType
+# E-R Diagram PPFGCurveLithoType
  
-![PPFGDataProcessingType.1.0.0](../_diagrams/reference-data/PPFGDataProcessingType.1.0.0.png)
+![PPFGCurveLithoType.1.0.0](../_diagrams/reference-data/PPFGCurveLithoType.1.0.0.png)
  
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
