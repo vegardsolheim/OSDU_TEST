@@ -597,8 +597,8 @@ class Report(object):
             how = 'included by'
         elif entity_name == target:
             how = 'referred to by'
-        if how is not None:
-            md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(other_entity)
+        md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(other_entity)
+        if how is not None and md_file is not None:
             rel_path = pathlib.Path(Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix()
             if cardinality == '*':
                 what = 'many (as array)'
