@@ -22,6 +22,23 @@ TerminationDateTime| |string|optional|Termination Date Time|The data and time wh
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# AbstractAliasNames.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityNameAlias | many (as array)
+included by | [AbstractProject.1.0.0](AbstractProject.1.0.0.md) | ProjectNames | many (as array)
+included by | [AbstractReferenceType.1.0.0](AbstractReferenceType.1.0.0.md) | NameAlias | many (as array)
+included by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | BasinNameAlias | many (as array)
+included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | FieldNameAlias | many (as array)
+included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | GeoPoliticalEntityNameAlias | many (as array)
+included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | OrganisationNameAlias | many (as array)
+included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | PlayNameAlias | many (as array)
+included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | ProspectNameAlias | many (as array)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram AbstractAliasNames
  

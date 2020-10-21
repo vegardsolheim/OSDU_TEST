@@ -27,6 +27,17 @@ GeoTypeID &rarr; [ProspectType](../reference-data/ProspectType.1.0.0.md)|[Abstra
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# AbstractGeoContext.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | GeoContexts | many (as array)
+included by | [AbstractProject.1.0.0](AbstractProject.1.0.0.md) | GeoContexts | many (as array)
+included by | [AbstractWorkProductComponent.1.0.0](AbstractWorkProductComponent.1.0.0.md) | GeoContexts | many (as array)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram AbstractGeoContext
  

@@ -19,6 +19,15 @@ GeoTypeID| |const string|optional|Geo Type Id|The fixed type 'Field' for this Ab
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# AbstractGeoFieldContext.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+included by | [AbstractGeoContext.1.0.0](AbstractGeoContext.1.0.0.md) | oneOf | one
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram AbstractGeoFieldContext
  

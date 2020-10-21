@@ -21,6 +21,15 @@ DataRules[].DataRuleRunStatus| |boolean|optional|Data Rule Run Status|True if da
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# AbstractBusinessRule.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+included by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | BusinessRules | one
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram AbstractBusinessRule
  

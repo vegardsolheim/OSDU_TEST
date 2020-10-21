@@ -19,6 +19,15 @@ y| |number|optional|Y|y is Northing or Latitude.|(No pattern)|(No format)|(No fr
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# AbstractCoordinates.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+included by | [AbstractBinGrid.1.0.0](AbstractBinGrid.1.0.0.md) | ABCDBinGridLocalCoordinates | many (as array)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram AbstractCoordinates
  
