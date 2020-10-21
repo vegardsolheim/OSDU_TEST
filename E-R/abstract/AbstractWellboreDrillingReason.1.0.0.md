@@ -20,6 +20,15 @@ TerminationDateTime| |string|optional|Termination Date Time|The date and time at
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# AbstractWellboreDrillingReason.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | DrillingReason | many (as array)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram AbstractWellboreDrillingReason
  

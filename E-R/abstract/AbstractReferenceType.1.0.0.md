@@ -30,6 +30,123 @@ AttributionRevision| |string|optional|Attribution Revision|The distinct instance
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# AbstractReferenceType.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+included by | [ActivityType.1.0.0](../reference-data/ActivityType.1.0.0.md) | allOf | one
+included by | [ActualIndicatorType.1.0.0](../reference-data/ActualIndicatorType.1.0.0.md) | allOf | one
+included by | [AgreementType.1.0.0](../reference-data/AgreementType.1.0.0.md) | allOf | one
+included by | [AliasNameType.1.0.0](../reference-data/AliasNameType.1.0.0.md) | allOf | one
+included by | [AliasNameTypeClass.1.0.0](../reference-data/AliasNameTypeClass.1.0.0.md) | allOf | one
+included by | [AnisotropyType.1.0.0](../reference-data/AnisotropyType.1.0.0.md) | allOf | one
+included by | [ArtefactRole.1.0.0](../reference-data/ArtefactRole.1.0.0.md) | allOf | one
+included by | [ArtificialLiftType.1.0.0](../reference-data/ArtificialLiftType.1.0.0.md) | allOf | one
+included by | [AzimuthReferenceType.1.0.0](../reference-data/AzimuthReferenceType.1.0.0.md) | allOf | one
+included by | [BasinType.1.0.0](../reference-data/BasinType.1.0.0.md) | allOf | one
+included by | [BinGridDefinitionMethodType.1.0.0](../reference-data/BinGridDefinitionMethodType.1.0.0.md) | allOf | one
+included by | [CalculationMethodType.1.0.0](../reference-data/CalculationMethodType.1.0.0.md) | allOf | one
+included by | [CompressionMethodType.1.0.0](../reference-data/CompressionMethodType.1.0.0.md) | allOf | one
+included by | [ContractorType.1.0.0](../reference-data/ContractorType.1.0.0.md) | allOf | one
+included by | [CoordinateReferenceSystem.1.0.0](../reference-data/CoordinateReferenceSystem.1.0.0.md) | allOf | one
+included by | [CoordinateTransformation.1.0.0](../reference-data/CoordinateTransformation.1.0.0.md) | allOf | one
+included by | [Currency.1.0.0](../reference-data/Currency.1.0.0.md) | allOf | one
+included by | [CurveIndexDimensionType.1.0.0](../reference-data/CurveIndexDimensionType.1.0.0.md) | allOf | one
+included by | [DimensionType.1.0.0](../reference-data/DimensionType.1.0.0.md) | allOf | one
+included by | [DiscretizationSchemeType.1.0.0](../reference-data/DiscretizationSchemeType.1.0.0.md) | allOf | one
+included by | [DocumentType.1.0.0](../reference-data/DocumentType.1.0.0.md) | allOf | one
+included by | [DrillingReasonType.1.0.0](../reference-data/DrillingReasonType.1.0.0.md) | allOf | one
+included by | [EncodingFormatType.1.0.0](../reference-data/EncodingFormatType.1.0.0.md) | allOf | one
+included by | [ExistenceKind.1.0.0](../reference-data/ExistenceKind.1.0.0.md) | allOf | one
+included by | [FacilityEventType.1.0.0](../reference-data/FacilityEventType.1.0.0.md) | allOf | one
+included by | [FacilityStateType.1.0.0](../reference-data/FacilityStateType.1.0.0.md) | allOf | one
+included by | [FacilityType.1.0.0](../reference-data/FacilityType.1.0.0.md) | allOf | one
+included by | [FeatureType.1.0.0](../reference-data/FeatureType.1.0.0.md) | allOf | one
+included by | [GeoPoliticalEntityType.1.0.0](../reference-data/GeoPoliticalEntityType.1.0.0.md) | allOf | one
+included by | [GeologicalFormation.1.0.0](../reference-data/GeologicalFormation.1.0.0.md) | allOf | one
+included by | [HeaderKeyName.1.0.0](../reference-data/HeaderKeyName.1.0.0.md) | allOf | one
+included by | [InterpolationMethod.1.0.0](../reference-data/InterpolationMethod.1.0.0.md) | allOf | one
+included by | [LegalStatus.1.0.0](../reference-data/LegalStatus.1.0.0.md) | allOf | one
+included by | [LicenseState.1.0.0](../reference-data/LicenseState.1.0.0.md) | allOf | one
+included by | [LineageRelationshipType.1.0.0](../reference-data/LineageRelationshipType.1.0.0.md) | allOf | one
+included by | [LinerType.1.0.0](../reference-data/LinerType.1.0.0.md) | allOf | one
+included by | [LogCurveBusinessValue.1.0.0](../reference-data/LogCurveBusinessValue.1.0.0.md) | allOf | one
+included by | [LogCurveFamily.1.0.0](../reference-data/LogCurveFamily.1.0.0.md) | allOf | one
+included by | [LogCurveMainFamily.1.0.0](../reference-data/LogCurveMainFamily.1.0.0.md) | allOf | one
+included by | [LogCurveType.1.0.0](../reference-data/LogCurveType.1.0.0.md) | allOf | one
+included by | [LogType.1.0.0](../reference-data/LogType.1.0.0.md) | allOf | one
+included by | [MarkerType.1.0.0](../reference-data/MarkerType.1.0.0.md) | allOf | one
+included by | [MaterialType.1.0.0](../reference-data/MaterialType.1.0.0.md) | allOf | one
+included by | [OSDURegion.1.0.0](../reference-data/OSDURegion.1.0.0.md) | allOf | one
+included by | [ObjectiveType.1.0.0](../reference-data/ObjectiveType.1.0.0.md) | allOf | one
+included by | [ObligationType.1.0.0](../reference-data/ObligationType.1.0.0.md) | allOf | one
+included by | [OperatingEnvironment.1.0.0](../reference-data/OperatingEnvironment.1.0.0.md) | allOf | one
+included by | [OrganisationType.1.0.0](../reference-data/OrganisationType.1.0.0.md) | allOf | one
+included by | [OsduJsonExtensions.1.0.0](../reference-data/OsduJsonExtensions.1.0.0.md) | allOf | one
+included by | [PPFGContextType.1.0.0](../reference-data/PPFGContextType.1.0.0.md) | allOf | one
+included by | [PPFGCurveFamily.1.0.0](../reference-data/PPFGCurveFamily.1.0.0.md) | allOf | one
+included by | [PPFGCurveLithoType.1.0.0](../reference-data/PPFGCurveLithoType.1.0.0.md) | allOf | one
+included by | [PPFGCurveMainFamily.1.0.0](../reference-data/PPFGCurveMainFamily.1.0.0.md) | allOf | one
+included by | [PPFGCurveMnemonic.1.0.0](../reference-data/PPFGCurveMnemonic.1.0.0.md) | allOf | one
+included by | [PPFGCurveProbability.1.0.0](../reference-data/PPFGCurveProbability.1.0.0.md) | allOf | one
+included by | [PPFGCurveProcessingType.1.0.0](../reference-data/PPFGCurveProcessingType.1.0.0.md) | allOf | one
+included by | [PPFGCurveTransformModelType.1.0.0](../reference-data/PPFGCurveTransformModelType.1.0.0.md) | allOf | one
+included by | [ParameterType.1.0.0](../reference-data/ParameterType.1.0.0.md) | allOf | one
+included by | [PetroleumSystemElementType.1.0.0](../reference-data/PetroleumSystemElementType.1.0.0.md) | allOf | one
+included by | [PlayType.1.0.0](../reference-data/PlayType.1.0.0.md) | allOf | one
+included by | [ProcessingParameterType.1.0.0](../reference-data/ProcessingParameterType.1.0.0.md) | allOf | one
+included by | [ProjectRole.1.0.0](../reference-data/ProjectRole.1.0.0.md) | allOf | one
+included by | [ProjectStateType.1.0.0](../reference-data/ProjectStateType.1.0.0.md) | allOf | one
+included by | [PropertyFieldRepresentationType.1.0.0](../reference-data/PropertyFieldRepresentationType.1.0.0.md) | allOf | one
+included by | [PropertyNameType.1.0.0](../reference-data/PropertyNameType.1.0.0.md) | allOf | one
+included by | [ProspectType.1.0.0](../reference-data/ProspectType.1.0.0.md) | allOf | one
+included by | [QualitativeSpatialAccuracyType.1.0.0](../reference-data/QualitativeSpatialAccuracyType.1.0.0.md) | allOf | one
+included by | [QualityDataRule.1.0.0](../reference-data/QualityDataRule.1.0.0.md) | allOf | one
+included by | [QuantitativeAccuracyBand.1.0.0](../reference-data/QuantitativeAccuracyBand.1.0.0.md) | allOf | one
+included by | [ResourceCurationStatus.1.0.0](../reference-data/ResourceCurationStatus.1.0.0.md) | allOf | one
+included by | [ResourceLifecycleStatus.1.0.0](../reference-data/ResourceLifecycleStatus.1.0.0.md) | allOf | one
+included by | [ResourceSecurityClassification.1.0.0](../reference-data/ResourceSecurityClassification.1.0.0.md) | allOf | one
+included by | [SchemaFormatType.1.0.0](../reference-data/SchemaFormatType.1.0.0.md) | allOf | one
+included by | [SectionType.1.0.0](../reference-data/SectionType.1.0.0.md) | allOf | one
+included by | [SeismicAttributeType.1.0.0](../reference-data/SeismicAttributeType.1.0.0.md) | allOf | one
+included by | [SeismicBinGridType.1.0.0](../reference-data/SeismicBinGridType.1.0.0.md) | allOf | one
+included by | [SeismicDomainType.1.0.0](../reference-data/SeismicDomainType.1.0.0.md) | allOf | one
+included by | [SeismicEnergySourceType.1.0.0](../reference-data/SeismicEnergySourceType.1.0.0.md) | allOf | one
+included by | [SeismicFaultType.1.0.0](../reference-data/SeismicFaultType.1.0.0.md) | allOf | one
+included by | [SeismicFilteringType.1.0.0](../reference-data/SeismicFilteringType.1.0.0.md) | allOf | one
+included by | [SeismicGeometryType.1.0.0](../reference-data/SeismicGeometryType.1.0.0.md) | allOf | one
+included by | [SeismicHorizonType.1.0.0](../reference-data/SeismicHorizonType.1.0.0.md) | allOf | one
+included by | [SeismicMigrationType.1.0.0](../reference-data/SeismicMigrationType.1.0.0.md) | allOf | one
+included by | [SeismicPickingType.1.0.0](../reference-data/SeismicPickingType.1.0.0.md) | allOf | one
+included by | [SeismicProcessingStageType.1.0.0](../reference-data/SeismicProcessingStageType.1.0.0.md) | allOf | one
+included by | [SeismicStackingType.1.0.0](../reference-data/SeismicStackingType.1.0.0.md) | allOf | one
+included by | [SeismicTraceDataDimensionalityType.1.0.0](../reference-data/SeismicTraceDataDimensionalityType.1.0.0.md) | allOf | one
+included by | [SeismicWaveType.1.0.0](../reference-data/SeismicWaveType.1.0.0.md) | allOf | one
+included by | [SpatialGeometryType.1.0.0](../reference-data/SpatialGeometryType.1.0.0.md) | allOf | one
+included by | [SpatialParameterType.1.0.0](../reference-data/SpatialParameterType.1.0.0.md) | allOf | one
+included by | [StringClass.1.0.0](../reference-data/StringClass.1.0.0.md) | allOf | one
+included by | [TectonicSettingType.1.0.0](../reference-data/TectonicSettingType.1.0.0.md) | allOf | one
+included by | [TubularAssemblyType.1.0.0](../reference-data/TubularAssemblyType.1.0.0.md) | allOf | one
+included by | [TubularComponentConnectionType.1.0.0](../reference-data/TubularComponentConnectionType.1.0.0.md) | allOf | one
+included by | [TubularComponentGrade.1.0.0](../reference-data/TubularComponentGrade.1.0.0.md) | allOf | one
+included by | [TubularComponentPinBoxType.1.0.0](../reference-data/TubularComponentPinBoxType.1.0.0.md) | allOf | one
+included by | [TubularComponentType.1.0.0](../reference-data/TubularComponentType.1.0.0.md) | allOf | one
+included by | [UnitOfMeasure.1.0.0](../reference-data/UnitOfMeasure.1.0.0.md) | allOf | one
+included by | [UnitQuantity.1.0.0](../reference-data/UnitQuantity.1.0.0.md) | allOf | one
+included by | [VelocityAnalysisMethod.1.0.0](../reference-data/VelocityAnalysisMethod.1.0.0.md) | allOf | one
+included by | [VelocityDirectionType.1.0.0](../reference-data/VelocityDirectionType.1.0.0.md) | allOf | one
+included by | [VelocityType.1.0.0](../reference-data/VelocityType.1.0.0.md) | allOf | one
+included by | [VerticalMeasurementPath.1.0.0](../reference-data/VerticalMeasurementPath.1.0.0.md) | allOf | one
+included by | [VerticalMeasurementSource.1.0.0](../reference-data/VerticalMeasurementSource.1.0.0.md) | allOf | one
+included by | [VerticalMeasurementType.1.0.0](../reference-data/VerticalMeasurementType.1.0.0.md) | allOf | one
+included by | [WellDatumType.1.0.0](../reference-data/WellDatumType.1.0.0.md) | allOf | one
+included by | [WellInterestType.1.0.0](../reference-data/WellInterestType.1.0.0.md) | allOf | one
+included by | [WellboreTrajectoryType.1.0.0](../reference-data/WellboreTrajectoryType.1.0.0.md) | allOf | one
+included by | [WordFormatType.1.0.0](../reference-data/WordFormatType.1.0.0.md) | allOf | one
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram AbstractReferenceType
  

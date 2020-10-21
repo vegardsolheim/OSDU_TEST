@@ -28,6 +28,15 @@ MetadataAdditionalPropertiesTrue| |number|optional|Metadata Additional Propertie
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# AbstractQualityMetric.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+included by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | QualityMetric | one
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram AbstractQualityMetric
  

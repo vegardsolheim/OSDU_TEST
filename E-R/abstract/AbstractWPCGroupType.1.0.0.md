@@ -23,6 +23,29 @@ IsDiscoverable| |boolean|optional|Is Discoverable|A flag that indicates if the w
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# AbstractWPCGroupType.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+included by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | allOf | one
+included by | [Document.1.0.0](../work-product-component/Document.1.0.0.md) | allOf | one
+included by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | allOf | one
+included by | [NotionalSeismicLine.1.0.0](../work-product-component/NotionalSeismicLine.1.0.0.md) | allOf | one
+included by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | allOf | one
+included by | [SeismicBinGrid.1.0.0](../work-product-component/SeismicBinGrid.1.0.0.md) | allOf | one
+included by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | allOf | one
+included by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | allOf | one
+included by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | allOf | one
+included by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | allOf | one
+included by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | allOf | one
+included by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | allOf | one
+included by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | allOf | one
+included by | [WellboreMarker.1.0.0](../work-product-component/WellboreMarker.1.0.0.md) | allOf | one
+included by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | allOf | one
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram AbstractWPCGroupType
  

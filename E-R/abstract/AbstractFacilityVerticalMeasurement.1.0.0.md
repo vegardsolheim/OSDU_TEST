@@ -29,6 +29,16 @@ VerticalMeasurementDescription| |string|optional|Vertical Measurement Descriptio
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# AbstractFacilityVerticalMeasurement.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | VerticalMeasurements | many (as array)
+included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | VerticalMeasurements | many (as array)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram AbstractFacilityVerticalMeasurement
  

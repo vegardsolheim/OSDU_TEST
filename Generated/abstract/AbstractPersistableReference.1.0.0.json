@@ -4,8 +4,35 @@
   "title": "Persistable Reference",
   "type": "object",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "description": "The schema for PersistableReferences of various specializations. The all variants contain a property \"type\", which can be used to parse into a specific class. JSON structures are string-serialized and used as self-contained frame-of-reference descriptions and are used e.g. in abstract/AbstractMetaItem.",
+  "description": "So-called persistable reference strings carry a serialized JSON structure simply for convenience of transport; the carrier does not need to understand the internal details. This schema declares the structure of this self-contained reference value payload. PersistableReferences come in various specializations. All variants contain a property \"type\", which can be used to parse into a specific class. The JSON string-serialized structures are used e.g. in abstract/AbstractMetaItem and in some reference-data entities.",
   "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "type"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "title": "Type of Persistable Reference",
+          "description": "The type identifier and discriminator, fixed for a specific type'.",
+          "enum": [
+            "LBC",
+            "EBC",
+            "CC",
+            "ST",
+            "CT",
+            "AOU",
+            "UM",
+            "USO",
+            "UAD",
+            "DTM",
+            "DAT",
+            "AZR"
+          ]
+        }
+      }
+    },
     {
       "$ref": "#/definitions/genericCRS"
     },
@@ -20,6 +47,9 @@
     },
     {
       "$ref": "#/definitions/dateTime"
+    },
+    {
+      "$ref": "#/definitions/azimuthReference"
     }
   ],
   "definitions": {
@@ -619,29 +649,33 @@
           "example": "Antarctica/South Pole Standard Time;720;(GMT+12:00) Antarctica/South Pole;Antarctica/South Pole Standard Time;Antarctica/South Pole Daylight Time;[10:01:1989;12:31:9999;60;[0;02:00:00;10;1;0;];[0;02:00:00;3;3;0;];];"
         }
       }
-    }
-  },
-  "required": [
-    "type"
-  ],
-  "properties": {
-    "type": {
-      "type": "string",
-      "title": "Type of Persistable Reference",
-      "description": "The type identifier and discriminator, fixed for a specific type'.",
-      "enum": [
-        "LBC",
-        "EBC",
-        "CC",
-        "ST",
-        "CT",
-        "AOU",
-        "UM",
-        "USO",
-        "UAD",
-        "DTM",
-        "DAT"
-      ]
+    },
+    "azimuthReference": {
+      "type": "object",
+      "title": "Azimuth Reference",
+      "description": "A set of parameters defining an azimuth reference. This type definition is a place-holder covering only TrueNorth at the moment. GridNorth and MagneticNorth references require specific properties, which are yet to be declared.",
+      "required": [
+        "type",
+        "code"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "title": "Type of Persistable Reference",
+          "enum": [
+            "AZR"
+          ],
+          "example": "AZR",
+          "default": "AZR",
+          "description": "The type identifier. Fixed to 'AZR'."
+        },
+        "code": {
+          "type": "string",
+          "title": "Azimuth Reference Code",
+          "description": "The azimuth reference code, e.g. TrueNorth, GridNorth, MagneticNorth. Depending on the code other properties required like projected CRS and geo-magnetic model with observation date. Only TrueNorth does not require any additional properties.",
+          "example": "TrueNorth"
+        }
+      }
     }
   }
 }

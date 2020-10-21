@@ -20,6 +20,15 @@ TerminationDateTime| |string|optional|Termination Date Time|The date and time at
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# AbstractFacilityOperator.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityOperator | many (as array)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram AbstractFacilityOperator
  

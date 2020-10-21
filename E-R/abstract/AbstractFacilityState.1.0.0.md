@@ -20,6 +20,15 @@ FacilityStateTypeID &rarr; [FacilityStateType](../reference-data/FacilityStateTy
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# AbstractFacilityState.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityState | many (as array)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram AbstractFacilityState
  

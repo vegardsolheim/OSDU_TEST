@@ -77,6 +77,7 @@ class Constants(object):
     REQUIRED = 'required'
     TITLE = 'title'
     DESCRIPTION = 'description'
+    HASH_DEFINITIONS = '#/definitions/'
     # special group-type
     ABSTRACT = 'abstract'
     SRN_NAMESPACE_PREFIX = 'srn:<namespace>'
