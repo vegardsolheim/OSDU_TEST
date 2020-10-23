@@ -134,12 +134,14 @@
             },
             "SuspensionPointMD": {
               "description": "In case of multi-nesting of assemblies, the 'point' is the Measured Depth of the top of the assembly though with PBRs the Suspension Point may not be the top.",
-              "type": "number"
+              "type": "number",
+              "x-osdu-frame-of-reference": "UOM:length"
             },
             "ExpiryDate": {
               "description": "The date that the data in this row was no longer active or in effect.",
               "type": "string",
-              "format": "date-time"
+              "format": "date-time",
+              "x-osdu-frame-of-reference": "DateTime"
             },
             "TubularAssemblyNumber": {
               "description": "Sequence of the TubularAssembly (Typically BHA sequence)",
