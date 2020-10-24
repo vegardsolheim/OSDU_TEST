@@ -21,3 +21,5 @@ osdu-spelling-error-report.txt
 # ProposalTest not to be added to git at all
 Proposals/*/ProposalTest.xlsx
 /*/*/ProposalTest*.*
+
+.DS_Store
