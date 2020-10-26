@@ -29,18 +29,8 @@
           "type": "number",
           "x-osdu-frame-of-reference": "UOM:length"
         },
-        "ExpiryDate": {
-          "description": "The date that the data in this row was no longer active or in effect.",
-          "type": "string",
-          "format": "date-time",
-          "x-osdu-frame-of-reference": "DateTime"
-        },
         "TubularAssemblyNumber": {
           "description": "Sequence of the TubularAssembly (Typically BHA sequence)",
-          "type": "integer"
-        },
-        "PeriodObsNb": {
-          "description": "Unique identifier for a reporting period for well operations. Internationally, there may be 1, 2 or 3 periods each 24 hours. In some jurisdictions, reporting may occur for more than one period, such as for an 8 hour tour shift and a 24 daily summary.",
           "type": "integer"
         },
         "TubularAssemblyTypeID": {
@@ -80,11 +70,6 @@
         "ActiveIndicator": {
           "description": "Indicates if the Assembly is activated or not",
           "type": "boolean"
-        },
-        "ActualIndicatorID": {
-          "description": "Id to the reference object that indicates if the Assembly is planned, concrete or any other relevant status.",
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/ActualIndicatorType:[^:]+:[0-9]*$"
         },
         "TubularDirection": {
           "description": "Defines whether the sequence of child tubular components runs either top to bottom, or bottom to top.",
