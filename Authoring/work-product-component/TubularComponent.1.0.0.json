@@ -111,7 +111,7 @@
           "type": "number",
           "x-osdu-frame-of-reference": "UOM:length"
         },
-        "TubularComponentPinBoxTypeID": {
+        "TubularComponentBoxPinConfigID": {
           "description": "ID of Reference Object for type of collar used to couple the tubular with another tubing string.",
           "type": "number",
           "pattern": "^srn:<namespace>:reference-data\\/TubularComponentPinBoxType:[^:]+:[0-9]*$"
