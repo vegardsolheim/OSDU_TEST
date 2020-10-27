@@ -192,7 +192,7 @@
               "title": "Survey Reference Identifier",
               "description": "Unique or Distinctive Survey Reference Number, Job Number, File Number, Identifier, Label, Name, etc. as indicated on a directional survey report, file, etc.  Use this attribute to allow correlation of the data in this Directional Survey back to the original source document, file, etc."
             },
-            "SurveyToolTypeId": {
+            "SurveyToolTypeID": {
               "type": "string",
               "title": "Type of the Survey Tool",
               "description": "The type of tool or equipment used to acquire this Directional Survey.  For example, gyroscopic, magnetic, MWD, TOTCO, acid bottle, etc. Follow OWSG reference data and support the ISCWSA survey tool definitions."
