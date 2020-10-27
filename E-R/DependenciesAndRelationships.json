@@ -3284,6 +3284,13 @@
       },
       {
         "cardinality": "1",
+        "name": "StatusTypeID",
+        "targetEntity": "TubularAssemblyStatusType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "TubularAssemblyTypeID",
         "targetEntity": "TubularAssemblyType",
         "targetGroup": "reference-data",
@@ -3316,13 +3323,22 @@
         "targetEntity": "LinerType",
         "targetGroup": "reference-data",
         "type": "relation"
-      },
+      }
+    ]
+  },
+  "TubularAssemblyStatusType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TubularAssemblyStatusType",
+    "group": "reference-data",
+    "relations": [
       {
         "cardinality": "1",
-        "name": "ActualIndicatorID",
-        "targetEntity": "ActualIndicatorType",
-        "targetGroup": "reference-data",
-        "type": "relation"
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -3387,6 +3403,13 @@
       },
       {
         "cardinality": "1",
+        "name": "SupplierID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "SectionTypeID",
         "targetEntity": "SectionType",
         "targetGroup": "reference-data",
@@ -3415,7 +3438,7 @@
       },
       {
         "cardinality": "1",
-        "name": "TubularComponentPinBoxTypeID",
+        "name": "TubularComponentBoxPinConfigID",
         "targetEntity": "TubularComponentPinBoxType",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -3489,6 +3512,97 @@
       "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "TubularComponentType",
+    "group": "reference-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "TubularUmbilical.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0"
+    ],
+    "entity_name": "TubularUmbilical",
+    "group": "work-product-component",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentWellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentAssemblyID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConnectedTubularComponentID",
+        "targetEntity": "TubularComponent",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "UmbilicalTypeID",
+        "targetEntity": "TubularUmbilicalType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ServiceTypeID",
+        "targetEntity": "TubularUmbilicalServiceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "TubularUmbilicalServiceType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TubularUmbilicalServiceType",
+    "group": "reference-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "TubularUmbilicalType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TubularUmbilicalType",
     "group": "reference-data",
     "relations": [
       {

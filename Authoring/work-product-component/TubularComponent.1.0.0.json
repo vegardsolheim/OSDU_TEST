@@ -70,11 +70,11 @@
         },
         "Model": {
           "type": "string",
-          "description": "Name of the component Model as defined per the operting company",
+          "description": "Name of the component Model as defined per the operating company"
         },
         "Serial Number": {
           "type": "string",
-          "description": "Serial Number of the component as provided by the manufacturer and/or the supplier",
+          "description": "Serial Number of the component as provided by the manufacturer and/or the supplier"
         },
         "SectionTypeID": {
           "description": "Identifier of the Section Type.",

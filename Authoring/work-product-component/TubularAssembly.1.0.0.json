@@ -31,7 +31,7 @@
             "StatusTypeID": {
               "description": "SRN of a reference value status type",
               "type": "string",
-              "pattern": "^srn:<namespace>:reference-data\\/TubularAssemblyStatusTypeID:[^:]+:[0-9]*$"
+              "pattern": "^srn:<namespace>:reference-data\\/TubularAssemblyStatusType:[^:]+:[0-9]*$"
             },
             "Description": {
               "description": "Used to describe the reason of Activity - such as cut/pull, pulling,",

@@ -132,15 +132,6 @@
               "description": "Identifier of the Assembly the component is taking part on.",
               "pattern": "^srn:<namespace>:work-product-component\\/TubularAssembly:[^:]+:[0-9]*$"
             },
-            "ExpiryDate": {
-              "description": "The date that the data in this row was no longer active or in effect.",
-              "type": "string",
-              "format": "date-time"
-            },
-            "DesignLife": {
-              "description": "TO BE CLARIFIED",
-              "type": "string"
-            },
             "TubularComponentSequence": {
               "description": "The sequence within which the components entered the hole. That is, a sequence number of 1 entered first, 2 entered next, etc.",
               "type": "integer"
@@ -180,6 +171,19 @@
               "description": "Unique identifier for the manufacturer of this equipment.",
               "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
             },
+            "SupplierID": {
+              "type": "string",
+              "description": "Unique identifier for the supplier of this equipment.",
+              "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
+            },
+            "Model": {
+              "type": "string",
+              "description": "Name of the component Model as defined per the operating company"
+            },
+            "Serial Number": {
+              "type": "string",
+              "description": "Serial Number of the component as provided by the manufacturer and/or the supplier"
+            },
             "SectionTypeID": {
               "description": "Identifier of the Section Type.",
               "type": "string",
@@ -215,7 +219,7 @@
               "type": "number",
               "x-osdu-frame-of-reference": "UOM:length"
             },
-            "TubularComponentPinBoxTypeID": {
+            "TubularComponentBoxPinConfigID": {
               "description": "ID of Reference Object for type of collar used to couple the tubular with another tubing string.",
               "type": "number",
               "pattern": "^srn:<namespace>:reference-data\\/TubularComponentPinBoxType:[^:]+:[0-9]*$"

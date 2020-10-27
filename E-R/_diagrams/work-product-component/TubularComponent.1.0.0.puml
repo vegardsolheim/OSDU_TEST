@@ -135,6 +135,7 @@ package "TubularComponent.1.0.0 Entity" <<rectangle>>
    class "StringClass" <<reference-data>>
    "TubularAssembly" --> "1" "StringClass" : "StringClassID"
    "TubularComponent" --> "1" "Organisation" : "ManufacturerID"
+   "TubularComponent" --> "1" "Organisation" : "SupplierID"
    class "TubularComponentGrade" <<reference-data>>
    "TubularComponent" --> "1" "TubularComponentGrade" : "TubularComponentTubingGradeID"
 }
