@@ -16,7 +16,7 @@ Used to describe the service the umbilical is designed for (such as "Standard", 
  
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
-id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|^srn:<namespace>:reference-data\/TubularUmbilicalServiceType:[^:]+$|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|srn:<namespace>:reference-data/TubularUmbilicalServiceType:b3d0d0f9-b2c6-5284-8027-8203dae16dc1
+id &rarr; [TubularUmbilicalServiceType](TubularUmbilicalServiceType.1.0.0.md)| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|^srn:&lt;namespace&gt;:reference-data\/TubularUmbilicalServiceType:[^:]+$ &rarr; [TubularUmbilicalServiceType](TubularUmbilicalServiceType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|srn:<namespace>:reference-data/TubularUmbilicalServiceType:b3d0d0f9-b2c6-5284-8027-8203dae16dc1
 kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.|^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|namespace:osdu:TubularUmbilicalServiceType:2.7.112
 groupType| |const string|required|Group Type|The OSDU group-type assigned to this resource object.|reference-data|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|reference-data
 version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|1562066009929332
@@ -74,6 +74,15 @@ data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.
 data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# TubularUmbilicalServiceType.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+referred to by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | ServiceTypeID | one
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

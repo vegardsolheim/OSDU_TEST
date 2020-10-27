@@ -139,6 +139,15 @@ data.ShoeDepthTVD| |number|optional|Shoe Depth Tvd| Depth of the tubing shoe mea
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# TubularComponent.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+referred to by | [TubularUmbilical.1.0.0](TubularUmbilical.1.0.0.md) | ConnectedTubularComponentID | one
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram TubularComponent
  
