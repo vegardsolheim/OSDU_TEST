@@ -183,6 +183,7 @@ data.SeismicWaveTypeID &rarr; [SeismicWaveType](../reference-data/SeismicWaveTyp
 
 Usage Kind|Target Entity|Target Property|Cardinality
 -----|-----|-----|-----
+referred to by | [FaultSystem.1.0.0](FaultSystem.1.0.0.md) | SeismicTraceDataIDs | many (as array)
 referred to by | [SeismicHorizon.1.0.0](SeismicHorizon.1.0.0.md) | SeismicTraceDataID | many (as array)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

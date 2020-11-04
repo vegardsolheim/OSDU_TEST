@@ -91,6 +91,15 @@ incompliant|The record fails to comply with the legal rules associated with the 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# LegalStatus.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+referred to by | [AbstractLegalTags.1.0.0](../abstract/AbstractLegalTags.1.0.0.md) | status | one
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram LegalStatus
  

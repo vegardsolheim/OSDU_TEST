@@ -92,6 +92,15 @@ Profile|Velocities specified at set of spatial locations and velocities vertical
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# PropertyFieldRepresentationType.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | PropertyFieldRepresentationType | one
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram PropertyFieldRepresentationType
  

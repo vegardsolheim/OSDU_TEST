@@ -92,6 +92,15 @@ Average
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# DiscretizationSchemeType.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | DiscretizationSchemeType | one
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram DiscretizationSchemeType
  

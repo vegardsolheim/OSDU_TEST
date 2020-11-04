@@ -12,9 +12,16 @@ package "SeismicTraceData.1.0.0 Entity" <<rectangle>>
    class "SeismicTraceData" <<work-product-component>>
    note top of "SeismicTraceData" : Class evaluated\nin this E-R diagram
    abstract class "AbstractWPCGroupType" <<abstract>>
+   class "File" <<file>>
+   "AbstractWPCGroupType" --> "*" "File" : "Files"
+   class "HeaderKeyName" <<reference-data>>
+   "File" --> "*" "HeaderKeyName" : "VectorHeaderMapping.KeyName"
+   class "UnitOfMeasure" <<reference-data>>
+   "File" --> "*" "UnitOfMeasure" : "VectorHeaderMapping.UoM"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    class "ArtefactRole" <<reference-data>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-   class "File" <<file>>
    "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceTypeID"
    "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
    abstract class "AbstractWorkProductComponent" <<abstract>>
@@ -31,6 +38,7 @@ package "SeismicTraceData.1.0.0 Entity" <<rectangle>>
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   "CoordinateReferenceSystem" --> "*" "UnitOfMeasure" : "AxisUnits"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
    "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
    abstract class "AbstractFeatureCollection" <<abstract>>
@@ -106,16 +114,19 @@ package "SeismicTraceData.1.0.0 Entity" <<rectangle>>
    "AbstractProject" *-- "*" "AbstractAliasNames" : "ProjectNames"
    class "Currency" <<reference-data>>
    "AbstractProject" --> "*" "Currency" : "FundsAuthorization.CurrencyID"
+   class "Agreement" <<master-data>>
+   "AbstractProject" --> "*" "Agreement" : "ContractIDs"
+   "Agreement" --> "1" "Agreement" : "AgreementParentID"
+   "Agreement" --> "*" "Organisation" : "Counterparties"
+   "Agreement" --> "*" "AnyObject" : "RestrictedResources.ResourceID"
+   "AbstractProject" --> "1" "Organisation" : "Operator"
    "AbstractProject" --> "*" "Organisation" : "Contractors.ContractorOrganisationID"
    "AbstractProject" --> "*" "Organisation" : "Personnel.CompanyOrganisationID"
    class "ProjectRole" <<reference-data>>
    "AbstractProject" --> "*" "ProjectRole" : "Personnel.ProjectRoleID"
    "AbstractProject" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
    "AbstractProject" *-- "*" "AbstractGeoContext" : "GeoContexts"
-   class "UnitOfMeasure" <<reference-data>>
    "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecification.UnitOfMeasureID"
-   class "UnitQuantity" <<reference-data>>
-   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "Seismic2DInterpretationSurvey" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries.SeismicLineGeometryID"
    "SeismicLineGeometry" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "FirstLocation"
@@ -129,11 +140,13 @@ package "SeismicTraceData.1.0.0 Entity" <<rectangle>>
    class "SeismicProcessingProject" <<master-data>>
    "SeismicTraceData" --> "1" "SeismicProcessingProject" : "ProcessingProjectID"
    "SeismicProcessingProject" *-- "1" "AbstractProject" : "allOf"
+   "SeismicProcessingProject" --> "*" "SeismicAcquisitionProject" : "SeismicAcquisitionProjects"
    class "Seismic3DInterpretationSurvey" <<master-data>>
    "SeismicTraceData" --> "1" "Seismic3DInterpretationSurvey" : "Preferred3DInterpretationSurveyID"
    "Seismic3DInterpretationSurvey" *-- "1" "AbstractProject" : "allOf"
    "Seismic3DInterpretationSurvey" --> "1" "SeismicBinGrid" : "SeismicBinGridID"
    "SeismicTraceData" --> "1" "Seismic2DInterpretationSurvey" : "Preferred2DInterpretationSurveyID"
+   "SeismicTraceData" --> "1" "UnitOfMeasure" : "TraceDomainUOM"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

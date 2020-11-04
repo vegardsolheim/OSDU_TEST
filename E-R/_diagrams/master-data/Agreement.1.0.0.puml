@@ -12,6 +12,11 @@ package "Agreement.1.0.0 Entity" <<rectangle>>
    class "Agreement" <<master-data>>
    note top of "Agreement" : Class evaluated\nin this E-R diagram
    "Agreement" --> "1" "Agreement" : "AgreementParentID"
+   class "Organisation" <<master-data>>
+   "Agreement" --> "*" "Organisation" : "Counterparties"
+   abstract class "AbstractAliasNames" <<abstract>>
+   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
+   "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
    class "AnyObject" <<any-group-type>>
    "Agreement" --> "*" "AnyObject" : "RestrictedResources.ResourceID"
 }

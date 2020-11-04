@@ -26,6 +26,7 @@ package "AbstractMetaItem.1.0.0 Entity" <<rectangle>>
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   "CoordinateReferenceSystem" --> "*" "UnitOfMeasure" : "AxisUnits"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

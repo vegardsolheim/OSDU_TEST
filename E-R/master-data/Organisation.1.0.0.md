@@ -84,8 +84,10 @@ Usage Kind|Target Entity|Target Property|Cardinality
 referred to by | [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md) | DefinitionOrganisationID | one
 referred to by | [AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) | DataSourceOrganisationID | one
 referred to by | [AbstractFacilityOperator.1.0.0](../abstract/AbstractFacilityOperator.1.0.0.md) | FacilityOperatorOrganisationID | one
+referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Operator | one
 referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Contractors.ContractorOrganisationID | many (as array)
 referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Personnel.CompanyOrganisationID | many (as array)
+referred to by | [Agreement.1.0.0](Agreement.1.0.0.md) | Counterparties | many (as array)
 referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | ServiceCompanyID | one
 referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | ManufacturerID | one
 referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | ServiceCompanyID | one

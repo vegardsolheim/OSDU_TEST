@@ -76,6 +76,15 @@ data.RestrictedResources[].ResourceID| |string|optional|Resource Id|Reference to
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# Agreement.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | ContractIDs | many (as array)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram Agreement
  
