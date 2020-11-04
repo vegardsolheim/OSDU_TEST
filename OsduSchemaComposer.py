@@ -624,6 +624,9 @@ class ProposalRecord(object):
             prp_dict[Constants.TITLE] = self.title
         if self.description:
             prp_dict[Constants.DESCRIPTION] = self.description
+        self.set_record_decorations(prp_dict)
+
+    def set_record_decorations(self, prp_dict: dict):
         if self.example:
             prp_dict[Constants.EXAMPLE] = self.example
         if self.is_derived:
@@ -843,18 +846,11 @@ class ExcelProposalParser(object):
                     self.import_from_sheet(prp_dict[n][Constants.ITEMS], rfo)
                 else:
                     self.__add_array_properties(n, prp_dict[n][Constants.ITEMS])
-                    self.__set_decorators(p, prp_dict[n])
+                    self.__set_decorations(p, prp_dict[n])
 
-    def __set_decorators(self, p: dict, prp_dict: dict):
+    def __set_decorations(self, p: dict, prp_dict: dict):
         proposal = ProposalRecord(p, self.__validate_inclusion, self.spell)
-        if proposal.example:
-            prp_dict[Constants.EXAMPLE] = proposal.example
-        if proposal.is_derived:
-            prp_dict[Constants.OSDU_DERIVED_TAG] = True
-        if not proposal.is_indexed:
-            prp_dict[Constants.OSDU_SKIP_INDEXING_TAG] = True
-        if proposal.frame_of_reference:
-            prp_dict[Constants.OSDU_FOR_TAG] = proposal.frame_of_reference
+        proposal.set_record_decorations(prp_dict)
 
     def __is_nested(self, p):
         if isinstance(p, ProposalRecord):
@@ -1178,8 +1174,8 @@ class OsduSchemaComposer(object):
                             Constants.TYPE_MANIFESTS.format(type_version))
         # provide a decent sorting in the array by group-type and name
         self.type_manifests = sorted(self.type_manifests,
-                                     key=lambda x: x[Constants.SYS_DATA][grp_type_constant] +
-                                                   x[Constants.SYS_DATA]['Name'])
+                                     key=lambda x: x[Constants.SYS_DATA][grp_type_constant] + x[Constants.SYS_DATA][
+                                         'Name'])
         Utility.save_json(self.type_manifests, path)
         print('Generated {}'.format(path))
 
@@ -1190,43 +1186,43 @@ class OsduSchemaComposer(object):
                                                     Constants.MANIFEST_SRN_NAMESPACE).replace(
                 Constants.SRN_NAMESPACE_PREFIX, Constants.MANIFEST_SRN_NAMESPACE)
 
-    @staticmethod
-    def __extract_natural_keys(schema: Union[dict, list, str], natural_keys: dict, nested_path=None):
+    def __extract_natural_keys(self, schema: Union[dict, list, str], natural_keys: dict, nested_path=None):
         if nested_path is None:
             nested_path = list()
         if isinstance(schema, dict):
-            OsduSchemaComposer.__iterate_dict_and_extract(natural_keys, nested_path, schema)
+            self.__iterate_dict_and_extract(natural_keys, nested_path, schema)
         elif isinstance(schema, list):
             for item in schema:
-                OsduSchemaComposer.__extract_natural_keys(item, natural_keys, nested_path)
+                self.__extract_natural_keys(item, natural_keys, nested_path)
 
-    @staticmethod
-    def __iterate_dict_and_extract(natural_keys: dict, nested_path: list, schema: dict):
+    def __iterate_dict_and_extract(self, natural_keys: dict, nested_path: list, schema: dict):
         if Constants.X_NATURAL_KEY in schema:
             priority = schema[Constants.X_NATURAL_KEY]
             natural_keys[priority] = '.'.join(nested_path)
         else:
             for key, value in schema.items():
                 if key == '$ref':
-                    OsduSchemaComposer.__load_schema_and_iterate(natural_keys, nested_path, value)
+                    self.__load_schema_and_iterate(natural_keys, nested_path, value)
                 else:
-                    OsduSchemaComposer.__iterate_to_extract(key, natural_keys, nested_path, value)
+                    self.__iterate_to_extract(key, natural_keys, nested_path, value)
 
-    @staticmethod
-    def __iterate_to_extract(key: str, natural_keys: dict, nested_path: list, schema: Union[dict, list, str]):
+    def __iterate_to_extract(self, key: str, natural_keys: dict, nested_path: list, schema: Union[dict, list, str]):
         real_key = key not in ['properties', 'allOf', 'oneOf']
         if real_key:
             nested_path.append(key)
-        OsduSchemaComposer.__extract_natural_keys(schema, natural_keys, nested_path)
+        self.__extract_natural_keys(schema, natural_keys, nested_path)
         if real_key:
             nested_path.pop()
 
-    @staticmethod
-    def __load_schema_and_iterate(natural_keys: dict, nested_path: list, schema_id: str):
-        path = Utility.find_file(schema_id.split('/')[-1], Constants.GENERATED_FOLDER,
-                                 root=Constants.SCHEMA_ROOT)
-        n_schema = Utility.load_json(path)
-        OsduSchemaComposer.__extract_natural_keys(n_schema, natural_keys, nested_path)
+    def __load_schema_and_iterate(self, natural_keys: dict, nested_path: list, schema_id: str):
+        if schema_id.startswith(Constants.HASH_DEFINITIONS):
+            fragment = schema_id.split('/')[-1]
+            n_schema = self.schema.get('definitions', dict()).get(fragment, dict())
+        else:
+            path = Utility.find_file(schema_id.split('/')[-1], Constants.GENERATED_FOLDER,
+                                     root=Constants.SCHEMA_ROOT)
+            n_schema = Utility.load_json(path)
+        self.__extract_natural_keys(n_schema, natural_keys, nested_path)
 
     @staticmethod
     def __make_manifest(record, record_kind):
@@ -1312,16 +1308,19 @@ class OsduSchemaComposer(object):
         if isinstance(raw, dict):
             if Constants.D_REF in raw:
                 self.__process_d_ref(cardinality, my_dependencies, my_relations, raw, root)
-            elif Constants.PATTERN in raw and root.lower().endswith('id'):
-                if not root.endswith('ID'):
-                    Logger.log_error_or_warning(
-                        'Warning: Non OSDU standard, property should end with ID: {}'.format(root))
+            elif self.__is_relationship(raw):
                 self.__process_pattern(cardinality, my_relations, raw, root)
             else:
                 self.__process_items_and_properties(array, my_dependencies, my_relations, raw, root)
         elif isinstance(raw, list):
             for item in raw:
                 self.__process(item, my_dependencies, my_relations, root, array=array and root == 'oneOf')
+
+    @staticmethod
+    def __is_relationship(raw: dict) -> bool:
+        pattern = raw.get(Constants.PATTERN)
+        result = pattern is not None and pattern.startswith(Constants.SRN_NAMESPACE_PREFIX_P)
+        return result
 
     def __process_items_and_properties(self, array, my_dependencies, my_relations, raw, root):
         for key, value in raw.items():
@@ -1419,12 +1418,21 @@ class OsduSchemaComposer(object):
             extensions = {Constants.TYPE: Constants.OBJECT,
                           Constants.PROPERTIES: {'ExtensionProperties': Constants.EMPTY_OBJECT}}
             self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF].append(extensions)
+            self.__copy_definitions()
             # copy x-osdu tags
             for tag, prp in self.raw_schema.items():
                 if tag.startswith('x-osdu-'):
                     self.schema[tag] = prp
         except KeyError as err:
             Logger.error_abort('Unexpected schema error: {}.'.format(str(err)))
+
+    def __copy_definitions(self):
+        source = self.raw_schema.get('definitions')
+        if source:
+            definitions = self.schema.get('definitions', dict())
+            for key, value in source.items():
+                definitions[key] = value
+            self.schema['definitions'] = definitions
 
     def __set_id_pattern(self):
         return '{}:{}\\/{}:{}$'.format(Constants.SRN_NAMESPACE_PREFIX_P, self.entity_info.group_type,
