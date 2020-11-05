@@ -551,7 +551,7 @@
             },
             "HorizontalAxisUnitID": {
               "title": "Horizontal Axis Unit",
-              "description": "The horizontal unit for 2-dimensional or 3-dimensional coordinate systems.",
+              "description": "The horizontal unit for 2-dimensional or 3-dimensional coordinate systems. This property is not populated for 1-dimensional coordinate systems (Vertical CRSs).",
               "type": "string",
               "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
             },
