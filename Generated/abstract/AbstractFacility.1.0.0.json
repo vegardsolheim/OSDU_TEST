@@ -22,6 +22,16 @@
         "$ref": "AbstractFacilityOperator.1.0.0.json"
       }
     },
+    "InitialOperatorID": {
+      "description": "A reference to a FacilityOperator array object ('FacilityOperatorID') that corresponds to the first historical operator of this facility. If dates are complete and accurate for every object in FacilityOperator array, InitialOperatorID should correspond to the FacilityOperator array object with the minimum EffectiveDateTime.",
+      "type": "string",
+      "title": "Initial Operator ID"
+    },
+    "CurrentOperatorID": {
+      "description": "A reference to a FacilityOperator array object ('FacilityOperatorID') that corresponds to the operator of this facility at the present time. If dates are complete and accurate for every object in FacilityOperator array, CurrentOperatorID should correspond to the FacilityOperator array object with no TerminationDateTime.",
+      "type": "string",
+      "title": "Current Operator ID"
+    },
     "DataSourceOrganisationID": {
       "description": "The main source of the header information.",
       "type": "string",
