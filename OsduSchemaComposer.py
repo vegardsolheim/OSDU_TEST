@@ -931,7 +931,7 @@ class ProposalRecord(object):
     @staticmethod
     def is_defined(prp, idx):
         value = prp.get(ExcelProposalParser.HDR_PRP[idx], None)
-        if value and value.lower() != 'n/a':
+        if value is not None and str(value).lower() != 'n/a':
             return True, value
         return False, None
 
