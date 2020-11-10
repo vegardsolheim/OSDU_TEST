@@ -1022,6 +1022,51 @@
       }
     ]
   },
+  "ConnectedSourceDataJob.1.0.0": {
+    "dependencies": [
+      "AbstractLegalTags.1.0.0",
+      "AbstractAccessControlList.1.0.0"
+    ],
+    "entity_name": "ConnectedSourceDataJob",
+    "group": "master-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "ConnectedSourceRegistryEntryID",
+        "targetEntity": "ConnectedSourceRegistryEntry",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "OnIngestionLegalTags",
+        "targetEntity": "AbstractLegalTags.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "OnIngestionAcl",
+        "targetEntity": "AbstractAccessControlList.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "ConnectedSourceRegistryEntry.1.0.0": {
+    "dependencies": [],
+    "entity_name": "ConnectedSourceRegistryEntry",
+    "group": "master-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "SourceID",
+        "targetEntity": "RegistryDataSource",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
   "ContractorType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"

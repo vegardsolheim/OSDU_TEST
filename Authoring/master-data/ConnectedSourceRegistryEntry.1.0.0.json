@@ -1,0 +1,121 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceRegistryEntry.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Connected Source Registry Entry",
+  "description": "Missing description for ConnectedSourceRegistryEntry",
+  "type": "object",
+  "properties": {
+    "SourceID": {
+      "type": "string",
+      "title": "Source ID",
+      "description": "A system generated unique identifier",
+      "pattern": "^srn:<namespace>:master-data\\/RegistryDataSource:[^:]+:[0-9]*$"
+    },
+    "Name": {
+      "type": "string",
+      "title": "Name",
+      "description": "Descriptive label given to the data source. This could be the name of an organisation and/or the name of a specific database or system.",
+      "example": "TGS"
+    },
+    "SourceDescription\nDescription": {
+      "type": "string",
+      "title": "Source Description\nDescription",
+      "description": "Additional information/description about the data source",
+      "example": "Connectivity information for TGS supplier endpoints serving well logs."
+    },
+    "FullOSDUImplementationIndicator": {
+      "type": "boolean",
+      "title": "OSDU Implementation Type",
+      "description": "Flag that determines whether the external source has a full OSDU implementation (true) or a wrapper facade over proprietary APIs (false)"
+    },
+    "Contacts": {
+      "type": "array",
+      "title": "List of Contacts",
+      "description": "List of internal or external contacts related to the connected data source.  Contacts should not contain personally identifiable information.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "ContactType": {
+            "type": "string",
+            "title": "Contact Type",
+            "description": "Internal or external contact related to the external data source.",
+            "example": "External"
+          },
+          "ContactEmail": {
+            "type": "string",
+            "title": "Account contact email address",
+            "description": "Account contact email address",
+            "example": "support@company.com"
+          },
+          "ContactPhone": {
+            "type": "string",
+            "title": "Account contact phone number",
+            "description": "Account contact phone number",
+            "example": "1-555-281-5555"
+          },
+          "ContactRole": {
+            "type": "string",
+            "title": "Account contact role",
+            "description": "Account contact role",
+            "example": "Account owner, Sales Representative, Technical Support."
+          },
+          "ContactComment": {
+            "type": "string",
+            "title": "Account contact comment",
+            "description": "Additional information about the contact"
+          }
+        }
+      }
+    },
+    "AgreementIDs": {
+      "type": "array",
+      "title": "Agreement IDs",
+      "description": "References to applicable agreements governing the use of the data source",
+      "items": {
+        "type": "string",
+        "pattern": "^srn:<namespace>:master-data\\/Agreement:[^:]+:[0-9]*$"
+      }
+    },
+    "ServiceAccounts": {
+      "type": "array",
+      "title": "List of service accounts",
+      "description": "List of service accounts available to connect to the OSDU-compliant APIs of a connected data source.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "ServiceAccountName": {
+            "type": "string",
+            "title": "Service Account Name",
+            "description": "Unique name given to service account"
+          },
+          "AuthorizationType": {
+            "type": "string",
+            "title": "Authorization Type",
+            "description": "The type of authorization this service principal needs to use to access external OSDU APIs."
+          },
+          "AccountName": {
+            "type": "string",
+            "title": "Account User Name",
+            "description": "An user name for logging into the account"
+          },
+          "AccountPasswordSecretName": {
+            "type": "string",
+            "title": "Account password secret name",
+            "description": "Name of the secret in the secret manager that contains the password"
+          },
+          "TokenURL": {
+            "type": "string",
+            "title": "Token URL",
+            "description": "The URL where the token will be authenticated."
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "SourceID",
+    "Name",
+    "ServiceAccounts"
+  ]
+}

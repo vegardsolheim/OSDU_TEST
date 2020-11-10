@@ -1,0 +1,128 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceDataJob.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Connected Source Data Job",
+  "description": "Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source.",
+  "type": "object",
+  "properties": {
+    "Name": {
+      "type": "string",
+      "title": "Name",
+      "description": "Descriptive label given to a scheduled job.",
+      "example": "TGS Gulf of Mexico Well Logs"
+    },
+    "ConnectedSourceRegistryEntryID": {
+      "type": "string",
+      "title": "Registry Data Source ID",
+      "description": "ID reference of the parent Connected Source Registry Entry",
+      "example": "srn:osdu:master-data/ConnectedSourceRegistryEntry:237342",
+      "pattern": "^srn:<namespace>:master-data\\/ConnectedSourceRegistryEntry:[^:]+:[0-9]*$"
+    },
+    "ActiveIndicator": {
+      "type": "boolean",
+      "title": "Job Active?",
+      "description": "Indicates if a scheduled job is active (will be executed) or not (won't be executed)",
+      "example": true
+    },
+    "FetchKind": {
+      "type": "string",
+      "title": "External Source schema",
+      "description": "The data type/schema/kind of data being retrieved form the external source",
+      "example": true
+    },
+    "Filter": {
+      "type": "string",
+      "title": "Data filter",
+      "description": "Filter applied to the data fetch request, using data members in the FetchKind schema.",
+      "example": "Curves.CurveType='GR'"
+    },
+    "ScheduleUTC": {
+      "type": "string",
+      "title": "Job schedule (CRON)",
+      "description": "Schedule this job should run on, in CRON format",
+      "example": "0 13 * * 1"
+    },
+    "Workflows": {
+      "type": "array",
+      "title": "List of workflows",
+      "description": "List of workflows and their configuration used in this scheduled job",
+      "example": "\"Workflows\": \n    [\n      {\n        \"WorkflowTag\": \"FETCH\",\n        \"WorkflowHandler\": \"EDS_DAG_fetch_comprehensive\",\n        \"WorkflowParameters\": \n          [\n            {\n              \"name\": \"someparametername\",\n              \"value\": \"valueofparameter\"\n            },\n            {\n              \"name\": \"someparametername2\",\n              \"value\": \"valueofparameter2\"\n            }\n          ],\n        \"SourceType\": \"OSDUCore\",\n        \"Url\": \"https://www.tgs.com/osdu/indexSearch\",\n        \"ServiceAccountName\": \"TGS_Main\"\n      },\n      {\n        \"WorkflowTag\": \"INGEST\",\n        \"WorkflowHandler\": \"EDS_DAG_ingest_preprocessing\",\n        \"WorkflowParameters\": \n          [\n            {\n              \"name\": \"someparametername\",\n              \"value\": \"valueofparameter\"\n            },\n            {\n              \"name\": \"someparametername2\",\n              \"value\": \"valueofparameter2\"\n            }\n          ],\n        \"SourceType\": \"null\",\n        \"Url\": \"null\",\n        \"ServiceAccountName\": \"null\"\n      }\n    ]",
+      "items": {
+        "type": "object",
+        "properties": {
+          "WorkflowTag": {
+            "type": "string",
+            "title": "Workflow Tag",
+            "description": "Tag given to a workflow category, such as Fetch, Ingest, Delivery"
+          },
+          "WorkflowHandler": {
+            "type": "string",
+            "title": "Workflow Handler",
+            "description": "Allows creation of a specific handler DAG for the source type"
+          },
+          "WorkflowParameters": {
+            "type": "array",
+            "title": "Workflow Parameters",
+            "description": "Name value or object Id",
+            "items": {
+              "type": "object",
+              "properties": {
+                "Name": {
+                  "type": "string",
+                  "title": "Parameter name",
+                  "description": "Name of the parameter the handler expects"
+                },
+                "Value": {
+                  "type": "string",
+                  "title": "Parameter value",
+                  "description": "Value of the parameter the handler expects"
+                }
+              }
+            }
+          },
+          "SourceType": {
+            "type": "string",
+            "title": "Source Type",
+            "description": "DMS, DDMS, SOAP, etc."
+          },
+          "Url": {
+            "type": "string",
+            "title": "Endpoint",
+            "description": "Data source endpoint used in workflow"
+          },
+          "ServiceAccountName": {
+            "type": "string",
+            "title": "Service account Name",
+            "description": "Reference ID for the service account in the data source document this scheduled job belongs to."
+          },
+          "LastSuccessfulRunDateUTC": {
+            "type": "string",
+            "title": "Last Successful Run Date (UTC)",
+            "description": "Date the last scheduled job ran successfully."
+          }
+        }
+      }
+    },
+    "OnIngestionLegalTags": {
+      "$ref": "../abstract/AbstractLegalTags.1.0.0.json",
+      "title": "List of legal tags used in ingestion",
+      "description": "List of legal tags to be injected into the manifests of external data before ingestion",
+      "example": "\"OnIngestionAcl\":\n    {\n      \"owners\":\n        [\n          \"osdudatamanagers@mycompany.com\",\n          \"osduadmins@mycompany.com\"\n        ],\n      \"viewers\":\n        [\n          \"osdupublic@mmycompany.com\"\n        ]\n    },"
+    },
+    "OnIngestionAcl": {
+      "$ref": "../abstract/AbstractAccessControlList.1.0.0.json",
+      "title": "List of access control lists used in ingestion",
+      "description": "List of access control lists (ACLs) to be injected into the manifests of external data before ingestion",
+      "example": "#REF!"
+    }
+  },
+  "required": [
+    "Name",
+    "ConnectedSourceRegistryEntryID",
+    "ActiveIndicator",
+    "FetchKind",
+    "Filter",
+    "ScheduleUTC"
+  ]
+}

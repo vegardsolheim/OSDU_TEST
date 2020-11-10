@@ -1,0 +1,259 @@
+{
+  "x-osdu-license": "Copyright 2020, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceDataJob.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ConnectedSourceDataJob",
+  "description": "Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source.",
+  "type": "object",
+  "properties": {
+    "id": {
+      "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
+      "title": "Entity ID",
+      "type": "string",
+      "pattern": "^srn:<namespace>:master-data\\/ConnectedSourceDataJob:[^:]+$",
+      "example": "srn:<namespace>:master-data/ConnectedSourceDataJob:58a6fddc-392b-55bf-8e0d-2b6c51c5a350"
+    },
+    "kind": {
+      "description": "The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.",
+      "title": "Entity Kind",
+      "type": "string",
+      "pattern": "^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$",
+      "example": "namespace:osdu:ConnectedSourceDataJob:2.7.112"
+    },
+    "groupType": {
+      "description": "The OSDU group-type assigned to this resource object.",
+      "title": "Group Type",
+      "const": "master-data"
+    },
+    "version": {
+      "description": "The version number of this OSDU resource; set by the framework.",
+      "title": "Version Number",
+      "type": "integer",
+      "format": "int64",
+      "example": 1562066009929332
+    },
+    "acl": {
+      "description": "The access control tags associated with this entity.",
+      "title": "Access Control List",
+      "$ref": "../abstract/AbstractAccessControlList.1.0.0.json"
+    },
+    "legal": {
+      "description": "The entity's legal tags and compliance status. The actual contents associated with the legal tags is managed by the Compliance Service.",
+      "title": "Legal Tags",
+      "$ref": "../abstract/AbstractLegalTags.1.0.0.json"
+    },
+    "resourceHomeRegionID": {
+      "description": "The name of the home [cloud environment] region for this OSDU resource object.",
+      "title": "Resource Home Region ID",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
+    },
+    "resourceHostRegionIDs": {
+      "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
+      "title": "Resource Host Region ID",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
+      }
+    },
+    "resourceObjectCreationDateTime": {
+      "description": "Timestamp of the time at which Version 1 of this OSDU resource object was originated.",
+      "title": "Resource Object Creation DateTime",
+      "type": "string",
+      "format": "date-time"
+    },
+    "resourceVersionCreationDateTime": {
+      "description": "Timestamp of the time when the current version of this resource entered the OSDU.",
+      "title": "Resource Version Creation DateTime",
+      "type": "string",
+      "format": "date-time"
+    },
+    "resourceCurationStatus": {
+      "description": "Describes the current Curation status.",
+      "title": "Resource Curation Status",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceCurationStatus:[^:]+:[0-9]*$"
+    },
+    "resourceLifecycleStatus": {
+      "description": "Describes the current Resource Lifecycle status.",
+      "title": "Resource Lifecycle Status",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[^:]+:[0-9]*$"
+    },
+    "resourceSecurityClassification": {
+      "description": "Classifies the security level of the resource.",
+      "title": "Resource Security Classification",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/ResourceSecurityClassification:[^:]+:[0-9]*$"
+    },
+    "ancestry": {
+      "description": "The links to data, which constitute the inputs.",
+      "title": "Ancestry",
+      "$ref": "../abstract/AbstractLegalParentList.1.0.0.json"
+    },
+    "meta": {
+      "description": "The Frame of Reference meta data section linking the named properties to self-contained definitions.",
+      "title": "Frame of Reference Meta Data",
+      "type": "array",
+      "items": {
+        "$ref": "../abstract/AbstractMetaItem.1.0.0.json"
+      }
+    },
+    "source": {
+      "description": "The entity that produced the record, or from which it is received; could be an organization, agency, system, internal team, or individual. For informational purposes only, the list of sources is not governed.",
+      "title": "Data Source",
+      "type": "string"
+    },
+    "existenceKind": {
+      "description": "Where does this data resource sit in the cradle-to-grave span of its existence?",
+      "title": "Existence Kind",
+      "type": "string",
+      "pattern": "^srn:<namespace>:reference-data\\/ExistenceKind:[^:]+:[0-9]*$"
+    },
+    "data": {
+      "allOf": [
+        {
+          "type": "object",
+          "properties": {
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "Descriptive label given to a scheduled job.",
+              "example": "TGS Gulf of Mexico Well Logs"
+            },
+            "ConnectedSourceRegistryEntryID": {
+              "type": "string",
+              "title": "Registry Data Source ID",
+              "description": "ID reference of the parent Connected Source Registry Entry",
+              "example": "srn:osdu:master-data/ConnectedSourceRegistryEntry:237342",
+              "pattern": "^srn:<namespace>:master-data\\/ConnectedSourceRegistryEntry:[^:]+:[0-9]*$"
+            },
+            "ActiveIndicator": {
+              "type": "boolean",
+              "title": "Job Active?",
+              "description": "Indicates if a scheduled job is active (will be executed) or not (won't be executed)",
+              "example": true
+            },
+            "FetchKind": {
+              "type": "string",
+              "title": "External Source schema",
+              "description": "The data type/schema/kind of data being retrieved form the external source",
+              "example": true
+            },
+            "Filter": {
+              "type": "string",
+              "title": "Data filter",
+              "description": "Filter applied to the data fetch request, using data members in the FetchKind schema.",
+              "example": "Curves.CurveType='GR'"
+            },
+            "ScheduleUTC": {
+              "type": "string",
+              "title": "Job schedule (CRON)",
+              "description": "Schedule this job should run on, in CRON format",
+              "example": "0 13 * * 1"
+            },
+            "Workflows": {
+              "type": "array",
+              "title": "List of workflows",
+              "description": "List of workflows and their configuration used in this scheduled job",
+              "example": "\"Workflows\": \n    [\n      {\n        \"WorkflowTag\": \"FETCH\",\n        \"WorkflowHandler\": \"EDS_DAG_fetch_comprehensive\",\n        \"WorkflowParameters\": \n          [\n            {\n              \"name\": \"someparametername\",\n              \"value\": \"valueofparameter\"\n            },\n            {\n              \"name\": \"someparametername2\",\n              \"value\": \"valueofparameter2\"\n            }\n          ],\n        \"SourceType\": \"OSDUCore\",\n        \"Url\": \"https://www.tgs.com/osdu/indexSearch\",\n        \"ServiceAccountName\": \"TGS_Main\"\n      },\n      {\n        \"WorkflowTag\": \"INGEST\",\n        \"WorkflowHandler\": \"EDS_DAG_ingest_preprocessing\",\n        \"WorkflowParameters\": \n          [\n            {\n              \"name\": \"someparametername\",\n              \"value\": \"valueofparameter\"\n            },\n            {\n              \"name\": \"someparametername2\",\n              \"value\": \"valueofparameter2\"\n            }\n          ],\n        \"SourceType\": \"null\",\n        \"Url\": \"null\",\n        \"ServiceAccountName\": \"null\"\n      }\n    ]",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "WorkflowTag": {
+                    "type": "string",
+                    "title": "Workflow Tag",
+                    "description": "Tag given to a workflow category, such as Fetch, Ingest, Delivery"
+                  },
+                  "WorkflowHandler": {
+                    "type": "string",
+                    "title": "Workflow Handler",
+                    "description": "Allows creation of a specific handler DAG for the source type"
+                  },
+                  "WorkflowParameters": {
+                    "type": "array",
+                    "title": "Workflow Parameters",
+                    "description": "Name value or object Id",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "Name": {
+                          "type": "string",
+                          "title": "Parameter name",
+                          "description": "Name of the parameter the handler expects"
+                        },
+                        "Value": {
+                          "type": "string",
+                          "title": "Parameter value",
+                          "description": "Value of the parameter the handler expects"
+                        }
+                      }
+                    }
+                  },
+                  "SourceType": {
+                    "type": "string",
+                    "title": "Source Type",
+                    "description": "DMS, DDMS, SOAP, etc."
+                  },
+                  "Url": {
+                    "type": "string",
+                    "title": "Endpoint",
+                    "description": "Data source endpoint used in workflow"
+                  },
+                  "ServiceAccountName": {
+                    "type": "string",
+                    "title": "Service account Name",
+                    "description": "Reference ID for the service account in the data source document this scheduled job belongs to."
+                  },
+                  "LastSuccessfulRunDateUTC": {
+                    "type": "string",
+                    "title": "Last Successful Run Date (UTC)",
+                    "description": "Date the last scheduled job ran successfully."
+                  }
+                }
+              }
+            },
+            "OnIngestionLegalTags": {
+              "$ref": "../abstract/AbstractLegalTags.1.0.0.json",
+              "title": "List of legal tags used in ingestion",
+              "description": "List of legal tags to be injected into the manifests of external data before ingestion",
+              "example": "\"OnIngestionAcl\":\n    {\n      \"owners\":\n        [\n          \"osdudatamanagers@mycompany.com\",\n          \"osduadmins@mycompany.com\"\n        ],\n      \"viewers\":\n        [\n          \"osdupublic@mmycompany.com\"\n        ]\n    },"
+            },
+            "OnIngestionAcl": {
+              "$ref": "../abstract/AbstractAccessControlList.1.0.0.json",
+              "title": "List of access control lists used in ingestion",
+              "description": "List of access control lists (ACLs) to be injected into the manifests of external data before ingestion",
+              "example": "#REF!"
+            }
+          },
+          "required": [
+            "Name",
+            "ConnectedSourceRegistryEntryID",
+            "ActiveIndicator",
+            "FetchKind",
+            "Filter",
+            "ScheduleUTC"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "ExtensionProperties": {
+              "type": "object",
+              "properties": {}
+            }
+          }
+        }
+      ]
+    }
+  },
+  "required": [
+    "kind",
+    "acl",
+    "groupType",
+    "legal"
+  ],
+  "additionalProperties": false,
+  "x-osdu-review-status": "NOT APPROVED!"
+}
