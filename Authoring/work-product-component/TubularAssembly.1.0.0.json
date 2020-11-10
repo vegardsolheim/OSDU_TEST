@@ -81,11 +81,6 @@
           "description": "Indicates if the Assembly is activated or not",
           "type": "boolean"
         },
-        "ActualIndicatorID": {
-          "description": "Id to the reference object that indicates if the Assembly is planned, concrete or any other relevant status.",
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/ActualIndicatorType:[^:]+:[0-9]*$"
-        },
         "TubularDirection": {
           "description": "Defines whether the sequence of child tubular components runs either top to bottom, or bottom to top.",
           "type": "string",

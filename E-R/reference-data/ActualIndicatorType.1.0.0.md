@@ -77,15 +77,6 @@ data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractRefer
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-
-# ActualIndicatorType.1.0.0 Usage
-
-Usage Kind|Target Entity|Target Property|Cardinality
------|-----|-----|-----
-referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | ActualIndicatorID | one
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
  
 # E-R Diagram ActualIndicatorType
  
