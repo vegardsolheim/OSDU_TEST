@@ -3316,13 +3316,6 @@
         "targetEntity": "LinerType",
         "targetGroup": "reference-data",
         "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ActualIndicatorID",
-        "targetEntity": "ActualIndicatorType",
-        "targetGroup": "reference-data",
-        "type": "relation"
       }
     ]
   },
