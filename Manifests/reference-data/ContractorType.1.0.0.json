@@ -1,22 +1,22 @@
 [
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/ContractorType:Record",
-    "kind": "osdu:osdu:ContractorType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/ContractorType:Record",
+    "kind": "osdu:wks:ContractorType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-29T18:23:11Z",
@@ -25,27 +25,28 @@
     "data": {
       "Name": "Recording",
       "Description": "Performs data acquistion",
-      "Code": "Record"
+      "Code": "Record",
+      "ID": "Record"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/ContractorType:Lineclear",
-    "kind": "osdu:osdu:ContractorType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/ContractorType:LineClear",
+    "kind": "osdu:wks:ContractorType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-29T18:23:11Z",
@@ -54,27 +55,28 @@
     "data": {
       "Name": "Line Clearing",
       "Description": "Prepares onshore swath access",
-      "Code": "LineClear"
+      "Code": "LineClear",
+      "ID": "LineClear"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/ContractorType:Position",
-    "kind": "osdu:osdu:ContractorType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/ContractorType:Position",
+    "kind": "osdu:wks:ContractorType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-29T18:23:11Z",
@@ -83,27 +85,28 @@
     "data": {
       "Name": "Positioning",
       "Description": "Establishes location of surface equipment",
-      "Code": "Position"
+      "Code": "Position",
+      "ID": "Position"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/ContractorType:Dataproc",
-    "kind": "osdu:osdu:ContractorType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/ContractorType:DataProc",
+    "kind": "osdu:wks:ContractorType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-29T18:23:11Z",
@@ -112,7 +115,8 @@
     "data": {
       "Name": "Data Processing",
       "Description": "Transforms data",
-      "Code": "DataProc"
+      "Code": "DataProc",
+      "ID": "DataProc"
     }
   }
 ]

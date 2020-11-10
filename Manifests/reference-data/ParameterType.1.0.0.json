@@ -1,22 +1,22 @@
 [
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/ParameterType:SlotName",
-    "kind": "osdu:osdu:ParameterType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/ParameterType:Slot Name",
+    "kind": "osdu:wks:ParameterType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -25,27 +25,29 @@
     "data": {
       "Name": "Slot Name",
       "Description": "Slot Name",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Slot Name",
+      "Code": "Slot Name"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/ParameterType:PermitNumber",
-    "kind": "osdu:osdu:ParameterType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/ParameterType:Permit Number",
+    "kind": "osdu:wks:ParameterType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -54,7 +56,9 @@
     "data": {
       "Name": "Permit Number",
       "Description": "Permit Number",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Permit Number",
+      "Code": "Permit Number"
     }
   }
 ]

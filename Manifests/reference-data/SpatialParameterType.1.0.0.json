@@ -1,22 +1,22 @@
 [
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SpatialParameterType:Outline",
-    "kind": "osdu:osdu:SpatialParameterType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SpatialParameterType:Outline",
+    "kind": "osdu:wks:SpatialParameterType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -24,27 +24,29 @@
     "source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
       "Name": "Outline",
-      "Description": "Outline"
+      "Description": "Outline",
+      "ID": "Outline",
+      "Code": "Outline"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SpatialParameterType:OnshoreOutline",
-    "kind": "osdu:osdu:SpatialParameterType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SpatialParameterType:Onshore Outline",
+    "kind": "osdu:wks:SpatialParameterType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -52,27 +54,29 @@
     "source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
       "Name": "Onshore Outline",
-      "Description": "Onshore Outline"
+      "Description": "Onshore Outline",
+      "ID": "Onshore Outline",
+      "Code": "Onshore Outline"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SpatialParameterType:StateOffshoreOutline",
-    "kind": "osdu:osdu:SpatialParameterType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SpatialParameterType:State Offshore Outline",
+    "kind": "osdu:wks:SpatialParameterType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -80,27 +84,29 @@
     "source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
       "Name": "State Offshore Outline",
-      "Description": "State Offshore Outline"
+      "Description": "State Offshore Outline",
+      "ID": "State Offshore Outline",
+      "Code": "State Offshore Outline"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SpatialParameterType:FederalOffshoreOutline",
-    "kind": "osdu:osdu:SpatialParameterType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SpatialParameterType:Federal Offshore Outline",
+    "kind": "osdu:wks:SpatialParameterType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -108,7 +114,9 @@
     "source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
       "Name": "Federal Offshore Outline",
-      "Description": "Federal Offshore Outline"
+      "Description": "Federal Offshore Outline",
+      "ID": "Federal Offshore Outline",
+      "Code": "Federal Offshore Outline"
     }
   }
 ]

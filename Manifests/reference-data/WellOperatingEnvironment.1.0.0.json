@@ -1,22 +1,22 @@
 [
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/WellOperatingEnvironment:Onshore",
-    "kind": "osdu:osdu:WellOperatingEnvironment.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/WellOperatingEnvironment:Onshore",
+    "kind": "osdu:wks:WellOperatingEnvironment.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -25,27 +25,29 @@
     "data": {
       "Name": "Onshore",
       "Description": "On land",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Onshore",
+      "Code": "Onshore"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/WellOperatingEnvironment:Midshore",
-    "kind": "osdu:osdu:WellOperatingEnvironment.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/WellOperatingEnvironment:Midshore",
+    "kind": "osdu:wks:WellOperatingEnvironment.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -54,27 +56,29 @@
     "data": {
       "Name": "Midshore",
       "Description": "Transitional marine environment",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Midshore",
+      "Code": "Midshore"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/WellOperatingEnvironment:Offshore",
-    "kind": "osdu:osdu:WellOperatingEnvironment.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/WellOperatingEnvironment:Offshore",
+    "kind": "osdu:wks:WellOperatingEnvironment.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -83,7 +87,9 @@
     "data": {
       "Name": "Offshore",
       "Description": "At sea some distance from the shore",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Offshore",
+      "Code": "Offshore"
     }
   }
 ]

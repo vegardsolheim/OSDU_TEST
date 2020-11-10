@@ -1,22 +1,22 @@
 [
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Cmpx",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:CMPX",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -24,27 +24,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "CMPX",
-      "Description": "X coordinate of bin center"
+      "Description": "X coordinate of bin center",
+      "ID": "CMPX",
+      "Code": "CMPX"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Cmpy",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:CMPY",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -52,27 +54,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "CMPY",
-      "Description": "Y coordinate of bin center"
+      "Description": "Y coordinate of bin center",
+      "ID": "CMPY",
+      "Code": "CMPY"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Srcx",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:SRCX",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -80,27 +84,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "SRCX",
-      "Description": "X coordinate of energy source"
+      "Description": "X coordinate of energy source",
+      "ID": "SRCX",
+      "Code": "SRCX"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Srcy",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:SRCY",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -108,27 +114,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "SRCY",
-      "Description": "Y coordinate of energy source"
+      "Description": "Y coordinate of energy source",
+      "ID": "SRCY",
+      "Code": "SRCY"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Recx",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:RECX",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -136,27 +144,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "RECX",
-      "Description": "X coordinate of receiver"
+      "Description": "X coordinate of receiver",
+      "ID": "RECX",
+      "Code": "RECX"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Recy",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:RECY",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -164,27 +174,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "RECY",
-      "Description": "Y coordinate of receiver"
+      "Description": "Y coordinate of receiver",
+      "ID": "RECY",
+      "Code": "RECY"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Cmp",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:CMP",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -192,27 +204,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "CMP",
-      "Description": "Bin number for 2D"
+      "Description": "Bin number for 2D",
+      "ID": "CMP",
+      "Code": "CMP"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Sp",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:SP",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -220,27 +234,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "SP",
-      "Description": "Shotpoint number"
+      "Description": "Shotpoint number",
+      "ID": "SP",
+      "Code": "SP"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Inline",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:INLINE",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -248,27 +264,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "INLINE",
-      "Description": "Inline coordinate of bin center"
+      "Description": "Inline coordinate of bin center",
+      "ID": "INLINE",
+      "Code": "INLINE"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Crossline",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:CROSSLINE",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -276,27 +294,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "CROSSLINE",
-      "Description": "Crossline coordinate of bin center"
+      "Description": "Crossline coordinate of bin center",
+      "ID": "CROSSLINE",
+      "Code": "CROSSLINE"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Xyscalar",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:XYSCALAR",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -304,27 +324,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "XYSCALAR",
-      "Description": "Scalar for position coordinates"
+      "Description": "Scalar for position coordinates",
+      "ID": "XYSCALAR",
+      "Code": "XYSCALAR"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Zscalar",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:ZSCALAR",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -332,27 +354,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "ZSCALAR",
-      "Description": "Scalar for elevations"
+      "Description": "Scalar for elevations",
+      "ID": "ZSCALAR",
+      "Code": "ZSCALAR"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Spscalar",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:SPSCALAR",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -360,27 +384,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "SPSCALAR",
-      "Description": "Scalar for Shotpoint number"
+      "Description": "Scalar for Shotpoint number",
+      "ID": "SPSCALAR",
+      "Code": "SPSCALAR"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Nsamp",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:NSAMP",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -388,27 +414,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "NSAMP",
-      "Description": "Number of samples"
+      "Description": "Number of samples",
+      "ID": "NSAMP",
+      "Code": "NSAMP"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Sampint",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:SAMPINT",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -416,27 +444,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "SAMPINT",
-      "Description": "Sample interval"
+      "Description": "Sample interval",
+      "ID": "SAMPINT",
+      "Code": "SAMPINT"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Starttime",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:STARTTIME",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -444,27 +474,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "STARTTIME",
-      "Description": "The time associated with the first sample, often the delay recording time."
+      "Description": "The time associated with the first sample, often the delay recording time.",
+      "ID": "STARTTIME",
+      "Code": "STARTTIME"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Timedatum",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:TIMEDATUM",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -472,27 +504,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "TIMEDATUM",
-      "Description": "Elevation at zero time, usually referenced to MSL."
+      "Description": "Elevation at zero time, usually referenced to MSL.",
+      "ID": "TIMEDATUM",
+      "Code": "TIMEDATUM"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Recelev",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:RECELEV",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -500,27 +534,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "RECELEV",
-      "Description": "Receiver elevation"
+      "Description": "Receiver elevation",
+      "ID": "RECELEV",
+      "Code": "RECELEV"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Srcelev",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:SRCELEV",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -528,27 +564,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "SRCELEV",
-      "Description": "Source ground elevation"
+      "Description": "Source ground elevation",
+      "ID": "SRCELEV",
+      "Code": "SRCELEV"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Srcz",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:SRCZ",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -556,27 +594,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "SRCZ",
-      "Description": "Source depth"
+      "Description": "Source depth",
+      "ID": "SRCZ",
+      "Code": "SRCZ"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Recwaterz",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:RECWATERZ",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -584,27 +624,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "RECWATERZ",
-      "Description": "Receiver water depth"
+      "Description": "Receiver water depth",
+      "ID": "RECWATERZ",
+      "Code": "RECWATERZ"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Srcwaterz",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:SRCWATERZ",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -612,27 +654,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "SRCWATERZ",
-      "Description": "Source water depth"
+      "Description": "Source water depth",
+      "ID": "SRCWATERZ",
+      "Code": "SRCWATERZ"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Datumelevsrc",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:DATUMELEVSRC",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -640,27 +684,29 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "DATUMELEVSRC",
-      "Description": "Elevation of vertical datum at source, referenced to geodetic dataum of CRS"
+      "Description": "Elevation of vertical datum at source, referenced to geodetic dataum of CRS",
+      "ID": "DATUMELEVSRC",
+      "Code": "DATUMELEVSRC"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/HeaderKeyName:Datumelevrec",
-    "kind": "osdu:osdu:HeaderKeyName.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/HeaderKeyName:DATUMELEVREC",
+    "kind": "osdu:wks:HeaderKeyName.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:30:47Z",
@@ -668,7 +714,9 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "DATUMELEVREC",
-      "Description": "Elevation of vertical datum at receiver, referenced to geodetic dataum of CRS"
+      "Description": "Elevation of vertical datum at receiver, referenced to geodetic dataum of CRS",
+      "ID": "DATUMELEVREC",
+      "Code": "DATUMELEVREC"
     }
   }
 ]

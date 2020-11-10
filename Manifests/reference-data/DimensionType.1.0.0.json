@@ -1,164 +1,176 @@
 [
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/DimensionType:1D",
-    "kind": "osdu:osdu:DimensionType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/DimensionType:1D",
+    "kind": "osdu:wks:DimensionType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "1D"
+      "Name": "1D",
+      "ID": "1D",
+      "Code": "1D"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/DimensionType:2D",
-    "kind": "osdu:osdu:DimensionType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/DimensionType:2D",
+    "kind": "osdu:wks:DimensionType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "2D"
+      "Name": "2D",
+      "ID": "2D",
+      "Code": "2D"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/DimensionType:3D",
-    "kind": "osdu:osdu:DimensionType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/DimensionType:3D",
+    "kind": "osdu:wks:DimensionType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "3D"
+      "Name": "3D",
+      "ID": "3D",
+      "Code": "3D"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/DimensionType:1D_Tl",
-    "kind": "osdu:osdu:DimensionType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/DimensionType:1D_TL",
+    "kind": "osdu:wks:DimensionType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "1D_TL"
+      "Name": "1D_TL",
+      "ID": "1D_TL",
+      "Code": "1D_TL"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/DimensionType:2D_Tl",
-    "kind": "osdu:osdu:DimensionType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/DimensionType:2D_TL",
+    "kind": "osdu:wks:DimensionType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "2D_TL"
+      "Name": "2D_TL",
+      "ID": "2D_TL",
+      "Code": "2D_TL"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/DimensionType:3D_Tl",
-    "kind": "osdu:osdu:DimensionType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/DimensionType:3D_TL",
+    "kind": "osdu:wks:DimensionType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "3D_TL"
+      "Name": "3D_TL",
+      "ID": "3D_TL",
+      "Code": "3D_TL"
     }
   }
 ]

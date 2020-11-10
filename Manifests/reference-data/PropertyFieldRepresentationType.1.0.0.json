@@ -1,22 +1,22 @@
 [
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/PropertyFieldRepresentationType:Grid",
-    "kind": "osdu:osdu:PropertyFieldRepresentationType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/PropertyFieldRepresentationType:Grid",
+    "kind": "osdu:wks:PropertyFieldRepresentationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -24,27 +24,29 @@
     "source": "Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
       "Name": "Grid",
-      "Description": "Regularized set of nodes positioned with constant spacing along every cartesian axis."
+      "Description": "Regularized set of nodes positioned with constant spacing along every cartesian axis.",
+      "ID": "Grid",
+      "Code": "Grid"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/PropertyFieldRepresentationType:Mesh",
-    "kind": "osdu:osdu:PropertyFieldRepresentationType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/PropertyFieldRepresentationType:Mesh",
+    "kind": "osdu:wks:PropertyFieldRepresentationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -52,27 +54,29 @@
     "source": "Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
       "Name": "Mesh",
-      "Description": "Irregular cloud of discrete velocity nodes."
+      "Description": "Irregular cloud of discrete velocity nodes.",
+      "ID": "Mesh",
+      "Code": "Mesh"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/PropertyFieldRepresentationType:Profile",
-    "kind": "osdu:osdu:PropertyFieldRepresentationType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/PropertyFieldRepresentationType:Profile",
+    "kind": "osdu:wks:PropertyFieldRepresentationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -80,7 +84,9 @@
     "source": "Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
       "Name": "Profile",
-      "Description": "Velocities specified at set of spatial locations and velocities vertically below this may be irregularly spaced, and different from each location."
+      "Description": "Velocities specified at set of spatial locations and velocities vertically below this may be irregularly spaced, and different from each location.",
+      "ID": "Profile",
+      "Code": "Profile"
     }
   }
 ]

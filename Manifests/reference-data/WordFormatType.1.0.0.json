@@ -1,22 +1,22 @@
 [
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/WordFormatType:Int",
-    "kind": "osdu:osdu:WordFormatType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/WordFormatType:INT",
+    "kind": "osdu:wks:WordFormatType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
@@ -24,27 +24,29 @@
     "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
     "data": {
       "Name": "INT",
-      "Description": "Signed two's complement integer"
+      "Description": "Signed two's complement integer",
+      "ID": "INT",
+      "Code": "INT"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/WordFormatType:Uint",
-    "kind": "osdu:osdu:WordFormatType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/WordFormatType:UINT",
+    "kind": "osdu:wks:WordFormatType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
@@ -52,27 +54,29 @@
     "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
     "data": {
       "Name": "UINT",
-      "Description": "Unsigned integer"
+      "Description": "Unsigned integer",
+      "ID": "UINT",
+      "Code": "UINT"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/WordFormatType:Ieee_Float",
-    "kind": "osdu:osdu:WordFormatType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/WordFormatType:IEEE_FLOAT",
+    "kind": "osdu:wks:WordFormatType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
@@ -80,27 +84,29 @@
     "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
     "data": {
       "Name": "IEEE_FLOAT",
-      "Description": "IEEE Floating point"
+      "Description": "IEEE Floating point",
+      "ID": "IEEE_FLOAT",
+      "Code": "IEEE_FLOAT"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/WordFormatType:Ibm_Float",
-    "kind": "osdu:osdu:WordFormatType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/WordFormatType:IBM_FLOAT",
+    "kind": "osdu:wks:WordFormatType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
@@ -108,27 +114,29 @@
     "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
     "data": {
       "Name": "IBM_FLOAT",
-      "Description": "IBM Floating point"
+      "Description": "IBM Floating point",
+      "ID": "IBM_FLOAT",
+      "Code": "IBM_FLOAT"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/WordFormatType:Ascii",
-    "kind": "osdu:osdu:WordFormatType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/WordFormatType:ASCII",
+    "kind": "osdu:wks:WordFormatType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
@@ -136,27 +144,29 @@
     "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
     "data": {
       "Name": "ASCII",
-      "Description": "ASCII character (only - cannot represent additional unicodes)"
+      "Description": "ASCII character (only - cannot represent additional unicodes)",
+      "ID": "ASCII",
+      "Code": "ASCII"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/WordFormatType:Ebcdic",
-    "kind": "osdu:osdu:WordFormatType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/WordFormatType:EBCDIC",
+    "kind": "osdu:wks:WordFormatType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
@@ -164,27 +174,29 @@
     "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
     "data": {
       "Name": "EBCDIC",
-      "Description": "EBCDIC character"
+      "Description": "EBCDIC character",
+      "ID": "EBCDIC",
+      "Code": "EBCDIC"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/WordFormatType:Utf-8",
-    "kind": "osdu:osdu:WordFormatType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/WordFormatType:UTF-8",
+    "kind": "osdu:wks:WordFormatType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
@@ -192,27 +204,29 @@
     "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
     "data": {
       "Name": "UTF-8",
-      "Description": "Unicode character of 1-4 bytes"
+      "Description": "Unicode character of 1-4 bytes",
+      "ID": "UTF-8",
+      "Code": "UTF-8"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/WordFormatType:Utf-16",
-    "kind": "osdu:osdu:WordFormatType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/WordFormatType:UTF-16",
+    "kind": "osdu:wks:WordFormatType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
@@ -220,27 +234,29 @@
     "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
     "data": {
       "Name": "UTF-16",
-      "Description": "Unicode character of 2 or 4 bytes"
+      "Description": "Unicode character of 2 or 4 bytes",
+      "ID": "UTF-16",
+      "Code": "UTF-16"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/WordFormatType:Utf-32",
-    "kind": "osdu:osdu:WordFormatType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/WordFormatType:UTF-32",
+    "kind": "osdu:wks:WordFormatType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
@@ -248,27 +264,29 @@
     "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
     "data": {
       "Name": "UTF-32",
-      "Description": "Unicode character of 4 bytes"
+      "Description": "Unicode character of 4 bytes",
+      "ID": "UTF-32",
+      "Code": "UTF-32"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/WordFormatType:Ucs-2",
-    "kind": "osdu:osdu:WordFormatType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/WordFormatType:UCS-2",
+    "kind": "osdu:wks:WordFormatType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
@@ -276,27 +294,29 @@
     "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
     "data": {
       "Name": "UCS-2",
-      "Description": "Universal character of 2 bytes"
+      "Description": "Universal character of 2 bytes",
+      "ID": "UCS-2",
+      "Code": "UCS-2"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/WordFormatType:Native",
-    "kind": "osdu:osdu:WordFormatType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/WordFormatType:NATIVE",
+    "kind": "osdu:wks:WordFormatType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
@@ -304,27 +324,29 @@
     "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
     "data": {
       "Name": "NATIVE",
-      "Description": "Word format is non-standard but follows the rules of the file's format specification and is deduced from context"
+      "Description": "Word format is non-standard but follows the rules of the file's format specification and is deduced from context",
+      "ID": "NATIVE",
+      "Code": "NATIVE"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/WordFormatType:Fixed_Point_Gain",
-    "kind": "osdu:osdu:WordFormatType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/WordFormatType:FIXED_POINT_GAIN",
+    "kind": "osdu:wks:WordFormatType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
@@ -332,27 +354,29 @@
     "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
     "data": {
       "Name": "FIXED_POINT_GAIN",
-      "Description": "Fixed point using one byte to hold binary gain values."
+      "Description": "Fixed point using one byte to hold binary gain values.",
+      "ID": "FIXED_POINT_GAIN",
+      "Code": "FIXED_POINT_GAIN"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/WordFormatType:Fixed_Point",
-    "kind": "osdu:osdu:WordFormatType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/WordFormatType:FIXED_POINT",
+    "kind": "osdu:wks:WordFormatType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
@@ -360,7 +384,9 @@
     "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
     "data": {
       "Name": "FIXED_POINT",
-      "Description": "Signed integer using a sign bit"
+      "Description": "Signed integer using a sign bit",
+      "ID": "FIXED_POINT",
+      "Code": "FIXED_POINT"
     }
   }
 ]

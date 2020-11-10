@@ -1,22 +1,22 @@
 [
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicStackingType:Stk",
-    "kind": "osdu:osdu:SeismicStackingType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicStackingType:Stk",
+    "kind": "osdu:wks:SeismicStackingType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-10-01T00:02:36Z",
@@ -25,27 +25,28 @@
     "data": {
       "Name": "Full Stack",
       "Description": "All traces in depth point gather are summed",
-      "Code": "Stk"
+      "Code": "Stk",
+      "ID": "Stk"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicStackingType:Partstk",
-    "kind": "osdu:osdu:SeismicStackingType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicStackingType:PartStk",
+    "kind": "osdu:wks:SeismicStackingType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-10-01T00:02:36Z",
@@ -54,27 +55,28 @@
     "data": {
       "Name": "Partial Stack",
       "Description": "A limited range of traces in depth point gather are summed",
-      "Code": "PartStk"
+      "Code": "PartStk",
+      "ID": "PartStk"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicStackingType:Offstk",
-    "kind": "osdu:osdu:SeismicStackingType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicStackingType:OffStk",
+    "kind": "osdu:wks:SeismicStackingType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-10-01T00:02:36Z",
@@ -83,27 +85,28 @@
     "data": {
       "Name": "Partial Stack - Offset",
       "Description": "A limited range of traces in depth point gather - defined by shot-receiver offset - are summed",
-      "Code": "OffStk"
+      "Code": "OffStk",
+      "ID": "OffStk"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicStackingType:Angstk",
-    "kind": "osdu:osdu:SeismicStackingType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicStackingType:AngStk",
+    "kind": "osdu:wks:SeismicStackingType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-10-01T00:02:36Z",
@@ -112,27 +115,28 @@
     "data": {
       "Name": "Partial Stack - Angle",
       "Description": "A limited range of traces in depth point gather - defined by incident angle - are summed",
-      "Code": "AngStk"
+      "Code": "AngStk",
+      "ID": "AngStk"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicStackingType:Azmstk",
-    "kind": "osdu:osdu:SeismicStackingType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicStackingType:AzmStk",
+    "kind": "osdu:wks:SeismicStackingType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-10-01T00:02:36Z",
@@ -141,27 +145,28 @@
     "data": {
       "Name": "Partial Stack - Azimuth",
       "Description": "A limited range of traces in depth point gather - defined by shot-receiver azimuth - are summed",
-      "Code": "AzmStk"
+      "Code": "AzmStk",
+      "ID": "AzmStk"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicStackingType:Divstk",
-    "kind": "osdu:osdu:SeismicStackingType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicStackingType:DivStk",
+    "kind": "osdu:wks:SeismicStackingType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-10-01T00:02:36Z",
@@ -170,27 +175,28 @@
     "data": {
       "Name": "Diversity Stack",
       "Description": "Traces are summed using diversity algorithm (weighting by inverse energy level)",
-      "Code": "DivStk"
+      "Code": "DivStk",
+      "ID": "DivStk"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicStackingType:Medstk",
-    "kind": "osdu:osdu:SeismicStackingType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicStackingType:MedStk",
+    "kind": "osdu:wks:SeismicStackingType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-10-01T00:02:36Z",
@@ -199,7 +205,8 @@
     "data": {
       "Name": "Median Stack",
       "Description": "Trace average of gather based on median rather than mean",
-      "Code": "MedStk"
+      "Code": "MedStk",
+      "ID": "MedStk"
     }
   }
 ]

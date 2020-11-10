@@ -1,22 +1,22 @@
 [
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicGeometryType:Borehole",
-    "kind": "osdu:osdu:SeismicGeometryType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicGeometryType:Borehole",
+    "kind": "osdu:wks:SeismicGeometryType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-29T23:42:55Z",
@@ -25,27 +25,28 @@
     "data": {
       "Name": "Borehole",
       "Description": "Receivers and/or energy sources in wellbore(s)",
-      "Code": "Borehole"
+      "Code": "Borehole",
+      "ID": "Borehole"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicGeometryType:2D",
-    "kind": "osdu:osdu:SeismicGeometryType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicGeometryType:2D",
+    "kind": "osdu:wks:SeismicGeometryType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-29T23:42:55Z",
@@ -54,27 +55,28 @@
     "data": {
       "Name": "2D",
       "Description": "Receivers and energy sources roughly colinear in single line near Earth's surface",
-      "Code": "2D"
+      "Code": "2D",
+      "ID": "2D"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicGeometryType:3D",
-    "kind": "osdu:osdu:SeismicGeometryType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicGeometryType:3D",
+    "kind": "osdu:wks:SeismicGeometryType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-29T23:42:55Z",
@@ -83,27 +85,28 @@
     "data": {
       "Name": "3D",
       "Description": "Receivers and energy source distributed spatially near Earth's surface",
-      "Code": "3D"
+      "Code": "3D",
+      "ID": "3D"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicGeometryType:4D",
-    "kind": "osdu:osdu:SeismicGeometryType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicGeometryType:4D",
+    "kind": "osdu:wks:SeismicGeometryType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-29T23:42:55Z",
@@ -112,7 +115,8 @@
     "data": {
       "Name": "4D",
       "Description": "Recorded intentionally with time lapse",
-      "Code": "4D"
+      "Code": "4D",
+      "ID": "4D"
     }
   }
 ]

@@ -1,191 +1,205 @@
 [
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/PropertyNameType:V0",
-    "kind": "osdu:osdu:PropertyNameType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/PropertyNameType:V0",
+    "kind": "osdu:wks:PropertyNameType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "V0"
+      "Name": "V0",
+      "ID": "V0",
+      "Code": "V0"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/PropertyNameType:Vnmo",
-    "kind": "osdu:osdu:PropertyNameType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/PropertyNameType:Vnmo",
+    "kind": "osdu:wks:PropertyNameType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "Vnmo"
+      "Name": "Vnmo",
+      "ID": "Vnmo",
+      "Code": "Vnmo"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/PropertyNameType:Vp",
-    "kind": "osdu:osdu:PropertyNameType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/PropertyNameType:Vp",
+    "kind": "osdu:wks:PropertyNameType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "Vp"
+      "Name": "Vp",
+      "ID": "Vp",
+      "Code": "Vp"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/PropertyNameType:Vs",
-    "kind": "osdu:osdu:PropertyNameType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/PropertyNameType:Vs",
+    "kind": "osdu:wks:PropertyNameType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "Vs"
+      "Name": "Vs",
+      "ID": "Vs",
+      "Code": "Vs"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/PropertyNameType:Delta",
-    "kind": "osdu:osdu:PropertyNameType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/PropertyNameType:Delta",
+    "kind": "osdu:wks:PropertyNameType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "Delta"
+      "Name": "Delta",
+      "ID": "Delta",
+      "Code": "Delta"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/PropertyNameType:Eta",
-    "kind": "osdu:osdu:PropertyNameType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/PropertyNameType:Eta",
+    "kind": "osdu:wks:PropertyNameType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "Eta"
+      "Name": "Eta",
+      "ID": "Eta",
+      "Code": "Eta"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/PropertyNameType:Epsilon",
-    "kind": "osdu:osdu:PropertyNameType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/PropertyNameType:Epsilon",
+    "kind": "osdu:wks:PropertyNameType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "Epsilon"
+      "Name": "Epsilon",
+      "ID": "Epsilon",
+      "Code": "Epsilon"
     }
   }
 ]

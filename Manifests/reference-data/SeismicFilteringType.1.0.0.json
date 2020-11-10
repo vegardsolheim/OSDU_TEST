@@ -1,353 +1,379 @@
 [
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicFilteringType:LowCut",
-    "kind": "osdu:osdu:SeismicFilteringType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicFilteringType:Low Cut",
+    "kind": "osdu:wks:SeismicFilteringType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "Low Cut"
+      "Name": "Low Cut",
+      "ID": "Low Cut",
+      "Code": "Low Cut"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicFilteringType:HighCut",
-    "kind": "osdu:osdu:SeismicFilteringType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicFilteringType:High Cut",
+    "kind": "osdu:wks:SeismicFilteringType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "High Cut"
+      "Name": "High Cut",
+      "ID": "High Cut",
+      "Code": "High Cut"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicFilteringType:SpikingDeconvolution",
-    "kind": "osdu:osdu:SeismicFilteringType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicFilteringType:Spiking Deconvolution",
+    "kind": "osdu:wks:SeismicFilteringType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "Spiking Deconvolution"
+      "Name": "Spiking Deconvolution",
+      "ID": "Spiking Deconvolution",
+      "Code": "Spiking Deconvolution"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicFilteringType:MultipleElimination",
-    "kind": "osdu:osdu:SeismicFilteringType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicFilteringType:Multiple Elimination",
+    "kind": "osdu:wks:SeismicFilteringType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "Multiple Elimination"
+      "Name": "Multiple Elimination",
+      "ID": "Multiple Elimination",
+      "Code": "Multiple Elimination"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicFilteringType:Notch",
-    "kind": "osdu:osdu:SeismicFilteringType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicFilteringType:Notch",
+    "kind": "osdu:wks:SeismicFilteringType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "Notch"
+      "Name": "Notch",
+      "ID": "Notch",
+      "Code": "Notch"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicFilteringType:PredictiveDeconvolution",
-    "kind": "osdu:osdu:SeismicFilteringType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicFilteringType:Predictive Deconvolution",
+    "kind": "osdu:wks:SeismicFilteringType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "Predictive Deconvolution"
+      "Name": "Predictive Deconvolution",
+      "ID": "Predictive Deconvolution",
+      "Code": "Predictive Deconvolution"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicFilteringType:Wiener",
-    "kind": "osdu:osdu:SeismicFilteringType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicFilteringType:Wiener",
+    "kind": "osdu:wks:SeismicFilteringType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "Wiener"
+      "Name": "Wiener",
+      "ID": "Wiener",
+      "Code": "Wiener"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicFilteringType:MaximumEntropy",
-    "kind": "osdu:osdu:SeismicFilteringType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicFilteringType:Maximum Entropy",
+    "kind": "osdu:wks:SeismicFilteringType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "Maximum Entropy"
+      "Name": "Maximum Entropy",
+      "ID": "Maximum Entropy",
+      "Code": "Maximum Entropy"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicFilteringType:MinimumEntropy",
-    "kind": "osdu:osdu:SeismicFilteringType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicFilteringType:Minimum Entropy",
+    "kind": "osdu:wks:SeismicFilteringType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "Minimum Entropy"
+      "Name": "Minimum Entropy",
+      "ID": "Minimum Entropy",
+      "Code": "Minimum Entropy"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicFilteringType:F-K",
-    "kind": "osdu:osdu:SeismicFilteringType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicFilteringType:F-K",
+    "kind": "osdu:wks:SeismicFilteringType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "F-K"
+      "Name": "F-K",
+      "ID": "F-K",
+      "Code": "F-K"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicFilteringType:Tau-P",
-    "kind": "osdu:osdu:SeismicFilteringType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicFilteringType:Tau-P",
+    "kind": "osdu:wks:SeismicFilteringType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "Tau-P"
+      "Name": "Tau-P",
+      "ID": "Tau-P",
+      "Code": "Tau-P"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicFilteringType:K-L",
-    "kind": "osdu:osdu:SeismicFilteringType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicFilteringType:K-L",
+    "kind": "osdu:wks:SeismicFilteringType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "K-L"
+      "Name": "K-L",
+      "ID": "K-L",
+      "Code": "K-L"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicFilteringType:Bandpass",
-    "kind": "osdu:osdu:SeismicFilteringType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicFilteringType:Bandpass",
+    "kind": "osdu:wks:SeismicFilteringType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
     "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
     "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
-      "Name": "Bandpass"
+      "Name": "Bandpass",
+      "ID": "Bandpass",
+      "Code": "Bandpass"
     }
   }
 ]

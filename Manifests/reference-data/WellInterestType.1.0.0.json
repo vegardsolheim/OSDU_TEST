@@ -1,22 +1,22 @@
 [
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/WellInterestType:Operated",
-    "kind": "osdu:osdu:WellInterestType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/WellInterestType:Operated",
+    "kind": "osdu:wks:WellInterestType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -25,27 +25,29 @@
     "data": {
       "Name": "Operated",
       "Description": "Operated",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Operated",
+      "Code": "Operated"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/WellInterestType:NonOperatedJointVenture",
-    "kind": "osdu:osdu:WellInterestType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/WellInterestType:Non Operated Joint Venture",
+    "kind": "osdu:wks:WellInterestType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -54,27 +56,29 @@
     "data": {
       "Name": "Non Operated Joint Venture",
       "Description": "Non Operated Joint Venture",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Non Operated Joint Venture",
+      "Code": "Non Operated Joint Venture"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/WellInterestType:Competitor",
-    "kind": "osdu:osdu:WellInterestType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/WellInterestType:Competitor",
+    "kind": "osdu:wks:WellInterestType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -83,7 +87,9 @@
     "data": {
       "Name": "Competitor",
       "Description": "Competitor",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Competitor",
+      "Code": "Competitor"
     }
   }
 ]

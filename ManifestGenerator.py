@@ -25,17 +25,17 @@ class Constants(object):
     NESTED = '.'
     ARRAY_LIST_SEPARATOR = '|'
     # constants to be replaced
-    SRN_NAMESPACE_PREFIX = '$$srn:NAMESPACE$$'
+    SRN_NAMESPACE_PREFIX = '{{srn:NAMESPACE}}'
     SRN_NAMESPACE_PREFIX_VALUE = SRN_NAMESPACE_PREFIX
-    SCHEMA_AUTHORITY_SOURCE = 'osdu:osdu'
+    SCHEMA_AUTHORITY_SOURCE = 'osdu:wks'
     SCHEMA_AUTHORITY_SOURCE_VALUE = SCHEMA_AUTHORITY_SOURCE
-    DATA_OWNERS_GROUP = '$$DATA_OWNERS_GROUP$$'
+    DATA_OWNERS_GROUP = '{{DATA_OWNERS_GROUP}}'
     DATA_OWNERS_GROUP_VALUE = DATA_OWNERS_GROUP
-    DATA_VIEWERS_GROUP = '$$DATA_VIEWERS_GROUP$$'
+    DATA_VIEWERS_GROUP = '{{DATA_VIEWERS_GROUP}}'
     DATA_VIEWERS_GROUP_VALUE = DATA_VIEWERS_GROUP
-    ISO_3166_ALPHA_2_CODE = '$$ISO_3166_ALPHA_2_CODE$$'
+    ISO_3166_ALPHA_2_CODE = '{{ISO_3166_ALPHA_2_CODE}}'
     ISO_3166_ALPHA_2_CODE_VALUE = ISO_3166_ALPHA_2_CODE
-    LEGAL_TAG = '$$LEGAL_TAG$$'
+    LEGAL_TAG = '{{LEGAL_TAG}}'
     LEGAL_TAG_VALUE = LEGAL_TAG
     TAGS_TO_SWAP = [SRN_NAMESPACE_PREFIX, SCHEMA_AUTHORITY_SOURCE, DATA_OWNERS_GROUP, DATA_VIEWERS_GROUP,
                     ISO_3166_ALPHA_2_CODE, LEGAL_TAG]
@@ -48,10 +48,15 @@ class Constants(object):
     EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State']
     EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx']
     #
+    CODE = 'Code'
+    NAME = 'Name'
     UNIT = 'Unit'
+    ID = 'ID'
     SYMBOLS = [',', ';', '[', ']', '{', '}', '(', ')', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
                "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…']
     RX = '[' + re.escape(''.join(SYMBOLS)) + ']'
+    KEEP_ORIGINAL_ID = True
+    ADD_ENERGISTICS_PREFIX = True
 
     def __init__(self):
         value = os.getenv('SRN_NAMESPACE')
@@ -167,13 +172,13 @@ class ManifestGenerator(object):
         records = list()
         for row in reader.table:
             identity = self.__make_id(reader, row)
-            data = self.__create_data_block(row)
+            data = self.__create_data_block(row, identity)
             records.append(self.__create_manifest_record(reader.entity, identity, data, date, reader.path, sha))
         records = self.__swap_placeholders(records)
         self.__save_json(file_path, records)
 
     @staticmethod
-    def __create_data_block(row: dict) -> dict:
+    def __create_data_block(row: dict, identity: str) -> dict:
         result = dict()
         for key, value in row.items():
             if key not in Constants.EXCLUDED_COLUMNS:
@@ -181,7 +186,20 @@ class ManifestGenerator(object):
                     result[key.replace(Constants.ARRAY, '')] = ManifestGenerator.__extract_array_elements(value)
                 else:
                     result[key] = value
+        ManifestGenerator.__consolidate(result, identity)
         return result
+
+    @staticmethod
+    def __consolidate(data: dict, identity: str):
+        code = data.get(Constants.CODE)
+        name = data.get(Constants.NAME)
+        internal_id = data.get(Constants.ID)
+        if internal_id is None:
+            data[Constants.ID] = identity.split('/', 1)[-1].split(':')[1]
+        if code is None and name is not None:
+            data[Constants.CODE] = name
+        if name is None and code is not None:
+            data[Constants.NAME] = code
 
     @staticmethod
     def __extract_array_elements(value: str) -> list:
@@ -217,10 +235,11 @@ class ManifestGenerator(object):
             exit(-1)
         else:
             proposed = id_candidate
-            id_candidate = ManifestGenerator.__make_id_make_storage_compliant(id_candidate, is_unit)
-            regex = '^[\\.\\w-]+$'
+            id_candidate = ManifestGenerator.__make_id_make_storage_compliant(id_candidate, is_unit,
+                                                                              row.get('AttributionAuthority', ''))
+            regex = '^.+$'  # This is wide open permissive
             f = re.compile(regex)
-            matches = f.search(id_candidate) is not None
+            matches = f.search(str(id_candidate)) is not None
             if not matches:
                 print('Error: Entity: {} invalid id; code: "{}"  generated id: "{}"'.format(reader.entity, proposed,
                                                                                             id_candidate))
@@ -229,21 +248,19 @@ class ManifestGenerator(object):
                                     reader.entity.split('.')[0], id_candidate)
 
     @staticmethod
-    def __make_id_make_storage_compliant(candidate: str, is_unit: bool) -> str:
+    def __make_id_make_storage_compliant(candidate: str, is_unit: bool, attr_auth: str) -> str:
         value = candidate
-        if is_unit:
-            value = value.replace('%', 'percent')
-            value = value.replace('/', '-per-')
-            value = value.replace('[', '-').replace(']', '')
-            value = value.replace('(', '_').replace(')', '_')
-            value = value.replace(' ', '.')
-        else:
-            value = re.sub(Constants.RX, ' ', value)  # replace fancy symbols with blanks
+        if is_unit and Constants.ADD_ENERGISTICS_PREFIX:
+            value = '{}:{}'.format(attr_auth, value)
+        elif not Constants.KEEP_ORIGINAL_ID:
+            value = re.sub(Constants.RX, ' ', str(value))  # replace fancy symbols with blanks
             value = value.replace('–', '-')  # pretty dash to simple dash
             parts = value.split(' ')
             for i, part in enumerate(parts):
                 parts[i] = part.title()
             value = ''.join(parts)
+            if value != candidate:
+                print('{} -> {}'.format(candidate, value))
         return value
 
     def report(self):
@@ -347,7 +364,7 @@ class GitScanner(object):
                     data[folder][Constants.SHA] = sha
                     data[folder][Constants.PATH] = _path
                     self.data[workbook] = data
-        print('Finished scanning the repository.\n')
+        print('\nFinished scanning the repository.\n')
 
     @staticmethod
     def __get_folder_and_workbook(rel_path):

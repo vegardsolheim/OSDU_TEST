@@ -1,22 +1,22 @@
 [
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:Abandon",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Abandon",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -25,27 +25,29 @@
     "data": {
       "Name": "Abandon",
       "Description": "Date of abandoning the facility.",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Abandon",
+      "Code": "Abandon"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:Decomissioned",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Decomissioned",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -54,27 +56,29 @@
     "data": {
       "Name": "Decomissioned",
       "Description": "Date of decomissioning the facility.",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Decomissioned",
+      "Code": "Decomissioned"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:Plugged",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Plugged",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -83,27 +87,29 @@
     "data": {
       "Name": "Plugged",
       "Description": "Date of plugging activity.",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Plugged",
+      "Code": "Plugged"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:Cancel",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Cancel",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -112,27 +118,29 @@
     "data": {
       "Name": "Cancel",
       "Description": "This is the Cancellation event",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Cancel",
+      "Code": "Cancel"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:Closeout",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Closeout",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -141,27 +149,29 @@
     "data": {
       "Name": "Closeout",
       "Description": "Date data collected.",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Closeout",
+      "Code": "Closeout"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:Completion",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Completion",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -170,27 +180,29 @@
     "data": {
       "Name": "Completion",
       "Description": "Date of completion.",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Completion",
+      "Code": "Completion"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:CompletionReport",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Completion Report",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -199,27 +211,29 @@
     "data": {
       "Name": "Completion Report",
       "Description": "Date of completion report of the wellbore (latest if there are re-completions).",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Completion Report",
+      "Code": "Completion Report"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:EndOfWellReport",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:End of Well Report",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -228,27 +242,29 @@
     "data": {
       "Name": "End of Well Report",
       "Description": "Date of end of well report for the wellbore.",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "End of Well Report",
+      "Code": "End of Well Report"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:ConfidentialityRemove",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Confidentiality Remove",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -257,27 +273,29 @@
     "data": {
       "Name": "Confidentiality Remove",
       "Description": "Date that confidential information about the facility can be released outside the organisation. ",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Confidentiality Remove",
+      "Code": "Confidentiality Remove"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:ContractDate",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Contract Date",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -286,27 +304,29 @@
     "data": {
       "Name": "Contract Date",
       "Description": "Date that the contract was agreed for drilling the wellbore.",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Contract Date",
+      "Code": "Contract Date"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:LastCompletion",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Last Completion",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -315,27 +335,29 @@
     "data": {
       "Name": "Last Completion",
       "Description": "Date of installing the final completion in the wellbore.",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Last Completion",
+      "Code": "Last Completion"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:OnInjection",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:On Injection",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -344,27 +366,29 @@
     "data": {
       "Name": "On Injection",
       "Description": "Date when the wellbore first reported injection.",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "On Injection",
+      "Code": "On Injection"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:OnProduction",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:On Production",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -373,27 +397,29 @@
     "data": {
       "Name": "On Production",
       "Description": "Date the wellbore first went on production accounting hydrocarbons.",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "On Production",
+      "Code": "On Production"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:Permit",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Permit",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -402,27 +428,29 @@
     "data": {
       "Name": "Permit",
       "Description": "Date that the permit was issued.",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Permit",
+      "Code": "Permit"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:ProductionFinish",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Production Finish",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -431,27 +459,29 @@
     "data": {
       "Name": "Production Finish",
       "Description": "Date of Production Finish",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Production Finish",
+      "Code": "Production Finish"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:ProductionStart",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Production Start",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -460,27 +490,29 @@
     "data": {
       "Name": "Production Start",
       "Description": "Date of Production Start. When the well is flowing, but not on line. ",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Production Start",
+      "Code": "Production Start"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:PublicRelease",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Public Release",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -489,27 +521,29 @@
     "data": {
       "Name": "Public Release",
       "Description": "Date that  the wellbore data was released to the public.",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Public Release",
+      "Code": "Public Release"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:Reentry",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Reentry",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -518,27 +552,29 @@
     "data": {
       "Name": "Reentry",
       "Description": "Date of re-entry of the wellbore with a drilling rig.",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Reentry",
+      "Code": "Reentry"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:ReportToGovernment",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Report To Government",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -547,27 +583,29 @@
     "data": {
       "Name": "Report To Government",
       "Description": "Date that the end of wellbore report was filed with the government.",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Report To Government",
+      "Code": "Report To Government"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:Resume",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Resume",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -576,27 +614,29 @@
     "data": {
       "Name": "Resume",
       "Description": "Date of resuming activities after suspension.",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Resume",
+      "Code": "Resume"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:RigRelease",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Rig Release",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -605,27 +645,29 @@
     "data": {
       "Name": "Rig Release",
       "Description": "Date of release of the drilling or workover rig following well operations. ",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Rig Release",
+      "Code": "Rig Release"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:Spud",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Spud",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -634,27 +676,29 @@
     "data": {
       "Name": "Spud",
       "Description": "Date the drillbit first penetrates the earth's surface for a new well which may coincide with the drilling start of the well's first wellbore.",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Spud",
+      "Code": "Spud"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:Suspension",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Suspension",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -663,27 +707,29 @@
     "data": {
       "Name": "Suspension",
       "Description": "Date that the wellbore activities were suspended.",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Suspension",
+      "Code": "Suspension"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:TdReached",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:TD Reached",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -692,27 +738,29 @@
     "data": {
       "Name": "TD Reached",
       "Description": "Date of reaching the total depth of the wellbore.",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "TD Reached",
+      "Code": "TD Reached"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:WorkoverStart",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Workover Start",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -721,27 +769,29 @@
     "data": {
       "Name": "Workover Start",
       "Description": "Start date of a workover event",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Workover Start",
+      "Code": "Workover Start"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:WorkoverFinish",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Workover Finish",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -750,27 +800,29 @@
     "data": {
       "Name": "Workover Finish",
       "Description": "End date of a workover event",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Workover Finish",
+      "Code": "Workover Finish"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/FacilityEventType:Shut-In",
-    "kind": "osdu:osdu:FacilityEventType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/FacilityEventType:Shut-in",
+    "kind": "osdu:wks:FacilityEventType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -779,7 +831,9 @@
     "data": {
       "Name": "Shut-in",
       "Description": "Date when well was temporarily closed to stop production.",
-      "AttributionAuthority": "OSDU"
+      "AttributionAuthority": "OSDU",
+      "ID": "Shut-in",
+      "Code": "Shut-in"
     }
   }
 ]

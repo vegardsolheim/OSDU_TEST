@@ -1,22 +1,22 @@
 [
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/ProjectStateType:Prop",
-    "kind": "osdu:osdu:ProjectStateType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/ProjectStateType:Prop",
+    "kind": "osdu:wks:ProjectStateType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
@@ -25,27 +25,28 @@
     "data": {
       "Name": "Proposal",
       "Description": "Under consideration for action.",
-      "Code": "Prop"
+      "Code": "Prop",
+      "ID": "Prop"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/ProjectStateType:Plan",
-    "kind": "osdu:osdu:ProjectStateType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/ProjectStateType:Plan",
+    "kind": "osdu:wks:ProjectStateType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
@@ -54,27 +55,28 @@
     "data": {
       "Name": "Planning",
       "Description": "Provisionally accepted while details are fleshed out.",
-      "Code": "Plan"
+      "Code": "Plan",
+      "ID": "Plan"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/ProjectStateType:Proc",
-    "kind": "osdu:osdu:ProjectStateType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/ProjectStateType:Proc",
+    "kind": "osdu:wks:ProjectStateType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
@@ -83,27 +85,28 @@
     "data": {
       "Name": "Procurement",
       "Description": "Funding approved and materiel and personnel getting acquired.",
-      "Code": "Proc"
+      "Code": "Proc",
+      "ID": "Proc"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/ProjectStateType:Reg",
-    "kind": "osdu:osdu:ProjectStateType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/ProjectStateType:Reg",
+    "kind": "osdu:wks:ProjectStateType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
@@ -112,27 +115,28 @@
     "data": {
       "Name": "Regulatory",
       "Description": "Government approvals in progress.",
-      "Code": "Reg"
+      "Code": "Reg",
+      "ID": "Reg"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/ProjectStateType:Mob",
-    "kind": "osdu:osdu:ProjectStateType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/ProjectStateType:Mob",
+    "kind": "osdu:wks:ProjectStateType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
@@ -141,27 +145,28 @@
     "data": {
       "Name": "Mobilization",
       "Description": "Execution approved and getting staged.",
-      "Code": "Mob"
+      "Code": "Mob",
+      "ID": "Mob"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/ProjectStateType:Exec",
-    "kind": "osdu:osdu:ProjectStateType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/ProjectStateType:Exec",
+    "kind": "osdu:wks:ProjectStateType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
@@ -170,27 +175,28 @@
     "data": {
       "Name": "Execution",
       "Description": "Project underway.",
-      "Code": "Exec"
+      "Code": "Exec",
+      "ID": "Exec"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/ProjectStateType:Demob",
-    "kind": "osdu:osdu:ProjectStateType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/ProjectStateType:Demob",
+    "kind": "osdu:wks:ProjectStateType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
@@ -199,27 +205,28 @@
     "data": {
       "Name": "Demobilization",
       "Description": "Project goals completed or terminated and execution components getting removed.",
-      "Code": "Demob"
+      "Code": "Demob",
+      "ID": "Demob"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/ProjectStateType:Postmort",
-    "kind": "osdu:osdu:ProjectStateType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/ProjectStateType:Postmort",
+    "kind": "osdu:wks:ProjectStateType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
@@ -228,7 +235,8 @@
     "data": {
       "Name": "Postmortem",
       "Description": "Execution completed and under review.",
-      "Code": "Postmort"
+      "Code": "Postmort",
+      "ID": "Postmort"
     }
   }
 ]

@@ -1,22 +1,22 @@
 [
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicMigrationType:Timemig",
-    "kind": "osdu:osdu:SeismicMigrationType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicMigrationType:TimeMig",
+    "kind": "osdu:wks:SeismicMigrationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
@@ -25,27 +25,28 @@
     "data": {
       "Name": "Poststack Time",
       "Description": "Imaging with approximately flat earth assumption applied to stacked traces",
-      "Code": "TimeMig"
+      "Code": "TimeMig",
+      "ID": "TimeMig"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicMigrationType:Depthmig",
-    "kind": "osdu:osdu:SeismicMigrationType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicMigrationType:DepthMig",
+    "kind": "osdu:wks:SeismicMigrationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
@@ -54,27 +55,28 @@
     "data": {
       "Name": "Poststack Depth",
       "Description": "Imaging with lateral velocity gradients applied to stacked traces",
-      "Code": "DepthMig"
+      "Code": "DepthMig",
+      "ID": "DepthMig"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicMigrationType:Pstm",
-    "kind": "osdu:osdu:SeismicMigrationType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicMigrationType:PSTM",
+    "kind": "osdu:wks:SeismicMigrationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
@@ -83,27 +85,28 @@
     "data": {
       "Name": "Prestack Time",
       "Description": "Imaging with approximately flat earth assumption applied to gathers",
-      "Code": "PSTM"
+      "Code": "PSTM",
+      "ID": "PSTM"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicMigrationType:Psdm",
-    "kind": "osdu:osdu:SeismicMigrationType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicMigrationType:PSDM",
+    "kind": "osdu:wks:SeismicMigrationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
@@ -112,27 +115,28 @@
     "data": {
       "Name": "Prestack Depth",
       "Description": "Imaging with lateral velocity gradients applied to gathers",
-      "Code": "PSDM"
+      "Code": "PSDM",
+      "ID": "PSDM"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicMigrationType:Timemig-Kirch",
-    "kind": "osdu:osdu:SeismicMigrationType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicMigrationType:TimeMig-Kirch",
+    "kind": "osdu:wks:SeismicMigrationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
@@ -141,27 +145,28 @@
     "data": {
       "Name": "Poststack Time - Kirchhoff",
       "Description": "Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm",
-      "Code": "TimeMig-Kirch"
+      "Code": "TimeMig-Kirch",
+      "ID": "TimeMig-Kirch"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicMigrationType:Depthmig-Kirch",
-    "kind": "osdu:osdu:SeismicMigrationType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicMigrationType:DepthMig-Kirch",
+    "kind": "osdu:wks:SeismicMigrationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
@@ -170,27 +175,28 @@
     "data": {
       "Name": "Poststack Depth - Kirchhoff",
       "Description": "Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm",
-      "Code": "DepthMig-Kirch"
+      "Code": "DepthMig-Kirch",
+      "ID": "DepthMig-Kirch"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicMigrationType:Pstm-Kirch",
-    "kind": "osdu:osdu:SeismicMigrationType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicMigrationType:PSTM-Kirch",
+    "kind": "osdu:wks:SeismicMigrationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
@@ -199,27 +205,28 @@
     "data": {
       "Name": "Prestack Time - Kirchhoff",
       "Description": "Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm",
-      "Code": "PSTM-Kirch"
+      "Code": "PSTM-Kirch",
+      "ID": "PSTM-Kirch"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicMigrationType:Psdm-Kirch",
-    "kind": "osdu:osdu:SeismicMigrationType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicMigrationType:PSDM-Kirch",
+    "kind": "osdu:wks:SeismicMigrationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
@@ -228,7 +235,8 @@
     "data": {
       "Name": "Prestack Depth - Kirchhoff",
       "Description": "Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm",
-      "Code": "PSDM-Kirch"
+      "Code": "PSDM-Kirch",
+      "ID": "PSDM-Kirch"
     }
   }
 ]

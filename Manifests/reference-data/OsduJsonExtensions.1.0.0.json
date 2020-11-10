@@ -1,244 +1,252 @@
 [
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/OsduJsonExtensions:X-Osdu-License",
-    "kind": "osdu:osdu:OsduJsonExtensions.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-license",
+    "kind": "osdu:wks:OsduJsonExtensions.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-08-15T14:51:56Z",
-    "resourceVersionCreationDateTime": "2020-08-15T14:51:56Z",
-    "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 81122e71.",
+    "resourceObjectCreationDateTime": "2020-08-31T10:54:32Z",
+    "resourceVersionCreationDateTime": "2020-08-31T10:54:32Z",
+    "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 0d28c839.",
     "data": {
       "Name": "x-osdu-license",
       "Description": "This JSON tag holds the license statement for the JSON schema as published by OSDU. Scope: Schema.",
-      "Code": "x-osdu-license"
+      "Code": "x-osdu-license",
+      "ID": "x-osdu-license"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/OsduJsonExtensions:X-Osdu-Frame-Of-Reference",
-    "kind": "osdu:osdu:OsduJsonExtensions.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-frame-of-reference",
+    "kind": "osdu:wks:OsduJsonExtensions.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-08-15T14:51:56Z",
-    "resourceVersionCreationDateTime": "2020-08-15T14:51:56Z",
-    "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 81122e71.",
+    "resourceObjectCreationDateTime": "2020-08-31T10:54:32Z",
+    "resourceVersionCreationDateTime": "2020-08-31T10:54:32Z",
+    "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 0d28c839.",
     "data": {
       "Name": "x-osdu-frame-of-reference",
       "Description": "This JSON tag indicates that a property is subject to frame of reference conversions. The values contain instructions to consumers about what context the property has. The primary cosumer is the normalizer available e.g. via the Storage service. Scope: Property.",
-      "Code": "x-osdu-frame-of-reference"
+      "Code": "x-osdu-frame-of-reference",
+      "ID": "x-osdu-frame-of-reference"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/OsduJsonExtensions:X-Osdu-Is-Derived",
-    "kind": "osdu:osdu:OsduJsonExtensions.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-is-derived",
+    "kind": "osdu:wks:OsduJsonExtensions.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-08-15T14:51:56Z",
-    "resourceVersionCreationDateTime": "2020-08-15T14:51:56Z",
-    "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 81122e71.",
+    "resourceObjectCreationDateTime": "2020-08-31T10:54:32Z",
+    "resourceVersionCreationDateTime": "2020-08-31T10:54:32Z",
+    "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 0d28c839.",
     "data": {
       "Name": "x-osdu-is-derived",
       "Description": "This JSON tag indicates that this property is not required to be persisted, i.e. it can be derived e.g. from related records. The primary consumer is the indexer, which can offer a flattened view of properties from different records or computed values. Scope: Property.",
-      "Code": "x-osdu-is-derived"
+      "Code": "x-osdu-is-derived",
+      "ID": "x-osdu-is-derived"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/OsduJsonExtensions:X-Osdu-Skip-Indexing",
-    "kind": "osdu:osdu:OsduJsonExtensions.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-skip-indexing",
+    "kind": "osdu:wks:OsduJsonExtensions.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-08-15T14:51:56Z",
-    "resourceVersionCreationDateTime": "2020-08-15T14:51:56Z",
-    "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 81122e71.",
+    "resourceObjectCreationDateTime": "2020-08-31T10:54:32Z",
+    "resourceVersionCreationDateTime": "2020-08-31T10:54:32Z",
+    "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 0d28c839.",
     "data": {
       "Name": "x-osdu-skip-indexing",
       "Description": "This JSON tag indicates that a property can be skipped by the indexer. Scope: Property.",
       "Code": "x-osdu-skip-indexing",
       "AttributionAuthority": "OSDU",
-      "AttributionRevision": "R3"
+      "AttributionRevision": "R3",
+      "ID": "x-osdu-skip-indexing"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/OsduJsonExtensions:X-Osdu-Review-Status",
-    "kind": "osdu:osdu:OsduJsonExtensions.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-review-status",
+    "kind": "osdu:wks:OsduJsonExtensions.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-08-15T14:51:56Z",
-    "resourceVersionCreationDateTime": "2020-08-15T14:51:56Z",
-    "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 81122e71.",
+    "resourceObjectCreationDateTime": "2020-08-31T10:54:32Z",
+    "resourceVersionCreationDateTime": "2020-08-31T10:54:32Z",
+    "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 0d28c839.",
     "data": {
       "Name": "x-osdu-review-status",
       "Description": "This JSON tag indicates the schema review status during development time. Scope: Schema.",
       "Code": "x-osdu-review-status",
       "AttributionAuthority": "OSDU",
-      "AttributionRevision": "R3"
+      "AttributionRevision": "R3",
+      "ID": "x-osdu-review-status"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/OsduJsonExtensions:X-Osdu-Governance-Model",
-    "kind": "osdu:osdu:OsduJsonExtensions.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-governance-model",
+    "kind": "osdu:wks:OsduJsonExtensions.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-08-15T14:51:56Z",
-    "resourceVersionCreationDateTime": "2020-08-15T14:51:56Z",
-    "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 81122e71.",
+    "resourceObjectCreationDateTime": "2020-08-31T10:54:32Z",
+    "resourceVersionCreationDateTime": "2020-08-31T10:54:32Z",
+    "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 0d28c839.",
     "data": {
       "Name": "x-osdu-governance-model",
       "Description": "This JSON tag indicates the schema governance model for reference value schemas. Values are FIXED (like an enumeration with OSDU standard contents), OPEN (OSDU standard contents, which however be extended by customers), LOCAL (OSDU examples; contents expected to be defined by the customer). Scope: Reference value type schema.",
       "Code": "x-osdu-governance-model",
       "AttributionAuthority": "OSDU",
-      "AttributionRevision": "R3"
+      "AttributionRevision": "R3",
+      "ID": "x-osdu-governance-model"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/OsduJsonExtensions:X-Osdu-Governance-Authorities",
-    "kind": "osdu:osdu:OsduJsonExtensions.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-governance-authorities",
+    "kind": "osdu:wks:OsduJsonExtensions.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-08-15T14:51:56Z",
-    "resourceVersionCreationDateTime": "2020-08-15T14:51:56Z",
-    "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 81122e71.",
+    "resourceObjectCreationDateTime": "2020-08-31T10:54:32Z",
+    "resourceVersionCreationDateTime": "2020-08-31T10:54:32Z",
+    "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 0d28c839.",
     "data": {
       "Name": "x-osdu-governance-authorities",
       "Description": "This JSON tag lists the governance authorities for the schema or reference values. Scope Schema.",
       "Code": "x-osdu-governance-authorities",
       "AttributionAuthority": "OSDU",
-      "AttributionRevision": "R3"
+      "AttributionRevision": "R3",
+      "ID": "x-osdu-governance-authorities"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/OsduJsonExtensions:X-Osdu-Natural-Key",
-    "kind": "osdu:osdu:OsduJsonExtensions.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-natural-key",
+    "kind": "osdu:wks:OsduJsonExtensions.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-08-15T14:51:56Z",
-    "resourceVersionCreationDateTime": "2020-08-15T14:51:56Z",
-    "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 81122e71.",
+    "resourceObjectCreationDateTime": "2020-08-31T10:54:32Z",
+    "resourceVersionCreationDateTime": "2020-08-31T10:54:32Z",
+    "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 0d28c839.",
     "data": {
       "Name": "x-osdu-natural-key",
       "Description": "This JSON tag indicates that a property can be treated as a natural key, i.e. records with the same value are treated as the same domain object. Scope: Property.",
       "Code": "x-osdu-natural-key",
       "AttributionAuthority": "OSDU",
-      "AttributionRevision": "R3"
+      "AttributionRevision": "R3",
+      "ID": "x-osdu-natural-key"
     }
   }
 ]

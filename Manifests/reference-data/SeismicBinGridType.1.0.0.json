@@ -1,22 +1,22 @@
 [
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicBinGridType:Proc",
-    "kind": "osdu:osdu:SeismicBinGridType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicBinGridType:Proc",
+    "kind": "osdu:wks:SeismicBinGridType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-30T00:02:19Z",
@@ -25,27 +25,28 @@
     "data": {
       "Name": "Processing",
       "Description": "Created by data processing activity.",
-      "Code": "Proc"
+      "Code": "Proc",
+      "ID": "Proc"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicBinGridType:Acq",
-    "kind": "osdu:osdu:SeismicBinGridType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicBinGridType:Acq",
+    "kind": "osdu:wks:SeismicBinGridType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-30T00:02:19Z",
@@ -54,27 +55,28 @@
     "data": {
       "Name": "Acquisition",
       "Description": "Created based on nominal acquistion design.",
-      "Code": "Acq"
+      "Code": "Acq",
+      "ID": "Acq"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/SeismicBinGridType:Vel",
-    "kind": "osdu:osdu:SeismicBinGridType.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/SeismicBinGridType:Vel",
+    "kind": "osdu:wks:SeismicBinGridType.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-09-30T00:02:19Z",
@@ -83,7 +85,8 @@
     "data": {
       "Name": "Velocity",
       "Description": "Created brom velocity modeling.",
-      "Code": "Vel"
+      "Code": "Vel",
+      "ID": "Vel"
     }
   }
 ]

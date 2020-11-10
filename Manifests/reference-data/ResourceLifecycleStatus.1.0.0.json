@@ -1,22 +1,22 @@
 [
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/ResourceLifecycleStatus:Loading",
-    "kind": "osdu:osdu:ResourceLifecycleStatus.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/ResourceLifecycleStatus:LOADING",
+    "kind": "osdu:wks:ResourceLifecycleStatus.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -24,27 +24,29 @@
     "source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
       "Name": "LOADING",
-      "DefinitionOrganisationID": "When the ingestion process received a request to create a resource."
+      "DefinitionOrganisationID": "When the ingestion process received a request to create a resource.",
+      "ID": "LOADING",
+      "Code": "LOADING"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/ResourceLifecycleStatus:Recieved",
-    "kind": "osdu:osdu:ResourceLifecycleStatus.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/ResourceLifecycleStatus:RECIEVED",
+    "kind": "osdu:wks:ResourceLifecycleStatus.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -52,27 +54,29 @@
     "source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
       "Name": "RECIEVED",
-      "DefinitionOrganisationID": "After RECEIVED, the resource records are created and the content file is placed into storage. "
+      "DefinitionOrganisationID": "After RECEIVED, the resource records are created and the content file is placed into storage. ",
+      "ID": "RECIEVED",
+      "Code": "RECIEVED"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/ResourceLifecycleStatus:Accepted",
-    "kind": "osdu:osdu:ResourceLifecycleStatus.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/ResourceLifecycleStatus:ACCEPTED",
+    "kind": "osdu:wks:ResourceLifecycleStatus.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -80,27 +84,29 @@
     "source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
       "Name": "ACCEPTED",
-      "DefinitionOrganisationID": "When the ingestion process has completed successfully."
+      "DefinitionOrganisationID": "When the ingestion process has completed successfully.",
+      "ID": "ACCEPTED",
+      "Code": "ACCEPTED"
     }
   },
   {
-    "id": "$$srn:NAMESPACE$$:reference-data/ResourceLifecycleStatus:Rescinded",
-    "kind": "osdu:osdu:ResourceLifecycleStatus.1.0.0",
+    "id": "{{srn:NAMESPACE}}:reference-data/ResourceLifecycleStatus:RESCINDED",
+    "kind": "osdu:wks:ResourceLifecycleStatus.1.0.0",
     "groupType": "reference-data",
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
       ]
     },
     "legal": {
       "legalTags": [
-        "$$LEGAL_TAG$$"
+        "{{LEGAL_TAG}}"
       ],
       "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
@@ -108,7 +114,9 @@
     "source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
       "Name": "RESCINDED",
-      "DefinitionOrganisationID": "When a resource is logically deleted from the data platform.\u00a0 This means that the data, metadata, and content file(s) should not be used. "
+      "DefinitionOrganisationID": "When a resource is logically deleted from the data platform.\u00a0 This means that the data, metadata, and content file(s) should not be used. ",
+      "ID": "RESCINDED",
+      "Code": "RESCINDED"
     }
   }
 ]
