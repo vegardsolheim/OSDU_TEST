@@ -1335,6 +1335,10 @@ class OsduSchemaComposer(object):
                            array or self.__is_array(value) or key == Constants.ITEMS)
 
     def __process_pattern(self, cardinality, my_relations, raw, root):
+        typ = raw.get(Constants.TYPE)
+        if typ is None or typ != Constants.STRING:
+            Logger.log_error_or_warning('Error: missing or non-string type for entity {}, relation property {}.'.format(
+                self.entity_info.entity_type, root))
         group, entities = self.__entity_from_pattern(raw[Constants.PATTERN])
         if group is None and entities is None:
             Logger.error_abort(
