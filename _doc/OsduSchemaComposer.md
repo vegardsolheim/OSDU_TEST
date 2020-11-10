@@ -66,6 +66,7 @@ Warning {workbook}: no schema version defined for {entity} | Missing schema vers
 Warning {workbook}: this schema version is unexpected: {entity} | Schema version not as expected.
 Failed: {relative-path}: | Dependency chasing failed.
 Error: referencing a non existing schema fragment: {dependency} | Dependency was not found as schema definition.
+Error: missing or non-string type for entity {}, relation property {}. | Relationships are defined via patterns. The property type must be `string` but isn't defined as such or missing.
 Error on entity {entity}, property {property}: target entity {target-entity} is not defined as schema. | Dependency was not found as schema definition.
 Warning: no examples matching this pattern: {}' | This relationship definition does not refer to a valid entity with an existing schema or enumeration.
 Warning: inconsistent entity name in $id ({id}) and file name ({file}). The generated schema will use the file name derived entity. | As explained.
