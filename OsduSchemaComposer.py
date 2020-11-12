@@ -755,8 +755,14 @@ class ProposalSheet(object):
                 'Not all property headers found. Expected: {}'.format(', '.join(ExcelProposalParser.HDR_PRP)))
         if len(message) == 0:
             message = self.__assert_header_consistency(message)
+            abort = False
+        else:
+            abort = True
         if len(message) > 0:
-            Logger.error_abort('\n'.join(message))
+            if abort:
+                Logger.error_abort('\n'.join(message))
+            else:
+                Logger.log_error_or_warning('\n'.join(message))
 
     def __assert_header_consistency(self, message):
         self.entity_type = self.header_obj_values.get(ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_ENTITY_TYPE],

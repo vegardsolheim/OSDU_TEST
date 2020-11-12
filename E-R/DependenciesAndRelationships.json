@@ -106,6 +106,27 @@
       }
     ]
   },
+  "AbstractContact.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractContact",
+    "group": "abstract",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "RoleTypeID",
+        "targetEntity": "RoleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "OrganisationID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractCoordinates.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractCoordinates",
@@ -1054,16 +1075,25 @@
     ]
   },
   "ConnectedSourceRegistryEntry.1.0.0": {
-    "dependencies": [],
+    "dependencies": [
+      "AbstractContact.1.0.0"
+    ],
     "entity_name": "ConnectedSourceRegistryEntry",
     "group": "master-data",
     "relations": [
       {
         "cardinality": "1",
         "name": "SourceID",
-        "targetEntity": "RegistryDataSource",
+        "targetEntity": "ConnectedSourceRegistryEntry",
         "targetGroup": "master-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Contacts",
+        "targetEntity": "AbstractContact.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -2510,6 +2540,22 @@
       "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "ResourceSecurityClassification",
+    "group": "reference-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "RoleType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "RoleType",
     "group": "reference-data",
     "relations": [
       {

@@ -1,0 +1,44 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractContact.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Abstract Contact",
+  "description": "An internal or external contact related to the connected data source.  Contacts should not contain personally identifiable information.",
+  "type": "object",
+  "properties": {
+    "EmailAddress": {
+      "type": "string",
+      "title": "Email Address",
+      "description": "Contact email address. Property may be left empty where it is inappropriate to provide personally identifiable information.",
+      "example": "support@company.com"
+    },
+    "PhoneNumber": {
+      "type": "string",
+      "title": "Phone Number",
+      "description": "Contact phone number. Property may be left empty where it is inappropriate to provide personally identifiable information.",
+      "example": "1-555-281-5555"
+    },
+    "RoleTypeID": {
+      "type": "string",
+      "title": "Role Type ID",
+      "description": "The identifier of a reference value for the role of the contact within the associated organisation, such as Account owner, Sales Representative, Technical Support, Project Manager, Party Chief, Client Representative, Senior Observer.",
+      "pattern": "^srn:<namespace>:reference-data\\/RoleType:[^:]+:[0-9]*$"
+    },
+    "Comment": {
+      "type": "string",
+      "title": "Comment",
+      "description": "Additional information about the contact"
+    },
+    "OrganisationID": {
+      "type": "string",
+      "title": "Organisation ID",
+      "description": "Reference to the company the contact is associated with.",
+      "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
+    },
+    "Name": {
+      "type": "string",
+      "title": "Name",
+      "description": "Name of the individual contact. Property may be left empty where it is inappropriate to provide personally identifiable information."
+    }
+  }
+}

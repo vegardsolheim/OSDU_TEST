@@ -19,6 +19,15 @@ viewers[]| |string|required|List of Viewers|The list of viewers to which this da
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# AbstractAccessControlList.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+included by | [ConnectedSourceDataJob.1.0.0](../master-data/ConnectedSourceDataJob.1.0.0.md) | OnIngestionAcl | one
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram Access Control List
  

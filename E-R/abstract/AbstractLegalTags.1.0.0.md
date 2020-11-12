@@ -20,6 +20,15 @@ status &rarr; [LegalStatus](../reference-data/LegalStatus.1.0.0.md)| |string|opt
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# AbstractLegalTags.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+included by | [ConnectedSourceDataJob.1.0.0](../master-data/ConnectedSourceDataJob.1.0.0.md) | OnIngestionLegalTags | one
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram Legal Meta Data
  
