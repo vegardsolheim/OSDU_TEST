@@ -14,7 +14,6 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
  
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
-VerticalMeasurementID| |string|optional|Vertical Measurement Id|The ID for a distinct vertical measurement within the Facility array so that it may be referenced by other vertical measurements if necessary.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which a vertical measurement instance becomes effective.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 VerticalMeasurement| |number|optional|Vertical Measurement|The value of the elevation or depth. Depth is positive downwards from a vertical reference or geodetic datum along a path, which can be vertical; elevation is positive upwards from a geodetic datum along a vertical path. Either can be negative.|(No pattern)|(No format)|UOM_via_property:VerticalMeasurementUnitOfMeasureID|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 TerminationDateTime| |string|optional|Termination Date Time|The date and time at which a vertical measurement instance is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
@@ -34,8 +33,12 @@ VerticalMeasurementDescription| |string|optional|Vertical Measurement Descriptio
 
 Usage Kind|Target Entity|Target Property|Cardinality
 -----|-----|-----|-----
-included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | VerticalMeasurements | many (as array)
-included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | VerticalMeasurements | many (as array)
+included by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | VerticalMeasurement | one
+included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | VerticalMeasurements.allOf | one
+included by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | Curves.VerticalMeasurement | many (as array)
+included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | VerticalMeasurements.allOf | one
+included by | [WellboreMarker.1.0.0](../work-product-component/WellboreMarker.1.0.0.md) | VerticalMeasurement | one
+included by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | VerticalMeasurement | one
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
