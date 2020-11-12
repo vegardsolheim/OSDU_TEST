@@ -112,8 +112,8 @@
           "description": "Tie-point depth measured along the wellbore from the measurement reference datum to the survey station - where tie point is the place on the originating survey where the current survey intersect it.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
-        "VerticalMeasurementID": {
-          "type": "string",
+        "VerticalMeasurement": {
+          "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
           "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all survey station measured depths."
         }
       },
