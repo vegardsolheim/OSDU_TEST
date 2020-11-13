@@ -84,10 +84,18 @@ package "WellboreMarker.1.0.0 Entity" <<rectangle>>
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts"
    class "AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
-   "WellboreMarker" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "WellboreMarker" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
+   class "VerticalMeasurementPath" <<reference-data>>
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
+   class "VerticalMeasurementSource" <<reference-data>>
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
+   class "WellboreTrajectory" <<work-product-component>>
+   "AbstractFacilityVerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+   "WellboreTrajectory" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
    class "Wellbore" <<master-data>>
-   "WellboreMarker" --> "1" "Wellbore" : "WellboreID"
+   "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"
    abstract class "AbstractFacility" <<abstract>>
    "Wellbore" *-- "1" "AbstractFacility" : "allOf"
    abstract class "AbstractFacilityOperator" <<abstract>>
@@ -110,31 +118,25 @@ package "WellboreMarker.1.0.0 Entity" <<rectangle>>
    "Wellbore" --> "1" "Well" : "WellID"
    "Well" *-- "1" "AbstractFacility" : "allOf"
    "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
-   abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
-   "Well" *-- "*" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements"
-   class "VerticalMeasurementPath" <<reference-data>>
-   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
-   class "VerticalMeasurementSource" <<reference-data>>
-   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
-   class "WellboreTrajectory" <<work-product-component>>
-   "AbstractFacilityVerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
-   "WellboreTrajectory" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
-   "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"
-   "Wellbore" *-- "*" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements"
+   "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReason"
    "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
    "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
    "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
    "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
+   "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    class "GeologicalFormation" <<reference-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   "WellboreMarker" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "WellboreMarker" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "WellboreMarker" --> "1" "Wellbore" : "WellboreID"
+   "WellboreMarker" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

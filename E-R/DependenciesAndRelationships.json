@@ -2275,13 +2275,6 @@
         "type": "relation"
       },
       {
-        "cardinality": "1",
-        "name": "VerticalMeasurement",
-        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
         "cardinality": "*",
         "name": "OffsetWellboreIDs",
         "targetEntity": "Wellbore",
@@ -2294,6 +2287,13 @@
         "targetEntity": "TectonicSettingType",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       },
       {
         "cardinality": "*",
