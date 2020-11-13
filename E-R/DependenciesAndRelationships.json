@@ -2219,7 +2219,8 @@
   "PPFGDataset.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
     "entity_name": "PPFGDataset",
     "group": "work-product-component",
@@ -2272,6 +2273,13 @@
         "targetEntity": "WellboreTrajectory",
         "targetGroup": "work-product-component",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       },
       {
         "cardinality": "*",
@@ -3998,8 +4006,8 @@
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "VerticalMeasurements",
+        "cardinality": "1",
+        "name": "VerticalMeasurements.allOf",
         "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
@@ -4048,7 +4056,8 @@
   "WellLog.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
     "entity_name": "WellLog",
     "group": "work-product-component",
@@ -4129,6 +4138,13 @@
         "targetEntity": "LogCurveFamily",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Curves.VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -4157,8 +4173,8 @@
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "VerticalMeasurements",
+        "cardinality": "1",
+        "name": "VerticalMeasurements.allOf",
         "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
@@ -4224,7 +4240,8 @@
   "WellboreMarker.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
     "entity_name": "WellboreMarker",
     "group": "work-product-component",
@@ -4251,6 +4268,13 @@
         "type": "relation"
       },
       {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
         "cardinality": "*",
         "name": "Markers.MarkerTypeID",
         "targetEntity": "MarkerType",
@@ -4269,7 +4293,8 @@
   "WellboreTrajectory.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
     "entity_name": "WellboreTrajectory",
     "group": "work-product-component",
@@ -4329,6 +4354,13 @@
         "targetEntity": "CoordinateReferenceSystem",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },

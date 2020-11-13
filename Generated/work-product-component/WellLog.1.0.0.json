@@ -299,6 +299,10 @@
                     "description": "The SRN of the Log Curve Family - which is the detailed Geological Physical Quantity Measured - such as neutron porosity",
                     "type": "string",
                     "pattern": "^srn:<namespace>:reference-data\\/LogCurveFamily:[^:]+:[0-9]*$"
+                  },
+                  "VerticalMeasurement": {
+                    "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+                    "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for the logged depths."
                   }
                 }
               }

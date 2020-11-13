@@ -6,10 +6,6 @@
   "description": "A location along a wellbore, _usually_ associated with some aspect of the drilling of the wellbore, but not with any intersecting _subsurface_ natural surfaces.",
   "type": "object",
   "properties": {
-    "VerticalMeasurementID": {
-      "description": "The ID for a distinct vertical measurement within the Facility array so that it may be referenced by other vertical measurements if necessary.",
-      "type": "string"
-    },
     "EffectiveDateTime": {
       "description": "The date and time at which a vertical measurement instance becomes effective.",
       "type": "string",

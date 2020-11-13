@@ -131,7 +131,20 @@
               "description": "List of all depths and elevations pertaining to the wellbore, like, plug back measured depth, total measured depth, KB elevation",
               "type": "array",
               "items": {
-                "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json"
+                "allOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "VerticalMeasurementID": {
+                        "description": "The ID for a distinct vertical measurement within the Wellbore VerticalMeasurements array so that it may be referenced by other vertical measurements if necessary.",
+                        "type": "string"
+                      }
+                    }
+                  },
+                  {
+                    "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json"
+                  }
+                ]
               }
             },
             "DrillingReason": {
