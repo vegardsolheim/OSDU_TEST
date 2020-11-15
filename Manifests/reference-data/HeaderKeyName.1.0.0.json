@@ -684,7 +684,7 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "DATUMELEVSRC",
-      "Description": "Elevation of vertical datum at source, referenced to geodetic dataum of CRS",
+      "Description": "Elevation of vertical datum at source, referenced to geodetic datum of CRS",
       "ID": "DATUMELEVSRC",
       "Code": "DATUMELEVSRC"
     }
@@ -714,7 +714,7 @@
     "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 6f2e22f3.",
     "data": {
       "Name": "DATUMELEVREC",
-      "Description": "Elevation of vertical datum at receiver, referenced to geodetic dataum of CRS",
+      "Description": "Elevation of vertical datum at receiver, referenced to geodetic datum of CRS",
       "ID": "DATUMELEVREC",
       "Code": "DATUMELEVREC"
     }

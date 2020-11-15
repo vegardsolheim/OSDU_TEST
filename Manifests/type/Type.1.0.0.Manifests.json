@@ -28,7 +28,7 @@
       "GroupType": "data-collection",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -61,7 +61,7 @@
       "GroupType": "file",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -94,7 +94,7 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -127,7 +127,7 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -160,7 +160,7 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -193,7 +193,7 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -226,7 +226,7 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -259,7 +259,7 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -292,7 +292,7 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -325,7 +325,7 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.ProjectName"
@@ -361,7 +361,7 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.ProjectName"
@@ -397,7 +397,7 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.ProjectName"
@@ -433,7 +433,7 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.ProjectName"
@@ -469,7 +469,7 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -502,7 +502,7 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -535,7 +535,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -573,7 +573,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -611,7 +611,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -649,7 +649,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -687,7 +687,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -725,7 +725,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -763,7 +763,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -801,7 +801,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -839,7 +839,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -877,7 +877,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -915,7 +915,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -953,7 +953,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -991,7 +991,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1029,7 +1029,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1067,7 +1067,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1105,7 +1105,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1143,7 +1143,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1181,7 +1181,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1219,7 +1219,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1257,7 +1257,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1295,7 +1295,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1333,7 +1333,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1371,7 +1371,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1409,7 +1409,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1447,7 +1447,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1485,7 +1485,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1523,7 +1523,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1561,7 +1561,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1599,7 +1599,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1637,7 +1637,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1675,45 +1675,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
-      ],
-      "NaturalKeys": [
-        "data.Code",
-        "data.Name"
-      ],
-      "GovernanceModel": "LOCAL"
-    }
-  },
-  {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:HorizontalCRS",
-    "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
-    "acl": {
-      "owners": [
-        "$$DATA_OWNERS_GROUP$$"
-      ],
-      "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
-      ]
-    },
-    "data": {
-      "Name": "HorizontalCRS",
-      "Description": "Used to describe horizontal coordinate reference systems.",
-      "Schema": "http://json-schema.org/draft-07/schema#",
-      "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/HorizontalCRS.1.0.0.json",
-      "SchemaKind": "osdu:osdu:HorizontalCRS:1.0.0",
-      "GroupType": "reference-data",
-      "IsReferenceValueType": true,
-      "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1751,7 +1713,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1789,7 +1751,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1827,7 +1789,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1865,7 +1827,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1903,7 +1865,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1941,7 +1903,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1979,7 +1941,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2017,7 +1979,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2055,7 +2017,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2093,7 +2055,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2131,7 +2093,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2169,7 +2131,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2207,7 +2169,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2245,7 +2207,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2283,7 +2245,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2321,7 +2283,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2359,7 +2321,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2397,7 +2359,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2435,7 +2397,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2473,7 +2435,45 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+      ],
+      "NaturalKeys": [
+        "data.Code",
+        "data.Name"
+      ],
+      "GovernanceModel": "LOCAL"
+    }
+  },
+  {
+    "kind": "osdu:osdu:Type:1.0.0",
+    "id": "$$srn:NAMESPACE$$:type/Type:PPFGCurveLithoType",
+    "groupType": "type",
+    "legal": {
+      "legaltags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "data": {
+      "Name": "PPFGCurveLithoType",
+      "Description": "Reflects the lithological unit a PPFG curve is representing",
+      "Schema": "http://json-schema.org/draft-07/schema#",
+      "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PPFGCurveLithoType.1.0.0.json",
+      "SchemaKind": "osdu:osdu:PPFGCurveLithoType:1.0.0",
+      "GroupType": "reference-data",
+      "IsReferenceValueType": true,
+      "GovernanceAuthorities": [
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2511,7 +2511,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2549,7 +2549,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2587,7 +2587,45 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+      ],
+      "NaturalKeys": [
+        "data.Code",
+        "data.Name"
+      ],
+      "GovernanceModel": "LOCAL"
+    }
+  },
+  {
+    "kind": "osdu:osdu:Type:1.0.0",
+    "id": "$$srn:NAMESPACE$$:type/Type:PPFGCurveProcessingType",
+    "groupType": "type",
+    "legal": {
+      "legaltags": [
+        "$$LEGAL_TAG$$"
+      ],
+      "otherRelevantDataCountries": [
+        "$$ISO_3166_ALPHA_2_CODE$$"
+      ]
+    },
+    "acl": {
+      "owners": [
+        "$$DATA_OWNERS_GROUP$$"
+      ],
+      "viewers": [
+        "$$DATA_VIEWERS_GROUP$$"
+      ]
+    },
+    "data": {
+      "Name": "PPFGCurveProcessingType",
+      "Description": "Describes the level of processing each PPFG curve went through",
+      "Schema": "http://json-schema.org/draft-07/schema#",
+      "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PPFGCurveProcessingType.1.0.0.json",
+      "SchemaKind": "osdu:osdu:PPFGCurveProcessingType:1.0.0",
+      "GroupType": "reference-data",
+      "IsReferenceValueType": true,
+      "GovernanceAuthorities": [
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2625,45 +2663,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
-      ],
-      "NaturalKeys": [
-        "data.Code",
-        "data.Name"
-      ],
-      "GovernanceModel": "LOCAL"
-    }
-  },
-  {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:PPFGDataProcessingType",
-    "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
-    "acl": {
-      "owners": [
-        "$$DATA_OWNERS_GROUP$$"
-      ],
-      "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
-      ]
-    },
-    "data": {
-      "Name": "PPFGDataProcessingType",
-      "Description": "Describes the level of processing the whole PPFG dataset went through",
-      "Schema": "http://json-schema.org/draft-07/schema#",
-      "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PPFGDataProcessingType.1.0.0.json",
-      "SchemaKind": "osdu:osdu:PPFGDataProcessingType:1.0.0",
-      "GroupType": "reference-data",
-      "IsReferenceValueType": true,
-      "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2701,7 +2701,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2739,7 +2739,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2777,7 +2777,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2815,7 +2815,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2853,7 +2853,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2891,45 +2891,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
-      ],
-      "NaturalKeys": [
-        "data.Code",
-        "data.Name"
-      ],
-      "GovernanceModel": "LOCAL"
-    }
-  },
-  {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:ProjectType",
-    "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
-    "acl": {
-      "owners": [
-        "$$DATA_OWNERS_GROUP$$"
-      ],
-      "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
-      ]
-    },
-    "data": {
-      "Name": "ProjectType",
-      "Description": "Kind of business project, such as Seismic Acquisition, Seismic Processing, Seismic Interpretation.",
-      "Schema": "http://json-schema.org/draft-07/schema#",
-      "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ProjectType.1.0.0.json",
-      "SchemaKind": "osdu:osdu:ProjectType:1.0.0",
-      "GroupType": "reference-data",
-      "IsReferenceValueType": true,
-      "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2967,7 +2929,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3005,7 +2967,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3043,7 +3005,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3081,7 +3043,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3117,10 +3079,15 @@
       "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QualityDataRule.1.0.0.json",
       "SchemaKind": "osdu:osdu:QualityDataRule:1.0.0",
       "GroupType": "reference-data",
-      "IsReferenceValueType": false,
+      "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
-      ]
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+      ],
+      "NaturalKeys": [
+        "data.Code",
+        "data.Name"
+      ],
+      "GovernanceModel": "LOCAL"
     }
   },
   {
@@ -3152,7 +3119,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -3185,7 +3152,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3223,7 +3190,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3261,7 +3228,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3299,7 +3266,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3337,7 +3304,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3375,7 +3342,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3413,7 +3380,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3451,7 +3418,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3489,7 +3456,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3527,7 +3494,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3565,7 +3532,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3603,7 +3570,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3641,7 +3608,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3679,7 +3646,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3717,7 +3684,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3755,7 +3722,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3793,7 +3760,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3831,7 +3798,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3869,7 +3836,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3907,7 +3874,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3945,7 +3912,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3983,7 +3950,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4021,7 +3988,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4059,7 +4026,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4097,7 +4064,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4135,7 +4102,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4173,7 +4140,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4211,7 +4178,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4249,7 +4216,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4363,7 +4330,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4401,7 +4368,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4439,45 +4406,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
-      ],
-      "NaturalKeys": [
-        "data.Code",
-        "data.Name"
-      ],
-      "GovernanceModel": "LOCAL"
-    }
-  },
-  {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:VerticalCRS",
-    "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
-    "acl": {
-      "owners": [
-        "$$DATA_OWNERS_GROUP$$"
-      ],
-      "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
-      ]
-    },
-    "data": {
-      "Name": "VerticalCRS",
-      "Description": "Used to describe the vertical coordinate reference systems.",
-      "Schema": "http://json-schema.org/draft-07/schema#",
-      "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/VerticalCRS.1.0.0.json",
-      "SchemaKind": "osdu:osdu:VerticalCRS:1.0.0",
-      "GroupType": "reference-data",
-      "IsReferenceValueType": true,
-      "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4515,7 +4444,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4553,7 +4482,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4591,7 +4520,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4629,7 +4558,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4667,7 +4596,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4705,7 +4634,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4743,7 +4672,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4781,7 +4710,7 @@
       "GroupType": "type",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ],
       "NaturalKeys": [
         "data.Name"
@@ -4811,14 +4740,14 @@
     },
     "data": {
       "Name": "DataQuality",
-      "Description": "A meaningful description of this DataQuality WorkProductComponent.",
+      "Description": "This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules.",
       "Schema": "http://json-schema.org/draft-07/schema#",
       "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/DataQuality.1.0.0.json",
       "SchemaKind": "osdu:osdu:DataQuality:1.0.0",
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -4851,7 +4780,7 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -4884,7 +4813,7 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -4917,7 +4846,7 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -4950,7 +4879,7 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -4983,7 +4912,7 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -5016,7 +4945,7 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -5049,7 +4978,7 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -5082,7 +5011,7 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -5115,7 +5044,7 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -5148,7 +5077,7 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -5181,7 +5110,7 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -5214,7 +5143,7 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -5247,7 +5176,7 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -5273,14 +5202,14 @@
     },
     "data": {
       "Name": "WellboreTrajectory",
-      "Description": "",
+      "Description": "Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space.",
       "Schema": "http://json-schema.org/draft-07/schema#",
       "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreTrajectory.1.0.0.json",
       "SchemaKind": "osdu:osdu:WellboreTrajectory:1.0.0",
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   },
@@ -5313,7 +5242,7 @@
       "GroupType": "work-product",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:osdu"
+        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
       ]
     }
   }

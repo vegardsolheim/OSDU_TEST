@@ -54,7 +54,7 @@
     "source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 94044dfc.",
     "data": {
       "Name": "Acquisition",
-      "Description": "Created based on nominal acquistion design.",
+      "Description": "Created based on nominal acquisition design.",
       "Code": "Acq",
       "ID": "Acq"
     }

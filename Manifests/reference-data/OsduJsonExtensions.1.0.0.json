@@ -54,7 +54,7 @@
     "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 0d28c839.",
     "data": {
       "Name": "x-osdu-frame-of-reference",
-      "Description": "This JSON tag indicates that a property is subject to frame of reference conversions. The values contain instructions to consumers about what context the property has. The primary cosumer is the normalizer available e.g. via the Storage service. Scope: Property.",
+      "Description": "This JSON tag indicates that a property is subject to frame of reference conversions. The values contain instructions to consumers about what context the property has. The primary consumer is the normalizer available e.g. via the Storage service. Scope: Property.",
       "Code": "x-osdu-frame-of-reference",
       "ID": "x-osdu-frame-of-reference"
     }

@@ -116,7 +116,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reciprocal temperature",
-      "ID": "1%2FD",
+      "ID": "1/D",
       "InactiveIndicator": false,
       "Code": "1/D",
       "AttributionAuthority": "Energistics",
@@ -153,7 +153,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reciprocal temperature",
-      "ID": "reciprocal+temperature",
+      "ID": "reciprocal temperature",
       "InactiveIndicator": false,
       "Code": "reciprocal temperature",
       "AttributionAuthority": "Energistics",
@@ -190,7 +190,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reciprocal length",
-      "ID": "1%2FL",
+      "ID": "1/L",
       "InactiveIndicator": false,
       "Code": "1/L",
       "AttributionAuthority": "Energistics",
@@ -227,7 +227,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reciprocal length",
-      "ID": "reciprocal+length",
+      "ID": "reciprocal length",
       "InactiveIndicator": false,
       "Code": "reciprocal length",
       "AttributionAuthority": "Energistics",
@@ -276,7 +276,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reciprocal area",
-      "ID": "1%2FL2",
+      "ID": "1/L2",
       "InactiveIndicator": false,
       "Code": "1/L2",
       "AttributionAuthority": "Energistics",
@@ -313,7 +313,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reciprocal area",
-      "ID": "reciprocal+area",
+      "ID": "reciprocal area",
       "InactiveIndicator": false,
       "Code": "reciprocal area",
       "AttributionAuthority": "Energistics",
@@ -356,7 +356,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reciprocal volume",
-      "ID": "1%2FL3",
+      "ID": "1/L3",
       "InactiveIndicator": false,
       "Code": "1/L3",
       "AttributionAuthority": "Energistics",
@@ -393,7 +393,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reciprocal volume",
-      "ID": "reciprocal+volume",
+      "ID": "reciprocal volume",
       "InactiveIndicator": false,
       "Code": "reciprocal volume",
       "AttributionAuthority": "Energistics",
@@ -438,7 +438,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reciprocal mass",
-      "ID": "1%2FM",
+      "ID": "1/M",
       "InactiveIndicator": false,
       "Code": "1/M",
       "AttributionAuthority": "Energistics",
@@ -475,7 +475,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reciprocal mass",
-      "ID": "reciprocal+mass",
+      "ID": "reciprocal mass",
       "InactiveIndicator": false,
       "Code": "reciprocal mass",
       "AttributionAuthority": "Energistics",
@@ -517,7 +517,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reciprocal (mass time)",
-      "ID": "1%2FMT",
+      "ID": "1/MT",
       "InactiveIndicator": false,
       "Code": "1/MT",
       "AttributionAuthority": "Energistics",
@@ -554,7 +554,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reciprocal (mass time)",
-      "ID": "reciprocal+%28mass+time%29",
+      "ID": "reciprocal (mass time)",
       "InactiveIndicator": false,
       "Code": "reciprocal (mass time)",
       "AttributionAuthority": "Energistics",
@@ -596,7 +596,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reciprocal time",
-      "ID": "1%2FT",
+      "ID": "1/T",
       "InactiveIndicator": false,
       "Code": "1/T",
       "AttributionAuthority": "Energistics",
@@ -633,7 +633,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reciprocal time",
-      "ID": "reciprocal+time",
+      "ID": "reciprocal time",
       "InactiveIndicator": false,
       "Code": "reciprocal time",
       "AttributionAuthority": "Energistics",
@@ -717,7 +717,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "plane angle",
-      "ID": "plane+angle",
+      "ID": "plane angle",
       "InactiveIndicator": false,
       "Code": "plane angle",
       "AttributionAuthority": "Energistics",
@@ -770,7 +770,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "angle per length",
-      "ID": "A%2FL",
+      "ID": "A/L",
       "InactiveIndicator": false,
       "Code": "A/L",
       "AttributionAuthority": "Energistics",
@@ -807,7 +807,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "angle per length",
-      "ID": "angle+per+length",
+      "ID": "angle per length",
       "InactiveIndicator": false,
       "Code": "angle per length",
       "AttributionAuthority": "Energistics",
@@ -855,7 +855,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "angle per volume",
-      "ID": "A%2FL3",
+      "ID": "A/L3",
       "InactiveIndicator": false,
       "Code": "A/L3",
       "AttributionAuthority": "Energistics",
@@ -892,7 +892,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "angle per volume",
-      "ID": "angle+per+volume",
+      "ID": "angle per volume",
       "InactiveIndicator": false,
       "Code": "angle per volume",
       "AttributionAuthority": "Energistics",
@@ -933,7 +933,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "angular velocity",
-      "ID": "A%2FT",
+      "ID": "A/T",
       "InactiveIndicator": false,
       "Code": "A/T",
       "AttributionAuthority": "Energistics",
@@ -970,7 +970,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "angular velocity",
-      "ID": "angular+velocity",
+      "ID": "angular velocity",
       "InactiveIndicator": false,
       "Code": "angular velocity",
       "AttributionAuthority": "Energistics",
@@ -1015,7 +1015,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "angular acceleration",
-      "ID": "A%2FT2",
+      "ID": "A/T2",
       "InactiveIndicator": false,
       "Code": "A/T2",
       "AttributionAuthority": "Energistics",
@@ -1052,7 +1052,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "angular acceleration",
-      "ID": "angular+acceleration",
+      "ID": "angular acceleration",
       "InactiveIndicator": false,
       "Code": "angular acceleration",
       "AttributionAuthority": "Energistics",
@@ -1130,7 +1130,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "temperature difference",
-      "ID": "temperature+difference",
+      "ID": "temperature difference",
       "InactiveIndicator": false,
       "Code": "temperature difference",
       "AttributionAuthority": "Energistics",
@@ -1167,7 +1167,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "temperature interval per length",
-      "ID": "D%2FL",
+      "ID": "D/L",
       "InactiveIndicator": false,
       "Code": "D/L",
       "AttributionAuthority": "Energistics",
@@ -1204,7 +1204,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "temperature interval per length",
-      "ID": "temperature+interval+per+length",
+      "ID": "temperature interval per length",
       "InactiveIndicator": false,
       "Code": "temperature interval per length",
       "AttributionAuthority": "Energistics",
@@ -1252,7 +1252,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "temperature interval per time",
-      "ID": "D%2FT",
+      "ID": "D/T",
       "InactiveIndicator": false,
       "Code": "D/T",
       "AttributionAuthority": "Energistics",
@@ -1289,7 +1289,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "temperature interval per time",
-      "ID": "temperature+interval+per+time",
+      "ID": "temperature interval per time",
       "InactiveIndicator": false,
       "Code": "temperature interval per time",
       "AttributionAuthority": "Energistics",
@@ -1335,7 +1335,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "temperature interval per pressure",
-      "ID": "DLT2%2FM",
+      "ID": "DLT2/M",
       "InactiveIndicator": false,
       "Code": "DLT2/M",
       "AttributionAuthority": "Energistics",
@@ -1372,7 +1372,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "temperature interval per pressure",
-      "ID": "temperature+interval+per+pressure",
+      "ID": "temperature interval per pressure",
       "InactiveIndicator": false,
       "Code": "temperature interval per pressure",
       "AttributionAuthority": "Energistics",
@@ -1414,7 +1414,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "thermal resistance",
-      "ID": "DT3%2FL2M",
+      "ID": "DT3/L2M",
       "InactiveIndicator": false,
       "Code": "DT3/L2M",
       "AttributionAuthority": "Energistics",
@@ -1451,7 +1451,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "thermal resistance",
-      "ID": "thermal+resistance",
+      "ID": "thermal resistance",
       "InactiveIndicator": false,
       "Code": "thermal resistance",
       "AttributionAuthority": "Energistics",
@@ -1491,7 +1491,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "thermal insulance",
-      "ID": "DT3%2FM",
+      "ID": "DT3/M",
       "InactiveIndicator": false,
       "Code": "DT3/M",
       "AttributionAuthority": "Energistics",
@@ -1528,7 +1528,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "thermal insulance",
-      "ID": "thermal+insulance",
+      "ID": "thermal insulance",
       "InactiveIndicator": false,
       "Code": "thermal insulance",
       "AttributionAuthority": "Energistics",
@@ -1608,7 +1608,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric current",
-      "ID": "electric+current",
+      "ID": "electric current",
       "InactiveIndicator": false,
       "Code": "electric current",
       "AttributionAuthority": "Energistics",
@@ -1660,7 +1660,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "magnetic field strength",
-      "ID": "I%2FL",
+      "ID": "I/L",
       "InactiveIndicator": false,
       "Code": "I/L",
       "AttributionAuthority": "Energistics",
@@ -1697,7 +1697,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "magnetic field strength",
-      "ID": "magnetic+field+strength",
+      "ID": "magnetic field strength",
       "InactiveIndicator": false,
       "Code": "magnetic field strength",
       "AttributionAuthority": "Energistics",
@@ -1739,7 +1739,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric current density",
-      "ID": "I%2FL2",
+      "ID": "I/L2",
       "InactiveIndicator": false,
       "Code": "I/L2",
       "AttributionAuthority": "Energistics",
@@ -1776,7 +1776,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric current density",
-      "ID": "electric+current+density",
+      "ID": "electric current density",
       "InactiveIndicator": false,
       "Code": "electric current density",
       "AttributionAuthority": "Energistics",
@@ -1823,7 +1823,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reluctance",
-      "ID": "I2T2%2FL2M",
+      "ID": "I2T2/L2M",
       "InactiveIndicator": false,
       "Code": "I2T2/L2M",
       "AttributionAuthority": "Energistics",
@@ -1900,7 +1900,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric conductance",
-      "ID": "I2T3%2FL2M",
+      "ID": "I2T3/L2M",
       "InactiveIndicator": false,
       "Code": "I2T3/L2M",
       "AttributionAuthority": "Energistics",
@@ -1937,7 +1937,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric conductance",
-      "ID": "electric+conductance",
+      "ID": "electric conductance",
       "InactiveIndicator": false,
       "Code": "electric conductance",
       "AttributionAuthority": "Energistics",
@@ -1989,7 +1989,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric conductivity",
-      "ID": "I2T3%2FL3M",
+      "ID": "I2T3/L3M",
       "InactiveIndicator": false,
       "Code": "I2T3/L3M",
       "AttributionAuthority": "Energistics",
@@ -2026,7 +2026,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric conductivity",
-      "ID": "electric+conductivity",
+      "ID": "electric conductivity",
       "InactiveIndicator": false,
       "Code": "electric conductivity",
       "AttributionAuthority": "Energistics",
@@ -2069,7 +2069,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "capacitance",
-      "ID": "I2T4%2FL2M",
+      "ID": "I2T4/L2M",
       "InactiveIndicator": false,
       "Code": "I2T4/L2M",
       "AttributionAuthority": "Energistics",
@@ -2158,7 +2158,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "permittivity",
-      "ID": "I2T4%2FL3M",
+      "ID": "I2T4/L3M",
       "InactiveIndicator": false,
       "Code": "I2T4/L3M",
       "AttributionAuthority": "Energistics",
@@ -2273,7 +2273,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electromagnetic moment",
-      "ID": "electromagnetic+moment",
+      "ID": "electromagnetic moment",
       "InactiveIndicator": false,
       "Code": "electromagnetic moment",
       "AttributionAuthority": "Energistics",
@@ -2350,7 +2350,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "dipole moment",
-      "ID": "dipole+moment",
+      "ID": "dipole moment",
       "InactiveIndicator": false,
       "Code": "dipole moment",
       "AttributionAuthority": "Energistics",
@@ -2427,7 +2427,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric charge",
-      "ID": "electric+charge",
+      "ID": "electric charge",
       "InactiveIndicator": false,
       "Code": "electric charge",
       "AttributionAuthority": "Energistics",
@@ -2481,7 +2481,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric charge per area",
-      "ID": "IT%2FL2",
+      "ID": "IT/L2",
       "InactiveIndicator": false,
       "Code": "IT/L2",
       "AttributionAuthority": "Energistics",
@@ -2518,7 +2518,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric charge per area",
-      "ID": "electric+charge+per+area",
+      "ID": "electric charge per area",
       "InactiveIndicator": false,
       "Code": "electric charge per area",
       "AttributionAuthority": "Energistics",
@@ -2561,7 +2561,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric charge per volume",
-      "ID": "IT%2FL3",
+      "ID": "IT/L3",
       "InactiveIndicator": false,
       "Code": "IT/L3",
       "AttributionAuthority": "Energistics",
@@ -2598,7 +2598,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric charge per volume",
-      "ID": "electric+charge+per+volume",
+      "ID": "electric charge per volume",
       "InactiveIndicator": false,
       "Code": "electric charge per volume",
       "AttributionAuthority": "Energistics",
@@ -2641,7 +2641,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric charge per mass",
-      "ID": "IT%2FM",
+      "ID": "IT/M",
       "InactiveIndicator": false,
       "Code": "IT/M",
       "AttributionAuthority": "Energistics",
@@ -2678,7 +2678,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric charge per mass",
-      "ID": "electric+charge+per+mass",
+      "ID": "electric charge per mass",
       "InactiveIndicator": false,
       "Code": "electric charge per mass",
       "AttributionAuthority": "Energistics",
@@ -2720,7 +2720,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reciprocal electric potential difference",
-      "ID": "IT3%2FL2M",
+      "ID": "IT3/L2M",
       "InactiveIndicator": false,
       "Code": "IT3/L2M",
       "AttributionAuthority": "Energistics",
@@ -2757,7 +2757,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reciprocal electric potential difference",
-      "ID": "reciprocal+electric+potential+difference",
+      "ID": "reciprocal electric potential difference",
       "InactiveIndicator": false,
       "Code": "reciprocal electric potential difference",
       "AttributionAuthority": "Energistics",
@@ -2835,7 +2835,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "luminous intensity",
-      "ID": "luminous+intensity",
+      "ID": "luminous intensity",
       "InactiveIndicator": false,
       "Code": "luminous intensity",
       "AttributionAuthority": "Energistics",
@@ -2876,7 +2876,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "luminance",
-      "ID": "J%2FL2",
+      "ID": "J/L2",
       "InactiveIndicator": false,
       "Code": "J/L2",
       "AttributionAuthority": "Energistics",
@@ -2990,7 +2990,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "luminous flux",
-      "ID": "luminous+flux",
+      "ID": "luminous flux",
       "InactiveIndicator": false,
       "Code": "luminous flux",
       "AttributionAuthority": "Energistics",
@@ -3030,7 +3030,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "illuminance",
-      "ID": "JS%2FL2",
+      "ID": "JS/L2",
       "InactiveIndicator": false,
       "Code": "JS/L2",
       "AttributionAuthority": "Energistics",
@@ -3147,7 +3147,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "quantity of light",
-      "ID": "quantity+of+light",
+      "ID": "quantity of light",
       "InactiveIndicator": false,
       "Code": "quantity of light",
       "AttributionAuthority": "Energistics",
@@ -3187,7 +3187,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "light exposure",
-      "ID": "JST%2FL2",
+      "ID": "JST/L2",
       "InactiveIndicator": false,
       "Code": "JST/L2",
       "AttributionAuthority": "Energistics",
@@ -3224,7 +3224,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "light exposure",
-      "ID": "light+exposure",
+      "ID": "light exposure",
       "InactiveIndicator": false,
       "Code": "light exposure",
       "AttributionAuthority": "Energistics",
@@ -3265,7 +3265,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "luminous efficacy",
-      "ID": "JST3%2FL2M",
+      "ID": "JST3/L2M",
       "InactiveIndicator": false,
       "Code": "JST3/L2M",
       "AttributionAuthority": "Energistics",
@@ -3302,7 +3302,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "luminous efficacy",
-      "ID": "luminous+efficacy",
+      "ID": "luminous efficacy",
       "InactiveIndicator": false,
       "Code": "luminous efficacy",
       "AttributionAuthority": "Energistics",
@@ -3379,7 +3379,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "thermodynamic temperature",
-      "ID": "thermodynamic+temperature",
+      "ID": "thermodynamic temperature",
       "InactiveIndicator": false,
       "Code": "thermodynamic temperature",
       "AttributionAuthority": "Energistics",
@@ -3581,7 +3581,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "length per temperature",
-      "ID": "L%2FD",
+      "ID": "L/D",
       "InactiveIndicator": false,
       "Code": "L/D",
       "AttributionAuthority": "Energistics",
@@ -3618,7 +3618,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "length per temperature",
-      "ID": "length+per+temperature",
+      "ID": "length per temperature",
       "InactiveIndicator": false,
       "Code": "length per temperature",
       "AttributionAuthority": "Energistics",
@@ -3659,7 +3659,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "length per mass",
-      "ID": "L%2FM",
+      "ID": "L/M",
       "InactiveIndicator": false,
       "Code": "L/M",
       "AttributionAuthority": "Energistics",
@@ -3696,7 +3696,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "length per mass",
-      "ID": "length+per+mass",
+      "ID": "length per mass",
       "InactiveIndicator": false,
       "Code": "length per mass",
       "AttributionAuthority": "Energistics",
@@ -3737,7 +3737,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "length per time",
-      "ID": "L%2FT",
+      "ID": "L/T",
       "InactiveIndicator": false,
       "Code": "L/T",
       "AttributionAuthority": "Energistics",
@@ -3774,7 +3774,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "length per time",
-      "ID": "length+per+time",
+      "ID": "length per time",
       "InactiveIndicator": false,
       "Code": "length per time",
       "AttributionAuthority": "Energistics",
@@ -3841,7 +3841,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "linear acceleration",
-      "ID": "L%2FT2",
+      "ID": "L/T2",
       "InactiveIndicator": false,
       "Code": "L/T2",
       "AttributionAuthority": "Energistics",
@@ -3878,7 +3878,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "linear acceleration",
-      "ID": "linear+acceleration",
+      "ID": "linear acceleration",
       "InactiveIndicator": false,
       "Code": "linear acceleration",
       "AttributionAuthority": "Energistics",
@@ -4015,7 +4015,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "specific heat capacity",
-      "ID": "L2%2FDT2",
+      "ID": "L2/DT2",
       "InactiveIndicator": false,
       "Code": "L2/DT2",
       "AttributionAuthority": "Energistics",
@@ -4052,7 +4052,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "specific heat capacity",
-      "ID": "specific+heat+capacity",
+      "ID": "specific heat capacity",
       "InactiveIndicator": false,
       "Code": "specific heat capacity",
       "AttributionAuthority": "Energistics",
@@ -4099,7 +4099,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "area per mass",
-      "ID": "L2%2FM",
+      "ID": "L2/M",
       "InactiveIndicator": false,
       "Code": "L2/M",
       "AttributionAuthority": "Energistics",
@@ -4136,7 +4136,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "area per mass",
-      "ID": "area+per+mass",
+      "ID": "area per mass",
       "InactiveIndicator": false,
       "Code": "area per mass",
       "AttributionAuthority": "Energistics",
@@ -4179,7 +4179,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "area per amount of substance",
-      "ID": "L2%2FN",
+      "ID": "L2/N",
       "InactiveIndicator": false,
       "Code": "L2/N",
       "AttributionAuthority": "Energistics",
@@ -4216,7 +4216,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "area per amount of substance",
-      "ID": "area+per+amount+of+substance",
+      "ID": "area per amount of substance",
       "InactiveIndicator": false,
       "Code": "area per amount of substance",
       "AttributionAuthority": "Energistics",
@@ -4256,7 +4256,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "area per time",
-      "ID": "L2%2FT",
+      "ID": "L2/T",
       "InactiveIndicator": false,
       "Code": "L2/T",
       "AttributionAuthority": "Energistics",
@@ -4293,7 +4293,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "area per time",
-      "ID": "area+per+time",
+      "ID": "area per time",
       "InactiveIndicator": false,
       "Code": "area per time",
       "AttributionAuthority": "Energistics",
@@ -4340,7 +4340,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "energy per mass",
-      "ID": "L2%2FT2",
+      "ID": "L2/T2",
       "InactiveIndicator": false,
       "Code": "L2/T2",
       "AttributionAuthority": "Energistics",
@@ -4377,7 +4377,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "energy per mass",
-      "ID": "energy+per+mass",
+      "ID": "energy per mass",
       "InactiveIndicator": false,
       "Code": "energy per mass",
       "AttributionAuthority": "Energistics",
@@ -4432,7 +4432,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(energy per mass) per time",
-      "ID": "L2%2FT3",
+      "ID": "L2/T3",
       "InactiveIndicator": false,
       "Code": "L2/T3",
       "AttributionAuthority": "Energistics",
@@ -4469,7 +4469,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(energy per mass) per time",
-      "ID": "%28energy+per+mass%29+per+time",
+      "ID": "(energy per mass) per time",
       "InactiveIndicator": false,
       "Code": "(energy per mass) per time",
       "AttributionAuthority": "Energistics",
@@ -4550,7 +4550,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "moment of inertia",
-      "ID": "moment+of+inertia",
+      "ID": "moment of inertia",
       "InactiveIndicator": false,
       "Code": "moment of inertia",
       "AttributionAuthority": "Energistics",
@@ -4591,7 +4591,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "molar heat capacity",
-      "ID": "L2M%2FDNT2",
+      "ID": "L2M/DNT2",
       "InactiveIndicator": false,
       "Code": "L2M/DNT2",
       "AttributionAuthority": "Energistics",
@@ -4628,7 +4628,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "molar heat capacity",
-      "ID": "molar+heat+capacity",
+      "ID": "molar heat capacity",
       "InactiveIndicator": false,
       "Code": "molar heat capacity",
       "AttributionAuthority": "Energistics",
@@ -4671,7 +4671,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "heat capacity",
-      "ID": "L2M%2FDT2",
+      "ID": "L2M/DT2",
       "InactiveIndicator": false,
       "Code": "L2M/DT2",
       "AttributionAuthority": "Energistics",
@@ -4708,7 +4708,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "heat capacity",
-      "ID": "heat+capacity",
+      "ID": "heat capacity",
       "InactiveIndicator": false,
       "Code": "heat capacity",
       "AttributionAuthority": "Energistics",
@@ -4748,7 +4748,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "thermal conductance",
-      "ID": "L2M%2FDT3",
+      "ID": "L2M/DT3",
       "InactiveIndicator": false,
       "Code": "L2M/DT3",
       "AttributionAuthority": "Energistics",
@@ -4785,7 +4785,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "thermal conductance",
-      "ID": "thermal+conductance",
+      "ID": "thermal conductance",
       "InactiveIndicator": false,
       "Code": "thermal conductance",
       "AttributionAuthority": "Energistics",
@@ -4825,7 +4825,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "inductance",
-      "ID": "L2M%2FI2T2",
+      "ID": "L2M/I2T2",
       "InactiveIndicator": false,
       "Code": "L2M/I2T2",
       "AttributionAuthority": "Energistics",
@@ -4913,7 +4913,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric resistance",
-      "ID": "L2M%2FI2T3",
+      "ID": "L2M/I2T3",
       "InactiveIndicator": false,
       "Code": "L2M/I2T3",
       "AttributionAuthority": "Energistics",
@@ -4950,7 +4950,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric resistance",
-      "ID": "electric+resistance",
+      "ID": "electric resistance",
       "InactiveIndicator": false,
       "Code": "electric resistance",
       "AttributionAuthority": "Energistics",
@@ -5002,7 +5002,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "magnetic flux",
-      "ID": "L2M%2FIT2",
+      "ID": "L2M/IT2",
       "InactiveIndicator": false,
       "Code": "L2M/IT2",
       "AttributionAuthority": "Energistics",
@@ -5039,7 +5039,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "magnetic flux",
-      "ID": "magnetic+flux",
+      "ID": "magnetic flux",
       "InactiveIndicator": false,
       "Code": "magnetic flux",
       "AttributionAuthority": "Energistics",
@@ -5091,7 +5091,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric potential difference",
-      "ID": "L2M%2FIT3",
+      "ID": "L2M/IT3",
       "InactiveIndicator": false,
       "Code": "L2M/IT3",
       "AttributionAuthority": "Energistics",
@@ -5128,7 +5128,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric potential difference",
-      "ID": "electric+potential+difference",
+      "ID": "electric potential difference",
       "InactiveIndicator": false,
       "Code": "electric potential difference",
       "AttributionAuthority": "Energistics",
@@ -5179,7 +5179,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "molar energy",
-      "ID": "L2M%2FNT2",
+      "ID": "L2M/NT2",
       "InactiveIndicator": false,
       "Code": "L2M/NT2",
       "AttributionAuthority": "Energistics",
@@ -5216,7 +5216,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "molar energy",
-      "ID": "molar+energy",
+      "ID": "molar energy",
       "InactiveIndicator": false,
       "Code": "molar energy",
       "AttributionAuthority": "Energistics",
@@ -5260,7 +5260,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "radiant intensity",
-      "ID": "L2M%2FST3",
+      "ID": "L2M/ST3",
       "InactiveIndicator": false,
       "Code": "L2M/ST3",
       "AttributionAuthority": "Energistics",
@@ -5297,7 +5297,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "radiant intensity",
-      "ID": "radiant+intensity",
+      "ID": "radiant intensity",
       "InactiveIndicator": false,
       "Code": "radiant intensity",
       "AttributionAuthority": "Energistics",
@@ -5337,7 +5337,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "energy",
-      "ID": "L2M%2FT2",
+      "ID": "L2M/T2",
       "InactiveIndicator": false,
       "Code": "L2M/T2",
       "AttributionAuthority": "Energistics",
@@ -5469,7 +5469,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "energy per time",
-      "ID": "L2M%2FT3",
+      "ID": "L2M/T3",
       "InactiveIndicator": false,
       "Code": "L2M/T3",
       "AttributionAuthority": "Energistics",
@@ -5506,7 +5506,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "energy per time",
-      "ID": "energy+per+time",
+      "ID": "energy per time",
       "InactiveIndicator": false,
       "Code": "energy per time",
       "AttributionAuthority": "Energistics",
@@ -5543,7 +5543,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "length per pressure",
-      "ID": "L2T2%2FM",
+      "ID": "L2T2/M",
       "InactiveIndicator": false,
       "Code": "L2T2/M",
       "AttributionAuthority": "Energistics",
@@ -5580,7 +5580,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "length per pressure",
-      "ID": "length+per+pressure",
+      "ID": "length per pressure",
       "InactiveIndicator": false,
       "Code": "length per pressure",
       "AttributionAuthority": "Energistics",
@@ -5734,7 +5734,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "volume per rotation",
-      "ID": "L3%2FA",
+      "ID": "L3/A",
       "InactiveIndicator": false,
       "Code": "L3/A",
       "AttributionAuthority": "Energistics",
@@ -5771,7 +5771,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "volume per rotation",
-      "ID": "volume+per+rotation",
+      "ID": "volume per rotation",
       "InactiveIndicator": false,
       "Code": "volume per rotation",
       "AttributionAuthority": "Energistics",
@@ -5813,7 +5813,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "volume per mass",
-      "ID": "L3%2FM",
+      "ID": "L3/M",
       "InactiveIndicator": false,
       "Code": "L3/M",
       "AttributionAuthority": "Energistics",
@@ -5850,7 +5850,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "volume per mass",
-      "ID": "volume+per+mass",
+      "ID": "volume per mass",
       "InactiveIndicator": false,
       "Code": "volume per mass",
       "AttributionAuthority": "Energistics",
@@ -5911,7 +5911,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "molar volume",
-      "ID": "L3%2FN",
+      "ID": "L3/N",
       "InactiveIndicator": false,
       "Code": "L3/N",
       "AttributionAuthority": "Energistics",
@@ -5948,7 +5948,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "molar volume",
-      "ID": "molar+volume",
+      "ID": "molar volume",
       "InactiveIndicator": false,
       "Code": "molar volume",
       "AttributionAuthority": "Energistics",
@@ -5993,7 +5993,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "volume per time",
-      "ID": "L3%2FT",
+      "ID": "L3/T",
       "InactiveIndicator": false,
       "Code": "L3/T",
       "AttributionAuthority": "Energistics",
@@ -6030,7 +6030,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "volume per time",
-      "ID": "volume+per+time",
+      "ID": "volume per time",
       "InactiveIndicator": false,
       "Code": "volume per time",
       "AttributionAuthority": "Energistics",
@@ -6101,7 +6101,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(volume per time) per time",
-      "ID": "L3%2FT2",
+      "ID": "L3/T2",
       "InactiveIndicator": false,
       "Code": "L3/T2",
       "AttributionAuthority": "Energistics",
@@ -6138,7 +6138,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(volume per time) per time",
-      "ID": "%28volume+per+time%29+per+time",
+      "ID": "(volume per time) per time",
       "InactiveIndicator": false,
       "Code": "(volume per time) per time",
       "AttributionAuthority": "Energistics",
@@ -6191,7 +6191,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electrical resistivity",
-      "ID": "L3M%2FI2T3",
+      "ID": "L3M/I2T3",
       "InactiveIndicator": false,
       "Code": "L3M/I2T3",
       "AttributionAuthority": "Energistics",
@@ -6228,7 +6228,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electrical resistivity",
-      "ID": "electrical+resistivity",
+      "ID": "electrical resistivity",
       "InactiveIndicator": false,
       "Code": "electrical resistivity",
       "AttributionAuthority": "Energistics",
@@ -6273,7 +6273,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "magnetic dipole moment",
-      "ID": "L3M%2FIT2",
+      "ID": "L3M/IT2",
       "InactiveIndicator": false,
       "Code": "L3M/IT2",
       "AttributionAuthority": "Energistics",
@@ -6310,7 +6310,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "magnetic dipole moment",
-      "ID": "magnetic+dipole+moment",
+      "ID": "magnetic dipole moment",
       "InactiveIndicator": false,
       "Code": "magnetic dipole moment",
       "AttributionAuthority": "Energistics",
@@ -6350,7 +6350,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "force area",
-      "ID": "L3M%2FT2",
+      "ID": "L3M/T2",
       "InactiveIndicator": false,
       "Code": "L3M/T2",
       "AttributionAuthority": "Energistics",
@@ -6387,7 +6387,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "force area",
-      "ID": "force+area",
+      "ID": "force area",
       "InactiveIndicator": false,
       "Code": "force area",
       "AttributionAuthority": "Energistics",
@@ -6435,7 +6435,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(volume per time) per (pressure length)",
-      "ID": "L3T%2FM",
+      "ID": "L3T/M",
       "InactiveIndicator": false,
       "Code": "L3T/M",
       "AttributionAuthority": "Energistics",
@@ -6472,7 +6472,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(volume per time) per (pressure length)",
-      "ID": "%28volume+per+time%29+per+%28pressure+length%29",
+      "ID": "(volume per time) per (pressure length)",
       "InactiveIndicator": false,
       "Code": "(volume per time) per (pressure length)",
       "AttributionAuthority": "Energistics",
@@ -6552,7 +6552,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "second moment of area",
-      "ID": "second+moment+of+area",
+      "ID": "second moment of area",
       "InactiveIndicator": false,
       "Code": "second moment of area",
       "AttributionAuthority": "Energistics",
@@ -6594,7 +6594,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(volume per time) length",
-      "ID": "L4%2FT",
+      "ID": "L4/T",
       "InactiveIndicator": false,
       "Code": "L4/T",
       "AttributionAuthority": "Energistics",
@@ -6631,7 +6631,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(volume per time) length",
-      "ID": "%28volume+per+time%29+length",
+      "ID": "(volume per time) length",
       "InactiveIndicator": false,
       "Code": "(volume per time) length",
       "AttributionAuthority": "Energistics",
@@ -6673,7 +6673,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(volume per time) per pressure",
-      "ID": "L4T%2FM",
+      "ID": "L4T/M",
       "InactiveIndicator": false,
       "Code": "L4T/M",
       "AttributionAuthority": "Energistics",
@@ -6710,7 +6710,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(volume per time) per pressure",
-      "ID": "%28volume+per+time%29+per+pressure",
+      "ID": "(volume per time) per pressure",
       "InactiveIndicator": false,
       "Code": "(volume per time) per pressure",
       "AttributionAuthority": "Energistics",
@@ -6760,7 +6760,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "volume per pressure",
-      "ID": "L4T2%2FM",
+      "ID": "L4T2/M",
       "InactiveIndicator": false,
       "Code": "L4T2/M",
       "AttributionAuthority": "Energistics",
@@ -6797,7 +6797,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "volume per pressure",
-      "ID": "volume+per+pressure",
+      "ID": "volume per pressure",
       "InactiveIndicator": false,
       "Code": "volume per pressure",
       "AttributionAuthority": "Energistics",
@@ -6876,7 +6876,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "mass length",
-      "ID": "mass+length",
+      "ID": "mass length",
       "InactiveIndicator": false,
       "Code": "mass length",
       "AttributionAuthority": "Energistics",
@@ -6917,7 +6917,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "thermal conductivity",
-      "ID": "LM%2FDT3",
+      "ID": "LM/DT3",
       "InactiveIndicator": false,
       "Code": "LM/DT3",
       "AttributionAuthority": "Energistics",
@@ -6954,7 +6954,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "thermal conductivity",
-      "ID": "thermal+conductivity",
+      "ID": "thermal conductivity",
       "InactiveIndicator": false,
       "Code": "thermal conductivity",
       "AttributionAuthority": "Energistics",
@@ -6998,7 +6998,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "magnetic permeability",
-      "ID": "LM%2FI2T2",
+      "ID": "LM/I2T2",
       "InactiveIndicator": false,
       "Code": "LM/I2T2",
       "AttributionAuthority": "Energistics",
@@ -7035,7 +7035,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "magnetic permeability",
-      "ID": "magnetic+permeability",
+      "ID": "magnetic permeability",
       "InactiveIndicator": false,
       "Code": "magnetic permeability",
       "AttributionAuthority": "Energistics",
@@ -7076,7 +7076,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric resistance per length",
-      "ID": "LM%2FI2T3",
+      "ID": "LM/I2T3",
       "InactiveIndicator": false,
       "Code": "LM/I2T3",
       "AttributionAuthority": "Energistics",
@@ -7113,7 +7113,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric resistance per length",
-      "ID": "electric+resistance+per+length",
+      "ID": "electric resistance per length",
       "InactiveIndicator": false,
       "Code": "electric resistance per length",
       "AttributionAuthority": "Energistics",
@@ -7155,7 +7155,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "magnetic vector potential",
-      "ID": "LM%2FIT2",
+      "ID": "LM/IT2",
       "InactiveIndicator": false,
       "Code": "LM/IT2",
       "AttributionAuthority": "Energistics",
@@ -7192,7 +7192,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "magnetic vector potential",
-      "ID": "magnetic+vector+potential",
+      "ID": "magnetic vector potential",
       "InactiveIndicator": false,
       "Code": "magnetic vector potential",
       "AttributionAuthority": "Energistics",
@@ -7233,7 +7233,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric field strength",
-      "ID": "LM%2FIT3",
+      "ID": "LM/IT3",
       "InactiveIndicator": false,
       "Code": "LM/IT3",
       "AttributionAuthority": "Energistics",
@@ -7270,7 +7270,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "electric field strength",
-      "ID": "electric+field+strength",
+      "ID": "electric field strength",
       "InactiveIndicator": false,
       "Code": "electric field strength",
       "AttributionAuthority": "Energistics",
@@ -7314,7 +7314,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "momentum",
-      "ID": "LM%2FT",
+      "ID": "LM/T",
       "InactiveIndicator": false,
       "Code": "LM/T",
       "AttributionAuthority": "Energistics",
@@ -7392,7 +7392,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "force",
-      "ID": "LM%2FT2",
+      "ID": "LM/T2",
       "InactiveIndicator": false,
       "Code": "LM/T2",
       "AttributionAuthority": "Energistics",
@@ -7495,7 +7495,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reciprocal pressure",
-      "ID": "LT2%2FM",
+      "ID": "LT2/M",
       "InactiveIndicator": false,
       "Code": "LT2/M",
       "AttributionAuthority": "Energistics",
@@ -7532,7 +7532,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reciprocal pressure",
-      "ID": "reciprocal+pressure",
+      "ID": "reciprocal pressure",
       "InactiveIndicator": false,
       "Code": "reciprocal pressure",
       "AttributionAuthority": "Energistics",
@@ -7679,7 +7679,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "volumetric heat transfer coefficient",
-      "ID": "M%2FDLT3",
+      "ID": "M/DLT3",
       "InactiveIndicator": false,
       "Code": "M/DLT3",
       "AttributionAuthority": "Energistics",
@@ -7716,7 +7716,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "volumetric heat transfer coefficient",
-      "ID": "volumetric+heat+transfer+coefficient",
+      "ID": "volumetric heat transfer coefficient",
       "InactiveIndicator": false,
       "Code": "volumetric heat transfer coefficient",
       "AttributionAuthority": "Energistics",
@@ -7759,7 +7759,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "heat transfer coefficient",
-      "ID": "M%2FDT3",
+      "ID": "M/DT3",
       "InactiveIndicator": false,
       "Code": "M/DT3",
       "AttributionAuthority": "Energistics",
@@ -7796,7 +7796,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "heat transfer coefficient",
-      "ID": "heat+transfer+coefficient",
+      "ID": "heat transfer coefficient",
       "InactiveIndicator": false,
       "Code": "heat transfer coefficient",
       "AttributionAuthority": "Energistics",
@@ -7846,7 +7846,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "magnetic flux density per length",
-      "ID": "M%2FILT2",
+      "ID": "M/ILT2",
       "InactiveIndicator": false,
       "Code": "M/ILT2",
       "AttributionAuthority": "Energistics",
@@ -7883,7 +7883,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "magnetic flux density per length",
-      "ID": "magnetic+flux+density+per+length",
+      "ID": "magnetic flux density per length",
       "InactiveIndicator": false,
       "Code": "magnetic flux density per length",
       "AttributionAuthority": "Energistics",
@@ -7925,7 +7925,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "magnetic flux density",
-      "ID": "M%2FIT2",
+      "ID": "M/IT2",
       "InactiveIndicator": false,
       "Code": "M/IT2",
       "AttributionAuthority": "Energistics",
@@ -7962,7 +7962,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "magnetic flux density",
-      "ID": "magnetic+flux+density",
+      "ID": "magnetic flux density",
       "InactiveIndicator": false,
       "Code": "magnetic flux density",
       "AttributionAuthority": "Energistics",
@@ -8026,7 +8026,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "mass per length",
-      "ID": "M%2FL",
+      "ID": "M/L",
       "InactiveIndicator": false,
       "Code": "M/L",
       "AttributionAuthority": "Energistics",
@@ -8063,7 +8063,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "mass per length",
-      "ID": "mass+per+length",
+      "ID": "mass per length",
       "InactiveIndicator": false,
       "Code": "mass per length",
       "AttributionAuthority": "Energistics",
@@ -8107,7 +8107,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "mass per area",
-      "ID": "M%2FL2",
+      "ID": "M/L2",
       "InactiveIndicator": false,
       "Code": "M/L2",
       "AttributionAuthority": "Energistics",
@@ -8144,7 +8144,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "mass per area",
-      "ID": "mass+per+area",
+      "ID": "mass per area",
       "InactiveIndicator": false,
       "Code": "mass per area",
       "AttributionAuthority": "Energistics",
@@ -8188,7 +8188,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(mass per time) per area",
-      "ID": "M%2FL2T",
+      "ID": "M/L2T",
       "InactiveIndicator": false,
       "Code": "M/L2T",
       "AttributionAuthority": "Energistics",
@@ -8225,7 +8225,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(mass per time) per area",
-      "ID": "%28mass+per+time%29+per+area",
+      "ID": "(mass per time) per area",
       "InactiveIndicator": false,
       "Code": "(mass per time) per area",
       "AttributionAuthority": "Energistics",
@@ -8271,7 +8271,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "force per volume",
-      "ID": "M%2FL2T2",
+      "ID": "M/L2T2",
       "InactiveIndicator": false,
       "Code": "M/L2T2",
       "AttributionAuthority": "Energistics",
@@ -8308,7 +8308,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "force per volume",
-      "ID": "force+per+volume",
+      "ID": "force per volume",
       "InactiveIndicator": false,
       "Code": "force per volume",
       "AttributionAuthority": "Energistics",
@@ -8364,7 +8364,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "mass per volume",
-      "ID": "M%2FL3",
+      "ID": "M/L3",
       "InactiveIndicator": false,
       "Code": "M/L3",
       "AttributionAuthority": "Energistics",
@@ -8401,7 +8401,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "mass per volume",
-      "ID": "mass+per+volume",
+      "ID": "mass per volume",
       "InactiveIndicator": false,
       "Code": "mass per volume",
       "AttributionAuthority": "Energistics",
@@ -8469,7 +8469,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(mass per volume) per length",
-      "ID": "M%2FL4",
+      "ID": "M/L4",
       "InactiveIndicator": false,
       "Code": "M/L4",
       "AttributionAuthority": "Energistics",
@@ -8506,7 +8506,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(mass per volume) per length",
-      "ID": "%28mass+per+volume%29+per+length",
+      "ID": "(mass per volume) per length",
       "InactiveIndicator": false,
       "Code": "(mass per volume) per length",
       "AttributionAuthority": "Energistics",
@@ -8552,7 +8552,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "pressure time per volume",
-      "ID": "M%2FL4T",
+      "ID": "M/L4T",
       "InactiveIndicator": false,
       "Code": "M/L4T",
       "AttributionAuthority": "Energistics",
@@ -8589,7 +8589,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "pressure time per volume",
-      "ID": "pressure+time+per+volume",
+      "ID": "pressure time per volume",
       "InactiveIndicator": false,
       "Code": "pressure time per volume",
       "AttributionAuthority": "Energistics",
@@ -8630,7 +8630,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "pressure per volume",
-      "ID": "M%2FL4T2",
+      "ID": "M/L4T2",
       "InactiveIndicator": false,
       "Code": "M/L4T2",
       "AttributionAuthority": "Energistics",
@@ -8667,7 +8667,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "pressure per volume",
-      "ID": "pressure+per+volume",
+      "ID": "pressure per volume",
       "InactiveIndicator": false,
       "Code": "pressure per volume",
       "AttributionAuthority": "Energistics",
@@ -8708,7 +8708,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(mass per time) per length",
-      "ID": "M%2FLT",
+      "ID": "M/LT",
       "InactiveIndicator": false,
       "Code": "M/LT",
       "AttributionAuthority": "Energistics",
@@ -8745,7 +8745,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(mass per time) per length",
-      "ID": "%28mass+per+time%29+per+length",
+      "ID": "(mass per time) per length",
       "InactiveIndicator": false,
       "Code": "(mass per time) per length",
       "AttributionAuthority": "Energistics",
@@ -8788,7 +8788,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "energy per volume",
-      "ID": "M%2FLT2",
+      "ID": "M/LT2",
       "InactiveIndicator": false,
       "Code": "M/LT2",
       "AttributionAuthority": "Energistics",
@@ -8825,7 +8825,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "energy per volume",
-      "ID": "energy+per+volume",
+      "ID": "energy per volume",
       "InactiveIndicator": false,
       "Code": "energy per volume",
       "AttributionAuthority": "Energistics",
@@ -8887,7 +8887,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "power per volume",
-      "ID": "M%2FLT3",
+      "ID": "M/LT3",
       "InactiveIndicator": false,
       "Code": "M/LT3",
       "AttributionAuthority": "Energistics",
@@ -8924,7 +8924,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "power per volume",
-      "ID": "power+per+volume",
+      "ID": "power per volume",
       "InactiveIndicator": false,
       "Code": "power per volume",
       "AttributionAuthority": "Energistics",
@@ -8971,7 +8971,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "mass per amount of substance",
-      "ID": "M%2FN",
+      "ID": "M/N",
       "InactiveIndicator": false,
       "Code": "M/N",
       "AttributionAuthority": "Energistics",
@@ -9008,7 +9008,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "mass per amount of substance",
-      "ID": "mass+per+amount+of+substance",
+      "ID": "mass per amount of substance",
       "InactiveIndicator": false,
       "Code": "mass per amount of substance",
       "AttributionAuthority": "Energistics",
@@ -9045,7 +9045,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "radiance",
-      "ID": "M%2FST3",
+      "ID": "M/ST3",
       "InactiveIndicator": false,
       "Code": "M/ST3",
       "AttributionAuthority": "Energistics",
@@ -9122,7 +9122,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "mass per time",
-      "ID": "M%2FT",
+      "ID": "M/T",
       "InactiveIndicator": false,
       "Code": "M/T",
       "AttributionAuthority": "Energistics",
@@ -9159,7 +9159,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "mass per time",
-      "ID": "mass+per+time",
+      "ID": "mass per time",
       "InactiveIndicator": false,
       "Code": "mass per time",
       "AttributionAuthority": "Energistics",
@@ -9224,7 +9224,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "energy per area",
-      "ID": "M%2FT2",
+      "ID": "M/T2",
       "InactiveIndicator": false,
       "Code": "M/T2",
       "AttributionAuthority": "Energistics",
@@ -9261,7 +9261,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "energy per area",
-      "ID": "energy+per+area",
+      "ID": "energy per area",
       "InactiveIndicator": false,
       "Code": "energy per area",
       "AttributionAuthority": "Energistics",
@@ -9308,7 +9308,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "power per area",
-      "ID": "M%2FT3",
+      "ID": "M/T3",
       "InactiveIndicator": false,
       "Code": "M/T3",
       "AttributionAuthority": "Energistics",
@@ -9345,7 +9345,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "power per area",
-      "ID": "power+per+area",
+      "ID": "power per area",
       "InactiveIndicator": false,
       "Code": "power per area",
       "AttributionAuthority": "Energistics",
@@ -9396,7 +9396,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "pressure squared",
-      "ID": "M2%2FL2T4",
+      "ID": "M2/L2T4",
       "InactiveIndicator": false,
       "Code": "M2/L2T4",
       "AttributionAuthority": "Energistics",
@@ -9433,7 +9433,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "pressure squared",
-      "ID": "pressure+squared",
+      "ID": "pressure squared",
       "InactiveIndicator": false,
       "Code": "pressure squared",
       "AttributionAuthority": "Energistics",
@@ -9515,7 +9515,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "amount of substance",
-      "ID": "amount+of+substance",
+      "ID": "amount of substance",
       "InactiveIndicator": false,
       "Code": "amount of substance",
       "AttributionAuthority": "Energistics",
@@ -9559,7 +9559,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "amount of substance per area",
-      "ID": "N%2FL2",
+      "ID": "N/L2",
       "InactiveIndicator": false,
       "Code": "N/L2",
       "AttributionAuthority": "Energistics",
@@ -9596,7 +9596,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "amount of substance per area",
-      "ID": "amount+of+substance+per+area",
+      "ID": "amount of substance per area",
       "InactiveIndicator": false,
       "Code": "amount of substance per area",
       "AttributionAuthority": "Energistics",
@@ -9636,7 +9636,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(amount of substance per time) per area",
-      "ID": "N%2FL2T",
+      "ID": "N/L2T",
       "InactiveIndicator": false,
       "Code": "N/L2T",
       "AttributionAuthority": "Energistics",
@@ -9673,7 +9673,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(amount of substance per time) per area",
-      "ID": "%28amount+of+substance+per+time%29+per+area",
+      "ID": "(amount of substance per time) per area",
       "InactiveIndicator": false,
       "Code": "(amount of substance per time) per area",
       "AttributionAuthority": "Energistics",
@@ -9715,7 +9715,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "amount of substance per volume",
-      "ID": "N%2FL3",
+      "ID": "N/L3",
       "InactiveIndicator": false,
       "Code": "N/L3",
       "AttributionAuthority": "Energistics",
@@ -9752,7 +9752,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "amount of substance per volume",
-      "ID": "amount+of+substance+per+volume",
+      "ID": "amount of substance per volume",
       "InactiveIndicator": false,
       "Code": "amount of substance per volume",
       "AttributionAuthority": "Energistics",
@@ -9796,7 +9796,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "amount of substance per time",
-      "ID": "N%2FT",
+      "ID": "N/T",
       "InactiveIndicator": false,
       "Code": "N/T",
       "AttributionAuthority": "Energistics",
@@ -9833,7 +9833,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "amount of substance per time",
-      "ID": "amount+of+substance+per+time",
+      "ID": "amount of substance per time",
       "InactiveIndicator": false,
       "Code": "amount of substance per time",
       "AttributionAuthority": "Energistics",
@@ -9914,7 +9914,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "solid angle",
-      "ID": "solid+angle",
+      "ID": "solid angle",
       "InactiveIndicator": false,
       "Code": "solid angle",
       "AttributionAuthority": "Energistics",
@@ -10054,7 +10054,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "time per length",
-      "ID": "T%2FL",
+      "ID": "T/L",
       "InactiveIndicator": false,
       "Code": "T/L",
       "AttributionAuthority": "Energistics",
@@ -10091,7 +10091,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "time per length",
-      "ID": "time+per+length",
+      "ID": "time per length",
       "InactiveIndicator": false,
       "Code": "time per length",
       "AttributionAuthority": "Energistics",
@@ -10147,7 +10147,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "time per volume",
-      "ID": "T%2FL3",
+      "ID": "T/L3",
       "InactiveIndicator": false,
       "Code": "T/L3",
       "AttributionAuthority": "Energistics",
@@ -10184,7 +10184,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "time per volume",
-      "ID": "time+per+volume",
+      "ID": "time per volume",
       "InactiveIndicator": false,
       "Code": "time per volume",
       "AttributionAuthority": "Energistics",
@@ -10234,7 +10234,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "time per mass",
-      "ID": "T%2FM",
+      "ID": "T/M",
       "InactiveIndicator": false,
       "Code": "T/M",
       "AttributionAuthority": "Energistics",
@@ -10271,7 +10271,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "time per mass",
-      "ID": "time+per+mass",
+      "ID": "time per mass",
       "InactiveIndicator": false,
       "Code": "time per mass",
       "AttributionAuthority": "Energistics",
@@ -10311,7 +10311,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "mass per energy",
-      "ID": "T2%2FL2",
+      "ID": "T2/L2",
       "InactiveIndicator": false,
       "Code": "T2/L2",
       "AttributionAuthority": "Energistics",
@@ -10348,7 +10348,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "mass per energy",
-      "ID": "mass+per+energy",
+      "ID": "mass per energy",
       "InactiveIndicator": false,
       "Code": "mass per energy",
       "AttributionAuthority": "Energistics",
@@ -10392,7 +10392,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reciprocal force",
-      "ID": "T2%2FLM",
+      "ID": "T2/LM",
       "InactiveIndicator": false,
       "Code": "T2/LM",
       "AttributionAuthority": "Energistics",
@@ -10429,7 +10429,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "reciprocal force",
-      "ID": "reciprocal+force",
+      "ID": "reciprocal force",
       "InactiveIndicator": false,
       "Code": "reciprocal force",
       "AttributionAuthority": "Energistics",
@@ -10544,7 +10544,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "volume flow rate per volume flow rate",
-      "ID": "volume+flow+rate+per+volume+flow+rate",
+      "ID": "volume flow rate per volume flow rate",
       "InactiveIndicator": false,
       "Code": "volume flow rate per volume flow rate",
       "AttributionAuthority": "Energistics",
@@ -10589,7 +10589,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "force per force",
-      "ID": "force+per+force",
+      "ID": "force per force",
       "InactiveIndicator": false,
       "Code": "force per force",
       "AttributionAuthority": "Energistics",
@@ -10633,7 +10633,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "power per power",
-      "ID": "power+per+power",
+      "ID": "power per power",
       "InactiveIndicator": false,
       "Code": "power per power",
       "AttributionAuthority": "Energistics",
@@ -10677,7 +10677,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "digital storage",
-      "ID": "digital+storage",
+      "ID": "digital storage",
       "InactiveIndicator": false,
       "Code": "digital storage",
       "AttributionAuthority": "Energistics",
@@ -10720,7 +10720,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "mass per mass",
-      "ID": "mass+per+mass",
+      "ID": "mass per mass",
       "InactiveIndicator": false,
       "Code": "mass per mass",
       "AttributionAuthority": "Energistics",
@@ -10776,7 +10776,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "length per length",
-      "ID": "length+per+length",
+      "ID": "length per length",
       "InactiveIndicator": false,
       "Code": "length per length",
       "AttributionAuthority": "Energistics",
@@ -10828,7 +10828,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "area per area",
-      "ID": "area+per+area",
+      "ID": "area per area",
       "InactiveIndicator": false,
       "Code": "area per area",
       "AttributionAuthority": "Energistics",
@@ -10875,7 +10875,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "volume per volume",
-      "ID": "volume+per+volume",
+      "ID": "volume per volume",
       "InactiveIndicator": false,
       "Code": "volume per volume",
       "AttributionAuthority": "Energistics",
@@ -10961,7 +10961,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "amount of substance per amount of substance",
-      "ID": "amount+of+substance+per+amount+of+substance",
+      "ID": "amount of substance per amount of substance",
       "InactiveIndicator": false,
       "Code": "amount of substance per amount of substance",
       "AttributionAuthority": "Energistics",
@@ -11007,7 +11007,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "time per time",
-      "ID": "time+per+time",
+      "ID": "time per time",
       "InactiveIndicator": false,
       "Code": "time per time",
       "AttributionAuthority": "Energistics",
@@ -11050,7 +11050,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "linear thermal expansion",
-      "ID": "linear+thermal+expansion",
+      "ID": "linear thermal expansion",
       "InactiveIndicator": false,
       "Code": "linear thermal expansion",
       "AttributionAuthority": "Energistics",
@@ -11093,7 +11093,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "volumetric thermal expansion",
-      "ID": "volumetric+thermal+expansion",
+      "ID": "volumetric thermal expansion",
       "InactiveIndicator": false,
       "Code": "volumetric thermal expansion",
       "AttributionAuthority": "Energistics",
@@ -11141,7 +11141,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "area per volume",
-      "ID": "area+per+volume",
+      "ID": "area per volume",
       "InactiveIndicator": false,
       "Code": "area per volume",
       "AttributionAuthority": "Energistics",
@@ -11186,7 +11186,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "length per volume",
-      "ID": "length+per+volume",
+      "ID": "length per volume",
       "InactiveIndicator": false,
       "Code": "length per volume",
       "AttributionAuthority": "Energistics",
@@ -11233,7 +11233,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "signaling event per time",
-      "ID": "signaling+event+per+time",
+      "ID": "signaling event per time",
       "InactiveIndicator": false,
       "Code": "signaling event per time",
       "AttributionAuthority": "Energistics",
@@ -11273,7 +11273,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "activity [of radioactivity]",
-      "ID": "activity+%5Bof+radioactivity%5D",
+      "ID": "activity [of radioactivity]",
       "InactiveIndicator": false,
       "Code": "activity [of radioactivity]",
       "AttributionAuthority": "Energistics",
@@ -11373,7 +11373,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "data transfer speed",
-      "ID": "data+transfer+speed",
+      "ID": "data transfer speed",
       "InactiveIndicator": false,
       "Code": "data transfer speed",
       "AttributionAuthority": "Energistics",
@@ -11414,7 +11414,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(volume per time) per volume",
-      "ID": "%28volume+per+time%29+per+volume",
+      "ID": "(volume per time) per volume",
       "InactiveIndicator": false,
       "Code": "(volume per time) per volume",
       "AttributionAuthority": "Energistics",
@@ -11455,7 +11455,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "temperature interval",
-      "ID": "temperature+interval",
+      "ID": "temperature interval",
       "InactiveIndicator": false,
       "Code": "temperature interval",
       "AttributionAuthority": "Energistics",
@@ -11498,7 +11498,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "volume per area",
-      "ID": "volume+per+area",
+      "ID": "volume per area",
       "InactiveIndicator": false,
       "Code": "volume per area",
       "AttributionAuthority": "Energistics",
@@ -11541,7 +11541,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(volume per time) per area",
-      "ID": "%28volume+per+time%29+per+area",
+      "ID": "(volume per time) per area",
       "InactiveIndicator": false,
       "Code": "(volume per time) per area",
       "AttributionAuthority": "Energistics",
@@ -11589,7 +11589,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "permeability rock",
-      "ID": "permeability+rock",
+      "ID": "permeability rock",
       "InactiveIndicator": false,
       "Code": "permeability rock",
       "AttributionAuthority": "Energistics",
@@ -11632,7 +11632,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "volume per length",
-      "ID": "volume+per+length",
+      "ID": "volume per length",
       "InactiveIndicator": false,
       "Code": "volume per length",
       "AttributionAuthority": "Energistics",
@@ -11685,7 +11685,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "kinematic viscosity",
-      "ID": "kinematic+viscosity",
+      "ID": "kinematic viscosity",
       "InactiveIndicator": false,
       "Code": "kinematic viscosity",
       "AttributionAuthority": "Energistics",
@@ -11734,7 +11734,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "thermal diffusivity",
-      "ID": "thermal+diffusivity",
+      "ID": "thermal diffusivity",
       "InactiveIndicator": false,
       "Code": "thermal diffusivity",
       "AttributionAuthority": "Energistics",
@@ -11780,7 +11780,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "(volume per time) per length",
-      "ID": "%28volume+per+time%29+per+length",
+      "ID": "(volume per time) per length",
       "InactiveIndicator": false,
       "Code": "(volume per time) per length",
       "AttributionAuthority": "Energistics",
@@ -11834,7 +11834,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "diffusion coefficient",
-      "ID": "diffusion+coefficient",
+      "ID": "diffusion coefficient",
       "InactiveIndicator": false,
       "Code": "diffusion coefficient",
       "AttributionAuthority": "Energistics",
@@ -11874,7 +11874,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "absorbed dose",
-      "ID": "absorbed+dose",
+      "ID": "absorbed dose",
       "InactiveIndicator": false,
       "Code": "absorbed dose",
       "AttributionAuthority": "Energistics",
@@ -11939,7 +11939,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "dose equivalent",
-      "ID": "dose+equivalent",
+      "ID": "dose equivalent",
       "InactiveIndicator": false,
       "Code": "dose equivalent",
       "AttributionAuthority": "Energistics",
@@ -11982,7 +11982,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "moment of force",
-      "ID": "moment+of+force",
+      "ID": "moment of force",
       "InactiveIndicator": false,
       "Code": "moment of force",
       "AttributionAuthority": "Energistics",
@@ -12034,7 +12034,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "heat flow rate",
-      "ID": "heat+flow+rate",
+      "ID": "heat flow rate",
       "InactiveIndicator": false,
       "Code": "heat flow rate",
       "AttributionAuthority": "Energistics",
@@ -12153,7 +12153,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "permeability length",
-      "ID": "permeability+length",
+      "ID": "permeability length",
       "InactiveIndicator": false,
       "Code": "permeability length",
       "AttributionAuthority": "Energistics",
@@ -12243,7 +12243,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "energy length per time area temperature",
-      "ID": "energy+length+per+time+area+temperature",
+      "ID": "energy length per time area temperature",
       "InactiveIndicator": false,
       "Code": "energy length per time area temperature",
       "AttributionAuthority": "Energistics",
@@ -12286,7 +12286,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "energy length per area",
-      "ID": "energy+length+per+area",
+      "ID": "energy length per area",
       "InactiveIndicator": false,
       "Code": "energy length per area",
       "AttributionAuthority": "Energistics",
@@ -12327,7 +12327,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "energy per length",
-      "ID": "energy+per+length",
+      "ID": "energy per length",
       "InactiveIndicator": false,
       "Code": "energy per length",
       "AttributionAuthority": "Energistics",
@@ -12368,7 +12368,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "force length per length",
-      "ID": "force+length+per+length",
+      "ID": "force length per length",
       "InactiveIndicator": false,
       "Code": "force length per length",
       "AttributionAuthority": "Energistics",
@@ -12412,7 +12412,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "isothermal compressibility",
-      "ID": "isothermal+compressibility",
+      "ID": "isothermal compressibility",
       "InactiveIndicator": false,
       "Code": "isothermal compressibility",
       "AttributionAuthority": "Energistics",
@@ -12457,7 +12457,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "dynamic viscosity",
-      "ID": "dynamic+viscosity",
+      "ID": "dynamic viscosity",
       "InactiveIndicator": false,
       "Code": "dynamic viscosity",
       "AttributionAuthority": "Energistics",
@@ -12599,7 +12599,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "pressure per time",
-      "ID": "pressure+per+time",
+      "ID": "pressure per time",
       "InactiveIndicator": false,
       "Code": "pressure per time",
       "AttributionAuthority": "Energistics",
@@ -12647,7 +12647,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "pressure squared per (force time per area)",
-      "ID": "pressure+squared+per+%28force+time+per+area%29",
+      "ID": "pressure squared per (force time per area)",
       "InactiveIndicator": false,
       "Code": "pressure squared per (force time per area)",
       "AttributionAuthority": "Energistics",
@@ -12691,7 +12691,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "molecular weight",
-      "ID": "molecular+weight",
+      "ID": "molecular weight",
       "InactiveIndicator": false,
       "Code": "molecular weight",
       "AttributionAuthority": "Energistics",
@@ -12733,7 +12733,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "force per length",
-      "ID": "force+per+length",
+      "ID": "force per length",
       "InactiveIndicator": false,
       "Code": "force per length",
       "AttributionAuthority": "Energistics",
@@ -12786,7 +12786,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "logarithmic power ratio",
-      "ID": "logarithmic+power+ratio",
+      "ID": "logarithmic power ratio",
       "InactiveIndicator": false,
       "Code": "logarithmic power ratio",
       "AttributionAuthority": "Energistics",
@@ -12827,7 +12827,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "normalized power",
-      "ID": "normalized+power",
+      "ID": "normalized power",
       "InactiveIndicator": false,
       "Code": "normalized power",
       "AttributionAuthority": "Energistics",
@@ -12870,7 +12870,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "attenuation per frequency interval",
-      "ID": "attenuation+per+frequency+interval",
+      "ID": "attenuation per frequency interval",
       "InactiveIndicator": false,
       "Code": "attenuation per frequency interval",
       "AttributionAuthority": "Energistics",
@@ -12911,7 +12911,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "logarithmic power ratio per length",
-      "ID": "logarithmic+power+ratio+per+length",
+      "ID": "logarithmic power ratio per length",
       "InactiveIndicator": false,
       "Code": "logarithmic power ratio per length",
       "AttributionAuthority": "Energistics",
@@ -12954,7 +12954,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "frequency interval",
-      "ID": "frequency+interval",
+      "ID": "frequency interval",
       "InactiveIndicator": false,
       "Code": "frequency interval",
       "AttributionAuthority": "Energistics",
@@ -12994,7 +12994,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "potential difference per power drop",
-      "ID": "potential+difference+per+power+drop",
+      "ID": "potential difference per power drop",
       "InactiveIndicator": false,
       "Code": "potential difference per power drop",
       "AttributionAuthority": "Energistics",
@@ -13035,7 +13035,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "API gravity",
-      "ID": "API+gravity",
+      "ID": "API gravity",
       "InactiveIndicator": false,
       "Code": "API gravity",
       "AttributionAuthority": "Energistics",
@@ -13075,7 +13075,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "API gamma ray",
-      "ID": "API+gamma+ray",
+      "ID": "API gamma ray",
       "InactiveIndicator": false,
       "Code": "API gamma ray",
       "AttributionAuthority": "Energistics",
@@ -13115,7 +13115,7 @@
     "source": "Workbook Authoring/UnitQuantity.1.0.0.xlsx; commit SHA 3159b9b1.",
     "data": {
       "Name": "API neutron",
-      "ID": "API+neutron",
+      "ID": "API neutron",
       "InactiveIndicator": false,
       "Code": "API neutron",
       "AttributionAuthority": "Energistics",

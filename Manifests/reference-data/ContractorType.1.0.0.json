@@ -24,7 +24,7 @@
     "source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA e0f7b7c5.",
     "data": {
       "Name": "Recording",
-      "Description": "Performs data acquistion",
+      "Description": "Performs data acquisition",
       "Code": "Record",
       "ID": "Record"
     }

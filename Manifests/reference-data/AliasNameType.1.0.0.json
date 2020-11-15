@@ -86,7 +86,7 @@
     "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
       "Name": "Subscription Well Name",
-      "Description": "Well name supplied by subcription organisation. ",
+      "Description": "Well name supplied by subscription organisation. ",
       "AttributionAuthority": "OSDU",
       "ID": "Subscription Well Name",
       "Code": "Subscription Well Name"
@@ -179,7 +179,7 @@
     "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
     "data": {
       "Name": "Preferred Name",
-      "Description": "Preferreed name assigned by the firm. ",
+      "Description": "preferred name assigned by the firm. ",
       "AttributionAuthority": "OSDU",
       "ID": "Preferred Name",
       "Code": "Preferred Name"
