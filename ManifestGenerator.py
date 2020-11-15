@@ -358,7 +358,7 @@ class ManifestGenerator(object):
                                                                               row.get('AttributionAuthority', ''))
             regex = '^.+$'  # This is wide open permissive
             f = re.compile(regex)
-            matches = f.search(str(id_candidate)) is not None
+            matches = f.search(id_candidate) is not None
             if not matches:
                 print('Error: Entity: {} invalid id; code: "{}"  generated id: "{}"'.format(reader.entity, proposed,
                                                                                             id_candidate))
@@ -372,7 +372,7 @@ class ManifestGenerator(object):
         if is_unit and Constants.ADD_ENERGISTICS_PREFIX:
             value = '{}:{}'.format(attr_auth, value)
         elif not Constants.KEEP_ORIGINAL_ID:
-            value = re.sub(Constants.RX, ' ', str(value))  # replace fancy symbols with blanks
+            value = re.sub(Constants.RX, ' ', value)  # replace fancy symbols with blanks
             value = value.replace('–', '-')  # pretty dash to simple dash
             parts = value.split(' ')
             for i, part in enumerate(parts):
