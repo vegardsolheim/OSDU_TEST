@@ -74,12 +74,12 @@ explains the values.
 
 Placeholder|Environment Variable|Example|Description
 -----------|--------------------|-------|-----------
-`$$srn:NAMESPACE$$` | `SRN_NAMESPACE` | `data-partition-id` | The first part of the record id, typically the data partition id.
+`{{srn:NAMESPACE}}` | `SRN_NAMESPACE` | `data-partition-id` | The first part of the record id, typically the data partition id.
 `osdu:osdu` | `SCHEMA_AUTHORITY_SOURCE` | `osdu:osdu` | The prefix for the schema identity merged with the reference value type name and version, also known as `kind`.
-`$$DATA_OWNERS_GROUP$$` | `DATA_OWNERS_GROUP` | `reference-value-owners@osdu.com` | The data owner group id in the ACL.
-`$$DATA_VIEWERS_GROUP$$` | `DATA_VIEWERS_GROUP` | `everybody@osdu.com` | The data viewers group id in the ACL.
-`$$ISO_3166_ALPHA_2_CODE$$` | `ISO_3166_ALPHA_2_CODE` | `US` | Used in the `otherRelevantDataCountries` property in the `legal` structure.
-`$$LEGAL_TAG$$` | `LEGAL_TAG` | `SomeLegalTag` | The legal tag associates the settings for legal compliance, see Compliance system service. 
+`{{DATA_OWNERS_GROUP}}` | `DATA_OWNERS_GROUP` | `reference-value-owners@osdu.com` | The data owner group id in the ACL.
+`{{DATA_VIEWERS_GROUP}}` | `DATA_VIEWERS_GROUP` | `everybody@osdu.com` | The data viewers group id in the ACL.
+`{{ISO_3166_ALPHA_2_CODE}}` | `ISO_3166_ALPHA_2_CODE` | `US` | Used in the `otherRelevantDataCountries` property in the `legal` structure.
+`{{LEGAL_TAG}}` | `LEGAL_TAG` | `SomeLegalTag` | The legal tag associates the settings for legal compliance, see Compliance system service. 
 
 #### Generated Manifests
 The generated manifests are summarised in the 
@@ -92,3 +92,34 @@ value types is listed with
 * hyperlink to the workbook
 * hyperlink to the loading manifest file (or 'Empty manifest file' if
   the workbook did not contain values).
+  
+# Preparations 
+
+It is recommended to use virtual environments, for help to set up, please
+refer to [this resource](https://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/26/python-virtual-env/).
+
+## Virtual Environments
+When the current working directory is this repo, a virtual environment is created by
+```
+virtualenv venv
+```
+where `venv` is the directory name.
+
+## Activation in a shell
+### Activate for Mac OS / Linux:
+
+```
+source venv/bin/activate
+```
+### Activate for Windows
+
+```
+venv\Scripts\activate
+```
+
+## Dependencies
+Install the dependencies:
+
+```
+pip install -r requirements.txt
+```
