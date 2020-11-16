@@ -1,22 +1,22 @@
 [
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:DataCollection",
+    "id": "{{NAMESPACE}}:type/Type:DataCollection",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -28,28 +28,28 @@
       "GroupType": "data-collection",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:File",
+    "id": "{{NAMESPACE}}:type/Type:File",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -61,28 +61,28 @@
       "GroupType": "file",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:Agreement",
+    "id": "{{NAMESPACE}}:type/Type:Agreement",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -94,28 +94,28 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:Basin",
+    "id": "{{NAMESPACE}}:type/Type:Basin",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -127,28 +127,28 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:Field",
+    "id": "{{NAMESPACE}}:type/Type:Field",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -160,28 +160,28 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:GeoPoliticalEntity",
+    "id": "{{NAMESPACE}}:type/Type:GeoPoliticalEntity",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -193,28 +193,28 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:Organisation",
+    "id": "{{NAMESPACE}}:type/Type:Organisation",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -226,28 +226,28 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:Play",
+    "id": "{{NAMESPACE}}:type/Type:Play",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -259,28 +259,28 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:Prospect",
+    "id": "{{NAMESPACE}}:type/Type:Prospect",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -292,28 +292,28 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:Seismic2DInterpretationSurvey",
+    "id": "{{NAMESPACE}}:type/Type:Seismic2DInterpretationSurvey",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -325,7 +325,7 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.ProjectName"
@@ -333,23 +333,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:Seismic3DInterpretationSurvey",
+    "id": "{{NAMESPACE}}:type/Type:Seismic3DInterpretationSurvey",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -361,7 +361,7 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.ProjectName"
@@ -369,23 +369,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SeismicAcquisitionProject",
+    "id": "{{NAMESPACE}}:type/Type:SeismicAcquisitionProject",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -397,7 +397,7 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.ProjectName"
@@ -405,23 +405,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SeismicProcessingProject",
+    "id": "{{NAMESPACE}}:type/Type:SeismicProcessingProject",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -433,7 +433,7 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.ProjectName"
@@ -441,23 +441,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:Well",
+    "id": "{{NAMESPACE}}:type/Type:Well",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -469,28 +469,28 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:Wellbore",
+    "id": "{{NAMESPACE}}:type/Type:Wellbore",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -502,28 +502,28 @@
       "GroupType": "master-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:ActivityType",
+    "id": "{{NAMESPACE}}:type/Type:ActivityType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -535,7 +535,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -545,23 +545,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:ActualIndicatorType",
+    "id": "{{NAMESPACE}}:type/Type:ActualIndicatorType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -573,7 +573,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -583,23 +583,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:AgreementType",
+    "id": "{{NAMESPACE}}:type/Type:AgreementType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -611,7 +611,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -621,23 +621,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:AliasNameType",
+    "id": "{{NAMESPACE}}:type/Type:AliasNameType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -649,7 +649,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -659,23 +659,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:AliasNameTypeClass",
+    "id": "{{NAMESPACE}}:type/Type:AliasNameTypeClass",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -687,7 +687,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -697,23 +697,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:AnisotropyType",
+    "id": "{{NAMESPACE}}:type/Type:AnisotropyType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -725,7 +725,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -735,23 +735,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:ArtefactRole",
+    "id": "{{NAMESPACE}}:type/Type:ArtefactRole",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -763,7 +763,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -773,23 +773,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:ArtificialLiftType",
+    "id": "{{NAMESPACE}}:type/Type:ArtificialLiftType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -801,7 +801,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -811,23 +811,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:AzimuthReferenceType",
+    "id": "{{NAMESPACE}}:type/Type:AzimuthReferenceType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -839,7 +839,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -849,23 +849,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:BasinType",
+    "id": "{{NAMESPACE}}:type/Type:BasinType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -877,7 +877,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -887,23 +887,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:BinGridDefinitionMethodType",
+    "id": "{{NAMESPACE}}:type/Type:BinGridDefinitionMethodType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -915,7 +915,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -925,23 +925,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:CalculationMethodType",
+    "id": "{{NAMESPACE}}:type/Type:CalculationMethodType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -953,7 +953,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -963,23 +963,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:CompressionMethodType",
+    "id": "{{NAMESPACE}}:type/Type:CompressionMethodType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -991,7 +991,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1001,23 +1001,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:ContractorType",
+    "id": "{{NAMESPACE}}:type/Type:ContractorType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1029,7 +1029,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1039,23 +1039,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:CoordinateReferenceSystem",
+    "id": "{{NAMESPACE}}:type/Type:CoordinateReferenceSystem",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1067,7 +1067,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1077,23 +1077,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:CoordinateTransformation",
+    "id": "{{NAMESPACE}}:type/Type:CoordinateTransformation",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1105,7 +1105,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1115,23 +1115,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:Currency",
+    "id": "{{NAMESPACE}}:type/Type:Currency",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1143,7 +1143,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1153,23 +1153,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:CurveIndexDimensionType",
+    "id": "{{NAMESPACE}}:type/Type:CurveIndexDimensionType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1181,7 +1181,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1191,23 +1191,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:DimensionType",
+    "id": "{{NAMESPACE}}:type/Type:DimensionType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1219,7 +1219,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1229,23 +1229,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:DiscretizationSchemeType",
+    "id": "{{NAMESPACE}}:type/Type:DiscretizationSchemeType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1257,7 +1257,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1267,23 +1267,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:DocumentType",
+    "id": "{{NAMESPACE}}:type/Type:DocumentType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1295,7 +1295,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1305,23 +1305,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:DrillingReasonType",
+    "id": "{{NAMESPACE}}:type/Type:DrillingReasonType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1333,7 +1333,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1343,23 +1343,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:EncodingFormatType",
+    "id": "{{NAMESPACE}}:type/Type:EncodingFormatType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1371,7 +1371,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1381,23 +1381,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:ExistenceKind",
+    "id": "{{NAMESPACE}}:type/Type:ExistenceKind",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1409,7 +1409,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1419,23 +1419,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:FacilityEventType",
+    "id": "{{NAMESPACE}}:type/Type:FacilityEventType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1447,7 +1447,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1457,23 +1457,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:FacilityStateType",
+    "id": "{{NAMESPACE}}:type/Type:FacilityStateType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1485,7 +1485,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1495,23 +1495,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:FacilityType",
+    "id": "{{NAMESPACE}}:type/Type:FacilityType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1523,7 +1523,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1533,23 +1533,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:FeatureType",
+    "id": "{{NAMESPACE}}:type/Type:FeatureType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1561,7 +1561,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1571,23 +1571,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:GeoPoliticalEntityType",
+    "id": "{{NAMESPACE}}:type/Type:GeoPoliticalEntityType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1599,7 +1599,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1609,23 +1609,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:GeologicalFormation",
+    "id": "{{NAMESPACE}}:type/Type:GeologicalFormation",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1637,7 +1637,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1647,23 +1647,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:HeaderKeyName",
+    "id": "{{NAMESPACE}}:type/Type:HeaderKeyName",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1675,7 +1675,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1685,23 +1685,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:InterpolationMethod",
+    "id": "{{NAMESPACE}}:type/Type:InterpolationMethod",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1713,7 +1713,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1723,23 +1723,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:LegalStatus",
+    "id": "{{NAMESPACE}}:type/Type:LegalStatus",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1751,7 +1751,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1761,23 +1761,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:LicenseState",
+    "id": "{{NAMESPACE}}:type/Type:LicenseState",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1789,7 +1789,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1799,23 +1799,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:LineageRelationshipType",
+    "id": "{{NAMESPACE}}:type/Type:LineageRelationshipType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1827,7 +1827,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1837,23 +1837,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:LinerType",
+    "id": "{{NAMESPACE}}:type/Type:LinerType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1865,7 +1865,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1875,23 +1875,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:LogCurveBusinessValue",
+    "id": "{{NAMESPACE}}:type/Type:LogCurveBusinessValue",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1903,7 +1903,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1913,23 +1913,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:LogCurveFamily",
+    "id": "{{NAMESPACE}}:type/Type:LogCurveFamily",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1941,7 +1941,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1951,23 +1951,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:LogCurveMainFamily",
+    "id": "{{NAMESPACE}}:type/Type:LogCurveMainFamily",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -1979,7 +1979,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -1989,23 +1989,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:LogCurveType",
+    "id": "{{NAMESPACE}}:type/Type:LogCurveType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2017,7 +2017,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2027,23 +2027,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:LogType",
+    "id": "{{NAMESPACE}}:type/Type:LogType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2055,7 +2055,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2065,23 +2065,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:MarkerType",
+    "id": "{{NAMESPACE}}:type/Type:MarkerType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2093,7 +2093,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2103,23 +2103,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:MaterialType",
+    "id": "{{NAMESPACE}}:type/Type:MaterialType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2131,7 +2131,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2141,23 +2141,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:OSDURegion",
+    "id": "{{NAMESPACE}}:type/Type:OSDURegion",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2169,7 +2169,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2179,23 +2179,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:ObjectiveType",
+    "id": "{{NAMESPACE}}:type/Type:ObjectiveType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2207,7 +2207,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2217,23 +2217,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:ObligationType",
+    "id": "{{NAMESPACE}}:type/Type:ObligationType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2245,7 +2245,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2255,23 +2255,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:OperatingEnvironment",
+    "id": "{{NAMESPACE}}:type/Type:OperatingEnvironment",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2283,7 +2283,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2293,23 +2293,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:OrganisationType",
+    "id": "{{NAMESPACE}}:type/Type:OrganisationType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2321,7 +2321,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2331,23 +2331,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:OsduJsonExtensions",
+    "id": "{{NAMESPACE}}:type/Type:OsduJsonExtensions",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2359,7 +2359,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2369,23 +2369,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:PPFGContextType",
+    "id": "{{NAMESPACE}}:type/Type:PPFGContextType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2397,7 +2397,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2407,23 +2407,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:PPFGCurveFamily",
+    "id": "{{NAMESPACE}}:type/Type:PPFGCurveFamily",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2435,7 +2435,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2445,23 +2445,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:PPFGCurveLithoType",
+    "id": "{{NAMESPACE}}:type/Type:PPFGCurveLithoType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2473,7 +2473,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2483,23 +2483,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:PPFGCurveMainFamily",
+    "id": "{{NAMESPACE}}:type/Type:PPFGCurveMainFamily",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2511,7 +2511,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2521,23 +2521,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:PPFGCurveMnemonic",
+    "id": "{{NAMESPACE}}:type/Type:PPFGCurveMnemonic",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2549,7 +2549,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2559,23 +2559,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:PPFGCurveProbability",
+    "id": "{{NAMESPACE}}:type/Type:PPFGCurveProbability",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2587,7 +2587,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2597,23 +2597,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:PPFGCurveProcessingType",
+    "id": "{{NAMESPACE}}:type/Type:PPFGCurveProcessingType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2625,7 +2625,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2635,23 +2635,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:PPFGCurveTransformModelType",
+    "id": "{{NAMESPACE}}:type/Type:PPFGCurveTransformModelType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2663,7 +2663,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2673,23 +2673,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:ParameterType",
+    "id": "{{NAMESPACE}}:type/Type:ParameterType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2701,7 +2701,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2711,23 +2711,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:PetroleumSystemElementType",
+    "id": "{{NAMESPACE}}:type/Type:PetroleumSystemElementType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2739,7 +2739,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2749,23 +2749,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:PlayType",
+    "id": "{{NAMESPACE}}:type/Type:PlayType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2777,7 +2777,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2787,23 +2787,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:ProcessingParameterType",
+    "id": "{{NAMESPACE}}:type/Type:ProcessingParameterType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2815,7 +2815,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2825,23 +2825,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:ProjectRole",
+    "id": "{{NAMESPACE}}:type/Type:ProjectRole",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2853,7 +2853,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2863,23 +2863,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:ProjectStateType",
+    "id": "{{NAMESPACE}}:type/Type:ProjectStateType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2891,7 +2891,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2901,23 +2901,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:PropertyFieldRepresentationType",
+    "id": "{{NAMESPACE}}:type/Type:PropertyFieldRepresentationType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2929,7 +2929,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2939,23 +2939,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:PropertyNameType",
+    "id": "{{NAMESPACE}}:type/Type:PropertyNameType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -2967,7 +2967,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -2977,23 +2977,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:ProspectType",
+    "id": "{{NAMESPACE}}:type/Type:ProspectType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3005,7 +3005,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3015,23 +3015,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:QualitativeSpatialAccuracyType",
+    "id": "{{NAMESPACE}}:type/Type:QualitativeSpatialAccuracyType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3043,7 +3043,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3053,23 +3053,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:QualityDataRule",
+    "id": "{{NAMESPACE}}:type/Type:QualityDataRule",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3081,7 +3081,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3091,23 +3091,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:QualityDataRuleSet",
+    "id": "{{NAMESPACE}}:type/Type:QualityDataRuleSet",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3119,28 +3119,28 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:QuantitativeAccuracyBand",
+    "id": "{{NAMESPACE}}:type/Type:QuantitativeAccuracyBand",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3152,7 +3152,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3162,23 +3162,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:ResourceCurationStatus",
+    "id": "{{NAMESPACE}}:type/Type:ResourceCurationStatus",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3190,7 +3190,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3200,23 +3200,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:ResourceLifecycleStatus",
+    "id": "{{NAMESPACE}}:type/Type:ResourceLifecycleStatus",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3228,7 +3228,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3238,23 +3238,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:ResourceSecurityClassification",
+    "id": "{{NAMESPACE}}:type/Type:ResourceSecurityClassification",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3266,7 +3266,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3276,23 +3276,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SchemaFormatType",
+    "id": "{{NAMESPACE}}:type/Type:SchemaFormatType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3304,7 +3304,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3314,23 +3314,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SectionType",
+    "id": "{{NAMESPACE}}:type/Type:SectionType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3342,7 +3342,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3352,23 +3352,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SeismicAttributeType",
+    "id": "{{NAMESPACE}}:type/Type:SeismicAttributeType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3380,7 +3380,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3390,23 +3390,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SeismicBinGridType",
+    "id": "{{NAMESPACE}}:type/Type:SeismicBinGridType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3418,7 +3418,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3428,23 +3428,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SeismicDomainType",
+    "id": "{{NAMESPACE}}:type/Type:SeismicDomainType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3456,7 +3456,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3466,23 +3466,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SeismicEnergySourceType",
+    "id": "{{NAMESPACE}}:type/Type:SeismicEnergySourceType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3494,7 +3494,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3504,23 +3504,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SeismicFaultType",
+    "id": "{{NAMESPACE}}:type/Type:SeismicFaultType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3532,7 +3532,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3542,23 +3542,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SeismicFilteringType",
+    "id": "{{NAMESPACE}}:type/Type:SeismicFilteringType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3570,7 +3570,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3580,23 +3580,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SeismicGeometryType",
+    "id": "{{NAMESPACE}}:type/Type:SeismicGeometryType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3608,7 +3608,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3618,23 +3618,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SeismicHorizonType",
+    "id": "{{NAMESPACE}}:type/Type:SeismicHorizonType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3646,7 +3646,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3656,23 +3656,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SeismicMigrationType",
+    "id": "{{NAMESPACE}}:type/Type:SeismicMigrationType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3684,7 +3684,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3694,23 +3694,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SeismicPickingType",
+    "id": "{{NAMESPACE}}:type/Type:SeismicPickingType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3722,7 +3722,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3732,23 +3732,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SeismicProcessingStageType",
+    "id": "{{NAMESPACE}}:type/Type:SeismicProcessingStageType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3760,7 +3760,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3770,23 +3770,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SeismicStackingType",
+    "id": "{{NAMESPACE}}:type/Type:SeismicStackingType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3798,7 +3798,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3808,23 +3808,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SeismicTraceDataDimensionalityType",
+    "id": "{{NAMESPACE}}:type/Type:SeismicTraceDataDimensionalityType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3836,7 +3836,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3846,23 +3846,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SeismicWaveType",
+    "id": "{{NAMESPACE}}:type/Type:SeismicWaveType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3874,7 +3874,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3884,23 +3884,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SpatialGeometryType",
+    "id": "{{NAMESPACE}}:type/Type:SpatialGeometryType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3912,7 +3912,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3922,23 +3922,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SpatialParameterType",
+    "id": "{{NAMESPACE}}:type/Type:SpatialParameterType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3950,7 +3950,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3960,23 +3960,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:StringClass",
+    "id": "{{NAMESPACE}}:type/Type:StringClass",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -3988,7 +3988,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -3998,23 +3998,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:TectonicSettingType",
+    "id": "{{NAMESPACE}}:type/Type:TectonicSettingType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4026,7 +4026,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4036,23 +4036,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:TubularAssemblyType",
+    "id": "{{NAMESPACE}}:type/Type:TubularAssemblyType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4064,7 +4064,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4074,23 +4074,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:TubularComponentConnectionType",
+    "id": "{{NAMESPACE}}:type/Type:TubularComponentConnectionType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4102,7 +4102,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4112,23 +4112,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:TubularComponentGrade",
+    "id": "{{NAMESPACE}}:type/Type:TubularComponentGrade",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4140,7 +4140,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4150,23 +4150,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:TubularComponentPinBoxType",
+    "id": "{{NAMESPACE}}:type/Type:TubularComponentPinBoxType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4178,7 +4178,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4188,23 +4188,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:TubularComponentType",
+    "id": "{{NAMESPACE}}:type/Type:TubularComponentType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4216,7 +4216,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4226,23 +4226,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:UnitOfMeasure",
+    "id": "{{NAMESPACE}}:type/Type:UnitOfMeasure",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4254,7 +4254,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:Energistics"
+        "{{NAMESPACE}}:reference-data/OrganisationType:Energistics"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4264,23 +4264,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:UnitQuantity",
+    "id": "{{NAMESPACE}}:type/Type:UnitQuantity",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4292,7 +4292,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:Energistics"
+        "{{NAMESPACE}}:reference-data/OrganisationType:Energistics"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4302,23 +4302,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:VelocityAnalysisMethod",
+    "id": "{{NAMESPACE}}:type/Type:VelocityAnalysisMethod",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4330,7 +4330,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4340,23 +4340,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:VelocityDirectionType",
+    "id": "{{NAMESPACE}}:type/Type:VelocityDirectionType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4368,7 +4368,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4378,23 +4378,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:VelocityType",
+    "id": "{{NAMESPACE}}:type/Type:VelocityType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4406,7 +4406,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4416,23 +4416,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:VerticalMeasurementPath",
+    "id": "{{NAMESPACE}}:type/Type:VerticalMeasurementPath",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4444,7 +4444,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4454,23 +4454,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:VerticalMeasurementSource",
+    "id": "{{NAMESPACE}}:type/Type:VerticalMeasurementSource",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4482,7 +4482,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4492,23 +4492,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:VerticalMeasurementType",
+    "id": "{{NAMESPACE}}:type/Type:VerticalMeasurementType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4520,7 +4520,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4530,23 +4530,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:WellDatumType",
+    "id": "{{NAMESPACE}}:type/Type:WellDatumType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4558,7 +4558,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4568,23 +4568,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:WellInterestType",
+    "id": "{{NAMESPACE}}:type/Type:WellInterestType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4596,7 +4596,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4606,23 +4606,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:WellboreTrajectoryType",
+    "id": "{{NAMESPACE}}:type/Type:WellboreTrajectoryType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4634,7 +4634,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4644,23 +4644,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:WordFormatType",
+    "id": "{{NAMESPACE}}:type/Type:WordFormatType",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4672,7 +4672,7 @@
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4682,23 +4682,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:Type",
+    "id": "{{NAMESPACE}}:type/Type:Type",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4710,7 +4710,7 @@
       "GroupType": "type",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ],
       "NaturalKeys": [
         "data.Name"
@@ -4719,23 +4719,23 @@
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:DataQuality",
+    "id": "{{NAMESPACE}}:type/Type:DataQuality",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4747,28 +4747,28 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:Document",
+    "id": "{{NAMESPACE}}:type/Type:Document",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4780,28 +4780,28 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:FaultSystem",
+    "id": "{{NAMESPACE}}:type/Type:FaultSystem",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4813,28 +4813,28 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:NotionalSeismicLine",
+    "id": "{{NAMESPACE}}:type/Type:NotionalSeismicLine",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4846,28 +4846,28 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:PPFGDataset",
+    "id": "{{NAMESPACE}}:type/Type:PPFGDataset",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4879,28 +4879,28 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SeismicBinGrid",
+    "id": "{{NAMESPACE}}:type/Type:SeismicBinGrid",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4912,28 +4912,28 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SeismicHorizon",
+    "id": "{{NAMESPACE}}:type/Type:SeismicHorizon",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4945,28 +4945,28 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SeismicLineGeometry",
+    "id": "{{NAMESPACE}}:type/Type:SeismicLineGeometry",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -4978,28 +4978,28 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:SeismicTraceData",
+    "id": "{{NAMESPACE}}:type/Type:SeismicTraceData",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -5011,28 +5011,28 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:TubularAssembly",
+    "id": "{{NAMESPACE}}:type/Type:TubularAssembly",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -5044,28 +5044,28 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:TubularComponent",
+    "id": "{{NAMESPACE}}:type/Type:TubularComponent",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -5077,28 +5077,28 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:VelocityModeling",
+    "id": "{{NAMESPACE}}:type/Type:VelocityModeling",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -5110,28 +5110,28 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:WellLog",
+    "id": "{{NAMESPACE}}:type/Type:WellLog",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -5143,28 +5143,28 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:WellboreMarker",
+    "id": "{{NAMESPACE}}:type/Type:WellboreMarker",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -5176,28 +5176,28 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:WellboreTrajectory",
+    "id": "{{NAMESPACE}}:type/Type:WellboreTrajectory",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -5209,28 +5209,28 @@
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   },
   {
-    "kind": "osdu:osdu:Type:1.0.0",
-    "id": "$$srn:NAMESPACE$$:type/Type:WorkProduct",
+    "id": "{{NAMESPACE}}:type/Type:WorkProduct",
+    "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
-    "legal": {
-      "legaltags": [
-        "$$LEGAL_TAG$$"
-      ],
-      "otherRelevantDataCountries": [
-        "$$ISO_3166_ALPHA_2_CODE$$"
-      ]
-    },
     "acl": {
       "owners": [
-        "$$DATA_OWNERS_GROUP$$"
+        "{{DATA_OWNERS_GROUP}}"
       ],
       "viewers": [
-        "$$DATA_VIEWERS_GROUP$$"
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
     "data": {
@@ -5242,7 +5242,7 @@
       "GroupType": "work-product",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
-        "$$srn:NAMESPACE$$:reference-data/OrganisationType:$$srn:NAMESPACE$$"
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
       ]
     }
   }

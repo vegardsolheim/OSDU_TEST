@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/VerticalMeasurementType:Plug Back depth",
+    "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Plug Back depth",
     "kind": "osdu:wks:VerticalMeasurementType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -31,7 +31,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/VerticalMeasurementType:Total Depth",
+    "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Total Depth",
     "kind": "osdu:wks:VerticalMeasurementType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -62,7 +62,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/VerticalMeasurementType:Kelly Bushing",
+    "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Kelly Bushing",
     "kind": "osdu:wks:VerticalMeasurementType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -93,7 +93,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/VerticalMeasurementType:Rotary Table",
+    "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Rotary Table",
     "kind": "osdu:wks:VerticalMeasurementType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -124,7 +124,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/VerticalMeasurementType:Drill Floor",
+    "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Drill Floor",
     "kind": "osdu:wks:VerticalMeasurementType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -155,7 +155,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/VerticalMeasurementType:Mudline",
+    "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Mudline",
     "kind": "osdu:wks:VerticalMeasurementType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -186,7 +186,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/VerticalMeasurementType:Mean Sea Level",
+    "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Mean Sea Level",
     "kind": "osdu:wks:VerticalMeasurementType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -217,7 +217,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/VerticalMeasurementType:Lowest Astronomical Tide",
+    "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Lowest Astronomical Tide",
     "kind": "osdu:wks:VerticalMeasurementType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -248,7 +248,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/VerticalMeasurementType:Ground level",
+    "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Ground level",
     "kind": "osdu:wks:VerticalMeasurementType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -279,7 +279,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/VerticalMeasurementType:Casing Flange",
+    "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Casing Flange",
     "kind": "osdu:wks:VerticalMeasurementType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -310,7 +310,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/VerticalMeasurementType:Tubing Head",
+    "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Tubing Head",
     "kind": "osdu:wks:VerticalMeasurementType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -341,7 +341,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/VerticalMeasurementType:Ellipsoid Surface",
+    "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Ellipsoid Surface",
     "kind": "osdu:wks:VerticalMeasurementType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -372,7 +372,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/VerticalMeasurementType:Fluid Contact Surface",
+    "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Fluid Contact Surface",
     "kind": "osdu:wks:VerticalMeasurementType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -403,7 +403,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/VerticalMeasurementType:Kick Off Point",
+    "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Kick Off Point",
     "kind": "osdu:wks:VerticalMeasurementType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -434,7 +434,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/VerticalMeasurementType:Crown Valve",
+    "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Crown Valve",
     "kind": "osdu:wks:VerticalMeasurementType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -465,7 +465,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/VerticalMeasurementType:Arbitrary Point",
+    "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Arbitrary Point",
     "kind": "osdu:wks:VerticalMeasurementType.1.0.0",
     "groupType": "reference-data",
     "acl": {

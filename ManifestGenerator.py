@@ -32,7 +32,7 @@ class Constants(object):
     NESTED = '.'
     ARRAY_LIST_SEPARATOR = '|'
     # constants to be replaced
-    SRN_NAMESPACE_PREFIX = '{{srn:NAMESPACE}}'
+    SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
     SRN_NAMESPACE_PREFIX_VALUE = SRN_NAMESPACE_PREFIX
     SCHEMA_AUTHORITY_SOURCE = 'osdu:wks'
     SCHEMA_AUTHORITY_SOURCE_VALUE = SCHEMA_AUTHORITY_SOURCE
@@ -358,7 +358,7 @@ class ManifestGenerator(object):
                                                                               row.get('AttributionAuthority', ''))
             regex = '^.+$'  # This is wide open permissive
             f = re.compile(regex)
-            matches = f.search(id_candidate) is not None
+            matches = f.search(str(id_candidate)) is not None
             if not matches:
                 print('Error: Entity: {} invalid id; code: "{}"  generated id: "{}"'.format(reader.entity, proposed,
                                                                                             id_candidate))
@@ -380,7 +380,7 @@ class ManifestGenerator(object):
             value = ''.join(parts)
             if value != candidate:
                 print('{} -> {}'.format(candidate, value))
-        return value
+        return str(value).strip()
 
     def report(self):
         lines = list()

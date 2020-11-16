@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/BinGridDefinitionMethodType:4Corner",
+    "id": "{{NAMESPACE}}:reference-data/BinGridDefinitionMethodType:4Corner",
     "kind": "osdu:wks:BinGridDefinitionMethodType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -30,7 +30,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/BinGridDefinitionMethodType:P6",
+    "id": "{{NAMESPACE}}:reference-data/BinGridDefinitionMethodType:P6",
     "kind": "osdu:wks:BinGridDefinitionMethodType.1.0.0",
     "groupType": "reference-data",
     "acl": {

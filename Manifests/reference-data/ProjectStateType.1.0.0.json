@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ProjectStateType:Prop",
+    "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Prop",
     "kind": "osdu:wks:ProjectStateType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -30,7 +30,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ProjectStateType:Plan",
+    "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Plan",
     "kind": "osdu:wks:ProjectStateType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -60,7 +60,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ProjectStateType:Proc",
+    "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Proc",
     "kind": "osdu:wks:ProjectStateType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -90,7 +90,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ProjectStateType:Reg",
+    "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Reg",
     "kind": "osdu:wks:ProjectStateType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -120,7 +120,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ProjectStateType:Mob",
+    "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Mob",
     "kind": "osdu:wks:ProjectStateType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -150,7 +150,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ProjectStateType:Exec",
+    "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Exec",
     "kind": "osdu:wks:ProjectStateType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -180,7 +180,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ProjectStateType:Demob",
+    "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Demob",
     "kind": "osdu:wks:ProjectStateType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -210,7 +210,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ProjectStateType:Postmort",
+    "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Postmort",
     "kind": "osdu:wks:ProjectStateType.1.0.0",
     "groupType": "reference-data",
     "acl": {

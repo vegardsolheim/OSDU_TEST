@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ObjectiveType:Stacking",
+    "id": "{{NAMESPACE}}:reference-data/ObjectiveType:Stacking",
     "kind": "osdu:wks:ObjectiveType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -29,7 +29,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ObjectiveType:Depth Migration",
+    "id": "{{NAMESPACE}}:reference-data/ObjectiveType:Depth Migration",
     "kind": "osdu:wks:ObjectiveType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -58,7 +58,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ObjectiveType:Time Migration",
+    "id": "{{NAMESPACE}}:reference-data/ObjectiveType:Time Migration",
     "kind": "osdu:wks:ObjectiveType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -87,7 +87,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ObjectiveType:Time Depth Conversion",
+    "id": "{{NAMESPACE}}:reference-data/ObjectiveType:Time Depth Conversion",
     "kind": "osdu:wks:ObjectiveType.1.0.0",
     "groupType": "reference-data",
     "acl": {

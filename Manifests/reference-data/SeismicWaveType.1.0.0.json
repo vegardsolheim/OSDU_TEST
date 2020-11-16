@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicWaveType:P",
+    "id": "{{NAMESPACE}}:reference-data/SeismicWaveType:P",
     "kind": "osdu:wks:SeismicWaveType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -29,7 +29,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicWaveType:Sh",
+    "id": "{{NAMESPACE}}:reference-data/SeismicWaveType:Sh",
     "kind": "osdu:wks:SeismicWaveType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -58,7 +58,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicWaveType:Sv",
+    "id": "{{NAMESPACE}}:reference-data/SeismicWaveType:Sv",
     "kind": "osdu:wks:SeismicWaveType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -87,7 +87,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicWaveType:P-Sv",
+    "id": "{{NAMESPACE}}:reference-data/SeismicWaveType:P-Sv",
     "kind": "osdu:wks:SeismicWaveType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -116,7 +116,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicWaveType:P-Sh",
+    "id": "{{NAMESPACE}}:reference-data/SeismicWaveType:P-Sh",
     "kind": "osdu:wks:SeismicWaveType.1.0.0",
     "groupType": "reference-data",
     "acl": {

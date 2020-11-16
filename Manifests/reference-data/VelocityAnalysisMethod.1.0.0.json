@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/VelocityAnalysisMethod:NMO",
+    "id": "{{NAMESPACE}}:reference-data/VelocityAnalysisMethod:NMO",
     "kind": "osdu:wks:VelocityAnalysisMethod.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -29,7 +29,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/VelocityAnalysisMethod:Tomography",
+    "id": "{{NAMESPACE}}:reference-data/VelocityAnalysisMethod:Tomography",
     "kind": "osdu:wks:VelocityAnalysisMethod.1.0.0",
     "groupType": "reference-data",
     "acl": {

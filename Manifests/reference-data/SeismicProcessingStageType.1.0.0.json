@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicProcessingStageType:Migration",
+    "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Migration",
     "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -29,7 +29,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicProcessingStageType:Modeling Result",
+    "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Modeling Result",
     "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -58,7 +58,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicProcessingStageType:Synthetic Model",
+    "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Synthetic Model",
     "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -87,7 +87,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicProcessingStageType:Inversion",
+    "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Inversion",
     "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -116,7 +116,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicProcessingStageType:Phase Rotation",
+    "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Phase Rotation",
     "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -145,7 +145,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicProcessingStageType:Stack",
+    "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Stack",
     "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -174,7 +174,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicProcessingStageType:Field",
+    "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Field",
     "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
     "groupType": "reference-data",
     "acl": {

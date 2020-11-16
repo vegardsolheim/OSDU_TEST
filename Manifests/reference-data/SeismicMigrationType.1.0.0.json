@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicMigrationType:TimeMig",
+    "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:TimeMig",
     "kind": "osdu:wks:SeismicMigrationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -30,7 +30,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicMigrationType:DepthMig",
+    "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:DepthMig",
     "kind": "osdu:wks:SeismicMigrationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -60,7 +60,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicMigrationType:PSTM",
+    "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:PSTM",
     "kind": "osdu:wks:SeismicMigrationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -90,7 +90,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicMigrationType:PSDM",
+    "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:PSDM",
     "kind": "osdu:wks:SeismicMigrationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -120,7 +120,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicMigrationType:TimeMig-Kirch",
+    "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:TimeMig-Kirch",
     "kind": "osdu:wks:SeismicMigrationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -150,7 +150,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicMigrationType:DepthMig-Kirch",
+    "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:DepthMig-Kirch",
     "kind": "osdu:wks:SeismicMigrationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -180,7 +180,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicMigrationType:PSTM-Kirch",
+    "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:PSTM-Kirch",
     "kind": "osdu:wks:SeismicMigrationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -210,7 +210,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicMigrationType:PSDM-Kirch",
+    "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:PSDM-Kirch",
     "kind": "osdu:wks:SeismicMigrationType.1.0.0",
     "groupType": "reference-data",
     "acl": {

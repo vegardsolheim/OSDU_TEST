@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/WellOperatingEnvironment:Onshore",
+    "id": "{{NAMESPACE}}:reference-data/WellOperatingEnvironment:Onshore",
     "kind": "osdu:wks:WellOperatingEnvironment.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -31,7 +31,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/WellOperatingEnvironment:Midshore",
+    "id": "{{NAMESPACE}}:reference-data/WellOperatingEnvironment:Midshore",
     "kind": "osdu:wks:WellOperatingEnvironment.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -62,7 +62,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/WellOperatingEnvironment:Offshore",
+    "id": "{{NAMESPACE}}:reference-data/WellOperatingEnvironment:Offshore",
     "kind": "osdu:wks:WellOperatingEnvironment.1.0.0",
     "groupType": "reference-data",
     "acl": {

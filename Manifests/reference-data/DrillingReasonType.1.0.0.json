@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/DrillingReasonType:Development ",
+    "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Development",
     "kind": "osdu:wks:DrillingReasonType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -26,12 +26,12 @@
       "Name": "Development ",
       "Description": "A wellbore drilled in a zone in an area already proved productive. (POSC definition \u2013 Development)",
       "AttributionAuthority": "AAPG",
-      "ID": "Development ",
+      "ID": "Development",
       "Code": "Development "
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/DrillingReasonType:Stratigraphic Test ",
+    "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Stratigraphic Test",
     "kind": "osdu:wks:DrillingReasonType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -57,12 +57,12 @@
       "Name": "Stratigraphic Test ",
       "Description": "Wellbore drilled to test geology.",
       "AttributionAuthority": "AAPG",
-      "ID": "Stratigraphic Test ",
+      "ID": "Stratigraphic Test",
       "Code": "Stratigraphic Test "
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/DrillingReasonType:New-field wildcat",
+    "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:New-field wildcat",
     "kind": "osdu:wks:DrillingReasonType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -93,7 +93,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/DrillingReasonType:New-pool wildcat",
+    "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:New-pool wildcat",
     "kind": "osdu:wks:DrillingReasonType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -124,7 +124,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/DrillingReasonType:Deeper pool test",
+    "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Deeper pool test",
     "kind": "osdu:wks:DrillingReasonType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -155,7 +155,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/DrillingReasonType:Shallower pool test",
+    "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Shallower pool test",
     "kind": "osdu:wks:DrillingReasonType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -186,7 +186,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/DrillingReasonType:Extension",
+    "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Extension",
     "kind": "osdu:wks:DrillingReasonType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -217,7 +217,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/DrillingReasonType:Service",
+    "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Service",
     "kind": "osdu:wks:DrillingReasonType.1.0.0",
     "groupType": "reference-data",
     "acl": {

@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/PropertyNameType:V0",
+    "id": "{{NAMESPACE}}:reference-data/PropertyNameType:V0",
     "kind": "osdu:wks:PropertyNameType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -29,7 +29,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/PropertyNameType:Vnmo",
+    "id": "{{NAMESPACE}}:reference-data/PropertyNameType:Vnmo",
     "kind": "osdu:wks:PropertyNameType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -58,7 +58,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/PropertyNameType:Vp",
+    "id": "{{NAMESPACE}}:reference-data/PropertyNameType:Vp",
     "kind": "osdu:wks:PropertyNameType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -87,7 +87,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/PropertyNameType:Vs",
+    "id": "{{NAMESPACE}}:reference-data/PropertyNameType:Vs",
     "kind": "osdu:wks:PropertyNameType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -116,7 +116,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/PropertyNameType:Delta",
+    "id": "{{NAMESPACE}}:reference-data/PropertyNameType:Delta",
     "kind": "osdu:wks:PropertyNameType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -145,7 +145,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/PropertyNameType:Eta",
+    "id": "{{NAMESPACE}}:reference-data/PropertyNameType:Eta",
     "kind": "osdu:wks:PropertyNameType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -174,7 +174,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/PropertyNameType:Epsilon",
+    "id": "{{NAMESPACE}}:reference-data/PropertyNameType:Epsilon",
     "kind": "osdu:wks:PropertyNameType.1.0.0",
     "groupType": "reference-data",
     "acl": {

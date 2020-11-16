@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicFaultType:Thrust",
+    "id": "{{NAMESPACE}}:reference-data/SeismicFaultType:Thrust",
     "kind": "osdu:wks:SeismicFaultType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -29,7 +29,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicFaultType:Reverse",
+    "id": "{{NAMESPACE}}:reference-data/SeismicFaultType:Reverse",
     "kind": "osdu:wks:SeismicFaultType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -58,7 +58,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicFaultType:Normal",
+    "id": "{{NAMESPACE}}:reference-data/SeismicFaultType:Normal",
     "kind": "osdu:wks:SeismicFaultType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -87,7 +87,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicFaultType:Strike-slip",
+    "id": "{{NAMESPACE}}:reference-data/SeismicFaultType:Strike-slip",
     "kind": "osdu:wks:SeismicFaultType.1.0.0",
     "groupType": "reference-data",
     "acl": {

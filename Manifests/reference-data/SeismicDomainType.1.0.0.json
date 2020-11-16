@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicDomainType:Time",
+    "id": "{{NAMESPACE}}:reference-data/SeismicDomainType:Time",
     "kind": "osdu:wks:SeismicDomainType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -30,7 +30,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicDomainType:Depth",
+    "id": "{{NAMESPACE}}:reference-data/SeismicDomainType:Depth",
     "kind": "osdu:wks:SeismicDomainType.1.0.0",
     "groupType": "reference-data",
     "acl": {

@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/InterpolationMethod:Linear In Space",
+    "id": "{{NAMESPACE}}:reference-data/InterpolationMethod:Linear In Space",
     "kind": "osdu:wks:InterpolationMethod.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -29,7 +29,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/InterpolationMethod:Bicubic Spline",
+    "id": "{{NAMESPACE}}:reference-data/InterpolationMethod:Bicubic Spline",
     "kind": "osdu:wks:InterpolationMethod.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -58,7 +58,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/InterpolationMethod:Linear In Time",
+    "id": "{{NAMESPACE}}:reference-data/InterpolationMethod:Linear In Time",
     "kind": "osdu:wks:InterpolationMethod.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -87,7 +87,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/InterpolationMethod:Trilinear",
+    "id": "{{NAMESPACE}}:reference-data/InterpolationMethod:Trilinear",
     "kind": "osdu:wks:InterpolationMethod.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -116,7 +116,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/InterpolationMethod:Horizon Based",
+    "id": "{{NAMESPACE}}:reference-data/InterpolationMethod:Horizon Based",
     "kind": "osdu:wks:InterpolationMethod.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -145,7 +145,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/InterpolationMethod:Constant Vertically Up",
+    "id": "{{NAMESPACE}}:reference-data/InterpolationMethod:Constant Vertically Up",
     "kind": "osdu:wks:InterpolationMethod.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -174,7 +174,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/InterpolationMethod:Constant Vertically Down",
+    "id": "{{NAMESPACE}}:reference-data/InterpolationMethod:Constant Vertically Down",
     "kind": "osdu:wks:InterpolationMethod.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -203,7 +203,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/InterpolationMethod:Constant Vertically Midway",
+    "id": "{{NAMESPACE}}:reference-data/InterpolationMethod:Constant Vertically Midway",
     "kind": "osdu:wks:InterpolationMethod.1.0.0",
     "groupType": "reference-data",
     "acl": {

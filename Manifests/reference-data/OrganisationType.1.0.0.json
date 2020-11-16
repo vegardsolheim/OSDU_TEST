@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/OrganisationType:Organisation Unit",
+    "id": "{{NAMESPACE}}:reference-data/OrganisationType:Organisation Unit",
     "kind": "osdu:wks:OrganisationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -31,7 +31,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/OrganisationType:Government Agency",
+    "id": "{{NAMESPACE}}:reference-data/OrganisationType:Government Agency",
     "kind": "osdu:wks:OrganisationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -62,7 +62,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/OrganisationType:Academic Institution",
+    "id": "{{NAMESPACE}}:reference-data/OrganisationType:Academic Institution",
     "kind": "osdu:wks:OrganisationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -93,7 +93,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/OrganisationType:Industry Organization",
+    "id": "{{NAMESPACE}}:reference-data/OrganisationType:Industry Organization",
     "kind": "osdu:wks:OrganisationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -124,7 +124,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/OrganisationType:Non-governmental Organization",
+    "id": "{{NAMESPACE}}:reference-data/OrganisationType:Non-governmental Organization",
     "kind": "osdu:wks:OrganisationType.1.0.0",
     "groupType": "reference-data",
     "acl": {

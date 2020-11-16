@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicBinGridType:Proc",
+    "id": "{{NAMESPACE}}:reference-data/SeismicBinGridType:Proc",
     "kind": "osdu:wks:SeismicBinGridType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -19,9 +19,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-09-30T00:02:19Z",
-    "resourceVersionCreationDateTime": "2020-09-30T00:02:19Z",
-    "source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 94044dfc.",
+    "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
+    "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
+    "source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA f4f85d65.",
     "data": {
       "Name": "Processing",
       "Description": "Created by data processing activity.",
@@ -30,7 +30,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicBinGridType:Acq",
+    "id": "{{NAMESPACE}}:reference-data/SeismicBinGridType:Acq",
     "kind": "osdu:wks:SeismicBinGridType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -49,9 +49,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-09-30T00:02:19Z",
-    "resourceVersionCreationDateTime": "2020-09-30T00:02:19Z",
-    "source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 94044dfc.",
+    "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
+    "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
+    "source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA f4f85d65.",
     "data": {
       "Name": "Acquisition",
       "Description": "Created based on nominal acquisition design.",
@@ -60,7 +60,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicBinGridType:Vel",
+    "id": "{{NAMESPACE}}:reference-data/SeismicBinGridType:Vel",
     "kind": "osdu:wks:SeismicBinGridType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -79,9 +79,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-09-30T00:02:19Z",
-    "resourceVersionCreationDateTime": "2020-09-30T00:02:19Z",
-    "source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 94044dfc.",
+    "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
+    "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
+    "source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA f4f85d65.",
     "data": {
       "Name": "Velocity",
       "Description": "Created brom velocity modeling.",
