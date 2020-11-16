@@ -113,6 +113,15 @@ DATUMELEVREC|Elevation of vertical datum at receiver, referenced to geodetic dat
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# HeaderKeyName.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+referred to by | [File.1.0.0](../file/File.1.0.0.md) | VectorHeaderMapping.KeyName | many (as array)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram HeaderKeyName
  

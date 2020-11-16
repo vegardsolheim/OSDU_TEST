@@ -91,6 +91,15 @@ Dip-Azimuth
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# VelocityDirectionType.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | VelocityDirectionType | one
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram VelocityDirectionType
  

@@ -92,6 +92,16 @@ Reference|A resource which captures information about the process to create the 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# LineageRelationshipType.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+referred to by | [AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md) | LineageAssertions.LineageRelationshipType | many (as array)
+referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | LineageAssertions.LineageRelationshipType | many (as array)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram LineageRelationshipType
  

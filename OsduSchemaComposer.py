@@ -1074,8 +1074,8 @@ class OsduSchemaComposer(object):
                             Constants.TYPE_MANIFESTS.format(type_version))
         # provide a decent sorting in the array by group-type and name
         self.type_manifests = sorted(self.type_manifests,
-                                     key=lambda x: x[Constants.SYS_DATA][grp_type_constant] +
-                                                   x[Constants.SYS_DATA]['Name'])
+                                     key=lambda x: x[Constants.SYS_DATA][grp_type_constant] + x[Constants.SYS_DATA][
+                                         'Name'])
         Utility.save_json(self.type_manifests, path)
         print('Generated {}'.format(path))
 
@@ -1208,16 +1208,19 @@ class OsduSchemaComposer(object):
         if isinstance(raw, dict):
             if Constants.D_REF in raw:
                 self.__process_d_ref(cardinality, my_dependencies, my_relations, raw, root)
-            elif Constants.PATTERN in raw and root.lower().endswith('id'):
-                if not root.endswith('ID'):
-                    Logger.log_error_or_warning(
-                        'Warning: Non OSDU standard, property should end with ID: {}'.format(root))
+            elif self.__is_relationship(raw):
                 self.__process_pattern(cardinality, my_relations, raw, root)
             else:
                 self.__process_items_and_properties(array, my_dependencies, my_relations, raw, root)
         elif isinstance(raw, list):
             for item in raw:
                 self.__process(item, my_dependencies, my_relations, root, array=array and root == 'oneOf')
+
+    @staticmethod
+    def __is_relationship(raw: dict) -> bool:
+        pattern = raw.get(Constants.PATTERN)
+        result = pattern is not None and pattern.startswith(Constants.SRN_NAMESPACE_PREFIX_P)
+        return result
 
     def __process_items_and_properties(self, array, my_dependencies, my_relations, raw, root):
         for key, value in raw.items():

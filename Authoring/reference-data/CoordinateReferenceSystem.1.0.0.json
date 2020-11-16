@@ -548,6 +548,18 @@
               "type": "string",
               "description": "The name of the Coordinate System.",
               "example": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m."
+            },
+            "HorizontalAxisUnitID": {
+              "title": "Horizontal Axis Unit",
+              "description": "The horizontal unit for 2-dimensional or 3-dimensional coordinate systems. This property is not populated for 1-dimensional coordinate systems (Vertical CRSs).",
+              "type": "string",
+              "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+            },
+            "VerticalAxisUnitID": {
+              "title": "Vertical Axis Unit",
+              "description": "The vertical unit for 1-dimensional or 3-dimensional coordinate systems.",
+              "type": "string",
+              "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
             }
           }
         },
