@@ -1,5 +1,5 @@
 # List of Reference Value Manifests
-Last commit SHA on this branch "11-scan-for-spelling-mistakes" `4da2cbb9`.
+Last commit SHA on this branch "11-scan-for-spelling-mistakes" `2870c9d2`.
 
 
 Reference Value Type (Schema Version)|Source Folder|Commit SHA|Status|Workbook|Manifest
@@ -57,7 +57,7 @@ TubularComponentCollarType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [TubularC
 TubularComponentConnectionType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [TubularComponentConnectionType.1.0.0.xlsx](../Authoring/TubularComponentConnectionType.1.0.0.xlsx)|Empty workbook, no manifest file.
 TubularComponentGrade.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [TubularComponentGrade.1.0.0.xlsx](../Authoring/TubularComponentGrade.1.0.0.xlsx)|Empty workbook, no manifest file.
 TubularComponentType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [TubularComponentType.1.0.0.xlsx](../Authoring/TubularComponentType.1.0.0.xlsx)|Empty workbook, no manifest file.
-UnitOfMeasure.1.0.0|Authoring|`830b4e17`|Committed|&rarr; [UnitOfMeasure.1.0.0.xlsx](../Authoring/UnitOfMeasure.1.0.0.xlsx)|&rarr; [UnitOfMeasure.1.0.0.json](../Manifests/reference-data/UnitOfMeasure.1.0.0.json)
+UnitOfMeasure.1.0.0|Authoring|`830b4e17`|Uncommitted changes|&rarr; [UnitOfMeasure.1.0.0.xlsx](../Authoring/UnitOfMeasure.1.0.0.xlsx)|&rarr; [UnitOfMeasure.1.0.0.json](../Manifests/reference-data/UnitOfMeasure.1.0.0.json)
 UnitQuantity.1.0.0|Authoring|`830b4e17`|Committed|&rarr; [UnitQuantity.1.0.0.xlsx](../Authoring/UnitQuantity.1.0.0.xlsx)|&rarr; [UnitQuantity.1.0.0.json](../Manifests/reference-data/UnitQuantity.1.0.0.json)
 VerticalCRS.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [VerticalCRS.1.0.0.xlsx](../Authoring/VerticalCRS.1.0.0.xlsx)|Empty workbook, no manifest file.
 VerticalMeasurementPath.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [VerticalMeasurementPath.1.0.0.xlsx](../Authoring/VerticalMeasurementPath.1.0.0.xlsx)|Empty workbook, no manifest file.
