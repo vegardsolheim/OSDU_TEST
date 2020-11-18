@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractContact.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Abstract Contact",
@@ -22,7 +22,7 @@
       "type": "string",
       "title": "Role Type ID",
       "description": "The identifier of a reference value for the role of the contact within the associated organisation, such as Account owner, Sales Representative, Technical Support, Project Manager, Party Chief, Client Representative, Senior Observer.",
-      "pattern": "^srn:<namespace>:reference-data\\/RoleType:[^:]+:[0-9]*$"
+      "pattern": "^srn:<namespace>:reference-data\\/ContactRoleType:[^:]+:[0-9]*$"
     },
     "Comment": {
       "type": "string",

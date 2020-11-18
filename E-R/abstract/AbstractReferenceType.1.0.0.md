@@ -107,7 +107,6 @@ included by | [QuantitativeAccuracyBand.1.0.0](../reference-data/QuantitativeAcc
 included by | [ResourceCurationStatus.1.0.0](../reference-data/ResourceCurationStatus.1.0.0.md) | allOf | one
 included by | [ResourceLifecycleStatus.1.0.0](../reference-data/ResourceLifecycleStatus.1.0.0.md) | allOf | one
 included by | [ResourceSecurityClassification.1.0.0](../reference-data/ResourceSecurityClassification.1.0.0.md) | allOf | one
-included by | [RoleType.1.0.0](../reference-data/RoleType.1.0.0.md) | allOf | one
 included by | [SchemaFormatType.1.0.0](../reference-data/SchemaFormatType.1.0.0.md) | allOf | one
 included by | [SectionType.1.0.0](../reference-data/SectionType.1.0.0.md) | allOf | one
 included by | [SeismicAttributeType.1.0.0](../reference-data/SeismicAttributeType.1.0.0.md) | allOf | one

@@ -3,21 +3,21 @@
 
 [[_TOC_]]
 
-# RoleType [Status: NOT APPROVED!]
-Reference value for user or account roles.
+# ContactRoleType [Status: Accepted]
+Reference value for personnel, user or account roles.
 * Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Authoring Schema RoleType.1.0.0](../../Authoring/reference-data/RoleType.1.0.0.json)
-* Link to &rarr; [Generated Schema RoleType.1.0.0](../../Generated/reference-data/RoleType.1.0.0.json)
+* Link to &rarr; [Authoring Schema ContactRoleType.1.0.0](../../Authoring/reference-data/ContactRoleType.1.0.0.json)
+* Link to &rarr; [Generated Schema ContactRoleType.1.0.0](../../Generated/reference-data/ContactRoleType.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of RoleType System Properties (Version 1.0.0)
+## Table of ContactRoleType System Properties (Version 1.0.0)
  
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
-id &rarr; [RoleType](RoleType.1.0.0.md)| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|^srn:&lt;namespace&gt;:reference-data\/RoleType:[^:]+$ &rarr; [RoleType](RoleType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|srn:<namespace>:reference-data/RoleType:6e3cec64-0a0b-5894-ab91-17347791cb57
-kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.|^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|namespace:osdu:RoleType:2.7.112
+id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|^srn:<namespace>:reference-data\/ContactRoleType:[^:]+$|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|srn:<namespace>:reference-data/ContactRoleType:9ba56533-4bef-5e19-97f3-e74670255ebf
+kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.|^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|namespace:osdu:ContactRoleType:2.7.112
 groupType| |const string|required|Group Type|The OSDU group-type assigned to this resource object.|reference-data|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|reference-data
 version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|1562066009929332
 acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|^[a-zA-Z0-9_+&*-]+(?:\.[a-zA-Z0-9_+&*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
@@ -57,7 +57,7 @@ existenceKind &rarr; [ExistenceKind](ExistenceKind.1.0.0.md)| |string|optional|E
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of RoleType Data Properties (Version 1.0.0)
+## Table of ContactRoleType Data Properties (Version 1.0.0)
 
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
@@ -78,7 +78,7 @@ data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractRefer
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# RoleType.1.0.0 Usage
+# ContactRoleType.1.0.0 Usage
 
 Usage Kind|Target Entity|Target Property|Cardinality
 -----|-----|-----|-----
@@ -87,9 +87,9 @@ referred to by | [AbstractContact.1.0.0](../abstract/AbstractContact.1.0.0.md) |
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
-# E-R Diagram RoleType
+# E-R Diagram ContactRoleType
  
-![RoleType.1.0.0](../_diagrams/reference-data/RoleType.1.0.0.png)
+![ContactRoleType.1.0.0](../_diagrams/reference-data/ContactRoleType.1.0.0.png)
  
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

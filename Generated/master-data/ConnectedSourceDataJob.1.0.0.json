@@ -138,8 +138,8 @@
             "FetchKind": {
               "type": "string",
               "title": "External Source schema",
-              "description": "The data type/schema/kind of data being retrieved form the external source",
-              "example": true
+              "description": "The data type/schema/kind of data being retrieved form the external source. The returned value should validate against the corresponding registered schema in the OSDU schema service.",
+              "example": "OSDU:WKS:Wellbore:1.0.0"
             },
             "Filter": {
               "type": "string",
@@ -157,23 +157,58 @@
               "type": "array",
               "title": "List of workflows",
               "description": "List of workflows and their configuration used in this scheduled job",
-              "example": "\"Workflows\": \n    [\n      {\n        \"WorkflowTag\": \"FETCH\",\n        \"WorkflowHandler\": \"EDS_DAG_fetch_comprehensive\",\n        \"WorkflowParameters\": \n          [\n            {\n              \"name\": \"someparametername\",\n              \"value\": \"valueofparameter\"\n            },\n            {\n              \"name\": \"someparametername2\",\n              \"value\": \"valueofparameter2\"\n            }\n          ],\n        \"SourceType\": \"OSDUCore\",\n        \"Url\": \"https://www.tgs.com/osdu/indexSearch\",\n        \"ServiceAccountName\": \"TGS_Main\"\n      },\n      {\n        \"WorkflowTag\": \"INGEST\",\n        \"WorkflowHandler\": \"EDS_DAG_ingest_preprocessing\",\n        \"WorkflowParameters\": \n          [\n            {\n              \"name\": \"someparametername\",\n              \"value\": \"valueofparameter\"\n            },\n            {\n              \"name\": \"someparametername2\",\n              \"value\": \"valueofparameter2\"\n            }\n          ],\n        \"SourceType\": \"null\",\n        \"Url\": \"null\",\n        \"ServiceAccountName\": \"null\"\n      }\n    ]",
+              "example": [
+                {
+                  "WorkflowTag": "FETCH",
+                  "WorkflowHandler": "EDS_DAG_fetch_comprehensive",
+                  "WorkflowParameters": [
+                    {
+                      "name": "someparametername",
+                      "value": "valueofparameter"
+                    },
+                    {
+                      "name": "someparametername2",
+                      "value": "valueofparameter2"
+                    }
+                  ],
+                  "SourceType": "OSDUCore",
+                  "Url": "https://www.tgs.com/osdu/indexSearch",
+                  "ServiceAccountName": "TGS_Main"
+                },
+                {
+                  "WorkflowTag": "INGEST",
+                  "WorkflowHandler": "EDS_DAG_ingest_preprocessing",
+                  "WorkflowParameters": [
+                    {
+                      "name": "someparametername",
+                      "value": "valueofparameter"
+                    },
+                    {
+                      "name": "someparametername2",
+                      "value": "valueofparameter2"
+                    }
+                  ],
+                  "SourceType": "null",
+                  "Url": "null",
+                  "ServiceAccountName": "null"
+                }
+              ],
               "items": {
                 "type": "object",
                 "properties": {
-                  "WorkflowTag": {
+                  "Tag": {
                     "type": "string",
-                    "title": "Workflow Tag",
+                    "title": "Tag",
                     "description": "Tag given to a workflow category, such as Fetch, Ingest, Delivery"
                   },
-                  "WorkflowHandler": {
+                  "Handler": {
                     "type": "string",
-                    "title": "Workflow Handler",
+                    "title": "Handler",
                     "description": "Allows creation of a specific handler DAG for the source type"
                   },
-                  "WorkflowParameters": {
+                  "Parameters": {
                     "type": "array",
-                    "title": "Workflow Parameters",
+                    "title": "Parameters",
                     "description": "Name value or object Id",
                     "items": {
                       "type": "object",
@@ -191,10 +226,11 @@
                       }
                     }
                   },
-                  "SourceType": {
+                  "SourceTypeID": {
                     "type": "string",
-                    "title": "Source Type",
-                    "description": "DMS, DDMS, SOAP, etc."
+                    "title": "Source Type ID",
+                    "description": "DMS, DDMS, SOAP, etc.",
+                    "pattern": "^srn:<namespace>:reference-data\\/ConnectedDataSourceType:[^:]+:[0-9]*$"
                   },
                   "Url": {
                     "type": "string",
@@ -217,14 +253,27 @@
             "OnIngestionLegalTags": {
               "$ref": "../abstract/AbstractLegalTags.1.0.0.json",
               "title": "List of legal tags used in ingestion",
-              "description": "List of legal tags to be injected into the manifests of external data before ingestion",
-              "example": "\"OnIngestionAcl\":\n    {\n      \"owners\":\n        [\n          \"osdudatamanagers@mycompany.com\",\n          \"osduadmins@mycompany.com\"\n        ],\n      \"viewers\":\n        [\n          \"osdupublic@mmycompany.com\"\n        ]\n    },"
+              "description": "List of legal tags to be injected into the manifests of external data before ingestion"
             },
             "OnIngestionAcl": {
               "$ref": "../abstract/AbstractAccessControlList.1.0.0.json",
               "title": "List of access control lists used in ingestion",
               "description": "List of access control lists (ACLs) to be injected into the manifests of external data before ingestion",
-              "example": "#REF!"
+              "example": {
+                "owners": [
+                  "osdudatamanagers@mycompany.com",
+                  "osduadmins@mycompany.com"
+                ],
+                "viewers": [
+                  "osdupublic@mmycompany.com"
+                ]
+              }
+            },
+            "LastSuccessfulRunDateUTC": {
+              "type": "string",
+              "title": "Last successful run (UTC)",
+              "description": "The last successful run date of the job (UTC)",
+              "example": "2020-02-01T09:28:56.321-10:00"
             }
           },
           "required": [
@@ -255,5 +304,5 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "NOT APPROVED!"
+  "x-osdu-review-status": "Accepted"
 }

@@ -3,7 +3,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceRegistryEntry.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Connected Source Registry Entry",
-  "description": "Missing description for ConnectedSourceRegistryEntry",
+  "description": "System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework.",
   "type": "object",
   "properties": {
     "SourceID": {
@@ -27,7 +27,8 @@
     "FullOSDUImplementationIndicator": {
       "type": "boolean",
       "title": "OSDU Implementation Type",
-      "description": "Flag that determines whether the external source has a full OSDU implementation (true) or a wrapper facade over proprietary APIs (false)"
+      "description": "Flag that determines whether the external source has a full OSDU implementation (true) or a wrapper facade over proprietary APIs (false)",
+      "example": true
     },
     "Contacts": {
       "type": "array",
@@ -49,34 +50,40 @@
     "ServiceAccounts": {
       "type": "array",
       "title": "List of service accounts",
-      "description": "List of service accounts available to connect to the OSDU-compliant APIs of a connected data source.",
+      "description": "List of service accounts credentials available to authorize against OSDU-compliant APIs of a connected data source.",
       "items": {
         "type": "object",
         "properties": {
           "ServiceAccountName": {
             "type": "string",
             "title": "Service Account Name",
-            "description": "Unique name given to service account"
+            "description": "Unique name given to service account",
+            "example": "TGS account"
           },
-          "AuthorizationType": {
+          "AuthorizationTypeID": {
             "type": "string",
-            "title": "Authorization Type",
-            "description": "The type of authorization this service principal needs to use to access external OSDU APIs."
+            "title": "Authorization Type ID",
+            "description": "The type of authorization this service principal needs to use to access external OSDU APIs.",
+            "example": "client_credentials",
+            "pattern": "^srn:<namespace>:reference-data\\/AuthorizationType:[^:]+:[0-9]*$"
           },
           "AccountName": {
             "type": "string",
             "title": "Account User Name",
-            "description": "An user name for logging into the account"
+            "description": "An user name for logging into the account",
+            "example": "svc_dataprovider"
           },
-          "AccountPasswordSecretName": {
+          "SecretManagerKey": {
             "type": "string",
             "title": "Account password secret name",
-            "description": "Name of the secret in the secret manager that contains the password"
+            "description": "Name of the secret in the secret manager that contains the password",
+            "example": "svc_dataprovider_key"
           },
           "TokenURL": {
             "type": "string",
             "title": "Token URL",
-            "description": "The URL where the token will be authenticated."
+            "description": "The URL where the token will be authenticated.",
+            "example": "https://login.microsoftonline.com/.../oauth2/v2.0/authorize"
           }
         }
       }
