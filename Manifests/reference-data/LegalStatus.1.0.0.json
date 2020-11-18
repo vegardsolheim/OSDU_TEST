@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/LegalStatus:compliant",
+    "id": "{{NAMESPACE}}:reference-data/LegalStatus:compliant",
     "kind": "osdu:wks:LegalStatus.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -32,7 +32,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/LegalStatus:incompliant",
+    "id": "{{NAMESPACE}}:reference-data/LegalStatus:incompliant",
     "kind": "osdu:wks:LegalStatus.1.0.0",
     "groupType": "reference-data",
     "acl": {

@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ParameterType:Slot Name",
+    "id": "{{NAMESPACE}}:reference-data/ParameterType:Slot Name",
     "kind": "osdu:wks:ParameterType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -31,7 +31,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ParameterType:Permit Number",
+    "id": "{{NAMESPACE}}:reference-data/ParameterType:Permit Number",
     "kind": "osdu:wks:ParameterType.1.0.0",
     "groupType": "reference-data",
     "acl": {

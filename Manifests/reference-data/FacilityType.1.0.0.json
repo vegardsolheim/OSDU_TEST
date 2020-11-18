@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/FacilityType:Well",
+    "id": "{{NAMESPACE}}:reference-data/FacilityType:Well",
     "kind": "osdu:wks:FacilityType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -31,7 +31,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/FacilityType:Wellbore",
+    "id": "{{NAMESPACE}}:reference-data/FacilityType:Wellbore",
     "kind": "osdu:wks:FacilityType.1.0.0",
     "groupType": "reference-data",
     "acl": {

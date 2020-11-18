@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/LineageRelationshipType:Direct",
+    "id": "{{NAMESPACE}}:reference-data/LineageRelationshipType:Direct",
     "kind": "osdu:wks:LineageRelationshipType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -30,7 +30,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/LineageRelationshipType:Indirect",
+    "id": "{{NAMESPACE}}:reference-data/LineageRelationshipType:Indirect",
     "kind": "osdu:wks:LineageRelationshipType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -60,7 +60,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/LineageRelationshipType:Reference",
+    "id": "{{NAMESPACE}}:reference-data/LineageRelationshipType:Reference",
     "kind": "osdu:wks:LineageRelationshipType.1.0.0",
     "groupType": "reference-data",
     "acl": {

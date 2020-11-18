@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SpatialGeometryType:Point",
+    "id": "{{NAMESPACE}}:reference-data/SpatialGeometryType:Point",
     "kind": "osdu:wks:SpatialGeometryType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -30,7 +30,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SpatialGeometryType:MultiPoint",
+    "id": "{{NAMESPACE}}:reference-data/SpatialGeometryType:MultiPoint",
     "kind": "osdu:wks:SpatialGeometryType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -60,7 +60,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SpatialGeometryType:Line",
+    "id": "{{NAMESPACE}}:reference-data/SpatialGeometryType:Line",
     "kind": "osdu:wks:SpatialGeometryType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -90,7 +90,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SpatialGeometryType:MultiLine",
+    "id": "{{NAMESPACE}}:reference-data/SpatialGeometryType:MultiLine",
     "kind": "osdu:wks:SpatialGeometryType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -120,7 +120,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SpatialGeometryType:MultiLine Segment",
+    "id": "{{NAMESPACE}}:reference-data/SpatialGeometryType:MultiLine Segment",
     "kind": "osdu:wks:SpatialGeometryType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -150,7 +150,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SpatialGeometryType:Ring",
+    "id": "{{NAMESPACE}}:reference-data/SpatialGeometryType:Ring",
     "kind": "osdu:wks:SpatialGeometryType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -180,7 +180,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SpatialGeometryType:Polygon",
+    "id": "{{NAMESPACE}}:reference-data/SpatialGeometryType:Polygon",
     "kind": "osdu:wks:SpatialGeometryType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -210,7 +210,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SpatialGeometryType:MultiPolygon",
+    "id": "{{NAMESPACE}}:reference-data/SpatialGeometryType:MultiPolygon",
     "kind": "osdu:wks:SpatialGeometryType.1.0.0",
     "groupType": "reference-data",
     "acl": {

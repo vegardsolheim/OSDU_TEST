@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicHorizonType:Peak",
+    "id": "{{NAMESPACE}}:reference-data/SeismicHorizonType:Peak",
     "kind": "osdu:wks:SeismicHorizonType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -29,7 +29,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicHorizonType:Trough",
+    "id": "{{NAMESPACE}}:reference-data/SeismicHorizonType:Trough",
     "kind": "osdu:wks:SeismicHorizonType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -58,7 +58,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicHorizonType:Plus to Minus Zero Crossing",
+    "id": "{{NAMESPACE}}:reference-data/SeismicHorizonType:Plus to Minus Zero Crossing",
     "kind": "osdu:wks:SeismicHorizonType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -87,7 +87,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicHorizonType:Minus to Plus Zero Crossing",
+    "id": "{{NAMESPACE}}:reference-data/SeismicHorizonType:Minus to Plus Zero Crossing",
     "kind": "osdu:wks:SeismicHorizonType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -116,7 +116,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicHorizonType:Envelope",
+    "id": "{{NAMESPACE}}:reference-data/SeismicHorizonType:Envelope",
     "kind": "osdu:wks:SeismicHorizonType.1.0.0",
     "groupType": "reference-data",
     "acl": {

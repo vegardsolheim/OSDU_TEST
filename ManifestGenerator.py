@@ -1,10 +1,11 @@
 import datetime
-import html
 import json
 import os
 import openpyxl
 import re
 from git import Repo, Commit
+# noinspection PyPackageRequirements
+from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
 
 
 class Constants(object):
@@ -17,15 +18,21 @@ class Constants(object):
     AUTHORING = 'Authoring'
     PUBLISHED = 'Published'
     MANIFESTS = 'Manifests'
+    RESOURCES = 'Resources'
     REF_DATA = 'reference-data'
     README = 'README.md'
     JSON = '.json'
+    # dictionary
+    DICTIONARY_EXT = '.dictionary'
+    DICTIONARY = 'osdu-spelling' + DICTIONARY_EXT
+    DICTIONARY_NEW_WORDS_EXT = '.new' + DICTIONARY_EXT
+    SPELLING_ERROR_REPORT = 'osdu-spelling-error-report.txt'
     # schema symbols
     ARRAY = '[]'
     NESTED = '.'
     ARRAY_LIST_SEPARATOR = '|'
     # constants to be replaced
-    SRN_NAMESPACE_PREFIX = '{{srn:NAMESPACE}}'
+    SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
     SRN_NAMESPACE_PREFIX_VALUE = SRN_NAMESPACE_PREFIX
     SCHEMA_AUTHORITY_SOURCE = 'osdu:wks'
     SCHEMA_AUTHORITY_SOURCE_VALUE = SCHEMA_AUTHORITY_SOURCE
@@ -57,6 +64,9 @@ class Constants(object):
     RX = '[' + re.escape(''.join(SYMBOLS)) + ']'
     KEEP_ORIGINAL_ID = True
     ADD_ENERGISTICS_PREFIX = True
+    # context
+    CURRENT_ENTITY = ''
+    SPELL = None
 
     def __init__(self):
         value = os.getenv('SRN_NAMESPACE')
@@ -80,6 +90,99 @@ class Constants(object):
         Constants.VALUES_FOR_TAGS = [Constants.SRN_NAMESPACE_PREFIX_VALUE, Constants.SCHEMA_AUTHORITY_SOURCE_VALUE,
                                      Constants.DATA_OWNERS_GROUP_VALUE, Constants.DATA_VIEWERS_GROUP_VALUE,
                                      Constants.ISO_3166_ALPHA_2_CODE_VALUE, Constants.LEGAL_TAG_VALUE]
+        Constants.SPELL = OsduSpellChecker()
+
+
+class Logger(object):
+    SPELLING = list()
+    ERRORS = list()
+
+    def __init__(self):
+        """Static class, no init required"""
+        pass
+
+    @staticmethod
+    def log_spelling(text: str):
+        Logger.SPELLING.append(text)
+
+    @staticmethod
+    def log_error_or_warning(text: str):
+        print(text)
+        Logger.ERRORS.append(text)
+
+    @staticmethod
+    def report(report_spelling=True):
+        print('\n')
+        if len(Logger.SPELLING) > 0:
+            print('\nSpelling mistakes?')
+            print('\n'.join(Logger.SPELLING))
+            path = os.path.join(Constants.RESOURCES, Constants.SPELLING_ERROR_REPORT)
+            with open(path, "w", encoding=Constants.UTF8) as text_file:
+                text_file.write('\n'.join(Logger.SPELLING))
+        elif report_spelling:
+            print('No spelling errors found.')
+        if len(Logger.ERRORS) > 0:
+            print('\nErrors and warnings (summary):')
+            print('\n'.join(Logger.ERRORS))
+        else:
+            print('Success: No Errors or Warnings.')
+
+    @staticmethod
+    def error_abort(error_message: str):
+        Logger.log_error_or_warning(error_message)
+        Logger.report()
+        exit(-1)
+
+
+class OsduSpellChecker(object):
+    SYMBOLS = [',', '.', ';', '[', ']', '{', '}', '(', ')', '-', '_', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
+               "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '–']
+
+    def __init__(self):
+        self.context = ''
+        self.spell = SpellChecker(language='en', case_sensitive=False)
+        self.word_list = set()
+        self.curated_word_list = set()
+        self.dictionary_path = os.path.join(Constants.RESOURCES, Constants.DICTIONARY)
+        self.rx = '[' + re.escape(''.join(self.SYMBOLS)) + ']'
+        if os.path.exists(self.dictionary_path):
+            with open(self.dictionary_path, "r", encoding=Constants.UTF8) as text_file:
+                temp = text_file.read().splitlines()
+                self.word_list = set(temp)
+                self.curated_word_list = sorted(list(self.word_list))
+                self.spell.word_frequency.load_words(self.word_list)
+            with open(self.dictionary_path, "w", encoding=Constants.UTF8) as text_file:
+                text_file.write('\n'.join(self.curated_word_list))
+
+    def check_text(self, text):
+        errors = set()
+        if isinstance(text, str):
+            text = self.__remove_symbols(text)
+            words = text.split()
+            split_words = list()
+            for word in words:
+                split_words.extend(OsduSpellChecker.__camel_case_split(word))
+            errors = self.spell.unknown(split_words)
+            self.word_list.update(errors)
+        return errors
+
+    def __remove_symbols(self, text):
+        return re.sub(self.rx, ' ', text)
+
+    def export(self):
+        new_words = set()
+        for word in self.word_list:
+            if word not in self.curated_word_list:
+                new_words.add(word)
+        new_words = sorted(new_words)
+        new_path = self.dictionary_path.replace(Constants.DICTIONARY_EXT, Constants.DICTIONARY_NEW_WORDS_EXT)
+        with open(new_path, "w", encoding=Constants.UTF8) as text_file:
+            text_file.write('\n'.join(new_words))
+
+    @staticmethod
+    def __camel_case_split(text):
+        words = re.sub(r'((?<=[a-z])[A-Z]|(?<!\A)[A-Z](?=[a-z]))', r' \1', text)
+        return words.split()
 
 
 class WorkbookReader(object):
@@ -148,6 +251,8 @@ class ManifestGenerator(object):
         self.scanner = GitScanner()
         self.data = self.scanner.data
         self.process()
+        Logger.report()
+        Constants.SPELL.export()
         self.report()
 
     def process(self):
@@ -160,6 +265,8 @@ class ManifestGenerator(object):
                 reader = WorkbookReader(file_path=path)
                 if reader.is_ok():
                     self.entity = reader.entity
+                    Constants.CURRENT_ENTITY = reader.entity
+                    Constants.SPELL.context = reader.entity
                     fn = '{}{}'.format(reader.entity, Constants.JSON)
                     m_file = os.path.join(Constants.MANIFESTS, Constants.REF_DATA, fn)
                     self.__create_manifest_records(reader, m_file, date, d[Constants.SHA])
@@ -187,6 +294,7 @@ class ManifestGenerator(object):
                 else:
                     result[key] = value
         ManifestGenerator.__consolidate(result, identity)
+        ManifestGenerator.__check_spelling(result)
         return result
 
     @staticmethod
@@ -200,6 +308,17 @@ class ManifestGenerator(object):
             data[Constants.CODE] = name
         if name is None and code is not None:
             data[Constants.NAME] = code
+
+    @staticmethod
+    def __check_spelling(data: dict):
+        errors = set()
+        for key, value in data.items():
+            if isinstance(value, str):
+                errors.update(Constants.SPELL.check_text(value))
+        if len(errors) > 0:
+            record_id = data.get(Constants.ID, 'No record ID found')
+            Logger.log_spelling(
+                'Proposal {} Spelling [{}]: {}'.format(Constants.SPELL.context, record_id, ', '.join(errors)))
 
     @staticmethod
     def __extract_array_elements(value: str) -> list:
@@ -253,7 +372,7 @@ class ManifestGenerator(object):
         if is_unit and Constants.ADD_ENERGISTICS_PREFIX:
             value = '{}:{}'.format(attr_auth, value)
         elif not Constants.KEEP_ORIGINAL_ID:
-            value = re.sub(Constants.RX, ' ', str(value))  # replace fancy symbols with blanks
+            value = re.sub(Constants.RX, ' ', value)  # replace fancy symbols with blanks
             value = value.replace('–', '-')  # pretty dash to simple dash
             parts = value.split(' ')
             for i, part in enumerate(parts):
@@ -261,7 +380,7 @@ class ManifestGenerator(object):
             value = ''.join(parts)
             if value != candidate:
                 print('{} -> {}'.format(candidate, value))
-        return value
+        return str(value).strip()
 
     def report(self):
         lines = list()

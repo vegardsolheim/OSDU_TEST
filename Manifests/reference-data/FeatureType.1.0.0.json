@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/FeatureType:Base",
+    "id": "{{NAMESPACE}}:reference-data/FeatureType:Base",
     "kind": "osdu:wks:FeatureType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -30,7 +30,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/FeatureType:Top",
+    "id": "{{NAMESPACE}}:reference-data/FeatureType:Top",
     "kind": "osdu:wks:FeatureType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -60,7 +60,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/FeatureType:Fault",
+    "id": "{{NAMESPACE}}:reference-data/FeatureType:Fault",
     "kind": "osdu:wks:FeatureType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -90,7 +90,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/FeatureType:SeaFloor",
+    "id": "{{NAMESPACE}}:reference-data/FeatureType:SeaFloor",
     "kind": "osdu:wks:FeatureType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -120,7 +120,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/FeatureType:Oil/water contact",
+    "id": "{{NAMESPACE}}:reference-data/FeatureType:Oil/water contact",
     "kind": "osdu:wks:FeatureType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -150,7 +150,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/FeatureType:Gas/Water Contact",
+    "id": "{{NAMESPACE}}:reference-data/FeatureType:Gas/Water Contact",
     "kind": "osdu:wks:FeatureType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -180,7 +180,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/FeatureType:Gas/Oil Contact",
+    "id": "{{NAMESPACE}}:reference-data/FeatureType:Gas/Oil Contact",
     "kind": "osdu:wks:FeatureType.1.0.0",
     "groupType": "reference-data",
     "acl": {

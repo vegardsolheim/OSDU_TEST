@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/PropertyFieldRepresentationType:Grid",
+    "id": "{{NAMESPACE}}:reference-data/PropertyFieldRepresentationType:Grid",
     "kind": "osdu:wks:PropertyFieldRepresentationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -30,7 +30,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/PropertyFieldRepresentationType:Mesh",
+    "id": "{{NAMESPACE}}:reference-data/PropertyFieldRepresentationType:Mesh",
     "kind": "osdu:wks:PropertyFieldRepresentationType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -60,7 +60,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/PropertyFieldRepresentationType:Profile",
+    "id": "{{NAMESPACE}}:reference-data/PropertyFieldRepresentationType:Profile",
     "kind": "osdu:wks:PropertyFieldRepresentationType.1.0.0",
     "groupType": "reference-data",
     "acl": {

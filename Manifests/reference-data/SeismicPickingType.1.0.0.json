@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicPickingType:Primary Seed",
+    "id": "{{NAMESPACE}}:reference-data/SeismicPickingType:Primary Seed",
     "kind": "osdu:wks:SeismicPickingType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -29,7 +29,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicPickingType:Interpolated Seed",
+    "id": "{{NAMESPACE}}:reference-data/SeismicPickingType:Interpolated Seed",
     "kind": "osdu:wks:SeismicPickingType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -58,7 +58,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicPickingType:Autotracked",
+    "id": "{{NAMESPACE}}:reference-data/SeismicPickingType:Autotracked",
     "kind": "osdu:wks:SeismicPickingType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -87,7 +87,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicPickingType:Mixed",
+    "id": "{{NAMESPACE}}:reference-data/SeismicPickingType:Mixed",
     "kind": "osdu:wks:SeismicPickingType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -116,7 +116,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicPickingType:Manual",
+    "id": "{{NAMESPACE}}:reference-data/SeismicPickingType:Manual",
     "kind": "osdu:wks:SeismicPickingType.1.0.0",
     "groupType": "reference-data",
     "acl": {

@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ProjectRole:ProjMgr",
+    "id": "{{NAMESPACE}}:reference-data/ProjectRole:ProjMgr",
     "kind": "osdu:wks:ProjectRole.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -30,7 +30,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ProjectRole:PartyChief",
+    "id": "{{NAMESPACE}}:reference-data/ProjectRole:PartyChief",
     "kind": "osdu:wks:ProjectRole.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -60,7 +60,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ProjectRole:ClientRep",
+    "id": "{{NAMESPACE}}:reference-data/ProjectRole:ClientRep",
     "kind": "osdu:wks:ProjectRole.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -90,7 +90,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ProjectRole:SnrObs",
+    "id": "{{NAMESPACE}}:reference-data/ProjectRole:SnrObs",
     "kind": "osdu:wks:ProjectRole.1.0.0",
     "groupType": "reference-data",
     "acl": {

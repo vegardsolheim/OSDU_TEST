@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ContractorType:Record",
+    "id": "{{NAMESPACE}}:reference-data/ContractorType:Record",
     "kind": "osdu:wks:ContractorType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -19,18 +19,18 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-09-29T18:23:11Z",
-    "resourceVersionCreationDateTime": "2020-09-29T18:23:11Z",
-    "source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA e0f7b7c5.",
+    "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
+    "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
+    "source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65.",
     "data": {
       "Name": "Recording",
-      "Description": "Performs data acquistion",
+      "Description": "Performs data acquisition",
       "Code": "Record",
       "ID": "Record"
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ContractorType:LineClear",
+    "id": "{{NAMESPACE}}:reference-data/ContractorType:LineClear",
     "kind": "osdu:wks:ContractorType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -49,9 +49,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-09-29T18:23:11Z",
-    "resourceVersionCreationDateTime": "2020-09-29T18:23:11Z",
-    "source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA e0f7b7c5.",
+    "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
+    "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
+    "source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65.",
     "data": {
       "Name": "Line Clearing",
       "Description": "Prepares onshore swath access",
@@ -60,7 +60,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ContractorType:Position",
+    "id": "{{NAMESPACE}}:reference-data/ContractorType:Position",
     "kind": "osdu:wks:ContractorType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -79,9 +79,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-09-29T18:23:11Z",
-    "resourceVersionCreationDateTime": "2020-09-29T18:23:11Z",
-    "source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA e0f7b7c5.",
+    "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
+    "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
+    "source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65.",
     "data": {
       "Name": "Positioning",
       "Description": "Establishes location of surface equipment",
@@ -90,7 +90,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ContractorType:DataProc",
+    "id": "{{NAMESPACE}}:reference-data/ContractorType:DataProc",
     "kind": "osdu:wks:ContractorType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -109,9 +109,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-09-29T18:23:11Z",
-    "resourceVersionCreationDateTime": "2020-09-29T18:23:11Z",
-    "source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA e0f7b7c5.",
+    "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
+    "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
+    "source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65.",
     "data": {
       "Name": "Data Processing",
       "Description": "Transforms data",

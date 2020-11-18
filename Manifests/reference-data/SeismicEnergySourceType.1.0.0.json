@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicEnergySourceType:Airgun",
+    "id": "{{NAMESPACE}}:reference-data/SeismicEnergySourceType:Airgun",
     "kind": "osdu:wks:SeismicEnergySourceType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -30,7 +30,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicEnergySourceType:Vibroseis",
+    "id": "{{NAMESPACE}}:reference-data/SeismicEnergySourceType:Vibroseis",
     "kind": "osdu:wks:SeismicEnergySourceType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -60,7 +60,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicEnergySourceType:Dynamite",
+    "id": "{{NAMESPACE}}:reference-data/SeismicEnergySourceType:Dynamite",
     "kind": "osdu:wks:SeismicEnergySourceType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -90,7 +90,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicEnergySourceType:Watergun",
+    "id": "{{NAMESPACE}}:reference-data/SeismicEnergySourceType:Watergun",
     "kind": "osdu:wks:SeismicEnergySourceType.1.0.0",
     "groupType": "reference-data",
     "acl": {

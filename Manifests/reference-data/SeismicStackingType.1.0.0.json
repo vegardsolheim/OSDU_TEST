@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicStackingType:Stk",
+    "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:Stk",
     "kind": "osdu:wks:SeismicStackingType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -30,7 +30,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicStackingType:PartStk",
+    "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:PartStk",
     "kind": "osdu:wks:SeismicStackingType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -60,7 +60,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicStackingType:OffStk",
+    "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:OffStk",
     "kind": "osdu:wks:SeismicStackingType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -90,7 +90,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicStackingType:AngStk",
+    "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:AngStk",
     "kind": "osdu:wks:SeismicStackingType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -120,7 +120,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicStackingType:AzmStk",
+    "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:AzmStk",
     "kind": "osdu:wks:SeismicStackingType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -150,7 +150,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicStackingType:DivStk",
+    "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:DivStk",
     "kind": "osdu:wks:SeismicStackingType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -180,7 +180,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/SeismicStackingType:MedStk",
+    "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:MedStk",
     "kind": "osdu:wks:SeismicStackingType.1.0.0",
     "groupType": "reference-data",
     "acl": {

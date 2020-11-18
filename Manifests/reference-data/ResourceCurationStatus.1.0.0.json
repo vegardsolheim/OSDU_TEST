@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ResourceCurationStatus:CREATED",
+    "id": "{{NAMESPACE}}:reference-data/ResourceCurationStatus:CREATED",
     "kind": "osdu:wks:ResourceCurationStatus.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -30,7 +30,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ResourceCurationStatus:CURATING",
+    "id": "{{NAMESPACE}}:reference-data/ResourceCurationStatus:CURATING",
     "kind": "osdu:wks:ResourceCurationStatus.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -60,7 +60,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/ResourceCurationStatus:CURATED",
+    "id": "{{NAMESPACE}}:reference-data/ResourceCurationStatus:CURATED",
     "kind": "osdu:wks:ResourceCurationStatus.1.0.0",
     "groupType": "reference-data",
     "acl": {

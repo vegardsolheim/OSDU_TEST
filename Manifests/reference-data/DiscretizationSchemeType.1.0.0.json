@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/DiscretizationSchemeType:Vertex",
+    "id": "{{NAMESPACE}}:reference-data/DiscretizationSchemeType:Vertex",
     "kind": "osdu:wks:DiscretizationSchemeType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -29,7 +29,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/DiscretizationSchemeType:Center",
+    "id": "{{NAMESPACE}}:reference-data/DiscretizationSchemeType:Center",
     "kind": "osdu:wks:DiscretizationSchemeType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -58,7 +58,7 @@
     }
   },
   {
-    "id": "{{srn:NAMESPACE}}:reference-data/DiscretizationSchemeType:Average",
+    "id": "{{NAMESPACE}}:reference-data/DiscretizationSchemeType:Average",
     "kind": "osdu:wks:DiscretizationSchemeType.1.0.0",
     "groupType": "reference-data",
     "acl": {
