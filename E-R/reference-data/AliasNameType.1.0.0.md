@@ -90,10 +90,10 @@ Name|Description|AttributionAuthority
 -----|-----|-----
 Regulatory Identifier |The identifier assigned and used by the regulatory agency that permitted the facility (e.g. well, wellbore, completion).|OSDU
 Common Name|A common name by which a person, company, or other entity is known.|OSDU
-Subscription Well Name|Well name supplied by subcription organisation. |OSDU
+Subscription Well Name|Well name supplied by subscription organisation. |OSDU
 Lease Identifier|A name usually associated with the lease or block, the leaseholder, or other entity associated with the lease.|OSDU
 Local Language Name|Local Language Name|OSDU
-Preferred Name|Preferreed name assigned by the firm. |OSDU
+Preferred Name|preferred name assigned by the firm. |OSDU
 Regulatory Name|The name assigned and used by the regulatory agency that permitted the facility (e.g. well).|OSDU
 Short Name|-|OSDU
 Unique Identifier|Unique company identifier tagged to an object throughout it&#x27;s lifecycle. (e.g. well, wellbore) |OSDU

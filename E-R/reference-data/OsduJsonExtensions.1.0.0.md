@@ -87,7 +87,7 @@ Status: Authoring
 Name|Description|Code|AttributionAuthority|AttributionRevision
 -----|-----|-----|-----|-----
 x-osdu-license|This JSON tag holds the license statement for the JSON schema as published by OSDU. Scope: Schema.|x-osdu-license|-|-
-x-osdu-frame-of-reference|This JSON tag indicates that a property is subject to frame of reference conversions. The values contain instructions to consumers about what context the property has. The primary cosumer is the normalizer available e.g. via the Storage service. Scope: Property.|x-osdu-frame-of-reference|-|-
+x-osdu-frame-of-reference|This JSON tag indicates that a property is subject to frame of reference conversions. The values contain instructions to consumers about what context the property has. The primary consumer is the normalizer available e.g. via the Storage service. Scope: Property.|x-osdu-frame-of-reference|-|-
 x-osdu-is-derived|This JSON tag indicates that this property is not required to be persisted, i.e. it can be derived e.g. from related records. The primary consumer is the indexer, which can offer a flattened view of properties from different records or computed values. Scope: Property.|x-osdu-is-derived|-|-
 x-osdu-skip-indexing|This JSON tag indicates that a property can be skipped by the indexer. Scope: Property.|x-osdu-skip-indexing|OSDU|R3
 x-osdu-review-status|This JSON tag indicates the schema review status during development time. Scope: Schema.|x-osdu-review-status|OSDU|R3

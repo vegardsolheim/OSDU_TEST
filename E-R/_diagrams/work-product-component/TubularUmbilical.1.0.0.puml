@@ -12,9 +12,16 @@ package "TubularUmbilical.1.0.0 Entity" <<rectangle>>
    class "TubularUmbilical" <<work-product-component>>
    note top of "TubularUmbilical" : Class evaluated\nin this E-R diagram
    abstract class "AbstractWPCGroupType" <<abstract>>
+   class "File" <<file>>
+   "AbstractWPCGroupType" --> "*" "File" : "Files"
+   class "HeaderKeyName" <<reference-data>>
+   "File" --> "*" "HeaderKeyName" : "VectorHeaderMapping.KeyName"
+   class "UnitOfMeasure" <<reference-data>>
+   "File" --> "*" "UnitOfMeasure" : "VectorHeaderMapping.UoM"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    class "ArtefactRole" <<reference-data>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-   class "File" <<file>>
    "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceTypeID"
    "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
    abstract class "AbstractWorkProductComponent" <<abstract>>
@@ -31,6 +38,8 @@ package "TubularUmbilical.1.0.0 Entity" <<rectangle>>
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
    "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
    abstract class "AbstractFeatureCollection" <<abstract>>
@@ -96,16 +105,13 @@ package "TubularUmbilical.1.0.0 Entity" <<rectangle>>
    "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvent"
    abstract class "AbstractFacilitySpecification" <<abstract>>
    "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecification"
-   class "UnitOfMeasure" <<reference-data>>
    "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
-   class "UnitQuantity" <<reference-data>>
-   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    class "Well" <<master-data>>
    "Wellbore" --> "1" "Well" : "WellID"
    "Well" *-- "1" "AbstractFacility" : "allOf"
    "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
    abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
-   "Well" *-- "*" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements"
+   "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
    class "VerticalMeasurementPath" <<reference-data>>
    "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
    class "VerticalMeasurementSource" <<reference-data>>
@@ -116,14 +122,18 @@ package "TubularUmbilical.1.0.0 Entity" <<rectangle>>
    "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
    "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"
-   "Wellbore" *-- "*" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements"
+   "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReason"
+   "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
    "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
    "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
    "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
+   "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   class "GeologicalFormation" <<reference-data>>
+   "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
    class "TubularAssembly" <<work-product-component>>

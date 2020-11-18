@@ -87,7 +87,7 @@ Status: Published
 Name|Description|Code
 -----|-----|-----
 Processing|Created by data processing activity.|Proc
-Acquisition|Created based on nominal acquistion design.|Acq
+Acquisition|Created based on nominal acquisition design.|Acq
 Velocity|Created brom velocity modeling.|Vel
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
