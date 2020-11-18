@@ -11,9 +11,16 @@ package "AbstractWPCGroupType.1.0.0 Entity" <<rectangle>>
 {
    abstract class "AbstractWPCGroupType" <<abstract>>
    note top of "AbstractWPCGroupType" : Class evaluated\nin this E-R diagram
+   class "File" <<file>>
+   "AbstractWPCGroupType" --> "*" "File" : "Files"
+   class "HeaderKeyName" <<reference-data>>
+   "File" --> "*" "HeaderKeyName" : "VectorHeaderMapping.KeyName"
+   class "UnitOfMeasure" <<reference-data>>
+   "File" --> "*" "UnitOfMeasure" : "VectorHeaderMapping.UoM"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    class "ArtefactRole" <<reference-data>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-   class "File" <<file>>
    "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceTypeID"
    "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
 }

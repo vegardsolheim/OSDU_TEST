@@ -19,8 +19,8 @@
           "description": "Wellbore ID",
           "pattern": "^srn:<namespace>:master-data\\/Wellbore:[^:]+:[0-9]*$"
         },
-        "VerticalMeasurementID": {
-          "type": "string",
+        "VerticalMeasurement": {
+          "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
           "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all marker measured depths of the wellbore marker Markers array."
         },
         "Markers": {

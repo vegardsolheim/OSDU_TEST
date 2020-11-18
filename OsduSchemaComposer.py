@@ -370,308 +370,6 @@ class OsduSpellChecker(object):
         return words.split()
 
 
-class ProposalSheet(object):
-    NO_STATE = 'NOT APPROVED!'
-    NO_VERSION = 'NoVersion'
-    IGNORE_PROPERTY = [NO_STATE, 'Rejected', 'Deferred', 'Move', 'Remove']
-
-    def __init__(self, sheet, sheet_name, group_type):
-        self.sheet = sheet
-        self.approval_state = self.NO_STATE
-        if Utility.assert_semantic_version_number(sheet_name):
-            self.sem_version = sheet_name
-        else:
-            self.sem_version = self.NO_VERSION
-        self.entity_type = ''
-        self.group_type = group_type
-        self.headers_obj = dict()
-        self.header_obj_values = dict()
-        self.headers_prp = dict()
-        self.properties = list()
-        self.__read_sheet_header_and_properties()
-
-    def __read_sheet_header_and_properties(self):
-        self.__read_obj_headers()
-        self.__read_prp_headers()
-        self.__assert_headers()
-        self.__read_entity_properties()
-
-    def __read_obj_headers(self):
-        for row in self.sheet.iter_rows():
-            row_no = row[0].row
-            if row_no == ExcelProposalParser.HDR_OBJ_ROW:
-                for cell in row:
-                    if cell.value in ExcelProposalParser.HDR_OBJ:
-                        self.headers_obj[cell.value] = cell.column
-            elif row_no == ExcelProposalParser.HDR_OBJ_ROW + 1:
-                self.__get_obj_properties(row_no)
-            else:
-                return
-
-    def __get_obj_properties(self, row_no):
-        for name, column in self.headers_obj.items():
-            value = self.__get_cell_value_cleaned(column, row_no)
-            self.__check_and_set_value(name, self.header_obj_values, value)
-
-    def __read_prp_headers(self):
-        for row in self.sheet.iter_rows():
-            row_no = row[0].row
-            if row_no == ExcelProposalParser.HDR_PRP_ROW:
-                for cell in row:
-                    if cell.value in ExcelProposalParser.HDR_PRP:
-                        self.headers_prp[cell.value] = cell.column
-            elif row_no > ExcelProposalParser.HDR_PRP_ROW:
-                self.approval_state = self.sheet.cell(ExcelProposalParser.HDR_OBJ_ROW + 1, self.headers_prp[
-                    ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_STS]]).value
-                if not self.approval_state:
-                    self.approval_state = self.NO_STATE
-                return
-
-    def __read_entity_properties(self):
-        for row in self.sheet.iter_rows():
-            row_no = row[0].row
-            if row_no > ExcelProposalParser.HDR_PRP_ROW:
-                prp = dict()
-                for name, column in self.headers_prp.items():
-                    value = self.__get_cell_value_cleaned(column, row_no)
-                    self.__check_and_set_value(name, prp, value)
-                if len(prp) > 0 and ExcelProposalParser.HDR_PRP[0] in prp:
-                    self.__assert_ro_group_type_set(prp)
-                    if self.__add_this_property(prp):
-                        self.properties.append(prp)
-                        self.__inject_array_items_definitions(prp)
-
-    def __add_this_property(self, prp):
-        add = Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION or \
-              prp.get(ExcelProposalParser.STATE, self.NO_STATE) not in self.IGNORE_PROPERTY
-        if add:  # change was approved, now see whether it was removed/moved, then don't add
-            add = prp.get(ExcelProposalParser.ACTION, self.NO_STATE) not in self.IGNORE_PROPERTY
-        return add
-
-    def __get_cell_value_cleaned(self, column, row_no):
-        cell = self.sheet.cell(row_no, column)
-        value = cell.value
-        if cell.font.strike:
-            value = 'strike: {}'.format(value)
-        return value
-
-    def __inject_array_items_definitions(self, prp: dict):
-        name = prp.get(ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_NAM], None)
-        array = prp.get(ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_TYP], '') == Constants.ARRAY
-        item_type = prp.get(ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_FMT], None)
-        if name and array and item_type:
-            p = copy.deepcopy(prp)
-            p[ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_NAM]] = '{}.{}'.format(name, Constants.ITEMS)
-            if item_type == Constants.ITEMS:
-                item_type = 'string'  # this will be a $ref or a relationship schema
-            p[ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_TYP]] = item_type
-            p[ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_FMT]] = 'n/a'
-            p[ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_REQ]] = 'N'  # items are not required.
-            self.properties.append(p)
-
-    @staticmethod
-    def __check_and_set_value(name, prp, value):
-        if isinstance(value, str) and len(value) > 0:
-            prp[name] = value.strip()
-        elif isinstance(value, int) or isinstance(value, float):
-            prp[name] = value
-
-    @staticmethod
-    def __assert_ro_group_type_set(prp):
-        if ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_GRP] not in prp:
-            prp[ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_GRP]] = 'n/a'
-
-    def __assert_headers(self):
-        message = list()
-        group_type = self.header_obj_values.get(ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_GROUP_TYPE], 'None')
-        if group_type != Constants.NESTED and len(ExcelProposalParser.HDR_OBJ) != len(self.headers_obj):
-            message.append(
-                'Not all entity type headers found. Expected: {}'.format(', '.join(ExcelProposalParser.HDR_OBJ)))
-        if len(ExcelProposalParser.HDR_PRP) != len(self.headers_prp):
-            message.append(
-                'Not all property headers found. Expected: {}'.format(', '.join(ExcelProposalParser.HDR_PRP)))
-        if len(message) == 0:
-            message = self.__assert_header_consistency(message)
-        if len(message) > 0:
-            Logger.error_abort('\n'.join(message))
-
-    def __assert_header_consistency(self, message):
-        self.entity_type = self.header_obj_values.get(ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_ENTITY_TYPE],
-                                                      None)
-        if self.entity_type is None:
-            et = 'Missing EntityName'
-            message.append(et)
-        else:
-            et = self.entity_type
-            self.authoring = os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, self.group_type,
-                                          Constants.SCHEMA_FILE_NAME.format(self.entity_type, self.sem_version))
-        if self.sem_version != self.NO_VERSION:
-            if self.header_obj_values.get(ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_VERSION],
-                                          '-') != self.sem_version:
-                message.append('Inconsistent version in Sheet name and Version property')
-            sheet_group_type = self.header_obj_values.get(
-                ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_GROUP_TYPE], 'None')
-            if sheet_group_type.split('/')[0] != self.group_type:
-                message.append('Inconsistent group-type in file path and Group Type cell')
-        elif self.header_obj_values.get(ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_GROUP_TYPE],
-                                        'None') != 'nested':
-            message.append(
-                'Unexpected group-type "{}", expected "nested" '
-                'because the sheet name does not contain a semantic version number.'.format(
-                    et))
-        return message
-
-
-class ProposalRecord(object):
-    def __init__(self, prp, inclusion_validator, spell):
-        self.spell = spell
-        self.inclusion_validator = inclusion_validator
-        if not isinstance(prp, dict):
-            Logger.error_abort('Error: invalid proposal record structure.')
-        self.prp = prp
-        self.title = self.__set_string(ExcelProposalParser.HDR_PRP_TIT)
-        self.name = self.__set_string(ExcelProposalParser.HDR_PRP_NAM)
-        if self.name:
-            self.name = self.name.replace('.Items', '.items')  # added robustness
-            self.item_name = self.name.split('.')[-1]
-        else:
-            self.item_name = None
-        self.type = self.__set_string(ExcelProposalParser.HDR_PRP_TYP, 'none').lower()
-        self.description = self.__set_string(ExcelProposalParser.HDR_PRP_DSC)
-        self.example = self.__set_string(ExcelProposalParser.HDR_PRP_EXP)
-        self.group_type = self.__set_string(ExcelProposalParser.HDR_PRP_GRP)
-        if self.group_type:
-            self.group_type = self.group_type.lower()
-        self.referenced_obj = self.__set_string(ExcelProposalParser.HDR_PRP_RFO)
-        self.referenced_obj_version = self.__set_version_number(ExcelProposalParser.HDR_PRP_ROV)
-        self.referenced_obj_group_type = self.__set_string(ExcelProposalParser.HDR_PRP_GRP)
-        self.constant = self.__set_string(ExcelProposalParser.HDR_PRP_CON)
-        self.is_derived = self.__set_boolean(ExcelProposalParser.HDR_PRP_DRV)
-        self.format = self.__set_string(ExcelProposalParser.HDR_PRP_FMT)
-        self.is_indexed = self.__set_boolean(ExcelProposalParser.HDR_PRP_IDX, True)
-        self.frame_of_reference = self.__set_string(ExcelProposalParser.HDR_PRP_FOR, None)
-        if self.__set_boolean(ExcelProposalParser.HDR_PRP_REQ):
-            self.required = [self.name]
-        else:
-            self.required = []
-        self.__check_spelling()
-
-    def is_valid(self):
-        end = 'End'
-        return self.name != end and self.description != end and self.type != end
-
-    def __check_spelling(self):
-        errors = self.spell.check_text(self.name)
-        errors.update(self.spell.check_text(self.description))
-        errors.update(self.spell.check_text(self.title))
-        if len(errors) > 0:
-            Logger.log_spelling(
-                'Proposal {} Spelling [{}]: {}'.format(self.spell.context, self.name, ', '.join(errors)))
-
-    def __set_boolean(self, idx, default=False):
-        is_set, value = self.is_defined(self.prp, idx)
-        if is_set:
-            return value.strip().lower() == 'y'
-        else:
-            return default
-
-    def __set_string(self, idx, default=None):
-        is_set, value = self.is_defined(self.prp, idx)
-        if is_set:
-            return value
-        else:
-            return default
-
-    def __set_version_number(self, idx, default=None):
-        is_set, value = self.is_defined(self.prp, idx)
-        if is_set and Utility.assert_semantic_version_number(value):
-            return value
-        return default
-
-    def set_record(self, excel_proposal_parser, prp_dict):
-        if isinstance(prp_dict, dict):
-            self.__set_record_json_schema_properties(prp_dict)
-            if self.referenced_obj_group_type == Constants.NESTED:
-                excel_proposal_parser.import_from_sheet(prp_dict, self.referenced_obj)
-            else:
-                if self.type == Constants.ARRAY:
-                    if self.referenced_obj in ExcelProposalParser.PRIMITIVES:
-                        prp_dict[Constants.ITEMS] = {Constants.TYPE: self.referenced_obj}
-                    else:
-                        prp_dict[Constants.ITEMS] = {}
-                        self.create_pattern_or_dollar_ref(schema=prp_dict[Constants.ITEMS])
-                else:
-                    self.create_pattern_or_dollar_ref(schema=prp_dict)
-            return self.required
-
-    def __is_dollar_ref(self) -> bool:
-        return self.referenced_obj_group_type == Constants.ABSTRACT
-
-    def __is_array(self) -> bool:
-        return self.type == Constants.ARRAY
-
-    def __set_record_json_schema_properties(self, prp_dict):
-        if self.constant:
-            prp_dict[Constants.CONST] = self.constant
-        elif not self.__is_array() and self.__is_dollar_ref():
-            self.create_pattern_or_dollar_ref(schema=prp_dict)
-        else:
-            prp_dict[Constants.TYPE] = self.type
-
-        if self.item_name == Constants.ITEMS:  # this is a simple schema definition, skip repetition of decoration
-            return
-        if self.title:
-            prp_dict[Constants.TITLE] = self.title
-        if self.description:
-            prp_dict[Constants.DESCRIPTION] = self.description
-        self.set_record_decorations(prp_dict)
-
-    def set_record_decorations(self, prp_dict: dict):
-        if self.example:
-            prp_dict[Constants.EXAMPLE] = self.example
-        if self.is_derived:
-            prp_dict[Constants.OSDU_DERIVED_TAG] = True
-        if not self.is_indexed:
-            prp_dict[Constants.OSDU_SKIP_INDEXING_TAG] = True
-        if self.frame_of_reference:
-            prp_dict[Constants.OSDU_FOR_TAG] = self.frame_of_reference
-
-    def create_pattern_or_dollar_ref(self, n=None, p=None, prp=None, schema=None):
-        if schema is None:
-            return
-        if n is None:
-            n = self.name
-        if p is None:
-            p = self.prp
-        is_rfo_set, ref_obj = self.is_defined(p, ExcelProposalParser.HDR_PRP_RFO)
-        is_gty_set, ref_gty = self.is_defined(p, ExcelProposalParser.HDR_PRP_GRP)
-        is_rov_set, ref_ver = self.is_defined(p, ExcelProposalParser.HDR_PRP_ROV)
-        if is_rfo_set and is_gty_set:
-            if ref_gty.lower() == Constants.ABSTRACT:
-                if is_rfo_set:
-                    ref_obj = '{}.{}'.format(ref_obj, ref_ver)
-                ref_obj = self.inclusion_validator(n, ref_obj)
-                schema[Constants.D_REF] = Constants.create_dollar_ref(ref_gty.lower(), ref_obj)
-            else:
-                self.__set_item_type_if_unset(schema)
-                schema[Constants.PATTERN] = Constants.create_pattern(ref_gty, ref_obj)
-        if prp is not None:
-            prp[self.name] = schema
-
-    @staticmethod
-    def __set_item_type_if_unset(schema: dict):
-        is_not_const = schema.get(Constants.CONST, '') == ''
-        if is_not_const and Constants.TYPE not in schema:  # declare type as string
-            schema[Constants.TYPE] = Constants.STRING
-
-    @staticmethod
-    def is_defined(prp, idx):
-        value = prp.get(ExcelProposalParser.HDR_PRP[idx], None)
-        if value and value.lower() != 'n/a':
-            return True, value
-        return False, None
-
-
 class ExcelProposalParser(object):
     HDR_OBJ_ROW = 1
     HDR_PRP_ROW = 4
@@ -804,123 +502,37 @@ class ExcelProposalParser(object):
         required = self.__add_properties(obj_prp)
         if len(required) > 0:
             container[Constants.REQUIRED] = required
-        self.__add_arrays(obj_prp)
-
-    def __extract_property_values(self, p):
-        nam = p.get(self.HDR_PRP[self.HDR_PRP_NAM], None)
-        tit = p.get(self.HDR_PRP[self.HDR_PRP_TIT], None)
-        dsc = p.get(self.HDR_PRP[self.HDR_PRP_DSC], None)
-        typ = p.get(self.HDR_PRP[self.HDR_PRP_TYP], 'None').lower()
-        frf = p.get(self.HDR_PRP[self.HDR_PRP_FOR], None)
-        return typ, nam, tit, dsc, frf
 
     def __add_properties(self, prp):
         required = list()
         for p in self.pps.properties:
             proposal = ProposalRecord(p, self.__validate_inclusion, self.spell)
             if proposal.is_valid():
-                array = proposal.type == Constants.ARRAY or '.' in proposal.name
-                if proposal.name and proposal.type in self.PRIMITIVES and not array:
                     schema = dict()
                     required.extend(proposal.set_record(self, schema))
                     prp[proposal.name] = schema
-                elif array:
-                    required.extend(proposal.required)
-                    self.array_prp.append(p)
         return required
 
-    def __add_arrays(self, prp_dict):
-        for p in self.array_prp:
-            t, n, tit, d, frf = self.__extract_property_values(p)
-            nested = self.__is_nested(p)
-            if n and t == Constants.ARRAY:
-                prp_dict[n] = {Constants.TYPE: Constants.ARRAY}
-                if tit:
-                    prp_dict[n][Constants.TITLE] = tit
-                if d:
-                    prp_dict[n][Constants.DESCRIPTION] = d
-                prp_dict[n][Constants.ITEMS] = dict()
-                if nested:
-                    rfo = p[self.HDR_PRP[self.HDR_PRP_RFO]]
-                    prp_dict[n][Constants.ITEMS][Constants.TYPE] = Constants.OBJECT
-                    self.import_from_sheet(prp_dict[n][Constants.ITEMS], rfo)
-                else:
-                    self.__add_array_properties(n, prp_dict[n][Constants.ITEMS])
-                    self.__set_decorations(p, prp_dict[n])
-
-    def __set_decorations(self, p: dict, prp_dict: dict):
-        proposal = ProposalRecord(p, self.__validate_inclusion, self.spell)
-        proposal.set_record_decorations(prp_dict)
-
-    def __is_nested(self, p):
-        if isinstance(p, ProposalRecord):
-            nested = p.group_type == Constants.NESTED
-        else:
-            nested = p[self.HDR_PRP[self.HDR_PRP_GRP]] == Constants.NESTED
-        return nested
-
-    def import_from_sheet(self, prp_dict, rfo):
+    def import_from_sheet(self, prp_dict: dict, rfo: str):
         if rfo in self.named_objects:
             pps = self.named_objects[rfo]
             for p in pps.properties:
-                self.__add_nested_array_members(p, prp_dict)
+                self.__add_nested_member(p, prp_dict)
 
-    def __add_array_properties(self, name, prp_dict):
-        prefix = '{}.{}'.format(name, Constants.ITEMS)
-        for p in self.pps.properties:
-            self.__add_array_member(prefix, p, prp_dict)
-
-    def __add_nested_array_members(self, p, prp_dict):
+    def __add_nested_member(self, p, prp_dict):
         self.spell.context = self.current_workbook
         proposal = ProposalRecord(p, self.__validate_inclusion, self.spell)
         properties = prp_dict.get(Constants.PROPERTIES, dict())
         if proposal.is_valid() and proposal.name:
-            self.__create_array_item_property_member(properties, proposal, prp_dict)
+            self.__create_nested_member(properties, proposal, prp_dict)
 
-    def __add_array_member(self, prefix, p, prp_dict):
-        proposal = ProposalRecord(p, self.__validate_inclusion, self.spell)
-        if proposal.is_valid() and proposal.name and (prefix in proposal.name or proposal.name in prefix):
-            if proposal.type in self.PRIMITIVES:
-                properties = prp_dict.get(Constants.PROPERTIES, dict())
-                if proposal.type == Constants.OBJECT \
-                        or proposal.item_name == Constants.ITEMS:  # nested object or simple item
-                    self.__create_array_item_type(p, properties, proposal, prp_dict)
-                else:
-                    self.__create_array_item_property_member(properties, proposal, prp_dict)
-            elif proposal.type == Constants.ARRAY:
-                proposal.create_pattern_or_dollar_ref(proposal.item_name, p, None, prp_dict)
-
-    def __create_array_item_property_member(self, properties, proposal, prp_dict):
+    def __create_nested_member(self, properties: dict, proposal, prp_dict: dict):
         prp_dict[Constants.PROPERTIES] = properties
         required = prp_dict.get(Constants.REQUIRED, list())
-        if proposal.item_name == Constants.ITEMS:
-            name = '.'.join(proposal.name.split('.')[:-1])
-            array_parent = properties.get(name, dict()).get(Constants.ITEMS, dict())
-            required.extend(proposal.set_record(self, array_parent))
-            return
-        else:
-            prp_dict[Constants.PROPERTIES][proposal.item_name] = dict()
-        if self.__is_nested(proposal):
-            rfo = proposal.referenced_obj
-            prp_dict[Constants.PROPERTIES][proposal.item_name] = {Constants.TYPE: 'object'}
-            if proposal.title:
-                prp_dict[Constants.PROPERTIES][proposal.item_name][Constants.TITLE] = proposal.title
-            if proposal.description:
-                prp_dict[Constants.PROPERTIES][proposal.item_name][Constants.DESCRIPTION] = proposal.description
-            prp_dict[Constants.PROPERTIES][proposal.item_name][Constants.PROPERTIES] = dict()
-            self.import_from_sheet(prp_dict[Constants.PROPERTIES][proposal.item_name], rfo)
-        else:
-            required.extend(proposal.set_record(self, prp_dict[Constants.PROPERTIES][proposal.item_name]))
+        prp_dict[Constants.PROPERTIES][proposal.name] = dict()
+        required.extend(proposal.set_record(self, prp_dict[Constants.PROPERTIES][proposal.name]))
         if len(required) > 0:
             prp_dict[Constants.REQUIRED] = required
-
-    @staticmethod
-    def __create_array_item_type(p, properties, proposal, prp_dict):
-        prp_dict[Constants.TYPE] = proposal.type
-        if proposal.type == Constants.OBJECT:
-            prp_dict[Constants.PROPERTIES] = properties
-        else:
-            proposal.create_pattern_or_dollar_ref(proposal.item_name, p, None, prp_dict)
 
     def __validate_inclusion(self, name, entity_type):
         if '.' not in entity_type:
@@ -985,7 +597,7 @@ class ExcelProposalParser(object):
         del scratch[key]
         return scratch
 
-    def __create_group_type_common_schema(self, sheet_group_type):
+    def __create_group_type_common_schema(self, sheet_group_type: str):
         all_of = self.__default_all_of(sheet_group_type)
         extra_all_of = self.__find_all_of()
         for extra in extra_all_of:
@@ -1003,7 +615,7 @@ class ExcelProposalParser(object):
             return self.schema[Constants.ALL_OF][-1], self.schema[Constants.ALL_OF][-1][Constants.PROPERTIES]
 
     @staticmethod
-    def __default_all_of(sheet_group_type):
+    def __default_all_of(sheet_group_type: str):
         group_type = sheet_group_type.split('/')[0]
         sub_type = sheet_group_type.split('/')[-1]
         all_of = list()
@@ -1034,6 +646,294 @@ class ExcelProposalParser(object):
         for record in to_delete:
             self.pps.properties.remove(record)
         return all_of
+
+
+class ProposalSheet(object):
+    NO_STATE = 'NOT APPROVED!'
+    NO_VERSION = 'NoVersion'
+    IGNORE_PROPERTY = [NO_STATE, 'Rejected', 'Deferred', 'Move', 'Remove']
+
+    def __init__(self, sheet, sheet_name, group_type):
+        self.sheet = sheet
+        self.approval_state = self.NO_STATE
+        if Utility.assert_semantic_version_number(sheet_name):
+            self.sem_version = sheet_name
+        else:
+            self.sem_version = self.NO_VERSION
+        self.entity_type = ''
+        self.group_type = group_type
+        self.headers_obj = dict()
+        self.header_obj_values = dict()
+        self.headers_prp = dict()
+        self.properties = list()
+        self.__read_sheet_header_and_properties()
+
+    def __read_sheet_header_and_properties(self):
+        self.__read_obj_headers()
+        self.__read_prp_headers()
+        self.__assert_headers()
+        self.__read_entity_properties()
+
+    def __read_obj_headers(self):
+        for row in self.sheet.iter_rows():
+            row_no = row[0].row
+            if row_no == ExcelProposalParser.HDR_OBJ_ROW:
+                for cell in row:
+                    if cell.value in ExcelProposalParser.HDR_OBJ:
+                        self.headers_obj[cell.value] = cell.column
+            elif row_no == ExcelProposalParser.HDR_OBJ_ROW + 1:
+                self.__get_obj_properties(row_no)
+            else:
+                return
+
+    def __get_obj_properties(self, row_no):
+        for name, column in self.headers_obj.items():
+            value = self.__get_cell_value_cleaned(column, row_no)
+            self.__check_and_set_value(name, self.header_obj_values, value)
+
+    def __read_prp_headers(self):
+        for row in self.sheet.iter_rows():
+            row_no = row[0].row
+            if row_no == ExcelProposalParser.HDR_PRP_ROW:
+                for cell in row:
+                    if cell.value in ExcelProposalParser.HDR_PRP:
+                        self.headers_prp[cell.value] = cell.column
+            elif row_no > ExcelProposalParser.HDR_PRP_ROW:
+                self.approval_state = self.sheet.cell(ExcelProposalParser.HDR_OBJ_ROW + 1, self.headers_prp[
+                    ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_STS]]).value
+                if not self.approval_state:
+                    self.approval_state = self.NO_STATE
+                return
+
+    def __read_entity_properties(self):
+        for row in self.sheet.iter_rows():
+            row_no = row[0].row
+            if row_no > ExcelProposalParser.HDR_PRP_ROW:
+                prp = dict()
+                for name, column in self.headers_prp.items():
+                    value = self.__get_cell_value_cleaned(column, row_no)
+                    self.__check_and_set_value(name, prp, value)
+                if len(prp) > 0 and ExcelProposalParser.HDR_PRP[0] in prp:
+                    self.__assert_ro_group_type_set(prp)
+                    if self.__add_this_property(prp):
+                        self.properties.append(prp)
+
+    def __add_this_property(self, prp):
+        add = Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION or \
+              prp.get(ExcelProposalParser.STATE, self.NO_STATE) not in self.IGNORE_PROPERTY
+        if add:  # change was approved, now see whether it was removed/moved, then don't add
+            add = prp.get(ExcelProposalParser.ACTION, self.NO_STATE) not in self.IGNORE_PROPERTY
+        return add
+
+    def __get_cell_value_cleaned(self, column, row_no):
+        cell = self.sheet.cell(row_no, column)
+        value = cell.value
+        if cell.font.strike:
+            value = 'strike: {}'.format(value)
+        return value
+
+    @staticmethod
+    def __check_and_set_value(name, prp, value):
+        if isinstance(value, str) and len(value) > 0:
+            prp[name] = value.strip()
+        elif isinstance(value, int) or isinstance(value, float):
+            prp[name] = value
+
+    @staticmethod
+    def __assert_ro_group_type_set(prp):
+        if ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_GRP] not in prp:
+            prp[ExcelProposalParser.HDR_PRP[ExcelProposalParser.HDR_PRP_GRP]] = 'n/a'
+
+    def __assert_headers(self):
+        message = list()
+        group_type = self.header_obj_values.get(ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_GROUP_TYPE], 'None')
+        if group_type != Constants.NESTED and len(ExcelProposalParser.HDR_OBJ) != len(self.headers_obj):
+            message.append(
+                'Not all entity type headers found. Expected: {}'.format(', '.join(ExcelProposalParser.HDR_OBJ)))
+        if len(ExcelProposalParser.HDR_PRP) != len(self.headers_prp):
+            message.append(
+                'Not all property headers found. Expected: {}'.format(', '.join(ExcelProposalParser.HDR_PRP)))
+        if len(message) == 0:
+            message = self.__assert_header_consistency(message)
+        if len(message) > 0:
+            Logger.error_abort('\n'.join(message))
+
+    def __assert_header_consistency(self, message):
+        self.entity_type = self.header_obj_values.get(ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_ENTITY_TYPE],
+                                                      None)
+        if self.entity_type is None:
+            et = 'Missing EntityName'
+            message.append(et)
+        else:
+            et = self.entity_type
+            self.authoring = os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, self.group_type,
+                                          Constants.SCHEMA_FILE_NAME.format(self.entity_type, self.sem_version))
+        if self.sem_version != self.NO_VERSION:
+            if self.header_obj_values.get(ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_VERSION],
+                                          '-') != self.sem_version:
+                message.append('Inconsistent version in Sheet name and Version property')
+            sheet_group_type = self.header_obj_values.get(
+                ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_GROUP_TYPE], 'None')
+            if sheet_group_type.split('/')[0] != self.group_type:
+                message.append('Inconsistent group-type in file path and Group Type cell')
+        elif self.header_obj_values.get(ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_GROUP_TYPE],
+                                        'None') != 'nested':
+            message.append(
+                'Unexpected group-type "{}", expected "nested" '
+                'because the sheet name does not contain a semantic version number.'.format(
+                    et))
+        return message
+
+
+class ProposalRecord(object):
+    def __init__(self, prp: dict, inclusion_validator, spell: OsduSpellChecker):
+        self.spell = spell
+        self.inclusion_validator = inclusion_validator
+        self.prp = prp
+        self.title = self.__set_string(ExcelProposalParser.HDR_PRP_TIT)
+        self.name = self.__set_string(ExcelProposalParser.HDR_PRP_NAM)
+        if self.name is None:
+            Logger.error_abort('Error: empty property name.')
+        self.type = self.__set_string(ExcelProposalParser.HDR_PRP_TYP, 'none').lower()
+        self.description = self.__set_string(ExcelProposalParser.HDR_PRP_DSC)
+        self.example = self.__set_string(ExcelProposalParser.HDR_PRP_EXP)
+        self.group_type = self.__set_string(ExcelProposalParser.HDR_PRP_GRP)
+        if self.group_type:
+            self.group_type = self.group_type.lower()
+        self.referenced_obj = self.__set_string(ExcelProposalParser.HDR_PRP_RFO)
+        self.referenced_obj_version = self.__set_version_number(ExcelProposalParser.HDR_PRP_ROV)
+        self.referenced_obj_group_type = self.__set_string(ExcelProposalParser.HDR_PRP_GRP)
+        self.constant = self.__set_string(ExcelProposalParser.HDR_PRP_CON)
+        self.is_derived = self.__set_boolean(ExcelProposalParser.HDR_PRP_DRV)
+        self.format = self.__set_string(ExcelProposalParser.HDR_PRP_FMT)
+        self.is_indexed = self.__set_boolean(ExcelProposalParser.HDR_PRP_IDX, True)
+        self.frame_of_reference = self.__set_string(ExcelProposalParser.HDR_PRP_FOR, None)
+        if self.__set_boolean(ExcelProposalParser.HDR_PRP_REQ):
+            self.required = [self.name]
+        else:
+            self.required = []
+        self.__check_spelling()
+
+    def is_valid(self):
+        end = 'End'
+        return self.name != end and self.description != end and self.type != end
+
+    def __check_spelling(self):
+        errors = self.spell.check_text(self.name)
+        errors.update(self.spell.check_text(self.description))
+        errors.update(self.spell.check_text(self.title))
+        if len(errors) > 0:
+            Logger.log_spelling(
+                'Proposal {} Spelling [{}]: {}'.format(self.spell.context, self.name, ', '.join(errors)))
+
+    def __set_boolean(self, idx, default=False):
+        is_set, value = self.is_defined(self.prp, idx)
+        if is_set:
+            return value.strip().lower() == 'y'
+        else:
+            return default
+
+    def __set_string(self, idx, default=None):
+        is_set, value = self.is_defined(self.prp, idx)
+        if is_set:
+            return value
+        else:
+            return default
+
+    def __set_version_number(self, idx, default=None):
+        is_set, value = self.is_defined(self.prp, idx)
+        if is_set and Utility.assert_semantic_version_number(value):
+            return value
+        return default
+
+    def set_record(self, excel_proposal_parser: ExcelProposalParser, prp_dict: dict):
+        if isinstance(prp_dict, dict):
+            self.__set_record_json_schema_properties(prp_dict)
+            if self.referenced_obj_group_type == Constants.NESTED:
+                self.__add_nested_structure(excel_proposal_parser, prp_dict)
+            else:
+                if self.type == Constants.ARRAY:
+                    if self.referenced_obj in ExcelProposalParser.PRIMITIVES:
+                        prp_dict[Constants.ITEMS] = {Constants.TYPE: self.referenced_obj}
+                    else:
+                        prp_dict[Constants.ITEMS] = {}
+                        self.create_pattern_or_dollar_ref(schema=prp_dict[Constants.ITEMS])
+                else:
+                    self.create_pattern_or_dollar_ref(schema=prp_dict)
+            return self.required
+
+    def __add_nested_structure(self, excel_proposal_parser: ExcelProposalParser, prp_dict: dict):
+        target = prp_dict
+        if self.type == Constants.ARRAY:
+            prp_dict[Constants.TYPE] = self.type
+            prp_dict[Constants.ITEMS] = {Constants.TYPE: Constants.OBJECT}
+            target = prp_dict[Constants.ITEMS]
+        excel_proposal_parser.import_from_sheet(target, self.referenced_obj)
+
+    def __is_dollar_ref(self) -> bool:
+        return self.referenced_obj_group_type == Constants.ABSTRACT
+
+    def __is_array(self) -> bool:
+        return self.type == Constants.ARRAY
+
+    def __set_record_json_schema_properties(self, prp_dict: dict):
+        if self.constant:
+            prp_dict[Constants.CONST] = self.constant
+        elif not self.__is_array() and self.__is_dollar_ref():
+            self.create_pattern_or_dollar_ref(schema=prp_dict)
+        else:
+            prp_dict[Constants.TYPE] = self.type
+
+        if self.title:
+            prp_dict[Constants.TITLE] = self.title
+        if self.description:
+            prp_dict[Constants.DESCRIPTION] = self.description
+        self.set_record_decorations(prp_dict)
+
+    def set_record_decorations(self, prp_dict: dict):
+        if self.example:
+            prp_dict[Constants.EXAMPLE] = self.example
+        if self.is_derived:
+            prp_dict[Constants.OSDU_DERIVED_TAG] = True
+        if not self.is_indexed:
+            prp_dict[Constants.OSDU_SKIP_INDEXING_TAG] = True
+        if self.frame_of_reference:
+            prp_dict[Constants.OSDU_FOR_TAG] = self.frame_of_reference
+
+    def create_pattern_or_dollar_ref(self, n=None, p=None, prp=None, schema=None):
+        if schema is None:
+            return
+        if n is None:
+            n = self.name
+        if p is None:
+            p = self.prp
+        is_rfo_set, ref_obj = self.is_defined(p, ExcelProposalParser.HDR_PRP_RFO)
+        is_gty_set, ref_gty = self.is_defined(p, ExcelProposalParser.HDR_PRP_GRP)
+        is_rov_set, ref_ver = self.is_defined(p, ExcelProposalParser.HDR_PRP_ROV)
+        if is_rfo_set and is_gty_set:
+            if ref_gty.lower() == Constants.ABSTRACT:
+                if is_rfo_set:
+                    ref_obj = '{}.{}'.format(ref_obj, ref_ver)
+                ref_obj = self.inclusion_validator(n, ref_obj)
+                schema[Constants.D_REF] = Constants.create_dollar_ref(ref_gty.lower(), ref_obj)
+            else:
+                self.__set_item_type_if_unset(schema)
+                schema[Constants.PATTERN] = Constants.create_pattern(ref_gty, ref_obj)
+        if prp is not None:
+            prp[self.name] = schema
+
+    @staticmethod
+    def __set_item_type_if_unset(schema: dict):
+        is_not_const = schema.get(Constants.CONST, '') == ''
+        if is_not_const and Constants.TYPE not in schema:  # declare type as string
+            schema[Constants.TYPE] = Constants.STRING
+
+    @staticmethod
+    def is_defined(prp, idx):
+        value = prp.get(ExcelProposalParser.HDR_PRP[idx], None)
+        if value is not None and str(value).lower() != 'n/a':
+            return True, value
+        return False, None
 
 
 class OsduSchemaComposer(object):
@@ -1083,7 +983,7 @@ class OsduSchemaComposer(object):
             if not self.entity_info.is_ok():
                 Logger.error_abort('Essential properties are missing in the schema: {}'.format(path))
             if self.__chase_dependencies():
-                if self.entity_info.entity_type.startswith('Abstract'):
+                if self.entity_info.entity_type.startswith('Abstract') or self.entity_info.group_type == 'abstract':
                     self.__customize_abstract()
                 else:
                     self.__customize()
@@ -1174,8 +1074,8 @@ class OsduSchemaComposer(object):
                             Constants.TYPE_MANIFESTS.format(type_version))
         # provide a decent sorting in the array by group-type and name
         self.type_manifests = sorted(self.type_manifests,
-                                     key=lambda x: x[Constants.SYS_DATA][grp_type_constant] +
-                                                   x[Constants.SYS_DATA]['Name'])
+                                     key=lambda x: x[Constants.SYS_DATA][grp_type_constant] + x[Constants.SYS_DATA][
+                                         'Name'])
         Utility.save_json(self.type_manifests, path)
         print('Generated {}'.format(path))
 
@@ -1308,16 +1208,19 @@ class OsduSchemaComposer(object):
         if isinstance(raw, dict):
             if Constants.D_REF in raw:
                 self.__process_d_ref(cardinality, my_dependencies, my_relations, raw, root)
-            elif Constants.PATTERN in raw and root.lower().endswith('id'):
-                if not root.endswith('ID'):
-                    Logger.log_error_or_warning(
-                        'Warning: Non OSDU standard, property should end with ID: {}'.format(root))
+            elif self.__is_relationship(raw):
                 self.__process_pattern(cardinality, my_relations, raw, root)
             else:
                 self.__process_items_and_properties(array, my_dependencies, my_relations, raw, root)
         elif isinstance(raw, list):
             for item in raw:
                 self.__process(item, my_dependencies, my_relations, root, array=array and root == 'oneOf')
+
+    @staticmethod
+    def __is_relationship(raw: dict) -> bool:
+        pattern = raw.get(Constants.PATTERN)
+        result = pattern is not None and pattern.startswith(Constants.SRN_NAMESPACE_PREFIX_P)
+        return result
 
     def __process_items_and_properties(self, array, my_dependencies, my_relations, raw, root):
         for key, value in raw.items():
@@ -1335,6 +1238,10 @@ class OsduSchemaComposer(object):
                            array or self.__is_array(value) or key == Constants.ITEMS)
 
     def __process_pattern(self, cardinality, my_relations, raw, root):
+        typ = raw.get(Constants.TYPE)
+        if typ is None or typ != Constants.STRING:
+            Logger.log_error_or_warning('Error: missing or non-string type for entity {}, relation property {}.'.format(
+                self.entity_info.entity_type, root))
         group, entities = self.__entity_from_pattern(raw[Constants.PATTERN])
         if group is None and entities is None:
             Logger.error_abort(
@@ -1535,13 +1442,13 @@ class OsduSchemaComposer(object):
             group_path = path.split('/')[-2]
             if entity_id != entity_path:
                 Logger.log_error_or_warning('Warning: inconsistent entity name in $id ({}) and file name ({}). '
-                                            'The generated schema will use the file name derived entity.'.format(
-                    entity_id, entity_path))
+                                            'The generated schema will use the file name derived '
+                                            'entity.'.format(entity_id, entity_path))
             ei.entity_type = entity_path.split('.')[0]
             if group_id != group_path:
                 Logger.log_error_or_warning('Warning: inconsistent group name in $id ({}) and file name({}). '
-                                            'The generated schema will use the file name derived group.'.format(
-                    group_id, group_path))
+                                            'The generated schema will use the file name derived '
+                                            'group.'.format(group_id, group_path))
             ei.group_type = group_path
             ei.group_type_folder = group_path
             versions = entity_path.split('.')

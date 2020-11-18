@@ -113,17 +113,17 @@
         },
         "TubularComponentBoxPinConfigID": {
           "description": "ID of Reference Object for type of collar used to couple the tubular with another tubing string.",
-          "type": "number",
+          "type": "string",
           "pattern": "^srn:<namespace>:reference-data\\/TubularComponentPinBoxType:[^:]+:[0-9]*$"
         },
         "TubularComponentTopConnectionTypeID": {
           "description": "Id of the Top Connection Type",
-          "type": "number",
+          "type": "string",
           "pattern": "^srn:<namespace>:reference-data\\/TubularComponentConnectionType:[^:]+:[0-9]*$"
         },
         "TubularComponentBottomConnectionTypeID": {
           "description": "Id of the Bottom Connection Type",
-          "type": "number",
+          "type": "string",
           "pattern": "^srn:<namespace>:reference-data\\/TubularComponentConnectionType:[^:]+:[0-9]*$"
         },
         "TubularComponentTopMD": {

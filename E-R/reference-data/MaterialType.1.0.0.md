@@ -68,12 +68,66 @@ data.NameAlias[].DefinitionOrganisationID &rarr; [Organisation](../master-data/O
 data.NameAlias[].EffectiveDateTime|[AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.NameAlias[].TerminationDateTime|[AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.ID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Id|Surrogate key to uniquely identify an instance in a domain list.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-data.InactiveIndicator|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|boolean|optional|Inactive Indicator|This is set to T (True) if the instance is no longer in use.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+data.InactiveIndicator|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|boolean|optional|Inactive Indicator|By default reference values are considered as 'active'. An absent 'InactiveIndicator' property value means the reference value is in active use. When 'InactiveIndicator' is set true the reverence value is no longer in use and should no longer be offered as a choice.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.Description|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Description|The text which describes a NAME TYPE in detail.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Code|The abbreviation or mnemonic for a reference type if defined. Example: WELL and WLBR.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|0|(No example)
 data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for MaterialType.1.0.0
+
+
+Status: Authoring
+
+
+Name|AttributionAuthority|Comment
+-----|-----|-----
+STEEL|OSDU|TubularComponent Value
+BRASS|OSDU|TubularComponent Value
+MONEL|OSDU|TubularComponent Value
+STAINLESS STEEL|OSDU|TubularComponent Value
+2535 25Cr32Ni3Mo|OSDU|TubularComponent Value
+Super 13Cr5Ni1Mo|OSDU|TubularComponent Value
+9Cr L80, Casing &amp; Tubing|OSDU|TubularComponent Value
+Steel, Drill Collar|OSDU|TubularComponent Value
+Super 13Cr4Ni1Mo|OSDU|TubularComponent Value
+Alloy 25, Drill Collar|OSDU|TubularComponent Value
+Alloy 28 27Cr31Ni4Mo|OSDU|TubularComponent Value
+13Cr1Ni|OSDU|TubularComponent Value
+Super Duplex 26Cr6Ni3Mo|OSDU|TubularComponent Value
+Super Duplex 25Cr7Ni4Mo|OSDU|TubularComponent Value
+Steel, Line Pipe ASTM|OSDU|TubularComponent Value
+Steel, Casing &amp; Tubing|OSDU|TubularComponent Value
+Steel, Drill Pipe|OSDU|TubularComponent Value
+Steel, Line Pipe|OSDU|TubularComponent Value
+Steel, Coiled Tubing|OSDU|TubularComponent Value
+15-15LC, Drill Collar|OSDU|TubularComponent Value
+15-15LC,|OSDU|TubularComponent Value
+CRA C-276 15Cr60Ni16Mo|OSDU|TubularComponent Value
+13Cr L80, Casing &amp; Tubing|OSDU|TubularComponent Value
+Steel, Low Alloy Steel|OSDU|TubularComponent Value
+13Cr|OSDU|TubularComponent Value
+Duplex 25Cr7Ni3Mo|OSDU|TubularComponent Value
+Super 13Cr5Ni2Mo|OSDU|TubularComponent Value
+Super 13Cr5Ni3Mo|OSDU|TubularComponent Value
+Duplex 22Cr5Ni3Mo|OSDU|TubularComponent Value
+2035 22Cr35Ni4Mo|OSDU|TubularComponent Value
+2550 25Cr50Ni6Mo|OSDU|TubularComponent Value
+825 21Cr42Ni3Mo|OSDU|TubularComponent Value
+G3 22Cr50Ni7Mo|OSDU|TubularComponent Value
+9Cr1Mo|OSDU|TubularComponent Value
+CS|OSDU|TubularComponent Value
+SST|OSDU|TubularComponent Value
+718|OSDU|TubularComponent Value
+925|OSDU|TubularComponent Value
+17-4 PH|OSDU|TubularComponent Value
+4140|OSDU|TubularComponent Value
+42Cr4Mo|OSDU|TubularComponent Value
+4140-110|OSDU|TubularComponent Value
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

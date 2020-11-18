@@ -22,7 +22,8 @@
       "type": "string"
     },
     "InactiveIndicator": {
-      "description": "This is set to T (True) if the instance is no longer in use.",
+      "title": "Inactive Indicator",
+      "description": "By default reference values are considered as 'active'. An absent 'InactiveIndicator' property value means the reference value is in active use. When 'InactiveIndicator' is set true the reverence value is no longer in use and should no longer be offered as a choice.",
       "type": "boolean"
     },
     "Description": {

@@ -85,6 +85,7 @@ data.VectorHeaderMapping[].ScalarOverride| |number|optional|Scalar Override|Scal
 
 Usage Kind|Target Entity|Target Property|Cardinality
 -----|-----|-----|-----
+referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Files | many (as array)
 referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts.ResourceTypeID | many (as array)
 referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts.ResourceID | many (as array)
 referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | TraceRelationFileID | one
