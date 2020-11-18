@@ -508,9 +508,9 @@ class ExcelProposalParser(object):
         for p in self.pps.properties:
             proposal = ProposalRecord(p, self.__validate_inclusion, self.spell)
             if proposal.is_valid():
-                    schema = dict()
-                    required.extend(proposal.set_record(self, schema))
-                    prp[proposal.name] = schema
+                schema = dict()
+                required.extend(proposal.set_record(self, schema))
+                prp[proposal.name] = schema
         return required
 
     def import_from_sheet(self, prp_dict: dict, rfo: str):
@@ -898,13 +898,31 @@ class ProposalRecord(object):
 
     def set_record_decorations(self, prp_dict: dict):
         if self.example:
-            prp_dict[Constants.EXAMPLE] = self.example
+            prp_dict[Constants.EXAMPLE] = self.__type_adapt_example(self.example)
         if self.is_derived:
             prp_dict[Constants.OSDU_DERIVED_TAG] = True
         if not self.is_indexed:
             prp_dict[Constants.OSDU_SKIP_INDEXING_TAG] = True
         if self.frame_of_reference:
             prp_dict[Constants.OSDU_FOR_TAG] = self.frame_of_reference
+
+    def __type_adapt_example(self, in_example):
+        example = in_example
+        if isinstance(example, str):
+            example = example.strip()
+            if self.type in [Constants.OBJECT, Constants.ARRAY]:
+                try:
+                    o = json.loads(example.replace('_x000D_', ''), encoding=Constants.UTF8)
+                    return o
+                except json.decoder.JSONDecodeError:
+                    pass
+            elif self.type == 'number':
+                return float(example)
+            elif self.type == 'integer':
+                return int(example)
+            elif self.type == 'boolean':
+                return bool(example)
+        return example
 
     def create_pattern_or_dollar_ref(self, n=None, p=None, prp=None, schema=None):
         if schema is None:
