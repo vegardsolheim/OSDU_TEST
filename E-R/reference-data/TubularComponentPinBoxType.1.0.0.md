@@ -82,7 +82,7 @@ data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractRefer
 
 Usage Kind|Target Entity|Target Property|Cardinality
 -----|-----|-----|-----
-referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentPinBoxTypeID | one
+referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentBoxPinConfigID | one
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

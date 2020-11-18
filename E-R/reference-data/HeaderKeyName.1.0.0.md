@@ -108,8 +108,8 @@ SRCELEV|Source ground elevation
 SRCZ|Source depth
 RECWATERZ|Receiver water depth
 SRCWATERZ|Source water depth
-DATUMELEVSRC|Elevation of vertical datum at source, referenced to geodetic dataum of CRS
-DATUMELEVREC|Elevation of vertical datum at receiver, referenced to geodetic dataum of CRS
+DATUMELEVSRC|Elevation of vertical datum at source, referenced to geodetic datum of CRS
+DATUMELEVREC|Elevation of vertical datum at receiver, referenced to geodetic datum of CRS
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
