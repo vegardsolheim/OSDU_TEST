@@ -140,6 +140,7 @@ data.VesselNames[]| |string|optional|Vessel Names|List of names of the seismic a
 
 Usage Kind|Target Entity|Target Property|Cardinality
 -----|-----|-----|-----
+referred to by | [SeismicProcessingProject.1.0.0](SeismicProcessingProject.1.0.0.md) | SeismicAcquisitionProjects | many (as array)
 referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | PrincipalAcquisitionProjectID | one
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

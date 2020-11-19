@@ -30,6 +30,11 @@ package "AbstractFacility.1.0.0 Entity" <<rectangle>>
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   class "UnitOfMeasure" <<reference-data>>
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
    "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
    abstract class "AbstractFeatureCollection" <<abstract>>
@@ -69,10 +74,7 @@ package "AbstractFacility.1.0.0 Entity" <<rectangle>>
    abstract class "AbstractFacilityState" <<abstract>>
    abstract class "AbstractFacilityEvent" <<abstract>>
    abstract class "AbstractFacilitySpecification" <<abstract>>
-   class "UnitOfMeasure" <<reference-data>>
    "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
-   class "UnitQuantity" <<reference-data>>
-   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperator"
    "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
    "AbstractFacility" *-- "*" "AbstractSpatialLocation" : "SpatialLocation"

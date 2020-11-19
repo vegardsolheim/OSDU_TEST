@@ -12,9 +12,16 @@ package "SeismicLineGeometry.1.0.0 Entity" <<rectangle>>
    class "SeismicLineGeometry" <<work-product-component>>
    note top of "SeismicLineGeometry" : Class evaluated\nin this E-R diagram
    abstract class "AbstractWPCGroupType" <<abstract>>
+   class "File" <<file>>
+   "AbstractWPCGroupType" --> "*" "File" : "Files"
+   class "HeaderKeyName" <<reference-data>>
+   "File" --> "*" "HeaderKeyName" : "VectorHeaderMapping.KeyName"
+   class "UnitOfMeasure" <<reference-data>>
+   "File" --> "*" "UnitOfMeasure" : "VectorHeaderMapping.UoM"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    class "ArtefactRole" <<reference-data>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-   class "File" <<file>>
    "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceTypeID"
    "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
    abstract class "AbstractWorkProductComponent" <<abstract>>
@@ -31,6 +38,8 @@ package "SeismicLineGeometry.1.0.0 Entity" <<rectangle>>
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
    "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
    abstract class "AbstractFeatureCollection" <<abstract>>
@@ -91,16 +100,19 @@ package "SeismicLineGeometry.1.0.0 Entity" <<rectangle>>
    "AbstractProject" *-- "*" "AbstractAliasNames" : "ProjectNames"
    class "Currency" <<reference-data>>
    "AbstractProject" --> "*" "Currency" : "FundsAuthorization.CurrencyID"
+   class "Agreement" <<master-data>>
+   "AbstractProject" --> "*" "Agreement" : "ContractIDs"
+   "Agreement" --> "1" "Agreement" : "AgreementParentID"
+   "Agreement" --> "*" "Organisation" : "Counterparties"
+   "Agreement" --> "*" "AnyObject" : "RestrictedResources.ResourceID"
+   "AbstractProject" --> "1" "Organisation" : "Operator"
    "AbstractProject" --> "*" "Organisation" : "Contractors.ContractorOrganisationID"
    "AbstractProject" --> "*" "Organisation" : "Personnel.CompanyOrganisationID"
    class "ProjectRole" <<reference-data>>
    "AbstractProject" --> "*" "ProjectRole" : "Personnel.ProjectRoleID"
    "AbstractProject" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
    "AbstractProject" *-- "*" "AbstractGeoContext" : "GeoContexts"
-   class "UnitOfMeasure" <<reference-data>>
    "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecification.UnitOfMeasureID"
-   class "UnitQuantity" <<reference-data>>
-   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "Seismic2DInterpretationSurvey" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries.SeismicLineGeometryID"
    "SeismicLineGeometry" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "FirstLocation"

@@ -132,23 +132,33 @@
               "description": "Optional - Identifier of the parent assembly (in case of side-track, multi-nesting,\u2026) - The Concentric Tubular model is used to identify the Assembly that an Assembly sits inside e.g. Surface Casing set inside Conductor, Tubing set inside Production Casing, a Bumper Spring set inside a Production Tubing Profile Nipple, Liner set inside Casing, etc. This is needed to enable a Digital Well Sketch application to understand relationships between Assemblies and their parent Wellbores.",
               "pattern": "^srn:<namespace>:work-product-component\\/TubularAssembly:[^:]+:[0-9]*$"
             },
+            "TubularAssemblyStatus": {
+              "description": "Record that reflects the status of the Assembly - as 'installed', 'pulled', 'planned',... - Applicable to tubing/completions as opposed to drillstrings",
+              "type": "object",
+              "properties": {
+                "StatusTypeID": {
+                  "description": "SRN of a reference value status type",
+                  "type": "string",
+                  "pattern": "^srn:<namespace>:reference-data\\/TubularAssemblyStatusType:[^:]+:[0-9]*$"
+                },
+                "Description": {
+                  "description": "Used to describe the reason of Activity - such as cut/pull, pulling,",
+                  "type": "string"
+                },
+                "Date": {
+                  "description": "Date the status has been established",
+                  "type": "string",
+                  "format": "date-time"
+                }
+              }
+            },
             "SuspensionPointMD": {
               "description": "In case of multi-nesting of assemblies, the 'point' is the Measured Depth of the top of the assembly though with PBRs the Suspension Point may not be the top.",
               "type": "number",
               "x-osdu-frame-of-reference": "UOM:length"
             },
-            "ExpiryDate": {
-              "description": "The date that the data in this row was no longer active or in effect.",
-              "type": "string",
-              "format": "date-time",
-              "x-osdu-frame-of-reference": "DateTime"
-            },
             "TubularAssemblyNumber": {
               "description": "Sequence of the TubularAssembly (Typically BHA sequence)",
-              "type": "integer"
-            },
-            "PeriodObsNb": {
-              "description": "Unique identifier for a reporting period for well operations. Internationally, there may be 1, 2 or 3 periods each 24 hours. In some jurisdictions, reporting may occur for more than one period, such as for an 8 hour tour shift and a 24 daily summary.",
               "type": "integer"
             },
             "TubularAssemblyTypeID": {

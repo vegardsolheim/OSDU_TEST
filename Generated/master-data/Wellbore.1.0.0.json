@@ -131,7 +131,20 @@
               "description": "List of all depths and elevations pertaining to the wellbore, like, plug back measured depth, total measured depth, KB elevation",
               "type": "array",
               "items": {
-                "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json"
+                "allOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "VerticalMeasurementID": {
+                        "description": "The ID for a distinct vertical measurement within the Wellbore VerticalMeasurements array so that it may be referenced by other vertical measurements if necessary.",
+                        "type": "string"
+                      }
+                    }
+                  },
+                  {
+                    "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json"
+                  }
+                ]
               }
             },
             "DrillingReason": {
@@ -171,11 +184,11 @@
               "type": "string"
             },
             "ProjectedBottomHoleLocation": {
-              "description": "Projected location at total depth.",
+              "description": "The bottom hole location of the wellbore denoted by a projected horizontal coordinate reference system (Horizontal CRS), such a UTM zone. 'Projected' in this property does not mean 'planned' or 'projected-to-bit'. If both GeographicBottomHoleLocation and ProjectedBottomHoleLocation properties are populated on this wellbore, they must identify the same point, just in different CRSs.",
               "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json"
             },
             "GeographicBottomHoleLocation": {
-              "description": "Geographic location at total depth.",
+              "description": "The bottom hole location of the wellbore denoted by a specified geographic horizontal coordinate reference system (Horizontal CRS), such as WGS84, NAD27, or ED50. If both GeographicBottomHoleLocation and ProjectedBottomHoleLocation properties are populated on this wellbore, they must identify the same point, just in different CRSs.",
               "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json"
             }
           }

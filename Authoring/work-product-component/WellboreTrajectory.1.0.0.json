@@ -84,7 +84,7 @@
           "title": "Survey Reference Identifier",
           "description": "Unique or Distinctive Survey Reference Number, Job Number, File Number, Identifier, Label, Name, etc. as indicated on a directional survey report, file, etc.  Use this attribute to allow correlation of the data in this Directional Survey back to the original source document, file, etc."
         },
-        "SurveyToolTypeId": {
+        "SurveyToolTypeID": {
           "type": "string",
           "title": "Type of the Survey Tool",
           "description": "The type of tool or equipment used to acquire this Directional Survey.  For example, gyroscopic, magnetic, MWD, TOTCO, acid bottle, etc. Follow OWSG reference data and support the ISCWSA survey tool definitions."
@@ -112,8 +112,8 @@
           "description": "Tie-point depth measured along the wellbore from the measurement reference datum to the survey station - where tie point is the place on the originating survey where the current survey intersect it.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
-        "VerticalMeasurementID": {
-          "type": "string",
+        "VerticalMeasurement": {
+          "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
           "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all survey station measured depths."
         }
       },

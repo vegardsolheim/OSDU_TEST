@@ -74,6 +74,7 @@ included by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineG
 included by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | allOf | one
 included by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | allOf | one
 included by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | allOf | one
+included by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | allOf | one
 included by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | allOf | one
 included by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | allOf | one
 included by | [WellboreMarker.1.0.0](../work-product-component/WellboreMarker.1.0.0.md) | allOf | one

@@ -39,16 +39,19 @@ discretization
 discretized
 dotnet
 drillstem
+drillstrings
 dtm
 easting
 ebc
 ebcdic
+ed50
 endian
 endianness
 energistics
 epsg
 esri
 favored
+fiber
 freetext
 geochronological
 geoco
@@ -87,6 +90,7 @@ modeling
 monikers
 mudline
 mwd
+nad27
 namespace
 nats
 nda
@@ -151,6 +155,7 @@ url
 uso
 utc
 utils
+utm
 v0
 versioning
 vertexes

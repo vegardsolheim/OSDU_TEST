@@ -492,7 +492,15 @@
     "dependencies": [],
     "entity_name": "AbstractLegalTags",
     "group": "abstract",
-    "relations": []
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "status",
+        "targetEntity": "LegalStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
   },
   "AbstractMetaItem.1.0.0": {
     "dependencies": [],
@@ -542,6 +550,20 @@
         "name": "FundsAuthorization.CurrencyID",
         "targetEntity": "Currency",
         "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ContractIDs",
+        "targetEntity": "Agreement",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Operator",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
         "type": "relation"
       },
       {
@@ -690,6 +712,13 @@
     "relations": [
       {
         "cardinality": "*",
+        "name": "Files",
+        "targetEntity": "File",
+        "targetGroup": "file",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
         "name": "Artefacts.RoleID",
         "targetEntity": "ArtefactRole",
         "targetGroup": "reference-data",
@@ -760,6 +789,13 @@
         "targetEntity": "AnyObject",
         "targetGroup": "AnyGroupType",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "LineageAssertions.LineageRelationshipType",
+        "targetEntity": "LineageRelationshipType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },
@@ -812,6 +848,13 @@
         "name": "AgreementTypeID",
         "targetEntity": "AgreementType",
         "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Counterparties",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
         "type": "relation"
       },
       {
@@ -1230,6 +1273,20 @@
         "targetEntity": "CoordinateReferenceSystem",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "HorizontalAxisUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalAxisUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },
@@ -1307,6 +1364,13 @@
     "entity_name": "DataCollection",
     "group": "data-collection",
     "relations": [
+      {
+        "cardinality": "*",
+        "name": "Resources",
+        "targetEntity": "AnyObject",
+        "targetGroup": "(?:work-product(?:-component)?|data-collection)",
+        "type": "relation"
+      },
       {
         "cardinality": "1",
         "name": "WorkSpaceID",
@@ -1568,9 +1632,23 @@
         "type": "relation"
       },
       {
+        "cardinality": "*",
+        "name": "SeismicTraceDataIDs",
+        "targetEntity": "SeismicTraceData",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
         "cardinality": "1",
         "name": "SeismicDomainTypeID",
         "targetEntity": "SeismicDomainType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicDomainUOM",
+        "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -1606,6 +1684,48 @@
         "cardinality": "*",
         "name": "Faults.SeismicPickingTypeID",
         "targetEntity": "SeismicPickingType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Faults.SeismicFaultLengthUOM",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Faults.SeismicFaultSurfaceAreaUOM",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Faults.VerticalFaultDipAngleUOM",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Faults.FaultHeaveNumberUOM",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Faults.FaultNetSlipNumberUOM",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Faults.StratigraphicFaultOffsetUOM",
+        "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
       }
@@ -1666,6 +1786,27 @@
         "cardinality": "1",
         "name": "CompressionMethodTypeID",
         "targetEntity": "CompressionMethodType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "VectorHeaderMapping.KeyName",
+        "targetEntity": "HeaderKeyName",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "VectorHeaderMapping.WordFormat",
+        "targetEntity": "WordFormatType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "VectorHeaderMapping.UoM",
+        "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
       }
@@ -2215,7 +2356,8 @@
   "PPFGDataset.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
     "entity_name": "PPFGDataset",
     "group": "work-product-component",
@@ -2271,6 +2413,27 @@
       },
       {
         "cardinality": "*",
+        "name": "OffsetWellboreIDs",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TectonicSetting",
+        "targetEntity": "TectonicSettingType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
         "name": "Curves.CurveMainFamilyID",
         "targetEntity": "PPFGCurveMainFamily",
         "targetGroup": "reference-data",
@@ -2315,6 +2478,13 @@
         "cardinality": "*",
         "name": "Curves.CurveTransformModelTypeID",
         "targetEntity": "PPFGCurveTransformModelType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Curves.CurveUOM",
+        "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
       }
@@ -2931,6 +3101,13 @@
       },
       {
         "cardinality": "1",
+        "name": "SeismicDomainUOM",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "VerticalMeasurementTypeID",
         "targetEntity": "VerticalMeasurementType",
         "targetGroup": "reference-data",
@@ -2961,6 +3138,13 @@
         "cardinality": "*",
         "name": "SeismicAttributes.SeismicAttributeTypeID",
         "targetEntity": "SeismicAttributeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SeismicAttributes.SeismicAttributeUOM",
+        "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -3094,6 +3278,13 @@
         "targetEntity": "AbstractProject.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "SeismicAcquisitionProjects",
+        "targetEntity": "SeismicAcquisitionProject",
+        "targetGroup": "master-data",
+        "type": "relation"
       }
     ]
   },
@@ -3266,8 +3457,22 @@
       },
       {
         "cardinality": "1",
+        "name": "TraceDomainUOM",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "VerticalMeasurementTypeID",
         "targetEntity": "VerticalMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WordFormat",
+        "targetEntity": "WordFormatType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -3421,6 +3626,13 @@
       },
       {
         "cardinality": "1",
+        "name": "StatusTypeID",
+        "targetEntity": "TubularAssemblyStatusType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "TubularAssemblyTypeID",
         "targetEntity": "TubularAssemblyType",
         "targetGroup": "reference-data",
@@ -3453,6 +3665,22 @@
         "targetEntity": "LinerType",
         "targetGroup": "reference-data",
         "type": "relation"
+      }
+    ]
+  },
+  "TubularAssemblyStatusType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TubularAssemblyStatusType",
+    "group": "reference-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -3517,6 +3745,13 @@
       },
       {
         "cardinality": "1",
+        "name": "SupplierID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "SectionTypeID",
         "targetEntity": "SectionType",
         "targetGroup": "reference-data",
@@ -3545,7 +3780,7 @@
       },
       {
         "cardinality": "1",
-        "name": "TubularComponentPinBoxTypeID",
+        "name": "TubularComponentBoxPinConfigID",
         "targetEntity": "TubularComponentPinBoxType",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -3630,11 +3865,110 @@
       }
     ]
   },
+  "TubularUmbilical.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0"
+    ],
+    "entity_name": "TubularUmbilical",
+    "group": "work-product-component",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentWellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentAssemblyID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConnectedTubularComponentID",
+        "targetEntity": "TubularComponent",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "UmbilicalTypeID",
+        "targetEntity": "TubularUmbilicalType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ServiceTypeID",
+        "targetEntity": "TubularUmbilicalServiceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "TubularUmbilicalServiceType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TubularUmbilicalServiceType",
+    "group": "reference-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "TubularUmbilicalType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TubularUmbilicalType",
+    "group": "reference-data",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "Type.1.0.0": {
     "dependencies": [],
     "entity_name": "Type",
     "group": "type",
-    "relations": []
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "GovernanceAuthorities",
+        "targetEntity": "OrganisationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
   },
   "UnitOfMeasure.1.0.0": {
     "dependencies": [
@@ -3731,6 +4065,62 @@
       },
       {
         "cardinality": "1",
+        "name": "ObjectiveType",
+        "targetEntity": "ObjectiveType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VelocityType",
+        "targetEntity": "VelocityType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VelocityDirectionType",
+        "targetEntity": "VelocityDirectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AnisotropyType",
+        "targetEntity": "AnisotropyType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DimensionType",
+        "targetEntity": "DimensionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PropertyFieldRepresentationType",
+        "targetEntity": "PropertyFieldRepresentationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "PropertyNameType",
+        "targetEntity": "PropertyNameType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DiscretizationSchemeType",
+        "targetEntity": "DiscretizationSchemeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "InterpolationMethodID",
         "targetEntity": "InterpolationMethod",
         "targetGroup": "reference-data",
@@ -3747,6 +4137,13 @@
         "cardinality": "1",
         "name": "SeismicDomainTypeID",
         "targetEntity": "SeismicDomainType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicDomainUOM",
+        "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -3867,8 +4264,8 @@
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "VerticalMeasurements",
+        "cardinality": "1",
+        "name": "VerticalMeasurements.allOf",
         "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
@@ -3917,7 +4314,8 @@
   "WellLog.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
     "entity_name": "WellLog",
     "group": "work-product-component",
@@ -3959,6 +4357,20 @@
       },
       {
         "cardinality": "*",
+        "name": "Curves.DepthUnit",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Curves.CurveUnit",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
         "name": "Curves.LogCurveTypeID",
         "targetEntity": "LogCurveType",
         "targetGroup": "reference-data",
@@ -3984,6 +4396,13 @@
         "targetEntity": "LogCurveFamily",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Curves.VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -4012,8 +4431,8 @@
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "VerticalMeasurements",
+        "cardinality": "1",
+        "name": "VerticalMeasurements.allOf",
         "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
@@ -4027,6 +4446,13 @@
       },
       {
         "cardinality": "1",
+        "name": "KickOffWellbore",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "TrajectoryTypeID",
         "targetEntity": "WellboreTrajectoryType",
         "targetGroup": "reference-data",
@@ -4037,6 +4463,13 @@
         "name": "DefinitiveTrajectoryID",
         "targetEntity": "WellboreTrajectory",
         "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TargetFormation",
+        "targetEntity": "GeologicalFormation",
+        "targetGroup": "reference-data",
         "type": "relation"
       },
       {
@@ -4065,7 +4498,8 @@
   "WellboreMarker.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
     "entity_name": "WellboreMarker",
     "group": "work-product-component",
@@ -4092,6 +4526,13 @@
         "type": "relation"
       },
       {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
         "cardinality": "*",
         "name": "Markers.MarkerTypeID",
         "targetEntity": "MarkerType",
@@ -4110,7 +4551,8 @@
   "WellboreTrajectory.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
     "entity_name": "WellboreTrajectory",
     "group": "work-product-component",
@@ -4145,6 +4587,20 @@
       },
       {
         "cardinality": "1",
+        "name": "AzimuthReferenceType",
+        "targetEntity": "AzimuthReferenceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CalculationMethodType",
+        "targetEntity": "CalculationMethodType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "ProjectedCRSID",
         "targetEntity": "CoordinateReferenceSystem",
         "targetGroup": "reference-data",
@@ -4156,6 +4612,13 @@
         "targetEntity": "CoordinateReferenceSystem",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -4199,6 +4662,13 @@
     "group": "work-product",
     "relations": [
       {
+        "cardinality": "*",
+        "name": "Components",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
         "cardinality": "1",
         "name": "SpatialPoint",
         "targetEntity": "AbstractSpatialLocation.1.0.0",
@@ -4217,6 +4687,13 @@
         "name": "LineageAssertions.ID",
         "targetEntity": "AnyObject",
         "targetGroup": "AnyGroupType",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "LineageAssertions.LineageRelationshipType",
+        "targetEntity": "LineageRelationshipType",
+        "targetGroup": "reference-data",
         "type": "relation"
       }
     ]
