@@ -1,38 +1,5 @@
 [
   {
-    "id": "{{NAMESPACE}}:type/Type:Manifest",
-    "kind": "osdu:wks:Type:1.0.0",
-    "groupType": "type",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legaltags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "data": {
-      "Name": "Manifest",
-      "Description": "Load manifest applicable for all types defined as 'kind', i.e. registered as schemas with the Schema Service.",
-      "Schema": "http://json-schema.org/draft-07/schema#",
-      "SchemaID": "https://schema.osdu.opengroup.org/json/manifest/Manifest.1.0.0.json",
-      "SchemaKind": "osdu:wks:Manifest:1.0.0",
-      "GroupType": "Error",
-      "IsReferenceValueType": false,
-      "GovernanceAuthorities": [
-        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
-      ]
-    }
-  },
-  {
     "id": "{{NAMESPACE}}:type/Type:DataCollection",
     "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
@@ -4069,6 +4036,44 @@
     }
   },
   {
+    "id": "{{NAMESPACE}}:type/Type:TubularAssemblyStatusType",
+    "kind": "osdu:wks:Type:1.0.0",
+    "groupType": "type",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "data": {
+      "Name": "TubularAssemblyStatusType",
+      "Description": "Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.....",
+      "Schema": "http://json-schema.org/draft-07/schema#",
+      "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TubularAssemblyStatusType.1.0.0.json",
+      "SchemaKind": "osdu:wks:TubularAssemblyStatusType:1.0.0",
+      "GroupType": "reference-data",
+      "IsReferenceValueType": true,
+      "GovernanceAuthorities": [
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
+      ],
+      "NaturalKeys": [
+        "data.Code",
+        "data.Name"
+      ],
+      "GovernanceModel": "LOCAL"
+    }
+  },
+  {
     "id": "{{NAMESPACE}}:type/Type:TubularAssemblyType",
     "kind": "osdu:wks:Type:1.0.0",
     "groupType": "type",
@@ -4246,6 +4251,82 @@
       "Schema": "http://json-schema.org/draft-07/schema#",
       "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TubularComponentType.1.0.0.json",
       "SchemaKind": "osdu:wks:TubularComponentType:1.0.0",
+      "GroupType": "reference-data",
+      "IsReferenceValueType": true,
+      "GovernanceAuthorities": [
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
+      ],
+      "NaturalKeys": [
+        "data.Code",
+        "data.Name"
+      ],
+      "GovernanceModel": "LOCAL"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:type/Type:TubularUmbilicalServiceType",
+    "kind": "osdu:wks:Type:1.0.0",
+    "groupType": "type",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "data": {
+      "Name": "TubularUmbilicalServiceType",
+      "Description": "Used to describe the service the umbilical is designed for (such as \"Standard\", \"H2S Sour Service\",...).",
+      "Schema": "http://json-schema.org/draft-07/schema#",
+      "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TubularUmbilicalServiceType.1.0.0.json",
+      "SchemaKind": "osdu:wks:TubularUmbilicalServiceType:1.0.0",
+      "GroupType": "reference-data",
+      "IsReferenceValueType": true,
+      "GovernanceAuthorities": [
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
+      ],
+      "NaturalKeys": [
+        "data.Code",
+        "data.Name"
+      ],
+      "GovernanceModel": "LOCAL"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:type/Type:TubularUmbilicalType",
+    "kind": "osdu:wks:Type:1.0.0",
+    "groupType": "type",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "data": {
+      "Name": "TubularUmbilicalType",
+      "Description": "Used to describe the type of tubular umbilical.",
+      "Schema": "http://json-schema.org/draft-07/schema#",
+      "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TubularUmbilicalType.1.0.0.json",
+      "SchemaKind": "osdu:wks:TubularUmbilicalType:1.0.0",
       "GroupType": "reference-data",
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
@@ -5107,6 +5188,39 @@
       "Schema": "http://json-schema.org/draft-07/schema#",
       "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/TubularComponent.1.0.0.json",
       "SchemaKind": "osdu:wks:TubularComponent:1.0.0",
+      "GroupType": "work-product-component",
+      "IsReferenceValueType": false,
+      "GovernanceAuthorities": [
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
+      ]
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:type/Type:TubularUmbilical",
+    "kind": "osdu:wks:Type:1.0.0",
+    "groupType": "type",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "data": {
+      "Name": "TubularUmbilical",
+      "Description": "An umbilical is any control, power or sensor cable or tube run through an outlet on the wellhead down to a particular receptacle on a downhole component (power or hydraulic line) or simply to a specific depth (sensors). Examples include Gas lift injection tube, Subsea valve control line, ESP power cable, iWire for external gauges, external Fiber Optic Sensor cable. Umbilicals are run outside of the casing or completion assembly and are typically attached by clamps. Umbilicals are run in hole same time as the host assembly. Casing Umbilicals may be cemented in place e.g. Fiber Optic.",
+      "Schema": "http://json-schema.org/draft-07/schema#",
+      "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/TubularUmbilical.1.0.0.json",
+      "SchemaKind": "osdu:wks:TubularUmbilical:1.0.0",
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [

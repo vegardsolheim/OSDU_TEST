@@ -1,0 +1,89 @@
+[
+  {
+    "id": "{{NAMESPACE}}:reference-data/LinerType:slotted",
+    "kind": "osdu:wks:LinerType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-10-26T13:24:05Z",
+    "resourceVersionCreationDateTime": "2020-10-26T13:24:05Z",
+    "source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA 3d24e26e.",
+    "data": {
+      "Name": "slotted",
+      "ID": "slotted",
+      "Code": "slotted"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/LinerType:gravel packed",
+    "kind": "osdu:wks:LinerType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-10-26T13:24:05Z",
+    "resourceVersionCreationDateTime": "2020-10-26T13:24:05Z",
+    "source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA 3d24e26e.",
+    "data": {
+      "Name": "gravel packed",
+      "ID": "gravel packed",
+      "Code": "gravel packed"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/LinerType:pre-perforated",
+    "kind": "osdu:wks:LinerType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-10-26T13:24:05Z",
+    "resourceVersionCreationDateTime": "2020-10-26T13:24:05Z",
+    "source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA 3d24e26e.",
+    "data": {
+      "Name": "pre-perforated",
+      "ID": "pre-perforated",
+      "Code": "pre-perforated"
+    }
+  }
+]

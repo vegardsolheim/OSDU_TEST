@@ -1,0 +1,321 @@
+[
+  {
+    "id": "{{NAMESPACE}}:reference-data/TubularUmbilicalService:E1",
+    "kind": "osdu:wks:TubularUmbilicalService.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-10-26T13:17:46Z",
+    "resourceVersionCreationDateTime": "2020-10-26T13:17:46Z",
+    "source": "Workbook Authoring/TubularUmbilicalService.1.0.0.xlsx; commit SHA bcdbe158.",
+    "data": {
+      "Name": "E1",
+      "ID": "E1",
+      "Code": "E1"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/TubularUmbilicalService:E2",
+    "kind": "osdu:wks:TubularUmbilicalService.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-10-26T13:17:46Z",
+    "resourceVersionCreationDateTime": "2020-10-26T13:17:46Z",
+    "source": "Workbook Authoring/TubularUmbilicalService.1.0.0.xlsx; commit SHA bcdbe158.",
+    "data": {
+      "Name": "E2",
+      "ID": "E2",
+      "Code": "E2"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/TubularUmbilicalService:E3",
+    "kind": "osdu:wks:TubularUmbilicalService.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-10-26T13:17:46Z",
+    "resourceVersionCreationDateTime": "2020-10-26T13:17:46Z",
+    "source": "Workbook Authoring/TubularUmbilicalService.1.0.0.xlsx; commit SHA bcdbe158.",
+    "data": {
+      "Name": "E3",
+      "ID": "E3",
+      "Code": "E3"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/TubularUmbilicalService:E4",
+    "kind": "osdu:wks:TubularUmbilicalService.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-10-26T13:17:46Z",
+    "resourceVersionCreationDateTime": "2020-10-26T13:17:46Z",
+    "source": "Workbook Authoring/TubularUmbilicalService.1.0.0.xlsx; commit SHA bcdbe158.",
+    "data": {
+      "Name": "E4",
+      "ID": "E4",
+      "Code": "E4"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/TubularUmbilicalService:E5",
+    "kind": "osdu:wks:TubularUmbilicalService.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-10-26T13:17:46Z",
+    "resourceVersionCreationDateTime": "2020-10-26T13:17:46Z",
+    "source": "Workbook Authoring/TubularUmbilicalService.1.0.0.xlsx; commit SHA bcdbe158.",
+    "data": {
+      "Name": "E5",
+      "ID": "E5",
+      "Code": "E5"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/TubularUmbilicalService:Standard Service",
+    "kind": "osdu:wks:TubularUmbilicalService.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-10-26T13:17:46Z",
+    "resourceVersionCreationDateTime": "2020-10-26T13:17:46Z",
+    "source": "Workbook Authoring/TubularUmbilicalService.1.0.0.xlsx; commit SHA bcdbe158.",
+    "data": {
+      "Name": "Standard Service",
+      "ID": "Standard Service",
+      "Code": "Standard Service"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/TubularUmbilicalService:H2S Sour Service",
+    "kind": "osdu:wks:TubularUmbilicalService.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-10-26T13:17:46Z",
+    "resourceVersionCreationDateTime": "2020-10-26T13:17:46Z",
+    "source": "Workbook Authoring/TubularUmbilicalService.1.0.0.xlsx; commit SHA bcdbe158.",
+    "data": {
+      "Name": "H2S Sour Service",
+      "ID": "H2S Sour Service",
+      "Code": "H2S Sour Service"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/TubularUmbilicalService:CO2 Service",
+    "kind": "osdu:wks:TubularUmbilicalService.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-10-26T13:17:46Z",
+    "resourceVersionCreationDateTime": "2020-10-26T13:17:46Z",
+    "source": "Workbook Authoring/TubularUmbilicalService.1.0.0.xlsx; commit SHA bcdbe158.",
+    "data": {
+      "Name": "CO2 Service",
+      "ID": "CO2 Service",
+      "Code": "CO2 Service"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/TubularUmbilicalService:Special Service",
+    "kind": "osdu:wks:TubularUmbilicalService.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-10-26T13:17:46Z",
+    "resourceVersionCreationDateTime": "2020-10-26T13:17:46Z",
+    "source": "Workbook Authoring/TubularUmbilicalService.1.0.0.xlsx; commit SHA bcdbe158.",
+    "data": {
+      "Name": "Special Service",
+      "ID": "Special Service",
+      "Code": "Special Service"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/TubularUmbilicalService:H2S Sour",
+    "kind": "osdu:wks:TubularUmbilicalService.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-10-26T13:17:46Z",
+    "resourceVersionCreationDateTime": "2020-10-26T13:17:46Z",
+    "source": "Workbook Authoring/TubularUmbilicalService.1.0.0.xlsx; commit SHA bcdbe158.",
+    "data": {
+      "Name": "H2S Sour",
+      "ID": "H2S Sour",
+      "Code": "H2S Sour"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/TubularUmbilicalService:CO2 Service",
+    "kind": "osdu:wks:TubularUmbilicalService.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-10-26T13:17:46Z",
+    "resourceVersionCreationDateTime": "2020-10-26T13:17:46Z",
+    "source": "Workbook Authoring/TubularUmbilicalService.1.0.0.xlsx; commit SHA bcdbe158.",
+    "data": {
+      "Name": "CO2 Service",
+      "ID": "CO2 Service",
+      "Code": "CO2 Service"
+    }
+  }
+]

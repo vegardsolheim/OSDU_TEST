@@ -1,0 +1,98 @@
+[
+  {
+    "id": "{{NAMESPACE}}:reference-data/ExistenceKind:Prototype",
+    "kind": "osdu:wks:ExistenceKind.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-09T09:12:49Z",
+    "resourceVersionCreationDateTime": "2020-11-09T09:12:49Z",
+    "source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 6c7251eb.",
+    "data": {
+      "Name": "Prototype",
+      "Description": "The data describes a concrete implementation currently setup on field for TEST purpose",
+      "AttributionAuthority": "OSDU",
+      "Comment": "Proposed for Tubular (Well Delivery Schema)",
+      "ID": "Prototype",
+      "Code": "Prototype"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/ExistenceKind:Planned",
+    "kind": "osdu:wks:ExistenceKind.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-09T09:12:49Z",
+    "resourceVersionCreationDateTime": "2020-11-09T09:12:49Z",
+    "source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 6c7251eb.",
+    "data": {
+      "Name": "Planned",
+      "Description": "The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed",
+      "AttributionAuthority": "OSDU",
+      "Comment": "Proposed for Tubular (Well Delivery Schema)",
+      "ID": "Planned",
+      "Code": "Planned"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/ExistenceKind:Actual",
+    "kind": "osdu:wks:ExistenceKind.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-09T09:12:49Z",
+    "resourceVersionCreationDateTime": "2020-11-09T09:12:49Z",
+    "source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 6c7251eb.",
+    "data": {
+      "Name": "Actual",
+      "Description": "The data describes a concrete, real implementation currently setup on field",
+      "AttributionAuthority": "OSDU",
+      "Comment": "Proposed for Tubular (Well Delivery Schema)",
+      "ID": "Actual",
+      "Code": "Actual"
+    }
+  }
+]

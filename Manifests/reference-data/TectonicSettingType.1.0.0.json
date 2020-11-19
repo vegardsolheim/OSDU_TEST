@@ -1,0 +1,157 @@
+[
+  {
+    "id": "{{NAMESPACE}}:reference-data/TectonicSettingType:Compressional",
+    "kind": "osdu:wks:TectonicSettingType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:50Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:50Z",
+    "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA 1cc37acb.",
+    "data": {
+      "Name": "Compressional",
+      "Description": "Dataset computed within a compressional tectonic context",
+      "AttributionAuthority": "OSDU",
+      "ID": "Compressional",
+      "Code": "Compressional"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/TectonicSettingType:Strike Slip",
+    "kind": "osdu:wks:TectonicSettingType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:50Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:50Z",
+    "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA 1cc37acb.",
+    "data": {
+      "Name": "Strike Slip",
+      "Description": "Dataset computed within a StrikeSlip tectonic context",
+      "AttributionAuthority": "OSDU",
+      "ID": "Strike Slip",
+      "Code": "Strike Slip"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/TectonicSettingType:Extensional",
+    "kind": "osdu:wks:TectonicSettingType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:50Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:50Z",
+    "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA 1cc37acb.",
+    "data": {
+      "Name": "Extensional",
+      "Description": "Dataset computed within an extensional tectonic context",
+      "AttributionAuthority": "OSDU",
+      "ID": "Extensional",
+      "Code": "Extensional"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/TectonicSettingType:Transpressional",
+    "kind": "osdu:wks:TectonicSettingType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:50Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:50Z",
+    "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA 1cc37acb.",
+    "data": {
+      "Name": "Transpressional",
+      "Description": "Dataset computed within a transpressional tectonic context",
+      "AttributionAuthority": "OSDU",
+      "ID": "Transpressional",
+      "Code": "Transpressional"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/TectonicSettingType:Transtensional",
+    "kind": "osdu:wks:TectonicSettingType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:50Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:50Z",
+    "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA 1cc37acb.",
+    "data": {
+      "Name": "Transtensional",
+      "Description": "Dataset computed within a transtensional tectonic context",
+      "AttributionAuthority": "OSDU",
+      "ID": "Transtensional",
+      "Code": "Transtensional"
+    }
+  }
+]

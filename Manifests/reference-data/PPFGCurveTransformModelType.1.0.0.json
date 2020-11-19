@@ -1,0 +1,250 @@
+[
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Eaton",
+    "kind": "osdu:wks:PPFGCurveTransformModelType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:32:30Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:32:30Z",
+    "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 8800a40a.",
+    "data": {
+      "Name": "Eaton",
+      "Description": "PPFG curve computed based on an Eaton calibrated model ",
+      "AttributionAuthority": "OSDU",
+      "ID": "Eaton",
+      "Code": "Eaton"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Bowers",
+    "kind": "osdu:wks:PPFGCurveTransformModelType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:32:30Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:32:30Z",
+    "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 8800a40a.",
+    "data": {
+      "Name": "Bowers",
+      "Description": "PPFG curve computed based on a Bowers calibrated model ",
+      "AttributionAuthority": "OSDU",
+      "ID": "Bowers",
+      "Code": "Bowers"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Equivalent Depth",
+    "kind": "osdu:wks:PPFGCurveTransformModelType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:32:30Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:32:30Z",
+    "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 8800a40a.",
+    "data": {
+      "Name": "Equivalent Depth",
+      "Description": "PPFG curve computed based on an \"Equivalent Depth\" calibrated model ",
+      "AttributionAuthority": "OSDU",
+      "ID": "Equivalent Depth",
+      "Code": "Equivalent Depth"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Diagenetic",
+    "kind": "osdu:wks:PPFGCurveTransformModelType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:32:30Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:32:30Z",
+    "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 8800a40a.",
+    "data": {
+      "Name": "Diagenetic",
+      "Description": "PPFG curve computed based on a Diagenetic calibrated model ",
+      "AttributionAuthority": "OSDU",
+      "ID": "Diagenetic",
+      "Code": "Diagenetic"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Eaton-Daines",
+    "kind": "osdu:wks:PPFGCurveTransformModelType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:32:30Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:32:30Z",
+    "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 8800a40a.",
+    "data": {
+      "Name": "Eaton-Daines",
+      "Description": "PPFG curve computed based on an Eaton-Daines calibrated model ",
+      "AttributionAuthority": "OSDU",
+      "ID": "Eaton-Daines",
+      "Code": "Eaton-Daines"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Apparent Poisson's Ratio",
+    "kind": "osdu:wks:PPFGCurveTransformModelType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:32:30Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:32:30Z",
+    "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 8800a40a.",
+    "data": {
+      "Name": "Apparent Poisson's Ratio",
+      "Description": "PPFG curve computed based on an apparent Poisson's Ratio calibrated model ",
+      "AttributionAuthority": "OSDU",
+      "ID": "Apparent Poisson's Ratio",
+      "Code": "Apparent Poisson's Ratio"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Stress Path",
+    "kind": "osdu:wks:PPFGCurveTransformModelType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:32:30Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:32:30Z",
+    "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 8800a40a.",
+    "data": {
+      "Name": "Stress Path",
+      "Description": "PPFG curve computed based on a \"Stress Path\" calibrated model ",
+      "AttributionAuthority": "OSDU",
+      "ID": "Stress Path",
+      "Code": "Stress Path"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:K0",
+    "kind": "osdu:wks:PPFGCurveTransformModelType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:32:30Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:32:30Z",
+    "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 8800a40a.",
+    "data": {
+      "Name": "K0",
+      "Description": "PPFG curve computed based on a K0 calibrated model ",
+      "AttributionAuthority": "OSDU",
+      "ID": "K0",
+      "Code": "K0"
+    }
+  }
+]

@@ -1,0 +1,3009 @@
+[
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:TVD",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "TVD",
+      "Description": "True Vertical Depth",
+      "AttributionAuthority": "OSDU",
+      "ID": "TVD",
+      "Code": "TVD"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:MD",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "MD",
+      "Description": "Measured Depth",
+      "AttributionAuthority": "OSDU",
+      "ID": "MD",
+      "Code": "MD"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:TWT",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "TWT",
+      "Description": "Two Way Time",
+      "AttributionAuthority": "OSDU",
+      "ID": "TWT",
+      "Code": "TWT"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PNORM",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PNORM",
+      "Description": "Normal Hydrostatic Pressure",
+      "AttributionAuthority": "OSDU",
+      "ID": "PNORM",
+      "Code": "PNORM"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PP",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PP",
+      "Description": "Pore  Pressure",
+      "AttributionAuthority": "OSDU",
+      "ID": "PP",
+      "Code": "PP"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PP LOG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PP LOG",
+      "Description": "Pore Pressure Estimated from Log",
+      "AttributionAuthority": "OSDU",
+      "ID": "PP LOG",
+      "Code": "PP LOG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PP DP",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PP DP",
+      "Description": "Pore Pressure Estimated from Drilling Parameter",
+      "AttributionAuthority": "OSDU",
+      "ID": "PP DP",
+      "Code": "PP DP"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PP CG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PP CG",
+      "Description": "Pore Pressure Estimated from Connection Gas ",
+      "AttributionAuthority": "OSDU",
+      "ID": "PP CG",
+      "Code": "PP CG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PP DG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PP DG",
+      "Description": "Pore Pressure Estimated from Drill Gas ",
+      "AttributionAuthority": "OSDU",
+      "ID": "PP DG",
+      "Code": "PP DG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PP DT",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PP DT",
+      "Description": "Pore Pressure Estimated from Sonic",
+      "AttributionAuthority": "OSDU",
+      "ID": "PP DT",
+      "Code": "PP DT"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PP RES",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PP RES",
+      "Description": "Pore Pressure Estimated from Resistivity",
+      "AttributionAuthority": "OSDU",
+      "ID": "PP RES",
+      "Code": "PP RES"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PP RHOB",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PP RHOB",
+      "Description": "Pore Pressure Estimated from Density",
+      "AttributionAuthority": "OSDU",
+      "ID": "PP RHOB",
+      "Code": "PP RHOB"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PP PHIT",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PP PHIT",
+      "Description": "Pore Pressure Estimated from Total Porosity",
+      "AttributionAuthority": "OSDU",
+      "ID": "PP PHIT",
+      "Code": "PP PHIT"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PP DXC",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PP DXC",
+      "Description": "Pore Pressure from Corrected Drilling Exponent",
+      "AttributionAuthority": "OSDU",
+      "ID": "PP DXC",
+      "Code": "PP DXC"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PP MSE",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PP MSE",
+      "Description": "Pore Pressure from Mechanical Specific Energy",
+      "AttributionAuthority": "OSDU",
+      "ID": "PP MSE",
+      "Code": "PP MSE"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PP BM",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PP BM",
+      "Description": "Pore Pressure from Basin Model",
+      "AttributionAuthority": "OSDU",
+      "ID": "PP BM",
+      "Code": "PP BM"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PP VSEIS",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PP VSEIS",
+      "Description": "Pore Pressure Estimated from Seismic Velocity ",
+      "AttributionAuthority": "OSDU",
+      "ID": "PP VSEIS",
+      "Code": "PP VSEIS"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PP ZADJ",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PP ZADJ",
+      "Description": "Structurally Adjusted Pore Pressure",
+      "AttributionAuthority": "OSDU",
+      "ID": "PP ZADJ",
+      "Code": "PP ZADJ"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PP MEAS",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PP MEAS",
+      "Description": "Measured Formation Pressure",
+      "AttributionAuthority": "OSDU",
+      "ID": "PP MEAS",
+      "Code": "PP MEAS"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:FP",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "FP",
+      "Description": "Fracture Pressure",
+      "AttributionAuthority": "OSDU",
+      "ID": "FP",
+      "Code": "FP"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:FIP",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "FIP",
+      "Description": "Fracture Initiation Pressure",
+      "AttributionAuthority": "OSDU",
+      "ID": "FIP",
+      "Code": "FIP"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:FPP",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "FPP",
+      "Description": "Fracture Propagation Pressure",
+      "AttributionAuthority": "OSDU",
+      "ID": "FPP",
+      "Code": "FPP"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:FBP",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "FBP",
+      "Description": "Fracture Breakdown Pressure",
+      "AttributionAuthority": "OSDU",
+      "ID": "FBP",
+      "Code": "FBP"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:FCP",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "FCP",
+      "Description": "Fracture Closure Pressure",
+      "AttributionAuthority": "OSDU",
+      "ID": "FCP",
+      "Code": "FCP"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:LPS",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "LPS",
+      "Description": "Least Principle Stress",
+      "AttributionAuthority": "OSDU",
+      "ID": "LPS",
+      "Code": "LPS"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:IPS",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "IPS",
+      "Description": "Intermediate Principle Stress",
+      "AttributionAuthority": "OSDU",
+      "ID": "IPS",
+      "Code": "IPS"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:MPS",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "MPS",
+      "Description": "Maximum Principle Stress",
+      "AttributionAuthority": "OSDU",
+      "ID": "MPS",
+      "Code": "MPS"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:SHmax",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "SHmax",
+      "Description": "Max Horizontal Stress",
+      "AttributionAuthority": "OSDU",
+      "ID": "SHmax",
+      "Code": "SHmax"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:Shmin",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "Shmin",
+      "Description": "Minimum Horizontal Stress",
+      "AttributionAuthority": "OSDU",
+      "ID": "Shmin",
+      "Code": "Shmin"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:SV",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "SV",
+      "Description": "Vertical Stress",
+      "AttributionAuthority": "OSDU",
+      "ID": "SV",
+      "Code": "SV"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:MS",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "MS",
+      "Description": "Mean Stress",
+      "AttributionAuthority": "OSDU",
+      "ID": "MS",
+      "Code": "MS"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:OB",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "OB",
+      "Description": "Overburden Pressure",
+      "AttributionAuthority": "OSDU",
+      "ID": "OB",
+      "Code": "OB"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:SHAZ",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "SHAZ",
+      "Description": "Maximum Horizontal Stress Azimuth",
+      "AttributionAuthority": "OSDU",
+      "ID": "SHAZ",
+      "Code": "SHAZ"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:ES",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "ES",
+      "Description": "Effective Stress",
+      "AttributionAuthority": "OSDU",
+      "ID": "ES",
+      "Code": "ES"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:ESN",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "ESN",
+      "Description": "Normal Effective Stress",
+      "AttributionAuthority": "OSDU",
+      "ID": "ESN",
+      "Code": "ESN"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:VES",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "VES",
+      "Description": "Vertical Effective Stress",
+      "AttributionAuthority": "OSDU",
+      "ID": "VES",
+      "Code": "VES"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:MES",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "MES",
+      "Description": "Mean Effective Stress",
+      "AttributionAuthority": "OSDU",
+      "ID": "MES",
+      "Code": "MES"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:OP",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "OP",
+      "Description": "Overpressure",
+      "AttributionAuthority": "OSDU",
+      "ID": "OP",
+      "Code": "OP"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PSNORM",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PSNORM",
+      "Description": "Subnormal Pressure",
+      "AttributionAuthority": "OSDU",
+      "ID": "PSNORM",
+      "Code": "PSNORM"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:BOAngle",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "BOAngle",
+      "Description": "Breakout width, in degrees (angle)",
+      "AttributionAuthority": "OSDU",
+      "ID": "BOAngle",
+      "Code": "BOAngle"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:SFP",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "SFP",
+      "Description": "Shear Failure Pressure (Collapse Pressure)",
+      "AttributionAuthority": "OSDU",
+      "ID": "SFP",
+      "Code": "SFP"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:SFPG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "SFPG",
+      "Description": "Shear Failure Pressure Gradient (Collapse Pressure Gradient)",
+      "AttributionAuthority": "OSDU",
+      "ID": "SFPG",
+      "Code": "SFPG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:FA",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "FA",
+      "Description": "Friction Angle (Failure Criteria)",
+      "AttributionAuthority": "OSDU",
+      "ID": "FA",
+      "Code": "FA"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:UCS",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "UCS",
+      "Description": "Unconfined Compressive Strength    ",
+      "AttributionAuthority": "OSDU",
+      "ID": "UCS",
+      "Code": "UCS"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PNORMG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PNORMG",
+      "Description": "Normal Hydrostatic Pressure Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "PNORMG",
+      "Code": "PNORMG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PPG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PPG",
+      "Description": "Pore Pressure Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "PPG",
+      "Code": "PPG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PPG EST",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PPG EST",
+      "Description": "Pore Pressure Gradient Estimated from Log",
+      "AttributionAuthority": "OSDU",
+      "ID": "PPG EST",
+      "Code": "PPG EST"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PPG DP",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PPG DP",
+      "Description": "Pore Pressure Gradient Estimated from Drilling Parameter",
+      "AttributionAuthority": "OSDU",
+      "ID": "PPG DP",
+      "Code": "PPG DP"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PPG DG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PPG DG",
+      "Description": "Pore Pressure Gradient Estimated from Drill Gas ",
+      "AttributionAuthority": "OSDU",
+      "ID": "PPG DG",
+      "Code": "PPG DG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PPG CG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PPG CG",
+      "Description": "Pore Pressure Gradient Estimated from Connection Gas",
+      "AttributionAuthority": "OSDU",
+      "ID": "PPG CG",
+      "Code": "PPG CG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PPG DT",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PPG DT",
+      "Description": "Pore Pressure Gradient Estimated from Sonic",
+      "AttributionAuthority": "OSDU",
+      "ID": "PPG DT",
+      "Code": "PPG DT"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PPG RES",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PPG RES",
+      "Description": "Pore Pressure Gradient Estimated from Resistivity",
+      "AttributionAuthority": "OSDU",
+      "ID": "PPG RES",
+      "Code": "PPG RES"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PPG RHOB",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PPG RHOB",
+      "Description": "Pore Pressure Gradient Estimated from Density",
+      "AttributionAuthority": "OSDU",
+      "ID": "PPG RHOB",
+      "Code": "PPG RHOB"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PPG PHIT",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PPG PHIT",
+      "Description": "Pore Pressure Gradient Estimated from Total Porosity",
+      "AttributionAuthority": "OSDU",
+      "ID": "PPG PHIT",
+      "Code": "PPG PHIT"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PPG DxC",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PPG DxC",
+      "Description": "Pore Pressure Gradient from Corrected Drilling Exponent",
+      "AttributionAuthority": "OSDU",
+      "ID": "PPG DxC",
+      "Code": "PPG DxC"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PPG MSE",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PPG MSE",
+      "Description": "Pore Pressure Gradient from Mechanical Specific Energy",
+      "AttributionAuthority": "OSDU",
+      "ID": "PPG MSE",
+      "Code": "PPG MSE"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PPG VSEIS",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PPG VSEIS",
+      "Description": "Pore Pressure Gradient Estimated from Seismic Velocity ",
+      "AttributionAuthority": "OSDU",
+      "ID": "PPG VSEIS",
+      "Code": "PPG VSEIS"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PPG BM",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PPG BM",
+      "Description": "Pore Pressure Gradient from Basin Model",
+      "AttributionAuthority": "OSDU",
+      "ID": "PPG BM",
+      "Code": "PPG BM"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PPG ZADJ",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PPG ZADJ",
+      "Description": "Structurally Adjusted Pore Pressure Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "PPG ZADJ",
+      "Code": "PPG ZADJ"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PPG MEAS",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PPG MEAS",
+      "Description": "Measured Formation Pressure Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "PPG MEAS",
+      "Code": "PPG MEAS"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:FG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "FG",
+      "Description": "Fracture Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "FG",
+      "Code": "FG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:FIPG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "FIPG",
+      "Description": "Fracture Initiation Pressure Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "FIPG",
+      "Code": "FIPG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:FPPG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "FPPG",
+      "Description": "Fracture Propagation Pressure Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "FPPG",
+      "Code": "FPPG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:FBPG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "FBPG",
+      "Description": "Fracture Breakdown Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "FBPG",
+      "Code": "FBPG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:FCPG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "FCPG",
+      "Description": "Fracture Closure Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "FCPG",
+      "Code": "FCPG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:FG ACHIV",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "FG ACHIV",
+      "Description": "Achievable Fracture Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "FG ACHIV",
+      "Code": "FG ACHIV"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:FG STREN",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "FG STREN",
+      "Description": "Strengthened Fracture Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "FG STREN",
+      "Code": "FG STREN"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:FG BM",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "FG BM",
+      "Description": "Modelled Fracture Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "FG BM",
+      "Code": "FG BM"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:LPSG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "LPSG",
+      "Description": "Least Principle Stress Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "LPSG",
+      "Code": "LPSG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:IPSG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "IPSG",
+      "Description": "Intermediate Principle Stress Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "IPSG",
+      "Code": "IPSG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:MPSG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "MPSG",
+      "Description": "Maximum Principle Stress Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "MPSG",
+      "Code": "MPSG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:SHmaxG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "SHmaxG",
+      "Description": "Max Horizontal Stress Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "SHmaxG",
+      "Code": "SHmaxG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:ShminG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "ShminG",
+      "Description": "Minimum Horizontal Stress Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "ShminG",
+      "Code": "ShminG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:SVG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "SVG",
+      "Description": "Vertical Stress Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "SVG",
+      "Code": "SVG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:MSG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "MSG",
+      "Description": "Mean Stress Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "MSG",
+      "Code": "MSG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:OBG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "OBG",
+      "Description": "Overburden Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "OBG",
+      "Code": "OBG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:ESG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "ESG",
+      "Description": "Effective Stress Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "ESG",
+      "Code": "ESG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:NESG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "NESG",
+      "Description": "Normal Effective Stress Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "NESG",
+      "Code": "NESG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:VESG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "VESG",
+      "Description": "Vertical Effective Stress Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "VESG",
+      "Code": "VESG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:MESG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "MESG",
+      "Description": "Mean Effective Stress Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "MESG",
+      "Code": "MESG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:OPG",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "OPG",
+      "Description": "Overpressure Gradient",
+      "AttributionAuthority": "OSDU",
+      "ID": "OPG",
+      "Code": "OPG"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:NCT",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "NCT",
+      "Description": "Normal Compaction Trendline ",
+      "AttributionAuthority": "OSDU",
+      "ID": "NCT",
+      "Code": "NCT"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:NCT DT",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "NCT DT",
+      "Description": "Normal Compaction Trendline - Sonic",
+      "AttributionAuthority": "OSDU",
+      "ID": "NCT DT",
+      "Code": "NCT DT"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:NCT RES",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "NCT RES",
+      "Description": "Normal Compaction Trendline - Resistivity",
+      "AttributionAuthority": "OSDU",
+      "ID": "NCT RES",
+      "Code": "NCT RES"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:NCT RHOB",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "NCT RHOB",
+      "Description": "Normal Compaction Trendline - Density",
+      "AttributionAuthority": "OSDU",
+      "ID": "NCT RHOB",
+      "Code": "NCT RHOB"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:NCT DXC",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "NCT DXC",
+      "Description": "Normal Compaction Trendline - Corrected Drilling Exponent",
+      "AttributionAuthority": "OSDU",
+      "ID": "NCT DXC",
+      "Code": "NCT DXC"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:NCT MSE",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "NCT MSE",
+      "Description": "Normal Compaction Trendline - Mechanical Specific Energy",
+      "AttributionAuthority": "OSDU",
+      "ID": "NCT MSE",
+      "Code": "NCT MSE"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:NCT PHIT",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "NCT PHIT",
+      "Description": "Normal Compaction Trendline - Total Porosity",
+      "AttributionAuthority": "OSDU",
+      "ID": "NCT PHIT",
+      "Code": "NCT PHIT"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:PFW",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "PFW",
+      "Description": "Pore-Frac Window",
+      "AttributionAuthority": "OSDU",
+      "ID": "PFW",
+      "Code": "PFW"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:MRGN",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "MRGN",
+      "Description": "Margin",
+      "AttributionAuthority": "OSDU",
+      "ID": "MRGN",
+      "Code": "MRGN"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:SDM",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "SDM",
+      "Description": "Safe Drilling Margin",
+      "AttributionAuthority": "OSDU",
+      "ID": "SDM",
+      "Code": "SDM"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:MPD BP",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "MPD BP",
+      "Description": "MPD Back Pressure",
+      "AttributionAuthority": "OSDU",
+      "ID": "MPD BP",
+      "Code": "MPD BP"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:TEMP BHA",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "TEMP BHA",
+      "Description": "Temperature BHA ",
+      "AttributionAuthority": "OSDU",
+      "ID": "TEMP BHA",
+      "Code": "TEMP BHA"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:TEMP A",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "TEMP A",
+      "Description": "Temperature Annular ",
+      "AttributionAuthority": "OSDU",
+      "ID": "TEMP A",
+      "Code": "TEMP A"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:FTEMP",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "FTEMP",
+      "Description": "Formation Temperature",
+      "AttributionAuthority": "OSDU",
+      "ID": "FTEMP",
+      "Code": "FTEMP"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:TEMP C",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "TEMP C",
+      "Description": "Corrected Temperature",
+      "AttributionAuthority": "OSDU",
+      "ID": "TEMP C",
+      "Code": "TEMP C"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/PPFGCurveFamilyMnemonic:SEDRT",
+    "kind": "osdu:wks:PPFGCurveFamilyMnemonic.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-11-06T19:33:31Z",
+    "resourceVersionCreationDateTime": "2020-11-06T19:33:31Z",
+    "source": "Workbook Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx; commit SHA c2a03183.",
+    "data": {
+      "Name": "SEDRT",
+      "Description": "Sedimentation Rate",
+      "AttributionAuthority": "OSDU",
+      "ID": "SEDRT",
+      "Code": "SEDRT"
+    }
+  }
+]
