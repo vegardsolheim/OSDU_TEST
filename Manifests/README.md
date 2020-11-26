@@ -1,5 +1,5 @@
 # List of Reference Value Manifests
-Last commit SHA on this branch "master" `a4bfd3f4`.
+Last commit SHA on this branch "master" `e68db94f`.
 
 
 Reference Value Type (Schema Version)|Source Folder|Commit SHA|Status|Workbook|Manifest
@@ -13,7 +13,7 @@ AzimuthReferenceType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [AzimuthReferen
 BasinType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [BasinType.1.0.0.xlsx](../Authoring/BasinType.1.0.0.xlsx)|Empty workbook, no manifest file.
 CalculationMethodType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [CalculationMethodType.1.0.0.xlsx](../Authoring/CalculationMethodType.1.0.0.xlsx)|Empty workbook, no manifest file.
 CompressionMethodType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [CompressionMethodType.1.0.0.xlsx](../Authoring/CompressionMethodType.1.0.0.xlsx)|Empty workbook, no manifest file.
-Currency.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [Currency.1.0.0.xlsx](../Authoring/Currency.1.0.0.xlsx)|Empty workbook, no manifest file.
+Currency.1.0.0|Authoring|`9efcc555`|Uncommitted changes|&rarr; [Currency.1.0.0.xlsx](../Authoring/Currency.1.0.0.xlsx)|&rarr; [Currency.1.0.0.json](../Manifests/reference-data/Currency.1.0.0.json)
 CurveIndexDimensionType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [CurveIndexDimensionType.1.0.0.xlsx](../Authoring/CurveIndexDimensionType.1.0.0.xlsx)|Empty workbook, no manifest file.
 DocumentType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [DocumentType.1.0.0.xlsx](../Authoring/DocumentType.1.0.0.xlsx)|Empty workbook, no manifest file.
 EncodingFormatType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [EncodingFormatType.1.0.0.xlsx](../Authoring/EncodingFormatType.1.0.0.xlsx)|Empty workbook, no manifest file.
