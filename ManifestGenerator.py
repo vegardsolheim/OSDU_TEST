@@ -258,7 +258,7 @@ class ManifestGenerator(object):
     def process(self):
         for key, data in self.data.items():
             d, folder = self.__get_folder_and_record(data)
-            if Constants.PATH in d:
+            if d and Constants.PATH in d:
                 print('Reading {}...'.format(os.path.basename(d[Constants.PATH])))
                 path = d[Constants.PATH]
                 date = d[Constants.DATE]
