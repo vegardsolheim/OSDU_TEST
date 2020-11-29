@@ -19,9 +19,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-10-26T13:25:56Z",
-    "resourceVersionCreationDateTime": "2020-10-26T13:25:56Z",
-    "source": "Workbook Authoring/TubularComponentPinBoxType.xlsx; commit SHA 0244cd1e.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/TubularComponentPinBoxType.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "BoxPin",
       "ID": "BoxPin",
@@ -48,9 +48,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-10-26T13:25:56Z",
-    "resourceVersionCreationDateTime": "2020-10-26T13:25:56Z",
-    "source": "Workbook Authoring/TubularComponentPinBoxType.xlsx; commit SHA 0244cd1e.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/TubularComponentPinBoxType.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "PinBox",
       "ID": "PinBox",
@@ -77,9 +77,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-10-26T13:25:56Z",
-    "resourceVersionCreationDateTime": "2020-10-26T13:25:56Z",
-    "source": "Workbook Authoring/TubularComponentPinBoxType.xlsx; commit SHA 0244cd1e.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/TubularComponentPinBoxType.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "BoxBox",
       "ID": "BoxBox",
@@ -106,9 +106,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-10-26T13:25:56Z",
-    "resourceVersionCreationDateTime": "2020-10-26T13:25:56Z",
-    "source": "Workbook Authoring/TubularComponentPinBoxType.xlsx; commit SHA 0244cd1e.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/TubularComponentPinBoxType.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "PinPin",
       "ID": "PinPin",

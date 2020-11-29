@@ -19,9 +19,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-11-06T19:33:50Z",
-    "resourceVersionCreationDateTime": "2020-11-06T19:33:50Z",
-    "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA 1cc37acb.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Compressional",
       "Description": "Dataset computed within a compressional tectonic context",
@@ -50,9 +50,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-11-06T19:33:50Z",
-    "resourceVersionCreationDateTime": "2020-11-06T19:33:50Z",
-    "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA 1cc37acb.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Strike Slip",
       "Description": "Dataset computed within a StrikeSlip tectonic context",
@@ -81,9 +81,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-11-06T19:33:50Z",
-    "resourceVersionCreationDateTime": "2020-11-06T19:33:50Z",
-    "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA 1cc37acb.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Extensional",
       "Description": "Dataset computed within an extensional tectonic context",
@@ -112,9 +112,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-11-06T19:33:50Z",
-    "resourceVersionCreationDateTime": "2020-11-06T19:33:50Z",
-    "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA 1cc37acb.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Transpressional",
       "Description": "Dataset computed within a transpressional tectonic context",
@@ -143,9 +143,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-11-06T19:33:50Z",
-    "resourceVersionCreationDateTime": "2020-11-06T19:33:50Z",
-    "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA 1cc37acb.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Transtensional",
       "Description": "Dataset computed within a transtensional tectonic context",

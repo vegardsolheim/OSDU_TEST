@@ -1,5 +1,5 @@
 # List of Reference Value Manifests
-Last commit SHA on this branch "WellDeliverySchema-R#3based-ReferenceValues" `19618c6e`.
+Last commit SHA on this branch "master" `58c40d5c`.
 
 
 Reference Value Type (Schema Version)|Source Folder|Commit SHA|Status|Workbook|Manifest
@@ -8,7 +8,7 @@ ActivityType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [ActivityType.1.0.0.xls
 AgreementType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [AgreementType.1.0.0.xlsx](../Authoring/AgreementType.1.0.0.xlsx)|Empty workbook, no manifest file.
 AliasNameTypeClass.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [AliasNameTypeClass.1.0.0.xlsx](../Authoring/AliasNameTypeClass.1.0.0.xlsx)|Empty workbook, no manifest file.
 ArtefactRole.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [ArtefactRole.1.0.0.xlsx](../Authoring/ArtefactRole.1.0.0.xlsx)|Empty workbook, no manifest file.
-ArtificialLiftType.1.0.0|Authoring|`81cca55f`|Committed|&rarr; [ArtificialLiftType.1.0.0.xlsx](../Authoring/ArtificialLiftType.1.0.0.xlsx)|&rarr; [ArtificialLiftType.1.0.0.json](../Manifests/reference-data/ArtificialLiftType.1.0.0.json)
+ArtificialLiftType.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [ArtificialLiftType.1.0.0.xlsx](../Authoring/ArtificialLiftType.1.0.0.xlsx)|&rarr; [ArtificialLiftType.1.0.0.json](../Manifests/reference-data/ArtificialLiftType.1.0.0.json)
 AzimuthReferenceType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [AzimuthReferenceType.1.0.0.xlsx](../Authoring/AzimuthReferenceType.1.0.0.xlsx)|Empty workbook, no manifest file.
 BasinType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [BasinType.1.0.0.xlsx](../Authoring/BasinType.1.0.0.xlsx)|Empty workbook, no manifest file.
 CalculationMethodType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [CalculationMethodType.1.0.0.xlsx](../Authoring/CalculationMethodType.1.0.0.xlsx)|Empty workbook, no manifest file.
@@ -17,14 +17,14 @@ Currency.1.0.0|Authoring|`bf0476d7`|Committed|&rarr; [Currency.1.0.0.xlsx](../Au
 CurveIndexDimensionType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [CurveIndexDimensionType.1.0.0.xlsx](../Authoring/CurveIndexDimensionType.1.0.0.xlsx)|Empty workbook, no manifest file.
 DocumentType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [DocumentType.1.0.0.xlsx](../Authoring/DocumentType.1.0.0.xlsx)|Empty workbook, no manifest file.
 EncodingFormatType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [EncodingFormatType.1.0.0.xlsx](../Authoring/EncodingFormatType.1.0.0.xlsx)|Empty workbook, no manifest file.
-ExistenceKind.1.0.0|Authoring|`fef6a112`|Committed|&rarr; [ExistenceKind.1.0.0.xlsx](../Authoring/ExistenceKind.1.0.0.xlsx)|&rarr; [ExistenceKind.1.0.0.json](../Manifests/reference-data/ExistenceKind.1.0.0.json)
+ExistenceKind.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [ExistenceKind.1.0.0.xlsx](../Authoring/ExistenceKind.1.0.0.xlsx)|&rarr; [ExistenceKind.1.0.0.json](../Manifests/reference-data/ExistenceKind.1.0.0.json)
 FacilityStateType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [FacilityStateType.1.0.0.xlsx](../Authoring/FacilityStateType.1.0.0.xlsx)|Empty workbook, no manifest file.
 GeoPoliticalEntityType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [GeoPoliticalEntityType.1.0.0.xlsx](../Authoring/GeoPoliticalEntityType.1.0.0.xlsx)|Empty workbook, no manifest file.
 GeologicalFormation.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [GeologicalFormation.1.0.0.xlsx](../Authoring/GeologicalFormation.1.0.0.xlsx)|Empty workbook, no manifest file.
 HorizontalCRS.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [HorizontalCRS.1.0.0.xlsx](../Authoring/HorizontalCRS.1.0.0.xlsx)|Empty workbook, no manifest file.
 LegalStatus.1.0.0|Authoring|`0d28c839`|Committed|&rarr; [LegalStatus.1.0.0.xlsx](../Authoring/LegalStatus.1.0.0.xlsx)|&rarr; [LegalStatus.1.0.0.json](../Manifests/reference-data/LegalStatus.1.0.0.json)
 LicenseState.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [LicenseState.1.0.0.xlsx](../Authoring/LicenseState.1.0.0.xlsx)|Empty workbook, no manifest file.
-LinerType.1.0.0|Authoring|`3d24e26e`|Committed|&rarr; [LinerType.1.0.0.xlsx](../Authoring/LinerType.1.0.0.xlsx)|&rarr; [LinerType.1.0.0.json](../Manifests/reference-data/LinerType.1.0.0.json)
+LinerType.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [LinerType.1.0.0.xlsx](../Authoring/LinerType.1.0.0.xlsx)|&rarr; [LinerType.1.0.0.json](../Manifests/reference-data/LinerType.1.0.0.json)
 LogCurveBusinessValue.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [LogCurveBusinessValue.1.0.0.xlsx](../Authoring/LogCurveBusinessValue.1.0.0.xlsx)|Empty workbook, no manifest file.
 LogCurveFamily.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [LogCurveFamily.1.0.0.xlsx](../Authoring/LogCurveFamily.1.0.0.xlsx)|Empty workbook, no manifest file.
 LogCurveMainFamily.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [LogCurveMainFamily.1.0.0.xlsx](../Authoring/LogCurveMainFamily.1.0.0.xlsx)|Empty workbook, no manifest file.
@@ -35,14 +35,14 @@ OSDURegion.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [OSDURegion.1.0.0.xlsx](.
 ObligationType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [ObligationType.1.0.0.xlsx](../Authoring/ObligationType.1.0.0.xlsx)|Empty workbook, no manifest file.
 OperatingEnvironment.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [OperatingEnvironment.1.0.0.xlsx](../Authoring/OperatingEnvironment.1.0.0.xlsx)|Empty workbook, no manifest file.
 OsduJsonExtensions.1.0.0|Authoring|`f4f85d65`|Committed|&rarr; [OsduJsonExtensions.1.0.0.xlsx](../Authoring/OsduJsonExtensions.1.0.0.xlsx)|&rarr; [OsduJsonExtensions.1.0.0.json](../Manifests/reference-data/OsduJsonExtensions.1.0.0.json)
-PPFGContextType.1.0.0|Authoring|`fef6a112`|Committed|&rarr; [PPFGContextType.1.0.0.xlsx](../Authoring/PPFGContextType.1.0.0.xlsx)|&rarr; [PPFGContextType.1.0.0.json](../Manifests/reference-data/PPFGContextType.1.0.0.json)
-PPFGCurveFamily.1.0.0|Authoring|`fef6a112`|Committed|&rarr; [PPFGCurveFamily.1.0.0.xlsx](../Authoring/PPFGCurveFamily.1.0.0.xlsx)|&rarr; [PPFGCurveFamily.1.0.0.json](../Manifests/reference-data/PPFGCurveFamily.1.0.0.json)
-PPFGCurveFamilyMnemonic.1.0.0|Authoring|`c2a03183`|Committed|&rarr; [PPFGCurveFamilyMnemonic.1.0.0.xlsx](../Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx)|&rarr; [PPFGCurveFamilyMnemonic.1.0.0.json](../Manifests/reference-data/PPFGCurveFamilyMnemonic.1.0.0.json)
-PPFGCurveLithoType.1.0.0|Authoring|`dc92dc9a`|Committed|&rarr; [PPFGCurveLithoType.1.0.0.xlsx](../Authoring/PPFGCurveLithoType.1.0.0.xlsx)|&rarr; [PPFGCurveLithoType.1.0.0.json](../Manifests/reference-data/PPFGCurveLithoType.1.0.0.json)
-PPFGCurveMainFamily.1.0.0|Authoring|`fef6a112`|Committed|&rarr; [PPFGCurveMainFamily.1.0.0.xlsx](../Authoring/PPFGCurveMainFamily.1.0.0.xlsx)|&rarr; [PPFGCurveMainFamily.1.0.0.json](../Manifests/reference-data/PPFGCurveMainFamily.1.0.0.json)
-PPFGCurveProbability.1.0.0|Authoring|`22dfd454`|Committed|&rarr; [PPFGCurveProbability.1.0.0.xlsx](../Authoring/PPFGCurveProbability.1.0.0.xlsx)|&rarr; [PPFGCurveProbability.1.0.0.json](../Manifests/reference-data/PPFGCurveProbability.1.0.0.json)
-PPFGCurveProcessingType.1.0.0|Authoring|`ae3b427f`|Committed|&rarr; [PPFGCurveProcessingType.1.0.0.xlsx](../Authoring/PPFGCurveProcessingType.1.0.0.xlsx)|&rarr; [PPFGCurveProcessingType.1.0.0.json](../Manifests/reference-data/PPFGCurveProcessingType.1.0.0.json)
-PPFGCurveTransformModelType.1.0.0|Authoring|`8800a40a`|Committed|&rarr; [PPFGCurveTransformModelType.1.0.0.xlsx](../Authoring/PPFGCurveTransformModelType.1.0.0.xlsx)|&rarr; [PPFGCurveTransformModelType.1.0.0.json](../Manifests/reference-data/PPFGCurveTransformModelType.1.0.0.json)
+PPFGContextType.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [PPFGContextType.1.0.0.xlsx](../Authoring/PPFGContextType.1.0.0.xlsx)|&rarr; [PPFGContextType.1.0.0.json](../Manifests/reference-data/PPFGContextType.1.0.0.json)
+PPFGCurveFamily.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [PPFGCurveFamily.1.0.0.xlsx](../Authoring/PPFGCurveFamily.1.0.0.xlsx)|&rarr; [PPFGCurveFamily.1.0.0.json](../Manifests/reference-data/PPFGCurveFamily.1.0.0.json)
+PPFGCurveFamilyMnemonic.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [PPFGCurveFamilyMnemonic.1.0.0.xlsx](../Authoring/PPFGCurveFamilyMnemonic.1.0.0.xlsx)|&rarr; [PPFGCurveFamilyMnemonic.1.0.0.json](../Manifests/reference-data/PPFGCurveFamilyMnemonic.1.0.0.json)
+PPFGCurveLithoType.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [PPFGCurveLithoType.1.0.0.xlsx](../Authoring/PPFGCurveLithoType.1.0.0.xlsx)|&rarr; [PPFGCurveLithoType.1.0.0.json](../Manifests/reference-data/PPFGCurveLithoType.1.0.0.json)
+PPFGCurveMainFamily.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [PPFGCurveMainFamily.1.0.0.xlsx](../Authoring/PPFGCurveMainFamily.1.0.0.xlsx)|&rarr; [PPFGCurveMainFamily.1.0.0.json](../Manifests/reference-data/PPFGCurveMainFamily.1.0.0.json)
+PPFGCurveProbability.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [PPFGCurveProbability.1.0.0.xlsx](../Authoring/PPFGCurveProbability.1.0.0.xlsx)|&rarr; [PPFGCurveProbability.1.0.0.json](../Manifests/reference-data/PPFGCurveProbability.1.0.0.json)
+PPFGCurveProcessingType.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [PPFGCurveProcessingType.1.0.0.xlsx](../Authoring/PPFGCurveProcessingType.1.0.0.xlsx)|&rarr; [PPFGCurveProcessingType.1.0.0.json](../Manifests/reference-data/PPFGCurveProcessingType.1.0.0.json)
+PPFGCurveTransformModelType.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [PPFGCurveTransformModelType.1.0.0.xlsx](../Authoring/PPFGCurveTransformModelType.1.0.0.xlsx)|&rarr; [PPFGCurveTransformModelType.1.0.0.json](../Manifests/reference-data/PPFGCurveTransformModelType.1.0.0.json)
 PlayType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [PlayType.1.0.0.xlsx](../Authoring/PlayType.1.0.0.xlsx)|Empty workbook, no manifest file.
 ProspectType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [ProspectType.1.0.0.xlsx](../Authoring/ProspectType.1.0.0.xlsx)|Empty workbook, no manifest file.
 QualitativeSpatialAccuracyType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [QualitativeSpatialAccuracyType.1.0.0.xlsx](../Authoring/QualitativeSpatialAccuracyType.1.0.0.xlsx)|Empty workbook, no manifest file.
@@ -50,19 +50,19 @@ QualityDataRule.1.0.0|Authoring|`a4bfd3f4`|Committed|&rarr; [QualityDataRule.1.0
 QuantitativeAccuracyBand.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [QuantitativeAccuracyBand.1.0.0.xlsx](../Authoring/QuantitativeAccuracyBand.1.0.0.xlsx)|Empty workbook, no manifest file.
 ResourceSecurityClassification.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [ResourceSecurityClassification.1.0.0.xlsx](../Authoring/ResourceSecurityClassification.1.0.0.xlsx)|Empty workbook, no manifest file.
 SchemaFormatType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [SchemaFormatType.1.0.0.xlsx](../Authoring/SchemaFormatType.1.0.0.xlsx)|Empty workbook, no manifest file.
-SectionType.1.0.0|Authoring|`be0eee37`|Committed|&rarr; [SectionType.1.0.0.xlsx](../Authoring/SectionType.1.0.0.xlsx)|&rarr; [SectionType.1.0.0.json](../Manifests/reference-data/SectionType.1.0.0.json)
+SectionType.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [SectionType.1.0.0.xlsx](../Authoring/SectionType.1.0.0.xlsx)|&rarr; [SectionType.1.0.0.json](../Manifests/reference-data/SectionType.1.0.0.json)
 SeismicTraceDataDimensionalityType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [SeismicTraceDataDimensionalityType.1.0.0.xlsx](../Authoring/SeismicTraceDataDimensionalityType.1.0.0.xlsx)|Empty workbook, no manifest file.
 SpatialGeometryType.1.0.0|Published|`0b4db59a`|Committed|&rarr; [SpatialGeometryType.1.0.0.xlsx](../Published/SpatialGeometryType.1.0.0.xlsx)|&rarr; [SpatialGeometryType.1.0.0.json](../Manifests/reference-data/SpatialGeometryType.1.0.0.json)
-StringClass.1.0.0|Authoring|`cb64fe24`|Committed|&rarr; [StringClass.1.0.0.xlsx](../Authoring/StringClass.1.0.0.xlsx)|&rarr; [StringClass.1.0.0.json](../Manifests/reference-data/StringClass.1.0.0.json)
-TectonicSettingType.1.0.0|Authoring|`1cc37acb`|Committed|&rarr; [TectonicSettingType.1.0.0.xlsx](../Authoring/TectonicSettingType.1.0.0.xlsx)|&rarr; [TectonicSettingType.1.0.0.json](../Manifests/reference-data/TectonicSettingType.1.0.0.json)
-TubularAssemblyType.1.0.0|Authoring|`36690767`|Committed|&rarr; [TubularAssemblyType.1.0.0.xlsx](../Authoring/TubularAssemblyType.1.0.0.xlsx)|&rarr; [TubularAssemblyType.1.0.0.json](../Manifests/reference-data/TubularAssemblyType.1.0.0.json)
+StringClass.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [StringClass.1.0.0.xlsx](../Authoring/StringClass.1.0.0.xlsx)|&rarr; [StringClass.1.0.0.json](../Manifests/reference-data/StringClass.1.0.0.json)
+TectonicSettingType.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [TectonicSettingType.1.0.0.xlsx](../Authoring/TectonicSettingType.1.0.0.xlsx)|&rarr; [TectonicSettingType.1.0.0.json](../Manifests/reference-data/TectonicSettingType.1.0.0.json)
+TubularAssemblyType.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [TubularAssemblyType.1.0.0.xlsx](../Authoring/TubularAssemblyType.1.0.0.xlsx)|&rarr; [TubularAssemblyType.1.0.0.json](../Manifests/reference-data/TubularAssemblyType.1.0.0.json)
 TubularComponentCollarType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [TubularComponentCollarType.1.0.0.xlsx](../Authoring/TubularComponentCollarType.1.0.0.xlsx)|Empty workbook, no manifest file.
 TubularComponentConnectionType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [TubularComponentConnectionType.1.0.0.xlsx](../Authoring/TubularComponentConnectionType.1.0.0.xlsx)|Empty workbook, no manifest file.
-TubularComponentGrade.1.0.0|Authoring|`071503fe`|Committed|&rarr; [TubularComponentGrade.1.0.0.xlsx](../Authoring/TubularComponentGrade.1.0.0.xlsx)|&rarr; [TubularComponentGrade.1.0.0.json](../Manifests/reference-data/TubularComponentGrade.1.0.0.json)
-TubularComponentPinBoxType|Authoring|`0244cd1e`|Committed|&rarr; [TubularComponentPinBoxType.xlsx](../Authoring/TubularComponentPinBoxType.xlsx)|&rarr; [TubularComponentPinBoxType.json](../Manifests/reference-data/TubularComponentPinBoxType.json)
-TubularComponentType.1.0.0|Authoring|`fef6a112`|Committed|&rarr; [TubularComponentType.1.0.0.xlsx](../Authoring/TubularComponentType.1.0.0.xlsx)|&rarr; [TubularComponentType.1.0.0.json](../Manifests/reference-data/TubularComponentType.1.0.0.json)
-TubularUmbilicalService.1.0.0|Authoring|`bcdbe158`|Committed|&rarr; [TubularUmbilicalService.1.0.0.xlsx](../Authoring/TubularUmbilicalService.1.0.0.xlsx)|&rarr; [TubularUmbilicalService.1.0.0.json](../Manifests/reference-data/TubularUmbilicalService.1.0.0.json)
-TubularUmbilicalType.1.0.0|Authoring|`b45d90af`|Committed|&rarr; [TubularUmbilicalType.1.0.0.xlsx](../Authoring/TubularUmbilicalType.1.0.0.xlsx)|&rarr; [TubularUmbilicalType.1.0.0.json](../Manifests/reference-data/TubularUmbilicalType.1.0.0.json)
+TubularComponentGrade.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [TubularComponentGrade.1.0.0.xlsx](../Authoring/TubularComponentGrade.1.0.0.xlsx)|&rarr; [TubularComponentGrade.1.0.0.json](../Manifests/reference-data/TubularComponentGrade.1.0.0.json)
+TubularComponentPinBoxType|Authoring|`dc28d096`|Committed|&rarr; [TubularComponentPinBoxType.xlsx](../Authoring/TubularComponentPinBoxType.xlsx)|&rarr; [TubularComponentPinBoxType.json](../Manifests/reference-data/TubularComponentPinBoxType.json)
+TubularComponentType.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [TubularComponentType.1.0.0.xlsx](../Authoring/TubularComponentType.1.0.0.xlsx)|&rarr; [TubularComponentType.1.0.0.json](../Manifests/reference-data/TubularComponentType.1.0.0.json)
+TubularUmbilicalService.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [TubularUmbilicalService.1.0.0.xlsx](../Authoring/TubularUmbilicalService.1.0.0.xlsx)|&rarr; [TubularUmbilicalService.1.0.0.json](../Manifests/reference-data/TubularUmbilicalService.1.0.0.json)
+TubularUmbilicalType.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [TubularUmbilicalType.1.0.0.xlsx](../Authoring/TubularUmbilicalType.1.0.0.xlsx)|&rarr; [TubularUmbilicalType.1.0.0.json](../Manifests/reference-data/TubularUmbilicalType.1.0.0.json)
 UnitOfMeasure.1.0.0|Authoring|`e03349cf`|Committed|&rarr; [UnitOfMeasure.1.0.0.xlsx](../Authoring/UnitOfMeasure.1.0.0.xlsx)|&rarr; [UnitOfMeasure.1.0.0.json](../Manifests/reference-data/UnitOfMeasure.1.0.0.json)
 UnitQuantity.1.0.0|Authoring|`830b4e17`|Committed|&rarr; [UnitQuantity.1.0.0.xlsx](../Authoring/UnitQuantity.1.0.0.xlsx)|&rarr; [UnitQuantity.1.0.0.json](../Manifests/reference-data/UnitQuantity.1.0.0.json)
 VerticalCRS.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [VerticalCRS.1.0.0.xlsx](../Authoring/VerticalCRS.1.0.0.xlsx)|Empty workbook, no manifest file.

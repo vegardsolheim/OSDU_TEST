@@ -19,9 +19,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-10-26T13:23:47Z",
-    "resourceVersionCreationDateTime": "2020-10-26T13:23:47Z",
-    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 81cca55f.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "No artificial lift",
       "ID": "No artificial lift",
@@ -48,9 +48,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-10-26T13:23:47Z",
-    "resourceVersionCreationDateTime": "2020-10-26T13:23:47Z",
-    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 81cca55f.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Other lift type",
       "ID": "Other lift type",
@@ -77,9 +77,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-10-26T13:23:47Z",
-    "resourceVersionCreationDateTime": "2020-10-26T13:23:47Z",
-    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 81cca55f.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Gas lift",
       "ID": "Gas lift",
@@ -106,9 +106,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-10-26T13:23:47Z",
-    "resourceVersionCreationDateTime": "2020-10-26T13:23:47Z",
-    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 81cca55f.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "ESP",
       "ID": "ESP",
@@ -135,9 +135,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-10-26T13:23:47Z",
-    "resourceVersionCreationDateTime": "2020-10-26T13:23:47Z",
-    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 81cca55f.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Beam pump",
       "ID": "Beam pump",
@@ -164,9 +164,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-10-26T13:23:47Z",
-    "resourceVersionCreationDateTime": "2020-10-26T13:23:47Z",
-    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 81cca55f.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "PCP",
       "ID": "PCP",

@@ -19,9 +19,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-11-06T19:30:47Z",
-    "resourceVersionCreationDateTime": "2020-11-06T19:30:47Z",
-    "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc92dc9a.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Sand",
       "Description": "Curve associated to a sand dominant lithology",
@@ -50,9 +50,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-11-06T19:30:47Z",
-    "resourceVersionCreationDateTime": "2020-11-06T19:30:47Z",
-    "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc92dc9a.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Shale",
       "Description": "Curve associated to a shale dominant lithology",
@@ -81,9 +81,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-11-06T19:30:47Z",
-    "resourceVersionCreationDateTime": "2020-11-06T19:30:47Z",
-    "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc92dc9a.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Carbonate",
       "Description": "Curve associated to a carbonate dominant lithology",
@@ -112,9 +112,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-11-06T19:30:47Z",
-    "resourceVersionCreationDateTime": "2020-11-06T19:30:47Z",
-    "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc92dc9a.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Salt",
       "Description": "Curve associated to a salt dominant lithology",
@@ -143,9 +143,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-11-06T19:30:47Z",
-    "resourceVersionCreationDateTime": "2020-11-06T19:30:47Z",
-    "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc92dc9a.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Igneous",
       "Description": "Curve associated to a igneous rock dominant lithology",
@@ -174,9 +174,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-11-06T19:30:47Z",
-    "resourceVersionCreationDateTime": "2020-11-06T19:30:47Z",
-    "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc92dc9a.",
+    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+    "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Composite",
       "Description": "Curve associated to a composite lithology",
