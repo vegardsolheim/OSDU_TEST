@@ -1,5 +1,5 @@
 # List of Reference Value Manifests
-Last commit SHA on this branch "master" `a4c24fca`.
+Last commit SHA on this branch "master" `119dd653`.
 
 
 Reference Value Type (Schema Version)|Source Folder|Commit SHA|Status|Workbook|Manifest
@@ -7,10 +7,10 @@ Reference Value Type (Schema Version)|Source Folder|Commit SHA|Status|Workbook|M
 ActivityType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [ActivityType.1.0.0.xlsx](../Authoring/ActivityType.1.0.0.xlsx)|Empty workbook, no manifest file.
 AgreementType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [AgreementType.1.0.0.xlsx](../Authoring/AgreementType.1.0.0.xlsx)|Empty workbook, no manifest file.
 AliasNameType.1.0.0|Published|`f4f85d65`|Committed|&rarr; [AliasNameType.1.0.0.xlsx](../Published/AliasNameType.1.0.0.xlsx)|&rarr; [AliasNameType.1.0.0.json](../Manifests/reference-data/AliasNameType.1.0.0.json)
-AliasNameTypeClass.1.0.0|Authoring|`9efcc555`|Uncommitted changes|&rarr; [AliasNameTypeClass.1.0.0.xlsx](../Authoring/AliasNameTypeClass.1.0.0.xlsx)|&rarr; [AliasNameTypeClass.1.0.0.json](../Manifests/reference-data/AliasNameTypeClass.1.0.0.json)
+AliasNameTypeClass.1.0.0|Authoring|`a17e49ae`|Committed|&rarr; [AliasNameTypeClass.1.0.0.xlsx](../Authoring/AliasNameTypeClass.1.0.0.xlsx)|&rarr; [AliasNameTypeClass.1.0.0.json](../Manifests/reference-data/AliasNameTypeClass.1.0.0.json)
 AnisotropyType.1.0.0|Published|`0b4db59a`|Committed|&rarr; [AnisotropyType.1.0.0.xlsx](../Published/AnisotropyType.1.0.0.xlsx)|&rarr; [AnisotropyType.1.0.0.json](../Manifests/reference-data/AnisotropyType.1.0.0.json)
 ArtefactRole.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [ArtefactRole.1.0.0.xlsx](../Authoring/ArtefactRole.1.0.0.xlsx)|Empty workbook, no manifest file.
-ArtificialLiftType.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [ArtificialLiftType.1.0.0.xlsx](../Authoring/ArtificialLiftType.1.0.0.xlsx)|&rarr; [ArtificialLiftType.1.0.0.json](../Manifests/reference-data/ArtificialLiftType.1.0.0.json)
+ArtificialLiftType.1.0.0|Authoring|`119dd653`|Committed|&rarr; [ArtificialLiftType.1.0.0.xlsx](../Authoring/ArtificialLiftType.1.0.0.xlsx)|&rarr; [ArtificialLiftType.1.0.0.json](../Manifests/reference-data/ArtificialLiftType.1.0.0.json)
 AzimuthReferenceType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [AzimuthReferenceType.1.0.0.xlsx](../Authoring/AzimuthReferenceType.1.0.0.xlsx)|Empty workbook, no manifest file.
 BasinType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [BasinType.1.0.0.xlsx](../Authoring/BasinType.1.0.0.xlsx)|Empty workbook, no manifest file.
 BinGridDefinitionMethodType.1.0.0|Published|`1e28e1ae`|Committed|&rarr; [BinGridDefinitionMethodType.1.0.0.xlsx](../Published/BinGridDefinitionMethodType.1.0.0.xlsx)|&rarr; [BinGridDefinitionMethodType.1.0.0.json](../Manifests/reference-data/BinGridDefinitionMethodType.1.0.0.json)
@@ -71,8 +71,8 @@ ProspectType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [ProspectType.1.0.0.xls
 QualitativeSpatialAccuracyType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [QualitativeSpatialAccuracyType.1.0.0.xlsx](../Authoring/QualitativeSpatialAccuracyType.1.0.0.xlsx)|Empty workbook, no manifest file.
 QualityDataRule.1.0.0|Authoring|`a4bfd3f4`|Committed|&rarr; [QualityDataRule.1.0.0.xlsx](../Authoring/QualityDataRule.1.0.0.xlsx)|&rarr; [QualityDataRule.1.0.0.json](../Manifests/reference-data/QualityDataRule.1.0.0.json)
 QuantitativeAccuracyBand.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [QuantitativeAccuracyBand.1.0.0.xlsx](../Authoring/QuantitativeAccuracyBand.1.0.0.xlsx)|Empty workbook, no manifest file.
-ResourceCurationStatus.1.0.0|Published|`0b4db59a`|Committed|&rarr; [ResourceCurationStatus.1.0.0.xlsx](../Published/ResourceCurationStatus.1.0.0.xlsx)|&rarr; [ResourceCurationStatus.1.0.0.json](../Manifests/reference-data/ResourceCurationStatus.1.0.0.json)
-ResourceLifecycleStatus.1.0.0|Published|`0b4db59a`|Committed|&rarr; [ResourceLifecycleStatus.1.0.0.xlsx](../Published/ResourceLifecycleStatus.1.0.0.xlsx)|&rarr; [ResourceLifecycleStatus.1.0.0.json](../Manifests/reference-data/ResourceLifecycleStatus.1.0.0.json)
+ResourceCurationStatus.1.0.0|Published|`03665ec6`|Committed|&rarr; [ResourceCurationStatus.1.0.0.xlsx](../Published/ResourceCurationStatus.1.0.0.xlsx)|&rarr; [ResourceCurationStatus.1.0.0.json](../Manifests/reference-data/ResourceCurationStatus.1.0.0.json)
+ResourceLifecycleStatus.1.0.0|Published|`03665ec6`|Committed|&rarr; [ResourceLifecycleStatus.1.0.0.xlsx](../Published/ResourceLifecycleStatus.1.0.0.xlsx)|&rarr; [ResourceLifecycleStatus.1.0.0.json](../Manifests/reference-data/ResourceLifecycleStatus.1.0.0.json)
 ResourceSecurityClassification.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [ResourceSecurityClassification.1.0.0.xlsx](../Authoring/ResourceSecurityClassification.1.0.0.xlsx)|Empty workbook, no manifest file.
 SchemaFormatType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [SchemaFormatType.1.0.0.xlsx](../Authoring/SchemaFormatType.1.0.0.xlsx)|Empty workbook, no manifest file.
 SectionType.1.0.0|Authoring|`dc28d096`|Committed|&rarr; [SectionType.1.0.0.xlsx](../Authoring/SectionType.1.0.0.xlsx)|&rarr; [SectionType.1.0.0.json](../Manifests/reference-data/SectionType.1.0.0.json)

@@ -24,7 +24,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "True Vertical Depth",
-      "AliasName": "TVD",
+      "NameAlias": [
+        {
+          "AliasName": "TVD"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : True Vertical Depth",
       "AttributionAuthority": "OSDU",
       "ID": "True Vertical Depth",
@@ -56,7 +60,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Measured Depth",
-      "AliasName": "MD",
+      "NameAlias": [
+        {
+          "AliasName": "MD"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Measured Depth",
       "AttributionAuthority": "OSDU",
       "ID": "Measured Depth",
@@ -88,7 +96,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Two Way Time",
-      "AliasName": "TWT",
+      "NameAlias": [
+        {
+          "AliasName": "TWT"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Two Way Time",
       "AttributionAuthority": "OSDU",
       "ID": "Two Way Time",
@@ -120,7 +132,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Normal Hydrostatic Pressure",
-      "AliasName": "PNORM",
+      "NameAlias": [
+        {
+          "AliasName": "PNORM"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Hydrostatic Pressure",
       "AttributionAuthority": "OSDU",
       "ID": "Normal Hydrostatic Pressure",
@@ -152,7 +168,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore  Pressure",
-      "AliasName": "PP",
+      "NameAlias": [
+        {
+          "AliasName": "PP"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore  Pressure",
       "AttributionAuthority": "OSDU",
       "ID": "Pore  Pressure",
@@ -184,7 +204,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Estimated from Log",
-      "AliasName": "PP LOG",
+      "NameAlias": [
+        {
+          "AliasName": "PP LOG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Log",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Estimated from Log",
@@ -216,7 +240,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Estimated from Drilling Parameter",
-      "AliasName": "PP DP",
+      "NameAlias": [
+        {
+          "AliasName": "PP DP"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Drilling Parameter",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Estimated from Drilling Parameter",
@@ -248,7 +276,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Estimated from Connection Gas ",
-      "AliasName": "PP CG",
+      "NameAlias": [
+        {
+          "AliasName": "PP CG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Connection Gas ",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Estimated from Connection Gas",
@@ -280,7 +312,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Estimated from Drill Gas ",
-      "AliasName": "PP DG",
+      "NameAlias": [
+        {
+          "AliasName": "PP DG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Drill Gas ",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Estimated from Drill Gas",
@@ -312,7 +348,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Estimated from Sonic",
-      "AliasName": "PP DT",
+      "NameAlias": [
+        {
+          "AliasName": "PP DT"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Sonic",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Estimated from Sonic",
@@ -344,7 +384,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Estimated from Resistivity",
-      "AliasName": "PP RES",
+      "NameAlias": [
+        {
+          "AliasName": "PP RES"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Resistivity",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Estimated from Resistivity",
@@ -376,7 +420,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Estimated from Density",
-      "AliasName": "PP RHOB",
+      "NameAlias": [
+        {
+          "AliasName": "PP RHOB"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Density",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Estimated from Density",
@@ -408,7 +456,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Estimated from Total Porosity",
-      "AliasName": "PP PHIT",
+      "NameAlias": [
+        {
+          "AliasName": "PP PHIT"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Total Porosity",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Estimated from Total Porosity",
@@ -440,7 +492,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure from Corrected Drilling Exponent",
-      "AliasName": "PP DXC",
+      "NameAlias": [
+        {
+          "AliasName": "PP DXC"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure from Corrected Drilling Exponent",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure from Corrected Drilling Exponent",
@@ -472,7 +528,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure from Mechanical Specific Energy",
-      "AliasName": "PP MSE",
+      "NameAlias": [
+        {
+          "AliasName": "PP MSE"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure from Mechanical Specific Energy",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure from Mechanical Specific Energy",
@@ -504,7 +564,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure from Basin Model",
-      "AliasName": "PP BM",
+      "NameAlias": [
+        {
+          "AliasName": "PP BM"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure from Basin Model",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure from Basin Model",
@@ -536,7 +600,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Estimated from Seismic Velocity ",
-      "AliasName": "PP VSEIS",
+      "NameAlias": [
+        {
+          "AliasName": "PP VSEIS"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Seismic Velocity ",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Estimated from Seismic Velocity",
@@ -568,7 +636,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Structurally Adjusted Pore Pressure",
-      "AliasName": "PP ZADJ",
+      "NameAlias": [
+        {
+          "AliasName": "PP ZADJ"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Structurally Adjusted Pore Pressure",
       "AttributionAuthority": "OSDU",
       "ID": "Structurally Adjusted Pore Pressure",
@@ -600,7 +672,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Measured Formation Pressure",
-      "AliasName": "PP MEAS",
+      "NameAlias": [
+        {
+          "AliasName": "PP MEAS"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Measured Formation Pressure",
       "AttributionAuthority": "OSDU",
       "ID": "Measured Formation Pressure",
@@ -632,7 +708,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Fracture Pressure",
-      "AliasName": "FP",
+      "NameAlias": [
+        {
+          "AliasName": "FP"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Pressure",
       "AttributionAuthority": "OSDU",
       "ID": "Fracture Pressure",
@@ -664,7 +744,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Fracture Initiation Pressure",
-      "AliasName": "FIP",
+      "NameAlias": [
+        {
+          "AliasName": "FIP"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Initiation Pressure",
       "AttributionAuthority": "OSDU",
       "ID": "Fracture Initiation Pressure",
@@ -696,7 +780,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Fracture Propagation Pressure",
-      "AliasName": "FPP",
+      "NameAlias": [
+        {
+          "AliasName": "FPP"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Propagation Pressure",
       "AttributionAuthority": "OSDU",
       "ID": "Fracture Propagation Pressure",
@@ -728,7 +816,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Fracture Breakdown Pressure",
-      "AliasName": "FBP",
+      "NameAlias": [
+        {
+          "AliasName": "FBP"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Breakdown Pressure",
       "AttributionAuthority": "OSDU",
       "ID": "Fracture Breakdown Pressure",
@@ -760,7 +852,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Fracture Closure Pressure",
-      "AliasName": "FCP",
+      "NameAlias": [
+        {
+          "AliasName": "FCP"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Closure Pressure",
       "AttributionAuthority": "OSDU",
       "ID": "Fracture Closure Pressure",
@@ -792,7 +888,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Least Principle Stress",
-      "AliasName": "LPS",
+      "NameAlias": [
+        {
+          "AliasName": "LPS"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Least Principle Stress",
       "AttributionAuthority": "OSDU",
       "ID": "Least Principle Stress",
@@ -824,7 +924,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Intermediate Principle Stress",
-      "AliasName": "IPS",
+      "NameAlias": [
+        {
+          "AliasName": "IPS"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Intermediate Principle Stress",
       "AttributionAuthority": "OSDU",
       "ID": "Intermediate Principle Stress",
@@ -856,7 +960,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Maximum Principle Stress",
-      "AliasName": "MPS",
+      "NameAlias": [
+        {
+          "AliasName": "MPS"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Maximum Principle Stress",
       "AttributionAuthority": "OSDU",
       "ID": "Maximum Principle Stress",
@@ -888,7 +996,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Max Horizontal Stress",
-      "AliasName": "SHmax",
+      "NameAlias": [
+        {
+          "AliasName": "SHmax"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Max Horizontal Stress",
       "AttributionAuthority": "OSDU",
       "ID": "Max Horizontal Stress",
@@ -920,7 +1032,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Minimum Horizontal Stress",
-      "AliasName": "Shmin",
+      "NameAlias": [
+        {
+          "AliasName": "Shmin"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Minimum Horizontal Stress",
       "AttributionAuthority": "OSDU",
       "ID": "Minimum Horizontal Stress",
@@ -952,7 +1068,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Vertical Stress",
-      "AliasName": "SV",
+      "NameAlias": [
+        {
+          "AliasName": "SV"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Vertical Stress",
       "AttributionAuthority": "OSDU",
       "ID": "Vertical Stress",
@@ -984,7 +1104,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Mean Stress",
-      "AliasName": "MS",
+      "NameAlias": [
+        {
+          "AliasName": "MS"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Mean Stress",
       "AttributionAuthority": "OSDU",
       "ID": "Mean Stress",
@@ -1016,7 +1140,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Overburden Pressure",
-      "AliasName": "OB",
+      "NameAlias": [
+        {
+          "AliasName": "OB"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Overburden Pressure",
       "AttributionAuthority": "OSDU",
       "ID": "Overburden Pressure",
@@ -1048,7 +1176,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Maximum Horizontal Stress Azimuth",
-      "AliasName": "SHAZ",
+      "NameAlias": [
+        {
+          "AliasName": "SHAZ"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Maximum Horizontal Stress Azimuth",
       "AttributionAuthority": "OSDU",
       "ID": "Maximum Horizontal Stress Azimuth",
@@ -1080,7 +1212,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Effective Stress",
-      "AliasName": "ES",
+      "NameAlias": [
+        {
+          "AliasName": "ES"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Effective Stress",
       "AttributionAuthority": "OSDU",
       "ID": "Effective Stress",
@@ -1112,7 +1248,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Normal Effective Stress",
-      "AliasName": "ESN",
+      "NameAlias": [
+        {
+          "AliasName": "ESN"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Effective Stress",
       "AttributionAuthority": "OSDU",
       "ID": "Normal Effective Stress",
@@ -1144,7 +1284,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Vertical Effective Stress",
-      "AliasName": "VES",
+      "NameAlias": [
+        {
+          "AliasName": "VES"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Vertical Effective Stress",
       "AttributionAuthority": "OSDU",
       "ID": "Vertical Effective Stress",
@@ -1176,7 +1320,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Mean Effective Stress",
-      "AliasName": "MES",
+      "NameAlias": [
+        {
+          "AliasName": "MES"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Mean Effective Stress",
       "AttributionAuthority": "OSDU",
       "ID": "Mean Effective Stress",
@@ -1208,7 +1356,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Overpressure",
-      "AliasName": "OP",
+      "NameAlias": [
+        {
+          "AliasName": "OP"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Overpressure",
       "AttributionAuthority": "OSDU",
       "ID": "Overpressure",
@@ -1240,7 +1392,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Subnormal Pressure",
-      "AliasName": "PSNORM",
+      "NameAlias": [
+        {
+          "AliasName": "PSNORM"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Subnormal Pressure",
       "AttributionAuthority": "OSDU",
       "ID": "Subnormal Pressure",
@@ -1272,7 +1428,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Breakout width, in degrees (angle)",
-      "AliasName": "BOAngle",
+      "NameAlias": [
+        {
+          "AliasName": "BOAngle"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Breakout width, in degrees (angle)",
       "AttributionAuthority": "OSDU",
       "ID": "Breakout width, in degrees (angle)",
@@ -1304,7 +1464,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Shear Failure Pressure (Collapse Pressure)",
-      "AliasName": "SFP",
+      "NameAlias": [
+        {
+          "AliasName": "SFP"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Shear Failure Pressure (Collapse Pressure)",
       "AttributionAuthority": "OSDU",
       "ID": "Shear Failure Pressure (Collapse Pressure)",
@@ -1336,7 +1500,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Shear Failure Pressure Gradient (Collapse Pressure Gradient)",
-      "AliasName": "SFPG",
+      "NameAlias": [
+        {
+          "AliasName": "SFPG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Shear Failure Pressure Gradient (Collapse Pressure Gradient)",
       "AttributionAuthority": "OSDU",
       "ID": "Shear Failure Pressure Gradient (Collapse Pressure Gradient)",
@@ -1368,7 +1536,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Friction Angle (Failure Criteria)",
-      "AliasName": "FA",
+      "NameAlias": [
+        {
+          "AliasName": "FA"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Friction Angle (Failure Criteria)",
       "AttributionAuthority": "OSDU",
       "ID": "Friction Angle (Failure Criteria)",
@@ -1400,7 +1572,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Unconfined Compressive Strength    ",
-      "AliasName": "UCS",
+      "NameAlias": [
+        {
+          "AliasName": "UCS"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Unconfined Compressive Strength    ",
       "AttributionAuthority": "OSDU",
       "ID": "Unconfined Compressive Strength",
@@ -1432,7 +1608,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Normal Hydrostatic Pressure Gradient",
-      "AliasName": "PNORMG",
+      "NameAlias": [
+        {
+          "AliasName": "PNORMG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Hydrostatic Pressure Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Normal Hydrostatic Pressure Gradient",
@@ -1464,7 +1644,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Gradient",
-      "AliasName": "PPG",
+      "NameAlias": [
+        {
+          "AliasName": "PPG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Gradient",
@@ -1496,7 +1680,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Gradient Estimated from Log",
-      "AliasName": "PPG EST",
+      "NameAlias": [
+        {
+          "AliasName": "PPG EST"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Log",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Gradient Estimated from Log",
@@ -1528,7 +1716,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Gradient Estimated from Drilling Parameter",
-      "AliasName": "PPG DP",
+      "NameAlias": [
+        {
+          "AliasName": "PPG DP"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Drilling Parameter",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Gradient Estimated from Drilling Parameter",
@@ -1560,7 +1752,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Gradient Estimated from Drill Gas ",
-      "AliasName": "PPG DG",
+      "NameAlias": [
+        {
+          "AliasName": "PPG DG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Drill Gas ",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Gradient Estimated from Drill Gas",
@@ -1592,7 +1788,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Gradient Estimated from Connection Gas",
-      "AliasName": "PPG CG",
+      "NameAlias": [
+        {
+          "AliasName": "PPG CG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Connection Gas",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Gradient Estimated from Connection Gas",
@@ -1624,7 +1824,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Gradient Estimated from Sonic",
-      "AliasName": "PPG DT",
+      "NameAlias": [
+        {
+          "AliasName": "PPG DT"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Sonic",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Gradient Estimated from Sonic",
@@ -1656,7 +1860,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Gradient Estimated from Resistivity",
-      "AliasName": "PPG RES",
+      "NameAlias": [
+        {
+          "AliasName": "PPG RES"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Resistivity",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Gradient Estimated from Resistivity",
@@ -1688,7 +1896,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Gradient Estimated from Density",
-      "AliasName": "PPG RHOB",
+      "NameAlias": [
+        {
+          "AliasName": "PPG RHOB"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Density",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Gradient Estimated from Density",
@@ -1720,7 +1932,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Gradient Estimated from Total Porosity",
-      "AliasName": "PPG PHIT",
+      "NameAlias": [
+        {
+          "AliasName": "PPG PHIT"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Total Porosity",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Gradient Estimated from Total Porosity",
@@ -1752,7 +1968,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Gradient from Corrected Drilling Exponent",
-      "AliasName": "PPG DxC",
+      "NameAlias": [
+        {
+          "AliasName": "PPG DxC"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient from Corrected Drilling Exponent",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Gradient from Corrected Drilling Exponent",
@@ -1784,7 +2004,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Gradient from Mechanical Specific Energy",
-      "AliasName": "PPG MSE",
+      "NameAlias": [
+        {
+          "AliasName": "PPG MSE"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient from Mechanical Specific Energy",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Gradient from Mechanical Specific Energy",
@@ -1816,7 +2040,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Gradient Estimated from Seismic Velocity ",
-      "AliasName": "PPG VSEIS",
+      "NameAlias": [
+        {
+          "AliasName": "PPG VSEIS"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Seismic Velocity ",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Gradient Estimated from Seismic Velocity",
@@ -1848,7 +2076,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore Pressure Gradient from Basin Model",
-      "AliasName": "PPG BM",
+      "NameAlias": [
+        {
+          "AliasName": "PPG BM"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient from Basin Model",
       "AttributionAuthority": "OSDU",
       "ID": "Pore Pressure Gradient from Basin Model",
@@ -1880,7 +2112,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Structurally Adjusted Pore Pressure Gradient",
-      "AliasName": "PPG ZADJ",
+      "NameAlias": [
+        {
+          "AliasName": "PPG ZADJ"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Structurally Adjusted Pore Pressure Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Structurally Adjusted Pore Pressure Gradient",
@@ -1912,7 +2148,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Measured Formation Pressure Gradient",
-      "AliasName": "PPG MEAS",
+      "NameAlias": [
+        {
+          "AliasName": "PPG MEAS"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Measured Formation Pressure Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Measured Formation Pressure Gradient",
@@ -1944,7 +2184,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Fracture Gradient",
-      "AliasName": "FG",
+      "NameAlias": [
+        {
+          "AliasName": "FG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Fracture Gradient",
@@ -1976,7 +2220,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Fracture Initiation Pressure Gradient",
-      "AliasName": "FIPG",
+      "NameAlias": [
+        {
+          "AliasName": "FIPG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Initiation Pressure Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Fracture Initiation Pressure Gradient",
@@ -2008,7 +2256,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Fracture Propagation Pressure Gradient",
-      "AliasName": "FPPG",
+      "NameAlias": [
+        {
+          "AliasName": "FPPG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Propagation Pressure Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Fracture Propagation Pressure Gradient",
@@ -2040,7 +2292,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Fracture Breakdown Gradient",
-      "AliasName": "FBPG",
+      "NameAlias": [
+        {
+          "AliasName": "FBPG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Breakdown Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Fracture Breakdown Gradient",
@@ -2072,7 +2328,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Fracture Closure Gradient",
-      "AliasName": "FCPG",
+      "NameAlias": [
+        {
+          "AliasName": "FCPG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Closure Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Fracture Closure Gradient",
@@ -2104,7 +2364,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Achievable Fracture Gradient",
-      "AliasName": "FG ACHIV",
+      "NameAlias": [
+        {
+          "AliasName": "FG ACHIV"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Achievable Fracture Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Achievable Fracture Gradient",
@@ -2136,7 +2400,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Strengthened Fracture Gradient",
-      "AliasName": "FG STREN",
+      "NameAlias": [
+        {
+          "AliasName": "FG STREN"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Strengthened Fracture Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Strengthened Fracture Gradient",
@@ -2168,7 +2436,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Modeled Fracture Gradient",
-      "AliasName": "FG BM",
+      "NameAlias": [
+        {
+          "AliasName": "FG BM"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Modeled Fracture Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Modeled Fracture Gradient",
@@ -2200,7 +2472,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Least Principle Stress Gradient",
-      "AliasName": "LPSG",
+      "NameAlias": [
+        {
+          "AliasName": "LPSG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Least Principle Stress Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Least Principle Stress Gradient",
@@ -2232,7 +2508,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Intermediate Principle Stress Gradient",
-      "AliasName": "IPSG",
+      "NameAlias": [
+        {
+          "AliasName": "IPSG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Intermediate Principle Stress Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Intermediate Principle Stress Gradient",
@@ -2264,7 +2544,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Maximum Principle Stress Gradient",
-      "AliasName": "MPSG",
+      "NameAlias": [
+        {
+          "AliasName": "MPSG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Maximum Principle Stress Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Maximum Principle Stress Gradient",
@@ -2296,7 +2580,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Max Horizontal Stress Gradient",
-      "AliasName": "SHmaxG",
+      "NameAlias": [
+        {
+          "AliasName": "SHmaxG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Max Horizontal Stress Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Max Horizontal Stress Gradient",
@@ -2328,7 +2616,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Minimum Horizontal Stress Gradient",
-      "AliasName": "ShminG",
+      "NameAlias": [
+        {
+          "AliasName": "ShminG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Minimum Horizontal Stress Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Minimum Horizontal Stress Gradient",
@@ -2360,7 +2652,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Vertical Stress Gradient",
-      "AliasName": "SVG",
+      "NameAlias": [
+        {
+          "AliasName": "SVG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Vertical Stress Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Vertical Stress Gradient",
@@ -2392,7 +2688,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Mean Stress Gradient",
-      "AliasName": "MSG",
+      "NameAlias": [
+        {
+          "AliasName": "MSG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Mean Stress Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Mean Stress Gradient",
@@ -2424,7 +2724,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Overburden Gradient",
-      "AliasName": "OBG",
+      "NameAlias": [
+        {
+          "AliasName": "OBG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Overburden Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Overburden Gradient",
@@ -2456,7 +2760,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Effective Stress Gradient",
-      "AliasName": "ESG",
+      "NameAlias": [
+        {
+          "AliasName": "ESG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Effective Stress Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Effective Stress Gradient",
@@ -2488,7 +2796,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Normal Effective Stress Gradient",
-      "AliasName": "NESG",
+      "NameAlias": [
+        {
+          "AliasName": "NESG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Effective Stress Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Normal Effective Stress Gradient",
@@ -2520,7 +2832,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Vertical Effective Stress Gradient",
-      "AliasName": "VESG",
+      "NameAlias": [
+        {
+          "AliasName": "VESG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Vertical Effective Stress Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Vertical Effective Stress Gradient",
@@ -2552,7 +2868,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Mean Effective Stress Gradient",
-      "AliasName": "MESG",
+      "NameAlias": [
+        {
+          "AliasName": "MESG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Mean Effective Stress Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Mean Effective Stress Gradient",
@@ -2584,7 +2904,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Overpressure Gradient",
-      "AliasName": "OPG",
+      "NameAlias": [
+        {
+          "AliasName": "OPG"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Overpressure Gradient",
       "AttributionAuthority": "OSDU",
       "ID": "Overpressure Gradient",
@@ -2616,7 +2940,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Normal Compaction Trendline ",
-      "AliasName": "NCT",
+      "NameAlias": [
+        {
+          "AliasName": "NCT"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline ",
       "AttributionAuthority": "OSDU",
       "ID": "Normal Compaction Trendline",
@@ -2648,7 +2976,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Normal Compaction Trendline - Sonic",
-      "AliasName": "NCT DT",
+      "NameAlias": [
+        {
+          "AliasName": "NCT DT"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Sonic",
       "AttributionAuthority": "OSDU",
       "ID": "Normal Compaction Trendline - Sonic",
@@ -2680,7 +3012,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Normal Compaction Trendline - Resistivity",
-      "AliasName": "NCT RES",
+      "NameAlias": [
+        {
+          "AliasName": "NCT RES"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Resistivity",
       "AttributionAuthority": "OSDU",
       "ID": "Normal Compaction Trendline - Resistivity",
@@ -2712,7 +3048,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Normal Compaction Trendline - Density",
-      "AliasName": "NCT RHOB",
+      "NameAlias": [
+        {
+          "AliasName": "NCT RHOB"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Density",
       "AttributionAuthority": "OSDU",
       "ID": "Normal Compaction Trendline - Density",
@@ -2744,7 +3084,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Normal Compaction Trendline - Corrected Drilling Exponent",
-      "AliasName": "NCT DXC",
+      "NameAlias": [
+        {
+          "AliasName": "NCT DXC"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Corrected Drilling Exponent",
       "AttributionAuthority": "OSDU",
       "ID": "Normal Compaction Trendline - Corrected Drilling Exponent",
@@ -2776,7 +3120,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Normal Compaction Trendline - Mechanical Specific Energy",
-      "AliasName": "NCT MSE",
+      "NameAlias": [
+        {
+          "AliasName": "NCT MSE"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Mechanical Specific Energy",
       "AttributionAuthority": "OSDU",
       "ID": "Normal Compaction Trendline - Mechanical Specific Energy",
@@ -2808,7 +3156,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Normal Compaction Trendline - Total Porosity",
-      "AliasName": "NCT PHIT",
+      "NameAlias": [
+        {
+          "AliasName": "NCT PHIT"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Total Porosity",
       "AttributionAuthority": "OSDU",
       "ID": "Normal Compaction Trendline - Total Porosity",
@@ -2840,7 +3192,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Pore-Frac Window",
-      "AliasName": "PFW",
+      "NameAlias": [
+        {
+          "AliasName": "PFW"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore-Frac Window",
       "AttributionAuthority": "OSDU",
       "ID": "Pore-Frac Window",
@@ -2872,7 +3228,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Margin",
-      "AliasName": "MRGN",
+      "NameAlias": [
+        {
+          "AliasName": "MRGN"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Margin",
       "AttributionAuthority": "OSDU",
       "ID": "Margin",
@@ -2904,7 +3264,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Safe Drilling Margin",
-      "AliasName": "SDM",
+      "NameAlias": [
+        {
+          "AliasName": "SDM"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Safe Drilling Margin",
       "AttributionAuthority": "OSDU",
       "ID": "Safe Drilling Margin",
@@ -2936,7 +3300,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "MPD Back Pressure",
-      "AliasName": "MPD BP",
+      "NameAlias": [
+        {
+          "AliasName": "MPD BP"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : MPD Back Pressure",
       "AttributionAuthority": "OSDU",
       "ID": "MPD Back Pressure",
@@ -2968,7 +3336,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Temperature BHA ",
-      "AliasName": "TEMP BHA",
+      "NameAlias": [
+        {
+          "AliasName": "TEMP BHA"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Temperature BHA ",
       "AttributionAuthority": "OSDU",
       "ID": "Temperature BHA",
@@ -3000,7 +3372,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Temperature Annular ",
-      "AliasName": "TEMP A",
+      "NameAlias": [
+        {
+          "AliasName": "TEMP A"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Temperature Annular ",
       "AttributionAuthority": "OSDU",
       "ID": "Temperature Annular",
@@ -3032,7 +3408,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Formation Temperature",
-      "AliasName": "FTEMP",
+      "NameAlias": [
+        {
+          "AliasName": "FTEMP"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Formation Temperature",
       "AttributionAuthority": "OSDU",
       "ID": "Formation Temperature",
@@ -3064,7 +3444,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Corrected Temperature",
-      "AliasName": "TEMP C",
+      "NameAlias": [
+        {
+          "AliasName": "TEMP C"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Corrected Temperature",
       "AttributionAuthority": "OSDU",
       "ID": "Corrected Temperature",
@@ -3096,7 +3480,11 @@
     "source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096.",
     "data": {
       "Name": "Sedimentation Rate",
-      "AliasName": "SEDRT",
+      "NameAlias": [
+        {
+          "AliasName": "SEDRT"
+        }
+      ],
       "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Sedimentation Rate",
       "AttributionAuthority": "OSDU",
       "ID": "Sedimentation Rate",

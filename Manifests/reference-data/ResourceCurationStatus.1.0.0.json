@@ -19,12 +19,13 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "resourceObjectCreationDateTime": "2020-11-29T18:23:30Z",
+    "resourceVersionCreationDateTime": "2020-11-29T18:23:30Z",
+    "source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 03665ec6.",
     "data": {
       "Name": "CREATED",
-      "DefinitionOrganisationID": "The resource instance has been created, but ingestion has not yet started.",
+      "Description": "The resource instance has been created, but ingestion has not yet started.",
+      "AttributionAuthority": "OSDU",
       "ID": "CREATED",
       "Code": "CREATED"
     }
@@ -49,12 +50,13 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "resourceObjectCreationDateTime": "2020-11-29T18:23:30Z",
+    "resourceVersionCreationDateTime": "2020-11-29T18:23:30Z",
+    "source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 03665ec6.",
     "data": {
       "Name": "CURATING",
-      "DefinitionOrganisationID": "The curation process is in progress. E.g. A Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.",
+      "Description": "The curation process is in progress. E.g. A Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.",
+      "AttributionAuthority": "OSDU",
       "ID": "CURATING",
       "Code": "CURATING"
     }
@@ -79,12 +81,13 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "resourceObjectCreationDateTime": "2020-11-29T18:23:30Z",
+    "resourceVersionCreationDateTime": "2020-11-29T18:23:30Z",
+    "source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 03665ec6.",
     "data": {
       "Name": "CURATED",
-      "DefinitionOrganisationID": "The curation process has completed.\u00a0 ",
+      "Description": "The curation process has completed.\u00a0 ",
+      "AttributionAuthority": "OSDU",
       "ID": "CURATED",
       "Code": "CURATED"
     }

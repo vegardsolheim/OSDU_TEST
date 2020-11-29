@@ -1,6 +1,6 @@
 [
   {
-    "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:No artificial lift",
+    "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:NoArtificialLift",
     "kind": "osdu:wks:ArtificialLiftType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -19,17 +19,18 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA dc28d096.",
+    "resourceObjectCreationDateTime": "2020-11-29T18:24:38Z",
+    "resourceVersionCreationDateTime": "2020-11-29T18:24:38Z",
+    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653.",
     "data": {
       "Name": "No artificial lift",
-      "ID": "No artificial lift",
-      "Code": "No artificial lift"
+      "Code": "NoArtificialLift",
+      "AttributionAuthority": "OSDU",
+      "ID": "NoArtificialLift"
     }
   },
   {
-    "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:Other lift type",
+    "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:OtherLiftType",
     "kind": "osdu:wks:ArtificialLiftType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -48,17 +49,18 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA dc28d096.",
+    "resourceObjectCreationDateTime": "2020-11-29T18:24:38Z",
+    "resourceVersionCreationDateTime": "2020-11-29T18:24:38Z",
+    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653.",
     "data": {
       "Name": "Other lift type",
-      "ID": "Other lift type",
-      "Code": "Other lift type"
+      "Code": "OtherLiftType",
+      "AttributionAuthority": "OSDU",
+      "ID": "OtherLiftType"
     }
   },
   {
-    "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:Gas lift",
+    "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:GasLift",
     "kind": "osdu:wks:ArtificialLiftType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -77,17 +79,18 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA dc28d096.",
+    "resourceObjectCreationDateTime": "2020-11-29T18:24:38Z",
+    "resourceVersionCreationDateTime": "2020-11-29T18:24:38Z",
+    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653.",
     "data": {
       "Name": "Gas lift",
-      "ID": "Gas lift",
-      "Code": "Gas lift"
+      "Code": "GasLift",
+      "AttributionAuthority": "OSDU",
+      "ID": "GasLift"
     }
   },
   {
-    "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:ESP",
+    "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:ElectricalSubmersiblePump",
     "kind": "osdu:wks:ArtificialLiftType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -106,17 +109,25 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA dc28d096.",
+    "resourceObjectCreationDateTime": "2020-11-29T18:24:38Z",
+    "resourceVersionCreationDateTime": "2020-11-29T18:24:38Z",
+    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653.",
     "data": {
-      "Name": "ESP",
-      "ID": "ESP",
-      "Code": "ESP"
+      "Name": "Electrical submersible pump",
+      "NameAlias": [
+        {
+          "AliasName": "ESP",
+          "AliasNameTypeID": "Acronym"
+        },
+        {}
+      ],
+      "Code": "ElectricalSubmersiblePump",
+      "AttributionAuthority": "OSDU",
+      "ID": "ElectricalSubmersiblePump"
     }
   },
   {
-    "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:Beam pump",
+    "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:BeamPump",
     "kind": "osdu:wks:ArtificialLiftType.1.0.0",
     "groupType": "reference-data",
     "acl": {
@@ -135,13 +146,14 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA dc28d096.",
+    "resourceObjectCreationDateTime": "2020-11-29T18:24:38Z",
+    "resourceVersionCreationDateTime": "2020-11-29T18:24:38Z",
+    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653.",
     "data": {
       "Name": "Beam pump",
-      "ID": "Beam pump",
-      "Code": "Beam pump"
+      "Code": "BeamPump",
+      "AttributionAuthority": "OSDU",
+      "ID": "BeamPump"
     }
   },
   {
@@ -164,13 +176,14 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA dc28d096.",
+    "resourceObjectCreationDateTime": "2020-11-29T18:24:38Z",
+    "resourceVersionCreationDateTime": "2020-11-29T18:24:38Z",
+    "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653.",
     "data": {
       "Name": "PCP",
-      "ID": "PCP",
-      "Code": "PCP"
+      "Code": "PCP",
+      "AttributionAuthority": "OSDU",
+      "ID": "PCP"
     }
   }
 ]

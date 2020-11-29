@@ -19,12 +19,13 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "resourceObjectCreationDateTime": "2020-11-29T18:23:30Z",
+    "resourceVersionCreationDateTime": "2020-11-29T18:23:30Z",
+    "source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 03665ec6.",
     "data": {
       "Name": "LOADING",
-      "DefinitionOrganisationID": "When the ingestion process received a request to create a resource.",
+      "Description": "When the ingestion process received a request to create a resource.",
+      "AttributionAuthority": "OSDU",
       "ID": "LOADING",
       "Code": "LOADING"
     }
@@ -49,12 +50,13 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "resourceObjectCreationDateTime": "2020-11-29T18:23:30Z",
+    "resourceVersionCreationDateTime": "2020-11-29T18:23:30Z",
+    "source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 03665ec6.",
     "data": {
       "Name": "RECIEVED",
-      "DefinitionOrganisationID": "After RECEIVED, the resource records are created and the content file is placed into storage. ",
+      "Description": "After RECEIVED, the resource records are created and the content file is placed into storage. ",
+      "AttributionAuthority": "OSDU",
       "ID": "RECIEVED",
       "Code": "RECIEVED"
     }
@@ -79,12 +81,13 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "resourceObjectCreationDateTime": "2020-11-29T18:23:30Z",
+    "resourceVersionCreationDateTime": "2020-11-29T18:23:30Z",
+    "source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 03665ec6.",
     "data": {
       "Name": "ACCEPTED",
-      "DefinitionOrganisationID": "When the ingestion process has completed successfully.",
+      "Description": "When the ingestion process has completed successfully.",
+      "AttributionAuthority": "OSDU",
       "ID": "ACCEPTED",
       "Code": "ACCEPTED"
     }
@@ -109,12 +112,13 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 0b4db59a.",
+    "resourceObjectCreationDateTime": "2020-11-29T18:23:30Z",
+    "resourceVersionCreationDateTime": "2020-11-29T18:23:30Z",
+    "source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 03665ec6.",
     "data": {
       "Name": "RESCINDED",
-      "DefinitionOrganisationID": "When a resource is logically deleted from the data platform.\u00a0 This means that the data, metadata, and content file(s) should not be used. ",
+      "Description": "When a resource is logically deleted from the data platform.\u00a0 This means that the data, metadata, and content file(s) should not be used. ",
+      "AttributionAuthority": "OSDU",
       "ID": "RESCINDED",
       "Code": "RESCINDED"
     }
