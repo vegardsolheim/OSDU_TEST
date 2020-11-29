@@ -147,5 +147,9 @@
     "groupType",
     "legal"
   ],
-  "additionalProperties": false
+  "additionalProperties": false,
+  "x-osdu-governance-authorities": [
+    "ISO"
+  ],
+  "x-osdu-governance-model": "OPEN"
 }

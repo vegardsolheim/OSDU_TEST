@@ -5,8 +5,8 @@
 
 # VelocityDirectionType 
 Direction or orientation associated with the velocity model such as vertical, dip-azimuth.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
-* Reference value type, governance model: LOCAL
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema VelocityDirectionType.1.0.0](../../Authoring/reference-data/VelocityDirectionType.1.0.0.json)
 * Link to &rarr; [Generated Schema VelocityDirectionType.1.0.0](../../Generated/reference-data/VelocityDirectionType.1.0.0.json)
  

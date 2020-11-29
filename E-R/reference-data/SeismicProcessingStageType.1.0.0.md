@@ -5,8 +5,8 @@
 
 # SeismicProcessingStageType 
 Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired in the field, such as partial processing, migration, modeling result, synthetic model, inversion, phase rotation.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
-* Reference value type, governance model: LOCAL
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema SeismicProcessingStageType.1.0.0](../../Authoring/reference-data/SeismicProcessingStageType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicProcessingStageType.1.0.0](../../Generated/reference-data/SeismicProcessingStageType.1.0.0.json)
  

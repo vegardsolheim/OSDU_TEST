@@ -5,7 +5,7 @@
 
 # UnitOfMeasure 
 Used to describe the unit of measures.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:Energistics
+* Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema UnitOfMeasure.1.0.0](../../Authoring/reference-data/UnitOfMeasure.1.0.0.json)
 * Link to &rarr; [Generated Schema UnitOfMeasure.1.0.0](../../Generated/reference-data/UnitOfMeasure.1.0.0.json)

@@ -136,7 +136,7 @@
   ],
   "additionalProperties": false,
   "x-osdu-governance-authorities": [
-    "srn:<namespace>:reference-data/OrganisationType:osdu"
+    "OSDU"
   ],
   "x-osdu-governance-model": "FIXED"
 }

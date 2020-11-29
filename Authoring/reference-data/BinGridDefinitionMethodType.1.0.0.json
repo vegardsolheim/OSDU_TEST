@@ -4,7 +4,7 @@
   "title": "BinGridDefinitionMethodType",
   "description": "Mathematical model describing generation of nodes for a regular grid.  Either 4 corner points using perspective transformation or P6 for origin and direction using affine operation.",
   "x-osdu-governance-authorities": [
-    "srn:<namespace>:reference-data/OrganisationType:osdu"
+    "OSDU"
   ],
   "x-osdu-governance-model": "FIXED",
   "type": "object",

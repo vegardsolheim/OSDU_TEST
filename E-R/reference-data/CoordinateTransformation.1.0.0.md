@@ -5,7 +5,7 @@
 
 # CoordinateTransformation 
 Used to describe a coordinate operation between two geodetic CRSs. The type is identified by CoordinateTransformationType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema CoordinateTransformation.1.0.0](../../Authoring/reference-data/CoordinateTransformation.1.0.0.json)
 * Link to &rarr; [Generated Schema CoordinateTransformation.1.0.0](../../Generated/reference-data/CoordinateTransformation.1.0.0.json)

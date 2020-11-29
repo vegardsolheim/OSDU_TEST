@@ -5,8 +5,8 @@
 
 # SeismicTraceDataDimensionalityType 
 The dimensionality of trace data sets (not as acquired but as in the dataset), such as 2D, 3D, 4D.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
-* Reference value type, governance model: LOCAL
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema SeismicTraceDataDimensionalityType.1.0.0](../../Authoring/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceDataDimensionalityType.1.0.0](../../Generated/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json)
  

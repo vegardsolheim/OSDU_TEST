@@ -5,8 +5,8 @@
 
 # WordFormatType 
 Reference data for primitive data format types which describe the computer interpretation of a storage word, such as Integer, Float.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
-* Reference value type, governance model: LOCAL
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema WordFormatType.1.0.0](../../Authoring/reference-data/WordFormatType.1.0.0.json)
 * Link to &rarr; [Generated Schema WordFormatType.1.0.0](../../Generated/reference-data/WordFormatType.1.0.0.json)
  

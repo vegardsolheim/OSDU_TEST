@@ -4,7 +4,7 @@
   "title": "UnitOfMeasure",
   "description": "Used to describe the unit of measures.",
   "x-osdu-governance-authorities": [
-    "srn:<namespace>:reference-data/OrganisationType:Energistics"
+    "Energistics"
   ],
   "x-osdu-governance-model": "OPEN",
   "type": "object",

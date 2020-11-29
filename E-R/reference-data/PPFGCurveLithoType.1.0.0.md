@@ -5,7 +5,7 @@
 
 # PPFGCurveLithoType 
 Reflects the lithological unit a PPFG curve is representing
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PPFGCurveLithoType.1.0.0](../../Authoring/reference-data/PPFGCurveLithoType.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGCurveLithoType.1.0.0](../../Generated/reference-data/PPFGCurveLithoType.1.0.0.json)
@@ -74,6 +74,24 @@ data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.
 data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for PPFGCurveLithoType.1.0.0
+
+
+Status: Authoring
+
+
+Name|Description|AttributionAuthority
+-----|-----|-----
+Sand|Curve associated to a sand dominant lithology|OSDU
+Shale|Curve associated to a shale dominant lithology|OSDU
+Carbonate|Curve associated to a carbonate dominant lithology|OSDU
+Salt|Curve associated to a salt dominant lithology|OSDU
+Igneous|Curve associated to a igneous rock dominant lithology|OSDU
+Composite|Curve associated to a composite lithology|OSDU
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

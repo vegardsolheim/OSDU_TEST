@@ -5,8 +5,8 @@
 
 # SeismicMigrationType 
 Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse Time. May be qualified with domain like depth|time and prestack|poststack.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
-* Reference value type, governance model: LOCAL
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema SeismicMigrationType.1.0.0](../../Authoring/reference-data/SeismicMigrationType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicMigrationType.1.0.0](../../Generated/reference-data/SeismicMigrationType.1.0.0.json)
  

@@ -5,7 +5,7 @@
 
 # TubularUmbilicalServiceType 
 Used to describe the service the umbilical is designed for (such as "Standard", "H2S Sour Service",...).
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TubularUmbilicalServiceType.1.0.0](../../Authoring/reference-data/TubularUmbilicalServiceType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularUmbilicalServiceType.1.0.0](../../Generated/reference-data/TubularUmbilicalServiceType.1.0.0.json)

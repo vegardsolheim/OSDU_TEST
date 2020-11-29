@@ -5,7 +5,7 @@
 
 # DocumentType 
 Used to describe the type of documents.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema DocumentType.1.0.0](../../Authoring/reference-data/DocumentType.1.0.0.json)
 * Link to &rarr; [Generated Schema DocumentType.1.0.0](../../Generated/reference-data/DocumentType.1.0.0.json)

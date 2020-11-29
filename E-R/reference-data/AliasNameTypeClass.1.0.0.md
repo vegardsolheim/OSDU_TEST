@@ -5,7 +5,7 @@
 
 # AliasNameTypeClass 
 Used to describe the type of alias name types. AliasNameTypeClass is intended to be used to categorize alias name types by their general purpose, with values like "Standard Identifier", "System Identifier", and "Moniker". Combined with the AliasNameType, and DefinitionOrganisation one can define a complete context for a particular identifier or name. For example, a standard identifier of type Regulatory ID, from API, is the US standards regulatory ID; a standard identifier of type company ID, from BigOil, is BigOil's Standard ID; System Identifiers would be particular to systems of record, or other systems, and Monikers, things like display names, plot labels, etc.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema AliasNameTypeClass.1.0.0](../../Authoring/reference-data/AliasNameTypeClass.1.0.0.json)
 * Link to &rarr; [Generated Schema AliasNameTypeClass.1.0.0](../../Generated/reference-data/AliasNameTypeClass.1.0.0.json)
@@ -74,6 +74,22 @@ data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.
 data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for AliasNameTypeClass.1.0.0
+
+
+Status: Authoring
+
+
+Name|ID|Description|Code|AttributionAuthority
+-----|-----|-----|-----|-----
+Standard Identifier|StandardIdentifier|General purpose type for standard identifier.|StandardIdentifier|OSDU
+System Identifier|SystemIdentifier|General purpose type for System Identifier.|SystemIdentifier|OSDU
+Moniker|Moniker|General purpose type for a moniker.|-|OSDU
+Acronym|Acronym|General purpose type for an abbreviation.|-|OSDU
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

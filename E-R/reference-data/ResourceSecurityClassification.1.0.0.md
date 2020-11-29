@@ -5,7 +5,7 @@
 
 # ResourceSecurityClassification 
 Used to describe the resource security classifications.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ResourceSecurityClassification.1.0.0](../../Authoring/reference-data/ResourceSecurityClassification.1.0.0.json)
 * Link to &rarr; [Generated Schema ResourceSecurityClassification.1.0.0](../../Generated/reference-data/ResourceSecurityClassification.1.0.0.json)

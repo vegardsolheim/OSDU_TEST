@@ -5,8 +5,8 @@
 
 # QuantitativeAccuracyBand 
 Used to describe the qualitative accuracy bands.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
-* Reference value type, governance model: LOCAL
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema QuantitativeAccuracyBand.1.0.0](../../Authoring/reference-data/QuantitativeAccuracyBand.1.0.0.json)
 * Link to &rarr; [Generated Schema QuantitativeAccuracyBand.1.0.0](../../Generated/reference-data/QuantitativeAccuracyBand.1.0.0.json)
  

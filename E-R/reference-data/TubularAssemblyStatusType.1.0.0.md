@@ -5,7 +5,7 @@
 
 # TubularAssemblyStatusType 
 Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.....
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TubularAssemblyStatusType.1.0.0](../../Authoring/reference-data/TubularAssemblyStatusType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularAssemblyStatusType.1.0.0](../../Generated/reference-data/TubularAssemblyStatusType.1.0.0.json)

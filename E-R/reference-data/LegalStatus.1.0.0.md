@@ -5,7 +5,7 @@
 
 # LegalStatus 
 The status of a legal status evaluation. Typical values are "compliant" and "incompliant".
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema LegalStatus.1.0.0](../../Authoring/reference-data/LegalStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema LegalStatus.1.0.0](../../Generated/reference-data/LegalStatus.1.0.0.json)

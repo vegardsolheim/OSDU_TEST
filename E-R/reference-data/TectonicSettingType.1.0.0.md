@@ -5,8 +5,8 @@
 
 # TectonicSettingType 
 Reference object to offer a list of values to describe the Tectonic Setting - which is a scenario used for Planning and Pore Pressure Practitioners - such as 'Strike Slip'
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
-* Reference value type, governance model: LOCAL
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema TectonicSettingType.1.0.0](../../Authoring/reference-data/TectonicSettingType.1.0.0.json)
 * Link to &rarr; [Generated Schema TectonicSettingType.1.0.0](../../Generated/reference-data/TectonicSettingType.1.0.0.json)
  
@@ -74,6 +74,23 @@ data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.
 data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for TectonicSettingType.1.0.0
+
+
+Status: Authoring
+
+
+Name|Description|AttributionAuthority
+-----|-----|-----
+Compressional|Dataset computed within a compressional tectonic context|OSDU
+Strike Slip|Dataset computed within a StrikeSlip tectonic context|OSDU
+Extensional|Dataset computed within an extensional tectonic context|OSDU
+Transpressional|Dataset computed within a transpressional tectonic context|OSDU
+Transtensional|Dataset computed within a transtensional tectonic context|OSDU
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

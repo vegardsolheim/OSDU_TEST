@@ -5,7 +5,7 @@
 
 # PetroleumSystemElementType 
 Petroleum system risk element such as Reservoir, Source, Seal, Structure (geometry).
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PetroleumSystemElementType.1.0.0](../../Authoring/reference-data/PetroleumSystemElementType.1.0.0.json)
 * Link to &rarr; [Generated Schema PetroleumSystemElementType.1.0.0](../../Generated/reference-data/PetroleumSystemElementType.1.0.0.json)

@@ -5,7 +5,7 @@
 
 # CurveIndexDimensionType 
 Describes the physical dimension a curve index is defined from - can be Depth, Time, Counter,...
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema CurveIndexDimensionType.1.0.0](../../Authoring/reference-data/CurveIndexDimensionType.1.0.0.json)
 * Link to &rarr; [Generated Schema CurveIndexDimensionType.1.0.0](../../Generated/reference-data/CurveIndexDimensionType.1.0.0.json)
