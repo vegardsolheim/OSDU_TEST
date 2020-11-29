@@ -394,7 +394,9 @@ class ManifestGenerator(object):
         lines.append('|'.join(header))
         separator = ['-----', '-----', '-----', '-----', '-----', '-----']
         lines.append('|'.join(separator))
-        for key, data in self.data.items():
+        sorted_keys = sorted(self.data.keys())
+        for key in sorted_keys:
+            data = self.data.get(key)
             d, folder = self.__get_folder_and_record(data)
             if d is not None:
                 if Constants.PATH in d:
