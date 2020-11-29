@@ -1,0 +1,122 @@
+[
+  {
+    "id": "{{NAMESPACE}}:reference-data/AzimuthReferenceType:TrueNorth",
+    "kind": "osdu:wks:AzimuthReferenceType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T16:04:26Z",
+    "resourceVersionCreationDateTime": "2020-07-04T16:04:26Z",
+    "source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 9efcc555.",
+    "data": {
+      "Name": "True North",
+      "NameAlias": [
+        {
+          "AliasName": "Geographic North",
+          "AliasNameTypeID": "StandardIdentifier"
+        },
+        {
+          "AliasName": "TN",
+          "AliasNameTypeID": "Acronym"
+        }
+      ],
+      "Description": "True North (also called geodetic north) is the direction along Earth's surface towards the geographic North Pole or True North Pole.",
+      "Code": "TrueNorth",
+      "ID": "TrueNorth"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/AzimuthReferenceType:GridNorth",
+    "kind": "osdu:wks:AzimuthReferenceType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T16:04:26Z",
+    "resourceVersionCreationDateTime": "2020-07-04T16:04:26Z",
+    "source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 9efcc555.",
+    "data": {
+      "Name": "Grid North",
+      "NameAlias": [
+        {
+          "AliasName": "Map North",
+          "AliasNameTypeID": "StandardIdentifier"
+        },
+        {
+          "AliasName": "GN",
+          "AliasNameTypeID": "Acronym"
+        }
+      ],
+      "Description": "Grid north (GN) is a navigational term referring to the direction northwards along the grid lines of a map projection.",
+      "Code": "GridNorth",
+      "ID": "GridNorth"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/AzimuthReferenceType:MagneticNorth",
+    "kind": "osdu:wks:AzimuthReferenceType.1.0.0",
+    "groupType": "reference-data",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "resourceObjectCreationDateTime": "2020-07-04T16:04:26Z",
+    "resourceVersionCreationDateTime": "2020-07-04T16:04:26Z",
+    "source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 9efcc555.",
+    "data": {
+      "Name": "Magnetic North",
+      "NameAlias": [
+        {
+          "AliasName": "MagN",
+          "AliasNameTypeID": "Acronym"
+        },
+        {
+          "AliasName": "MagNorth",
+          "AliasNameTypeID": "Acronym"
+        }
+      ],
+      "Description": "Magnetic North depends on location and time. North is aligned with the direction in which the compass needle points.",
+      "Code": "MagneticNorth",
+      "ID": "MagneticNorth"
+    }
+  }
+]
