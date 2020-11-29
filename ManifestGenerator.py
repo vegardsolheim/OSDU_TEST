@@ -311,7 +311,12 @@ class ManifestGenerator(object):
             if i + 1 > len(aliases):
                 aliases.append(dict())
             alias = aliases[i]
-            alias[key] = v
+            if key == 'AliasNameTypeID':
+                alias[key] = '{}:reference-data/AliasNameType:{}:'.format(Constants.SRN_NAMESPACE_PREFIX, v)
+            elif key == 'DefinitionOrganisationID':
+                alias[key] = '{}:master-data/Organisation:{}:'.format(Constants.SRN_NAMESPACE_PREFIX, v)
+            else:
+                alias[key] = v
         return aliases
 
     @staticmethod

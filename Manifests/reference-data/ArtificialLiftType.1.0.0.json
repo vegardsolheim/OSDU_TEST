@@ -118,7 +118,7 @@
         "NameAlias": [
           {
             "AliasName": "ESP",
-            "AliasNameTypeID": "Acronym"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data/AliasNameType:Acronym:"
           }
         ],
         "Code": "ElectricalSubmersiblePump",

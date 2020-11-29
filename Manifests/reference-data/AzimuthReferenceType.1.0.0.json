@@ -28,11 +28,11 @@
         "NameAlias": [
           {
             "AliasName": "Geographic North",
-            "AliasNameTypeID": "StandardIdentifier"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data/AliasNameType:StandardIdentifier:"
           },
           {
             "AliasName": "TN",
-            "AliasNameTypeID": "Acronym"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data/AliasNameType:Acronym:"
           }
         ],
         "Description": "True North (also called geodetic north) is the direction along Earth's surface towards the geographic North Pole or True North Pole.",
@@ -68,11 +68,11 @@
         "NameAlias": [
           {
             "AliasName": "Map North",
-            "AliasNameTypeID": "StandardIdentifier"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data/AliasNameType:StandardIdentifier:"
           },
           {
             "AliasName": "GN",
-            "AliasNameTypeID": "Acronym"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data/AliasNameType:Acronym:"
           }
         ],
         "Description": "Grid north (GN) is a navigational term referring to the direction northwards along the grid lines of a map projection.",
@@ -108,11 +108,11 @@
         "NameAlias": [
           {
             "AliasName": "MagN",
-            "AliasNameTypeID": "Acronym"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data/AliasNameType:Acronym:"
           },
           {
             "AliasName": "MagNorth",
-            "AliasNameTypeID": "Acronym"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data/AliasNameType:Acronym:"
           }
         ],
         "Description": "Magnetic North depends on location and time. North is aligned with the direction in which the compass needle points.",
