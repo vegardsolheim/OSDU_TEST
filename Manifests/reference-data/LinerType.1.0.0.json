@@ -1,89 +1,91 @@
-[
-  {
-    "id": "{{NAMESPACE}}:reference-data/LinerType:slotted",
-    "kind": "osdu:wks:LinerType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
+{
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data/LinerType:slotted",
+      "kind": "osdu:wks:LinerType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "slotted",
+        "ID": "slotted",
+        "Code": "slotted"
+      }
     },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
+    {
+      "id": "{{NAMESPACE}}:reference-data/LinerType:gravel packed",
+      "kind": "osdu:wks:LinerType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "gravel packed",
+        "ID": "gravel packed",
+        "Code": "gravel packed"
+      }
     },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "slotted",
-      "ID": "slotted",
-      "Code": "slotted"
+    {
+      "id": "{{NAMESPACE}}:reference-data/LinerType:pre-perforated",
+      "kind": "osdu:wks:LinerType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "pre-perforated",
+        "ID": "pre-perforated",
+        "Code": "pre-perforated"
+      }
     }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/LinerType:gravel packed",
-    "kind": "osdu:wks:LinerType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "gravel packed",
-      "ID": "gravel packed",
-      "Code": "gravel packed"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/LinerType:pre-perforated",
-    "kind": "osdu:wks:LinerType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "pre-perforated",
-      "ID": "pre-perforated",
-      "Code": "pre-perforated"
-    }
-  }
-]
+  ]
+}

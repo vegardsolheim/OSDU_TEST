@@ -1,147 +1,149 @@
-[
-  {
-    "id": "{{NAMESPACE}}:reference-data/SeismicHorizonType:Peak",
-    "kind": "osdu:wks:SeismicHorizonType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
+{
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data/SeismicHorizonType:Peak",
+      "kind": "osdu:wks:SeismicHorizonType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Peak",
+        "ID": "Peak",
+        "Code": "Peak"
+      }
     },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
+    {
+      "id": "{{NAMESPACE}}:reference-data/SeismicHorizonType:Trough",
+      "kind": "osdu:wks:SeismicHorizonType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Trough",
+        "ID": "Trough",
+        "Code": "Trough"
+      }
     },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Peak",
-      "ID": "Peak",
-      "Code": "Peak"
+    {
+      "id": "{{NAMESPACE}}:reference-data/SeismicHorizonType:Plus to Minus Zero Crossing",
+      "kind": "osdu:wks:SeismicHorizonType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Plus to Minus Zero Crossing",
+        "ID": "Plus to Minus Zero Crossing",
+        "Code": "Plus to Minus Zero Crossing"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/SeismicHorizonType:Minus to Plus Zero Crossing",
+      "kind": "osdu:wks:SeismicHorizonType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Minus to Plus Zero Crossing",
+        "ID": "Minus to Plus Zero Crossing",
+        "Code": "Minus to Plus Zero Crossing"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/SeismicHorizonType:Envelope",
+      "kind": "osdu:wks:SeismicHorizonType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Envelope",
+        "ID": "Envelope",
+        "Code": "Envelope"
+      }
     }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/SeismicHorizonType:Trough",
-    "kind": "osdu:wks:SeismicHorizonType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Trough",
-      "ID": "Trough",
-      "Code": "Trough"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/SeismicHorizonType:Plus to Minus Zero Crossing",
-    "kind": "osdu:wks:SeismicHorizonType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Plus to Minus Zero Crossing",
-      "ID": "Plus to Minus Zero Crossing",
-      "Code": "Plus to Minus Zero Crossing"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/SeismicHorizonType:Minus to Plus Zero Crossing",
-    "kind": "osdu:wks:SeismicHorizonType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Minus to Plus Zero Crossing",
-      "ID": "Minus to Plus Zero Crossing",
-      "Code": "Minus to Plus Zero Crossing"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/SeismicHorizonType:Envelope",
-    "kind": "osdu:wks:SeismicHorizonType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Envelope",
-      "ID": "Envelope",
-      "Code": "Envelope"
-    }
-  }
-]
+  ]
+}

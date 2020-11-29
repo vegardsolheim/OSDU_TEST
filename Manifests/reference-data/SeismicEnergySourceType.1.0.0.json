@@ -1,122 +1,124 @@
-[
-  {
-    "id": "{{NAMESPACE}}:reference-data/SeismicEnergySourceType:Airgun",
-    "kind": "osdu:wks:SeismicEnergySourceType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
+{
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data/SeismicEnergySourceType:Airgun",
+      "kind": "osdu:wks:SeismicEnergySourceType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-09-29T23:46:57Z",
+      "resourceVersionCreationDateTime": "2020-09-29T23:46:57Z",
+      "source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA e5161bbd.",
+      "data": {
+        "Name": "Airgun",
+        "Description": "Uses impulsive release of compressed gas within water column",
+        "Code": "Airgun",
+        "ID": "Airgun"
+      }
     },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
+    {
+      "id": "{{NAMESPACE}}:reference-data/SeismicEnergySourceType:Vibroseis",
+      "kind": "osdu:wks:SeismicEnergySourceType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-09-29T23:46:57Z",
+      "resourceVersionCreationDateTime": "2020-09-29T23:46:57Z",
+      "source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA e5161bbd.",
+      "data": {
+        "Name": "Vibroseis",
+        "Description": "Uses oscillating mass coupled to Earth's surface onshore",
+        "Code": "Vibroseis",
+        "ID": "Vibroseis"
+      }
     },
-    "resourceObjectCreationDateTime": "2020-09-29T23:46:57Z",
-    "resourceVersionCreationDateTime": "2020-09-29T23:46:57Z",
-    "source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA e5161bbd.",
-    "data": {
-      "Name": "Airgun",
-      "Description": "Uses impulsive release of compressed gas within water column",
-      "Code": "Airgun",
-      "ID": "Airgun"
+    {
+      "id": "{{NAMESPACE}}:reference-data/SeismicEnergySourceType:Dynamite",
+      "kind": "osdu:wks:SeismicEnergySourceType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-09-29T23:46:57Z",
+      "resourceVersionCreationDateTime": "2020-09-29T23:46:57Z",
+      "source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA e5161bbd.",
+      "data": {
+        "Name": "Dynamite",
+        "Description": "Uses chemical explosives",
+        "Code": "Dynamite",
+        "ID": "Dynamite"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/SeismicEnergySourceType:Watergun",
+      "kind": "osdu:wks:SeismicEnergySourceType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-09-29T23:46:57Z",
+      "resourceVersionCreationDateTime": "2020-09-29T23:46:57Z",
+      "source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA e5161bbd.",
+      "data": {
+        "Name": "Watergun",
+        "Description": "Uses impulsive release of water within water column",
+        "Code": "Watergun",
+        "ID": "Watergun"
+      }
     }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/SeismicEnergySourceType:Vibroseis",
-    "kind": "osdu:wks:SeismicEnergySourceType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-09-29T23:46:57Z",
-    "resourceVersionCreationDateTime": "2020-09-29T23:46:57Z",
-    "source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA e5161bbd.",
-    "data": {
-      "Name": "Vibroseis",
-      "Description": "Uses oscillating mass coupled to Earth's surface onshore",
-      "Code": "Vibroseis",
-      "ID": "Vibroseis"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/SeismicEnergySourceType:Dynamite",
-    "kind": "osdu:wks:SeismicEnergySourceType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-09-29T23:46:57Z",
-    "resourceVersionCreationDateTime": "2020-09-29T23:46:57Z",
-    "source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA e5161bbd.",
-    "data": {
-      "Name": "Dynamite",
-      "Description": "Uses chemical explosives",
-      "Code": "Dynamite",
-      "ID": "Dynamite"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/SeismicEnergySourceType:Watergun",
-    "kind": "osdu:wks:SeismicEnergySourceType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-09-29T23:46:57Z",
-    "resourceVersionCreationDateTime": "2020-09-29T23:46:57Z",
-    "source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA e5161bbd.",
-    "data": {
-      "Name": "Watergun",
-      "Description": "Uses impulsive release of water within water column",
-      "Code": "Watergun",
-      "ID": "Watergun"
-    }
-  }
-]
+  ]
+}

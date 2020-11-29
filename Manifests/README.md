@@ -1,5 +1,5 @@
 # List of Reference Value Manifests
-Last commit SHA on this branch "master" `a96bc7f8`.
+Last commit SHA on this branch "master" `788e2b79`.
 
 
 Reference Value Type (Schema Version)|Source Folder|Commit SHA|Status|Workbook|Manifest
@@ -29,7 +29,7 @@ FacilityEventType.1.0.0|Published|`0b4db59a`|Committed|&rarr; [FacilityEventType
 FacilityStateType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [FacilityStateType.1.0.0.xlsx](../Authoring/FacilityStateType.1.0.0.xlsx)|Empty workbook, no manifest file.
 FacilityType.1.0.0|Published|`0b4db59a`|Committed|&rarr; [FacilityType.1.0.0.xlsx](../Published/FacilityType.1.0.0.xlsx)|&rarr; [FacilityType.1.0.0.json](../Manifests/reference-data/FacilityType.1.0.0.json)
 FeatureType.1.0.0|Published|`0b4db59a`|Committed|&rarr; [FeatureType.1.0.0.xlsx](../Published/FeatureType.1.0.0.xlsx)|&rarr; [FeatureType.1.0.0.json](../Manifests/reference-data/FeatureType.1.0.0.json)
-GeoPoliticalEntityType.1.0.0|Authoring|`a96bc7f8`|Committed|&rarr; [GeoPoliticalEntityType.1.0.0.xlsx](../Authoring/GeoPoliticalEntityType.1.0.0.xlsx)|&rarr; [GeoPoliticalEntityType.1.0.0.json](../Manifests/reference-data/GeoPoliticalEntityType.1.0.0.json)
+GeoPoliticalEntityType.1.0.0|Authoring|`788e2b79`|Committed|&rarr; [GeoPoliticalEntityType.1.0.0.xlsx](../Authoring/GeoPoliticalEntityType.1.0.0.xlsx)|&rarr; [GeoPoliticalEntityType.1.0.0.json](../Manifests/reference-data/GeoPoliticalEntityType.1.0.0.json)
 GeologicalFormation.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [GeologicalFormation.1.0.0.xlsx](../Authoring/GeologicalFormation.1.0.0.xlsx)|Empty workbook, no manifest file.
 HeaderKeyName.1.0.0|Published|`f4f85d65`|Committed|&rarr; [HeaderKeyName.1.0.0.xlsx](../Published/HeaderKeyName.1.0.0.xlsx)|&rarr; [HeaderKeyName.1.0.0.json](../Manifests/reference-data/HeaderKeyName.1.0.0.json)
 HorizontalCRS.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [HorizontalCRS.1.0.0.xlsx](../Authoring/HorizontalCRS.1.0.0.xlsx)|Empty workbook, no manifest file.

@@ -1,118 +1,120 @@
-[
-  {
-    "id": "{{NAMESPACE}}:reference-data/PetroleumSystemElementType:Reservoir",
-    "kind": "osdu:wks:PetroleumSystemElementType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
+{
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data/PetroleumSystemElementType:Reservoir",
+      "kind": "osdu:wks:PetroleumSystemElementType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Reservoir",
+        "ID": "Reservoir",
+        "Code": "Reservoir"
+      }
     },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
+    {
+      "id": "{{NAMESPACE}}:reference-data/PetroleumSystemElementType:Source",
+      "kind": "osdu:wks:PetroleumSystemElementType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Source",
+        "ID": "Source",
+        "Code": "Source"
+      }
     },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Reservoir",
-      "ID": "Reservoir",
-      "Code": "Reservoir"
+    {
+      "id": "{{NAMESPACE}}:reference-data/PetroleumSystemElementType:Seal",
+      "kind": "osdu:wks:PetroleumSystemElementType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Seal",
+        "ID": "Seal",
+        "Code": "Seal"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/PetroleumSystemElementType:Geometry",
+      "kind": "osdu:wks:PetroleumSystemElementType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Geometry",
+        "ID": "Geometry",
+        "Code": "Geometry"
+      }
     }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/PetroleumSystemElementType:Source",
-    "kind": "osdu:wks:PetroleumSystemElementType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Source",
-      "ID": "Source",
-      "Code": "Source"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/PetroleumSystemElementType:Seal",
-    "kind": "osdu:wks:PetroleumSystemElementType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Seal",
-      "ID": "Seal",
-      "Code": "Seal"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/PetroleumSystemElementType:Geometry",
-    "kind": "osdu:wks:PetroleumSystemElementType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Geometry",
-      "ID": "Geometry",
-      "Code": "Geometry"
-    }
-  }
-]
+  ]
+}

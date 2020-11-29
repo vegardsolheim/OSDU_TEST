@@ -1,250 +1,252 @@
-[
-  {
-    "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Filtered",
-    "kind": "osdu:wks:PPFGCurveProcessingType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
+{
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Filtered",
+      "kind": "osdu:wks:PPFGCurveProcessingType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "Filtered",
+        "Description": "Applies to PPFG Dataset that has been filtered",
+        "AttributionAuthority": "OSDU",
+        "ID": "Filtered",
+        "Code": "Filtered"
+      }
     },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
+    {
+      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Smoothed",
+      "kind": "osdu:wks:PPFGCurveProcessingType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "Smoothed",
+        "Description": "Applies to PPFG Dataset that has been smoothed",
+        "AttributionAuthority": "OSDU",
+        "ID": "Smoothed",
+        "Code": "Smoothed"
+      }
     },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "Filtered",
-      "Description": "Applies to PPFG Dataset that has been filtered",
-      "AttributionAuthority": "OSDU",
-      "ID": "Filtered",
-      "Code": "Filtered"
+    {
+      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Interpolated",
+      "kind": "osdu:wks:PPFGCurveProcessingType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "Interpolated",
+        "Description": "Applies to PPFG Dataset that has been interpolated",
+        "AttributionAuthority": "OSDU",
+        "ID": "Interpolated",
+        "Code": "Interpolated"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Transformed",
+      "kind": "osdu:wks:PPFGCurveProcessingType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "Transformed",
+        "Description": "Applies to PPFG Dataset that has been transformed",
+        "AttributionAuthority": "OSDU",
+        "ID": "Transformed",
+        "Code": "Transformed"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Calibrated",
+      "kind": "osdu:wks:PPFGCurveProcessingType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "Calibrated",
+        "Description": "Applies to PPFG Dataset that has been calibrated",
+        "AttributionAuthority": "OSDU",
+        "ID": "Calibrated",
+        "Code": "Calibrated"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Interpreted",
+      "kind": "osdu:wks:PPFGCurveProcessingType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "Interpreted",
+        "Description": "Applies to PPFG Dataset that has been interpreted",
+        "AttributionAuthority": "OSDU",
+        "ID": "Interpreted",
+        "Code": "Interpreted"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Corrected",
+      "kind": "osdu:wks:PPFGCurveProcessingType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "Corrected",
+        "Description": "Applies to PPFG Dataset that has been corrected",
+        "AttributionAuthority": "OSDU",
+        "ID": "Corrected",
+        "Code": "Corrected"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Normalized",
+      "kind": "osdu:wks:PPFGCurveProcessingType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "Normalized",
+        "Description": "Applies to PPFG Dataset that has been normalized",
+        "AttributionAuthority": "OSDU",
+        "ID": "Normalized",
+        "Code": "Normalized"
+      }
     }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Smoothed",
-    "kind": "osdu:wks:PPFGCurveProcessingType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "Smoothed",
-      "Description": "Applies to PPFG Dataset that has been smoothed",
-      "AttributionAuthority": "OSDU",
-      "ID": "Smoothed",
-      "Code": "Smoothed"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Interpolated",
-    "kind": "osdu:wks:PPFGCurveProcessingType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "Interpolated",
-      "Description": "Applies to PPFG Dataset that has been interpolated",
-      "AttributionAuthority": "OSDU",
-      "ID": "Interpolated",
-      "Code": "Interpolated"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Transformed",
-    "kind": "osdu:wks:PPFGCurveProcessingType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "Transformed",
-      "Description": "Applies to PPFG Dataset that has been transformed",
-      "AttributionAuthority": "OSDU",
-      "ID": "Transformed",
-      "Code": "Transformed"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Calibrated",
-    "kind": "osdu:wks:PPFGCurveProcessingType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "Calibrated",
-      "Description": "Applies to PPFG Dataset that has been calibrated",
-      "AttributionAuthority": "OSDU",
-      "ID": "Calibrated",
-      "Code": "Calibrated"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Interpreted",
-    "kind": "osdu:wks:PPFGCurveProcessingType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "Interpreted",
-      "Description": "Applies to PPFG Dataset that has been interpreted",
-      "AttributionAuthority": "OSDU",
-      "ID": "Interpreted",
-      "Code": "Interpreted"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Corrected",
-    "kind": "osdu:wks:PPFGCurveProcessingType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "Corrected",
-      "Description": "Applies to PPFG Dataset that has been corrected",
-      "AttributionAuthority": "OSDU",
-      "ID": "Corrected",
-      "Code": "Corrected"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Normalized",
-    "kind": "osdu:wks:PPFGCurveProcessingType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "Normalized",
-      "Description": "Applies to PPFG Dataset that has been normalized",
-      "AttributionAuthority": "OSDU",
-      "ID": "Normalized",
-      "Code": "Normalized"
-    }
-  }
-]
+  ]
+}

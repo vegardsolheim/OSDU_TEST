@@ -1,60 +1,62 @@
-[
-  {
-    "id": "{{NAMESPACE}}:reference-data/VelocityDirectionType:Vertical",
-    "kind": "osdu:wks:VelocityDirectionType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
+{
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data/VelocityDirectionType:Vertical",
+      "kind": "osdu:wks:VelocityDirectionType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Vertical",
+        "ID": "Vertical",
+        "Code": "Vertical"
+      }
     },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Vertical",
-      "ID": "Vertical",
-      "Code": "Vertical"
+    {
+      "id": "{{NAMESPACE}}:reference-data/VelocityDirectionType:Dip-Azimuth",
+      "kind": "osdu:wks:VelocityDirectionType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Dip-Azimuth",
+        "ID": "Dip-Azimuth",
+        "Code": "Dip-Azimuth"
+      }
     }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/VelocityDirectionType:Dip-Azimuth",
-    "kind": "osdu:wks:VelocityDirectionType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Dip-Azimuth",
-      "ID": "Dip-Azimuth",
-      "Code": "Dip-Azimuth"
-    }
-  }
-]
+  ]
+}

@@ -1,118 +1,120 @@
-[
-  {
-    "id": "{{NAMESPACE}}:reference-data/TubularComponentPinBoxType:BoxPin",
-    "kind": "osdu:wks:TubularComponentPinBoxType",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
+{
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data/TubularComponentPinBoxType:BoxPin",
+      "kind": "osdu:wks:TubularComponentPinBoxType",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/TubularComponentPinBoxType.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "BoxPin",
+        "ID": "BoxPin",
+        "Code": "BoxPin"
+      }
     },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
+    {
+      "id": "{{NAMESPACE}}:reference-data/TubularComponentPinBoxType:PinBox",
+      "kind": "osdu:wks:TubularComponentPinBoxType",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/TubularComponentPinBoxType.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "PinBox",
+        "ID": "PinBox",
+        "Code": "PinBox"
+      }
     },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/TubularComponentPinBoxType.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "BoxPin",
-      "ID": "BoxPin",
-      "Code": "BoxPin"
+    {
+      "id": "{{NAMESPACE}}:reference-data/TubularComponentPinBoxType:BoxBox",
+      "kind": "osdu:wks:TubularComponentPinBoxType",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/TubularComponentPinBoxType.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "BoxBox",
+        "ID": "BoxBox",
+        "Code": "BoxBox"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/TubularComponentPinBoxType:PinPin",
+      "kind": "osdu:wks:TubularComponentPinBoxType",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/TubularComponentPinBoxType.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "PinPin",
+        "ID": "PinPin",
+        "Code": "PinPin"
+      }
     }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/TubularComponentPinBoxType:PinBox",
-    "kind": "osdu:wks:TubularComponentPinBoxType",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/TubularComponentPinBoxType.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "PinBox",
-      "ID": "PinBox",
-      "Code": "PinBox"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/TubularComponentPinBoxType:BoxBox",
-    "kind": "osdu:wks:TubularComponentPinBoxType",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/TubularComponentPinBoxType.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "BoxBox",
-      "ID": "BoxBox",
-      "Code": "BoxBox"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/TubularComponentPinBoxType:PinPin",
-    "kind": "osdu:wks:TubularComponentPinBoxType",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/TubularComponentPinBoxType.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "PinPin",
-      "ID": "PinPin",
-      "Code": "PinPin"
-    }
-  }
-]
+  ]
+}

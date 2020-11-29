@@ -285,7 +285,7 @@ class ManifestGenerator(object):
             data = self.__create_data_block(row, identity)
             records.append(self.__create_manifest_record(reader.entity, identity, data, date, reader.path, sha))
         records = self.__swap_placeholders(records)
-        self.__save_json(file_path, records)
+        self.__save_json(file_path, {'ReferenceData': records})
 
     @staticmethod
     def __create_data_block(row: dict, identity: str) -> dict:

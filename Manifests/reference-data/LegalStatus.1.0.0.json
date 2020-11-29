@@ -1,66 +1,68 @@
-[
-  {
-    "id": "{{NAMESPACE}}:reference-data/LegalStatus:compliant",
-    "kind": "osdu:wks:LegalStatus.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
+{
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data/LegalStatus:compliant",
+      "kind": "osdu:wks:LegalStatus.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-08-31T10:54:32Z",
+      "resourceVersionCreationDateTime": "2020-08-31T10:54:32Z",
+      "source": "Workbook Authoring/LegalStatus.1.0.0.xlsx; commit SHA 0d28c839.",
+      "data": {
+        "Name": "compliant",
+        "Description": "The Storage record status is compliant.",
+        "Code": "compliant",
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "R3",
+        "ID": "compliant"
+      }
     },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-08-31T10:54:32Z",
-    "resourceVersionCreationDateTime": "2020-08-31T10:54:32Z",
-    "source": "Workbook Authoring/LegalStatus.1.0.0.xlsx; commit SHA 0d28c839.",
-    "data": {
-      "Name": "compliant",
-      "Description": "The Storage record status is compliant.",
-      "Code": "compliant",
-      "AttributionAuthority": "OSDU",
-      "AttributionRevision": "R3",
-      "ID": "compliant"
+    {
+      "id": "{{NAMESPACE}}:reference-data/LegalStatus:incompliant",
+      "kind": "osdu:wks:LegalStatus.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-08-31T10:54:32Z",
+      "resourceVersionCreationDateTime": "2020-08-31T10:54:32Z",
+      "source": "Workbook Authoring/LegalStatus.1.0.0.xlsx; commit SHA 0d28c839.",
+      "data": {
+        "Name": "incompliant",
+        "Description": "The record fails to comply with the legal rules associated with the record's legal tag, see Compliance Service.",
+        "Code": "incompliant",
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "R3",
+        "ID": "incompliant"
+      }
     }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/LegalStatus:incompliant",
-    "kind": "osdu:wks:LegalStatus.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-08-31T10:54:32Z",
-    "resourceVersionCreationDateTime": "2020-08-31T10:54:32Z",
-    "source": "Workbook Authoring/LegalStatus.1.0.0.xlsx; commit SHA 0d28c839.",
-    "data": {
-      "Name": "incompliant",
-      "Description": "The record fails to comply with the legal rules associated with the record's legal tag, see Compliance Service.",
-      "Code": "incompliant",
-      "AttributionAuthority": "OSDU",
-      "AttributionRevision": "R3",
-      "ID": "incompliant"
-    }
-  }
-]
+  ]
+}

@@ -1,64 +1,66 @@
-[
-  {
-    "id": "{{NAMESPACE}}:reference-data/FacilityType:Well",
-    "kind": "osdu:wks:FacilityType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
+{
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data/FacilityType:Well",
+      "kind": "osdu:wks:FacilityType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Well",
+        "Description": "A well is an actual or proposed hole in the ground, designed to exchange fluids between a subsurface reservoir and the surface (or another reservoir) or to enable the detection and measurement of rock properties.  A well may consist of zero, one, or more wellbores. [Source:PPDM]",
+        "AttributionAuthority": "PPDM",
+        "ID": "Well",
+        "Code": "Well"
+      }
     },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Well",
-      "Description": "A well is an actual or proposed hole in the ground, designed to exchange fluids between a subsurface reservoir and the surface (or another reservoir) or to enable the detection and measurement of rock properties.  A well may consist of zero, one, or more wellbores. [Source:PPDM]",
-      "AttributionAuthority": "PPDM",
-      "ID": "Well",
-      "Code": "Well"
+    {
+      "id": "{{NAMESPACE}}:reference-data/FacilityType:Wellbore",
+      "kind": "osdu:wks:FacilityType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Wellbore",
+        "Description": "A Wellbore is a path of drilled footage, from the Well (top/start) to a\nterminating point (bottom/end). [Source:PPDM]",
+        "AttributionAuthority": "PPDM",
+        "ID": "Wellbore",
+        "Code": "Wellbore"
+      }
     }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/FacilityType:Wellbore",
-    "kind": "osdu:wks:FacilityType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Wellbore",
-      "Description": "A Wellbore is a path of drilled footage, from the Well (top/start) to a\nterminating point (bottom/end). [Source:PPDM]",
-      "AttributionAuthority": "PPDM",
-      "ID": "Wellbore",
-      "Code": "Wellbore"
-    }
-  }
-]
+  ]
+}

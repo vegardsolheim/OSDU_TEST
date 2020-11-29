@@ -1,122 +1,124 @@
-[
-  {
-    "id": "{{NAMESPACE}}:reference-data/SeismicGeometryType:Borehole",
-    "kind": "osdu:wks:SeismicGeometryType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
+{
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data/SeismicGeometryType:Borehole",
+      "kind": "osdu:wks:SeismicGeometryType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-09-29T23:42:55Z",
+      "resourceVersionCreationDateTime": "2020-09-29T23:42:55Z",
+      "source": "Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA 0a16df3c.",
+      "data": {
+        "Name": "Borehole",
+        "Description": "Receivers and/or energy sources in wellbore(s)",
+        "Code": "Borehole",
+        "ID": "Borehole"
+      }
     },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
+    {
+      "id": "{{NAMESPACE}}:reference-data/SeismicGeometryType:2D",
+      "kind": "osdu:wks:SeismicGeometryType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-09-29T23:42:55Z",
+      "resourceVersionCreationDateTime": "2020-09-29T23:42:55Z",
+      "source": "Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA 0a16df3c.",
+      "data": {
+        "Name": "2D",
+        "Description": "Receivers and energy sources roughly colinear in single line near Earth's surface",
+        "Code": "2D",
+        "ID": "2D"
+      }
     },
-    "resourceObjectCreationDateTime": "2020-09-29T23:42:55Z",
-    "resourceVersionCreationDateTime": "2020-09-29T23:42:55Z",
-    "source": "Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA 0a16df3c.",
-    "data": {
-      "Name": "Borehole",
-      "Description": "Receivers and/or energy sources in wellbore(s)",
-      "Code": "Borehole",
-      "ID": "Borehole"
+    {
+      "id": "{{NAMESPACE}}:reference-data/SeismicGeometryType:3D",
+      "kind": "osdu:wks:SeismicGeometryType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-09-29T23:42:55Z",
+      "resourceVersionCreationDateTime": "2020-09-29T23:42:55Z",
+      "source": "Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA 0a16df3c.",
+      "data": {
+        "Name": "3D",
+        "Description": "Receivers and energy source distributed spatially near Earth's surface",
+        "Code": "3D",
+        "ID": "3D"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/SeismicGeometryType:4D",
+      "kind": "osdu:wks:SeismicGeometryType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-09-29T23:42:55Z",
+      "resourceVersionCreationDateTime": "2020-09-29T23:42:55Z",
+      "source": "Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA 0a16df3c.",
+      "data": {
+        "Name": "4D",
+        "Description": "Recorded intentionally with time lapse",
+        "Code": "4D",
+        "ID": "4D"
+      }
     }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/SeismicGeometryType:2D",
-    "kind": "osdu:wks:SeismicGeometryType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-09-29T23:42:55Z",
-    "resourceVersionCreationDateTime": "2020-09-29T23:42:55Z",
-    "source": "Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA 0a16df3c.",
-    "data": {
-      "Name": "2D",
-      "Description": "Receivers and energy sources roughly colinear in single line near Earth's surface",
-      "Code": "2D",
-      "ID": "2D"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/SeismicGeometryType:3D",
-    "kind": "osdu:wks:SeismicGeometryType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-09-29T23:42:55Z",
-    "resourceVersionCreationDateTime": "2020-09-29T23:42:55Z",
-    "source": "Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA 0a16df3c.",
-    "data": {
-      "Name": "3D",
-      "Description": "Receivers and energy source distributed spatially near Earth's surface",
-      "Code": "3D",
-      "ID": "3D"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/SeismicGeometryType:4D",
-    "kind": "osdu:wks:SeismicGeometryType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-09-29T23:42:55Z",
-    "resourceVersionCreationDateTime": "2020-09-29T23:42:55Z",
-    "source": "Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA 0a16df3c.",
-    "data": {
-      "Name": "4D",
-      "Description": "Recorded intentionally with time lapse",
-      "Code": "4D",
-      "ID": "4D"
-    }
-  }
-]
+  ]
+}

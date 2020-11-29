@@ -1,212 +1,214 @@
-[
-  {
-    "id": "{{NAMESPACE}}:reference-data/FeatureType:Base",
-    "kind": "osdu:wks:FeatureType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
+{
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data/FeatureType:Base",
+      "kind": "osdu:wks:FeatureType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Base",
+        "AttributionAuthority": "OSDU",
+        "ID": "Base",
+        "Code": "Base"
+      }
     },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
+    {
+      "id": "{{NAMESPACE}}:reference-data/FeatureType:Top",
+      "kind": "osdu:wks:FeatureType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Top",
+        "AttributionAuthority": "OSDU",
+        "ID": "Top",
+        "Code": "Top"
+      }
     },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Base",
-      "AttributionAuthority": "OSDU",
-      "ID": "Base",
-      "Code": "Base"
+    {
+      "id": "{{NAMESPACE}}:reference-data/FeatureType:Fault",
+      "kind": "osdu:wks:FeatureType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Fault",
+        "AttributionAuthority": "OSDU",
+        "ID": "Fault",
+        "Code": "Fault"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/FeatureType:SeaFloor",
+      "kind": "osdu:wks:FeatureType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "SeaFloor",
+        "AttributionAuthority": "OSDU",
+        "ID": "SeaFloor",
+        "Code": "SeaFloor"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/FeatureType:Oil/water contact",
+      "kind": "osdu:wks:FeatureType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Oil/water contact",
+        "AttributionAuthority": "OSDU",
+        "ID": "Oil/water contact",
+        "Code": "Oil/water contact"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/FeatureType:Gas/Water Contact",
+      "kind": "osdu:wks:FeatureType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Gas/Water Contact",
+        "AttributionAuthority": "OSDU",
+        "ID": "Gas/Water Contact",
+        "Code": "Gas/Water Contact"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/FeatureType:Gas/Oil Contact",
+      "kind": "osdu:wks:FeatureType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Gas/Oil Contact",
+        "AttributionAuthority": "OSDU",
+        "ID": "Gas/Oil Contact",
+        "Code": "Gas/Oil Contact"
+      }
     }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/FeatureType:Top",
-    "kind": "osdu:wks:FeatureType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Top",
-      "AttributionAuthority": "OSDU",
-      "ID": "Top",
-      "Code": "Top"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/FeatureType:Fault",
-    "kind": "osdu:wks:FeatureType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Fault",
-      "AttributionAuthority": "OSDU",
-      "ID": "Fault",
-      "Code": "Fault"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/FeatureType:SeaFloor",
-    "kind": "osdu:wks:FeatureType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "SeaFloor",
-      "AttributionAuthority": "OSDU",
-      "ID": "SeaFloor",
-      "Code": "SeaFloor"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/FeatureType:Oil/water contact",
-    "kind": "osdu:wks:FeatureType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Oil/water contact",
-      "AttributionAuthority": "OSDU",
-      "ID": "Oil/water contact",
-      "Code": "Oil/water contact"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/FeatureType:Gas/Water Contact",
-    "kind": "osdu:wks:FeatureType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Gas/Water Contact",
-      "AttributionAuthority": "OSDU",
-      "ID": "Gas/Water Contact",
-      "Code": "Gas/Water Contact"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/FeatureType:Gas/Oil Contact",
-    "kind": "osdu:wks:FeatureType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Gas/Oil Contact",
-      "AttributionAuthority": "OSDU",
-      "ID": "Gas/Oil Contact",
-      "Code": "Gas/Oil Contact"
-    }
-  }
-]
+  ]
+}

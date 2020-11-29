@@ -1,147 +1,149 @@
-[
-  {
-    "id": "{{NAMESPACE}}:reference-data/AnisotropyType:Isotropic",
-    "kind": "osdu:wks:AnisotropyType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
+{
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data/AnisotropyType:Isotropic",
+      "kind": "osdu:wks:AnisotropyType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Isotropic",
+        "ID": "Isotropic",
+        "Code": "Isotropic"
+      }
     },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
+    {
+      "id": "{{NAMESPACE}}:reference-data/AnisotropyType:VTI",
+      "kind": "osdu:wks:AnisotropyType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "VTI",
+        "ID": "VTI",
+        "Code": "VTI"
+      }
     },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Isotropic",
-      "ID": "Isotropic",
-      "Code": "Isotropic"
+    {
+      "id": "{{NAMESPACE}}:reference-data/AnisotropyType:HTI",
+      "kind": "osdu:wks:AnisotropyType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "HTI",
+        "ID": "HTI",
+        "Code": "HTI"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/AnisotropyType:TTI",
+      "kind": "osdu:wks:AnisotropyType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "TTI",
+        "ID": "TTI",
+        "Code": "TTI"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/AnisotropyType:Orthorhombic",
+      "kind": "osdu:wks:AnisotropyType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Orthorhombic",
+        "ID": "Orthorhombic",
+        "Code": "Orthorhombic"
+      }
     }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/AnisotropyType:VTI",
-    "kind": "osdu:wks:AnisotropyType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "VTI",
-      "ID": "VTI",
-      "Code": "VTI"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/AnisotropyType:HTI",
-    "kind": "osdu:wks:AnisotropyType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "HTI",
-      "ID": "HTI",
-      "Code": "HTI"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/AnisotropyType:TTI",
-    "kind": "osdu:wks:AnisotropyType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "TTI",
-      "ID": "TTI",
-      "Code": "TTI"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/AnisotropyType:Orthorhombic",
-    "kind": "osdu:wks:AnisotropyType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Orthorhombic",
-      "ID": "Orthorhombic",
-      "Code": "Orthorhombic"
-    }
-  }
-]
+  ]
+}

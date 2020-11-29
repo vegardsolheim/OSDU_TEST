@@ -1,188 +1,190 @@
-[
-  {
-    "id": "{{NAMESPACE}}:reference-data/PPFGCurveLithoType:Sand",
-    "kind": "osdu:wks:PPFGCurveLithoType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
+{
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data/PPFGCurveLithoType:Sand",
+      "kind": "osdu:wks:PPFGCurveLithoType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "Sand",
+        "Description": "Curve associated to a sand dominant lithology",
+        "AttributionAuthority": "OSDU",
+        "ID": "Sand",
+        "Code": "Sand"
+      }
     },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
+    {
+      "id": "{{NAMESPACE}}:reference-data/PPFGCurveLithoType:Shale",
+      "kind": "osdu:wks:PPFGCurveLithoType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "Shale",
+        "Description": "Curve associated to a shale dominant lithology",
+        "AttributionAuthority": "OSDU",
+        "ID": "Shale",
+        "Code": "Shale"
+      }
     },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "Sand",
-      "Description": "Curve associated to a sand dominant lithology",
-      "AttributionAuthority": "OSDU",
-      "ID": "Sand",
-      "Code": "Sand"
+    {
+      "id": "{{NAMESPACE}}:reference-data/PPFGCurveLithoType:Carbonate",
+      "kind": "osdu:wks:PPFGCurveLithoType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "Carbonate",
+        "Description": "Curve associated to a carbonate dominant lithology",
+        "AttributionAuthority": "OSDU",
+        "ID": "Carbonate",
+        "Code": "Carbonate"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/PPFGCurveLithoType:Salt",
+      "kind": "osdu:wks:PPFGCurveLithoType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "Salt",
+        "Description": "Curve associated to a salt dominant lithology",
+        "AttributionAuthority": "OSDU",
+        "ID": "Salt",
+        "Code": "Salt"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/PPFGCurveLithoType:Igneous",
+      "kind": "osdu:wks:PPFGCurveLithoType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "Igneous",
+        "Description": "Curve associated to a igneous rock dominant lithology",
+        "AttributionAuthority": "OSDU",
+        "ID": "Igneous",
+        "Code": "Igneous"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/PPFGCurveLithoType:Composite",
+      "kind": "osdu:wks:PPFGCurveLithoType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
+      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
+      "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096.",
+      "data": {
+        "Name": "Composite",
+        "Description": "Curve associated to a composite lithology",
+        "AttributionAuthority": "OSDU",
+        "ID": "Composite",
+        "Code": "Composite"
+      }
     }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/PPFGCurveLithoType:Shale",
-    "kind": "osdu:wks:PPFGCurveLithoType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "Shale",
-      "Description": "Curve associated to a shale dominant lithology",
-      "AttributionAuthority": "OSDU",
-      "ID": "Shale",
-      "Code": "Shale"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/PPFGCurveLithoType:Carbonate",
-    "kind": "osdu:wks:PPFGCurveLithoType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "Carbonate",
-      "Description": "Curve associated to a carbonate dominant lithology",
-      "AttributionAuthority": "OSDU",
-      "ID": "Carbonate",
-      "Code": "Carbonate"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/PPFGCurveLithoType:Salt",
-    "kind": "osdu:wks:PPFGCurveLithoType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "Salt",
-      "Description": "Curve associated to a salt dominant lithology",
-      "AttributionAuthority": "OSDU",
-      "ID": "Salt",
-      "Code": "Salt"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/PPFGCurveLithoType:Igneous",
-    "kind": "osdu:wks:PPFGCurveLithoType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "Igneous",
-      "Description": "Curve associated to a igneous rock dominant lithology",
-      "AttributionAuthority": "OSDU",
-      "ID": "Igneous",
-      "Code": "Igneous"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/PPFGCurveLithoType:Composite",
-    "kind": "osdu:wks:PPFGCurveLithoType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-    "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
-    "source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096.",
-    "data": {
-      "Name": "Composite",
-      "Description": "Curve associated to a composite lithology",
-      "AttributionAuthority": "OSDU",
-      "ID": "Composite",
-      "Code": "Composite"
-    }
-  }
-]
+  ]
+}

@@ -1,205 +1,207 @@
-[
-  {
-    "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Migration",
-    "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
+{
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Migration",
+      "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Migration",
+        "ID": "Migration",
+        "Code": "Migration"
+      }
     },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
+    {
+      "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Modeling Result",
+      "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Modeling Result",
+        "ID": "Modeling Result",
+        "Code": "Modeling Result"
+      }
     },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Migration",
-      "ID": "Migration",
-      "Code": "Migration"
+    {
+      "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Synthetic Model",
+      "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Synthetic Model",
+        "ID": "Synthetic Model",
+        "Code": "Synthetic Model"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Inversion",
+      "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Inversion",
+        "ID": "Inversion",
+        "Code": "Inversion"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Phase Rotation",
+      "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Phase Rotation",
+        "ID": "Phase Rotation",
+        "Code": "Phase Rotation"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Stack",
+      "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Stack",
+        "ID": "Stack",
+        "Code": "Stack"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Field",
+      "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
+      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
+      "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
+      "data": {
+        "Name": "Field",
+        "ID": "Field",
+        "Code": "Field"
+      }
     }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Modeling Result",
-    "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Modeling Result",
-      "ID": "Modeling Result",
-      "Code": "Modeling Result"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Synthetic Model",
-    "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Synthetic Model",
-      "ID": "Synthetic Model",
-      "Code": "Synthetic Model"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Inversion",
-    "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Inversion",
-      "ID": "Inversion",
-      "Code": "Inversion"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Phase Rotation",
-    "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Phase Rotation",
-      "ID": "Phase Rotation",
-      "Code": "Phase Rotation"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Stack",
-    "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Stack",
-      "ID": "Stack",
-      "Code": "Stack"
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Field",
-    "kind": "osdu:wks:SeismicProcessingStageType.1.0.0",
-    "groupType": "reference-data",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legalTags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-    "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
-    "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
-    "data": {
-      "Name": "Field",
-      "ID": "Field",
-      "Code": "Field"
-    }
-  }
-]
+  ]
+}
