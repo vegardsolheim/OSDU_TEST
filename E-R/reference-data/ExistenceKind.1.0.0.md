@@ -5,8 +5,8 @@
 
 # ExistenceKind 
 ExistenceKind describes at which stage the instance is in the cradle-to-grave span of its existence. Typical values are: "Proposed", "Planned", "Active", "Inactive", "Marked for Disposal".
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
-* Reference value type, governance model: LOCAL
+* Governance Authorities: OSDU, Energistics
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema ExistenceKind.1.0.0](../../Authoring/reference-data/ExistenceKind.1.0.0.json)
 * Link to &rarr; [Generated Schema ExistenceKind.1.0.0](../../Generated/reference-data/ExistenceKind.1.0.0.json)
  
@@ -74,6 +74,21 @@ data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.
 data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for ExistenceKind.1.0.0
+
+
+Status: Authoring
+
+
+Name|Description|AttributionAuthority|Comment
+-----|-----|-----|-----
+Prototype|The data describes a concrete implementation currently setup on field for TEST purpose|OSDU|Proposed for Tubular (Well Delivery Schema)
+Planned|The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed|OSDU|Proposed for Tubular (Well Delivery Schema)
+Actual|The data describes a concrete, real implementation currently setup on field|OSDU|Proposed for Tubular (Well Delivery Schema)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -5,7 +5,7 @@
 
 # TubularComponentType 
 Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular).
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TubularComponentType.1.0.0](../../Authoring/reference-data/TubularComponentType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularComponentType.1.0.0](../../Generated/reference-data/TubularComponentType.1.0.0.json)
@@ -74,6 +74,226 @@ data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.
 data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for TubularComponentType.1.0.0
+
+
+Status: Authoring
+
+
+Name
+-----
+Launcher
+Exit Sub
+Liner Drop-off Tool
+Flag Joint
+Pup Joint With Centralizer
+Blind Pipe
+Liner Ball catcher Sub
+Hot Oil Circulating String
+Holed Casing
+Crossover (diameter change) up
+External casing Patch
+Milled Window
+Casing Swivel
+Liner Tieback Seal Assembly
+Liner Slotted Telltale
+Liner WWS Telltale
+Lateral Window
+Liner (WWS)
+Liner X/O Bushing
+Mud Line Suspension Cap
+Liner Bullnose
+Landing Collar
+Liner Flapper Valve
+Casing MLS Hanger
+Liner Funnel
+Liner Hanger
+Liner Hanger/Nipple Sub-Assy
+Liner Collar
+Liner Non Return Valve
+Liner Overshot
+Liner Plug Bushing Holder
+Liner Reverse Plug Cutter
+Liner Shear Sub
+Liner Setting Sleeve
+Liner Swivel
+Casing MLS Running Tool
+Liner Tie Back Seal
+Perforated Joint(s)
+Pup Joint
+Slotted Casing
+Stage Collar
+Tail End (For Pipe w/o shoe)
+Liner Tieback Receptacle
+Liner Tieback Sleeve
+Tail Joint
+Crossover (diameter change) down
+Crossover (thread change)
+Casing
+Casing Collar
+Casing Head Housing
+Connector. Collar. Coupling
+Conductor. Stove Pipe
+Casing Patch
+Circulating String
+Expandable Solid Casing
+Float Collar
+Dual Pack Off Tubing Hanger
+Tubing Hanger (tension)
+Tubing Hanger (bowl weevil)
+Tubing Hanger
+Split
+Slip and Seal
+Casing
+Boll Weevil
+Pack Off Tubing Hanger
+Dual Tubing
+Extended neck
+Flex Lock Tubing Hanger
+Mandrel Insert
+Mud-Line Tubing Hanger
+Polished Bore Receptacles
+PBR Traveller
+PBR With Seal Stem
+PBR Female
+Extenda
+Extra Long Tubing Seal Receptacle
+Packer
+Annulus Barrier
+Annular Safety Valve Packer
+Casing External Packer
+Dual Packer
+Debra Seal Packer
+ESP Packer
+Gravel Packer
+Hydraulic Packer
+Inflatable Packer
+Inject through Packer
+Liner Hanger Packer
+Liner Packer
+Liner Tie Back Packer
+Mechanical Packer
+Open Hole Packer
+Permanent Packer
+Retrievable Packer
+Squeeze Packer
+Straddle Packer
+Swelling Packer
+Casing Scraper
+Unknown
+Circulating Sleeve
+Tubing Drain
+Wellbore Equipment
+Millout Extension
+Mono Lock Plug
+No Go Nipple
+On-Off Tool
+Orienting Sub
+Permanent Downhole Sensor
+Perforated Nipple (w straddle)
+Plug
+Bull Plug
+Plunger Lift
+Profile Nipple
+Pop-Out Plug
+Parallel String Catcher
+PTS Chamber
+Punch Communication Nipple
+Re-entry Guide
+Ratch Latch
+Ratcheting Mule Shoe
+Running Tool
+Seal Assembly
+Sealbore Extension
+Seating Nipple
+Selection Nipple
+Snap Latch
+Shear Out Sub
+Spacer
+Sliding Sleeve
+Sliding Side Door
+Subsurface Safety Valve Dummy
+SSSV Nipple
+TCP Release Sub / WETEA
+Gun Release
+Tripping/Packing Nipple
+Two Way Check Valve
+Whipstock
+Communication Coupling
+Wireline Nipple
+Wireline Re-entry
+Wireline SCSSSV Nipple
+Wireline SSSV Nipple
+Wear Sleeve
+Y-Tool
+Guide String
+Indicating Sub
+Mule Shoe
+Isolation Valve
+Knock Out Isolation Valve
+Kill Valve
+Loc/Anch seal nipple B x P
+Lock Sub
+Locator Seal assy w/wo HMS
+Lubricating Valve
+Tubing Conveyed Perforating Gun
+Anchor/Catcher
+Anchor Seal Assembly
+Adjustable Union
+Back Flow Valve
+Bottom Hole Spring
+Blast Joint(s)
+Blanking Sleeve
+Bridge Plug
+Ball Shear Sub
+Frac Plug
+Tubing Swivel
+Drillable Bridge Plug
+Deflector
+Drag Spring
+Debris Sub
+Disappointment Plug
+Back Pressure Valve
+Dual Tubing Hanger
+Entry Guide_Half Mule Shoe
+Expansion Joint
+Expansion Joint With Nipple
+Equalising Sub
+Flow Coupling
+Fluted Centralizer
+Filter Unit
+Gas Anchor
+Gas Anchor Adapter Sub
+Gas Anchor Bull Plug
+Gun Bull Nose
+Gauge Carrier
+Gravel Pack Extension
+Gravelpack O-Ring Sub
+Gravel Pack Sealbore
+Cement Stage Tool
+Burst Disc
+Bull Nose
+Spacer Sub
+Steam Sub
+Mirage Plug
+Annular Isolation Valve
+Cement Retainer
+Annular Dump Valve
+Perforating Gun
+Ported Sub
+Chemical Injection Valve
+Wireline General Equipment
+Stim Gun
+Wireline Plugs
+Collar Latch
+Control Line Anchor
+Wireline Retrievable Bridge Plug
+Choke Sleeve
+Casing Sealbore
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

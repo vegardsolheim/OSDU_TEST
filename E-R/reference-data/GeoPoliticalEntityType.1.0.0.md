@@ -5,8 +5,8 @@
 
 # GeoPoliticalEntityType 
 Used to describe the type of geopolitical entities.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
-* Reference value type, governance model: LOCAL
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema GeoPoliticalEntityType.1.0.0](../../Authoring/reference-data/GeoPoliticalEntityType.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoPoliticalEntityType.1.0.0](../../Generated/reference-data/GeoPoliticalEntityType.1.0.0.json)
  
@@ -74,6 +74,67 @@ data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.
 data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for GeoPoliticalEntityType.1.0.0
+
+
+Status: Authoring
+
+
+Name|Code|AttributionAuthority
+-----|-----|-----
+Area|Area|OSDU
+Associated State|AssociatedState|OSDU
+Autonomous Community|AutonomousCommunity|OSDU
+Barony|Barony|OSDU
+Canton|Canton|OSDU
+Capital City|CapitalCity|OSDU
+City|City|OSDU
+Community|Community|OSDU
+Confederated State|ConfederatedState|OSDU
+Constituency|Constituency|OSDU
+Country|Country|OSDU
+County|County|OSDU
+Crown Dependency|CrownDependency|OSDU
+Department|Department|OSDU
+District|District|OSDU
+Division|Division|OSDU
+Duchy|Duchy|OSDU
+Empire|Empire|OSDU
+Entity|Entity|OSDU
+Federated state|FederatedState|OSDU
+Governorate|Governorate|OSDU
+Hundred|Hundred|OSDU
+Indian Reservation|IndianReservation|OSDU
+Insular Area|InsularArea|OSDU
+Kingdom|Kingdom|OSDU
+Local Council|LocalCouncil|OSDU
+Local Government Area|LocalGovernmentArea|OSDU
+Metropolitan Area|MetropolitanArea|OSDU
+Municipality|Municipality|OSDU
+National Recreation Area|NationalRecreationArea|OSDU
+Oblast|Oblast|OSDU
+Parish|Parish|OSDU
+Prefecture|Prefecture|OSDU
+Principality|Principality|OSDU
+Province|Province|OSDU
+Rancheria|Rancheria|OSDU
+Region|Region|OSDU
+Regional County|RegionalCounty|OSDU
+Rural|Rural|OSDU
+Shire|Shire|OSDU
+Sovereign State|SovereignState|OSDU
+Special Administrative Region|SpecialAdministrativeRegion|OSDU
+State|State|OSDU
+Territory|Territory|OSDU
+Town|Town|OSDU
+Township|Township|OSDU
+Urban area|UrbanArea|OSDU
+Village|Village|OSDU
+Voivodeship|Voivodeship|OSDU
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

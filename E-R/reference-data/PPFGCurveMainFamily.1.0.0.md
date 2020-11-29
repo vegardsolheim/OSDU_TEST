@@ -5,7 +5,7 @@
 
 # PPFGCurveMainFamily 
 Reflects the Geological Physical Quantity measured within the PPFG Curve - can be 'Pore Pressure', 'FractureGradient', 'HorizontalStress'...
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PPFGCurveMainFamily.1.0.0](../../Authoring/reference-data/PPFGCurveMainFamily.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGCurveMainFamily.1.0.0](../../Generated/reference-data/PPFGCurveMainFamily.1.0.0.json)
@@ -74,6 +74,39 @@ data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.
 data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for PPFGCurveMainFamily.1.0.0
+
+
+Status: Authoring
+
+
+Name|Description|AttributionAuthority
+-----|-----|-----
+Pore Pressure|Curve describing the values from a Pore Pressure Analysis|OSDU
+Formation Pressure|Curve describing the values from a Formation Pressure Analysis|OSDU
+Fracture Pressure|Curve describing the values from a Fracture Pressure Analysis|OSDU
+Stress|Curve describing a Stress test|OSDU
+Effective Stress|Curve describing an Effective Stress test|OSDU
+Overpressure|Curve from an Overpressure analysis|OSDU
+Pore Pressure Gradient|Curve describing the values from a Pore Pressure Gradient|OSDU
+Formation Pressure Gradient|Curve describing the values from a Formation Pressure Gradient|OSDU
+Fracture Pressure Gradient|Curve describing the values from a Fracture Pressure Gradient|OSDU
+Stress Gradient|Curve describing a Stress test Gradient|OSDU
+Effective Stress Gradient|Curve describing an Effective Stress test Gradient|OSDU
+Overpressure Gradient|Curve from an Overpressure Gradient|OSDU
+Compaction Trendline|Curve describing The Normal Compaction Trend Line eg the sonic and resistivity values if the pore pressure were normal |OSDU
+Transform Model Parameter|Curve describing the Transform Model applied to the data|OSDU
+Window|Curve describing the Window of PPFG calculation|OSDU
+Margin|Curve describing the margin used for the PPFG Study|OSDU
+MPD |Curve displaying the Managed Pressure Drilling|OSDU
+Temperature|Temperature values curve|OSDU
+Sedimentation Rate|Curve describing the sedimentation rate|OSDU
+Reference |Reference curve|OSDU
+Geomechnanics|Curve describing the value from a Geomechanical answer analysis|OSDU
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

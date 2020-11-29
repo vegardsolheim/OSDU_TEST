@@ -5,7 +5,7 @@
 
 # TubularComponentConnectionType 
 Used to describe the type of tubular component connections.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TubularComponentConnectionType.1.0.0](../../Authoring/reference-data/TubularComponentConnectionType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularComponentConnectionType.1.0.0](../../Generated/reference-data/TubularComponentConnectionType.1.0.0.json)

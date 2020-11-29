@@ -5,8 +5,8 @@
 
 # VelocityType 
 Name describing the statistic represented by the velocity model such as RMS, Average, Interval, Instantaneous.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
-* Reference value type, governance model: LOCAL
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema VelocityType.1.0.0](../../Authoring/reference-data/VelocityType.1.0.0.json)
 * Link to &rarr; [Generated Schema VelocityType.1.0.0](../../Generated/reference-data/VelocityType.1.0.0.json)
  

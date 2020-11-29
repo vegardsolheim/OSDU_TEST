@@ -5,8 +5,8 @@
 
 # AzimuthReferenceType 
 Used to describe the type of azimuth references.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
-* Reference value type, governance model: LOCAL
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema AzimuthReferenceType.1.0.0](../../Authoring/reference-data/AzimuthReferenceType.1.0.0.json)
 * Link to &rarr; [Generated Schema AzimuthReferenceType.1.0.0](../../Generated/reference-data/AzimuthReferenceType.1.0.0.json)
  
@@ -74,6 +74,21 @@ data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.
 data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for AzimuthReferenceType.1.0.0
+
+
+Status: Authoring
+
+
+Name|AliasName|AliasNameTypeID|Description|Code
+-----|-----|-----|-----|-----
+True North|Geographic North|TN|StandardIdentifier|Acronym|True North (also called geodetic north) is the direction along Earth&#x27;s surface towards the geographic North Pole or True North Pole.|TrueNorth
+Grid North|Map North|GN|StandardIdentifier|Acronym|Grid north (GN) is a navigational term referring to the direction northwards along the grid lines of a map projection.|GridNorth
+Magnetic North|MagN|MagNorth|Acronym|Acronym|Magnetic North depends on location and time. North is aligned with the direction in which the compass needle points.|MagneticNorth
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

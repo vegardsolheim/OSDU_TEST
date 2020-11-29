@@ -134,5 +134,9 @@
     "groupType",
     "legal"
   ],
-  "additionalProperties": false
+  "additionalProperties": false,
+  "x-osdu-governance-authorities": [
+    "None"
+  ],
+  "x-osdu-governance-model": "LOCAL"
 }

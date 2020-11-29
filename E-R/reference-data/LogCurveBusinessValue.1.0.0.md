@@ -5,7 +5,7 @@
 
 # LogCurveBusinessValue 
 Used to describe the log curve business values.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema LogCurveBusinessValue.1.0.0](../../Authoring/reference-data/LogCurveBusinessValue.1.0.0.json)
 * Link to &rarr; [Generated Schema LogCurveBusinessValue.1.0.0](../../Generated/reference-data/LogCurveBusinessValue.1.0.0.json)

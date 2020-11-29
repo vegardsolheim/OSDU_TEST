@@ -5,8 +5,8 @@
 
 # ResourceCurationStatus 
 Used to describe the resource curation statuses.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
-* Reference value type, governance model: LOCAL
+* Governance Authorities: OSDU
+* Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema ResourceCurationStatus.1.0.0](../../Authoring/reference-data/ResourceCurationStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema ResourceCurationStatus.1.0.0](../../Generated/reference-data/ResourceCurationStatus.1.0.0.json)
  
@@ -84,11 +84,11 @@ data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractRefer
 Status: Published
 
 
-Name|DefinitionOrganisationID
------|-----
-CREATED|The resource instance has been created, but ingestion has not yet started.
-CURATING|The curation process is in progress. E.g. A Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.
-CURATED|The curation process has completed.  
+Name|Description|AttributionAuthority
+-----|-----|-----
+CREATED|The resource instance has been created, but ingestion has not yet started.|OSDU
+CURATING|The curation process is in progress. E.g. A Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.|OSDU
+CURATED|The curation process has completed.  |OSDU
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

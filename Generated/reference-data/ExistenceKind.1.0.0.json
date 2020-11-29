@@ -134,5 +134,10 @@
     "groupType",
     "legal"
   ],
-  "additionalProperties": false
+  "additionalProperties": false,
+  "x-osdu-governance-authorities": [
+    "OSDU",
+    "Energistics"
+  ],
+  "x-osdu-governance-model": "OPEN"
 }

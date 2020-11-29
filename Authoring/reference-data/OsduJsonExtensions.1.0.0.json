@@ -5,7 +5,7 @@
   "description": "These records build the catalog of OSDU JSON extensions tags, which are known to the system.",
   "x-osdu-governance-model": "FIXED",
   "x-osdu-governance-authorities": [
-    "srn:<namespace>:reference-data/OrganisationType:osdu"
+    "OSDU"
   ],
   "type": "object",
   "allOf": [

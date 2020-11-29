@@ -5,7 +5,7 @@
 
 # ProspectType 
 ProspectType further classifies a prospect.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ProspectType.1.0.0](../../Authoring/reference-data/ProspectType.1.0.0.json)
 * Link to &rarr; [Generated Schema ProspectType.1.0.0](../../Generated/reference-data/ProspectType.1.0.0.json)

@@ -5,7 +5,7 @@
 
 # LicenseState 
 The record's license state. Typical values are: "Proprietary", "Licensed", "Unlicensed".
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema LicenseState.1.0.0](../../Authoring/reference-data/LicenseState.1.0.0.json)
 * Link to &rarr; [Generated Schema LicenseState.1.0.0](../../Generated/reference-data/LicenseState.1.0.0.json)

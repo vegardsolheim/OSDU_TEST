@@ -5,8 +5,8 @@
 
 # WellInterestType 
 Used to describe the type of well interests.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
-* Reference value type, governance model: LOCAL
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema WellInterestType.1.0.0](../../Authoring/reference-data/WellInterestType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellInterestType.1.0.0](../../Generated/reference-data/WellInterestType.1.0.0.json)
  

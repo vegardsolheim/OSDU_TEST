@@ -5,8 +5,8 @@
 
 # SpatialParameterType 
 Used to describe the type of spatial parameters.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
-* Reference value type, governance model: LOCAL
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema SpatialParameterType.1.0.0](../../Authoring/reference-data/SpatialParameterType.1.0.0.json)
 * Link to &rarr; [Generated Schema SpatialParameterType.1.0.0](../../Generated/reference-data/SpatialParameterType.1.0.0.json)
  

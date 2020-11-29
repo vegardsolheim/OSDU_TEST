@@ -5,7 +5,7 @@
 
 # AliasNameType 
 Used to describe the type of name aliases.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema AliasNameType.1.0.0](../../Authoring/reference-data/AliasNameType.1.0.0.json)
 * Link to &rarr; [Generated Schema AliasNameType.1.0.0](../../Generated/reference-data/AliasNameType.1.0.0.json)

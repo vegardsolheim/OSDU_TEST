@@ -5,8 +5,8 @@
 
 # SeismicFaultType 
 Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(norm), Strike-slip.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
-* Reference value type, governance model: LOCAL
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema SeismicFaultType.1.0.0](../../Authoring/reference-data/SeismicFaultType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicFaultType.1.0.0](../../Generated/reference-data/SeismicFaultType.1.0.0.json)
  

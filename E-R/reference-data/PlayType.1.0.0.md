@@ -5,7 +5,7 @@
 
 # PlayType 
 PlayType further classifies a play.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PlayType.1.0.0](../../Authoring/reference-data/PlayType.1.0.0.json)
 * Link to &rarr; [Generated Schema PlayType.1.0.0](../../Generated/reference-data/PlayType.1.0.0.json)

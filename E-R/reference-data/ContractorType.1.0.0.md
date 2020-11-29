@@ -5,7 +5,7 @@
 
 # ContractorType 
 The role of a contractor providing services, such as Recording, Line Clearing, Positioning, Data Processing.
-* Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
+* Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ContractorType.1.0.0](../../Authoring/reference-data/ContractorType.1.0.0.json)
 * Link to &rarr; [Generated Schema ContractorType.1.0.0](../../Generated/reference-data/ContractorType.1.0.0.json)
