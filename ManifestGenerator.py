@@ -245,6 +245,9 @@ class WorkbookReader(object):
 
 
 class ManifestGenerator(object):
+    ALIAS_PRP = ['AliasName', 'AliasNameTypeID', 'DefinitionOrganisationID', 'EffectiveDateTime', 'TerminationDateTime']
+    NAME_ALIAS = 'NameAlias'
+
     def __init__(self):
         Constants()  # initialize constants using the environment
         self.entity = None
@@ -291,11 +294,25 @@ class ManifestGenerator(object):
             if key not in Constants.EXCLUDED_COLUMNS:
                 if Constants.ARRAY in key:
                     result[key.replace(Constants.ARRAY, '')] = ManifestGenerator.__extract_array_elements(value)
+                elif key in ManifestGenerator.ALIAS_PRP:
+                    aliases = ManifestGenerator.__build_name_alias(key, value, result)
+                    result[ManifestGenerator.NAME_ALIAS] = aliases
                 else:
                     result[key] = value
         ManifestGenerator.__consolidate(result, identity)
         ManifestGenerator.__check_spelling(result)
         return result
+
+    @staticmethod
+    def __build_name_alias(key, value, result):
+        aliases = result.get(ManifestGenerator.NAME_ALIAS, list())
+        values = ManifestGenerator.__extract_array_elements(value)
+        for i, v in enumerate(values):
+            if i + 1 >= len(aliases):
+                aliases.append(dict())
+            alias = aliases[i]
+            alias[key] = v
+        return aliases
 
     @staticmethod
     def __consolidate(data: dict, identity: str):
