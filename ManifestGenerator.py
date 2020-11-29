@@ -308,7 +308,7 @@ class ManifestGenerator(object):
         aliases = result.get(ManifestGenerator.NAME_ALIAS, list())
         values = ManifestGenerator.__extract_array_elements(value)
         for i, v in enumerate(values):
-            if i + 1 >= len(aliases):
+            if i + 1 > len(aliases):
                 aliases.append(dict())
             alias = aliases[i]
             alias[key] = v

@@ -118,8 +118,7 @@
         {
           "AliasName": "ESP",
           "AliasNameTypeID": "Acronym"
-        },
-        {}
+        }
       ],
       "Code": "ElectricalSubmersiblePump",
       "AttributionAuthority": "OSDU",
