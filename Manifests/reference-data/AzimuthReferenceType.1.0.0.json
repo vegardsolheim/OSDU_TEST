@@ -19,9 +19,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-07-04T16:04:26Z",
-    "resourceVersionCreationDateTime": "2020-07-04T16:04:26Z",
-    "source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 9efcc555.",
+    "resourceObjectCreationDateTime": "2020-11-29T18:48:42Z",
+    "resourceVersionCreationDateTime": "2020-11-29T18:48:42Z",
+    "source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 063ca907.",
     "data": {
       "Name": "True North",
       "NameAlias": [
@@ -59,9 +59,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-07-04T16:04:26Z",
-    "resourceVersionCreationDateTime": "2020-07-04T16:04:26Z",
-    "source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 9efcc555.",
+    "resourceObjectCreationDateTime": "2020-11-29T18:48:42Z",
+    "resourceVersionCreationDateTime": "2020-11-29T18:48:42Z",
+    "source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 063ca907.",
     "data": {
       "Name": "Grid North",
       "NameAlias": [
@@ -99,9 +99,9 @@
         "{{ISO_3166_ALPHA_2_CODE}}"
       ]
     },
-    "resourceObjectCreationDateTime": "2020-07-04T16:04:26Z",
-    "resourceVersionCreationDateTime": "2020-07-04T16:04:26Z",
-    "source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 9efcc555.",
+    "resourceObjectCreationDateTime": "2020-11-29T18:48:42Z",
+    "resourceVersionCreationDateTime": "2020-11-29T18:48:42Z",
+    "source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 063ca907.",
     "data": {
       "Name": "Magnetic North",
       "NameAlias": [

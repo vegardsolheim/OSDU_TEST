@@ -1,5 +1,5 @@
 # List of Reference Value Manifests
-Last commit SHA on this branch "master" `119dd653`.
+Last commit SHA on this branch "master" `5899ae74`.
 
 
 Reference Value Type (Schema Version)|Source Folder|Commit SHA|Status|Workbook|Manifest
@@ -11,7 +11,7 @@ AliasNameTypeClass.1.0.0|Authoring|`a17e49ae`|Committed|&rarr; [AliasNameTypeCla
 AnisotropyType.1.0.0|Published|`0b4db59a`|Committed|&rarr; [AnisotropyType.1.0.0.xlsx](../Published/AnisotropyType.1.0.0.xlsx)|&rarr; [AnisotropyType.1.0.0.json](../Manifests/reference-data/AnisotropyType.1.0.0.json)
 ArtefactRole.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [ArtefactRole.1.0.0.xlsx](../Authoring/ArtefactRole.1.0.0.xlsx)|Empty workbook, no manifest file.
 ArtificialLiftType.1.0.0|Authoring|`119dd653`|Committed|&rarr; [ArtificialLiftType.1.0.0.xlsx](../Authoring/ArtificialLiftType.1.0.0.xlsx)|&rarr; [ArtificialLiftType.1.0.0.json](../Manifests/reference-data/ArtificialLiftType.1.0.0.json)
-AzimuthReferenceType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [AzimuthReferenceType.1.0.0.xlsx](../Authoring/AzimuthReferenceType.1.0.0.xlsx)|Empty workbook, no manifest file.
+AzimuthReferenceType.1.0.0|Authoring|`063ca907`|Committed|&rarr; [AzimuthReferenceType.1.0.0.xlsx](../Authoring/AzimuthReferenceType.1.0.0.xlsx)|&rarr; [AzimuthReferenceType.1.0.0.json](../Manifests/reference-data/AzimuthReferenceType.1.0.0.json)
 BasinType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [BasinType.1.0.0.xlsx](../Authoring/BasinType.1.0.0.xlsx)|Empty workbook, no manifest file.
 BinGridDefinitionMethodType.1.0.0|Published|`1e28e1ae`|Committed|&rarr; [BinGridDefinitionMethodType.1.0.0.xlsx](../Published/BinGridDefinitionMethodType.1.0.0.xlsx)|&rarr; [BinGridDefinitionMethodType.1.0.0.json](../Manifests/reference-data/BinGridDefinitionMethodType.1.0.0.json)
 CalculationMethodType.1.0.0|Authoring|`9efcc555`|Committed|&rarr; [CalculationMethodType.1.0.0.xlsx](../Authoring/CalculationMethodType.1.0.0.xlsx)|Empty workbook, no manifest file.
