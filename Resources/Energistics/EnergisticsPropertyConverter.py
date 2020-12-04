@@ -1,0 +1,214 @@
+import os
+import openpyxl
+import json
+from openpyxl.worksheet.worksheet import Worksheet
+from openpyxl.utils.cell import coordinate_from_string
+
+
+class EnergisticsPropertyConverter(object):
+    PROPERTIES_XLSX = 'PWLS 3 properties RC v01.xlsx'
+    PROPERTY_KEY = 'Property GUID'
+
+    def __init__(self):
+        self.ws_property = self.read_properties()
+        self.title = self.ws_property.cell(row=1, column=1).value
+        self.date = '2020-05-12T01:42:00Z'
+        self.uom = UnitOfMeasure()
+        self.properties = Catalog(self.ws_property, self.PROPERTY_KEY)
+        properties_catalog = dict()
+        self.__augment_properties_catalog(properties_catalog)
+        self.__save_to_workbook(properties_catalog)
+
+    def read_properties(self) -> Worksheet:
+        path = os.path.join(os.path.dirname(__file__), self.PROPERTIES_XLSX)
+        wb = openpyxl.load_workbook(filename=path, data_only=True)
+        return wb['Properties']
+
+    def __augment_properties_catalog(self, properties_catalog):
+        n = 0
+        for key, catalog_item in self.properties.catalog_items.items():
+            if key is not None:
+                one_property = properties_catalog.get(key, dict())
+                self.__set_initial_record(one_property, catalog_item)
+                self.__augment_unit_quantity(one_property)
+                if 'UnitQuantity' in one_property:
+                    n += 1
+                properties_catalog[key] = one_property
+        last_n = 0
+        while last_n < n:
+            print(n)
+            last_n = n
+            n = 0
+            for one_property in properties_catalog.values():
+                if isinstance(one_property, dict) and 'UnitQuantity' not in one_property:
+                    parent = self.__search_record_by_parent(properties_catalog, one_property.get('parent property'))
+                    if parent:
+                        one_property['UnitQuantity'] = parent.get('UnitQuantity')
+                if 'UnitQuantity' in one_property:
+                    n += 1
+
+    @staticmethod
+    def __search_record_by_parent(properties_catalog: dict, parent: str):
+        for item in properties_catalog.items():
+            if isinstance(item, dict) and item.get('parent property') == parent:
+                return item
+        return None
+
+    def __augment_unit_quantity(self, one_property):
+        qty = self.__unit_quantity_by_name(one_property.get('property'))
+        if qty is not None:
+            self.__fill_qty(one_property, qty)
+        else:
+            qty = self.__unit_quantity_by_name(one_property.get('EML QuantityClass'))
+            if qty is not None:
+                self.__fill_qty(one_property, qty)
+
+    @staticmethod
+    def __fill_qty(one_property: dict, qty):
+        if isinstance(qty, str):
+            one_property['UnitQuantity'] = qty
+            one_property['Dimension'] = qty
+        elif isinstance(qty, dict):
+            one_property['UnitQuantity'] = qty['name']
+            one_property['Dimension'] = qty['dimension']
+
+    def __unit_quantity_by_name(self, name: str):
+        result = None
+        if name is not None:
+            if name == 'property':
+                result = '1'
+            else:
+                result = self.uom.look_up.get(name)
+        return result
+
+    @staticmethod
+    def __set_initial_record(one_property, catalog_item):
+        if len(one_property) == 0:
+            for k, v in catalog_item[0].record.items():
+                one_property[k] = v
+
+    def __save_to_workbook(self, properties_catalog: dict):
+        file_path = os.path.abspath(__file__)
+        root = os.path.dirname(os.path.dirname(os.path.dirname(file_path)))
+        target = os.path.join(root, 'Authoring', 'PropertyType.1.0.0.xlsx')
+        if os.path.exists(target):
+            wb = openpyxl.load_workbook(filename=target, data_only=True)
+            ws = wb['PropertyType']
+            self.__populate_worksheet(ws, properties_catalog)
+            try:
+                wb.save(target)
+            except PermissionError:
+                print('Error: no permission to write {} - file opened in Excel?'.format(target))
+
+    def __populate_worksheet(self, ws: Worksheet, catalog: dict):
+        #  ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1', 'EffectiveDateTime_1',
+        #   'TerminationDateTime_1', 'ID', 'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication',
+        #   'Revision', ParentName	ParentPropertyTypeID	UnitQuantityID 'Action', 'Comment',
+        #   '(COMPANY: insert comment)', 'State']
+        translate = {'property': 'Name',
+                     'parent property': 'ParentName',
+                     'Source': 'Publication',
+                     'Property GUID': 'ID',
+                     'Parent Property GUID': 'ParentPropertyTypeID',
+                     'Description': 'Description',
+                     'UnitQuantity': 'UnitQuantityID'
+                     }
+        fixed = {
+            'Authority': 'Energistics PWLS-3',
+            'Revision': self.date
+        }
+        look_up = self.__get_workbook_look_up(ws)
+        row = 2
+        for code, item in catalog.items():
+            for k, v in item.items():
+                key = translate.get(k, '')
+                column = look_up.get(key)
+                if column is not None:
+                    ws.cell(row, column, v)
+            for k, v in fixed.items():
+                column = look_up.get(k)
+                if column is not None:
+                    ws.cell(row, column, v)
+            row += 1
+
+    @staticmethod
+    def __get_workbook_look_up(ws: Worksheet) -> dict:
+        look_up = dict()
+        for row in ws.rows:
+            for cell in row:
+                if cell.value is not None:
+                    value = cell.value
+                    look_up[value] = cell.column
+                    look_up[cell.column] = value
+            break
+        return look_up
+
+
+class UnitOfMeasure(object):
+    UOM = 'EnergisticsUoM.json'
+
+    def __init__(self):
+        self.energistics_uom = self.load_json(self.UOM)
+        self.look_up = dict()
+        for dim in self.energistics_uom['uomDictionary']['unitDimensionSet']['unitDimension']:
+            name = dim['dimension']
+            self.look_up[name] = {'name': name, 'dimension': dim['dimension']}
+            name = dim['name']
+            self.look_up[name] = {'name': name, 'dimension': dim['dimension']}
+        for qty in self.energistics_uom['uomDictionary']['quantityClassSet']['quantityClass']:
+            name = qty['name']
+            dm = self.look_up[qty['dimension']]['dimension']
+            self.look_up[name] = {'name': name, 'dimension': dm}
+
+    @staticmethod
+    def load_json(path):
+        """Load a JSON file given as path"""
+        try:
+            with open(path, "r", encoding='utf-8') as text_file:
+                j_obj = json.load(text_file)
+            return j_obj
+        except json.decoder.JSONDecodeError as err:
+            print('Error loading JSON {}: {}.'.format(path, str(err)))
+            exit(-1)
+
+
+class Catalog(object):
+    def __init__(self, work_sheet: Worksheet, key: str):
+        self.ws = work_sheet
+        self.catalog_item_records = list()
+        self.catalog_items = dict()
+        freeze_row = coordinate_from_string(self.ws.freeze_panes)[1]
+        past_header = False
+        look_up = dict()
+        for i, row in enumerate(self.ws):
+            record = dict()
+            for cell in row:
+                if cell.value is not None:
+                    value = cell.value
+                    past_header = past_header or cell.row >= freeze_row
+                    if not past_header:
+                        look_up[value] = cell.column
+                        look_up[cell.column] = value
+                    else:
+                        record[look_up[cell.column]] = cell.value
+                elif past_header:
+                    record[look_up[cell.column]] = cell.value
+            if past_header:
+                item = CatalogItem(record, key)
+                self.catalog_item_records.append(item)
+                cs = self.catalog_items.get(item.get_key(), list())
+                cs.append(item)
+                self.catalog_items[item.get_key()] = cs
+
+
+class CatalogItem(object):
+    def __init__(self, record_dict: dict, key: str):
+        self.__key = key
+        self.record = record_dict
+
+    def get_key(self):
+        return self.record.get(self.__key, 'None')
+
+
+if __name__ == '__main__':
+    EnergisticsPropertyConverter()
