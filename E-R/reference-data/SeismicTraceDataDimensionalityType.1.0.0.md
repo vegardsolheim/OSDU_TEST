@@ -78,6 +78,22 @@ data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractRefer
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for SeismicTraceDataDimensionalityType.1.0.0
+
+
+Status: Published
+
+
+Name|Description|Code
+-----|-----|-----
+1D|Trace dataset represents a single depth point (e.g. seismogram)|1D
+2D|Trace dataset represents depth points along a line (e.g. section)|2D
+3D|Trace dataset represents  depth points across a plane (e.g. volume)|3D
+4D|Trace dataset represents depth points with time lapse|4D
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # SeismicTraceDataDimensionalityType.1.0.0 Usage
 
 Usage Kind|Target Entity|Target Property|Cardinality

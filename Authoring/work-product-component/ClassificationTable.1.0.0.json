@@ -1,0 +1,39 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/ClassificationTable.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Classification Table",
+  "description": "Missing Description!",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "PropertyTablelookupName": {
+          "type": "string",
+          "title": "PropertyTypeNumericalTablelookupName",
+          "description": "Name of the lookup table"
+        },
+        "PropertyTablelookupID": {
+          "type": "string",
+          "title": "PropertyTypeNumericalTablelookupID",
+          "description": "UID of the table lookup associates indices to a cell inside a table of values. Example of use: storage of indices associated with empirical tables, such as PVT table, relative permeability etc\u2026",
+          "example": "Categorical"
+        },
+        "PropertyTableLookupType": {
+          "type": "string",
+          "title": "PropertyTableLookupType",
+          "description": "Defines the type of Property table lookup. It can be either a StringTableLookup or a DoubleTableLookup. \nString to Integer Lookup table, used to associate a integer to a string value, commonly used in Facies property description.\nDouble lookup table, used to associated key value pairs",
+          "example": "StringTable or DoubleTable",
+          "pattern": "^srn:<namespace>:reference-data\\/PropertyTableLookupType:[^:]+:[0-9]*$"
+        }
+      }
+    }
+  ]
+}

@@ -100,6 +100,7 @@ included by | [ProjectRole.1.0.0](../reference-data/ProjectRole.1.0.0.md) | allO
 included by | [ProjectStateType.1.0.0](../reference-data/ProjectStateType.1.0.0.md) | allOf | one
 included by | [PropertyFieldRepresentationType.1.0.0](../reference-data/PropertyFieldRepresentationType.1.0.0.md) | allOf | one
 included by | [PropertyNameType.1.0.0](../reference-data/PropertyNameType.1.0.0.md) | allOf | one
+included by | [PropertyType.1.0.0](../reference-data/PropertyType.1.0.0.md) | allOf | one
 included by | [ProspectType.1.0.0](../reference-data/ProspectType.1.0.0.md) | allOf | one
 included by | [QualitativeSpatialAccuracyType.1.0.0](../reference-data/QualitativeSpatialAccuracyType.1.0.0.md) | allOf | one
 included by | [QualityDataRule.1.0.0](../reference-data/QualityDataRule.1.0.0.md) | allOf | one

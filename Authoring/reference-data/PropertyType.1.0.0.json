@@ -1,0 +1,44 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-governance-model": "OPEN",
+  "x-osdu-governance-authorities": [
+    "srn:osdu:reference-data/Organisation:Energistics"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/PropertyType.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Property Type",
+  "description": "PropertyType is part of Energistics PWLS 3, which defines a detailed hierarchy of properties linked to the Energistics UnitQuantity/UnitOfMeasure.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "ParentPropertyTypeID": {
+          "type": "string",
+          "title": "Parent Property Type",
+          "description": "Relationship to the parent PropertyType. The root PropertyType is called 'property' and refers to itself as parent.",
+          "pattern": "^srn:<namespace>:reference-data\\/PropertyType:[^:]+:[0-9]*$"
+        },
+        "ParentName": {
+          "type": "string",
+          "title": "Parent Name",
+          "description": "The name of the parent PropertyType.",
+          "x-osdu-is-derived": true
+        },
+        "UnitQuantityID": {
+          "type": "string",
+          "title": "Unit Quantity ID",
+          "description": "The relationship to a UnitQuantity, which connects to frame of reference conversion.",
+          "pattern": "^srn:<namespace>:reference-data\\/UnitQuantity:[^:]+:[0-9]*$"
+        }
+      },
+      "required": [
+        "ParentPropertyTypeID",
+        "UnitQuantityID"
+      ]
+    }
+  ]
+}
