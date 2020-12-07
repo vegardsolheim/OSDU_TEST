@@ -1,0 +1,164 @@
+{
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data/PropertyCategory:Discrete",
+      "kind": "osdu:wks:PropertyCategory.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/PropertyCategory.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "Discrete",
+        "Description": "Contains discrete integer values; typically used to store any type of index. ",
+        "Code": "Discrete",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "Discrete"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/PropertyCategory:Categorical",
+      "kind": "osdu:wks:PropertyCategory.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/PropertyCategory.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "Categorical",
+        "Description": "Contains discrete integer. This type of property is associated either as: an internally stored index to a string through a lookup mapping.",
+        "Code": "Categorical",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "Categorical"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/PropertyCategory:Continuous",
+      "kind": "osdu:wks:PropertyCategory.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/PropertyCategory.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "Continuous",
+        "Description": "Contains floating point values; most common type of property used for storing rock or fluid attributes. ",
+        "Code": "Continuous",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "Continuous"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/PropertyCategory:Comment",
+      "kind": "osdu:wks:PropertyCategory.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/PropertyCategory.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "Comment",
+        "Description": "Contains strings of character. Used to capture comments or annotations associated with a given element type in a data object, for example, including comments on specific location on a well path. ",
+        "Code": "Comment",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "Comment"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/PropertyCategory:Boolean",
+      "kind": "osdu:wks:PropertyCategory.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/PropertyCategory.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "Boolean",
+        "Description": "Contains boolean values. Seach properties are used to capture a choice between 2 and only 2 possible values/States for each indexable element of a data object. For exemple identifing active indexable elements. A zero value means False everything else means True",
+        "Code": "Boolean",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "Boolean"
+      }
+    }
+  ]
+}

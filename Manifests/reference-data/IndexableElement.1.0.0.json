@@ -1,0 +1,868 @@
+{
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:cells",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "cells",
+        "Description": "Allows to select representation's cells",
+        "Code": "cells",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "cells"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:column edges",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "column edges",
+        "Description": "Allows to select representation's column edges",
+        "Code": "column edges",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "column edges"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:columns",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "columns",
+        "Description": "Allows to select representation's columns",
+        "Code": "columns",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "columns"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:contacts",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "contacts",
+        "Description": "Allows to select representation's contacts",
+        "Code": "contacts",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "contacts"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:coordinate lines",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "coordinate lines",
+        "Description": "Allows to select representation's coordinate lines",
+        "Code": "coordinate lines",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "coordinate lines"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:edges",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "edges",
+        "Description": "Allows to select representation's edges",
+        "Code": "edges",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "edges"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:edges per column",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "edges per column",
+        "Description": "Allows to select representation's edges per column",
+        "Code": "edges per column",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "edges per column"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:enumerated elements",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "enumerated elements",
+        "Description": "Allows to select representation's enumerated elements",
+        "Code": "enumerated elements",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "enumerated elements"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:faces",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "faces",
+        "Description": "Allows to select representation's faces",
+        "Code": "faces",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "faces"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:faces per cell",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "faces per cell",
+        "Description": "Allows to select representation's faces per cell",
+        "Code": "faces per cell",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "faces per cell"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:interval edges",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "interval edges",
+        "Description": "Allows to select representation's interval edges",
+        "Code": "interval edges",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "interval edges"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:intervals",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "intervals",
+        "Description": "Allows to select representation's intervals",
+        "Code": "intervals",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "intervals"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:I0",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "I0",
+        "Description": "Allows to select representation's I0",
+        "Code": "I0",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "I0"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:I0 edges",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "I0 edges",
+        "Description": "Allows to select representation's I0 edges",
+        "Code": "I0 edges",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "I0 edges"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:J0",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "J0",
+        "Description": "Allows to select representation's J0",
+        "Code": "J0",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "J0"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:J0 edges",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "J0 edges",
+        "Description": "Allows to select representation's J0 edges",
+        "Code": "J0 edges",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "J0 edges"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:layers",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "layers",
+        "Description": "Allows to select representation's layers",
+        "Code": "layers",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "layers"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:nodes",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "nodes",
+        "Description": "Allows to select representation's nodes",
+        "Code": "nodes",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "nodes"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:nodes per cell",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "nodes per cell",
+        "Description": "Allows to select representation's nodes per cell",
+        "Code": "nodes per cell",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "nodes per cell"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:nodes per edge",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "nodes per edge",
+        "Description": "Allows to select representation's nodes per edge",
+        "Code": "nodes per edge",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "nodes per edge"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:nodes per face",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "nodes per face",
+        "Description": "Allows to select representation's nodes per face",
+        "Code": "nodes per face",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "nodes per face"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:patches",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "patches",
+        "Description": "Allows to select representation's patches",
+        "Code": "patches",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "patches"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:pillars",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "pillars",
+        "Description": "Allows to select representation's pillars",
+        "Code": "pillars",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "pillars"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:regions",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "regions",
+        "Description": "Allows to select representation's regions",
+        "Code": "regions",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "regions"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:representation",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "representation",
+        "Description": "Allows to select representation's representation",
+        "Code": "representation",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "representation"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:subnodes",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "subnodes",
+        "Description": "Allows to select representation's subnodes",
+        "Code": "subnodes",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "subnodes"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/IndexableElement:triangles",
+      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "groupType": "reference-data",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
+      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
+      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
+      "data": {
+        "Name": "triangles",
+        "Description": "Allows to select representation's triangles",
+        "Code": "triangles",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
+        "ID": "triangles"
+      }
+    }
+  ]
+}

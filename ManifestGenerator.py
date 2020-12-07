@@ -157,7 +157,11 @@ class OsduSpellChecker(object):
     def check_text(self, text):
         errors = set()
         if isinstance(text, str):
+            guid = '^[0-9A-Fa-f]{8}(?:-[0-9A-Fa-f]{4}){3}-[0-9A-Fa-f]{12}$'
+            result = re.search(guid, text)
             text = self.__remove_symbols(text)
+            if result is not None:
+                return errors
             words = text.split()
             split_words = list()
             for word in words:

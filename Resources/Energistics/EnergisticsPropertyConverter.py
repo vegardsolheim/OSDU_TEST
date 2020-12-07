@@ -8,6 +8,7 @@ from openpyxl.utils.cell import coordinate_from_string
 class EnergisticsPropertyConverter(object):
     PROPERTIES_XLSX = 'PWLS 3 properties RC v01.xlsx'
     PROPERTY_KEY = 'Property GUID'
+    PARENT = 'parent property'
 
     def __init__(self):
         self.ws_property = self.read_properties()
@@ -26,6 +27,7 @@ class EnergisticsPropertyConverter(object):
 
     def __augment_properties_catalog(self, properties_catalog):
         n = 0
+        all_n = len(self.properties.catalog_items)
         for key, catalog_item in self.properties.catalog_items.items():
             if key is not None:
                 one_property = properties_catalog.get(key, dict())
@@ -35,22 +37,27 @@ class EnergisticsPropertyConverter(object):
                     n += 1
                 properties_catalog[key] = one_property
         last_n = 0
-        while last_n < n:
-            print(n)
+        print('Populated {} out of {} records with unit quantity information.'.format(n, all_n))
+        while last_n < n != all_n:
             last_n = n
-            n = 0
-            for one_property in properties_catalog.values():
-                if isinstance(one_property, dict) and 'UnitQuantity' not in one_property:
-                    parent = self.__search_record_by_parent(properties_catalog, one_property.get('parent property'))
-                    if parent:
-                        one_property['UnitQuantity'] = parent.get('UnitQuantity')
-                if 'UnitQuantity' in one_property:
-                    n += 1
+            n = self.__scan_parents_for_unit_quantity(properties_catalog)
+            print('Populated {} out of {} records with unit quantity information.'.format(n, all_n))
+
+    def __scan_parents_for_unit_quantity(self, properties_catalog):
+        n = 0
+        for one_property in properties_catalog.values():
+            if isinstance(one_property, dict) and 'UnitQuantity' not in one_property:
+                parent = self.__search_record_by_parent(properties_catalog, one_property.get(self.PARENT))
+                if parent:
+                    one_property['UnitQuantity'] = parent.get('UnitQuantity')
+            if 'UnitQuantity' in one_property:
+                n += 1
+        return n
 
     @staticmethod
     def __search_record_by_parent(properties_catalog: dict, parent: str):
-        for item in properties_catalog.items():
-            if isinstance(item, dict) and item.get('parent property') == parent:
+        for item in properties_catalog.values():
+            if isinstance(item, dict) and item.get(EnergisticsPropertyConverter.PARENT) == parent:
                 return item
         return None
 
@@ -106,7 +113,7 @@ class EnergisticsPropertyConverter(object):
         #   'Revision', ParentName	ParentPropertyTypeID	UnitQuantityID 'Action', 'Comment',
         #   '(COMPANY: insert comment)', 'State']
         translate = {'property': 'Name',
-                     'parent property': 'ParentName',
+                     self.PARENT: 'ParentName',
                      'Source': 'Publication',
                      'Property GUID': 'ID',
                      'Parent Property GUID': 'ParentPropertyTypeID',
