@@ -15,7 +15,7 @@ The organisation that was responsible for a facility at some point in time.
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
 FacilityOperatorID| |string|optional|Facility Operator ID|Internal, unique identifier for an item 'AbstractFacilityOperator'. This identifier is used by 'AbstractFacility.CurrentOperatorID' and 'AbstractFacility.InitialOperatorID'.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-FacilityOperatorOrganisationID &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Facility Operator Organisation Id|The company that currently operates, or previously operated the facility|^srn:&lt;namespace&gt;:master-data\/Organisation:[^:]+:[0-9]*$ &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+FacilityOperatorOrganisationID &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Facility Operator Organisation Id|The company that currently operates, or previously operated the facility|<code>^[\w\-\.]+:master-data\/Organisation:.+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the facility operator becomes effective.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the facility operator is no longer in effect. If the operator is still effective, the 'TerminationDateTime' is left absent.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
  
@@ -34,6 +34,27 @@ included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityOper
 # E-R Diagram AbstractFacilityOperator
  
 ![AbstractFacilityOperator.1.0.0](../_diagrams/abstract/AbstractFacilityOperator.1.0.0.png)
+ 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# About the Report
+ 
+The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
+```
+{
+  "PropertyBlock": {
+    "NestedProperty": "Value"
+  }
+}
+```
+This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
+The documentation of the `PropertyBlock` object will appear in _italic_.
+ 
+Arrays are indicated in "Cumulative Name" by `[]`.
+ 
+In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
  
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

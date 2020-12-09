@@ -24,32 +24,68 @@
     "VerticalMeasurementTypeID": {
       "description": "Specifies the type of vertical measurement (TD, Plugback, Kickoff, Drill Floor, Rotary Table...).",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/VerticalMeasurementType:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/VerticalMeasurementType:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "VerticalMeasurementType"
+        }
+      ]
     },
     "VerticalMeasurementPathID": {
       "description": "Specifies Measured Depth, True Vertical Depth, or Elevation.",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/VerticalMeasurementPath:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/VerticalMeasurementPath:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "VerticalMeasurementPath"
+        }
+      ]
     },
     "VerticalMeasurementSourceID": {
       "description": "Specifies Driller vs Logger.",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/VerticalMeasurementSource:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/VerticalMeasurementSource:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "VerticalMeasurementSource"
+        }
+      ]
     },
     "WellboreTVDTrajectoryID": {
       "description": "Specifies what directional survey or wellpath was used to calculate the TVD.",
       "type": "string",
-      "pattern": "^srn:<namespace>:work-product-component\\/WellboreTrajectory:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\/WellboreTrajectory:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "work-product-component",
+          "EntityType": "WellboreTrajectory"
+        }
+      ]
     },
     "VerticalMeasurementUnitOfMeasureID": {
       "description": "The unit of measure for the vertical measurement. If a unit of measure and a vertical CRS are provided, the unit of measure provided is taken over the unit of measure from the CRS.",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitOfMeasure:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "UnitOfMeasure"
+        }
+      ]
     },
     "VerticalCRSID": {
       "description": "A vertical coordinate reference system defines the origin for height or depth values. It is expected that either VerticalCRSID or VerticalReferenceID reference is provided in a given vertical measurement array object, but not both.",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateReferenceSystem:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "CoordinateReferenceSystem"
+        }
+      ]
     },
     "VerticalReferenceID": {
       "description": "The reference point from which the relative vertical measurement is made. This is only populated if the measurement has no VerticalCRSID specified. The value entered must be the VerticalMeasurementID for another vertical measurement array object in this resource, and as a chain of measurements, they must resolve ultimately to a Vertical CRS. It is expected that a VerticalCRSID or a VerticalReferenceID is provided in a given vertical measurement array object, but not both.",

@@ -9,7 +9,7 @@ skinparam class {
 }
 package "PPFGContextType.1.0.0 Entity" <<rectangle>>
 {
-   class "PPFGContextType" <<reference-value>>
+   class "PPFGContextType" <<reference-data>>
    note top of "PPFGContextType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

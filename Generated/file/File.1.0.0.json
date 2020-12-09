@@ -10,15 +10,15 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^srn:<namespace>:file\\/File:[^:]+$",
-      "example": "srn:<namespace>:file/File:6039b91f-04a5-5c02-b4ed-413f565e561c"
+      "pattern": "^[\\w\\-\\.]+:file\\/File:.+$",
+      "example": "namespace:file/File:6039b91f-04a5-5c02-b4ed-413f565e561c"
     },
     "kind": {
-      "description": "The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.",
+      "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$",
-      "example": "namespace:osdu:File:2.7.112"
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
+      "example": "osdu:wks:file.File:1.0.0"
     },
     "groupType": {
       "description": "The OSDU group-type assigned to this resource object.",
@@ -46,7 +46,13 @@
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
       "title": "Resource Home Region ID",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/OSDURegion:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "OSDURegion"
+        }
+      ]
     },
     "resourceHostRegionIDs": {
       "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
@@ -54,7 +60,13 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
+        "pattern": "^[\\w\\-\\.]+:reference-data\\/OSDURegion:.+:[0-9]*$",
+        "x-osdu-relationship": [
+          {
+            "GroupType": "reference-data",
+            "EntityType": "OSDURegion"
+          }
+        ]
       }
     },
     "resourceObjectCreationDateTime": {
@@ -73,19 +85,37 @@
       "description": "Describes the current Curation status.",
       "title": "Resource Curation Status",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ResourceCurationStatus:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/ResourceCurationStatus:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "ResourceCurationStatus"
+        }
+      ]
     },
     "resourceLifecycleStatus": {
       "description": "Describes the current Resource Lifecycle status.",
       "title": "Resource Lifecycle Status",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/ResourceLifecycleStatus:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "ResourceLifecycleStatus"
+        }
+      ]
     },
     "resourceSecurityClassification": {
       "description": "Classifies the security level of the resource.",
       "title": "Resource Security Classification",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ResourceSecurityClassification:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/ResourceSecurityClassification:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "ResourceSecurityClassification"
+        }
+      ]
     },
     "ancestry": {
       "description": "The links to data, which constitute the inputs.",
@@ -109,7 +139,13 @@
       "description": "Where does this data resource sit in the cradle-to-grave span of its existence?",
       "title": "Existence Kind",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ExistenceKind:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/ExistenceKind:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "ExistenceKind"
+        }
+      ]
     },
     "data": {
       "allOf": [
@@ -119,7 +155,13 @@
             "SchemaFormatTypeID": {
               "type": "string",
               "description": "Schema Format Type ID",
-              "pattern": "^srn:<namespace>:reference-data\\/SchemaFormatType:[^:]+:[0-9]*$"
+              "pattern": "^[\\w\\-\\.]+:reference-data\\/SchemaFormatType:.+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "SchemaFormatType"
+                }
+              ]
             },
             "PreLoadFilePath": {
               "description": "File system path to the data file as it existed before loading to the data platform",
@@ -136,7 +178,13 @@
             "EncodingFormatTypeID": {
               "type": "string",
               "description": "Encoding Format Type ID",
-              "pattern": "^srn:<namespace>:reference-data\\/EncodingFormatType:[^:]+:[0-9]*$"
+              "pattern": "^[\\w\\-\\.]+:reference-data\\/EncodingFormatType:.+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "EncodingFormatType"
+                }
+              ]
             },
             "Endian": {
               "description": "Endianness of binary value.  Enumeration: \"BIG\", \"LITTLE\".  If absent, applications will need to interpret from context indicators.",
@@ -153,7 +201,13 @@
             "CompressionMethodTypeID": {
               "type": "string",
               "description": "Name of a compression algorithm applied to the data as stored.",
-              "pattern": "^srn:<namespace>:reference-data\\/CompressionMethodType:[^:]+:[0-9]*$"
+              "pattern": "^[\\w\\-\\.]+:reference-data\\/CompressionMethodType:.+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "CompressionMethodType"
+                }
+              ]
             },
             "CompressionLevel": {
               "description": "Number indicating degree of fidelity present in bulk data resulting from compression.  Meaning of number depends on algorithm.",
@@ -173,12 +227,24 @@
                   "KeyName": {
                     "description": "SRN of a reference value for a name of a property header such as INLINE, CDPX.",
                     "type": "string",
-                    "pattern": "^srn:<namespace>:reference-data\\/HeaderKeyName:[^:]+:[0-9]*$"
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\/HeaderKeyName:.+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "HeaderKeyName"
+                      }
+                    ]
                   },
                   "WordFormat": {
                     "description": "SRN of a reference value for binary data types, such as INT, UINT, FLOAT, IBM_FLOAT, ASCII, EBCDIC.",
                     "type": "string",
-                    "pattern": "^srn:<namespace>:reference-data\\/WordFormatType:[^:]+:[0-9]*$"
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\/WordFormatType:.+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "WordFormatType"
+                      }
+                    ]
                   },
                   "WordWidth": {
                     "description": "Size of the word in bytes.",
@@ -191,7 +257,13 @@
                   "UoM": {
                     "description": "SRN to units of measure reference if header standard is not followed.",
                     "type": "string",
-                    "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitOfMeasure:.+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "UnitOfMeasure"
+                      }
+                    ]
                   },
                   "ScalarIndicator": {
                     "description": "Enumerated string indicating whether to use the normal scalar field for scaling this field (STANDARD), no scaling (NOSCALE), or override scalar (OVERRIDE).  Default is current STANDARD (such as SEG-Y rev2).",
@@ -215,8 +287,7 @@
           "type": "object",
           "properties": {
             "ExtensionProperties": {
-              "type": "object",
-              "properties": {}
+              "type": "object"
             }
           }
         }

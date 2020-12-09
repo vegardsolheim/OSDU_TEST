@@ -9,7 +9,7 @@ skinparam class {
 }
 package "SchemaFormatType.1.0.0 Entity" <<rectangle>>
 {
-   class "SchemaFormatType" <<reference-value>>
+   class "SchemaFormatType" <<reference-data>>
    note top of "SchemaFormatType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

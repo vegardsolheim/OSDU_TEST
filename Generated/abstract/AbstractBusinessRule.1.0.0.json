@@ -15,7 +15,13 @@
           "DataRuleSetID": {
             "type": "string",
             "description": "The relationship to the QualityDataRuleSet.",
-            "pattern": "^srn:<namespace>:reference-data\\/QualityDataRuleSet:[^:]+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:reference-data\\/QualityDataRuleSet:.+:[0-9]*$",
+            "x-osdu-relationship": [
+              {
+                "GroupType": "reference-data",
+                "EntityType": "QualityDataRuleSet"
+              }
+            ]
           },
           "DataRuleSetRunStatus": {
             "description": "True if data ruleset rule has passed, False if data ruleset rule dit not pass.",
@@ -33,7 +39,13 @@
           "DataRuleID": {
             "type": "string",
             "description": "The relationship to the individual QualityDataRule.",
-            "pattern": "^srn:<namespace>:reference-data\\/QualityDataRule:[^:]+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:reference-data\\/QualityDataRule:.+:[0-9]*$",
+            "x-osdu-relationship": [
+              {
+                "GroupType": "reference-data",
+                "EntityType": "QualityDataRule"
+              }
+            ]
           },
           "DataRuleRunStatus": {
             "description": "True if data rule has passed, False if data rule did not pass.",

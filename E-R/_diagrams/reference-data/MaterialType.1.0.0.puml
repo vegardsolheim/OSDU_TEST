@@ -9,7 +9,7 @@ skinparam class {
 }
 package "MaterialType.1.0.0 Entity" <<rectangle>>
 {
-   class "MaterialType" <<reference-value>>
+   class "MaterialType" <<reference-data>>
    note top of "MaterialType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

@@ -9,7 +9,7 @@ skinparam class {
 }
 package "TubularUmbilicalServiceType.1.0.0 Entity" <<rectangle>>
 {
-   class "TubularUmbilicalServiceType" <<reference-value>>
+   class "TubularUmbilicalServiceType" <<reference-data>>
    note top of "TubularUmbilicalServiceType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

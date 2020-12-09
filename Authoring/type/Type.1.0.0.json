@@ -41,7 +41,7 @@
       "title": "Schema Kind",
       "description": "The latest schema kind as registered with the schema service. The evaluation is based on the semantic version number of the schema.",
       "type": "string",
-      "example": "osdu:osdu:type/Type:1.0.0"
+      "example": "osdu:wks:SomeType:2.5.110"
     },
     "IsReferenceValueType": {
       "title": "Reference Value Type Flag",
@@ -54,7 +54,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^srn:<namespace>:reference-data\\/OrganisationType:[^:]+:[0-9]*$"
+        "pattern": "^[\\w\\-\\.]+:reference-data\\/OrganisationType:.+:[0-9]*$"
       }
     },
     "GovernanceModel": {

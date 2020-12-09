@@ -11,9 +11,10 @@ package "DataCollection.1.0.0 Entity" <<rectangle>>
 {
    class "DataCollection" <<data-collection>>
    note top of "DataCollection" : Class evaluated\nin this E-R diagram
-   class "AnyObject" <<any-group-type>>
-   "DataCollection" --> "*" "AnyObject" : "Resources"
-   "DataCollection" --> "1" "AnyObject" : "WorkSpaceID"
+   class "(work-product|work-product-component|data-collection)/AnyObject" <<(work-product|work-product-component|data-collection)>>
+   "DataCollection" --> "*" "(work-product|work-product-component|data-collection)/AnyObject" : "Resources"
+   class "workspace/AnyObject" <<workspace>>
+   "DataCollection" --> "1" "workspace/AnyObject" : "WorkSpaceID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

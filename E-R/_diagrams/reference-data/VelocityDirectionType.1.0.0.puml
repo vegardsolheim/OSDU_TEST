@@ -9,7 +9,7 @@ skinparam class {
 }
 package "VelocityDirectionType.1.0.0 Entity" <<rectangle>>
 {
-   class "VelocityDirectionType" <<reference-value>>
+   class "VelocityDirectionType" <<reference-data>>
    note top of "VelocityDirectionType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

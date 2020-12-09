@@ -9,7 +9,7 @@ skinparam class {
 }
 package "BinGridDefinitionMethodType.1.0.0 Entity" <<rectangle>>
 {
-   class "BinGridDefinitionMethodType" <<reference-value>>
+   class "BinGridDefinitionMethodType" <<reference-data>>
    note top of "BinGridDefinitionMethodType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

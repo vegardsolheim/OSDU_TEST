@@ -27,7 +27,7 @@
       "title": "Legal Status",
       "description": "The legal status. Set by the system after evaluation against the compliance rules associated with the \"legaltags\" using the Compliance Service.",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/LegalStatus:[^:]+:[0-9]*$"
+      "pattern": "^(compliant|uncompliant)$"
     }
   },
   "required": [

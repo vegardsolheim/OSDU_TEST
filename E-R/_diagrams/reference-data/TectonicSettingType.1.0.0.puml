@@ -9,7 +9,7 @@ skinparam class {
 }
 package "TectonicSettingType.1.0.0 Entity" <<rectangle>>
 {
-   class "TectonicSettingType" <<reference-value>>
+   class "TectonicSettingType" <<reference-data>>
    note top of "TectonicSettingType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
