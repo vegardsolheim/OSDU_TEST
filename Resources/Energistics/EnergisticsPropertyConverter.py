@@ -18,12 +18,31 @@ class EnergisticsPropertyConverter(object):
         self.properties = Catalog(self.ws_property, self.PROPERTY_KEY)
         properties_catalog = dict()
         self.__augment_properties_catalog(properties_catalog)
+        self.__add_aliases(properties_catalog)
         self.__save_to_workbook(properties_catalog)
 
     def read_properties(self) -> Worksheet:
         path = os.path.join(os.path.dirname(__file__), self.PROPERTIES_XLSX)
         wb = openpyxl.load_workbook(filename=path, data_only=True)
         return wb['Properties']
+
+    @staticmethod
+    def __add_aliases(properties_catalog):
+        for key, prp in properties_catalog.items():
+            nam = prp.get('Name')
+            ana = list()
+            ata = list()
+            doa = list()
+            for k, v in prp.items():
+                if v is not None and 'Matching' in k:
+                    pk = k.replace('Matching ', '').replace(' Property', '')
+                    if v != nam:
+                        ana.append(v)
+                        ata.append('IndustryCode')
+                        doa.append('Energistics {}'.format(pk))
+            prp['AliasName_1'] = '|'.join(ana)
+            prp['AliasNameTypeID_1'] = '|'.join(ata)
+            prp['DefinitionOrganisationID_1'] = '|'.join(doa)
 
     def __augment_properties_catalog(self, properties_catalog):
         n = 0
@@ -115,6 +134,9 @@ class EnergisticsPropertyConverter(object):
         translate = {'property': 'Name',
                      self.PARENT: 'ParentName',
                      'Source': 'Publication',
+                     'AliasName_1': 'AliasName_1',
+                     'AliasNameTypeID_1': 'AliasNameTypeID_1',
+                     'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1',
                      'Property GUID': 'ID',
                      'Parent Property GUID': 'ParentPropertyTypeID',
                      'Description': 'Description',
