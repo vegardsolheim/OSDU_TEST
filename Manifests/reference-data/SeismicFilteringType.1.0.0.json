@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:Low Cut",
-      "kind": "osdu:wks:SeismicFilteringType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:High Cut",
-      "kind": "osdu:wks:SeismicFilteringType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -60,7 +60,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:Spiking Deconvolution",
-      "kind": "osdu:wks:SeismicFilteringType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -89,7 +89,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:Multiple Elimination",
-      "kind": "osdu:wks:SeismicFilteringType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -118,7 +118,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:Notch",
-      "kind": "osdu:wks:SeismicFilteringType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -147,7 +147,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:Predictive Deconvolution",
-      "kind": "osdu:wks:SeismicFilteringType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -176,7 +176,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:Wiener",
-      "kind": "osdu:wks:SeismicFilteringType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -205,7 +205,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:Maximum Entropy",
-      "kind": "osdu:wks:SeismicFilteringType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -234,7 +234,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:Minimum Entropy",
-      "kind": "osdu:wks:SeismicFilteringType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -263,7 +263,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:F-K",
-      "kind": "osdu:wks:SeismicFilteringType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -292,7 +292,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:Tau-P",
-      "kind": "osdu:wks:SeismicFilteringType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -321,7 +321,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:K-L",
-      "kind": "osdu:wks:SeismicFilteringType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -350,7 +350,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:Bandpass",
-      "kind": "osdu:wks:SeismicFilteringType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [

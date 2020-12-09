@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Interpretation- PreDrill",
-      "kind": "osdu:wks:PPFGContextType.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGContextType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -33,7 +33,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Interpretation- PostDrill",
-      "kind": "osdu:wks:PPFGContextType.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGContextType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -64,7 +64,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Measured",
-      "kind": "osdu:wks:PPFGContextType.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGContextType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -95,7 +95,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Inferred",
-      "kind": "osdu:wks:PPFGContextType.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGContextType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -126,7 +126,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Estimated",
-      "kind": "osdu:wks:PPFGContextType.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGContextType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -157,7 +157,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Transform",
-      "kind": "osdu:wks:PPFGContextType.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGContextType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -188,7 +188,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Basin Model",
-      "kind": "osdu:wks:PPFGContextType.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGContextType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -219,7 +219,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGContextType:RealTime",
-      "kind": "osdu:wks:PPFGContextType.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGContextType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [

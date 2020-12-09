@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/OrganisationType:Organisation Unit",
-      "kind": "osdu:wks:OrganisationType.1.0.0",
+      "kind": "osdu:wks:reference-data.OrganisationType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -33,7 +33,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OrganisationType:Government Agency",
-      "kind": "osdu:wks:OrganisationType.1.0.0",
+      "kind": "osdu:wks:reference-data.OrganisationType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -64,7 +64,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OrganisationType:Academic Institution",
-      "kind": "osdu:wks:OrganisationType.1.0.0",
+      "kind": "osdu:wks:reference-data.OrganisationType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -95,7 +95,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OrganisationType:Industry Organization",
-      "kind": "osdu:wks:OrganisationType.1.0.0",
+      "kind": "osdu:wks:reference-data.OrganisationType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -126,7 +126,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OrganisationType:Non-governmental Organization",
-      "kind": "osdu:wks:OrganisationType.1.0.0",
+      "kind": "osdu:wks:reference-data.OrganisationType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [

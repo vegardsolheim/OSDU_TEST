@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/AnisotropyType:Isotropic",
-      "kind": "osdu:wks:AnisotropyType.1.0.0",
+      "kind": "osdu:wks:reference-data.AnisotropyType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AnisotropyType:VTI",
-      "kind": "osdu:wks:AnisotropyType.1.0.0",
+      "kind": "osdu:wks:reference-data.AnisotropyType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -60,7 +60,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AnisotropyType:HTI",
-      "kind": "osdu:wks:AnisotropyType.1.0.0",
+      "kind": "osdu:wks:reference-data.AnisotropyType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -89,7 +89,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AnisotropyType:TTI",
-      "kind": "osdu:wks:AnisotropyType.1.0.0",
+      "kind": "osdu:wks:reference-data.AnisotropyType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -118,7 +118,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AnisotropyType:Orthorhombic",
-      "kind": "osdu:wks:AnisotropyType.1.0.0",
+      "kind": "osdu:wks:reference-data.AnisotropyType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [

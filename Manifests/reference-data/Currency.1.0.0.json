@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AFN",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -37,7 +37,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:EUR",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -72,7 +72,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ALL",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -107,7 +107,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:DZD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -142,7 +142,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:USD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -177,7 +177,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AOA",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -212,7 +212,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XCD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -247,7 +247,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ARS",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -282,7 +282,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AMD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -317,7 +317,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AWG",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -352,7 +352,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AUD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -387,7 +387,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AZN",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -422,7 +422,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BSD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -457,7 +457,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BHD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -492,7 +492,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BDT",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -527,7 +527,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BBD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -562,7 +562,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BYN",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -597,7 +597,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BZD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -632,7 +632,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XOF",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -667,7 +667,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BMD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -702,7 +702,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:INR",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -737,7 +737,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BTN",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -772,7 +772,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BOB",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -807,7 +807,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BOV",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -841,7 +841,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BAM",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -876,7 +876,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BWP",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -911,7 +911,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:NOK",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -946,7 +946,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BRL",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -981,7 +981,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BND",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1016,7 +1016,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BGN",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1051,7 +1051,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BIF",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1086,7 +1086,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CVE",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1121,7 +1121,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KHR",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1156,7 +1156,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XAF",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1191,7 +1191,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CAD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1226,7 +1226,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KYD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1261,7 +1261,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CLP",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1296,7 +1296,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CLF",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1330,7 +1330,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CNY",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1365,7 +1365,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:COP",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1400,7 +1400,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:COU",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1434,7 +1434,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KMF",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1469,7 +1469,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CDF",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1504,7 +1504,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:NZD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1539,7 +1539,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CRC",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1574,7 +1574,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:HRK",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1609,7 +1609,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CUP",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1644,7 +1644,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CUC",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1679,7 +1679,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ANG",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1714,7 +1714,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CZK",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1749,7 +1749,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:DKK",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1784,7 +1784,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:DJF",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1819,7 +1819,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:DOP",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1854,7 +1854,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:EGP",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1889,7 +1889,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SVC",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1924,7 +1924,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ERN",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1959,7 +1959,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SZL",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1994,7 +1994,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ETB",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2029,7 +2029,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:FKP",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2064,7 +2064,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:FJD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2099,7 +2099,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XPF",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2134,7 +2134,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GMD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2169,7 +2169,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GEL",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2204,7 +2204,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GHS",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2239,7 +2239,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GIP",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2274,7 +2274,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GTQ",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2309,7 +2309,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GBP",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2344,7 +2344,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GNF",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2379,7 +2379,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GYD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2414,7 +2414,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:HTG",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2449,7 +2449,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:HNL",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2484,7 +2484,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:HKD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2519,7 +2519,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:HUF",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2554,7 +2554,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ISK",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2589,7 +2589,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:IDR",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2624,7 +2624,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XDR",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2658,7 +2658,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:IRR",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2693,7 +2693,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:IQD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2728,7 +2728,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ILS",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2763,7 +2763,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:JMD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2798,7 +2798,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:JPY",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2833,7 +2833,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:JOD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2868,7 +2868,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KZT",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2903,7 +2903,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KES",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2938,7 +2938,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KPW",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -2973,7 +2973,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KRW",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3008,7 +3008,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KWD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3043,7 +3043,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KGS",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3078,7 +3078,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:LAK",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3113,7 +3113,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:LBP",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3148,7 +3148,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:LSL",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3183,7 +3183,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ZAR",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3218,7 +3218,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:LRD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3253,7 +3253,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:LYD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3288,7 +3288,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CHF",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3323,7 +3323,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MOP",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3358,7 +3358,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MKD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3393,7 +3393,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MGA",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3428,7 +3428,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MWK",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3463,7 +3463,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MYR",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3498,7 +3498,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MVR",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3533,7 +3533,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MRU",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3568,7 +3568,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MUR",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3603,7 +3603,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XUA",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3637,7 +3637,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MXN",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3672,7 +3672,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MXV",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3706,7 +3706,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MDL",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3741,7 +3741,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MNT",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3776,7 +3776,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MAD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3811,7 +3811,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MZN",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3846,7 +3846,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MMK",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3881,7 +3881,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:NAD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3916,7 +3916,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:NPR",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3951,7 +3951,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:NIO",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -3986,7 +3986,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:NGN",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4021,7 +4021,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:OMR",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4056,7 +4056,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PKR",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4091,7 +4091,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PAB",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4126,7 +4126,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PGK",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4161,7 +4161,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PYG",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4196,7 +4196,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PEN",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4231,7 +4231,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PHP",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4266,7 +4266,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PLN",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4301,7 +4301,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:QAR",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4336,7 +4336,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:RON",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4371,7 +4371,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:RUB",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4406,7 +4406,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:RWF",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4441,7 +4441,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SHP",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4476,7 +4476,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:WST",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4511,7 +4511,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:STN",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4546,7 +4546,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SAR",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4581,7 +4581,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:RSD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4616,7 +4616,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SCR",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4651,7 +4651,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SLL",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4686,7 +4686,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SGD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4721,7 +4721,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XSU",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4755,7 +4755,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SBD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4790,7 +4790,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SOS",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4825,7 +4825,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SSP",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4860,7 +4860,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:LKR",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4895,7 +4895,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SDG",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4930,7 +4930,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SRD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -4965,7 +4965,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SEK",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5000,7 +5000,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CHE",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5034,7 +5034,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CHW",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5068,7 +5068,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SYP",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5103,7 +5103,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TWD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5138,7 +5138,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TJS",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5173,7 +5173,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TZS",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5208,7 +5208,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:THB",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5243,7 +5243,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TOP",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5278,7 +5278,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TTD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5313,7 +5313,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TND",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5348,7 +5348,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TRY",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5383,7 +5383,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TMT",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5418,7 +5418,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:UGX",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5453,7 +5453,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:UAH",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5488,7 +5488,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AED",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5523,7 +5523,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:USN",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5557,7 +5557,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:UYU",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5592,7 +5592,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:UYI",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5626,7 +5626,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:UYW",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5660,7 +5660,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:UZS",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5695,7 +5695,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:VUV",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5730,7 +5730,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:VES",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5764,7 +5764,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:VND",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5799,7 +5799,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:YER",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5834,7 +5834,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ZMW",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5869,7 +5869,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ZWL",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5903,7 +5903,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XBA",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5937,7 +5937,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XBB",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -5971,7 +5971,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XBC",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -6005,7 +6005,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XBD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -6039,7 +6039,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XTS",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -6073,7 +6073,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XXX",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -6107,7 +6107,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XAU",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -6141,7 +6141,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XPD",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -6175,7 +6175,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XPT",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -6209,7 +6209,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XAG",
-      "kind": "osdu:wks:Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [

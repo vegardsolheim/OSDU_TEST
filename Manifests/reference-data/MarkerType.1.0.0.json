@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:BIOSTRATIGRAPHY",
-      "kind": "osdu:wks:MarkerType.1.0.0",
+      "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -32,7 +32,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:CHRONOSTRATIGRAPHY",
-      "kind": "osdu:wks:MarkerType.1.0.0",
+      "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -62,7 +62,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:LITHOSTRATIGRAPHY",
-      "kind": "osdu:wks:MarkerType.1.0.0",
+      "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -92,7 +92,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:SEQUENCESTRATIGRAPHY",
-      "kind": "osdu:wks:MarkerType.1.0.0",
+      "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -122,7 +122,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:SEISMIC",
-      "kind": "osdu:wks:MarkerType.1.0.0",
+      "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -152,7 +152,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:Fluid Stratigraphy",
-      "kind": "osdu:wks:MarkerType.1.0.0",
+      "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -182,7 +182,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:Magnetostratigraphic",
-      "kind": "osdu:wks:MarkerType.1.0.0",
+      "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [

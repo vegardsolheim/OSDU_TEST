@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/ContractorType:Record",
-      "kind": "osdu:wks:ContractorType.1.0.0",
+      "kind": "osdu:wks:reference-data.ContractorType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -32,7 +32,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ContractorType:LineClear",
-      "kind": "osdu:wks:ContractorType.1.0.0",
+      "kind": "osdu:wks:reference-data.ContractorType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -62,7 +62,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ContractorType:Position",
-      "kind": "osdu:wks:ContractorType.1.0.0",
+      "kind": "osdu:wks:reference-data.ContractorType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -92,7 +92,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ContractorType:DataProc",
-      "kind": "osdu:wks:ContractorType.1.0.0",
+      "kind": "osdu:wks:reference-data.ContractorType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [

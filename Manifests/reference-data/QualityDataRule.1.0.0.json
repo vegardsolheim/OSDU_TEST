@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:If the well status indicates production, the on-production date must not be null",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -38,7 +38,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:If a well has a status of completed, the completion date must not be null",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -74,7 +74,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:The geopolitical context for a facility must not be null.",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -110,7 +110,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:Total Depth must be a positive number greater than zero and less than 50,000 feet or 15240 meters.",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -146,7 +146,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:The drilling floor elevation for an offshore well should be between 1 and 40 m.",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -182,7 +182,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:PPDM",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -217,7 +217,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:The basin name or code for a well should not be null.",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -253,7 +253,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:The ground elevation must be less than the kelly bushing elevation (KB).",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -289,7 +289,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:Ground elevation should be less than 2000 m. Remark: Make it a bigger number, to be on the safe side",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -325,7 +325,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:Well location type should not be null. Remark: with enum = INFORMATION",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -361,7 +361,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:Well profile type should not be null. Remark: with enum = INFORMATION",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -397,7 +397,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:The well spud date should be later than year 1900.",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -433,7 +433,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:Spud date must be less than current date",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -469,7 +469,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:Spud date must be less than rig release date.",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -505,7 +505,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:Well final drill date should be greater than 1900",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -541,7 +541,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:Well name should not be null",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -577,7 +577,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:The name of the company that conducted a seismic survey should not be null",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -613,7 +613,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:The seismic survey client company should not be null",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -649,7 +649,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:Seismic acquisition start date is less than completed date",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -685,7 +685,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:For a group of seismic points, the datum to which the elevations or depths have been referenced should be recorded.",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -721,7 +721,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:In defining a seismic bin grid each corner must have a latitude and a longitude",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -757,7 +757,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:The end time of a seismic activity must have the time zone.",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -793,7 +793,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:The inline minimum number for a seismic bin grid is less than the inline maximum number",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -829,7 +829,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:A seismic bin grid angle of rotation is less than 360 degrees.",
-      "kind": "osdu:wks:QualityDataRule.1.0.0",
+      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
