@@ -10,15 +10,15 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^srn:<namespace>:work-product-component\\/WellLog:[^:]+$",
-      "example": "srn:<namespace>:work-product-component/WellLog:d9ae27ff-8325-5b2a-b487-e42c9a87ce20"
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\/WellLog:.+$",
+      "example": "namespace:work-product-component/WellLog:d9ae27ff-8325-5b2a-b487-e42c9a87ce20"
     },
     "kind": {
-      "description": "The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.",
+      "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$",
-      "example": "namespace:osdu:WellLog:2.7.112"
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
+      "example": "osdu:wks:work-product-component.WellLog:1.0.0"
     },
     "groupType": {
       "description": "The OSDU group-type assigned to this resource object.",
@@ -46,7 +46,13 @@
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
       "title": "Resource Home Region ID",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/OSDURegion:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "OSDURegion"
+        }
+      ]
     },
     "resourceHostRegionIDs": {
       "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
@@ -54,7 +60,13 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
+        "pattern": "^[\\w\\-\\.]+:reference-data\\/OSDURegion:.+:[0-9]*$",
+        "x-osdu-relationship": [
+          {
+            "GroupType": "reference-data",
+            "EntityType": "OSDURegion"
+          }
+        ]
       }
     },
     "resourceObjectCreationDateTime": {
@@ -73,19 +85,37 @@
       "description": "Describes the current Curation status.",
       "title": "Resource Curation Status",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ResourceCurationStatus:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/ResourceCurationStatus:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "ResourceCurationStatus"
+        }
+      ]
     },
     "resourceLifecycleStatus": {
       "description": "Describes the current Resource Lifecycle status.",
       "title": "Resource Lifecycle Status",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/ResourceLifecycleStatus:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "ResourceLifecycleStatus"
+        }
+      ]
     },
     "resourceSecurityClassification": {
       "description": "Classifies the security level of the resource.",
       "title": "Resource Security Classification",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ResourceSecurityClassification:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/ResourceSecurityClassification:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "ResourceSecurityClassification"
+        }
+      ]
     },
     "ancestry": {
       "description": "The links to data, which constitute the inputs.",
@@ -109,7 +139,13 @@
       "description": "Where does this data resource sit in the cradle-to-grave span of its existence?",
       "title": "Existence Kind",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ExistenceKind:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/ExistenceKind:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "ExistenceKind"
+        }
+      ]
     },
     "data": {
       "allOf": [
@@ -124,13 +160,25 @@
           "properties": {
             "WellboreID": {
               "type": "string",
-              "pattern": "^srn:<namespace>:master-data\\/Wellbore:[^:]+:[0-9]*$",
-              "description": "The Wellbore where the Well Log Work Product Component was recorded"
+              "pattern": "^[\\w\\-\\.]+:master-data\\/Wellbore:.+:[0-9]*$",
+              "description": "The Wellbore where the Well Log Work Product Component was recorded",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "Wellbore"
+                }
+              ]
             },
             "WellLogTypeID": {
               "description": "Well Log Type short Description such as Raw; Evaluated; Composite;....",
               "type": "string",
-              "pattern": "^srn:<namespace>:reference-data\\/LogType:[^:]+:[0-9]*$"
+              "pattern": "^[\\w\\-\\.]+:reference-data\\/LogType:.+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "LogType"
+                }
+              ]
             },
             "TopMeasuredDepth": {
               "title": "Top Measured Depth",
@@ -147,7 +195,13 @@
             "ServiceCompanyID": {
               "description": "Service Company ID",
               "type": "string",
-              "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
+              "pattern": "^[\\w\\-\\.]+:master-data\\/Organisation:.+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "Organisation"
+                }
+              ]
             },
             "LogSource": {
               "description": "OSDU Native Log Source - will be updated for later releases - not to be used yet ",
@@ -269,12 +323,24 @@
                   "DepthUnit": {
                     "description": "Unit of Measure for Top and Base depth",
                     "type": "string",
-                    "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitOfMeasure:.+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "UnitOfMeasure"
+                      }
+                    ]
                   },
                   "CurveUnit": {
                     "description": "Unit of Measure for the Log Curve",
                     "type": "string",
-                    "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitOfMeasure:.+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "UnitOfMeasure"
+                      }
+                    ]
                   },
                   "Mnemonic": {
                     "description": "The Mnemonic of the Log Curve is the value as received either from Raw Providers or from Internal Processing team ",
@@ -283,22 +349,46 @@
                   "LogCurveTypeID": {
                     "description": "The SRN of the Log Curve Type - which is the standard mnemonic chosen by the company - OSDU provides an initial list",
                     "type": "string",
-                    "pattern": "^srn:<namespace>:reference-data\\/LogCurveType:[^:]+:[0-9]*$"
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\/LogCurveType:.+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "LogCurveType"
+                      }
+                    ]
                   },
                   "LogCurveBusinessValueID": {
                     "description": "The SRN of the Log Curve Business Value Type.",
                     "type": "string",
-                    "pattern": "^srn:<namespace>:reference-data\\/LogCurveBusinessValue:[^:]+:[0-9]*$"
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\/LogCurveBusinessValue:.+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "LogCurveBusinessValue"
+                      }
+                    ]
                   },
                   "LogCurveMainFamilyID": {
                     "description": "The SRN of the Log Curve Main Family Type - which is the Geological Physical Quantity measured - such as porosity.",
                     "type": "string",
-                    "pattern": "^srn:<namespace>:reference-data\\/LogCurveMainFamily:[^:]+:[0-9]*$"
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\/LogCurveMainFamily:.+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "LogCurveMainFamily"
+                      }
+                    ]
                   },
                   "LogCurveFamilyID": {
                     "description": "The SRN of the Log Curve Family - which is the detailed Geological Physical Quantity Measured - such as neutron porosity",
                     "type": "string",
-                    "pattern": "^srn:<namespace>:reference-data\\/LogCurveFamily:[^:]+:[0-9]*$"
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\/LogCurveFamily:.+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "LogCurveFamily"
+                      }
+                    ]
                   },
                   "VerticalMeasurement": {
                     "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
@@ -313,8 +403,7 @@
           "type": "object",
           "properties": {
             "ExtensionProperties": {
-              "type": "object",
-              "properties": {}
+              "type": "object"
             }
           }
         }

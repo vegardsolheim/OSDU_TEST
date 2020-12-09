@@ -77,6 +77,8 @@ package "Well.1.0.0 Entity" <<rectangle>>
    abstract class "AbstractFacilitySpecification" <<abstract>>
    "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
    "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperator"
+   "AbstractFacility" --> "1" "Organisation" : "InitialOperatorID"
+   "AbstractFacility" --> "1" "Organisation" : "CurrentOperatorID"
    "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
    "AbstractFacility" *-- "*" "AbstractSpatialLocation" : "SpatialLocation"
    "AbstractFacility" *-- "*" "AbstractGeoContext" : "GeoContexts"
@@ -95,22 +97,18 @@ package "Well.1.0.0 Entity" <<rectangle>>
    "AbstractFacilityVerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
    abstract class "AbstractWPCGroupType" <<abstract>>
    "WellboreTrajectory" *-- "1" "AbstractWPCGroupType" : "allOf"
-   class "File" <<file>>
-   "AbstractWPCGroupType" --> "*" "File" : "Files"
-   class "HeaderKeyName" <<reference-data>>
-   "File" --> "*" "HeaderKeyName" : "VectorHeaderMapping.KeyName"
-   "File" --> "*" "UnitOfMeasure" : "VectorHeaderMapping.UoM"
+   class "file/AnyObject" <<file>>
+   "AbstractWPCGroupType" --> "*" "file/AnyObject" : "Files"
    class "ArtefactRole" <<reference-data>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-   "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceTypeID"
-   "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
+   "AbstractWPCGroupType" --> "*" "file/AnyObject" : "Artefacts.ResourceID"
    abstract class "AbstractWorkProductComponent" <<abstract>>
    "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts"
-   class "AnyObject" <<any-group-type>>
-   "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
+   class "any-group-type/AnyObject" <<any-group-type>>
+   "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
    "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
    class "Wellbore" <<master-data>>
    "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"

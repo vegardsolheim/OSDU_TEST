@@ -9,7 +9,7 @@ skinparam class {
 }
 package "ArtificialLiftType.1.0.0 Entity" <<rectangle>>
 {
-   class "ArtificialLiftType" <<reference-value>>
+   class "ArtificialLiftType" <<reference-data>>
    note top of "ArtificialLiftType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

@@ -9,7 +9,7 @@ skinparam class {
 }
 package "MarkerType.1.0.0 Entity" <<rectangle>>
 {
-   class "MarkerType" <<reference-value>>
+   class "MarkerType" <<reference-data>>
    note top of "MarkerType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

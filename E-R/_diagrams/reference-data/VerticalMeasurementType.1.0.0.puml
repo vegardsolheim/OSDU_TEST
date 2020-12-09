@@ -9,7 +9,7 @@ skinparam class {
 }
 package "VerticalMeasurementType.1.0.0 Entity" <<rectangle>>
 {
-   class "VerticalMeasurementType" <<reference-value>>
+   class "VerticalMeasurementType" <<reference-data>>
    note top of "VerticalMeasurementType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

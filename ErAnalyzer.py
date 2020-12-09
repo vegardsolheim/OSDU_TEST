@@ -1,4 +1,4 @@
-from typing import Union
+from typing import Union, Tuple
 import os
 import pathlib
 import argparse
@@ -37,8 +37,8 @@ class ErAnalyzer(object):
                             default=None)
         parser.add_argument('-suppress', type=str,
                             help='suppress property expansion for this comma-separated type list. Default: '
-                                 'AbstractFeatureCollection,AbstractAnyCrsFeatureCollection',
-                            default='AbstractFeatureCollection,AbstractAnyCrsFeatureCollection')
+                                 'AbstractFeatureCollection,AbstractAnyCrsFeatureCollection,AbstractMetaItem',
+                            default='AbstractFeatureCollection,AbstractAnyCrsFeatureCollection,AbstractMetaItem')
         arguments = parser.parse_args()
         self.entity_dependencies = EntityDependencies().ENTITY_DEPENDENCIES
         self.dependency_file = EntityDependencies().ENTITY_DEPENDENCIES_PATH
@@ -130,6 +130,12 @@ class ErAnalyzer(object):
             exit('Entity {} not found in {}'.format(entity, Utility.get_relative_path(self.dependency_file)))
         self.main_entity = entity
         self.group_type = self.entity_dependencies[entity]['group']
+        skip_filter = self.skip_filter
+        if entity.split('.')[0] == 'Manifest':
+            match = "*Type|Resource*|AbstractMetaItem|OSDURegion|AbstractLegalParentList|ExistenceKind"
+            match = match.replace('*', '.+')
+            self.skip_filter = re.compile(match)
+
         diagram = self.__puml_prelude(entity, self.entity_dependencies[entity]['entity_name'])
 
         self.__add_compositions(diagram, entity)
@@ -141,8 +147,10 @@ class ErAnalyzer(object):
         path = Utility.get_target_path(e_path, Constants.ER_FOLDER[0], Constants.DIAGRAMS_FOLDER)
         path = path.replace(Constants.JSON_EXTENSION, '.puml')
         self.__save_puml(diagram, path)
+        self.skip_filter = skip_filter
 
     def __puml_prelude(self, entity_version, entity_name):
+        class_def, class_name = self.__class_definition(entity_name, main_class=True)
         return ['@startuml',
                 'skinparam class {',
                 '    BackgroundColor<<master-data>> LightSalmon',
@@ -154,8 +162,8 @@ class ErAnalyzer(object):
                 '}',
                 'package "{} Entity" <<rectangle>>'.format(entity_version),
                 '{',
-                '   {}'.format(self.__class_definition(entity_name, main_class=True)),
-                '   note top of "{}" : Class evaluated\\nin this E-R diagram'.format(entity_name)
+                '   {}'.format(class_def),
+                '   note top of "{}" : Class evaluated\\nin this E-R diagram'.format(class_name)
                 ]
 
     @staticmethod
@@ -180,7 +188,8 @@ class ErAnalyzer(object):
 
     def __add_compositions(self, diagram, entity):
         for dep in self.entity_dependencies[entity]['dependencies']:
-            diagram.append(self.__class_definition(dep))
+            class_def, class_name = self.__class_definition(dep)
+            diagram.append(class_def)
             self.__add_compositions(diagram, dep)
             if self.__do_expand(dep):
                 self.__add_relations(diagram, dep)
@@ -194,6 +203,7 @@ class ErAnalyzer(object):
         for relationship in self.entity_dependencies[entity_version]['relations']:
             try:
                 target_entity = relationship['targetEntity']
+                group_type = relationship['targetGroup']
                 if target_entity is None:
                     continue  # give up
                 if self.skip_filter is not None and not self.__do_expand(target_entity):
@@ -201,8 +211,8 @@ class ErAnalyzer(object):
                 name = relationship['name']
                 cardinality = relationship['cardinality']
                 rel_type = relationship[Constants.TYPE]
-                class_def = self.__class_definition(target_entity)
-                relation_def = self.__relation(entity_name, target_entity, name, cardinality, rel_type)
+                class_def, class_name = self.__class_definition(target_entity, group_type=group_type)
+                relation_def = self.__relation(entity_name, class_name, name, cardinality, rel_type)
                 self.__add_to_diagram(class_def, diagram, expand, rel_type, relation_def, target_entity)
             except KeyError as err:
                 Logger.log_error_or_warning('Error for entity {}: {}'.format(entity, str(err)))
@@ -251,18 +261,21 @@ class ErAnalyzer(object):
         return '   "{}" {} {} "{}" : "{}"'.format(entity, arrow, crd, relation, name)
 
     @staticmethod
-    def __class_definition(name, main_class=False):
+    def __class_definition(name: str, group_type=None, main_class=False) -> Tuple[str, str]:
+        if group_type is None:
+            group_type = ErAnalyzer.__get_group_type(name)
+        if group_type == Constants.COLLECTION_PATTERN:
+            group_type = 'work-product-{component}-or-collection'
         entity = name.split('.')[0]
         prefix = '   '
         if main_class:
             prefix = ''
-        if name.startswith('Abstract'):
+        if name.startswith('Abstract') or group_type == 'abstract':
             prefix += 'abstract '
-        group_type = ErAnalyzer.__get_group_type(name)
         stereotype = group_type
-        if entity.endswith('Type') and group_type == 'reference-data':
-            stereotype = 'reference-value'
-        return '{}class "{}" <<{}>>'.format(prefix, entity, stereotype)
+        if entity == Constants.ANY_OBJECT:
+            entity = '{}/{}'.format(group_type, entity)
+        return '{}class "{}" <<{}>>'.format(prefix, entity, stereotype), entity
 
     @staticmethod
     def __get_group_type(entity):
@@ -354,6 +367,7 @@ class ReferenceValueWorkbookReader(object):
     def create_markdown(self) -> list:
         lines = list()
         if self.is_ok():
+            n = 0
             lines.append('\n# Reference Values for {}\n'.format(self.entity))
             lines.append('\nStatus: {}'.format(self.state))
             lines.extend(self.__add_table_header())
@@ -365,6 +379,11 @@ class ReferenceValueWorkbookReader(object):
                         value = ', '.join(value.split('|'))
                     elements.append(value)
                 lines.append('|'.join(elements))
+                n += 1
+                if n > 100:
+                    lines.append('\n**_This reference value type contains more than 100 entries and is therefore '
+                                 'truncated. See the reference-values repository for the complete list._**\n')
+                    break
         return lines
 
     def __add_table_header(self) -> list:
@@ -439,6 +458,8 @@ class Report(object):
         self.CONTEXT = entity
         self.all_structures_as_sheets = {entity: []}
         self.current_structure = entity
+        self.kind = schema.get(Constants.PROPERTIES, dict()).get(Constants.SYS_KIND, dict()).get(
+            Constants.EXAMPLE, 'ns:wks:None:0.0.0')
         cumulative_name = ' '
         self.definitions = schema.get('definitions')
         self.__process_schema(schema, cumulative_name, all_properties, ' ')
@@ -486,7 +507,6 @@ class Report(object):
 
         self.__reference_values(lines)
         self.__used_by_table(lines)
-
         png = Report.__get_e_r_png(path, md_path)
         self.__back_to_overview(lines)
         if png:
@@ -496,6 +516,8 @@ class Report(object):
             lines.append('![{}]({})'.format(entity, png))
             lines.append(' ')
             self.__back_to_overview(lines)
+        self.__report_notes(lines)
+        self.__back_to_overview(lines)
         lines.append('# Copyright Notice')
         license_text = schema.get(Constants.LICENSE_KEY, 'Error retrieving license text.').split('\\n')
         lines.append('_**{}**_ <br/>'.format(license_text[0].strip()))
@@ -504,6 +526,27 @@ class Report(object):
 
     def __need_review_proposal(self) -> bool:
         return self.generate_review_proposal and self.generate_review_proposal in self.entity
+
+    @staticmethod
+    def __report_notes(lines: list):
+        lines.append(' ')
+        lines.append('# About the Report')
+        lines.append(' ')
+        lines.append('The report presents the un-wrapped schema, i.e. any schema fragment inclusions are '
+                     'chased and included. The nested structure of the schema is represented by a "." notation. '
+                     'Example:')
+        lines.append('```\n{\n  "PropertyBlock": {\n    "NestedProperty": "Value"\n  }\n}\n```')
+        lines.append('This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.')
+        lines.append('The documentation of the `PropertyBlock` object will appear in _italic_.')
+        lines.append(' ')
+        lines.append('Arrays are indicated in "Cumulative Name" by `[]`.')
+        lines.append(' ')
+        lines.append('In some places the schema uses the `oneOf` JSON schema keyword. The array '
+                     'members represent schema options or alternatives. Only one option is realized '
+                     'in a specific record. For the documentation the alternatives are listed in '
+                     'the "Parent Type" column with the `oneOf[n]` label; "n" represents the running '
+                     'number of the option in the `oneOf` array.')
+        lines.append(' ')
 
     @staticmethod
     def __system_or_not_system_properties(schema: dict) -> str:
@@ -522,7 +565,7 @@ class Report(object):
         entity_type = None
         typ = schema.get(Constants.TYPE, None)
         if pattern is not None and '/' in pattern:
-            entity_type = self.__extract_entity_type_from_pattern(pattern)
+            entity_type = self.__extract_entity_types_from_pattern(pattern)[0]
         elif typ == Constants.ARRAY and child_type == Constants.OBJECT:
             ref_obj = name
             ref_obj_gt = 'nested'
@@ -540,7 +583,7 @@ class Report(object):
 
     def __report_type_meta(self, entity: str) -> list:
         lines = list()
-        catalog = self.workbook_reader.scanner.find_type_catalog_entry(entity)
+        catalog = self.workbook_reader.scanner.find_type_catalog_entry(self.kind)
         if len(catalog) > 0:
             lines.append('* Governance Authorities: {}'.format(', '.join(catalog.get('GovernanceAuthorities', []))))
             ref_val = catalog.get('IsReferenceValueType', False)
@@ -559,7 +602,9 @@ class Report(object):
 
     @staticmethod
     def __data_block_begins(prev_cum_id: str, current_cum_id: str) -> bool:
-        return not prev_cum_id.startswith(Constants.SYS_DATA) and current_cum_id.startswith(Constants.SYS_DATA)
+        p = prev_cum_id.replace('_', '', 1)
+        c = current_cum_id.replace('_', '', 1)
+        return not p.startswith(Constants.SYS_DATA) and c.startswith(Constants.SYS_DATA)
 
     @staticmethod
     def __add_table_header(lines, headers):
@@ -588,7 +633,8 @@ class Report(object):
             self.__usage_table_header(lines)
             lines.extend(usage)
 
-    def __used_by_records(self, other_entity: str, entity_version: str, entity_name:str, dependency: dict, lines: list):
+    def __used_by_records(self, other_entity: str, entity_version: str, entity_name: str, dependency: dict,
+                          lines: list):
         target = dependency.get('targetEntity', '')
         cardinality = dependency.get('cardinality', '')
         name = dependency.get('name', '')
@@ -615,11 +661,12 @@ class Report(object):
     def __should_be_suppressed(self, candidate: str) -> bool:
         suppress = False
         for item in self.suppressed_items:
-            suppress = suppress or candidate.startswith(item)
+            suppress = suppress or item in candidate
         return suppress
 
     def __process_schema(self, schema, cumulative_name, all_properties, parent_type, parent_schema=None, required=None):
         if isinstance(schema, dict):
+            self.__add_object_description(schema, cumulative_name, all_properties, parent_type, parent_schema, required)
             if 'properties' in schema:
                 self.__process_schema_properties(all_properties, cumulative_name, parent_type, schema)
             elif Constants.TYPE in schema or 'const' in schema:
@@ -630,16 +677,24 @@ class Report(object):
             elif '$ref' in schema:
                 ref_schema = self.__get_referenced_schema(schema['$ref'])
                 if ref_schema is not None:
-                    self.__process_referenced_schema_fragment(all_properties, cumulative_name, ref_schema, required,
-                                                              schema)
+                    self.__process_referenced_schema_fragment(all_properties, cumulative_name, ref_schema,
+                                                              parent_type, required, schema)
+
+    def __add_object_description(self, schema: dict, cumulative_name: str, all_properties: list, parent_type,
+                                 parent_schema, required):
+        typ = schema.get(Constants.TYPE, 'None')
+        description = schema.get(Constants.DESCRIPTION)
+        if cumulative_name != ' ' and typ == Constants.OBJECT and description is not None:
+            self.__add_property_info(all_properties, cumulative_name, parent_schema, parent_type, required, schema,
+                                     is_italic=True)
 
     def __process_referenced_schema_fragment(self, all_properties: list, cumulative_name: str, ref_schema: dict,
-                                             required, schema: dict):
-        parent_type = self.__get_referenced_entity(schema['$ref'])
+                                             p_type, required, schema: dict):
+        parent_type = '{} {}'.format(p_type, self.__get_referenced_entity(schema['$ref'])).strip()
         if self.__should_be_suppressed(parent_type):
             parent_type = '{} (nested structure, follow link for details)'.format(parent_type)
-            info = self.__compose_info(cumulative_name, parent_type, ref_schema, parent_type, required)
-            all_properties.append(info)
+            self.__add_property_info(all_properties, cumulative_name, parent_type, parent_type, required, ref_schema,
+                                     is_italic=True)
         else:
             self.__process_schema(ref_schema, cumulative_name, all_properties, parent_type, required=required)
 
@@ -659,17 +714,27 @@ class Report(object):
     def __process_schema_type(self, all_properties, cumulative_name, parent_schema, parent_type, required, schema):
         typ = schema.get(Constants.TYPE, None)
         if typ in self.BASE_TYPES or 'const' in schema:
-            info = self.__compose_info(cumulative_name, parent_type, schema, parent_schema, required)
-            all_properties.append(info)
+            self.__add_property_info(all_properties, cumulative_name, parent_schema, parent_type, required, schema)
         elif 'array' == typ:
             if 'items' not in schema:
                 Logger.log_error_or_warning('Error {} No schema defined {}.'.format(self.CONTEXT, cumulative_name))
             else:
-                items = schema['items']
-                self.__process_schema(items, cumulative_name + '[]', all_properties, parent_type, schema,
+                items = schema[Constants.ITEMS]
+                cumulative_name = '{}[]'.format(cumulative_name).strip()
+                self.__process_schema(items, cumulative_name, all_properties, parent_type, schema,
                                       required=required)
         elif 'oneOf' in schema or 'anyOf' in schema:
             self.__process_schema_of(all_properties, cumulative_name, parent_type, required, schema)
+        elif typ == Constants.OBJECT:
+            self.__add_property_info(all_properties, cumulative_name, parent_schema, parent_type, required, schema)
+
+    def __add_property_info(self, all_properties, cumulative_name, parent_schema, parent_type, required, schema,
+                            is_italic=False):
+        info = self.__compose_info(cumulative_name, parent_type, schema, parent_schema, required)
+        if is_italic:
+            for key in info.keys():
+                info[key] = '_{}_'.format(info[key])
+        all_properties.append(info)
 
     def __process_schema_properties(self, all_properties, cumulative_name, parent_type, schema):
         required = schema.get('required', None)
@@ -803,7 +868,7 @@ class Report(object):
                 elif pp not in info:
                     info[pp] = Report.__there_is_nothing_here(pp, i)
             self.__post_process_info_column(i, info, pp)
-        self.__make_link(info)
+        self.__make_links(info, schema.get(Constants.PATTERN))
         return info
 
     @staticmethod
@@ -811,6 +876,8 @@ class Report(object):
         t = ''
         if pp == Constants.OSDU_DERIVED_TAG or pp == Constants.OSDU_SKIP_INDEXING_TAG:
             t = 't'
+        elif pp == Constants.TYPE:
+            return Constants.OBJECT  # this kicks in for suppressed items having oneOf, ...
         return '(No{} {})'.format(t, Report.COLUMN_HS[i].lower())
 
     def __post_process_info_column(self, i, info, pp):
@@ -825,25 +892,23 @@ class Report(object):
     def __set_info_pattern_link(self, info, pp):
         pattern = info[pp]
         if pattern.startswith('^'):
-            entity_type = self.__extract_entity_type_from_pattern(pattern)
-            target_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(entity_type)
-            if target_file is not None:
-                rel_path = pathlib.Path(
-                    Utility.get_relative_path(target_file, os.path.dirname(self.md_path))).as_posix()
-                pattern = self.RELATIONSHIP.format(html.escape(pattern), entity_type, rel_path)
-                cum_name = info[self.COLUMNS[self.CUM_NAME]]
-                if cum_name != 'ID' and '&rarr;' not in cum_name:
-                    info[self.COLUMNS[self.CUM_NAME]] = self.RELATIONSHIP.format(cum_name, entity_type,
-                                                                                 rel_path)
-        else:
-            return html.escape(pattern)
+            pattern = '<code>{}</code>'.format(html.escape(pattern))  # html.escape(pattern)
+            if info[self.COLUMNS[self.CUM_NAME]] != Constants.SYS_ID:
+                entity_types, md_paths = self.__find_relations_by_pattern(pattern)
+                for i in range(0, len(entity_types)):
+                    pattern += self.RELATIONSHIP.format('', entity_types[i], md_paths[i])
+        elif 'No pattern' not in pattern:
+            return '<code>{}</code>'.format(html.escape(pattern))  # html.escape(pattern)   #
         return pattern
 
     @staticmethod
-    def __extract_entity_type_from_pattern(pattern):
-        entity_type = pattern.split('\\/')[-1]
-        entity_type = entity_type.split(':')[0]
-        return entity_type
+    def __extract_entity_types_from_pattern(pattern: str) -> list:
+        last_part = pattern.replace(Constants.SRN_NAMESPACE_PREFIX_P + ':', '').split(Constants.SLASH_SEPARATOR)[-1]
+        if '|' in last_part:
+            entities = last_part.split(':')[0].replace('(', '').replace(')', '').split('|')
+        else:
+            entities = [last_part.split(':')[0]]
+        return entities
 
     @staticmethod
     def __set_info_from_parent(info, parent_schema, pp):
@@ -859,7 +924,8 @@ class Report(object):
     @staticmethod
     def __set_info(info: dict, pp: str, schema: dict):
         if isinstance(schema[pp], list):
-            info[pp] = schema[pp][0]
+            if pp != Constants.REQUIRED:
+                info[pp] = schema[pp][0]
         elif isinstance(schema[pp], dict):
             info[pp] = json.dumps(schema[pp])
         elif isinstance(schema[pp], bool):
@@ -916,21 +982,34 @@ class Report(object):
             is_required = False
         return is_required
 
-    def __make_link(self, info):
+    def __make_links(self, info, pattern):
         dir_path = os.path.dirname(self.md_path)
-        other_entity, path = self.__find_relation_by_cumulative(info[self.COLUMNS[self.CUM_NAME]])
-        if other_entity and path:
-            ref = pathlib.Path(os.path.relpath(path, dir_path)).as_posix()
-            info[self.COLUMNS[0]] = self.RELATIONSHIP.format(info[self.COLUMNS[self.CUM_NAME]], other_entity,
-                                                             ref)
+        other_entities, paths = self.__find_relations_by_cumulative(info[self.COLUMNS[self.CUM_NAME]])
+        if other_entities and paths:
+            info[self.COLUMNS[self.CUM_NAME]] = self.__make_links_for_cumulative(info[self.COLUMNS[self.CUM_NAME]],
+                                                                                 other_entities, paths)
+        elif pattern is not None:
+            other_entities, paths = self.__find_relations_by_pattern(pattern)
+            info[self.COLUMNS[self.CUM_NAME]] = self.__make_links_for_cumulative(info[self.COLUMNS[self.CUM_NAME]],
+                                                                                 other_entities, paths)
         parent_type = info[self.COLUMNS[self.PARENT_TYPE]].split(' ')  # there may be oneOf/anyOf comments to preserve
-        other_entity = parent_type[0]
-        md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(other_entity)
-        if md_file is not None:
-            ref = pathlib.Path(os.path.relpath(md_file, dir_path)).as_posix()
-            info[self.COLUMNS[1]] = '[{}]({})'.format(other_entity, ref)
-            if len(parent_type) > 1:
-                info[self.COLUMNS[1]] += ' ' + ' '.join(parent_type[1:])
+        final = list()
+        for p_t in parent_type:
+            md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(p_t)
+            if md_file is not None:
+                ref = pathlib.Path(os.path.relpath(md_file, dir_path)).as_posix()
+                final.append('[{}]({})'.format(p_t, ref))
+            else:
+                final.append(p_t)
+        if len(final) > 0:
+            info[self.COLUMNS[self.PARENT_TYPE]] = ' '.join(final)
+
+    def __make_links_for_cumulative(self, cumulative, other_entities, paths):
+        result = cumulative
+        if cumulative != Constants.SYS_ID:
+            for i in range(0, len(paths)):
+                result += self.RELATIONSHIP.format('', other_entities[i], paths[i])
+        return result
 
     def __back_to_overview(self, lines):
         dir_path = os.path.dirname(self.md_path)
@@ -947,16 +1026,34 @@ class Report(object):
         lines.append('* Link to &rarr; [Authoring Schema {}]({})'.format(entity, authoring))
         lines.append('* Link to &rarr; [Generated Schema {}]({})'.format(entity, generated))
 
-    def __find_relation_by_cumulative(self, cumulative):
-        if self.dependencies and 'relations' in self.dependencies:
-            parts = cumulative.split('.')
-            prp = parts[-1].replace('[]', '')
+    def __find_relations_by_cumulative(self, cumulative):
+        dependencies = list()
+        md_files = list()
+        parts = cumulative.split('.')
+        prp = parts[-1].replace('[]', '')  # remove the array marker of the last element of cumulative
+        if self.dependencies is not None and 'relations' in self.dependencies:
             for dep in self.dependencies['relations']:
                 if dep['name'] == prp and dep[Constants.TYPE] == 'relation' and dep['targetEntity'] is not None:
                     md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(dep['targetEntity'])
                     if md_file is not None:
-                        return dep['targetEntity'], md_file
-        return None, None
+                        dependencies.append(dep['targetEntity'])
+                        md_files.append(pathlib.Path(
+                            Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix())
+        if len(md_files) == 0:
+            return None, None
+        return dependencies, md_files
+
+    def __find_relations_by_pattern(self, pattern: str):
+        ets = self.__extract_entity_types_from_pattern(pattern)
+        md_paths = list()
+        entity_types = list()
+        for entity_type in ets:
+            target_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(entity_type)
+            if target_file is not None:
+                md_paths.append(pathlib.Path(
+                    Utility.get_relative_path(target_file, os.path.dirname(self.md_path))).as_posix())
+                entity_types.append(entity_type)
+        return entity_types, md_paths
 
     @staticmethod
     def __get_referenced_entity(ref):
@@ -1318,12 +1415,8 @@ class ReferenceValueRepoScanner(object):
             return self.books[entity]
         return ''
 
-    def find_type_catalog_entry(self, entity: str) -> dict:
-        catalog_item = dict()
-        parts = entity.split('.')
-        if len(parts) == 4:
-            key = '{}:{}:{}:{}.{}.{}'.format(Constants.MANIFEST_NAMESPACE, Constants.MANIFEST_NAMESPACE, *parts)
-            catalog_item = self.type_catalog.get(key, catalog_item)
+    def find_type_catalog_entry(self, kind: str) -> dict:
+        catalog_item = self.type_catalog.get(kind, dict())
         return catalog_item
 
 

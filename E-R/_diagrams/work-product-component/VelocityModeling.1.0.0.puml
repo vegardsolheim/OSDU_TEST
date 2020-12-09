@@ -12,18 +12,11 @@ package "VelocityModeling.1.0.0 Entity" <<rectangle>>
    class "VelocityModeling" <<work-product-component>>
    note top of "VelocityModeling" : Class evaluated\nin this E-R diagram
    abstract class "AbstractWPCGroupType" <<abstract>>
-   class "File" <<file>>
-   "AbstractWPCGroupType" --> "*" "File" : "Files"
-   class "HeaderKeyName" <<reference-data>>
-   "File" --> "*" "HeaderKeyName" : "VectorHeaderMapping.KeyName"
-   class "UnitOfMeasure" <<reference-data>>
-   "File" --> "*" "UnitOfMeasure" : "VectorHeaderMapping.UoM"
-   class "UnitQuantity" <<reference-data>>
-   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   class "file/AnyObject" <<file>>
+   "AbstractWPCGroupType" --> "*" "file/AnyObject" : "Files"
    class "ArtefactRole" <<reference-data>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-   "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceTypeID"
-   "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
+   "AbstractWPCGroupType" --> "*" "file/AnyObject" : "Artefacts.ResourceID"
    abstract class "AbstractWorkProductComponent" <<abstract>>
    abstract class "AbstractSpatialLocation" <<abstract>>
    abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
@@ -38,7 +31,10 @@ package "VelocityModeling.1.0.0 Entity" <<rectangle>>
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   class "UnitOfMeasure" <<reference-data>>
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
    "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
@@ -82,8 +78,8 @@ package "VelocityModeling.1.0.0 Entity" <<rectangle>>
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts"
-   class "AnyObject" <<any-group-type>>
-   "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
+   class "any-group-type/AnyObject" <<any-group-type>>
+   "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
    "VelocityModeling" *-- "1" "AbstractWPCGroupType" : "allOf"
    "VelocityModeling" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "InterpolationMethod" <<reference-data>>

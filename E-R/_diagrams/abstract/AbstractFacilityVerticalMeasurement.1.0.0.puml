@@ -19,18 +19,11 @@ package "AbstractFacilityVerticalMeasurement.1.0.0 Entity" <<rectangle>>
    "AbstractFacilityVerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
    abstract class "AbstractWPCGroupType" <<abstract>>
    "WellboreTrajectory" *-- "1" "AbstractWPCGroupType" : "allOf"
-   class "File" <<file>>
-   "AbstractWPCGroupType" --> "*" "File" : "Files"
-   class "HeaderKeyName" <<reference-data>>
-   "File" --> "*" "HeaderKeyName" : "VectorHeaderMapping.KeyName"
-   class "UnitOfMeasure" <<reference-data>>
-   "File" --> "*" "UnitOfMeasure" : "VectorHeaderMapping.UoM"
-   class "UnitQuantity" <<reference-data>>
-   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   class "file/AnyObject" <<file>>
+   "AbstractWPCGroupType" --> "*" "file/AnyObject" : "Files"
    class "ArtefactRole" <<reference-data>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-   "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceTypeID"
-   "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
+   "AbstractWPCGroupType" --> "*" "file/AnyObject" : "Artefacts.ResourceID"
    abstract class "AbstractWorkProductComponent" <<abstract>>
    "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
    abstract class "AbstractSpatialLocation" <<abstract>>
@@ -50,7 +43,10 @@ package "AbstractFacilityVerticalMeasurement.1.0.0 Entity" <<rectangle>>
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   class "UnitOfMeasure" <<reference-data>>
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
    "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
@@ -90,8 +86,8 @@ package "AbstractFacilityVerticalMeasurement.1.0.0 Entity" <<rectangle>>
    class "Prospect" <<master-data>>
    "AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAlias"
-   class "AnyObject" <<any-group-type>>
-   "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
+   class "any-group-type/AnyObject" <<any-group-type>>
+   "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
    "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
    class "Wellbore" <<master-data>>
    "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"
@@ -100,6 +96,8 @@ package "AbstractFacilityVerticalMeasurement.1.0.0 Entity" <<rectangle>>
    abstract class "AbstractFacilityOperator" <<abstract>>
    "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperator"
    "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
+   "AbstractFacility" --> "1" "Organisation" : "InitialOperatorID"
+   "AbstractFacility" --> "1" "Organisation" : "CurrentOperatorID"
    "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
    "AbstractFacility" *-- "*" "AbstractSpatialLocation" : "SpatialLocation"
    "AbstractFacility" *-- "*" "AbstractGeoContext" : "GeoContexts"

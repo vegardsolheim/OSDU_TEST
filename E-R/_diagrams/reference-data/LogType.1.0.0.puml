@@ -9,7 +9,7 @@ skinparam class {
 }
 package "LogType.1.0.0 Entity" <<rectangle>>
 {
-   class "LogType" <<reference-value>>
+   class "LogType" <<reference-data>>
    note top of "LogType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

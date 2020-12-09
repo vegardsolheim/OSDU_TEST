@@ -9,7 +9,7 @@ skinparam class {
 }
 package "AzimuthReferenceType.1.0.0 Entity" <<rectangle>>
 {
-   class "AzimuthReferenceType" <<reference-value>>
+   class "AzimuthReferenceType" <<reference-data>>
    note top of "AzimuthReferenceType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

@@ -17,17 +17,17 @@
         "NotionalSeismicLineID": {
           "type": "string",
           "description": "SRN reference to the Line concept that comprises all the 2D geometries belonging to the same seismic transect, of which this one is a part.",
-          "pattern": "^srn:<namespace>:work-product-component\\/NotionalSeismicLine:[^:]+:[0-9]+$"
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\/NotionalSeismicLine:.+:[0-9]+$"
         },
         "Preferred2DInterpretationSurveyID": {
           "type": "string",
           "description": "Reference to the 2D Interpretation Survey which collects the favored geometries in an area or survey.",
-          "pattern": "^srn:<namespace>:master-data\\/Seismic2DInterpretationSurvey:[^:]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:master-data\\/Seismic2DInterpretationSurvey:.+:[0-9]*$"
         },
         "HorizontalCRSID": {
           "description": "Reference to CRS of CMP table File if absent from File or given ambiguously.",
           "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateReferenceSystem:.+:[0-9]*$"
         },
         "FirstCMP": {
           "type": "number",

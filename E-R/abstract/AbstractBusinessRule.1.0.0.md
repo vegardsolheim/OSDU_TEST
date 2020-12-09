@@ -14,9 +14,9 @@ The business rule is a collection of one or more data rule sets with their run s
  
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
-DataRuleSets[].DataRuleSetID &rarr; [QualityDataRuleSet](../reference-data/QualityDataRuleSet.1.0.0.md)| |string|optional|Data Rule Set Id|The relationship to the QualityDataRuleSet.|^srn:&lt;namespace&gt;:reference-data\/QualityDataRuleSet:[^:]+:[0-9]*$ &rarr; [QualityDataRuleSet](../reference-data/QualityDataRuleSet.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+DataRuleSets[].DataRuleSetID &rarr; [QualityDataRuleSet](../reference-data/QualityDataRuleSet.1.0.0.md)| |string|optional|Data Rule Set Id|The relationship to the QualityDataRuleSet.|<code>^[\w\-\.]+:reference-data\/QualityDataRuleSet:.+:[0-9]*$</code> &rarr; [QualityDataRuleSet](../reference-data/QualityDataRuleSet.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 DataRuleSets[].DataRuleSetRunStatus| |boolean|optional|Data Rule Set Run Status|True if data ruleset rule has passed, False if data ruleset rule dit not pass.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-DataRules[].DataRuleID &rarr; [QualityDataRule](../reference-data/QualityDataRule.1.0.0.md)| |string|optional|Data Rule Id|The relationship to the individual QualityDataRule.|^srn:&lt;namespace&gt;:reference-data\/QualityDataRule:[^:]+:[0-9]*$ &rarr; [QualityDataRule](../reference-data/QualityDataRule.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+DataRules[].DataRuleID &rarr; [QualityDataRule](../reference-data/QualityDataRule.1.0.0.md)| |string|optional|Data Rule Id|The relationship to the individual QualityDataRule.|<code>^[\w\-\.]+:reference-data\/QualityDataRule:.+:[0-9]*$</code> &rarr; [QualityDataRule](../reference-data/QualityDataRule.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 DataRules[].DataRuleRunStatus| |boolean|optional|Data Rule Run Status|True if data rule has passed, False if data rule did not pass.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -34,6 +34,27 @@ included by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md
 # E-R Diagram AbstractBusinessRule
  
 ![AbstractBusinessRule.1.0.0](../_diagrams/abstract/AbstractBusinessRule.1.0.0.png)
+ 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# About the Report
+ 
+The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
+```
+{
+  "PropertyBlock": {
+    "NestedProperty": "Value"
+  }
+}
+```
+This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
+The documentation of the `PropertyBlock` object will appear in _italic_.
+ 
+Arrays are indicated in "Cumulative Name" by `[]`.
+ 
+In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
  
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

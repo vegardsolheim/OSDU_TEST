@@ -9,7 +9,7 @@ skinparam class {
 }
 package "ObjectiveType.1.0.0 Entity" <<rectangle>>
 {
-   class "ObjectiveType" <<reference-value>>
+   class "ObjectiveType" <<reference-data>>
    note top of "ObjectiveType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

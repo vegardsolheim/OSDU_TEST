@@ -9,7 +9,7 @@ skinparam class {
 }
 package "ActualIndicatorType.1.0.0 Entity" <<rectangle>>
 {
-   class "ActualIndicatorType" <<reference-value>>
+   class "ActualIndicatorType" <<reference-data>>
    note top of "ActualIndicatorType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

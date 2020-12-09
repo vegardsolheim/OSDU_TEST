@@ -17,8 +17,8 @@ package "Agreement.1.0.0 Entity" <<rectangle>>
    abstract class "AbstractAliasNames" <<abstract>>
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
-   class "AnyObject" <<any-group-type>>
-   "Agreement" --> "*" "AnyObject" : "RestrictedResources.ResourceID"
+   class "any-group-type/AnyObject" <<any-group-type>>
+   "Agreement" --> "*" "any-group-type/AnyObject" : "RestrictedResources.ResourceID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

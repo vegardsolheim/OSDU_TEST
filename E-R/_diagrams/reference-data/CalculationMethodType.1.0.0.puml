@@ -9,7 +9,7 @@ skinparam class {
 }
 package "CalculationMethodType.1.0.0 Entity" <<rectangle>>
 {
-   class "CalculationMethodType" <<reference-value>>
+   class "CalculationMethodType" <<reference-data>>
    note top of "CalculationMethodType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

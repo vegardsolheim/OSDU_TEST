@@ -1,0 +1,98 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<error>> Red
+    packageStyle rectangle
+}
+package "Manifest.1.0.0 Entity" <<rectangle>>
+{
+   class "Manifest" <<manifest>>
+   note top of "Manifest" : Class evaluated\nin this E-R diagram
+   abstract class "AbstractAnyRecordReferenceData" <<abstract>>
+   abstract class "AbstractAccessControlList" <<abstract>>
+   abstract class "AbstractLegalTags" <<abstract>>
+   abstract class "AbstractLegalParentList" <<abstract>>
+   abstract class "AbstractMetaItem" <<abstract>>
+   "AbstractAnyRecordReferenceData" *-- "1" "AbstractAccessControlList" : "acl"
+   "AbstractAnyRecordReferenceData" *-- "1" "AbstractLegalTags" : "legal"
+   abstract class "AbstractAnyRecordMasterData" <<abstract>>
+   abstract class "AbstractAccessControlList" <<abstract>>
+   abstract class "AbstractLegalTags" <<abstract>>
+   abstract class "AbstractLegalParentList" <<abstract>>
+   abstract class "AbstractMetaItem" <<abstract>>
+   "AbstractAnyRecordMasterData" *-- "1" "AbstractAccessControlList" : "acl"
+   "AbstractAnyRecordMasterData" *-- "1" "AbstractLegalTags" : "legal"
+   abstract class "AbstractAnyRecordWorkProduct" <<abstract>>
+   abstract class "AbstractAccessControlList" <<abstract>>
+   abstract class "AbstractLegalTags" <<abstract>>
+   abstract class "AbstractLegalParentList" <<abstract>>
+   abstract class "AbstractMetaItem" <<abstract>>
+   abstract class "AbstractSpatialLocation" <<abstract>>
+   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   class "CoordinateReferenceSystem" <<reference-data>>
+   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   class "CoordinateTransformation" <<reference-data>>
+   "CoordinateReferenceSystem" --> "1" "CoordinateTransformation" : "TransformationID"
+   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations.TransformationID"
+   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   class "UnitOfMeasure" <<reference-data>>
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
+   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
+   abstract class "AbstractFeatureCollection" <<abstract>>
+   class "QuantitativeAccuracyBand" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "AsIngestedCoordinates"
+   "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+   "AbstractAnyRecordWorkProduct" *-- "1" "AbstractAccessControlList" : "acl"
+   "AbstractAnyRecordWorkProduct" *-- "1" "AbstractLegalTags" : "legal"
+   "AbstractAnyRecordWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+   "AbstractAnyRecordWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+   class "any-group-type/AnyObject" <<any-group-type>>
+   "AbstractAnyRecordWorkProduct" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
+   abstract class "AbstractAnyRecordWorkProductComponent" <<abstract>>
+   abstract class "AbstractAccessControlList" <<abstract>>
+   abstract class "AbstractLegalTags" <<abstract>>
+   abstract class "AbstractLegalParentList" <<abstract>>
+   abstract class "AbstractMetaItem" <<abstract>>
+   "AbstractAnyRecordWorkProductComponent" *-- "1" "AbstractAccessControlList" : "acl"
+   "AbstractAnyRecordWorkProductComponent" *-- "1" "AbstractLegalTags" : "legal"
+   class "ArtefactRole" <<reference-data>>
+   "AbstractAnyRecordWorkProductComponent" --> "*" "ArtefactRole" : "Artefacts.RoleID"
+   abstract class "AbstractAnyRecordFile" <<abstract>>
+   abstract class "AbstractAccessControlList" <<abstract>>
+   abstract class "AbstractLegalTags" <<abstract>>
+   abstract class "AbstractLegalParentList" <<abstract>>
+   abstract class "AbstractMetaItem" <<abstract>>
+   "AbstractAnyRecordFile" *-- "1" "AbstractAccessControlList" : "acl"
+   "AbstractAnyRecordFile" *-- "1" "AbstractLegalTags" : "legal"
+   "Manifest" *-- "*" "AbstractAnyRecordReferenceData" : "ReferenceData"
+   "Manifest" *-- "*" "AbstractAnyRecordMasterData" : "MasterData"
+   "Manifest" *-- "1" "AbstractAnyRecordWorkProduct" : "WorkProduct"
+   "Manifest" *-- "*" "AbstractAnyRecordWorkProductComponent" : "WorkProductComponents"
+   "Manifest" *-- "*" "AbstractAnyRecordFile" : "Files"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<abstract>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\nto many
+   class ReferenceEntity << reference-data >>
+   WorkProductComponent --> "1" ReferenceEntity: Named relationship\nto one
+}
+@enduml

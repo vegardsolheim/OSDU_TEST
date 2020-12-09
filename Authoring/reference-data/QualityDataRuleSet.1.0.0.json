@@ -25,7 +25,7 @@
         "properties": {
           "DataRuleID": {
             "type": "string",
-            "pattern": "^srn:<namespace>:reference-data\\/QualityDataRule:[^:]+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:reference-data\\/QualityDataRule:.+:[0-9]*$"
           },
           "DataRulePurposeClass": {
             "description": "Indicated if the QualityDataRule is required to pass or for information.",

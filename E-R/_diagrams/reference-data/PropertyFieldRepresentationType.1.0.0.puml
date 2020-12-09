@@ -9,7 +9,7 @@ skinparam class {
 }
 package "PropertyFieldRepresentationType.1.0.0 Entity" <<rectangle>>
 {
-   class "PropertyFieldRepresentationType" <<reference-value>>
+   class "PropertyFieldRepresentationType" <<reference-data>>
    note top of "PropertyFieldRepresentationType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

@@ -9,7 +9,7 @@ skinparam class {
 }
 package "PetroleumSystemElementType.1.0.0 Entity" <<rectangle>>
 {
-   class "PetroleumSystemElementType" <<reference-value>>
+   class "PetroleumSystemElementType" <<reference-data>>
    note top of "PetroleumSystemElementType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

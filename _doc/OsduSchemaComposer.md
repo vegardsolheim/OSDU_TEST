@@ -54,7 +54,7 @@ Error message| reason
 Essential properties are missing in the schema {path} |Abort: Any of the following are missing: name, title, description, group-type, derived group-type-folder), entity name (from file name), semantic version numbers.
 Error loading JSON  {path}: {error}. | Abort: The schema file contains in valid JSON syntax. The offending file path and the JSON load error is appended to the message.
 Error: no Type schema found. | Abort: There is no Type entity schema found.
-Error: pattern for {propertyName} does not resolve: {pattern} | Abort: Relationship 'broken' because the target type identified by the pattern does not resolve to any existing schema.
+Error: relationship pattern for {propertyName} does not resolve: {pattern} | Abort: Relationship 'broken' because the target type identified by the pattern does not resolve to any existing schema.
 Error: incorrect schema inclusion reference format: {$ref value}. | Abort: The `$ref`value is malformed. No schema fragment to include is found.
 Unexpected schema error: {error} | Abort: Expected dictionary key not present; the missing key is reported.
 Error: Invalid version {entity} for schema in {path}. {error} | Abort: version could not be decoded from the file name

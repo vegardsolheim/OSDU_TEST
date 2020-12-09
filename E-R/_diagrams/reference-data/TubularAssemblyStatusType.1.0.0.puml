@@ -9,7 +9,7 @@ skinparam class {
 }
 package "TubularAssemblyStatusType.1.0.0 Entity" <<rectangle>>
 {
-   class "TubularAssemblyStatusType" <<reference-value>>
+   class "TubularAssemblyStatusType" <<reference-data>>
    note top of "TubularAssemblyStatusType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

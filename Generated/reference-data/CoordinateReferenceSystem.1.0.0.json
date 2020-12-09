@@ -10,15 +10,15 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+$",
-      "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:c0e20b5e-86fa-55a4-96e0-e2c3ba7e717f"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateReferenceSystem:.+$",
+      "example": "namespace:reference-data/CoordinateReferenceSystem:c0e20b5e-86fa-55a4-96e0-e2c3ba7e717f"
     },
     "kind": {
-      "description": "The schema identification for the OSDU resource object following the pattern <Namespace>:<Source>:<Type>:<VersionMajor>.<VersionMinor>.<VersionPatch>. The versioning scheme follows the semantic versioning, https://semver.org/.",
+      "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[A-Za-z0-9-_]+:[0-9]+.[0-9]+.[0-9]+$",
-      "example": "namespace:osdu:CoordinateReferenceSystem:2.7.112"
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
+      "example": "osdu:wks:reference-data.CoordinateReferenceSystem:1.0.0"
     },
     "groupType": {
       "description": "The OSDU group-type assigned to this resource object.",
@@ -46,7 +46,13 @@
       "description": "The name of the home [cloud environment] region for this OSDU resource object.",
       "title": "Resource Home Region ID",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/OSDURegion:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "OSDURegion"
+        }
+      ]
     },
     "resourceHostRegionIDs": {
       "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
@@ -54,7 +60,13 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^srn:<namespace>:reference-data\\/OSDURegion:[^:]+:[0-9]*$"
+        "pattern": "^[\\w\\-\\.]+:reference-data\\/OSDURegion:.+:[0-9]*$",
+        "x-osdu-relationship": [
+          {
+            "GroupType": "reference-data",
+            "EntityType": "OSDURegion"
+          }
+        ]
       }
     },
     "resourceObjectCreationDateTime": {
@@ -73,19 +85,37 @@
       "description": "Describes the current Curation status.",
       "title": "Resource Curation Status",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ResourceCurationStatus:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/ResourceCurationStatus:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "ResourceCurationStatus"
+        }
+      ]
     },
     "resourceLifecycleStatus": {
       "description": "Describes the current Resource Lifecycle status.",
       "title": "Resource Lifecycle Status",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ResourceLifecycleStatus:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/ResourceLifecycleStatus:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "ResourceLifecycleStatus"
+        }
+      ]
     },
     "resourceSecurityClassification": {
       "description": "Classifies the security level of the resource.",
       "title": "Resource Security Classification",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ResourceSecurityClassification:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/ResourceSecurityClassification:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "ResourceSecurityClassification"
+        }
+      ]
     },
     "ancestry": {
       "description": "The links to data, which constitute the inputs.",
@@ -109,7 +139,13 @@
       "description": "Where does this data resource sit in the cradle-to-grave span of its existence?",
       "title": "Existence Kind",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/ExistenceKind:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/ExistenceKind:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "ExistenceKind"
+        }
+      ]
     },
     "data": {
       "allOf": [
@@ -195,8 +231,14 @@
                   "title": "Horizontal CRS Reference",
                   "type": "string",
                   "description": "The relationship to the HorizontalCrs.",
-                  "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
-                  "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:ProjectedCRS.EPSG.32615:"
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateReferenceSystem:.+:[0-9]*$",
+                  "example": "namespace:reference-data/CoordinateReferenceSystem:ProjectedCRS.EPSG.32615:",
+                  "x-osdu-relationship": [
+                    {
+                      "GroupType": "reference-data",
+                      "EntityType": "CoordinateReferenceSystem"
+                    }
+                  ]
                 }
               }
             },
@@ -235,8 +277,14 @@
                   "title": "Vertical CRS Reference",
                   "type": "string",
                   "description": "The relationship to the VerticalCrs.",
-                  "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
-                  "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:VerticalCRS.EPSG.5714:"
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateReferenceSystem:.+:[0-9]*$",
+                  "example": "namespace:reference-data/CoordinateReferenceSystem:VerticalCRS.EPSG.5714:",
+                  "x-osdu-relationship": [
+                    {
+                      "GroupType": "reference-data",
+                      "EntityType": "CoordinateReferenceSystem"
+                    }
+                  ]
                 }
               }
             },
@@ -275,8 +323,14 @@
                   "title": "BoundCRS Transformation Reference",
                   "type": "string",
                   "description": "The relationship to the bound transformation.",
-                  "pattern": "^srn:<namespace>:reference-data\\/CoordinateTransformation:[^:]+:[0-9]*$",
-                  "example": "srn:<namespace>:reference-data/CoordinateTransformation:Transformation.EPSG.1613:"
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateTransformation:.+:[0-9]*$",
+                  "example": "namespace:reference-data/CoordinateTransformation:Transformation.EPSG.1613:",
+                  "x-osdu-relationship": [
+                    {
+                      "GroupType": "reference-data",
+                      "EntityType": "CoordinateTransformation"
+                    }
+                  ]
                 }
               }
             },
@@ -413,8 +467,14 @@
                   "title": "BaseCRS Reference",
                   "type": "string",
                   "description": "The relationship to the BaseCRS.",
-                  "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
-                  "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:"
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateReferenceSystem:.+:[0-9]*$",
+                  "example": "namespace:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:",
+                  "x-osdu-relationship": [
+                    {
+                      "GroupType": "reference-data",
+                      "EntityType": "CoordinateReferenceSystem"
+                    }
+                  ]
                 }
               }
             },
@@ -453,8 +513,14 @@
                   "title": "Source CRS Reference",
                   "type": "string",
                   "description": "The relationship to the source CoordinateRefSystem.",
-                  "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
-                  "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:ProjectedCRS.EPSG.23031:"
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateReferenceSystem:.+:[0-9]*$",
+                  "example": "namespace:reference-data/CoordinateReferenceSystem:ProjectedCRS.EPSG.23031:",
+                  "x-osdu-relationship": [
+                    {
+                      "GroupType": "reference-data",
+                      "EntityType": "CoordinateReferenceSystem"
+                    }
+                  ]
                 }
               }
             },
@@ -493,8 +559,14 @@
                   "title": "Target CRS Reference",
                   "type": "string",
                   "description": "The relationship to the TargetCRS.",
-                  "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
-                  "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4326:"
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateReferenceSystem:.+:[0-9]*$",
+                  "example": "namespace:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4326:",
+                  "x-osdu-relationship": [
+                    {
+                      "GroupType": "reference-data",
+                      "EntityType": "CoordinateReferenceSystem"
+                    }
+                  ]
                 }
               }
             },
@@ -661,13 +733,25 @@
                   "title": "Horizontal Axis Unit",
                   "description": "The horizontal unit for 2-dimensional or 3-dimensional coordinate systems. This property is not populated for 1-dimensional coordinate systems (Vertical CRSs).",
                   "type": "string",
-                  "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitOfMeasure:.+:[0-9]*$",
+                  "x-osdu-relationship": [
+                    {
+                      "GroupType": "reference-data",
+                      "EntityType": "UnitOfMeasure"
+                    }
+                  ]
                 },
                 "VerticalAxisUnitID": {
                   "title": "Vertical Axis Unit",
                   "description": "The vertical unit for 1-dimensional or 3-dimensional coordinate systems.",
                   "type": "string",
-                  "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitOfMeasure:.+:[0-9]*$",
+                  "x-osdu-relationship": [
+                    {
+                      "GroupType": "reference-data",
+                      "EntityType": "UnitOfMeasure"
+                    }
+                  ]
                 }
               }
             },
@@ -805,8 +889,7 @@
           "type": "object",
           "properties": {
             "ExtensionProperties": {
-              "type": "object",
-              "properties": {}
+              "type": "object"
             }
           }
         }

@@ -9,7 +9,7 @@ skinparam class {
 }
 package "LineageRelationshipType.1.0.0 Entity" <<rectangle>>
 {
-   class "LineageRelationshipType" <<reference-value>>
+   class "LineageRelationshipType" <<reference-data>>
    note top of "LineageRelationshipType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

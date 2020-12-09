@@ -9,7 +9,7 @@ skinparam class {
 }
 package "DiscretizationSchemeType.1.0.0 Entity" <<rectangle>>
 {
-   class "DiscretizationSchemeType" <<reference-value>>
+   class "DiscretizationSchemeType" <<reference-data>>
    note top of "DiscretizationSchemeType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

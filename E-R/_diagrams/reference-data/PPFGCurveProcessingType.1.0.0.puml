@@ -9,7 +9,7 @@ skinparam class {
 }
 package "PPFGCurveProcessingType.1.0.0 Entity" <<rectangle>>
 {
-   class "PPFGCurveProcessingType" <<reference-value>>
+   class "PPFGCurveProcessingType" <<reference-data>>
    note top of "PPFGCurveProcessingType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
