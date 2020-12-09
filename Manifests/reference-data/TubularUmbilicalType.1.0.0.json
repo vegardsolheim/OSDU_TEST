@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/TubularUmbilicalType:Top To Bottom",
-      "kind": "osdu:wks:TubularUmbilicalType.1.0.0",
+      "kind": "osdu:wks:reference-data.TubularUmbilicalType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/TubularUmbilicalType:Bottom To Top",
-      "kind": "osdu:wks:TubularUmbilicalType.1.0.0",
+      "kind": "osdu:wks:reference-data.TubularUmbilicalType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [

@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/VelocityAnalysisMethod:NMO",
-      "kind": "osdu:wks:VelocityAnalysisMethod.1.0.0",
+      "kind": "osdu:wks:reference-data.VelocityAnalysisMethod.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/VelocityAnalysisMethod:Tomography",
-      "kind": "osdu:wks:VelocityAnalysisMethod.1.0.0",
+      "kind": "osdu:wks:reference-data.VelocityAnalysisMethod.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [

@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:CMPX",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -32,7 +32,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:CMPY",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -62,7 +62,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:SRCX",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -92,7 +92,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:SRCY",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -122,7 +122,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:RECX",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -152,7 +152,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:RECY",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -182,7 +182,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:CMP",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -212,7 +212,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:SP",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -242,7 +242,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:INLINE",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -272,7 +272,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:CROSSLINE",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -302,7 +302,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:XYSCALAR",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -332,7 +332,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:ZSCALAR",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -362,7 +362,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:SPSCALAR",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -392,7 +392,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:NSAMP",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -422,7 +422,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:SAMPINT",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -452,7 +452,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:STARTTIME",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -482,7 +482,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:TIMEDATUM",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -512,7 +512,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:RECELEV",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -542,7 +542,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:SRCELEV",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -572,7 +572,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:SRCZ",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -602,7 +602,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:RECWATERZ",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -632,7 +632,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:SRCWATERZ",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -662,7 +662,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:DATUMELEVSRC",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -692,7 +692,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:DATUMELEVREC",
-      "kind": "osdu:wks:HeaderKeyName.1.0.0",
+      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [

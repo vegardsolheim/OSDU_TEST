@@ -3,6 +3,7 @@ import json
 import os
 import openpyxl
 import re
+import pathlib
 from git import Repo, Commit
 # noinspection PyPackageRequirements
 from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
@@ -185,6 +186,36 @@ class OsduSpellChecker(object):
         return words.split()
 
 
+class TypeCatalog(object):
+    TYPE = 'type'
+    FILE_MANIFEST = 'Type.1.0.0.Manifests'
+
+    def __init__(self):
+        root = os.path.abspath(os.path.dirname(__file__))
+        path = os.path.join(root, Constants.MANIFESTS, self.TYPE, self.FILE_MANIFEST + Constants.JSON)
+        types = None
+        with open(path, "r", encoding=Constants.UTF8) as text_file:
+            types = json.load(text_file)
+        self.__types = self.__read(types)
+
+    def __read(self, types: list) -> dict:
+        result = dict()
+        for t in types:
+            data = t.get('data')
+            if data and data.get('IsReferenceValueType', False):
+                kind_parts = data['SchemaKind'].split(':')[2:]
+                kind_parts[0] = kind_parts[0].split('.')[-1]
+                kind = '.'.join(kind_parts)
+                result[kind] = {'kind': kind, 'GovernanceModel': data.get('GovernanceModel', 'Missing')}
+        return result
+
+    def governance_model(self, kind: str) -> str:
+        t = self.__types.get(kind)
+        if t:
+            return t.get('GovernanceModel', 'Missing')
+        return 'Missing'
+
+
 class WorkbookReader(object):
     DEFAULT_HDR = ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1',
                    'EffectiveDateTime_1', 'TerminationDateTime_1', 'ID',
@@ -253,6 +284,7 @@ class ManifestGenerator(object):
         self.entity = None
         self.scanner = GitScanner()
         self.data = self.scanner.data
+        self.type_catalog = TypeCatalog()
         self.process()
         Logger.report()
         Constants.SPELL.export()
@@ -352,7 +384,7 @@ class ManifestGenerator(object):
         t = date.isoformat() + 'Z'
         manifest = {
             'id': identity,
-            'kind': '{}:{}'.format(Constants.SCHEMA_AUTHORITY_SOURCE, kind),
+            'kind': '{}:reference-data.{}'.format(Constants.SCHEMA_AUTHORITY_SOURCE, kind),
             'groupType': 'reference-data',
             'acl': Constants.ACL,
             'legal': Constants.LEGAL,
@@ -407,38 +439,43 @@ class ManifestGenerator(object):
     def report(self):
         lines = list()
         lines.append('# List of Reference Value Manifests')
-        lines.append('Last commit SHA on this branch "{}" `{}`.'.format(self.scanner.active_branch,
-                                                                        self.scanner.last_commit_sha))
         lines.append('')
         lines.append('')
-        header = ['Reference Value Type (Schema Version)', 'Source Folder', 'Commit SHA', 'Status', 'Workbook',
-                  'Manifest']
+        header = ['Reference Value Type (Schema Version)', 'Governance Model', 'Source Folder', 'Commit SHA', 'Status',
+                  'Workbook', 'Manifest']
         lines.append('|'.join(header))
-        separator = ['-----', '-----', '-----', '-----', '-----', '-----']
+        separator = ['-----', '-----', '-----', '-----', '-----', '-----', '-----']
         lines.append('|'.join(separator))
         sorted_keys = sorted(self.data.keys())
         for key in sorted_keys:
             data = self.data.get(key)
+            versioned_type = key.replace('.xlsx', '')
+            gov_model = self.type_catalog.governance_model(versioned_type)
             d, folder = self.__get_folder_and_record(data)
             if d is not None:
                 if Constants.PATH in d:
-                    r_p = os.path.join('..', d[Constants.PATH])
+                    r_p = self.__get_relative_path(os.path.join('..', d[Constants.PATH]))
                     wb_link = '&rarr; [{}]({})'.format(key, r_p)
                 else:
                     wb_link = 'Workbook path not found'
                 if Constants.MANIFEST in d:
-                    r_p = os.path.join('..', d[Constants.MANIFEST])
+                    r_p = self.__get_relative_path(os.path.join('..', d[Constants.MANIFEST]))
                     k = os.path.basename(d[Constants.MANIFEST])
                     mf_link = '&rarr; [{}]({})'.format(k, r_p)
                 else:
                     mf_link = 'Empty workbook, no manifest file.'
-                parts = [key.replace('.xlsx', ''), folder,
+                parts = [versioned_type, gov_model, folder,
                          '`{}`'.format(d.get(Constants.SHA, 'SHA not found')),
                          d.get(Constants.COMMIT, 'commit status not found'),
                          wb_link, mf_link]
                 lines.append('|'.join(parts))
         path = os.path.join(Constants.MANIFESTS, Constants.README)
         self.__save_md(lines, path)
+
+    @staticmethod
+    def __get_relative_path(path: str) -> str:
+        r_path = pathlib.Path(path).as_posix()
+        return r_path
 
     @staticmethod
     def __get_folder_and_record(data):

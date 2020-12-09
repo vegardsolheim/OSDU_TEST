@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicWaveType:P",
-      "kind": "osdu:wks:SeismicWaveType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicWaveType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicWaveType:Sh",
-      "kind": "osdu:wks:SeismicWaveType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicWaveType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -60,7 +60,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicWaveType:Sv",
-      "kind": "osdu:wks:SeismicWaveType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicWaveType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -89,7 +89,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicWaveType:P-Sv",
-      "kind": "osdu:wks:SeismicWaveType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicWaveType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -118,7 +118,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicWaveType:P-Sh",
-      "kind": "osdu:wks:SeismicWaveType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicWaveType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [

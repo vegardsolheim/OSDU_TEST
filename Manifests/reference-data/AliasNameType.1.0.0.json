@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Regulatory Identifier",
-      "kind": "osdu:wks:AliasNameType.1.0.0",
+      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -33,7 +33,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Common Name",
-      "kind": "osdu:wks:AliasNameType.1.0.0",
+      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -64,7 +64,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Subscription Well Name",
-      "kind": "osdu:wks:AliasNameType.1.0.0",
+      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -95,7 +95,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Lease Identifier",
-      "kind": "osdu:wks:AliasNameType.1.0.0",
+      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -126,7 +126,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Local Language Name",
-      "kind": "osdu:wks:AliasNameType.1.0.0",
+      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -157,7 +157,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Preferred Name",
-      "kind": "osdu:wks:AliasNameType.1.0.0",
+      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -188,7 +188,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Regulatory Name",
-      "kind": "osdu:wks:AliasNameType.1.0.0",
+      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -219,7 +219,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Short Name",
-      "kind": "osdu:wks:AliasNameType.1.0.0",
+      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -249,7 +249,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Unique Identifier",
-      "kind": "osdu:wks:AliasNameType.1.0.0",
+      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -280,7 +280,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Project Number",
-      "kind": "osdu:wks:AliasNameType.1.0.0",
+      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -311,7 +311,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Wellbore Number",
-      "kind": "osdu:wks:AliasNameType.1.0.0",
+      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -341,7 +341,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Industry Name",
-      "kind": "osdu:wks:AliasNameType.1.0.0",
+      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -372,7 +372,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Industry Code",
-      "kind": "osdu:wks:AliasNameType.1.0.0",
+      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
