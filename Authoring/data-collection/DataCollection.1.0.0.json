@@ -2,7 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/data-collection/DataCollection.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "DataCollection",
-  "description": "A data collection entity.",
+  "description": "Transient collection of object references used e.g. to exchange context between running applications. DataCollection is not intended to be persisted.",
   "type": "object",
   "properties": {
     "Resources": {
@@ -10,7 +10,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^[\\w\\-\\.]+:(work-product|work-product-component|data-collection)\\/[\\w\\-\\.]+:.+:[0-9]*$"
+        "pattern": "^[\\w\\-\\.]+:(work-product|work-product-component)\\/[\\w\\-\\.]+:.+:[0-9]*$"
       }
     },
     "Name": {
@@ -50,8 +50,7 @@
     },
     "WorkSpaceID": {
       "description": "Collection Workspace",
-      "type": "string",
-      "pattern": "^[\\w\\-\\.]+:workspace\\/[\\w\\-\\.]+:.+:[0-9]*$"
+      "type": "string"
     },
     "FilterSpecification": {
       "description": "Collection Filter Specification",

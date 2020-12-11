@@ -46,6 +46,7 @@ class Constants(object):
         'type',
         'nested'
     ]
+    NO_SYSTEM_PROPERTIES_GROUP_TYPES = ['abstract', 'manifest', 'data-collection']  # they are NOT group-types!
     ABSTRACT_ANY_RECORD = 'AbstractAnyRecord'
     REFERENCE_DATA_GROUP_TYPE = GROUP_TYPES[3]  # watch that reference-data stays
     NESTED = GROUP_TYPES[7]  # watch that nested stays
@@ -998,9 +999,7 @@ class OsduSchemaComposer(object):
             if not self.entity_info.is_ok():
                 Logger.error_abort('Essential properties are missing in the schema: {}'.format(path))
             if self.__chase_dependencies():
-                if self.entity_info.entity_type.startswith(
-                        'Abstract') or self.entity_info.group_type == 'abstract' or \
-                        self.entity_info.group_type == 'manifest':
+                if self.entity_info.group_type in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
                     self.__customize_abstract()
                 else:
                     self.__customize()
@@ -1049,7 +1048,7 @@ class OsduSchemaComposer(object):
         type_version = pathlib.Path(self.type_repo.get('Type', '')).as_posix().split('/')[-1].replace(
             Constants.JSON_EXTENSION, '')
         record_kind = '{}:{}:type.{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
-                                        type_version.replace('.', ':', 1))
+                                             type_version.replace('.', ':', 1))
         print('\nGenerating {}'.format(Constants.TYPE_MANIFESTS.format(type_version)))
         if len(type_version) == 0:
             Logger.error_abort('Error: no Type schema found.')

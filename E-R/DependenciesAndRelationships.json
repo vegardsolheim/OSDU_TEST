@@ -1676,14 +1676,7 @@
         "cardinality": "*",
         "name": "Resources",
         "targetEntity": "AnyObject",
-        "targetGroup": "(work-product|work-product-component|data-collection)",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "WorkSpaceID",
-        "targetEntity": "AnyObject",
-        "targetGroup": "workspace",
+        "targetGroup": "(work-product|work-product-component)",
         "type": "relation"
       }
     ]
