@@ -3,7 +3,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/PropertyCategory.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "PropertyCategory",
-  "description": "Description Missing!",
+  "description": "The category the property belongs to. It can be either discrete, categorical, continuous, comment or a boolean",
   "type": "object",
   "properties": {
     "id": {
