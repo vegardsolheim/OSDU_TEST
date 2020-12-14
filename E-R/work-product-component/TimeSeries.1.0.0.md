@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # TimeSeries [Status: NOT APPROVED!]
-Description missing!
+TimeSeries stores an ordered list of times, for example, for time-dependent properties, geometries, or representations.
 * Governance Authorities: srn:osdu:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema TimeSeries.1.0.0](../../Authoring/work-product-component/TimeSeries.1.0.0.json)
 * Link to &rarr; [Generated Schema TimeSeries.1.0.0](../../Generated/work-product-component/TimeSeries.1.0.0.json)
