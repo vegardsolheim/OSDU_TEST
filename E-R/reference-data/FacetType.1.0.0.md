@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # FacetType [Status: NOT APPROVED!]
-Description missing!
+Additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics).
 * Governance Authorities: srn:osdu:reference-data/Organisation:Energistics
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema FacetType.1.0.0](../../Authoring/reference-data/FacetType.1.0.0.json)
