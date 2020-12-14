@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # PropertyCategory [Status: NOT APPROVED!]
-Description Missing!
+The category the property belongs to. It can be either discrete, categorical, continuous, comment or a boolean
 * Governance Authorities: srn:osdu:reference-data/Organisation:Energistics
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema PropertyCategory.1.0.0](../../Authoring/reference-data/PropertyCategory.1.0.0.json)
