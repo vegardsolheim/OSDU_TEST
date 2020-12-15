@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:I",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -34,7 +34,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:J",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -66,7 +66,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:K",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -98,7 +98,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:X",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -130,7 +130,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:Y",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -162,7 +162,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:Z",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -194,7 +194,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:I+",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -226,7 +226,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:J+",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -258,7 +258,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:K+",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -290,7 +290,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:X+",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -322,7 +322,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:Y+",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -354,7 +354,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:Z+",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -386,7 +386,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:I-",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -418,7 +418,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:J-",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -450,7 +450,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:K-",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -482,7 +482,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:X-",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -514,7 +514,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:Y-",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -546,7 +546,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:Z-",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -578,7 +578,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:net",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -610,7 +610,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:gross",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -642,7 +642,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:plus",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -674,7 +674,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:minus",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -706,7 +706,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:average",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -738,7 +738,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:maximum",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -770,7 +770,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:minimum",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -802,7 +802,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:minimum threshold",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -834,7 +834,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:maximum threshold",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -866,7 +866,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:cumulative",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -898,7 +898,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:surface condition",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -930,7 +930,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:reservoir condition",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -962,7 +962,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:oil",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -994,7 +994,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:water",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1026,7 +1026,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:gas",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1058,7 +1058,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetRole:condensate",
-      "kind": "osdu:wks:FacetRole.1.0.0",
+      "kind": "osdu:wks:reference-data.FacetRole.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [

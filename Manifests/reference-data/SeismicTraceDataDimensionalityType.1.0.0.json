@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicTraceDataDimensionalityType:1D",
-      "kind": "osdu:wks:SeismicTraceDataDimensionalityType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicTraceDataDimensionalityType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -32,7 +32,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicTraceDataDimensionalityType:2D",
-      "kind": "osdu:wks:SeismicTraceDataDimensionalityType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicTraceDataDimensionalityType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -62,7 +62,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicTraceDataDimensionalityType:3D",
-      "kind": "osdu:wks:SeismicTraceDataDimensionalityType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicTraceDataDimensionalityType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -92,7 +92,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicTraceDataDimensionalityType:4D",
-      "kind": "osdu:wks:SeismicTraceDataDimensionalityType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicTraceDataDimensionalityType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [

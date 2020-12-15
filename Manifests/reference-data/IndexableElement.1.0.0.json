@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:cells",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -34,7 +34,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:column edges",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -66,7 +66,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:columns",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -98,7 +98,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:contacts",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -130,7 +130,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:coordinate lines",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -162,7 +162,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:edges",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -194,7 +194,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:edges per column",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -226,7 +226,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:enumerated elements",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -258,7 +258,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:faces",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -290,7 +290,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:faces per cell",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -322,7 +322,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:interval edges",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -354,7 +354,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:intervals",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -386,7 +386,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:I0",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -418,7 +418,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:I0 edges",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -450,7 +450,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:J0",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -482,7 +482,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:J0 edges",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -514,7 +514,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:layers",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -546,7 +546,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:nodes",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -578,7 +578,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:nodes per cell",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -610,7 +610,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:nodes per edge",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -642,7 +642,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:nodes per face",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -674,7 +674,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:patches",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -706,7 +706,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:pillars",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -738,7 +738,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:regions",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -770,7 +770,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:representation",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -802,7 +802,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:subnodes",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -834,7 +834,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:triangles",
-      "kind": "osdu:wks:IndexableElement.1.0.0",
+      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
