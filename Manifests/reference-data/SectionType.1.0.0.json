@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/SectionType:Casing",
-      "kind": "osdu:wks:SectionType.1.0.0",
+      "kind": "osdu:wks:reference-data.SectionType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SectionType:Float Collar",
-      "kind": "osdu:wks:SectionType.1.0.0",
+      "kind": "osdu:wks:reference-data.SectionType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -60,7 +60,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SectionType:Hangers",
-      "kind": "osdu:wks:SectionType.1.0.0",
+      "kind": "osdu:wks:reference-data.SectionType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -89,7 +89,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SectionType:Polished Bore Receptacles",
-      "kind": "osdu:wks:SectionType.1.0.0",
+      "kind": "osdu:wks:reference-data.SectionType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -118,7 +118,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SectionType:Packer",
-      "kind": "osdu:wks:SectionType.1.0.0",
+      "kind": "osdu:wks:reference-data.SectionType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -147,7 +147,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SectionType:Casing Scraper",
-      "kind": "osdu:wks:SectionType.1.0.0",
+      "kind": "osdu:wks:reference-data.SectionType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -176,7 +176,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SectionType:Wellbore Equipment",
-      "kind": "osdu:wks:SectionType.1.0.0",
+      "kind": "osdu:wks:reference-data.SectionType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -205,7 +205,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SectionType:Unknown",
-      "kind": "osdu:wks:SectionType.1.0.0",
+      "kind": "osdu:wks:reference-data.SectionType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [

@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Development",
-      "kind": "osdu:wks:DrillingReasonType.1.0.0",
+      "kind": "osdu:wks:reference-data.DrillingReasonType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -33,7 +33,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Stratigraphic Test",
-      "kind": "osdu:wks:DrillingReasonType.1.0.0",
+      "kind": "osdu:wks:reference-data.DrillingReasonType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -64,7 +64,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:New-field wildcat",
-      "kind": "osdu:wks:DrillingReasonType.1.0.0",
+      "kind": "osdu:wks:reference-data.DrillingReasonType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -95,7 +95,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:New-pool wildcat",
-      "kind": "osdu:wks:DrillingReasonType.1.0.0",
+      "kind": "osdu:wks:reference-data.DrillingReasonType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -126,7 +126,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Deeper pool test",
-      "kind": "osdu:wks:DrillingReasonType.1.0.0",
+      "kind": "osdu:wks:reference-data.DrillingReasonType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -157,7 +157,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Shallower pool test",
-      "kind": "osdu:wks:DrillingReasonType.1.0.0",
+      "kind": "osdu:wks:reference-data.DrillingReasonType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -188,7 +188,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Extension",
-      "kind": "osdu:wks:DrillingReasonType.1.0.0",
+      "kind": "osdu:wks:reference-data.DrillingReasonType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -219,7 +219,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Service",
-      "kind": "osdu:wks:DrillingReasonType.1.0.0",
+      "kind": "osdu:wks:reference-data.DrillingReasonType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [

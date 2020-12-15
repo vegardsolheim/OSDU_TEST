@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/LegalStatus:compliant",
-      "kind": "osdu:wks:LegalStatus.1.0.0",
+      "kind": "osdu:wks:reference-data.LegalStatus.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -34,7 +34,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/LegalStatus:incompliant",
-      "kind": "osdu:wks:LegalStatus.1.0.0",
+      "kind": "osdu:wks:reference-data.LegalStatus.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [

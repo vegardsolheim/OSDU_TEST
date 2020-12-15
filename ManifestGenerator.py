@@ -3,6 +3,7 @@ import json
 import os
 import openpyxl
 import re
+import pathlib
 from git import Repo, Commit
 # noinspection PyPackageRequirements
 from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
@@ -385,7 +386,7 @@ class ManifestGenerator(object):
         t = date.isoformat() + 'Z'
         manifest = {
             'id': identity,
-            'kind': '{}:{}'.format(Constants.SCHEMA_AUTHORITY_SOURCE, kind),
+            'kind': '{}:reference-data.{}'.format(Constants.SCHEMA_AUTHORITY_SOURCE, kind),
             'groupType': 'reference-data',
             'acl': Constants.ACL,
             'legal': Constants.LEGAL,
@@ -455,12 +456,12 @@ class ManifestGenerator(object):
             d, folder = self.__get_folder_and_record(data)
             if d is not None:
                 if Constants.PATH in d:
-                    r_p = os.path.join('..', d[Constants.PATH])
+                    r_p = self.__get_relative_path(os.path.join('..', d[Constants.PATH]))
                     wb_link = '&rarr; [{}]({})'.format(key, r_p)
                 else:
                     wb_link = 'Workbook path not found'
                 if Constants.MANIFEST in d:
-                    r_p = os.path.join('..', d[Constants.MANIFEST])
+                    r_p = self.__get_relative_path(os.path.join('..', d[Constants.MANIFEST]))
                     k = os.path.basename(d[Constants.MANIFEST])
                     mf_link = '&rarr; [{}]({})'.format(k, r_p)
                 else:
@@ -472,6 +473,11 @@ class ManifestGenerator(object):
                 lines.append('|'.join(parts))
         path = os.path.join(Constants.MANIFESTS, Constants.README)
         self.__save_md(lines, path)
+
+    @staticmethod
+    def __get_relative_path(path: str) -> str:
+        r_path = pathlib.Path(path).as_posix()
+        return r_path
 
     @staticmethod
     def __get_folder_and_record(data):

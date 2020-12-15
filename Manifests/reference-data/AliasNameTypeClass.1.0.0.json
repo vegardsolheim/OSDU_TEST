@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameTypeClass:StandardIdentifier",
-      "kind": "osdu:wks:AliasNameTypeClass.1.0.0",
+      "kind": "osdu:wks:reference-data.AliasNameTypeClass.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -33,7 +33,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameTypeClass:SystemIdentifier",
-      "kind": "osdu:wks:AliasNameTypeClass.1.0.0",
+      "kind": "osdu:wks:reference-data.AliasNameTypeClass.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -64,7 +64,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameTypeClass:Moniker",
-      "kind": "osdu:wks:AliasNameTypeClass.1.0.0",
+      "kind": "osdu:wks:reference-data.AliasNameTypeClass.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -95,7 +95,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameTypeClass:Acronym",
-      "kind": "osdu:wks:AliasNameTypeClass.1.0.0",
+      "kind": "osdu:wks:reference-data.AliasNameTypeClass.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [

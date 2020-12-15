@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Amplitude",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -32,7 +32,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Phase",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -62,7 +62,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Dip",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -92,7 +92,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Azimuth",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -122,7 +122,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Coherence",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -152,7 +152,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Curvature",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -182,7 +182,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Amplitude - Peak",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -212,7 +212,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Amplitude - Average",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -242,7 +242,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Amplitude - Envelope",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -272,7 +272,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Amplitude - RMS",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -302,7 +302,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Amplitude - Instantaneous",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -332,7 +332,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Frequency - Instantaneous",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -362,7 +362,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Phase - Instantaneous",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -392,7 +392,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:AVO - Intercept",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -422,7 +422,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:AVO - Gradient",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -452,7 +452,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Time domain seismic data",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -484,7 +484,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Uphole",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -516,7 +516,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Sweep",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -548,7 +548,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Timing",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -580,7 +580,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Waterbreak",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -612,7 +612,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Near-field gun signature",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -644,7 +644,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Far-field gun signature",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -676,7 +676,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Seismic pressure sensor",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -708,7 +708,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Multicomponent seismic sensor \u2013 Vertical component",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -740,7 +740,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Multicomponent seismic sensor \u2013 Cross-line component",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -772,7 +772,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Multicomponent seismic sensor \u2013 In-line component",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -804,7 +804,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotated multicomponent seismic sensor \u2013 Vertical component",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -836,7 +836,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotated multicomponent seismic sensor \u2013 Transverse component",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -868,7 +868,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotated multicomponent seismic sensor \u2013 Radial component",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -900,7 +900,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Vibrator reaction mass",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -932,7 +932,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Vibrator baseplate",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -964,7 +964,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Vibrator estimated ground force",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -996,7 +996,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Vibrator reference",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1028,7 +1028,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Time-velocity pairs",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1060,7 +1060,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Time-depth pairs",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1092,7 +1092,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Depth-velocity pairs",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1124,7 +1124,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Depth domain seismic data",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1156,7 +1156,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Gravity potential",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1188,7 +1188,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Electric field \u2013 Vertical component",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1220,7 +1220,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Electric field \u2013 Cross-line component",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1252,7 +1252,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Electric field \u2013 In-line component",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1284,7 +1284,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotated electric field \u2013 Vertical component",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1316,7 +1316,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotated electric field \u2013 Transverse component",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1348,7 +1348,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotated electric field \u2013 Radial component",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1380,7 +1380,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Magnetic field \u2013 Vertical component",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1412,7 +1412,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Magnetic field \u2013 Cross-line component",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1444,7 +1444,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Magnetic field \u2013 In-line component",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1476,7 +1476,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotated magnetic field \u2013 Vertical component",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1508,7 +1508,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotated magnetic field \u2013 Transverse component",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1540,7 +1540,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotated magnetic field \u2013 Radial component",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1572,7 +1572,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotational sensor \u2013 Pitch",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1604,7 +1604,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotational sensor \u2013 Roll",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1636,7 +1636,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotational sensor \u2013 Yaw",
-      "kind": "osdu:wks:SeismicAttributeType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [

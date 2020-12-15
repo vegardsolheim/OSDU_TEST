@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:STEEL",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -33,7 +33,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:BRASS",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -64,7 +64,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:MONEL",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -95,7 +95,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:STAINLESS STEEL",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -126,7 +126,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:2535 25Cr32Ni3Mo",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -157,7 +157,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Super 13Cr5Ni1Mo",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -188,7 +188,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:9Cr L80, Casing & Tubing",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -219,7 +219,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Steel, Drill Collar",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -250,7 +250,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Super 13Cr4Ni1Mo",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -281,7 +281,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Alloy 25, Drill Collar",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -312,7 +312,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Alloy 28 27Cr31Ni4Mo",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -343,7 +343,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:13Cr1Ni",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -374,7 +374,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Super Duplex 26Cr6Ni3Mo",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -405,7 +405,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Super Duplex 25Cr7Ni4Mo",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -436,7 +436,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Steel, Line Pipe ASTM",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -467,7 +467,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Steel, Casing & Tubing",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -498,7 +498,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Steel, Drill Pipe",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -529,7 +529,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Steel, Line Pipe",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -560,7 +560,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Steel, Coiled Tubing",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -591,7 +591,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:15-15LC, Drill Collar",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -622,7 +622,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:15-15LC,",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -653,7 +653,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:CRA C-276 15Cr60Ni16Mo",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -684,7 +684,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:13Cr L80, Casing & Tubing",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -715,7 +715,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Steel, Low Alloy Steel",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -746,7 +746,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:13Cr",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -777,7 +777,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Duplex 25Cr7Ni3Mo",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -808,7 +808,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Super 13Cr5Ni2Mo",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -839,7 +839,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Super 13Cr5Ni3Mo",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -870,7 +870,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Duplex 22Cr5Ni3Mo",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -901,7 +901,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:2035 22Cr35Ni4Mo",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -932,7 +932,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:2550 25Cr50Ni6Mo",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -963,7 +963,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:825 21Cr42Ni3Mo",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -994,7 +994,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:G3 22Cr50Ni7Mo",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1025,7 +1025,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:9Cr1Mo",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1056,7 +1056,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:CS",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1087,7 +1087,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:SST",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1118,7 +1118,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:718",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1149,7 +1149,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:925",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1180,7 +1180,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:17-4 PH",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1211,7 +1211,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:4140",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1242,7 +1242,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:42Cr4Mo",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -1273,7 +1273,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:4140-110",
-      "kind": "osdu:wks:MaterialType.1.0.0",
+      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [

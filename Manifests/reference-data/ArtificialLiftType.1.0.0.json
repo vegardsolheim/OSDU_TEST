@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:NoArtificialLift",
-      "kind": "osdu:wks:ArtificialLiftType.1.0.0",
+      "kind": "osdu:wks:reference-data.ArtificialLiftType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -32,7 +32,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:OtherLiftType",
-      "kind": "osdu:wks:ArtificialLiftType.1.0.0",
+      "kind": "osdu:wks:reference-data.ArtificialLiftType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -62,7 +62,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:GasLift",
-      "kind": "osdu:wks:ArtificialLiftType.1.0.0",
+      "kind": "osdu:wks:reference-data.ArtificialLiftType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -92,7 +92,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:ElectricalSubmersiblePump",
-      "kind": "osdu:wks:ArtificialLiftType.1.0.0",
+      "kind": "osdu:wks:reference-data.ArtificialLiftType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -128,7 +128,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:BeamPump",
-      "kind": "osdu:wks:ArtificialLiftType.1.0.0",
+      "kind": "osdu:wks:reference-data.ArtificialLiftType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -158,7 +158,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:PCP",
-      "kind": "osdu:wks:ArtificialLiftType.1.0.0",
+      "kind": "osdu:wks:reference-data.ArtificialLiftType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [

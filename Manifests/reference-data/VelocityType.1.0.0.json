@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/VelocityType:RMS",
-      "kind": "osdu:wks:VelocityType.1.0.0",
+      "kind": "osdu:wks:reference-data.VelocityType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/VelocityType:Average",
-      "kind": "osdu:wks:VelocityType.1.0.0",
+      "kind": "osdu:wks:reference-data.VelocityType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -60,7 +60,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/VelocityType:Interval",
-      "kind": "osdu:wks:VelocityType.1.0.0",
+      "kind": "osdu:wks:reference-data.VelocityType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -89,7 +89,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/VelocityType:Instantaneous",
-      "kind": "osdu:wks:VelocityType.1.0.0",
+      "kind": "osdu:wks:reference-data.VelocityType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -118,7 +118,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/VelocityType:Stacking",
-      "kind": "osdu:wks:VelocityType.1.0.0",
+      "kind": "osdu:wks:reference-data.VelocityType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -147,7 +147,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/VelocityType:Migration",
-      "kind": "osdu:wks:VelocityType.1.0.0",
+      "kind": "osdu:wks:reference-data.VelocityType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -176,7 +176,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/VelocityType:Apparent",
-      "kind": "osdu:wks:VelocityType.1.0.0",
+      "kind": "osdu:wks:reference-data.VelocityType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -205,7 +205,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/VelocityType:NMO",
-      "kind": "osdu:wks:VelocityType.1.0.0",
+      "kind": "osdu:wks:reference-data.VelocityType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
@@ -234,7 +234,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/VelocityType:Dix",
-      "kind": "osdu:wks:VelocityType.1.0.0",
+      "kind": "osdu:wks:reference-data.VelocityType.1.0.0",
       "groupType": "reference-data",
       "acl": {
         "owners": [
