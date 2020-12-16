@@ -5,6 +5,7 @@
 
 # GeoJSON FeatureCollection 
 GeoJSON feature collection as originally published in https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude first, followed by Latitude, optionally height above MSL (EPSG:5714) as third coordinate.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFeatureCollection:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractFeatureCollection.1.0.0](../../Authoring/abstract/AbstractFeatureCollection.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFeatureCollection.1.0.0](../../Generated/abstract/AbstractFeatureCollection.1.0.0.json)
  

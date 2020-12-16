@@ -2,6 +2,7 @@
   "x-osdu-license": "Copyright 2020, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/FeatureType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
+  "x-osdu-schema-source": "osdu:wks:reference-data.FeatureType:1.0.0",
   "title": "FeatureType",
   "description": "Used to describe the type of features.",
   "type": "object",
@@ -19,11 +20,6 @@
       "type": "string",
       "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:reference-data.FeatureType:1.0.0"
-    },
-    "groupType": {
-      "description": "The OSDU group-type assigned to this resource object.",
-      "title": "Group Type",
-      "const": "reference-data"
     },
     "version": {
       "description": "The version number of this OSDU resource; set by the framework.",
@@ -166,7 +162,6 @@
   "required": [
     "kind",
     "acl",
-    "groupType",
     "legal"
   ],
   "additionalProperties": false,
