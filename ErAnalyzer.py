@@ -484,6 +484,8 @@ class Report(object):
         lines.append('# {} {}'.format(title, schema_status))
         if 'description' in schema:
             lines.append(schema['description'])
+        lines.append('* Source `kind` (`{}`): `{}`'.format(Constants.X_SCHEMA_SOURCE,
+                                                           schema.get(Constants.X_SCHEMA_SOURCE, 'Not defined')))
         lines.extend(self.__report_type_meta(entity))
         self.__links_to_json_schemas(entity, path, md_path, lines)
         self.__back_to_overview(lines)

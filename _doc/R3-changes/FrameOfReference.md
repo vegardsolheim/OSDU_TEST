@@ -352,7 +352,7 @@ The Geodetic API response contains the following audit log:
       "description": "In case of shared FrameOfReference definitions, this reference identifies the record ID containing the FrameOfReference definition to be applied to this record. If this property is empty or absent, the FrameOfReference array must be populated.",
       "title": "Frame Of Reference ID",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/FrameOfReference:[^:]+:[0-9]*$"
+      "pattern": "^^[\\w\\-\\.]+:reference-data\\/FrameOfReference:.+:[0-9]*$"
     }
 }
 ```

@@ -5,6 +5,7 @@
 
 # AbstractGeoProspectContext 
 A single, typed Prospect entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGeoProspectContext:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractGeoProspectContext.1.0.0](../../Authoring/abstract/AbstractGeoProspectContext.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractGeoProspectContext.1.0.0](../../Generated/abstract/AbstractGeoProspectContext.1.0.0.json)
  

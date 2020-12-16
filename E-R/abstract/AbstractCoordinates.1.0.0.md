@@ -5,6 +5,7 @@
 
 # AbstractCoordinates 
 A geographic position on the surface of the earth.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractCoordinates:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractCoordinates.1.0.0](../../Authoring/abstract/AbstractCoordinates.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractCoordinates.1.0.0](../../Generated/abstract/AbstractCoordinates.1.0.0.json)
  

@@ -5,6 +5,7 @@
 
 # AbstractSpatialLocation 
 A geographic object which can be described by a set of points.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractSpatialLocation:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractSpatialLocation.1.0.0](../../Authoring/abstract/AbstractSpatialLocation.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractSpatialLocation.1.0.0](../../Generated/abstract/AbstractSpatialLocation.1.0.0.json)
  

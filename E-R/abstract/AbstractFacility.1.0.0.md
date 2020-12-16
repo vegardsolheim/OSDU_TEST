@@ -5,6 +5,7 @@
 
 # AbstractFacility 
 
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacility:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractFacility.1.0.0](../../Authoring/abstract/AbstractFacility.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFacility.1.0.0](../../Generated/abstract/AbstractFacility.1.0.0.json)
  

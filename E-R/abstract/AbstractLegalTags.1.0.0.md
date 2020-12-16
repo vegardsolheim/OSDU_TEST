@@ -5,6 +5,7 @@
 
 # Legal Meta Data 
 Legal meta data like legal tags, relevant other countries, legal status. This structure is included by the SystemProperties "legal", which is part of all OSDU records. Not extensible.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractLegalTags:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractLegalTags.1.0.0](../../Authoring/abstract/AbstractLegalTags.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractLegalTags.1.0.0](../../Generated/abstract/AbstractLegalTags.1.0.0.json)
  

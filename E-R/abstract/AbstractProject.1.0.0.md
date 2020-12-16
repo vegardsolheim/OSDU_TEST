@@ -5,6 +5,7 @@
 
 # AbstractProject 
 A Project is a business activity that consumes financial and human resources and produces (digital) work products.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractProject:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractProject.1.0.0](../../Authoring/abstract/AbstractProject.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractProject.1.0.0](../../Generated/abstract/AbstractProject.1.0.0.json)
  
