@@ -217,7 +217,7 @@
             "DefinitiveTrajectoryID": {
               "description": "SRN of Wellbore Trajectory which is considered the authoritative or preferred version.",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:work-product-component\\/WellboreTrajectory:.+:[0-9]+$",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\/WellboreTrajectory:.+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "work-product-component",

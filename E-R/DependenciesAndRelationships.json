@@ -1709,7 +1709,7 @@
         "cardinality": "1",
         "name": "EvaluatedRecordID",
         "targetEntity": "AnyObject",
-        "targetGroup": "(data-collection|master-data|work-product|work-product-component)",
+        "targetGroup": "(master-data|work-product|work-product-component)",
         "type": "relation"
       },
       {

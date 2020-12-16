@@ -21,7 +21,7 @@
         "BinGridID": {
           "type": "string",
           "description": "Reference to the WPC which describes the node positions of the processed bin centers.  These are indexed from the trace file using inline and crossline. ",
-          "pattern": "^[\\w\\-\\.]+:work-product-component\\/SeismicBinGrid:.+:[0-9]+$"
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\/SeismicBinGrid:.+:[0-9]*$"
         },
         "HorizontalCRSID": {
           "description": "Coordinate reference system of positions in trace header, which matches what is described in BinGrid but is repeated here for convenience and in case bin grid is not defined.  In case of conflict with Bin Grid, this value applies to the coordinates as written into CMPX, CMPY headers. Nevertheless, Bin Grid should be used for mapping purposes.",
@@ -31,7 +31,7 @@
         "SeismicLineGeometryID": {
           "type": "string",
           "description": "Reference to Seismic Line Geometry for 2D seismic processing which describes the node positions of the processed bin centers.  These are indexed from the trace file using CMP (not trace number).",
-          "pattern": "^[\\w\\-\\.]+:work-product-component\\/SeismicLineGeometry:.+:[0-9]+$"
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\/SeismicLineGeometry:.+:[0-9]*$"
         },
         "TraceRelationFileID": {
           "type": "string",

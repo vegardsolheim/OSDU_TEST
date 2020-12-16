@@ -154,7 +154,7 @@
             "UnitQuantityID": {
               "description": "Unit Quantity is a semantic description of the quantity the UoM is describing ('length' for instance)",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitQuantity:.+:[0-9]+$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitQuantity:.+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",

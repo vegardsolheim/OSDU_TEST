@@ -90,7 +90,7 @@ class Constants(object):
     ANY_ENTITY_PATTERN = '[\\w\\-\\.]+'
     ANY_KIND_PATTERN = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$'
     SURROGATE_KEY = '(surrogate-key:.+|'
-    COLLECTION_PATTERN = '(?:work-product(?:-component)?|data-collection)'
+    COLLECTION_PATTERN = '(work-product|work-product-component)'
     GROUP_TYPE_LABEL = 'GroupType'
     ENTITY_TYPE_LABEL = 'EntityType'
     DOLLAR_ID = 'https://schema.osdu.opengroup.org/json/{}/{}.{}.json'
