@@ -265,7 +265,7 @@ class ErAnalyzer(object):
         if group_type is None:
             group_type = ErAnalyzer.__get_group_type(name)
         if group_type == Constants.COLLECTION_PATTERN:
-            group_type = 'work-product-{component}-or-collection'
+            group_type = 'work-product-{component}'
         entity = name.split('.')[0]
         prefix = '   '
         if main_class:

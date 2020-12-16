@@ -157,11 +157,8 @@
             "EvaluatedRecordID": {
               "description": "The reference to the evaluated data record. The record version number is required.",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:(data-collection|master-data|work-product|work-product-component)\\/[\\w\\-\\.]+:.+:[0-9]+$",
+              "pattern": "^[\\w\\-\\.]+:(master-data|work-product|work-product-component)\\/[\\w\\-\\.]+:.+:[0-9]*$",
               "x-osdu-relationship": [
-                {
-                  "GroupType": "data-collection"
-                },
                 {
                   "GroupType": "master-data"
                 },

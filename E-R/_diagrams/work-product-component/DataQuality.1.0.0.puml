@@ -89,8 +89,8 @@ package "DataQuality.1.0.0 Entity" <<rectangle>>
    abstract class "AbstractQualityMetric" <<abstract>>
    "DataQuality" *-- "1" "AbstractWPCGroupType" : "allOf"
    "DataQuality" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "(data-collection|master-data|work-product|work-product-component)/AnyObject" <<(data-collection|master-data|work-product|work-product-component)>>
-   "DataQuality" --> "1" "(data-collection|master-data|work-product|work-product-component)/AnyObject" : "EvaluatedRecordID"
+   class "(master-data|work-product|work-product-component)/AnyObject" <<(master-data|work-product|work-product-component)>>
+   "DataQuality" --> "1" "(master-data|work-product|work-product-component)/AnyObject" : "EvaluatedRecordID"
    "DataQuality" *-- "1" "AbstractBusinessRule" : "BusinessRules"
    "DataQuality" *-- "1" "AbstractQualityMetric" : "QualityMetric"
 }

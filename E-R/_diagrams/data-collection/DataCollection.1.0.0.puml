@@ -11,8 +11,8 @@ package "DataCollection.1.0.0 Entity" <<rectangle>>
 {
    class "DataCollection" <<data-collection>>
    note top of "DataCollection" : Class evaluated\nin this E-R diagram
-   class "(work-product|work-product-component)/AnyObject" <<(work-product|work-product-component)>>
-   "DataCollection" --> "*" "(work-product|work-product-component)/AnyObject" : "Resources"
+   class "work-product-{component}/AnyObject" <<work-product-{component}>>
+   "DataCollection" --> "*" "work-product-{component}/AnyObject" : "Resources"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

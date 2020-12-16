@@ -157,7 +157,7 @@
             "NotionalSeismicLineID": {
               "type": "string",
               "description": "SRN reference to the Line concept that comprises all the 2D geometries belonging to the same seismic transect, of which this one is a part.",
-              "pattern": "^[\\w\\-\\.]+:work-product-component\\/NotionalSeismicLine:.+:[0-9]+$",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\/NotionalSeismicLine:.+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "work-product-component",
