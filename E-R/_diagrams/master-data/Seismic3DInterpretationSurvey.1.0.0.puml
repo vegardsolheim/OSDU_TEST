@@ -4,12 +4,21 @@ skinparam class {
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
     BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<Survey>> LightSkyBlue
     packageStyle rectangle
 }
 package "Seismic3DInterpretationSurvey.1.0.0 Entity" <<rectangle>>
 {
-   class "Seismic3DInterpretationSurvey" <<master-data>>
+abstract class "Abstraction of Project" <<Project>>
+"Abstraction of Project" <|-- "Seismic3DInterpretationSurvey"
+class "Seismic3DInterpretationSurvey" <<master-data>>
    note top of "Seismic3DInterpretationSurvey" : Class evaluated\nin this E-R diagram
    abstract class "AbstractProject" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
@@ -109,9 +118,11 @@ package "Seismic3DInterpretationSurvey.1.0.0 Entity" <<rectangle>>
    "AbstractBinGrid" *-- "1" "AbstractSpatialLocation" : "ABCDBinGridSpatialLocation"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
+   abstract class "Super Type" <<Abstraction>>
    class MasterDataEntity <<master-data>>
    class WorkProductComponent <<work-product-component>>
    abstract class AbstractEntity <<abstract>>
+   "Super Type" <|-- MasterDataEntity
    MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
    WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
    MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one

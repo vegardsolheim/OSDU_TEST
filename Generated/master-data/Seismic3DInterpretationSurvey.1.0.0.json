@@ -180,5 +180,11 @@
     "acl",
     "legal"
   ],
-  "additionalProperties": false
+  "additionalProperties": false,
+  "x-osdu-inheriting-from-kind": [
+    {
+      "name": "Project",
+      "kind": "osdu:wks:AbstractProject:1.0.0"
+    }
+  ]
 }

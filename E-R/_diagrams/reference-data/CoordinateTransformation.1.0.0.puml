@@ -4,12 +4,21 @@ skinparam class {
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
     BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<Survey>> LightSkyBlue
     packageStyle rectangle
 }
 package "CoordinateTransformation.1.0.0 Entity" <<rectangle>>
 {
-   class "CoordinateTransformation" <<reference-data>>
+abstract class "Abstraction of ReferenceType" <<ReferenceType>>
+"Abstraction of ReferenceType" <|-- "CoordinateTransformation"
+class "CoordinateTransformation" <<reference-data>>
    note top of "CoordinateTransformation" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
@@ -18,6 +27,7 @@ package "CoordinateTransformation.1.0.0 Entity" <<rectangle>>
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
    "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
    "CoordinateTransformation" *-- "1" "AbstractReferenceType" : "allOf"
+   class "CoordinateTransformation" <<reference-data>>
    "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations.TransformationID"
    class "CoordinateReferenceSystem" <<reference-data>>
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
@@ -38,9 +48,11 @@ package "CoordinateTransformation.1.0.0 Entity" <<rectangle>>
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
+   abstract class "Super Type" <<Abstraction>>
    class MasterDataEntity <<master-data>>
    class WorkProductComponent <<work-product-component>>
    abstract class AbstractEntity <<abstract>>
+   "Super Type" <|-- MasterDataEntity
    MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
    WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
    MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one

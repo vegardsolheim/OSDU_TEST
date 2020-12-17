@@ -1,0 +1,39 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractMaster.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Abstract Master",
+  "description": "Properties shared with all master-data schema instances.",
+  "type": "object",
+  "properties": {
+    "NameAliases": {
+      "type": "array",
+      "description": "Alternative names, including historical, by which this master data is/has been known (it should include all the identifiers).",
+      "items": {
+        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
+      }
+    },
+    "GeoContexts": {
+      "type": "array",
+      "description": "List of geographic entities which provide context to the master data. This may include multiple types or multiple values of the same type.",
+      "items": {
+        "$ref": "../abstract/AbstractGeoContext.1.0.0.json"
+      }
+    },
+    "SpatialLocation": {
+      "type": "array",
+      "description": "The spatial location information such as coordinates, CRS information (left empty when not appropriate).",
+      "items": {
+        "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json"
+      }
+    },
+    "VersionCreationReason": {
+      "type": "string",
+      "description": "This describes the reason that caused the creation of a new version of this master data."
+    }
+  },
+  "required": [
+    "NameAliases",
+    "GeoContexts"
+  ]
+}

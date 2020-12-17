@@ -8,7 +8,7 @@ import re
 import pathlib
 import openpyxl
 import datetime
-from typing import Union
+from typing import Union, Tuple
 # noinspection PyPackageRequirements
 from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
 
@@ -87,8 +87,11 @@ class Constants(object):
     ANY_PATTERN = '.+'
     ANY_VERSION_OR_NONE = '[0-9]*$'
     ANY_GROUP_PATTERN = '[\\w\\-\\.]+'
-    ANY_ENTITY_PATTERN = '[\\w\\-\\.]+'
+    ANY_ENTITY_PATTERN = ANY_GROUP_PATTERN
+    ANY_GROUP_ENTITY_PATTERN_PREFIX = '[\\w\\-\\.]*'
     ANY_KIND_PATTERN = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$'
+    WILDCARD = '*'
+    CARDINALITY_MANY = WILDCARD
     SURROGATE_KEY = '(surrogate-key:.+|'
     COLLECTION_PATTERN = '(work-product|work-product-component)'
     GROUP_TYPE_LABEL = 'GroupType'
@@ -121,15 +124,124 @@ class Constants(object):
     X_GOVERNANCE_AUTHORITIES = 'x-osdu-governance-authorities'
     X_NATURAL_KEY = 'x-osdu-natural-key'
     X_SCHEMA_SOURCE = 'x-osdu-schema-source'
+    X_INHERITING_FROM = 'x-osdu-inheriting-from-kind'
+    ABSTRACTIONS = {'AbstractWPCActivity': 'Activity',
+                    'AbstractProjectActivity': 'Activity',
+                    'AbstractReferenceType': 'ReferenceType',
+                    'AbstractWPCGroupType': 'WorkProductComponent',
+                    'AbstractProject': 'Project',
+                    'AbstractSurvey': 'Survey'}  # this one does not exist as type
     WORKBOOK_ARRAY_SEPARATOR = '|'
     SKIP_THIS = 'ProposalTest'
     PROPOSAL_SPECULATIVE_PROPERTY_CREATION = False  # this is not a constant, set by OsduSchemaComposer arguments
 
     @staticmethod
-    def create_pattern(group_type, entity_type):
-        fmt = Constants.SRN_NAMESPACE_PREFIX_P + ':{}' + Constants.SLASH_SEPARATOR + '{}:' + \
-              Constants.ANY_PATTERN + ':' + Constants.ANY_VERSION_OR_NONE
-        return fmt.format(group_type, entity_type)
+    def create_pattern(group_type: str, entity_type: str) -> str:
+        if group_type == Constants.WILDCARD:
+            group_type = Constants.ANY_GROUP_PATTERN
+        else:  # incoming *
+            group_type = group_type.replace(Constants.WILDCARD, Constants.ANY_GROUP_ENTITY_PATTERN_PREFIX)
+        if entity_type == Constants.WILDCARD:
+            entity_type = Constants.ANY_ENTITY_PATTERN
+        else:  # incoming *
+            entity_type = entity_type.replace(Constants.WILDCARD, Constants.ANY_GROUP_ENTITY_PATTERN_PREFIX)
+
+        type_expression = Constants.de_multiplex(group_type, entity_type)
+
+        fmt = Constants.SRN_NAMESPACE_PREFIX_P + ':{}:' + Constants.ANY_PATTERN + ':' + Constants.ANY_VERSION_OR_NONE
+        return fmt.format(type_expression)
+
+    @staticmethod
+    def unpack_pattern(in_pattern: str) -> Tuple[list, list]:
+        group_types = list()
+        entity_types = list()
+        if in_pattern == Constants.ANY_KIND_PATTERN:
+            return group_types, entity_types
+        pattern = Constants.__remove_standard_elements(in_pattern)
+        if pattern != in_pattern and pattern != Constants.ANY_KIND_PATTERN:
+            if pattern.startswith('(') and pattern.endswith(')'):
+                pattern = pattern.replace('(', '').replace(')', '')
+                for item in pattern.split(Constants.WORKBOOK_ARRAY_SEPARATOR):
+                    group_types.append(Constants.__handle_wildcards(item, 0))
+                    entity_types.append(Constants.__handle_wildcards(item, -1))
+            elif Constants.WORKBOOK_ARRAY_SEPARATOR not in pattern:
+                group_types.append(Constants.__handle_wildcards(pattern, 0))
+                entity_types.append(Constants.__handle_wildcards(pattern, -1))
+            elif Constants.SLASH_SEPARATOR in pattern:
+                group_types = Constants.__split_group_or_entity_options(pattern, 0)
+                entity_types = Constants.__split_group_or_entity_options(pattern, -1)
+                group_types, entity_types = Constants.__force_equal_length(group_types, entity_types)
+        return group_types, entity_types
+
+    @staticmethod
+    def __force_equal_length(group_types: list, entity_types: list) -> Tuple[list, list]:
+        if len(group_types) < len(entity_types):
+            if len(group_types) == 0:
+                g = Constants.ANY_GROUP
+            else:
+                g = group_types[0]
+            group_types.clear()
+            group_types = [g] * len(entity_types)
+        else:
+            if len(entity_types) == 0:
+                e = Constants.ANY_OBJECT
+            else:
+                e = entity_types[0]
+            entity_types.clear()
+            entity_types = [e] * len(group_types)
+        return group_types, entity_types
+
+    @staticmethod
+    def __remove_standard_elements(pattern: str) -> str:
+        if Constants.SURROGATE_KEY in pattern:  # SURROGATE_KEY  '(surrogate-key:.+|'
+            pattern = pattern.replace(Constants.SURROGATE_KEY, '').replace(')$', '$')
+        pattern = pattern.replace(Constants.SRN_NAMESPACE_PREFIX_P + ':', '').replace(
+            ':' + Constants.ANY_PATTERN + ':' + Constants.ANY_VERSION_OR_NONE, '')
+        return pattern
+
+    @staticmethod
+    def __handle_wildcards(entity_type: str, part: int) -> str:
+        any_values = [Constants.ANY_GROUP, Constants.ANY_OBJECT]
+        element = entity_type.split(Constants.SLASH_SEPARATOR)[part]
+        element = element.replace(Constants.ANY_GROUP_ENTITY_PATTERN_PREFIX, Constants.WILDCARD)
+        element = element.replace(Constants.ANY_GROUP_PATTERN, any_values[part])
+        return element
+
+    @staticmethod
+    def __split_group_or_entity_options(pattern: str, part: int) -> list:
+        items = list()
+        pattern = pattern.split(Constants.SLASH_SEPARATOR)[part]
+        if pattern.startswith('(') and pattern.endswith(')'):
+            pattern = pattern.replace('(', '').replace(')', '')
+            for item in pattern.split(Constants.WORKBOOK_ARRAY_SEPARATOR):
+                items.append(Constants.__handle_wildcards(item, part))
+        else:
+            items.append(Constants.__handle_wildcards(pattern, part))
+        return items
+
+    @staticmethod
+    def de_multiplex(group_type: str, entity_type: str) -> str:
+        ng = group_type.count(Constants.WORKBOOK_ARRAY_SEPARATOR)
+        ne = entity_type.count(Constants.WORKBOOK_ARRAY_SEPARATOR)
+        if ng > 0 or ne > 0:
+            options = list()
+            n = max(ng, ne) + 1
+            lg = group_type.split(Constants.WORKBOOK_ARRAY_SEPARATOR)
+            le = entity_type.split(Constants.WORKBOOK_ARRAY_SEPARATOR)
+            for i in range(0, n):
+                if i >= len(lg):
+                    g = lg[-1]
+                else:
+                    g = lg[i]
+                if i > len(le):
+                    e = le[-1]
+                else:
+                    e = le[i]
+                options.append(g + Constants.SLASH_SEPARATOR + e)
+            result = '({})'.format(Constants.WORKBOOK_ARRAY_SEPARATOR.join(options))
+        else:
+            result = group_type + Constants.SLASH_SEPARATOR + entity_type
+        return result
 
     @staticmethod
     def create_dollar_ref(group_type, entity_type):
@@ -226,11 +338,12 @@ class Utility(object):
         return path
 
     @staticmethod
-    def make_json_extension(name):
+    def make_json_extension(name: str):
         if name.endswith('[]'):
             name = name.replace('[]', '')
+        name = name.replace(Constants.ANY_GROUP_ENTITY_PATTERN_PREFIX, Constants.WILDCARD)  # set back to *
         if not name.endswith(Constants.JSON_EXTENSION):
-            if '.' in name:
+            if name.count('.') >= 3:
                 name += Constants.JSON_EXTENSION
             else:
                 name += '.*' + Constants.JSON_EXTENSION
@@ -434,25 +547,30 @@ class ExcelProposalParser(object):
         all_files = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT, search_expression='*.xlsx')
         for file in all_files:
             if not os.path.basename(file).startswith('~') and self.PROPOSAL_TEMPLATE not in file:
-                self.current_workbook = os.path.basename(file)
-                print('Working with {}'.format(self.current_workbook))
-                self.group_type = os.path.basename(os.path.dirname(file))
-                wb = openpyxl.load_workbook(filename=file, data_only=True)
-                main_entities = list()
-                self.named_objects = dict()
-                sheets = self.__get_sheets_to_process(wb)
-                for sheet in sheets:
-                    pps = ProposalSheet(wb[sheet], sheet, self.group_type)
-                    if pps.sem_version == ProposalSheet.NO_VERSION:
-                        self.named_objects[pps.entity_type] = pps
-                    else:
-                        main_entities.append(pps)
-                for pps in main_entities:
-                    self.pps = pps
-                    self.__create_main_entity()
-                wb.close()
+                self.__parse_one_proposal_file(file)
         self.__fix_un_versioned_references()
         self.spell.export()
+
+    def __parse_one_proposal_file(self, file: str):
+        self.current_workbook = os.path.basename(file)
+        print('Working with {}'.format(self.current_workbook))
+        self.group_type = os.path.basename(os.path.dirname(file))
+        wb = openpyxl.load_workbook(filename=file, data_only=True)
+        main_entities = list()
+        self.named_objects = dict()
+        sheets = self.__get_sheets_to_process(wb)
+        for sheet in sheets:
+            pps = ProposalSheet(wb[sheet], sheet, self.group_type)
+            if pps.sem_version == ProposalSheet.NO_VERSION:
+                self.named_objects[pps.entity_type] = pps
+            else:
+                main_entities.append(pps)
+        for pps in main_entities:
+            if pps.approval_state == ProposalSheet.REJECTED:
+                continue
+            self.pps = pps
+            self.__create_main_entity()
+        wb.close()
 
     def __get_sheets_to_process(self, wb):
         sheets = copy.deepcopy(wb.sheetnames)
@@ -523,7 +641,7 @@ class ExcelProposalParser(object):
         required = list()
         for p in self.pps.properties:
             proposal = ProposalRecord(p, self.__validate_inclusion, self.spell)
-            if proposal.is_valid():
+            if proposal.is_valid() and p.get('State', 'n/a') != ProposalSheet.REJECTED:
                 schema = dict()
                 required.extend(proposal.set_record(self, schema))
                 prp[proposal.name] = schema
@@ -582,7 +700,7 @@ class ExcelProposalParser(object):
                        Constants.X_GOVERNANCE_AUTHORITIES: gov_model,
                        Constants.D_ID: Constants.DOLLAR_ID.format(self.group_type, self.pps.entity_type,
                                                                   self.sem_version),
-                       '$schema': Constants.JSON_SCHEMA_VERSION,
+                       Constants.D_SCHEMA: Constants.JSON_SCHEMA_VERSION,
                        Constants.TITLE: self.pps.header_obj_values.get(self.HDR_OBJ[self.HDR_TITLE],
                                                                        self.pps.entity_type),
                        Constants.DESCRIPTION: self.pps.header_obj_values.get(self.HDR_OBJ[self.HDR_DESCRIPTION],
@@ -669,6 +787,7 @@ class ProposalSheet(object):
     NO_STATE = 'NOT APPROVED!'
     NO_VERSION = 'NoVersion'
     IGNORE_PROPERTY = [NO_STATE, 'Rejected', 'Deferred', 'Move', 'Remove']
+    REJECTED = IGNORE_PROPERTY[1]
 
     def __init__(self, sheet, sheet_name, group_type):
         self.sheet = sheet
@@ -991,8 +1110,9 @@ class OsduSchemaComposer(object):
                 all_files.append(Utility.get_authoring_path(item))
         else:
             all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
-
+        self.__add_super_classes()
         for path in all_files:
+            self.inherited_from = list()
             self.raw_schema = Utility.load_json(path)
             self.schema = copy.deepcopy(self.template_schema)
             self.entity_info = self.__get_entity_info(self.raw_schema, path)
@@ -1011,6 +1131,9 @@ class OsduSchemaComposer(object):
                 self.__check_spelling()
                 self.__decorate_relationships(self.schema)
                 os.makedirs(os.path.dirname(target), exist_ok=True)
+                inherited = self.schema.get(Constants.X_INHERITING_FROM, list())
+                inherited.extend(self.inherited_from)
+                self.schema[Constants.X_INHERITING_FROM] = inherited
                 status = 'Generated'
                 Utility.save_json(self.schema, target)
                 self.__register_type(target)
@@ -1067,7 +1190,7 @@ class OsduSchemaComposer(object):
                 Logger.log_error_or_warning('Error: unexpected file name {}'.format(path))
                 continue
             schema_id = schema.get(Constants.D_ID, 'Not specified')
-            schema_version = schema.get('$schema', 'http://json-schema.org/draft-07/schema#')
+            schema_version = schema.get(Constants.D_SCHEMA, 'http://json-schema.org/draft-07/schema#')
             governance_model = schema.get(Constants.X_GOVERNANCE_MODEL, 'LOCAL')
             governance_authorities = schema.get(Constants.X_GOVERNANCE_AUTHORITIES, Constants.DEFAULT_AUTHORITY)
             data_record = {
@@ -1217,25 +1340,6 @@ class OsduSchemaComposer(object):
         Utility.save_json(self.entity_dependencies, path, sort_keys=True)  # save
 
     @staticmethod
-    def __entity_from_pattern(pattern):
-        if Constants.SURROGATE_KEY in pattern:
-            pattern = pattern.replace(Constants.SURROGATE_KEY, '').replace(')$', '$')  # get rid of surrogate key term
-        parts = pattern.replace(Constants.SRN_NAMESPACE_PREFIX_P + ':', '').split(Constants.SLASH_SEPARATOR)
-        if len(parts) >= 2:
-            group = parts[0]
-            if group in [Constants.ANY_GROUP_PATTERN, Constants.ANY_PATTERN]:
-                group = Constants.ANY_GROUP
-            entities = parts[1]
-            if '|' in entities:
-                entities = entities.split(':')[0].replace('(', '').replace(')', '').split('|')
-            elif entities.startswith(Constants.ANY_ENTITY_PATTERN):
-                entities = [Constants.ANY_OBJECT]
-            elif ':' in entities:
-                entities = [entities.split(':')[0]]
-            return group, entities
-        return None, None
-
-    @staticmethod
     def __get_group_from_entity(entity: str):
         if os.path.isfile(entity):
             return os.path.basename(os.path.dirname(entity))
@@ -1246,6 +1350,14 @@ class OsduSchemaComposer(object):
             return os.path.basename(os.path.dirname(path))
         return None
 
+    def __add_super_classes(self):
+        for value in Constants.ABSTRACTIONS.values():
+            self.entity_dependencies[Constants.WILDCARD + value] = {'dependencies': [],
+                                                                    'inherited_from': [],
+                                                                    'relations': [],
+                                                                    'entity_name': value,
+                                                                    'group': Constants.ABSTRACT}
+
     def __chase_dependencies(self) -> bool:
         if self.entity_info.entity_version().startswith(Constants.SKIP_THIS):
             return True
@@ -1253,6 +1365,7 @@ class OsduSchemaComposer(object):
         my_relations = list()
         self.__process(self.raw_schema, my_dependencies, my_relations, self.entity_info.entity_type)
         self.entity_dependencies[self.entity_info.entity_version()] = {'dependencies': my_dependencies,
+                                                                       'inherited_from': self.inherited_from,
                                                                        'relations': my_relations,
                                                                        'entity_name': self.entity_info.entity_type,
                                                                        'group': self.entity_info.group_type}
@@ -1266,7 +1379,7 @@ class OsduSchemaComposer(object):
     def __process(self, raw, my_dependencies, my_relations, root='root', array=False):
         cardinality = '1'
         if array:
-            cardinality = '*'
+            cardinality = Constants.CARDINALITY_MANY
         if isinstance(raw, dict):
             if Constants.D_REF in raw:
                 self.__process_d_ref(cardinality, my_dependencies, my_relations, raw, root)
@@ -1311,15 +1424,15 @@ class OsduSchemaComposer(object):
         if typ is None or typ != Constants.STRING:
             Logger.log_error_or_warning('Error: missing or non-string type for entity {}, relation property {}.'.format(
                 self.entity_info.entity_type, root))
-        group, entities = self.__entity_from_pattern(raw[Constants.PATTERN])
-        if group is None and entities is None:
+        groups, entities = Constants.unpack_pattern(raw[Constants.PATTERN])
+        if len(groups) == 0 and len(entities) == 0:
             Logger.error_abort(
                 'Error: relationship pattern for {} does not resolve: {}'.format(root, raw[Constants.PATTERN]))
-        if not isinstance(entities, list):  # it is either None or a list
-            entities = []
-        for entity in entities:
+        for i in range(0, len(entities)):
+            entity = entities[i]
+            group = groups[i]
             path_check = Utility.get_authoring_path(entity, False)
-            if path_check is None and entity != Constants.ANY_OBJECT:
+            if path_check is None and (entity != Constants.ANY_OBJECT and Constants.ANY_ENTITY_PATTERN not in entity):
                 Logger.log_error_or_warning(
                     'Error on entity {}, property {}: target entity {} is not defined as schema.'.format(
                         self.entity_info.entity_type, root, entity))
@@ -1336,12 +1449,21 @@ class OsduSchemaComposer(object):
             if group is not None:
                 if entity not in my_dependencies:
                     my_dependencies.append(entity)
+                    self.__update_inherited_from(entity)
                 name = root
                 my_relations.append(
                     {'name': name, 'targetGroup': group, 'targetEntity': entity, Constants.TYPE: 'composition',
                      'cardinality': cardinality})
             else:
                 Logger.error_abort('Error: incorrect schema inclusion reference format: {}.'.format(value))
+
+    def __update_inherited_from(self, entity: str):
+        et = entity.split('.')[0]
+        version = entity.replace(et + '.', '')
+        inherited = Constants.ABSTRACTIONS.get(et)
+        if inherited and inherited not in self.inherited_from:
+            kind = '{}:{}:{}:{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS, et, version)
+            self.inherited_from.append({'name': inherited, 'kind': kind})
 
     @staticmethod
     def __is_array(value):
@@ -1486,7 +1608,11 @@ class OsduSchemaComposer(object):
         examples = [
             '40dDEB359BF82F91b5d647AdBF4A8CA7',  # MD5 checksum
             'namespace:workspace/Workspace:UniqueName-7a7584f2-9a23-5109-b9cd-fa6817d00aa7:911338',  # wildcard pattern
+            'namespace:master-data/SomeProject:UniqueName$%&:',
+            'namespace:master-data/SomeSurvey:UniqueName$%&:',
+            'namespace:work-product-component/SomeActivity:UniqueName$%&:',
             'authority:namespace:SomeEntity:2.7.112',  # Kind
+            'authority:namespace:some-group.SomeEntity:2.7.112',  # Kind
             'YES', 'NO', 'PLANNED', 'ACTUAL', 'TOPDOWN', 'BOTTOMUP', 'OPENHOLE', 'CASEDHOLE', 'CEMENTEDHOLE',
             'REGULAR', 'DISCRETE', 'SOURCE',
             'some.body@organisation.net',  # email as in acl
@@ -1608,27 +1734,19 @@ class OsduSchemaComposer(object):
     @staticmethod
     def __create_relationship_decoration(pattern: str):
         decoration = None
-        group, entities = OsduSchemaComposer.__entity_from_pattern(pattern)
-        if group is not None or entities is not None:
+        groups, entities = Constants.unpack_pattern(pattern)
+        if len(groups) > 0 and len(entities) > 0:
             decoration = list()
-            element = dict()
-            if group is not None:
-                OsduSchemaComposer.__create_group_decoration(group, element, decoration)
-            if entities is not None:  # and entities != Constants.ANY_OBJECT:
-                for entity in entities:
+            for i, entity in enumerate(entities):  # the arrays have the same length
+                element = dict()
+                group_type = groups[i]
+                if group_type != Constants.ANY_GROUP:
+                    element[Constants.GROUP_TYPE_LABEL] = group_type
                     if entity != Constants.ANY_OBJECT:
                         element[Constants.ENTITY_TYPE_LABEL] = entity
-                        decoration.append(copy.deepcopy(element))
+                if len(element) > 0:
+                    decoration.append(copy.deepcopy(element))
         return decoration
-
-    @staticmethod
-    def __create_group_decoration(group, element, decoration):
-        if '|' in group:
-            groups = group.replace('(', '').replace(')', '').split('|')
-            for g in groups:
-                decoration.append({Constants.GROUP_TYPE_LABEL: g})
-        else:
-            element[Constants.GROUP_TYPE_LABEL] = group
 
     def __create_authoring_manifest_records(self):
         group_type_names = ['master-data', 'reference-data', 'file', 'work-product', 'work-product-component']
