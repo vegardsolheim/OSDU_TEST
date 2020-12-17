@@ -1,0 +1,64 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<error>> Red
+    packageStyle rectangle
+}
+package "AbstractAnyRecordMasterData.1.0.0 Entity" <<rectangle>>
+{
+   abstract class "AbstractAnyRecordMasterData" <<abstract>>
+   note top of "AbstractAnyRecordMasterData" : Class evaluated\nin this E-R diagram
+   abstract class "AbstractAccessControlList" <<abstract>>
+   abstract class "AbstractLegalTags" <<abstract>>
+   abstract class "AbstractLegalParentList" <<abstract>>
+   abstract class "AbstractMetaItem" <<abstract>>
+   class "UnitOfMeasure" <<reference-data>>
+   "AbstractMetaItem" --> "1" "UnitOfMeasure" : "unitOfMeasureID"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   class "CoordinateReferenceSystem" <<reference-data>>
+   "AbstractMetaItem" --> "1" "CoordinateReferenceSystem" : "coordinateReferenceSystemID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   class "CoordinateTransformation" <<reference-data>>
+   "CoordinateReferenceSystem" --> "1" "CoordinateTransformation" : "TransformationID"
+   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations.TransformationID"
+   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
+   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   "AbstractAnyRecordMasterData" *-- "1" "AbstractAccessControlList" : "acl"
+   "AbstractAnyRecordMasterData" *-- "1" "AbstractLegalTags" : "legal"
+   class "OSDURegion" <<reference-data>>
+   "AbstractAnyRecordMasterData" --> "1" "OSDURegion" : "resourceHomeRegionID"
+   "AbstractAnyRecordMasterData" --> "*" "OSDURegion" : "resourceHostRegionIDs"
+   class "ResourceCurationStatus" <<reference-data>>
+   "AbstractAnyRecordMasterData" --> "1" "ResourceCurationStatus" : "resourceCurationStatus"
+   class "ResourceLifecycleStatus" <<reference-data>>
+   "AbstractAnyRecordMasterData" --> "1" "ResourceLifecycleStatus" : "resourceLifecycleStatus"
+   class "ResourceSecurityClassification" <<reference-data>>
+   "AbstractAnyRecordMasterData" --> "1" "ResourceSecurityClassification" : "resourceSecurityClassification"
+   "AbstractAnyRecordMasterData" *-- "1" "AbstractLegalParentList" : "ancestry"
+   "AbstractAnyRecordMasterData" *-- "*" "AbstractMetaItem" : "meta"
+   class "ExistenceKind" <<reference-data>>
+   "AbstractAnyRecordMasterData" --> "1" "ExistenceKind" : "existenceKind"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<abstract>>
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\nto many
+   class ReferenceEntity << reference-data >>
+   WorkProductComponent --> "1" ReferenceEntity: Named relationship\nto one
+}
+@enduml

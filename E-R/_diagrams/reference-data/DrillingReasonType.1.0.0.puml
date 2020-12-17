@@ -9,7 +9,7 @@ skinparam class {
 }
 package "DrillingReasonType.1.0.0 Entity" <<rectangle>>
 {
-   class "DrillingReasonType" <<reference-value>>
+   class "DrillingReasonType" <<reference-data>>
    note top of "DrillingReasonType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

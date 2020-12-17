@@ -5,6 +5,7 @@
 
 # AbstractAnyCrsFeatureCollection 
 A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude/Easting/Westing/X first, followed by Latitude/Northing/Southing/Y, optionally height as third coordinate.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractAnyCrsFeatureCollection:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractAnyCrsFeatureCollection.1.0.0](../../Authoring/abstract/AbstractAnyCrsFeatureCollection.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractAnyCrsFeatureCollection.1.0.0](../../Generated/abstract/AbstractAnyCrsFeatureCollection.1.0.0.json)
  
@@ -14,48 +15,49 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
  
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
-type| |enum string|required|Type|(No description)|AnyCrsFeatureCollection|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsFeatureCollection
-CoordinateReferenceSystemID &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)| |string|optional|Coordinate Reference System ID|The CRS reference into the CoordinateReferenceSystem catalog.|^srn:&lt;namespace&gt;:reference-data\/CoordinateReferenceSystem:[^:]+:[0-9]*$ &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|srn:<namespace>:reference-data/CoordinateReferenceSystem:BoundCRS.SLB.32021.15851:
-VerticalCoordinateReferenceSystemID &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)| |string|optional|Vertical Coordinate Reference System ID|The explicit VerticalCRS reference into the CoordinateReferenceSystem catalog. This property stays empty for 2D geometries. Absent or empty values for 3D geometries mean the context may be provided by a CompoundCRS in 'CoordinateReferenceSystemID' or implicitly EPSG:5714 MSL height|^srn:&lt;namespace&gt;:reference-data\/CoordinateReferenceSystem:[^:]+:[0-9]*$ &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|srn:<namespace>:reference-data/CoordinateReferenceSystem:VerticalCRS.EPSG.5773:
+type| |enum string|required|Type|(No description)|<code>AnyCrsFeatureCollection</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsFeatureCollection
+CoordinateReferenceSystemID &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)| |string|optional|Coordinate Reference System ID|The CRS reference into the CoordinateReferenceSystem catalog.|<code>^[\w\-\.]+:reference-data\/CoordinateReferenceSystem:.+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|namespace:reference-data/CoordinateReferenceSystem:BoundCRS.SLB.32021.15851:
+VerticalCoordinateReferenceSystemID &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)| |string|optional|Vertical Coordinate Reference System ID|The explicit VerticalCRS reference into the CoordinateReferenceSystem catalog. This property stays empty for 2D geometries. Absent or empty values for 3D geometries mean the context may be provided by a CompoundCRS in 'CoordinateReferenceSystemID' or implicitly EPSG:5714 MSL height|<code>^[\w\-\.]+:reference-data\/CoordinateReferenceSystem:.+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|namespace:reference-data/CoordinateReferenceSystem:VerticalCRS.EPSG.5773:
 persistableReferenceCRS| |string|required|CRS Reference|The CRS reference as persistableReference string. If populated, the CoordinateReferenceSystemID takes precedence.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|{"lateBoundCRS":{"wkt":"PROJCS[\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\",GEOGCS[\"GCS_North_American_1927\",DATUM[\"D_North_American_1927\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Lambert_Conformal_Conic\"],PARAMETER[\"False_Easting\",2000000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-100.5],PARAMETER[\"Standard_Parallel_1\",46.1833333333333],PARAMETER[\"Standard_Parallel_2\",47.4833333333333],PARAMETER[\"Latitude_Of_Origin\",45.6666666666667],UNIT[\"Foot_US\",0.304800609601219],AUTHORITY[\"EPSG\",32021]]","ver":"PE_10_3_1","name":"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302","authCode":{"auth":"EPSG","code":"32021"},"type":"LBC"},"singleCT":{"wkt":"GEOGTRAN[\"NAD_1927_To_WGS_1984_79_CONUS\",GEOGCS[\"GCS_North_American_1927\",DATUM[\"D_North_American_1927\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON\"],PARAMETER[\"Dataset_conus\",0.0],AUTHORITY[\"EPSG\",15851]]","ver":"PE_10_3_1","name":"NAD_1927_To_WGS_1984_79_CONUS","authCode":{"auth":"EPSG","code":"15851"},"type":"ST"},"ver":"PE_10_3_1","name":"NAD27 * OGP-Usa Conus / North Dakota South [32021,15851]","authCode":{"auth":"SLB","code":"32021079"},"type":"EBC"}
 persistableReferenceVerticalCRS| |string|optional|Vertical CRS Reference|The VerticalCRS reference as persistableReference string. If populated, the VerticalCoordinateReferenceSystemID takes precedence. The property is null or empty for 2D geometries. For 3D geometries and absent or null persistableReferenceVerticalCRS the vertical CRS is either provided via persistableReferenceCRS's CompoundCRS or it is implicitly defined as EPSG:5714 MSL height.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|{"authCode":{"auth":"EPSG","code":"5773"},"type":"LBC","ver":"PE_10_3_1","name":"EGM96_Geoid","wkt":"VERTCS[\"EGM96_Geoid\",VDATUM[\"EGM96_Geoid\"],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"Meter\",1.0],AUTHORITY[\"EPSG\",5773]]"}
 persistableReferenceUnitZ| |string|optional|Z-Unit Reference|The unit of measure for the Z-axis (only for 3-dimensional coordinates, where the CRS does not describe the vertical unit). Note that the direction is upwards positive, i.e. Z means height.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|{"scaleOffset":{"scale":1.0,"offset":0.0},"symbol":"m","baseMeasurement":{"ancestry":"Length","type":"UM"},"type":"USO"}
-features[].type| |enum string|required|Type|(No description)|AnyCrsFeature|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsFeature
-features[].geometry.type|oneOf[1]|enum string|required|Type|(No description)|AnyCrsPoint|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsPoint
+features[].type| |enum string|required|Type|(No description)|<code>AnyCrsFeature</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsFeature
+features[].properties|oneOf[1]|object|required|Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+features[].geometry.type|oneOf[1]|enum string|required|Type|(No description)|<code>AnyCrsPoint</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsPoint
 features[].geometry.coordinates[]|oneOf[1]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.bbox[]|oneOf[1]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.type|oneOf[2]|enum string|required|Type|(No description)|AnyCrsLineString|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsLineString
+features[].geometry.type|oneOf[2]|enum string|required|Type|(No description)|<code>AnyCrsLineString</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsLineString
 features[].geometry.coordinates[][]|oneOf[2]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.bbox[]|oneOf[2]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.type|oneOf[3]|enum string|required|Type|(No description)|AnyCrsPolygon|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsPolygon
+features[].geometry.type|oneOf[3]|enum string|required|Type|(No description)|<code>AnyCrsPolygon</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsPolygon
 features[].geometry.coordinates[][][]|oneOf[3]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.bbox[]|oneOf[3]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.type|oneOf[4]|enum string|required|Type|(No description)|AnyCrsMultiPoint|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsMultiPoint
+features[].geometry.type|oneOf[4]|enum string|required|Type|(No description)|<code>AnyCrsMultiPoint</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsMultiPoint
 features[].geometry.coordinates[][]|oneOf[4]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.bbox[]|oneOf[4]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.type|oneOf[5]|enum string|required|Type|(No description)|AnyCrsMultiLineString|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsMultiLineString
+features[].geometry.type|oneOf[5]|enum string|required|Type|(No description)|<code>AnyCrsMultiLineString</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsMultiLineString
 features[].geometry.coordinates[][][]|oneOf[5]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.bbox[]|oneOf[5]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.type|oneOf[6]|enum string|required|Type|(No description)|AnyCrsMultiPolygon|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsMultiPolygon
+features[].geometry.type|oneOf[6]|enum string|required|Type|(No description)|<code>AnyCrsMultiPolygon</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsMultiPolygon
 features[].geometry.coordinates[][][][]|oneOf[6]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.bbox[]|oneOf[6]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.type|oneOf[7]|enum string|required|Type|(No description)|AnyCrsGeometryCollection|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsGeometryCollection
-features[].geometry.geometries[].type|oneOf[7] oneOf[0]|enum string|required|Type|(No description)|AnyCrsPoint|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsPoint
+features[].geometry.type|oneOf[7]|enum string|required|Type|(No description)|<code>AnyCrsGeometryCollection</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsGeometryCollection
+features[].geometry.geometries[].type|oneOf[7] oneOf[0]|enum string|required|Type|(No description)|<code>AnyCrsPoint</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsPoint
 features[].geometry.geometries[].coordinates[]|oneOf[7] oneOf[0]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[0]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.geometries[].type|oneOf[7] oneOf[1]|enum string|required|Type|(No description)|AnyCrsLineString|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsLineString
+features[].geometry.geometries[].type|oneOf[7] oneOf[1]|enum string|required|Type|(No description)|<code>AnyCrsLineString</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsLineString
 features[].geometry.geometries[].coordinates[][]|oneOf[7] oneOf[1]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[1]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.geometries[].type|oneOf[7] oneOf[2]|enum string|required|Type|(No description)|AnyCrsPolygon|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsPolygon
+features[].geometry.geometries[].type|oneOf[7] oneOf[2]|enum string|required|Type|(No description)|<code>AnyCrsPolygon</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsPolygon
 features[].geometry.geometries[].coordinates[][][]|oneOf[7] oneOf[2]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[2]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.geometries[].type|oneOf[7] oneOf[3]|enum string|required|Type|(No description)|AnyCrsMultiPoint|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsMultiPoint
+features[].geometry.geometries[].type|oneOf[7] oneOf[3]|enum string|required|Type|(No description)|<code>AnyCrsMultiPoint</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsMultiPoint
 features[].geometry.geometries[].coordinates[][]|oneOf[7] oneOf[3]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[3]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.geometries[].type|oneOf[7] oneOf[4]|enum string|required|Type|(No description)|AnyCrsMultiLineString|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsMultiLineString
+features[].geometry.geometries[].type|oneOf[7] oneOf[4]|enum string|required|Type|(No description)|<code>AnyCrsMultiLineString</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsMultiLineString
 features[].geometry.geometries[].coordinates[][][]|oneOf[7] oneOf[4]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[4]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.geometries[].type|oneOf[7] oneOf[5]|enum string|required|Type|(No description)|AnyCrsMultiPolygon|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsMultiPolygon
+features[].geometry.geometries[].type|oneOf[7] oneOf[5]|enum string|required|Type|(No description)|<code>AnyCrsMultiPolygon</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|AnyCrsMultiPolygon
 features[].geometry.geometries[].coordinates[][][][]|oneOf[7] oneOf[5]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[5]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.bbox[]|oneOf[7]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
@@ -77,6 +79,27 @@ included by | [AbstractSpatialLocation.1.0.0](AbstractSpatialLocation.1.0.0.md) 
 # E-R Diagram AbstractAnyCrsFeatureCollection
  
 ![AbstractAnyCrsFeatureCollection.1.0.0](../_diagrams/abstract/AbstractAnyCrsFeatureCollection.1.0.0.png)
+ 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# About the Report
+ 
+The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
+```
+{
+  "PropertyBlock": {
+    "NestedProperty": "Value"
+  }
+}
+```
+This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
+The documentation of the `PropertyBlock` object will appear in _italic_.
+ 
+Arrays are indicated in "Cumulative Name" by `[]`.
+ 
+In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
  
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

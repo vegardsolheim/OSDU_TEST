@@ -20,7 +20,7 @@
               "SeismicLineGeometryID": {
                 "type": "string",
                 "description": "Reference to a 2D processing geometry associated with a particular seismic line used in interpretation.  Multiple datasets may refer to this geometry and support the interpretation.",
-                "pattern": "^srn:<namespace>:work-product-component\\/SeismicLineGeometry:[^:]+:[0-9]*$"
+                "pattern": "^[\\w\\-\\.]+:work-product-component\\/SeismicLineGeometry:.+:[0-9]*$"
               },
               "SeismicLineName": {
                 "type": "string",

@@ -18,7 +18,7 @@
         "ParentID": {
           "type": "string",
           "description": "Resource ID of the parent geometry type in a two-level hierarchy (only one deep permitted).",
-          "pattern": "^srn:<namespace>:reference-data\\/SeismicGeometryType:[^:]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\/SeismicGeometryType:.+:[0-9]*$"
         }
       }
     }

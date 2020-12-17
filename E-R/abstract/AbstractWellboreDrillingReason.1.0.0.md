@@ -5,6 +5,7 @@
 
 # AbstractWellboreDrillingReason 
 Purpose for drilling a wellbore, which often is an indication of the level of risk.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWellboreDrillingReason:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractWellboreDrillingReason.1.0.0](../../Authoring/abstract/AbstractWellboreDrillingReason.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractWellboreDrillingReason.1.0.0](../../Generated/abstract/AbstractWellboreDrillingReason.1.0.0.json)
  
@@ -14,7 +15,7 @@ Purpose for drilling a wellbore, which often is an indication of the level of ri
  
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
-DrillingReasonTypeID &rarr; [DrillingReasonType](../reference-data/DrillingReasonType.1.0.0.md)| |string|optional|Drilling Reason Type Id|Identifier of the drilling reason type for the corresponding time period.|^srn:&lt;namespace&gt;:reference-data\/DrillingReasonType:[^:]+:[0-9]*$ &rarr; [DrillingReasonType](../reference-data/DrillingReasonType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+DrillingReasonTypeID &rarr; [DrillingReasonType](../reference-data/DrillingReasonType.1.0.0.md)| |string|optional|Drilling Reason Type Id|Identifier of the drilling reason type for the corresponding time period.|<code>^[\w\-\.]+:reference-data\/DrillingReasonType:.+:[0-9]*$</code> &rarr; [DrillingReasonType](../reference-data/DrillingReasonType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the event becomes effective.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the event is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
  
@@ -33,6 +34,27 @@ included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | DrillingReaso
 # E-R Diagram AbstractWellboreDrillingReason
  
 ![AbstractWellboreDrillingReason.1.0.0](../_diagrams/abstract/AbstractWellboreDrillingReason.1.0.0.png)
+ 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# About the Report
+ 
+The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
+```
+{
+  "PropertyBlock": {
+    "NestedProperty": "Value"
+  }
+}
+```
+This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
+The documentation of the `PropertyBlock` object will appear in _italic_.
+ 
+Arrays are indicated in "Cumulative Name" by `[]`.
+ 
+In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
  
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

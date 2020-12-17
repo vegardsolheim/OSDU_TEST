@@ -9,7 +9,7 @@ skinparam class {
 }
 package "TubularComponentPinBoxType.1.0.0 Entity" <<rectangle>>
 {
-   class "TubularComponentPinBoxType" <<reference-value>>
+   class "TubularComponentPinBoxType" <<reference-data>>
    note top of "TubularComponentPinBoxType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

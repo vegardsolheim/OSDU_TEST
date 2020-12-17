@@ -9,7 +9,7 @@ skinparam class {
 }
 package "ObligationType.1.0.0 Entity" <<rectangle>>
 {
-   class "ObligationType" <<reference-value>>
+   class "ObligationType" <<reference-data>>
    note top of "ObligationType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

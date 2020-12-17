@@ -2,6 +2,7 @@
   "x-osdu-license": "Copyright 2020, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
   "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractFacility.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
+  "x-osdu-schema-source": "osdu:wks:AbstractFacility:1.0.0",
   "title": "AbstractFacility",
   "description": "",
   "type": "object",
@@ -13,7 +14,13 @@
     "FacilityTypeID": {
       "description": "The definition of a kind of capability to perform a business function or a service.",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/FacilityType:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/FacilityType:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "FacilityType"
+        }
+      ]
     },
     "FacilityOperator": {
       "description": "The history of operator organizations of the facility.",
@@ -23,19 +30,39 @@
       }
     },
     "InitialOperatorID": {
-      "description": "A reference to a FacilityOperator array object ('FacilityOperatorID') that corresponds to the first historical operator of this facility. If dates are complete and accurate for every object in FacilityOperator array, InitialOperatorID should correspond to the FacilityOperator array object with the minimum EffectiveDateTime.",
+      "description": "A initial operator organization ID; the organization ID may also be found in the FacilityOperatorOrganisationID of the FacilityOperator array providing the actual dates.",
       "type": "string",
-      "title": "Initial Operator ID"
+      "title": "Initial Operator ID",
+      "pattern": "^[\\w\\-\\.]+:master-data\\/Organisation:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "master-data",
+          "EntityType": "Organisation"
+        }
+      ]
     },
     "CurrentOperatorID": {
-      "description": "A reference to a FacilityOperator array object ('FacilityOperatorID') that corresponds to the operator of this facility at the present time. If dates are complete and accurate for every object in FacilityOperator array, CurrentOperatorID should correspond to the FacilityOperator array object with no TerminationDateTime.",
+      "description": "The current operator organization ID; the organization ID may also be found in the FacilityOperatorOrganisationID of the FacilityOperator array providing the actual dates.",
       "type": "string",
-      "title": "Current Operator ID"
+      "title": "Current Operator ID",
+      "pattern": "^[\\w\\-\\.]+:master-data\\/Organisation:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "master-data",
+          "EntityType": "Organisation"
+        }
+      ]
     },
     "DataSourceOrganisationID": {
       "description": "The main source of the header information.",
       "type": "string",
-      "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:master-data\\/Organisation:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "master-data",
+          "EntityType": "Organisation"
+        }
+      ]
     },
     "SpatialLocation": {
       "description": "The spatial location information such as coordinates,CRS information.",
@@ -54,7 +81,13 @@
     "OperatingEnvironmentID": {
       "description": "Identifies the Facility's general location as being onshore vs. offshore.",
       "type": "string",
-      "pattern": "^srn:<namespace>:reference-data\\/OperatingEnvironment:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/OperatingEnvironment:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "OperatingEnvironment"
+        }
+      ]
     },
     "FacilityName": {
       "description": "Name of the Facility.",

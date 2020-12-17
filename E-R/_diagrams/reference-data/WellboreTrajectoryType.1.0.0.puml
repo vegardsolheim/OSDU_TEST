@@ -9,7 +9,7 @@ skinparam class {
 }
 package "WellboreTrajectoryType.1.0.0 Entity" <<rectangle>>
 {
-   class "WellboreTrajectoryType" <<reference-value>>
+   class "WellboreTrajectoryType" <<reference-data>>
    note top of "WellboreTrajectoryType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

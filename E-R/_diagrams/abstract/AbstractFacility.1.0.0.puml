@@ -76,6 +76,8 @@ package "AbstractFacility.1.0.0 Entity" <<rectangle>>
    abstract class "AbstractFacilitySpecification" <<abstract>>
    "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
    "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperator"
+   "AbstractFacility" --> "1" "Organisation" : "InitialOperatorID"
+   "AbstractFacility" --> "1" "Organisation" : "CurrentOperatorID"
    "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
    "AbstractFacility" *-- "*" "AbstractSpatialLocation" : "SpatialLocation"
    "AbstractFacility" *-- "*" "AbstractGeoContext" : "GeoContexts"

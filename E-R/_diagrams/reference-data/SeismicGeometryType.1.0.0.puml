@@ -9,7 +9,7 @@ skinparam class {
 }
 package "SeismicGeometryType.1.0.0 Entity" <<rectangle>>
 {
-   class "SeismicGeometryType" <<reference-value>>
+   class "SeismicGeometryType" <<reference-data>>
    note top of "SeismicGeometryType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

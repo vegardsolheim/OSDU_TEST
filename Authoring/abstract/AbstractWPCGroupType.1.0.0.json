@@ -2,7 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractWPCGroupType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractWPCGroupType",
-  "description": "Generic reference object containing the universal grouptype properties of a Work Product Component for inclusion in data type specific Work Product Component objects",
+  "description": "Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects",
   "type": "object",
   "properties": {
     "Files": {
@@ -10,7 +10,7 @@
       "items": {
         "description": "The SRN which identifies this OSDU File resource.",
         "type": "string",
-        "pattern": "^srn:<namespace>:file\\/File:[^:]+:[0-9]*$"
+        "pattern": "^[\\w\\-\\.]+:file\\/[\\w\\-\\.]+:.+:[0-9]*$"
       }
     },
     "Artefacts": {
@@ -22,17 +22,17 @@
           "RoleID": {
             "description": "The SRN of this artefact's role.",
             "type": "string",
-            "pattern": "^srn:<namespace>:reference-data\\/ArtefactRole:[^:]+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:reference-data\\/ArtefactRole:.+:[0-9]*$"
           },
-          "ResourceTypeID": {
-            "description": "The SRN of the artefact's resource type.",
+          "ResourceKind": {
+            "description": "The kind or schema ID of the artefact. Resolvable with the Schema Service.",
             "type": "string",
-            "pattern": "^srn:<namespace>:file\\/File:[^:]+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$"
           },
           "ResourceID": {
             "description": "The SRN which identifies this OSDU Artefact resource.",
             "type": "string",
-            "pattern": "^srn:<namespace>:file\\/File:[^:]+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:file\\/[\\w\\-\\.]+:.+:[0-9]*$"
           }
         }
       }

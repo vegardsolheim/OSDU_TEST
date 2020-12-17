@@ -9,7 +9,7 @@ skinparam class {
 }
 package "QualitativeSpatialAccuracyType.1.0.0 Entity" <<rectangle>>
 {
-   class "QualitativeSpatialAccuracyType" <<reference-value>>
+   class "QualitativeSpatialAccuracyType" <<reference-data>>
    note top of "QualitativeSpatialAccuracyType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

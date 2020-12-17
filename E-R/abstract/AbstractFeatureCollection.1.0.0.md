@@ -5,6 +5,7 @@
 
 # GeoJSON FeatureCollection 
 GeoJSON feature collection as originally published in https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude first, followed by Latitude, optionally height above MSL (EPSG:5714) as third coordinate.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFeatureCollection:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractFeatureCollection.1.0.0](../../Authoring/abstract/AbstractFeatureCollection.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFeatureCollection.1.0.0](../../Generated/abstract/AbstractFeatureCollection.1.0.0.json)
  
@@ -14,43 +15,44 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
  
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
-type| |enum string|required|Type|(No description)|FeatureCollection|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|FeatureCollection
-features[].type| |enum string|required|Type|(No description)|Feature|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|Feature
-features[].geometry.type|oneOf[1]|enum string|required|Type|(No description)|Point|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|Point
+type| |enum string|required|Type|(No description)|<code>FeatureCollection</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|FeatureCollection
+features[].type| |enum string|required|Type|(No description)|<code>Feature</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|Feature
+features[].properties|oneOf[1]|object|required|Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+features[].geometry.type|oneOf[1]|enum string|required|Type|(No description)|<code>Point</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|Point
 features[].geometry.coordinates[]|oneOf[1]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.bbox[]|oneOf[1]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.type|oneOf[2]|enum string|required|Type|(No description)|LineString|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|LineString
+features[].geometry.type|oneOf[2]|enum string|required|Type|(No description)|<code>LineString</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|LineString
 features[].geometry.coordinates[][]|oneOf[2]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.bbox[]|oneOf[2]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.type|oneOf[3]|enum string|required|Type|(No description)|Polygon|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|Polygon
+features[].geometry.type|oneOf[3]|enum string|required|Type|(No description)|<code>Polygon</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|Polygon
 features[].geometry.coordinates[][][]|oneOf[3]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.bbox[]|oneOf[3]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.type|oneOf[4]|enum string|required|Type|(No description)|MultiPoint|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|MultiPoint
+features[].geometry.type|oneOf[4]|enum string|required|Type|(No description)|<code>MultiPoint</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|MultiPoint
 features[].geometry.coordinates[][]|oneOf[4]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.bbox[]|oneOf[4]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.type|oneOf[5]|enum string|required|Type|(No description)|MultiLineString|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|MultiLineString
+features[].geometry.type|oneOf[5]|enum string|required|Type|(No description)|<code>MultiLineString</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|MultiLineString
 features[].geometry.coordinates[][][]|oneOf[5]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.bbox[]|oneOf[5]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.type|oneOf[6]|enum string|required|Type|(No description)|MultiPolygon|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|MultiPolygon
+features[].geometry.type|oneOf[6]|enum string|required|Type|(No description)|<code>MultiPolygon</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|MultiPolygon
 features[].geometry.coordinates[][][][]|oneOf[6]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.bbox[]|oneOf[6]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.type|oneOf[7]|enum string|required|Type|(No description)|GeometryCollection|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|GeometryCollection
-features[].geometry.geometries[].type|oneOf[7] oneOf[0]|enum string|required|Type|(No description)|Point|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|Point
+features[].geometry.type|oneOf[7]|enum string|required|Type|(No description)|<code>GeometryCollection</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|GeometryCollection
+features[].geometry.geometries[].type|oneOf[7] oneOf[0]|enum string|required|Type|(No description)|<code>Point</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|Point
 features[].geometry.geometries[].coordinates[]|oneOf[7] oneOf[0]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[0]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.geometries[].type|oneOf[7] oneOf[1]|enum string|required|Type|(No description)|LineString|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|LineString
+features[].geometry.geometries[].type|oneOf[7] oneOf[1]|enum string|required|Type|(No description)|<code>LineString</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|LineString
 features[].geometry.geometries[].coordinates[][]|oneOf[7] oneOf[1]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[1]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.geometries[].type|oneOf[7] oneOf[2]|enum string|required|Type|(No description)|Polygon|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|Polygon
+features[].geometry.geometries[].type|oneOf[7] oneOf[2]|enum string|required|Type|(No description)|<code>Polygon</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|Polygon
 features[].geometry.geometries[].coordinates[][][]|oneOf[7] oneOf[2]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[2]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.geometries[].type|oneOf[7] oneOf[3]|enum string|required|Type|(No description)|MultiPoint|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|MultiPoint
+features[].geometry.geometries[].type|oneOf[7] oneOf[3]|enum string|required|Type|(No description)|<code>MultiPoint</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|MultiPoint
 features[].geometry.geometries[].coordinates[][]|oneOf[7] oneOf[3]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[3]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.geometries[].type|oneOf[7] oneOf[4]|enum string|required|Type|(No description)|MultiLineString|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|MultiLineString
+features[].geometry.geometries[].type|oneOf[7] oneOf[4]|enum string|required|Type|(No description)|<code>MultiLineString</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|MultiLineString
 features[].geometry.geometries[].coordinates[][][]|oneOf[7] oneOf[4]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[4]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-features[].geometry.geometries[].type|oneOf[7] oneOf[5]|enum string|required|Type|(No description)|MultiPolygon|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|MultiPolygon
+features[].geometry.geometries[].type|oneOf[7] oneOf[5]|enum string|required|Type|(No description)|<code>MultiPolygon</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|MultiPolygon
 features[].geometry.geometries[].coordinates[][][][]|oneOf[7] oneOf[5]|number|required|Coordinates|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[5]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 features[].geometry.bbox[]|oneOf[7]|number|optional|Bbox|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
@@ -72,6 +74,27 @@ included by | [AbstractSpatialLocation.1.0.0](AbstractSpatialLocation.1.0.0.md) 
 # E-R Diagram GeoJSON FeatureCollection
  
 ![AbstractFeatureCollection.1.0.0](../_diagrams/abstract/AbstractFeatureCollection.1.0.0.png)
+ 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# About the Report
+ 
+The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
+```
+{
+  "PropertyBlock": {
+    "NestedProperty": "Value"
+  }
+}
+```
+This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
+The documentation of the `PropertyBlock` object will appear in _italic_.
+ 
+Arrays are indicated in "Cumulative Name" by `[]`.
+ 
+In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
  
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

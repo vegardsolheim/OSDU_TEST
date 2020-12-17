@@ -9,7 +9,7 @@ skinparam class {
 }
 package "AnisotropyType.1.0.0 Entity" <<rectangle>>
 {
-   class "AnisotropyType" <<reference-value>>
+   class "AnisotropyType" <<reference-data>>
    note top of "AnisotropyType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

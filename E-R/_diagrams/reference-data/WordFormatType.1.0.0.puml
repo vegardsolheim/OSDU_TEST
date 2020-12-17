@@ -9,7 +9,7 @@ skinparam class {
 }
 package "WordFormatType.1.0.0 Entity" <<rectangle>>
 {
-   class "WordFormatType" <<reference-value>>
+   class "WordFormatType" <<reference-data>>
    note top of "WordFormatType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

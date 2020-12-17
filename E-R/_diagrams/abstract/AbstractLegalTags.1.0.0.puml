@@ -11,8 +11,6 @@ package "AbstractLegalTags.1.0.0 Entity" <<rectangle>>
 {
    abstract class "AbstractLegalTags" <<abstract>>
    note top of "AbstractLegalTags" : Class evaluated\nin this E-R diagram
-   class "LegalStatus" <<reference-data>>
-   "AbstractLegalTags" --> "1" "LegalStatus" : "status"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>

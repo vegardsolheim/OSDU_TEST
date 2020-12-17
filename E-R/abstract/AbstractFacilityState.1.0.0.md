@@ -5,6 +5,7 @@
 
 # AbstractFacilityState 
 The life cycle status of a facility at some point in time.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacilityState:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractFacilityState.1.0.0](../../Authoring/abstract/AbstractFacilityState.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFacilityState.1.0.0](../../Generated/abstract/AbstractFacilityState.1.0.0.json)
  
@@ -16,7 +17,7 @@ Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Forma
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
 EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the facility state becomes effective.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the facility state is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-FacilityStateTypeID &rarr; [FacilityStateType](../reference-data/FacilityStateType.1.0.0.md)| |string|optional|Facility State Type Id|The facility life cycle state from planning to abandonment.|^srn:&lt;namespace&gt;:reference-data\/FacilityStateType:[^:]+:[0-9]*$ &rarr; [FacilityStateType](../reference-data/FacilityStateType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+FacilityStateTypeID &rarr; [FacilityStateType](../reference-data/FacilityStateType.1.0.0.md)| |string|optional|Facility State Type Id|The facility life cycle state from planning to abandonment.|<code>^[\w\-\.]+:reference-data\/FacilityStateType:.+:[0-9]*$</code> &rarr; [FacilityStateType](../reference-data/FacilityStateType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -33,6 +34,27 @@ included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityStat
 # E-R Diagram AbstractFacilityState
  
 ![AbstractFacilityState.1.0.0](../_diagrams/abstract/AbstractFacilityState.1.0.0.png)
+ 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# About the Report
+ 
+The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
+```
+{
+  "PropertyBlock": {
+    "NestedProperty": "Value"
+  }
+}
+```
+This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
+The documentation of the `PropertyBlock` object will appear in _italic_.
+ 
+Arrays are indicated in "Cumulative Name" by `[]`.
+ 
+In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
  
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

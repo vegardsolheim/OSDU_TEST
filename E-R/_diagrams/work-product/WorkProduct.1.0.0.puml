@@ -36,11 +36,12 @@ package "WorkProduct.1.0.0 Entity" <<rectangle>>
    "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
    "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "AsIngestedCoordinates"
    "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   class "AnyObject" <<any-group-type>>
-   "WorkProduct" --> "*" "AnyObject" : "Components"
+   class "work-product-component/AnyObject" <<work-product-component>>
+   "WorkProduct" --> "*" "work-product-component/AnyObject" : "Components"
    "WorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
    "WorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
-   "WorkProduct" --> "*" "AnyObject" : "LineageAssertions.ID"
+   class "any-group-type/AnyObject" <<any-group-type>>
+   "WorkProduct" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    class MasterDataEntity <<master-data>>
