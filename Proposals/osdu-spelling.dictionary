@@ -5,6 +5,7 @@
 4d
 8bit
 affine
+annums
 aou
 autotracked
 azr
@@ -29,9 +30,11 @@ crosslines
 crosswell
 crsid
 curation
+datetime
 datums
 ddmmyyyy
 deconvolution
+denormalized
 discoverability
 discretization
 discretized
@@ -46,6 +49,7 @@ ed50
 endian
 endianness
 energistics
+enumerations
 epsg
 esri
 favored
@@ -67,6 +71,7 @@ https
 iaxis
 incompliant
 increment
+indexable
 inline
 inlines
 int32
@@ -87,6 +92,7 @@ modeler
 modeling
 monikers
 mudline
+mutualizing
 mwd
 nad27
 namespace
@@ -116,8 +122,11 @@ prestack
 proj
 projjson
 prototyped
+pvt
+pwls
 regex
 reprojected
+resqml
 rev2
 rop
 rulebase
@@ -136,6 +145,7 @@ superclass
 timestamp
 totco
 transect
+triangulated
 trilinear
 tti
 tubulars
@@ -143,6 +153,7 @@ tvd
 tvdss
 twt
 uad
+uid
 uint
 underbalance
 unitless
@@ -176,6 +187,7 @@ wlbr
 workflows
 www
 xline
+yyyy
 z0
 za
 θ

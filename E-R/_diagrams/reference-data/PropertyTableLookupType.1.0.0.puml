@@ -9,7 +9,7 @@ skinparam class {
 }
 package "PropertyTableLookupType.1.0.0 Entity" <<rectangle>>
 {
-   class "PropertyTableLookupType" <<reference-value>>
+   class "PropertyTableLookupType" <<reference-data>>
    note top of "PropertyTableLookupType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>

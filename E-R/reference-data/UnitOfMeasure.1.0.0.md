@@ -200,6 +200,7 @@ referred to by | [AbstractFacilitySpecification.1.0.0](../abstract/AbstractFacil
 referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalMeasurementUnitOfMeasureID | one
 referred to by | [AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) | unitOfMeasureID | one
 referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | ProjectSpecification.UnitOfMeasureID | many (as array)
+referred to by | [AbstractProperty.1.0.0](../work-product-component/AbstractProperty.1.0.0.md) | UnitOfMeasureID | one
 referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | HorizontalAxisUnitID | one
 referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | VerticalAxisUnitID | one
 referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | SeismicDomainUOM | one

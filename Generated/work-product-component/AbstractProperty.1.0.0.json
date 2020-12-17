@@ -1,109 +1,306 @@
 {
   "x-osdu-license": "Copyright 2020, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
-  "x-osdu-review-status": "NOT APPROVED!",
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/AbstractProperty.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "Reservoir Property",
+  "x-osdu-schema-source": "osdu:wks:work-product-component.AbstractProperty:1.0.0",
+  "title": "AbstractProperty",
   "description": "The reservoir property representation record, derived from the RESQML AbstractProperty. In RESQML, all subsurface or surface values tied to specific topological locations (or IndexableElements) in a model are carried by any concrete data object that derives from abstract property (contained in the properties package) attached to one or more representations. A representation can have several properties and provides the indexable elements for these lists of values (for more information see IndexableElement).",
   "type": "object",
-  "allOf": [
-    {
-      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+  "properties": {
+    "id": {
+      "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
+      "title": "Entity ID",
+      "type": "string",
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\/[\\w\\-\\.]+:.+$",
+      "example": "namespace:work-product-component/AbstractProperty:093c9a4b-d214-5546-9f97-a7e683ad9f96"
     },
-    {
-      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    "kind": {
+      "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
+      "title": "Entity Kind",
+      "type": "string",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
+      "example": "osdu:wks:work-product-component.AbstractProperty:1.0.0"
     },
-    {
-      "type": "object",
-      "properties": {
-        "PropertyTopologyID": {
-          "type": "string",
-          "title": "PropertyTopologyID",
-          "description": "The srn of the topology the property refers to (WPC srn)"
+    "version": {
+      "description": "The version number of this OSDU resource; set by the framework.",
+      "title": "Version Number",
+      "type": "integer",
+      "format": "int64",
+      "example": 1562066009929332
+    },
+    "acl": {
+      "description": "The access control tags associated with this entity.",
+      "title": "Access Control List",
+      "$ref": "../abstract/AbstractAccessControlList.1.0.0.json"
+    },
+    "legal": {
+      "description": "The entity's legal tags and compliance status. The actual contents associated with the legal tags is managed by the Compliance Service.",
+      "title": "Legal Tags",
+      "$ref": "../abstract/AbstractLegalTags.1.0.0.json"
+    },
+    "resourceHomeRegionID": {
+      "description": "The name of the home [cloud environment] region for this OSDU resource object.",
+      "title": "Resource Home Region ID",
+      "type": "string",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/OSDURegion:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "OSDURegion"
+        }
+      ]
+    },
+    "resourceHostRegionIDs": {
+      "description": "The name of the host [cloud environment] region(s) for this OSDU resource object.",
+      "title": "Resource Host Region ID",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[\\w\\-\\.]+:reference-data\\/OSDURegion:.+:[0-9]*$",
+        "x-osdu-relationship": [
+          {
+            "GroupType": "reference-data",
+            "EntityType": "OSDURegion"
+          }
+        ]
+      }
+    },
+    "resourceObjectCreationDateTime": {
+      "description": "Timestamp of the time at which Version 1 of this OSDU resource object was originated.",
+      "title": "Resource Object Creation DateTime",
+      "type": "string",
+      "format": "date-time"
+    },
+    "resourceVersionCreationDateTime": {
+      "description": "Timestamp of the time when the current version of this resource entered the OSDU.",
+      "title": "Resource Version Creation DateTime",
+      "type": "string",
+      "format": "date-time"
+    },
+    "resourceCurationStatus": {
+      "description": "Describes the current Curation status.",
+      "title": "Resource Curation Status",
+      "type": "string",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/ResourceCurationStatus:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "ResourceCurationStatus"
+        }
+      ]
+    },
+    "resourceLifecycleStatus": {
+      "description": "Describes the current Resource Lifecycle status.",
+      "title": "Resource Lifecycle Status",
+      "type": "string",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/ResourceLifecycleStatus:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "ResourceLifecycleStatus"
+        }
+      ]
+    },
+    "resourceSecurityClassification": {
+      "description": "Classifies the security level of the resource.",
+      "title": "Resource Security Classification",
+      "type": "string",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/ResourceSecurityClassification:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "ResourceSecurityClassification"
+        }
+      ]
+    },
+    "ancestry": {
+      "description": "The links to data, which constitute the inputs.",
+      "title": "Ancestry",
+      "$ref": "../abstract/AbstractLegalParentList.1.0.0.json"
+    },
+    "meta": {
+      "description": "The Frame of Reference meta data section linking the named properties to self-contained definitions.",
+      "title": "Frame of Reference Meta Data",
+      "type": "array",
+      "items": {
+        "$ref": "../abstract/AbstractMetaItem.1.0.0.json"
+      }
+    },
+    "source": {
+      "description": "The entity that produced the record, or from which it is received; could be an organization, agency, system, internal team, or individual. For informational purposes only, the list of sources is not governed.",
+      "title": "Data Source",
+      "type": "string"
+    },
+    "existenceKind": {
+      "description": "Where does this data resource sit in the cradle-to-grave span of its existence?",
+      "title": "Existence Kind",
+      "type": "string",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/ExistenceKind:.+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "ExistenceKind"
+        }
+      ]
+    },
+    "data": {
+      "allOf": [
+        {
+          "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
         },
-        "IndexableElementID": {
-          "type": "string",
-          "title": "IndexableElementID",
-          "description": "Indexable elements are used to link property values and geometry to a representation - for instance a property could be attached to a flow grid's cell or face, or to a Triangulated surface's point",
-          "pattern": "^srn:<namespace>:reference-data\\/IndexableElement:[^:]+:[0-9]*$"
+        {
+          "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
         },
-        "CategoryID": {
-          "type": "string",
-          "title": "CategoryID",
-          "description": "The category the property belongs to. It can be either discrete, categorical, Continuous, Comment or a Boolean",
-          "pattern": "^srn:<namespace>:reference-data\\/PropertyCategory:[^:]+:[0-9]*$"
-        },
-        "MaxValue": {
-          "type": "number",
-          "title": "MaxValue",
-          "description": "Maximum value of the Property"
-        },
-        "MeanValue": {
-          "type": "number",
-          "title": "MeanValue",
-          "description": "Mean value of the Property"
-        },
-        "MinValue": {
-          "type": "number",
-          "title": "MinValue",
-          "description": "Min value of the Property"
-        },
-        "StdDeviation": {
-          "type": "number",
-          "title": "StdDeviation",
-          "description": "Standard deviation value of the Property"
-        },
-        "UnitOfMeasureID": {
-          "type": "string",
-          "title": "PropertyUnit",
-          "description": "Unit of Measure of the property",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
-        },
-        "ClassificationTableID": {
-          "type": "string",
-          "title": "ClassificationTableID",
-          "description": "The srn of the Classification table associated to a categorical property. Can be based on a defined dictionary of rock types",
-          "pattern": "^srn:<namespace>:work-product-component\\/ClassificationTable:[^:]+:[0-9]*$"
-        },
-        "PropertyTypeID": {
-          "type": "string",
-          "title": "PropertyTypeID",
-          "description": "A description of a property name relative to a standard definition. For example, you may specify if the property kind is abstract, the dictionary in which the property is unique, and the representative unit of measure. Property Kind Name provides global semantics about the meaning of the property values (for example, porosity, permeability, saturation, etc",
-          "pattern": "^srn:<namespace>:reference-data\\/PropertyType:[^:]+:[0-9]*$"
-        },
-        "RealizationIndices": {
-          "type": "array",
-          "title": "RealizationIndices",
-          "description": "Optional element indicating the realization index (metadata). Used if the property is the result of a multi-realization process.",
-          "items": {}
-        },
-        "FacetID": {
-          "type": "array",
-          "title": "FacetID",
-          "description": "Ordered array with: FacetType, FacetRole, both calling specific references\n\nFacetType: Enumerations of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics). \n\nFacetRole: Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as \"maximum\", \"minimum\" which apply to a lot of different property types.",
-          "items": {
-            "type": "string",
-            "pattern": "^srn:<namespace>:reference-data\\/FacetType:[^:]+:[0-9]*$"
+        {
+          "type": "object",
+          "properties": {
+            "PropertyTopologyID": {
+              "type": "string",
+              "title": "PropertyTopologyID",
+              "description": "The srn of the topology the property refers to (WPC srn)"
+            },
+            "IndexableElementID": {
+              "type": "string",
+              "title": "IndexableElementID",
+              "description": "Indexable elements are used to link property values and geometry to a representation - for instance a property could be attached to a flow grid's cell or face, or to a Triangulated surface's point",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\/IndexableElement:.+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "IndexableElement"
+                }
+              ]
+            },
+            "CategoryID": {
+              "type": "string",
+              "title": "CategoryID",
+              "description": "The category the property belongs to. It can be either discrete, categorical, Continuous, Comment or a Boolean",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\/PropertyCategory:.+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "PropertyCategory"
+                }
+              ]
+            },
+            "MaxValue": {
+              "type": "number",
+              "title": "MaxValue",
+              "description": "Maximum value of the Property"
+            },
+            "MeanValue": {
+              "type": "number",
+              "title": "MeanValue",
+              "description": "Mean value of the Property"
+            },
+            "MinValue": {
+              "type": "number",
+              "title": "MinValue",
+              "description": "Min value of the Property"
+            },
+            "StdDeviation": {
+              "type": "number",
+              "title": "StdDeviation",
+              "description": "Standard deviation value of the Property"
+            },
+            "UnitOfMeasureID": {
+              "type": "string",
+              "title": "PropertyUnit",
+              "description": "Unit of Measure of the property",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitOfMeasure:.+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "UnitOfMeasure"
+                }
+              ]
+            },
+            "ClassificationTableID": {
+              "type": "string",
+              "title": "ClassificationTableID",
+              "description": "The srn of the Classification table associated to a categorical property. Can be based on a defined dictionary of rock types",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\/ClassificationTable:.+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "work-product-component",
+                  "EntityType": "ClassificationTable"
+                }
+              ]
+            },
+            "PropertyTypeID": {
+              "type": "string",
+              "title": "PropertyTypeID",
+              "description": "A description of a property name relative to a standard definition. For example, you may specify if the property kind is abstract, the dictionary in which the property is unique, and the representative unit of measure. Property Kind Name provides global semantics about the meaning of the property values (for example, porosity, permeability, saturation, etc",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\/PropertyType:.+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "PropertyType"
+                }
+              ]
+            },
+            "RealizationIndices": {
+              "type": "array",
+              "title": "RealizationIndices",
+              "description": "Optional element indicating the realization index (metadata). Used if the property is the result of a multi-realization process.",
+              "items": {}
+            },
+            "FacetID": {
+              "type": "array",
+              "title": "FacetID",
+              "description": "Ordered array with: FacetType, FacetRole, both calling specific references\n\nFacetType: Enumerations of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics). \n\nFacetRole: Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as \"maximum\", \"minimum\" which apply to a lot of different property types.",
+              "items": {
+                "type": "string",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\/FacetType:.+:[0-9]*$",
+                "x-osdu-relationship": [
+                  {
+                    "GroupType": "reference-data",
+                    "EntityType": "FacetType"
+                  }
+                ]
+              }
+            },
+            "TimeValues": {
+              "type": "array",
+              "title": "TimeValues",
+              "description": "Always present when attached to time values, even when time values defined through time series (array of date-times). If the property is attached to a time-series object, denormalized array of time to ease search",
+              "items": {}
+            },
+            "TimeIndices": {
+              "type": "number",
+              "title": "TimeIndices",
+              "description": "When using time series, allow to associate a single stamp to the property, if not present the property contains all time stamps of the time series."
+            },
+            "TimeSeriesID": {
+              "type": "string",
+              "title": "TimeSeriesID",
+              "description": "Time series the property is associated to (srn)",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\/TimeSeries:.+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "work-product-component",
+                  "EntityType": "TimeSeries"
+                }
+              ]
+            }
           }
         },
-        "TimeValues": {
-          "type": "array",
-          "title": "TimeValues",
-          "description": "Always present when attached to time values, even when time values defined through time series (array of date-times). If the property is attached to a time-series object, denormalized array of time to ease search",
-          "items": {}
-        },
-        "TimeIndices": {
-          "type": "number",
-          "title": "TimeIndices",
-          "description": "When using time series, allow to associate a single stamp to the property, if not present the property contains all time stamps of the time series."
-        },
-        "TimeSeriesID": {
-          "type": "string",
-          "title": "TimeSeriesID",
-          "description": "Time series the property is associated to (srn)",
-          "pattern": "^srn:<namespace>:work-product-component\\/TimeSeries:[^:]+:[0-9]*$"
+        {
+          "type": "object",
+          "properties": {
+            "ExtensionProperties": {
+              "type": "object"
+            }
+          }
         }
-      }
+      ]
     }
-  ]
+  },
+  "required": [
+    "kind",
+    "acl",
+    "legal"
+  ],
+  "additionalProperties": false,
+  "x-osdu-review-status": "NOT APPROVED!"
 }

@@ -61,6 +61,8 @@ included by | [DocumentType.1.0.0](../reference-data/DocumentType.1.0.0.md) | al
 included by | [DrillingReasonType.1.0.0](../reference-data/DrillingReasonType.1.0.0.md) | allOf | one
 included by | [EncodingFormatType.1.0.0](../reference-data/EncodingFormatType.1.0.0.md) | allOf | one
 included by | [ExistenceKind.1.0.0](../reference-data/ExistenceKind.1.0.0.md) | allOf | one
+included by | [FacetRole.1.0.0](../reference-data/FacetRole.1.0.0.md) | allOf | one
+included by | [FacetType.1.0.0](../reference-data/FacetType.1.0.0.md) | allOf | one
 included by | [FacilityEventType.1.0.0](../reference-data/FacilityEventType.1.0.0.md) | allOf | one
 included by | [FacilityStateType.1.0.0](../reference-data/FacilityStateType.1.0.0.md) | allOf | one
 included by | [FacilityType.1.0.0](../reference-data/FacilityType.1.0.0.md) | allOf | one
@@ -68,6 +70,7 @@ included by | [FeatureType.1.0.0](../reference-data/FeatureType.1.0.0.md) | allO
 included by | [GeoPoliticalEntityType.1.0.0](../reference-data/GeoPoliticalEntityType.1.0.0.md) | allOf | one
 included by | [GeologicalFormation.1.0.0](../reference-data/GeologicalFormation.1.0.0.md) | allOf | one
 included by | [HeaderKeyName.1.0.0](../reference-data/HeaderKeyName.1.0.0.md) | allOf | one
+included by | [IndexableElement.1.0.0](../reference-data/IndexableElement.1.0.0.md) | allOf | one
 included by | [InterpolationMethod.1.0.0](../reference-data/InterpolationMethod.1.0.0.md) | allOf | one
 included by | [LegalStatus.1.0.0](../reference-data/LegalStatus.1.0.0.md) | allOf | one
 included by | [LicenseState.1.0.0](../reference-data/LicenseState.1.0.0.md) | allOf | one
@@ -100,8 +103,10 @@ included by | [PlayType.1.0.0](../reference-data/PlayType.1.0.0.md) | allOf | on
 included by | [ProcessingParameterType.1.0.0](../reference-data/ProcessingParameterType.1.0.0.md) | allOf | one
 included by | [ProjectRole.1.0.0](../reference-data/ProjectRole.1.0.0.md) | allOf | one
 included by | [ProjectStateType.1.0.0](../reference-data/ProjectStateType.1.0.0.md) | allOf | one
+included by | [PropertyCategory.1.0.0](../reference-data/PropertyCategory.1.0.0.md) | allOf | one
 included by | [PropertyFieldRepresentationType.1.0.0](../reference-data/PropertyFieldRepresentationType.1.0.0.md) | allOf | one
 included by | [PropertyNameType.1.0.0](../reference-data/PropertyNameType.1.0.0.md) | allOf | one
+included by | [PropertyTableLookupType.1.0.0](../reference-data/PropertyTableLookupType.1.0.0.md) | allOf | one
 included by | [PropertyType.1.0.0](../reference-data/PropertyType.1.0.0.md) | allOf | one
 included by | [ProspectType.1.0.0](../reference-data/ProspectType.1.0.0.md) | allOf | one
 included by | [QualitativeSpatialAccuracyType.1.0.0](../reference-data/QualitativeSpatialAccuracyType.1.0.0.md) | allOf | one

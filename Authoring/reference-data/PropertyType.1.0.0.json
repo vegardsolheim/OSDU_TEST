@@ -2,7 +2,7 @@
   "x-osdu-review-status": "NOT APPROVED!",
   "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
-    "srn:osdu:reference-data/Organisation:Energistics"
+    "namespace:reference-data/Organisation:Energistics"
   ],
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/PropertyType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
@@ -20,7 +20,7 @@
           "type": "string",
           "title": "Parent Property Type",
           "description": "Relationship to the parent PropertyType. The root PropertyType is called 'property' and refers to itself as parent.",
-          "pattern": "^srn:<namespace>:reference-data\\/PropertyType:[^:]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\/PropertyType:.+:[0-9]*$"
         },
         "ParentName": {
           "type": "string",
@@ -32,7 +32,7 @@
           "type": "string",
           "title": "Unit Quantity ID",
           "description": "The relationship to a UnitQuantity, which connects to frame of reference conversion.",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitQuantity:[^:]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitQuantity:.+:[0-9]*$"
         }
       },
       "required": [

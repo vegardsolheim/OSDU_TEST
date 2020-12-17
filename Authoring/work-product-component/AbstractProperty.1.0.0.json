@@ -24,13 +24,13 @@
           "type": "string",
           "title": "IndexableElementID",
           "description": "Indexable elements are used to link property values and geometry to a representation - for instance a property could be attached to a flow grid's cell or face, or to a Triangulated surface's point",
-          "pattern": "^srn:<namespace>:reference-data\\/IndexableElement:[^:]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\/IndexableElement:.+:[0-9]*$"
         },
         "CategoryID": {
           "type": "string",
           "title": "CategoryID",
           "description": "The category the property belongs to. It can be either discrete, categorical, Continuous, Comment or a Boolean",
-          "pattern": "^srn:<namespace>:reference-data\\/PropertyCategory:[^:]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\/PropertyCategory:.+:[0-9]*$"
         },
         "MaxValue": {
           "type": "number",
@@ -56,19 +56,19 @@
           "type": "string",
           "title": "PropertyUnit",
           "description": "Unit of Measure of the property",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitOfMeasure:.+:[0-9]*$"
         },
         "ClassificationTableID": {
           "type": "string",
           "title": "ClassificationTableID",
           "description": "The srn of the Classification table associated to a categorical property. Can be based on a defined dictionary of rock types",
-          "pattern": "^srn:<namespace>:work-product-component\\/ClassificationTable:[^:]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\/ClassificationTable:.+:[0-9]*$"
         },
         "PropertyTypeID": {
           "type": "string",
           "title": "PropertyTypeID",
           "description": "A description of a property name relative to a standard definition. For example, you may specify if the property kind is abstract, the dictionary in which the property is unique, and the representative unit of measure. Property Kind Name provides global semantics about the meaning of the property values (for example, porosity, permeability, saturation, etc",
-          "pattern": "^srn:<namespace>:reference-data\\/PropertyType:[^:]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\/PropertyType:.+:[0-9]*$"
         },
         "RealizationIndices": {
           "type": "array",
@@ -82,7 +82,7 @@
           "description": "Ordered array with: FacetType, FacetRole, both calling specific references\n\nFacetType: Enumerations of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics). \n\nFacetRole: Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as \"maximum\", \"minimum\" which apply to a lot of different property types.",
           "items": {
             "type": "string",
-            "pattern": "^srn:<namespace>:reference-data\\/FacetType:[^:]+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:reference-data\\/FacetType:.+:[0-9]*$"
           }
         },
         "TimeValues": {
@@ -100,7 +100,7 @@
           "type": "string",
           "title": "TimeSeriesID",
           "description": "Time series the property is associated to (srn)",
-          "pattern": "^srn:<namespace>:work-product-component\\/TimeSeries:[^:]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\/TimeSeries:.+:[0-9]*$"
         }
       }
     }

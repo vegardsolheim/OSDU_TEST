@@ -71,6 +71,8 @@ LineageAssertions[].LineageRelationshipType &rarr; [LineageRelationshipType](../
 
 Usage Kind|Target Entity|Target Property|Cardinality
 -----|-----|-----|-----
+included by | [AbstractProperty.1.0.0](../work-product-component/AbstractProperty.1.0.0.md) | allOf | one
+included by | [ClassificationTable.1.0.0](../work-product-component/ClassificationTable.1.0.0.md) | allOf | one
 included by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | allOf | one
 included by | [Document.1.0.0](../work-product-component/Document.1.0.0.md) | allOf | one
 included by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | allOf | one
@@ -80,6 +82,7 @@ included by | [SeismicBinGrid.1.0.0](../work-product-component/SeismicBinGrid.1.
 included by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | allOf | one
 included by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | allOf | one
 included by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | allOf | one
+included by | [TimeSeries.1.0.0](../work-product-component/TimeSeries.1.0.0.md) | allOf | one
 included by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | allOf | one
 included by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | allOf | one
 included by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | allOf | one
