@@ -173,6 +173,10 @@ referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssemb
 referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | ParentWellboreID | one
 referred to by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | ParentWellboreID | one
 referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | WellboreID | one
+referred to by | [WellboreCompletion.1.0.0](WellboreCompletion.1.0.0.md) | WellboreCompletionID | one
+referred to by | [WellboreCompletion.1.0.0](WellboreCompletion.1.0.0.md) | WellboreID | one
+referred to by | [WellboreContactIntervalSet.1.0.0](../work-product-component/WellboreContactIntervalSet.1.0.0.md) | WellboreID | one
+referred to by | [WellboreIntersectionSet.1.0.0](../work-product-component/WellboreIntersectionSet.1.0.0.md) | WellboreID | one
 referred to by | [WellboreMarker.1.0.0](../work-product-component/WellboreMarker.1.0.0.md) | WellboreID | one
 referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | WellboreID | one
  

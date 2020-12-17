@@ -1,0 +1,31 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreIntersectionSet.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WellboreIntersectionSet",
+  "description": "This work product component is meant to display an array of ranges within a Wellbore that intersects different stratigraphic intervals (ie Formation, a Reservoir, a Zone, a Reservoir-Zone or other defined stratigraphic unit.) Wellbore Intersections are derivatives of Markers and other Wellbore Construction",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellboreID": {
+          "type": "string",
+          "title": "Wellbore",
+          "description": "Business natural key or code of the Wellbore to which this record belongs",
+          "x-osdu-skip-indexing": true,
+          "pattern": "^[\\w\\-\\.]+:master-data\\/Wellbore:.+:[0-9]*$"
+        }
+      },
+      "required": [
+        "WellboreID"
+      ]
+    }
+  ]
+}

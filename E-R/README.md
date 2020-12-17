@@ -59,7 +59,10 @@
 * [SeismicAcquisitionProject.1.0.0](master-data/SeismicAcquisitionProject.1.0.0.md)
 * [SeismicProcessingProject.1.0.0](master-data/SeismicProcessingProject.1.0.0.md)
 * [Well.1.0.0](master-data/Well.1.0.0.md)
+* [WellReportingStream.2.0.0](master-data/WellReportingStream.2.0.0.md)
 * [Wellbore.1.0.0](master-data/Wellbore.1.0.0.md)
+* [WellboreCompletion.1.0.0](master-data/WellboreCompletion.1.0.0.md)
+* [WellheadStream.1.0.0](master-data/WellheadStream.1.0.0.md)
 ## "reference-data" Schemas
 * [ActivityType.1.0.0](reference-data/ActivityType.1.0.0.md)
 * [ActualIndicatorType.1.0.0](reference-data/ActualIndicatorType.1.0.0.md)
@@ -191,6 +194,8 @@
 * [TubularUmbilical.1.0.0](work-product-component/TubularUmbilical.1.0.0.md)
 * [VelocityModeling.1.0.0](work-product-component/VelocityModeling.1.0.0.md)
 * [WellLog.1.0.0](work-product-component/WellLog.1.0.0.md)
+* [WellboreContactIntervalSet.1.0.0](work-product-component/WellboreContactIntervalSet.1.0.0.md)
+* [WellboreIntersectionSet.1.0.0](work-product-component/WellboreIntersectionSet.1.0.0.md)
 * [WellboreMarker.1.0.0](work-product-component/WellboreMarker.1.0.0.md)
 * [WellboreTrajectory.1.0.0](work-product-component/WellboreTrajectory.1.0.0.md)
 ## "work-product" Schemas

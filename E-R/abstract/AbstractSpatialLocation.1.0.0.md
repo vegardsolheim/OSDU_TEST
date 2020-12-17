@@ -46,6 +46,8 @@ included by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineG
 included by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | LiveTraceOutline | one
 included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | ProjectedBottomHoleLocation | one
 included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | GeographicBottomHoleLocation | one
+included by | [WellboreCompletion.1.0.0](../master-data/WellboreCompletion.1.0.0.md) | TopSpatialLocation | many (as array)
+included by | [WellboreCompletion.1.0.0](../master-data/WellboreCompletion.1.0.0.md) | BottomSpatialLocation | many (as array)
 included by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | SpatialPoint | one
 included by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | SpatialArea | one
  

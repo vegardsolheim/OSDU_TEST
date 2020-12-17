@@ -136,6 +136,7 @@ Usage Kind|Target Entity|Target Property|Cardinality
 -----|-----|-----|-----
 referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | WellID | one
 referred to by | [Wellbore.1.0.0](Wellbore.1.0.0.md) | WellID | one
+referred to by | [WellheadStream.1.0.0](WellheadStream.1.0.0.md) | WellID | one
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

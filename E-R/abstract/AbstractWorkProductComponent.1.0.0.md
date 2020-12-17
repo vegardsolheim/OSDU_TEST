@@ -85,6 +85,8 @@ included by | [TubularComponent.1.0.0](../work-product-component/TubularComponen
 included by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | allOf | one
 included by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | allOf | one
 included by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | allOf | one
+included by | [WellboreContactIntervalSet.1.0.0](../work-product-component/WellboreContactIntervalSet.1.0.0.md) | allOf | one
+included by | [WellboreIntersectionSet.1.0.0](../work-product-component/WellboreIntersectionSet.1.0.0.md) | allOf | one
 included by | [WellboreMarker.1.0.0](../work-product-component/WellboreMarker.1.0.0.md) | allOf | one
 included by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | allOf | one
  

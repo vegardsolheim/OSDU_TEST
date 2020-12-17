@@ -1,0 +1,98 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/WellboreCompletion.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WellboreCompletion",
+  "description": "A group of one or more Wellbore Contact Intervals that functions as a unit to produce or inject fluids. A Wellbore Completion must be capable of isolating a fluid flow for continuous measurement.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractFacility.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellboreCompletionID": {
+          "type": "string",
+          "title": "WellboreCompletionID",
+          "description": "Business natural key or code of the WellboreCompletion to which this record belongs",
+          "example": "OSDU",
+          "pattern": "^[\\w\\-\\.]+:master-data\\/Wellbore:.+:[0-9]*$"
+        },
+        "WellboreID": {
+          "type": "string",
+          "title": "WellboreID",
+          "description": "Business natural key or code of the Wellbore to which this record belongs",
+          "example": "OSDU",
+          "pattern": "^[\\w\\-\\.]+:master-data\\/Wellbore:.+:[0-9]*$"
+        },
+        "SequenceNumber": {
+          "type": "number",
+          "title": "SequenceNumber",
+          "description": "The sequential number assigned to a Wellbore Completion in the order it is created in the Wellbore.",
+          "example": "PPDM"
+        },
+        "WellboreContactIntervals": {
+          "type": "array",
+          "title": "WellboreContactIntervals",
+          "description": "An array of WellboreContactIntervals related to this WellboreCompletion",
+          "example": "PPDM",
+          "items": {}
+        },
+        "ExistenceKind": {
+          "type": "string",
+          "title": "ExistenceKind",
+          "description": "A reference value that describes the state of existence in the lifecycle of the entity. For example: Planned, Predicted, Required, Simulated, and Actual.",
+          "example": "OSDU",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\/ExistenceKind:.+:[0-9]*$"
+        },
+        "TopMeasuredDepth": {
+          "type": "number",
+          "title": "TopMeasuredDepth",
+          "description": "The actual measurement along the Wellbore path measured as the drill bit goes from the reference point to the topmost point closest to the Well Origin (kickoff point) of the Wellbore Completion.",
+          "example": "PPDM"
+        },
+        "BottomMeasuredDepth": {
+          "type": "number",
+          "title": "BottomMeasuredDepth",
+          "description": "The actual measurement along the Wellbore path measured as the drill bit goes from the reference point to the bottommost point furthest from the Well Origin (end/terminating) point of the Wellbore Completion.",
+          "example": "PPDM"
+        },
+        "TopTrueVerticalDepth": {
+          "type": "number",
+          "title": "TopTrueVerticalDepth",
+          "description": "The difference in elevation between the reference point and the measured depth of the top/kickoff point of the Wellbore Completion.",
+          "example": "PPDM"
+        },
+        "BottomTrueVerticalDepth": {
+          "type": "number",
+          "title": "BottomTrueVerticalDepth",
+          "description": "The difference in elevation between the reference point and the measured depth of the bottom/end point of the Wellbore Completion.",
+          "example": "PPDM"
+        },
+        "DepthVerticalDatum": {
+          "type": "number",
+          "title": "DepthVerticalDatum",
+          "description": "The reference point from which the Depth, or elevation was measured for the entity.",
+          "example": "PPDM"
+        },
+        "TopSpatialLocation": {
+          "type": "array",
+          "title": "TopLatitude",
+          "description": "The angular distance of the top/start point of this Wellbore Completion in decimal degrees, north or south of the equator.  A positive number indicates a north latitude.",
+          "items": {
+            "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json"
+          }
+        },
+        "BottomSpatialLocation": {
+          "type": "array",
+          "title": "TopLongitude",
+          "description": "The  angular distance of the top/start point of this Wellbore Completion in decimal degrees, east or west of the prime meridian of the geodetic datum.",
+          "items": {
+            "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json"
+          }
+        }
+      }
+    }
+  ]
+}

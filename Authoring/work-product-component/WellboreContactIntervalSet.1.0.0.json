@@ -1,0 +1,42 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreContactIntervalSet.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WellboreContactIntervalSet",
+  "description": "This work product component is meant to display an array of ranges within a Wellbore that is in contact with one or more reservoirs for the purpose of injection, production or service.\u00a0 WellboreContactIntervalSets are a derivative of other Work Product Components related to Geologist interpretation and Well Completion activities (planned or actual).",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellboreID": {
+          "type": "string",
+          "title": "Wellbore",
+          "description": "Business natural key or code of the Wellbore to which this record belongs",
+          "example": "OSDU",
+          "x-osdu-skip-indexing": true,
+          "pattern": "^[\\w\\-\\.]+:master-data\\/Wellbore:.+:[0-9]*$"
+        },
+        "WellboreContactIntervals": {
+          "type": "array",
+          "title": "WellboreContactIntervals",
+          "description": "This represents a set of Wellbore Intersections associated with the Wellbore",
+          "x-osdu-skip-indexing": true,
+          "items": {
+            "type": "object"
+          }
+        }
+      },
+      "required": [
+        "WellboreID",
+        "WellboreContactIntervals"
+      ]
+    }
+  ]
+}
