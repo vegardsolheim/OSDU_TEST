@@ -154,7 +154,11 @@
                 "description": "The SRN which identifies this OSDU Work Product Component resource.",
                 "type": "string",
                 "pattern": "^[\\w\\-\\.]+:work-product-component\\/[\\w\\-\\.]+:.+:[0-9]*$",
-                "x-osdu-relationship": []
+                "x-osdu-relationship": [
+                  {
+                    "GroupType": "work-product-component"
+                  }
+                ]
               }
             },
             "IsExtendedLoad": {
@@ -264,5 +268,6 @@
     "acl",
     "legal"
   ],
-  "additionalProperties": false
+  "additionalProperties": false,
+  "x-osdu-inheriting-from-kind": []
 }

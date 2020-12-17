@@ -4,12 +4,21 @@ skinparam class {
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
     BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<Survey>> LightSkyBlue
     packageStyle rectangle
 }
 package "TubularAssembly.1.0.0 Entity" <<rectangle>>
 {
-   class "TubularAssembly" <<work-product-component>>
+abstract class "Abstraction of WorkProductComponent" <<WorkProductComponent>>
+"Abstraction of WorkProductComponent" <|-- "TubularAssembly"
+class "TubularAssembly" <<work-product-component>>
    note top of "TubularAssembly" : Class evaluated\nin this E-R diagram
    abstract class "AbstractWPCGroupType" <<abstract>>
    class "file/AnyObject" <<file>>
@@ -134,14 +143,17 @@ package "TubularAssembly.1.0.0 Entity" <<rectangle>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   class "TubularAssembly" <<work-product-component>>
    "TubularAssembly" --> "1" "TubularAssembly" : "ParentAssemblyID"
    class "StringClass" <<reference-data>>
    "TubularAssembly" --> "1" "StringClass" : "StringClassID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
+   abstract class "Super Type" <<Abstraction>>
    class MasterDataEntity <<master-data>>
    class WorkProductComponent <<work-product-component>>
    abstract class AbstractEntity <<abstract>>
+   "Super Type" <|-- MasterDataEntity
    MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
    WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
    MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one

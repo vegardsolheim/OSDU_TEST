@@ -674,5 +674,11 @@
   "x-osdu-governance-authorities": [
     "None"
   ],
-  "x-osdu-governance-model": "LOCAL"
+  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-inheriting-from-kind": [
+    {
+      "name": "ReferenceType",
+      "kind": "osdu:wks:AbstractReferenceType:1.0.0"
+    }
+  ]
 }

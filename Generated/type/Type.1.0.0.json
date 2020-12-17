@@ -234,5 +234,6 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-governance-model": "OPEN"
+  "x-osdu-governance-model": "OPEN",
+  "x-osdu-inheriting-from-kind": []
 }

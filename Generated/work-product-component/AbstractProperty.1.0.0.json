@@ -251,11 +251,15 @@
               "description": "Ordered array with: FacetType, FacetRole, both calling specific references\n\nFacetType: Enumerations of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics). \n\nFacetRole: Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as \"maximum\", \"minimum\" which apply to a lot of different property types.",
               "items": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\/FacetType:.+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:(reference-data\\/FacetType|reference-data\\/FacetRole):.+:[0-9]*$",
                 "x-osdu-relationship": [
                   {
                     "GroupType": "reference-data",
                     "EntityType": "FacetType"
+                  },
+                  {
+                    "GroupType": "reference-data",
+                    "EntityType": "FacetRole"
                   }
                 ]
               }
@@ -302,5 +306,11 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "NOT APPROVED!"
+  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-inheriting-from-kind": [
+    {
+      "name": "WorkProductComponent",
+      "kind": "osdu:wks:AbstractWPCGroupType:1.0.0"
+    }
+  ]
 }

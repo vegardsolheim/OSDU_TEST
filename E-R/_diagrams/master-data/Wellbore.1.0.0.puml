@@ -4,12 +4,19 @@ skinparam class {
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
     BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<Survey>> LightSkyBlue
     packageStyle rectangle
 }
 package "Wellbore.1.0.0 Entity" <<rectangle>>
 {
-   class "Wellbore" <<master-data>>
+class "Wellbore" <<master-data>>
    note top of "Wellbore" : Class evaluated\nin this E-R diagram
    abstract class "AbstractFacility" <<abstract>>
    abstract class "AbstractFacilityOperator" <<abstract>>
@@ -110,6 +117,7 @@ package "Wellbore.1.0.0 Entity" <<rectangle>>
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
    "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
+   class "Wellbore" <<master-data>>
    "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"
    "Wellbore" *-- "1" "AbstractFacility" : "allOf"
    class "Well" <<master-data>>
@@ -137,9 +145,11 @@ package "Wellbore.1.0.0 Entity" <<rectangle>>
    abstract class "AbstractFeatureCollection" <<abstract>>
 }
 package "Legend"  <<rectangle>> #EEEEEE {
+   abstract class "Super Type" <<Abstraction>>
    class MasterDataEntity <<master-data>>
    class WorkProductComponent <<work-product-component>>
    abstract class AbstractEntity <<abstract>>
+   "Super Type" <|-- MasterDataEntity
    MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
    WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
    MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one

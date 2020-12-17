@@ -206,5 +206,6 @@
   "x-osdu-governance-authorities": [
     "None"
   ],
-  "x-osdu-governance-model": "LOCAL"
+  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-inheriting-from-kind": []
 }

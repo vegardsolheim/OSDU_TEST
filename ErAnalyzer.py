@@ -150,30 +150,57 @@ class ErAnalyzer(object):
         self.skip_filter = skip_filter
 
     def __puml_prelude(self, entity_version, entity_name):
+        colors = self.__background_colors()
+        generalization = self.__generalization(entity_version, entity_name)
         class_def, class_name = self.__class_definition(entity_name, main_class=True)
         return ['@startuml',
                 'skinparam class {',
-                '    BackgroundColor<<master-data>> LightSalmon',
-                '    BackgroundColor<<work-product-component>> Gold',
-                '    BackgroundColor<<abstract>> LightSteelBlue',
-                '    BackgroundColor<<reference-data>> Turquoise',
-                '    BackgroundColor<<error>> Red',
+                *colors,
                 '    packageStyle rectangle',
                 '}',
                 'package "{} Entity" <<rectangle>>'.format(entity_version),
                 '{',
-                '   {}'.format(class_def),
+                *generalization,
                 '   note top of "{}" : Class evaluated\\nin this E-R diagram'.format(class_name)
                 ]
+
+    @staticmethod
+    def __background_colors() -> list:
+        lines = ['    BackgroundColor<<master-data>> LightSalmon',
+                 '    BackgroundColor<<work-product-component>> Gold',
+                 '    BackgroundColor<<abstract>> LightSteelBlue',
+                 '    BackgroundColor<<reference-data>> Turquoise',
+                 '    BackgroundColor<<Abstraction>> LightSkyBlue',
+                 '    BackgroundColor<<error>> Red']
+        for abstraction in Constants.ABSTRACTIONS.values():
+            lines.append('    BackgroundColor<<{}>> LightSkyBlue'.format(abstraction))
+        return lines
+
+    def __generalization(self, entity_version: str, entity_name: str) -> list:
+        prefix = 'Abstraction of '
+        lines = list()
+        class_def, class_name = self.__class_definition(entity_name, main_class=True)
+        item = self.entity_dependencies.get(entity_version)
+        if item is not None:
+            for abstraction in item.get('inherited_from', list()):
+                name = abstraction.get('name', 'No name')
+                cd = 'abstract class "{}" <<{}>>'.format(prefix + name, name)
+                lines.append('{}'.format(cd))
+                cd = '"{}" <|-- "{}"'.format(prefix + name, entity_name)
+                lines.append('{}'.format(cd))
+        lines.append('{}'.format(class_def))
+        return lines
 
     @staticmethod
     def __puml_postlude():
         return [
             '}',
             'package "Legend"  <<rectangle>> #EEEEEE {',
+            '   abstract class "Super Type" <<Abstraction>>',
             '   class MasterDataEntity <<master-data>>',
             '   class WorkProductComponent <<work-product-component>>',
             '   abstract class AbstractEntity <<abstract>>',
+            '   "Super Type" <|-- MasterDataEntity',
             '   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\\nis composed of one\\nAbstractEntity',
             '   WorkProductComponent *- "*" AbstractEntity : ' +
             'WorkProductComponent\\nis composed of many\\nAbstractEntities',

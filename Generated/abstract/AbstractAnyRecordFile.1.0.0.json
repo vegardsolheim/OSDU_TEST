@@ -152,5 +152,6 @@
     "kind",
     "acl",
     "legal"
-  ]
+  ],
+  "x-osdu-inheriting-from-kind": []
 }

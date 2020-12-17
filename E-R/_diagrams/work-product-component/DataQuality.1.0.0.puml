@@ -4,12 +4,21 @@ skinparam class {
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
     BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<Survey>> LightSkyBlue
     packageStyle rectangle
 }
 package "DataQuality.1.0.0 Entity" <<rectangle>>
 {
-   class "DataQuality" <<work-product-component>>
+abstract class "Abstraction of WorkProductComponent" <<WorkProductComponent>>
+"Abstraction of WorkProductComponent" <|-- "DataQuality"
+class "DataQuality" <<work-product-component>>
    note top of "DataQuality" : Class evaluated\nin this E-R diagram
    abstract class "AbstractWPCGroupType" <<abstract>>
    class "file/AnyObject" <<file>>
@@ -89,15 +98,21 @@ package "DataQuality.1.0.0 Entity" <<rectangle>>
    abstract class "AbstractQualityMetric" <<abstract>>
    "DataQuality" *-- "1" "AbstractWPCGroupType" : "allOf"
    "DataQuality" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "(master-data|work-product|work-product-component)/AnyObject" <<(master-data|work-product|work-product-component)>>
-   "DataQuality" --> "1" "(master-data|work-product|work-product-component)/AnyObject" : "EvaluatedRecordID"
+   class "master-data/AnyObject" <<master-data>>
+   "DataQuality" --> "1" "master-data/AnyObject" : "EvaluatedRecordID"
+   class "work-product/AnyObject" <<work-product>>
+   "DataQuality" --> "1" "work-product/AnyObject" : "EvaluatedRecordID"
+   class "work-product-component/AnyObject" <<work-product-component>>
+   "DataQuality" --> "1" "work-product-component/AnyObject" : "EvaluatedRecordID"
    "DataQuality" *-- "1" "AbstractBusinessRule" : "BusinessRules"
    "DataQuality" *-- "1" "AbstractQualityMetric" : "QualityMetric"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
+   abstract class "Super Type" <<Abstraction>>
    class MasterDataEntity <<master-data>>
    class WorkProductComponent <<work-product-component>>
    abstract class AbstractEntity <<abstract>>
+   "Super Type" <|-- MasterDataEntity
    MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
    WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
    MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one

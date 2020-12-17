@@ -195,5 +195,6 @@
     "acl",
     "legal"
   ],
-  "additionalProperties": false
+  "additionalProperties": false,
+  "x-osdu-inheriting-from-kind": []
 }

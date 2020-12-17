@@ -4,12 +4,21 @@ skinparam class {
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
     BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<Survey>> LightSkyBlue
     packageStyle rectangle
 }
 package "AbstractProperty.1.0.0 Entity" <<rectangle>>
 {
-   abstract class "AbstractProperty" <<work-product-component>>
+abstract class "Abstraction of WorkProductComponent" <<WorkProductComponent>>
+"Abstraction of WorkProductComponent" <|-- "AbstractProperty"
+abstract class "AbstractProperty" <<work-product-component>>
    note top of "AbstractProperty" : Class evaluated\nin this E-R diagram
    abstract class "AbstractWPCGroupType" <<abstract>>
    class "file/AnyObject" <<file>>
@@ -91,15 +100,19 @@ package "AbstractProperty.1.0.0 Entity" <<rectangle>>
    "AbstractProperty" --> "1" "ClassificationTable" : "ClassificationTableID"
    "ClassificationTable" *-- "1" "AbstractWPCGroupType" : "allOf"
    "ClassificationTable" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "FacetRole" <<reference-data>>
+   "AbstractProperty" --> "*" "FacetRole" : "FacetID"
    class "TimeSeries" <<work-product-component>>
    "AbstractProperty" --> "1" "TimeSeries" : "TimeSeriesID"
    "TimeSeries" *-- "1" "AbstractWPCGroupType" : "allOf"
    "TimeSeries" *-- "1" "AbstractWorkProductComponent" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
+   abstract class "Super Type" <<Abstraction>>
    class MasterDataEntity <<master-data>>
    class WorkProductComponent <<work-product-component>>
    abstract class AbstractEntity <<abstract>>
+   "Super Type" <|-- MasterDataEntity
    MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
    WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
    MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one

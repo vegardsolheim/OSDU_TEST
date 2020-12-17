@@ -4,13 +4,21 @@ skinparam class {
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
     BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<Survey>> LightSkyBlue
     packageStyle rectangle
 }
 package "Agreement.1.0.0 Entity" <<rectangle>>
 {
-   class "Agreement" <<master-data>>
+class "Agreement" <<master-data>>
    note top of "Agreement" : Class evaluated\nin this E-R diagram
+   class "Agreement" <<master-data>>
    "Agreement" --> "1" "Agreement" : "AgreementParentID"
    class "Organisation" <<master-data>>
    "Agreement" --> "*" "Organisation" : "Counterparties"
@@ -21,9 +29,11 @@ package "Agreement.1.0.0 Entity" <<rectangle>>
    "Agreement" --> "*" "any-group-type/AnyObject" : "RestrictedResources.ResourceID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
+   abstract class "Super Type" <<Abstraction>>
    class MasterDataEntity <<master-data>>
    class WorkProductComponent <<work-product-component>>
    abstract class AbstractEntity <<abstract>>
+   "Super Type" <|-- MasterDataEntity
    MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
    WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
    MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one

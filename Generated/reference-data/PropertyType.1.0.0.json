@@ -208,5 +208,11 @@
   "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
     "namespace:reference-data/Organisation:Energistics"
+  ],
+  "x-osdu-inheriting-from-kind": [
+    {
+      "name": "ReferenceType",
+      "kind": "osdu:wks:AbstractReferenceType:1.0.0"
+    }
   ]
 }
