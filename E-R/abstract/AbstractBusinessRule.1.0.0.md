@@ -5,6 +5,7 @@
 
 # AbstractBusinessRule 
 The business rule is a collection of one or more data rule sets with their run status as well as a collection of individual rules with their run status.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractBusinessRule:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractBusinessRule.1.0.0](../../Authoring/abstract/AbstractBusinessRule.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractBusinessRule.1.0.0](../../Generated/abstract/AbstractBusinessRule.1.0.0.json)
  

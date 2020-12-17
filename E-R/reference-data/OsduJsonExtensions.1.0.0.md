@@ -5,6 +5,7 @@
 
 # OsduJsonExtensions 
 These records build the catalog of OSDU JSON extensions tags, which are known to the system.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data.OsduJsonExtensions:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema OsduJsonExtensions.1.0.0](../../Authoring/reference-data/OsduJsonExtensions.1.0.0.json)
@@ -18,7 +19,6 @@ Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Forma
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
 id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\/OsduJsonExtensions:.+$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|namespace:reference-data/OsduJsonExtensions:a360ba64-12d7-59da-a3fd-8fca0d12c1b7
 kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|osdu:wks:reference-data.OsduJsonExtensions:1.0.0
-groupType| |const string|required|Group Type|The OSDU group-type assigned to this resource object.|<code>reference-data</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|reference-data
 version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|1562066009929332
 _acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(Not skipped for indexing)_|_(Not derived)_|_(No natural key)_|_(No example)_
 acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
@@ -75,14 +75,17 @@ Status: Authoring
 
 Name|Description|Code|AttributionAuthority|AttributionRevision
 -----|-----|-----|-----|-----
-x-osdu-license|This JSON tag holds the license statement for the JSON schema as published by OSDU. Scope: Schema.|x-osdu-license|-|-
-x-osdu-frame-of-reference|This JSON tag indicates that a property is subject to frame of reference conversions. The values contain instructions to consumers about what context the property has. The primary consumer is the normalizer available e.g. via the Storage service. Scope: Property.|x-osdu-frame-of-reference|-|-
-x-osdu-is-derived|This JSON tag indicates that this property is not required to be persisted, i.e. it can be derived e.g. from related records. The primary consumer is the indexer, which can offer a flattened view of properties from different records or computed values. Scope: Property.|x-osdu-is-derived|-|-
-x-osdu-skip-indexing|This JSON tag indicates that a property can be skipped by the indexer. Scope: Property.|x-osdu-skip-indexing|OSDU|R3
-x-osdu-review-status|This JSON tag indicates the schema review status during development time. Scope: Schema.|x-osdu-review-status|OSDU|R3
-x-osdu-governance-model|This JSON tag indicates the schema governance model for reference value schemas. Values are FIXED (like an enumeration with OSDU standard contents), OPEN (OSDU standard contents, which however be extended by customers), LOCAL (OSDU examples; contents expected to be defined by the customer). Scope: Reference value type schema.|x-osdu-governance-model|OSDU|R3
+x-osdu-license|This custom JSON tag holds the license statement for the JSON schema as published by OSDU. Scope: Schema.|x-osdu-license|-|-
+x-osdu-frame-of-reference|This custom JSON tag indicates that a property is subject to frame of reference conversions. The values contain instructions to consumers about what context the property has. The primary consumer is the normalizer available e.g. via the Storage service. Scope: Property.|x-osdu-frame-of-reference|-|-
+x-osdu-is-derived|This custom JSON tag indicates that this property is not required to be persisted, i.e. it can be derived e.g. from related records. The primary consumer is the indexer, which can offer a flattened view of properties from different records or computed values. Scope: Property.|x-osdu-is-derived|-|-
+x-osdu-skip-indexing|This custom JSON tag indicates that a property can be skipped by the indexer. Scope: Property.|x-osdu-skip-indexing|OSDU|R3
+x-osdu-review-status|This custom JSON tag indicates the schema review status during development time. Scope: Schema.|x-osdu-review-status|OSDU|R3
+x-osdu-governance-model|This custom JSON tag indicates the schema governance model for reference value schemas. Values are FIXED (like an enumeration with OSDU standard contents), OPEN (OSDU standard contents, which however be extended by customers), LOCAL (OSDU examples; contents expected to be defined by the customer). Scope: Reference value type schema. |x-osdu-governance-model|OSDU|R3
 x-osdu-governance-authorities|This JSON tag lists the governance authorities for the schema or reference values. Scope Schema.|x-osdu-governance-authorities|OSDU|R3
 x-osdu-natural-key|This JSON tag indicates that a property can be treated as a natural key, i.e. records with the same value are treated as the same domain object. Scope: Property.|x-osdu-natural-key|OSDU|R3
+x-osdu-schema-source|This custom JSON tag identifies the original OSDU kind as defined by OSDU Data Definitions. The value is a string carrying the kind described by the schema. Scope: Schema.|x-osdu-schema-source|OSDU|R3
+x-osdu-relationship|This custom JSON tag declares the expected target entity types by an array of optional GroupType and EntityType names. The values must be conforming to the parallel regex pattern property for the relationship. Scope: Property.|x-osdu-relationship|OSDU|R3
+x-osdu-inheriting-from-kind|This custom JSON tag declares single inheritance from a logical parent schema. It is expected, that all properties of the declared kind are present in the derived kind. Values are expected to be an array of kind strings. Scope: Schema.|x-osdu-inheriting-from-kind|OSDU|R3
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

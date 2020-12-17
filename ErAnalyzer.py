@@ -265,7 +265,7 @@ class ErAnalyzer(object):
         if group_type is None:
             group_type = ErAnalyzer.__get_group_type(name)
         if group_type == Constants.COLLECTION_PATTERN:
-            group_type = 'work-product-{component}-or-collection'
+            group_type = 'work-product-{component}'
         entity = name.split('.')[0]
         prefix = '   '
         if main_class:
@@ -484,6 +484,8 @@ class Report(object):
         lines.append('# {} {}'.format(title, schema_status))
         if 'description' in schema:
             lines.append(schema['description'])
+        lines.append('* Source `kind` (`{}`): `{}`'.format(Constants.X_SCHEMA_SOURCE,
+                                                           schema.get(Constants.X_SCHEMA_SOURCE, 'Not defined')))
         lines.extend(self.__report_type_meta(entity))
         self.__links_to_json_schemas(entity, path, md_path, lines)
         self.__back_to_overview(lines)

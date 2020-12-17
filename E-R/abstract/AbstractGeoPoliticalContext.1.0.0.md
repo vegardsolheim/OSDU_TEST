@@ -5,6 +5,7 @@
 
 # AbstractGeoPoliticalContext 
 A single, typed geo-political entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGeoPoliticalContext:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractGeoPoliticalContext.1.0.0](../../Authoring/abstract/AbstractGeoPoliticalContext.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractGeoPoliticalContext.1.0.0](../../Generated/abstract/AbstractGeoPoliticalContext.1.0.0.json)
  

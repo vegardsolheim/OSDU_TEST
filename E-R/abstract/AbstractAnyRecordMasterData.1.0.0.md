@@ -5,6 +5,7 @@
 
 # AbstractAnyRecordMasterData 
 Essential schema for master-data group-type records.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data.AbstractAnyRecordMasterData:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractAnyRecordMasterData.1.0.0](../../Authoring/abstract/AbstractAnyRecordMasterData.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractAnyRecordMasterData.1.0.0](../../Generated/abstract/AbstractAnyRecordMasterData.1.0.0.json)
  
@@ -16,7 +17,6 @@ Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Forma
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
 id| |string|required|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:master-data\/[\w\-\.]+:.+$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|namespace:master-data/AbstractAnyRecordMasterData:ceebd853-f26c-5fd8-a405-01fb1e11ca64
 kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|osdu:wks:master-data.AbstractAnyRecordMasterData:1.0.0
-groupType| |const string|required|Group Type|The OSDU group-type assigned to this resource object.|<code>master-data</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|master-data
 version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|1562066009929332
 _acl_|_[AbstractAccessControlList.1.0.0](AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(Not skipped for indexing)_|_(Not derived)_|_(No natural key)_|_(No example)_
 acl.owners[]|[AbstractAccessControlList.1.0.0](AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)

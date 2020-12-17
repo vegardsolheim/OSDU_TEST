@@ -5,6 +5,7 @@
 
 # AbstractFacilityState 
 The life cycle status of a facility at some point in time.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacilityState:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractFacilityState.1.0.0](../../Authoring/abstract/AbstractFacilityState.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFacilityState.1.0.0](../../Generated/abstract/AbstractFacilityState.1.0.0.json)
  

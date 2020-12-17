@@ -1,6 +1,7 @@
 {
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/AbstractAnyRecordWorkProductComponent.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
+  "x-osdu-schema-source": "osdu:wks:work-product-component.AbstractAnyRecordWorkProductComponent:1.0.0",
   "title": "AbstractAnyRecordWorkProductComponent",
   "description": "Essential schema for work-product-component group-type records.",
   "type": "object",
@@ -18,11 +19,6 @@
       "type": "string",
       "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:work-product-component.AbstractAnyRecordWorkProductComponent:1.0.0"
-    },
-    "groupType": {
-      "description": "The OSDU group-type assigned to this resource object.",
-      "title": "Group Type",
-      "const": "work-product-component"
     },
     "version": {
       "description": "The version number of this OSDU resource; set by the framework.",
@@ -160,7 +156,6 @@
   "required": [
     "kind",
     "acl",
-    "groupType",
     "legal"
   ]
 }

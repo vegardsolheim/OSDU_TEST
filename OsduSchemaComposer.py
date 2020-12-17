@@ -46,6 +46,7 @@ class Constants(object):
         'type',
         'nested'
     ]
+    NO_SYSTEM_PROPERTIES_GROUP_TYPES = ['abstract', 'manifest', 'data-collection']  # they are NOT group-types!
     ABSTRACT_ANY_RECORD = 'AbstractAnyRecord'
     REFERENCE_DATA_GROUP_TYPE = GROUP_TYPES[3]  # watch that reference-data stays
     NESTED = GROUP_TYPES[7]  # watch that nested stays
@@ -63,6 +64,7 @@ class Constants(object):
     PATTERN = 'pattern'
     D_REF = '$ref'
     D_ID = '$id'
+    D_SCHEMA = '$schema'
     ITEMS = 'items'
     CONST = 'const'
     STRING = 'string'
@@ -88,7 +90,7 @@ class Constants(object):
     ANY_ENTITY_PATTERN = '[\\w\\-\\.]+'
     ANY_KIND_PATTERN = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$'
     SURROGATE_KEY = '(surrogate-key:.+|'
-    COLLECTION_PATTERN = '(?:work-product(?:-component)?|data-collection)'
+    COLLECTION_PATTERN = '(work-product|work-product-component)'
     GROUP_TYPE_LABEL = 'GroupType'
     ENTITY_TYPE_LABEL = 'EntityType'
     DOLLAR_ID = 'https://schema.osdu.opengroup.org/json/{}/{}.{}.json'
@@ -118,6 +120,7 @@ class Constants(object):
     X_GOVERNANCE_MODEL = 'x-osdu-governance-model'
     X_GOVERNANCE_AUTHORITIES = 'x-osdu-governance-authorities'
     X_NATURAL_KEY = 'x-osdu-natural-key'
+    X_SCHEMA_SOURCE = 'x-osdu-schema-source'
     WORKBOOK_ARRAY_SEPARATOR = '|'
     SKIP_THIS = 'ProposalTest'
     PROPOSAL_SPECULATIVE_PROPERTY_CREATION = False  # this is not a constant, set by OsduSchemaComposer arguments
@@ -998,9 +1001,7 @@ class OsduSchemaComposer(object):
             if not self.entity_info.is_ok():
                 Logger.error_abort('Essential properties are missing in the schema: {}'.format(path))
             if self.__chase_dependencies():
-                if self.entity_info.entity_type.startswith(
-                        'Abstract') or self.entity_info.group_type == 'abstract' or \
-                        self.entity_info.group_type == 'manifest':
+                if self.entity_info.group_type in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
                     self.__customize_abstract()
                 else:
                     self.__customize()
@@ -1026,6 +1027,9 @@ class OsduSchemaComposer(object):
         self.schema = {Constants.LICENSE_KEY: self.license_text}
         for k, v in self.raw_schema.items():  # leave it untouched
             self.schema[k] = v
+            if k == Constants.D_SCHEMA:
+                kind = self.__kind_from_entity_info(self.entity_info)
+                self.schema[Constants.X_SCHEMA_SOURCE] = kind
 
     def __set_license_text(self):
         license_txt = Utility.get_template_path(Constants.LICENSE_TEXT, True, ignore_extension=True)
@@ -1049,7 +1053,7 @@ class OsduSchemaComposer(object):
         type_version = pathlib.Path(self.type_repo.get('Type', '')).as_posix().split('/')[-1].replace(
             Constants.JSON_EXTENSION, '')
         record_kind = '{}:{}:type.{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
-                                        type_version.replace('.', ':', 1))
+                                             type_version.replace('.', ':', 1))
         print('\nGenerating {}'.format(Constants.TYPE_MANIFESTS.format(type_version)))
         if len(type_version) == 0:
             Logger.error_abort('Error: no Type schema found.')
@@ -1058,23 +1062,14 @@ class OsduSchemaComposer(object):
                 continue
             schema = Utility.load_json(path)
             description = schema.get('description', 'No description provided.')
-            fnp = path.split(os.sep)[-1].split('.')
-            group_type = schema.get('properties', dict()).get(Constants.SYS_GROUP_TYPE, dict()).get(Constants.CONST,
-                                                                                                    'Error')
-            entity_type = '.'.join([group_type, entity])
+            group_type, schema_kind = self.__kind_from_entity_file_name(entity, path)
+            if schema_kind is None:
+                Logger.log_error_or_warning('Error: unexpected file name {}'.format(path))
+                continue
             schema_id = schema.get(Constants.D_ID, 'Not specified')
             schema_version = schema.get('$schema', 'http://json-schema.org/draft-07/schema#')
-            schema_kind = '{}:{}:{}:{}.{}.{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
-                                                     entity_type, fnp[-4], fnp[-3], fnp[-2])
             governance_model = schema.get(Constants.X_GOVERNANCE_MODEL, 'LOCAL')
             governance_authorities = schema.get(Constants.X_GOVERNANCE_AUTHORITIES, Constants.DEFAULT_AUTHORITY)
-            natural_keys_dict = dict()
-            natural_keys = list()
-            self.__extract_natural_keys(schema, natural_keys_dict)
-            if len(natural_keys_dict) > 0:
-                for key in sorted(natural_keys_dict.keys()):
-                    natural_keys.append(natural_keys_dict[key])
-            self.__customize_governance_authorities(governance_authorities)
             data_record = {
                 'Name': entity,
                 'Description': description,
@@ -1085,10 +1080,7 @@ class OsduSchemaComposer(object):
                 'IsReferenceValueType': self.__is_schema_a_type(schema),
                 'GovernanceAuthorities': governance_authorities
             }
-            if len(natural_keys) > 0:
-                data_record['NaturalKeys'] = natural_keys
-            if self.__is_schema_a_type(schema) or governance_model != 'LOCAL':
-                data_record['GovernanceModel'] = governance_model
+            self.__customize_type_record(schema, data_record, governance_model, governance_authorities)
             manifest = self.__make_manifest(data_record, record_kind)
             self.type_manifests.append(manifest)
         path = os.path.join(Constants.REFERENCE_VALUES_REPO, *Constants.MANIFESTS_FOLDER, Constants.GROUP_TYPES[-2],
@@ -1099,6 +1091,51 @@ class OsduSchemaComposer(object):
                                          'Name'])
         Utility.save_json(self.type_manifests, path)
         print('Generated {}'.format(path))
+
+    def __customize_type_record(self, schema: dict, data_record: dict,
+                                governance_model: str, governance_authorities: list):
+        natural_keys_dict = dict()
+        natural_keys = list()
+        self.__extract_natural_keys(schema, natural_keys_dict)
+        if len(natural_keys_dict) > 0:
+            for key in sorted(natural_keys_dict.keys()):
+                natural_keys.append(natural_keys_dict[key])
+        self.__customize_governance_authorities(governance_authorities)
+        if len(natural_keys) > 0:
+            data_record['NaturalKeys'] = natural_keys
+        if self.__is_schema_a_type(schema) or governance_model != 'LOCAL':
+            data_record['GovernanceModel'] = governance_model
+
+    @staticmethod
+    def __kind_from_entity_info(entity_info: EntityInfo):
+        parts = list()
+        if entity_info.group_type_folder not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
+            parts.append(entity_info.group_type)
+        parts.append(entity_info.entity_type)
+        entity_type = '.'.join(parts)
+
+        schema_kind = '{}:{}:{}:{}.{}.{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
+                                                 entity_type, entity_info.major_version, entity_info.minor_version,
+                                                 entity_info.patch_version)
+        return schema_kind
+
+    @staticmethod
+    def __kind_from_entity_file_name(entity: str, path: str):
+        fnp = path.split(os.sep)[-1].split('.')
+        if len(fnp) != 5:
+            return None, None
+        entity_type_parts = list()
+        folder = OsduSchemaComposer.__get_group_from_entity(path)
+        if folder not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
+            entity_type_parts.append(folder)
+            group_type = folder
+        else:
+            group_type = 'None'
+        entity_type_parts.append(entity)
+        entity_type = '.'.join(entity_type_parts)
+        schema_kind = '{}:{}:{}:{}.{}.{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
+                                                 entity_type, fnp[-4], fnp[-3], fnp[-2])
+        return group_type, schema_kind
 
     @staticmethod
     def __customize_governance_authorities(governance_authorities):
@@ -1199,8 +1236,10 @@ class OsduSchemaComposer(object):
         return None, None
 
     @staticmethod
-    def __get_group_from_entity(entity):
-        if not entity.endswith(Constants.JSON_EXTENSION):
+    def __get_group_from_entity(entity: str):
+        if os.path.isfile(entity):
+            return os.path.basename(os.path.dirname(entity))
+        elif not entity.endswith(Constants.JSON_EXTENSION):
             entity = Utility.make_json_extension(entity)
         path = Utility.find_file(entity, Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
         if path is not None:
@@ -1311,6 +1350,8 @@ class OsduSchemaComposer(object):
         return False
 
     def __customize(self):
+        kind = self.__kind_from_entity_info(self.entity_info)
+        self.schema[Constants.X_SCHEMA_SOURCE] = kind
         schema_as_string = json.dumps(self.schema)
         schema_as_string = schema_as_string.replace('$$group-type-folder$$', self.entity_info.group_type_folder)
         schema_as_string = schema_as_string.replace('$$EntityType$$', self.entity_info.entity_type)
@@ -1334,7 +1375,6 @@ class OsduSchemaComposer(object):
             if required_item not in self.schema[Constants.REQUIRED]:
                 self.schema[Constants.REQUIRED].append(required_item)
         # adjust group type and fix it
-        self.schema[Constants.PROPERTIES][Constants.SYS_GROUP_TYPE][Constants.CONST] = self.entity_info.group_type
         self.schema[Constants.PROPERTIES][Constants.SYS_ID][Constants.PATTERN] = self.__set_id_pattern()
         self.schema[Constants.PROPERTIES][Constants.SYS_ID][Constants.EXAMPLE] = self.__set_id_example()
         self.schema[Constants.PROPERTIES][Constants.SYS_KIND][Constants.EXAMPLE] = self.__set_kind_example()

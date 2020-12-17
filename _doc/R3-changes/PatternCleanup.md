@@ -62,8 +62,14 @@ Specifics
   pattern is changed to a simple regex or expression.
 * [Collection](../../Authoring/data-collection/DataCollection.1.0.0.json#L13)
   has a property `Resources`, which allows referencing multiple group-types.
-  This has bee adjusted.
+  This has be adjusted.
 * Adjust the code to validate patterns for incoming Authoring schemas.
+
+## Issue References
+
+1.  regex standardisation with Storage, [issue 119](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/issues/119)
+1. `id` format, see [ADR 1](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/core-concepts/docs/-/issues/1)
+1. `kind` format, see [ADR](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/core-concepts/docs/-/issues/3)
 
 ## Decisions May 15, 2020
 1. Use the same pattern for `File` references

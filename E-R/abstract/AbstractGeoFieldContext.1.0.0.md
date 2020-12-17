@@ -5,6 +5,7 @@
 
 # AbstractGeoFieldContext 
 A single, typed field entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGeoFieldContext:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractGeoFieldContext.1.0.0](../../Authoring/abstract/AbstractGeoFieldContext.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractGeoFieldContext.1.0.0](../../Generated/abstract/AbstractGeoFieldContext.1.0.0.json)
  

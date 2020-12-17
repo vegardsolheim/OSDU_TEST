@@ -5,6 +5,7 @@
 
 # Frame of Reference Meta Data Item 
 A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractMetaItem:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractMetaItem.1.0.0](../../Authoring/abstract/AbstractMetaItem.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractMetaItem.1.0.0](../../Generated/abstract/AbstractMetaItem.1.0.0.json)
  

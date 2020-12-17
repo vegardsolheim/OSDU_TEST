@@ -24,7 +24,7 @@
     "AgreementParentID": {
       "type": "string",
       "description": "Reference to master agreement or other parental agreement in a hierarchy of related agreements.",
-      "pattern": "^[\\w\\-\\.]+:master-data\\/Agreement:.+:[0-9]+$"
+      "pattern": "^[\\w\\-\\.]+:master-data\\/Agreement:.+:[0-9]*$"
     },
     "AgreementTypeID": {
       "type": "string",
@@ -81,7 +81,7 @@
           "ResourceID": {
             "description": "Reference to an information Resource which is governed by the agreement.",
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+\\/[\\w\\-\\.]+:.+:[0-9]+$"
+            "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+\\/[\\w\\-\\.]+:.+:[0-9]*$"
           }
         }
       }
