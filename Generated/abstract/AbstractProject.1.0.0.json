@@ -166,17 +166,6 @@
         }
       }
     },
-    "SpatialLocation": {
-      "description": "A spatial geometry object that indicates the area of operation or interest for a Project.",
-      "$ref": "AbstractSpatialLocation.1.0.0.json"
-    },
-    "GeoContexts": {
-      "description": "List of geographic entities which provide context to the project.  This may include multiple types or multiple values of the same type.",
-      "type": "array",
-      "items": {
-        "$ref": "AbstractGeoContext.1.0.0.json"
-      }
-    },
     "ProjectSpecification": {
       "description": "General parameters defining the configuration of the Project.  In the case of a seismic acquisition project it is like receiver interval, source depth, source type.  In the case of a processing project, it is like replacement velocity, reference datum above mean sea level.",
       "type": "array",

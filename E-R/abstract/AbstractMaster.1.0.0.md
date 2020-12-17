@@ -52,6 +52,35 @@ VersionCreationReason| |string|optional|Version Creation Reason|This describes t
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# AbstractMaster.1.0.0 Usage
+
+Usage Kind|Target Entity|Target Property|Cardinality
+-----|-----|-----|-----
+included by | [Agreement.1.0.0](../master-data/Agreement.1.0.0.md) | allOf | one
+included by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | allOf | one
+included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | allOf | one
+included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | allOf | one
+included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | allOf | one
+included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | allOf | one
+included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | allOf | one
+included by | [Seismic2DInterpretationSurvey.1.0.0](../master-data/Seismic2DInterpretationSurvey.1.0.0.md) | allOf | one
+included by | [Seismic3DInterpretationSurvey.1.0.0](../master-data/Seismic3DInterpretationSurvey.1.0.0.md) | allOf | one
+included by | [SeismicAcquisitionProject.1.0.0](../master-data/SeismicAcquisitionProject.1.0.0.md) | allOf | one
+included by | [SeismicProcessingProject.1.0.0](../master-data/SeismicProcessingProject.1.0.0.md) | allOf | one
+included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | allOf | one
+included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | allOf | one
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram Abstract Master
+ 
+![AbstractMaster.1.0.0](../_diagrams/abstract/AbstractMaster.1.0.0.png)
+ 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

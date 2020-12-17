@@ -146,56 +146,56 @@
     "data": {
       "allOf": [
         {
-          "type": "object",
-          "properties": {
-            "OrganisationID": {
-              "description": "A system generated unique identifier.",
-              "type": "string"
-            },
-            "OrganisationName": {
-              "description": "Text which identifies an organisation.",
-              "type": "string"
-            },
-            "OrganisationNameAlias": {
-              "description": "Alternative names, including historical, by which this organisation entity is/has been known.",
-              "type": "array",
-              "items": {
-                "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
-              }
-            },
-            "InternalOrganisationIndicator": {
-              "description": "Indicates if the organisation is internal to the enterprise.",
-              "type": "boolean"
-            },
-            "OrganisationPurposeDescription": {
-              "description": "The reason why the organization was formed.",
-              "type": "string"
-            },
-            "OrganisationDescription": {
-              "description": "Textual description of the nature of the organisation.",
-              "type": "string"
-            },
-            "EffectiveDate": {
-              "description": "The date and time at which a given organisation becomes effective.",
-              "type": "string",
-              "format": "date-time"
-            },
-            "TerminationDate": {
-              "description": "The date and time at which a given organisation is no longer in effect.",
-              "type": "string",
-              "format": "date-time"
-            },
-            "OrganisationTypeID": {
-              "description": "Category the organisational structure fits into. Possible values - Operating Unit, Operating sub Unit, A Business, A Department, Government Agency, etc.",
-              "type": "string",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\/OrganisationType:.+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "reference-data",
-                  "EntityType": "OrganisationType"
-                }
-              ]
+          "$ref": "../abstract/AbstractMaster.1.0.0.json"
+        },
+        {
+          "OrganisationID": {
+            "description": "A system generated unique identifier.",
+            "type": "string"
+          },
+          "OrganisationName": {
+            "description": "Text which identifies an organisation.",
+            "type": "string"
+          },
+          "OrganisationNameAlias": {
+            "description": "Alternative names, including historical, by which this organisation entity is/has been known.",
+            "type": "array",
+            "items": {
+              "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
             }
+          },
+          "InternalOrganisationIndicator": {
+            "description": "Indicates if the organisation is internal to the enterprise.",
+            "type": "boolean"
+          },
+          "OrganisationPurposeDescription": {
+            "description": "The reason why the organization was formed.",
+            "type": "string"
+          },
+          "OrganisationDescription": {
+            "description": "Textual description of the nature of the organisation.",
+            "type": "string"
+          },
+          "EffectiveDate": {
+            "description": "The date and time at which a given organisation becomes effective.",
+            "type": "string",
+            "format": "date-time"
+          },
+          "TerminationDate": {
+            "description": "The date and time at which a given organisation is no longer in effect.",
+            "type": "string",
+            "format": "date-time"
+          },
+          "OrganisationTypeID": {
+            "description": "Category the organisational structure fits into. Possible values - Operating Unit, Operating sub Unit, A Business, A Department, Government Agency, etc.",
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\/OrganisationType:.+:[0-9]*$",
+            "x-osdu-relationship": [
+              {
+                "GroupType": "reference-data",
+                "EntityType": "OrganisationType"
+              }
+            ]
           }
         },
         {
