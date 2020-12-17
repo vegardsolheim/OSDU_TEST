@@ -78,6 +78,39 @@ data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractRefer
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for PPFGCurveMainFamily.1.0.0
+
+
+Status: Authoring
+
+
+Name|Description|AttributionAuthority
+-----|-----|-----
+Pore Pressure|Curve describing the values from a Pore Pressure Analysis|OSDU
+Formation Pressure|Curve describing the values from a Formation Pressure Analysis|OSDU
+Fracture Pressure|Curve describing the values from a Fracture Pressure Analysis|OSDU
+Stress|Curve describing a Stress test|OSDU
+Effective Stress|Curve describing an Effective Stress test|OSDU
+Overpressure|Curve from an Overpressure analysis|OSDU
+Pore Pressure Gradient|Curve describing the values from a Pore Pressure Gradient|OSDU
+Formation Pressure Gradient|Curve describing the values from a Formation Pressure Gradient|OSDU
+Fracture Pressure Gradient|Curve describing the values from a Fracture Pressure Gradient|OSDU
+Stress Gradient|Curve describing a Stress test Gradient|OSDU
+Effective Stress Gradient|Curve describing an Effective Stress test Gradient|OSDU
+Overpressure Gradient|Curve from an Overpressure Gradient|OSDU
+Compaction Trendline|Curve describing The Normal Compaction Trend Line eg the sonic and resistivity values if the pore pressure were normal |OSDU
+Transform Model Parameter|Curve describing the Transform Model applied to the data|OSDU
+Window|Curve describing the Window of PPFG calculation|OSDU
+Margin|Curve describing the margin used for the PPFG Study|OSDU
+MPD |Curve displaying the Managed Pressure Drilling|OSDU
+Temperature|Temperature values curve|OSDU
+Sedimentation Rate|Curve describing the sedimentation rate|OSDU
+Reference |Reference curve|OSDU
+Geomechnanics|Curve describing the value from a Geomechanical answer analysis|OSDU
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # PPFGCurveMainFamily.1.0.0 Usage
 
 Usage Kind|Target Entity|Target Property|Cardinality

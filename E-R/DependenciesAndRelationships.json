@@ -1179,6 +1179,13 @@
       },
       {
         "cardinality": "*",
+        "name": "AgreementIDs",
+        "targetEntity": "Agreement",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
         "name": "ServiceAccounts.AuthorizationTypeID",
         "targetEntity": "AuthorizationType",
         "targetGroup": "reference-data",

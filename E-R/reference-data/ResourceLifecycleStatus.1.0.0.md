@@ -84,12 +84,12 @@ data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractRefer
 Status: Published
 
 
-Name|DefinitionOrganisationID
------|-----
-LOADING|When the ingestion process received a request to create a resource.
-RECIEVED|After RECEIVED, the resource records are created and the content file is placed into storage. 
-ACCEPTED|When the ingestion process has completed successfully.
-RESCINDED|When a resource is logically deleted from the data platform.  This means that the data, metadata, and content file(s) should not be used. 
+Name|Description|AttributionAuthority
+-----|-----|-----
+LOADING|When the ingestion process received a request to create a resource.|OSDU
+RECIEVED|After RECEIVED, the resource records are created and the content file is placed into storage. |OSDU
+ACCEPTED|When the ingestion process has completed successfully.|OSDU
+RESCINDED|When a resource is logically deleted from the data platform.  This means that the data, metadata, and content file(s) should not be used. |OSDU
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

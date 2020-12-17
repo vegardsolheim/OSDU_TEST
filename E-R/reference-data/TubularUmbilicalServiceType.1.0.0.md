@@ -78,6 +78,29 @@ data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractRefer
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for TubularUmbilicalServiceType.1.0.0
+
+
+Status: Authoring
+
+
+Name
+-----
+E1
+E2
+E3
+E4
+E5
+Standard Service
+H2S Sour Service
+CO2 Service
+Special Service
+H2S Sour
+CO2 Service
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # TubularUmbilicalServiceType.1.0.0 Usage
 
 Usage Kind|Target Entity|Target Property|Cardinality

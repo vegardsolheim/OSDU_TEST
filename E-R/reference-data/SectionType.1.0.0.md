@@ -78,6 +78,26 @@ data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractRefer
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for SectionType.1.0.0
+
+
+Status: Authoring
+
+
+Name
+-----
+Casing
+Float Collar
+Hangers
+Polished Bore Receptacles
+Packer
+Casing Scraper
+Wellbore Equipment
+Unknown
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # SectionType.1.0.0 Usage
 
 Usage Kind|Target Entity|Target Property|Cardinality

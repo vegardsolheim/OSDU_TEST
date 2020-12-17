@@ -78,6 +78,28 @@ data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractRefer
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for PPFGCurveProbability.1.0.0
+
+
+Status: Authoring
+
+
+Name|Description|AttributionAuthority
+-----|-----|-----
+Most Likely|Most Likely scenario estimated curve resulting the the Monte Carlo Analysis|OSDU
+Minimum|Minimum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU
+Maximum|Maximum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU
+P10|Curve estimated with a 10% probability of occurence (Monte Carlo Analysis)|OSDU
+P50|Curve estimated with a 50% probability of occurence (Monte Carlo Analysis)|OSDU
+P90|Curve estimated with a 90% probability of occurence (Monte Carlo Analysis)|OSDU
+Mean|Mean scenario estimated curve resulting the the Monte Carlo Analysis|OSDU
+Low|Lowest scenario estimated curve resulting the the Monte Carlo Analysis|OSDU
+Mid|Average scenario estimated curve resulting the the Monte Carlo Analysis|OSDU
+High|Maximum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # PPFGCurveProbability.1.0.0 Usage
 
 Usage Kind|Target Entity|Target Property|Cardinality

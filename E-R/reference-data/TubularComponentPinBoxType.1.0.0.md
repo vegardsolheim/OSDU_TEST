@@ -78,6 +78,22 @@ data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractRefer
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for TubularComponentPinBoxType.1.0.0
+
+
+Status: Authoring
+
+
+Name
+-----
+BoxPin
+PinBox
+BoxBox
+PinPin
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # TubularComponentPinBoxType.1.0.0 Usage
 
 Usage Kind|Target Entity|Target Property|Cardinality

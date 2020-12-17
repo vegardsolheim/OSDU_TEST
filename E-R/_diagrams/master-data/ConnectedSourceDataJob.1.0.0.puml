@@ -12,6 +12,8 @@ package "ConnectedSourceDataJob.1.0.0 Entity" <<rectangle>>
    class "ConnectedSourceDataJob" <<master-data>>
    note top of "ConnectedSourceDataJob" : Class evaluated\nin this E-R diagram
    abstract class "AbstractLegalTags" <<abstract>>
+   class "LegalStatus" <<reference-data>>
+   "AbstractLegalTags" --> "1" "LegalStatus" : "status"
    abstract class "AbstractAccessControlList" <<abstract>>
    class "ConnectedSourceRegistryEntry" <<master-data>>
    "ConnectedSourceDataJob" --> "1" "ConnectedSourceRegistryEntry" : "ConnectedSourceRegistryEntryID"
@@ -23,6 +25,12 @@ package "ConnectedSourceDataJob.1.0.0 Entity" <<rectangle>>
    abstract class "AbstractAliasNames" <<abstract>>
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
+   class "Agreement" <<master-data>>
+   "ConnectedSourceRegistryEntry" --> "*" "Agreement" : "AgreementIDs"
+   "Agreement" --> "1" "Agreement" : "AgreementParentID"
+   "Agreement" --> "*" "Organisation" : "Counterparties"
+   class "AnyObject" <<any-group-type>>
+   "Agreement" --> "*" "AnyObject" : "RestrictedResources.ResourceID"
    "ConnectedSourceDataJob" *-- "1" "AbstractLegalTags" : "OnIngestionLegalTags"
    "ConnectedSourceDataJob" *-- "1" "AbstractAccessControlList" : "OnIngestionAcl"
 }

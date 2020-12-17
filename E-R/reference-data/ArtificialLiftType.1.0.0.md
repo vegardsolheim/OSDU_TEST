@@ -78,6 +78,24 @@ data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractRefer
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for ArtificialLiftType.1.0.0
+
+
+Status: Authoring
+
+
+Name|AliasName|AliasNameTypeID|Code|AttributionAuthority
+-----|-----|-----|-----|-----
+No artificial lift|-|-|NoArtificialLift|OSDU
+Other lift type|-|-|OtherLiftType|OSDU
+Gas lift|-|-|GasLift|OSDU
+Electrical submersible pump|ESP|Acronym|ElectricalSubmersiblePump|OSDU
+Beam pump|-|-|BeamPump|OSDU
+PCP|-|-|PCP|OSDU
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # ArtificialLiftType.1.0.0 Usage
 
 Usage Kind|Target Entity|Target Property|Cardinality

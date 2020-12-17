@@ -78,6 +78,67 @@ data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractRefer
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for GeoPoliticalEntityType.1.0.0
+
+
+Status: Authoring
+
+
+Name|Code|AttributionAuthority
+-----|-----|-----
+Area|Area|OSDU
+Associated State|AssociatedState|OSDU
+Autonomous Community|AutonomousCommunity|OSDU
+Barony|Barony|OSDU
+Canton|Canton|OSDU
+Capital City|CapitalCity|OSDU
+City|City|OSDU
+Community|Community|OSDU
+Confederated State|ConfederatedState|OSDU
+Constituency|Constituency|OSDU
+Country|Country|OSDU
+County|County|OSDU
+Crown Dependency|CrownDependency|OSDU
+Department|Department|OSDU
+District|District|OSDU
+Division|Division|OSDU
+Duchy|Duchy|OSDU
+Empire|Empire|OSDU
+Entity|Entity|OSDU
+Federated state|FederatedState|OSDU
+Governorate|Governorate|OSDU
+Hundred|Hundred|OSDU
+Indian Reservation|IndianReservation|OSDU
+Insular Area|InsularArea|OSDU
+Kingdom|Kingdom|OSDU
+Local Council|LocalCouncil|OSDU
+Local Government Area|LocalGovernmentArea|OSDU
+Metropolitan Area|MetropolitanArea|OSDU
+Municipality|Municipality|OSDU
+National Recreation Area|NationalRecreationArea|OSDU
+Oblast|Oblast|OSDU
+Parish|Parish|OSDU
+Prefecture|Prefecture|OSDU
+Principality|Principality|OSDU
+Province|Province|OSDU
+Rancheria|Rancheria|OSDU
+Region|Region|OSDU
+Regional County|RegionalCounty|OSDU
+Rural|Rural|OSDU
+Shire|Shire|OSDU
+Sovereign State|SovereignState|OSDU
+Special Administrative Region|SpecialAdministrativeRegion|OSDU
+State|State|OSDU
+Territory|Territory|OSDU
+Town|Town|OSDU
+Township|Township|OSDU
+Urban area|UrbanArea|OSDU
+Village|Village|OSDU
+Voivodeship|Voivodeship|OSDU
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # GeoPoliticalEntityType.1.0.0 Usage
 
 Usage Kind|Target Entity|Target Property|Cardinality

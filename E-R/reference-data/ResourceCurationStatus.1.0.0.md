@@ -84,11 +84,11 @@ data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractRefer
 Status: Published
 
 
-Name|DefinitionOrganisationID
------|-----
-CREATED|The resource instance has been created, but ingestion has not yet started.
-CURATING|The curation process is in progress. E.g. A Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.
-CURATED|The curation process has completed.  
+Name|Description|AttributionAuthority
+-----|-----|-----
+CREATED|The resource instance has been created, but ingestion has not yet started.|OSDU
+CURATING|The curation process is in progress. E.g. A Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.|OSDU
+CURATED|The curation process has completed.  |OSDU
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
