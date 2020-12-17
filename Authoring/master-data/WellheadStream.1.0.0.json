@@ -1,0 +1,79 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/WellheadStream.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WellheadStream",
+  "description": "This object represents a flow of fluids through a conduit determined by an installed wellhead configuration.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractFacility.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellheadStreamID": {
+          "type": "string",
+          "title": "WellheadStreamID",
+          "description": "Business natural key or code of the WellheadStream",
+          "example": "PPDM",
+          "x-osdu-skip-indexing": true
+        },
+        "WellID": {
+          "type": "string",
+          "title": "WellID",
+          "description": "Business natural key or code of the Well to which this record belongs",
+          "example": "OSDU",
+          "x-osdu-skip-indexing": true,
+          "pattern": "^[\\w\\-\\.]+:master-data\\/Well:.+:[0-9]*$"
+        },
+        "ConduitType": {
+          "type": "string",
+          "title": "ConduitType",
+          "description": "The type of installed equipment channel through which this stream flows.",
+          "example": "PPDM",
+          "x-osdu-skip-indexing": true
+        },
+        "ExistenceKind": {
+          "type": "string",
+          "title": "ExistenceKind",
+          "description": "A reference value that describes the state of existence in the lifecycle of the entity. For example: Planned, Predicted, Required, Simulated, and Actual.",
+          "example": "PPDM",
+          "x-osdu-skip-indexing": true
+        },
+        "StreamFunction": {
+          "type": "string",
+          "title": "StreamFunction",
+          "description": "Indicates the utilization of the flow string in the transmission of fluids in and out of the subsurface, as \"Producer\", \"Injector\", \"Producer/Injector\", \"Observation\"",
+          "example": "PPDM",
+          "x-osdu-skip-indexing": true
+        },
+        "StreamType": {
+          "type": "string",
+          "title": "StreamType",
+          "description": "Indicates the specific fluid type conveyed by the Stream Function; e.g. OP for Oil Producer, WI for Water Injector",
+          "example": "PPDM",
+          "x-osdu-skip-indexing": true
+        },
+        "OperationMethod": {
+          "type": "string",
+          "title": "OperationMethod",
+          "description": "Refers to the lift method installed to produce hydrocarbons and water from this flow string.",
+          "example": "PPDM",
+          "x-osdu-skip-indexing": true
+        },
+        "PumpType": {
+          "type": "string",
+          "title": "PumpType",
+          "description": "refers to a specific kind of apparatus installed above or below the surface, to propel the extraction of fluids (hydrocarbons and water) from Producing Wells.",
+          "example": "PPDM",
+          "x-osdu-skip-indexing": true
+        }
+      },
+      "required": [
+        "WellheadStreamID",
+        "WellID"
+      ]
+    }
+  ]
+}

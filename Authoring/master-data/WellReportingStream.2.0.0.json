@@ -1,0 +1,48 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/WellReportingStream.2.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WellReportingStream",
+  "description": "A derived stream of fluids to support the allocation and aggregation of volumes. This work-product component is a derivative of other Work Product Components related to Geologist interpretation and Well Completion activities (planned or actual), and master data (wellhead streams, wells).",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractFacility.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellReportingStreamID": {
+          "type": "array",
+          "title": "WellReportingStream",
+          "description": "This array object stores the well reporting streams for the associated master data entity.",
+          "items": {}
+        },
+        "WellEntityType": {
+          "type": "string",
+          "title": "WellEntityType",
+          "description": "The specific Well component level to which the stream volumes are to be reported (e.g. Well Origin, Wellbore, Wellbore Completion, Wellbore Contact Interval, Wellhead Stream)"
+        },
+        "WellEntityID": {
+          "type": "string",
+          "title": "WellEntityID",
+          "description": "The alias preferred or favored by a Business Unit or Function to uniquely identify the Well Entity to which the stream volumes are to be reported, for example, Wellbore Completion, Wellbore Contact Interval, etc."
+        },
+        "ParentEntityID": {
+          "type": "string",
+          "title": "ParentEntityID",
+          "description": "The alias preferred or favored by a Business Unit or Function to uniquely identify the parent entity in the case that stream volumes are being allocated to a well component from a higher order entity, for example, Wellhead Stream, Facility"
+        },
+        "ParentEntityType": {
+          "type": "string",
+          "title": "ParentEntityType",
+          "description": "The specific type of Component Entity from which stream volumes are being allocated to the Well Entity. Note that this may be a higher order well entity, such as in the case of a Wellhead Stream allocating to the subsurface at a Wellbore Contact Interval level, or a non-well entity, such as in the case of a Facility volume being allocated to a Well."
+        }
+      },
+      "required": [
+        "WellReportingStreamID",
+        "WellEntityType"
+      ]
+    }
+  ]
+}
