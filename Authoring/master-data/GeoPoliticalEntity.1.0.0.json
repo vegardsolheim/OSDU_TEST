@@ -4,55 +4,60 @@
   "title": "GeoPoliticalEntity",
   "description": "A named geographical area which is defined and administered by an official entity.",
   "type": "object",
-  "properties": {
-    "GeoPoliticalEntityID": {
-      "description": "A system generated unique identifier.",
-      "type": "string"
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
     },
-    "TerminationDate": {
-      "description": "The date and time at which a given geopolitical entity is no longer in effect.",
-      "type": "string",
-      "format": "date-time"
-    },
-    "DisputedIndicator": {
-      "description": "Indicates whether the GeoPolitical entity has a disputed status.",
-      "type": "boolean"
-    },
-    "EffectiveDate": {
-      "description": "The date and time at which a given geopolitical entity becomes effective.",
-      "type": "string",
-      "format": "date-time"
-    },
-    "DaylightSavingTimeStartDate": {
-      "description": "Day light saving start date.",
-      "type": "string",
-      "format": "date-time"
-    },
-    "DaylightSavingTimeEndDate": {
-      "description": "Day light saving end date.",
-      "type": "string",
-      "format": "date-time"
-    },
-    "GeoPoliticalEntityTypeID": {
-      "description": "Type of geopolitical entity.",
-      "type": "string",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\/GeoPoliticalEntityType:.+:[0-9]*$"
-    },
-    "GeoPoliticalEntityName": {
-      "description": "Name of the geopolitical entity.",
-      "type": "string"
-    },
-    "GeoPoliticalEntityNameAlias": {
-      "description": "Alternative names, including historical, by which this geopolitical entity is/has been known.",
-      "type": "array",
-      "items": {
-        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
+    {
+      "GeoPoliticalEntityID": {
+        "description": "A system generated unique identifier.",
+        "type": "string"
+      },
+      "TerminationDate": {
+        "description": "The date and time at which a given geopolitical entity is no longer in effect.",
+        "type": "string",
+        "format": "date-time"
+      },
+      "DisputedIndicator": {
+        "description": "Indicates whether the GeoPolitical entity has a disputed status.",
+        "type": "boolean"
+      },
+      "EffectiveDate": {
+        "description": "The date and time at which a given geopolitical entity becomes effective.",
+        "type": "string",
+        "format": "date-time"
+      },
+      "DaylightSavingTimeStartDate": {
+        "description": "Day light saving start date.",
+        "type": "string",
+        "format": "date-time"
+      },
+      "DaylightSavingTimeEndDate": {
+        "description": "Day light saving end date.",
+        "type": "string",
+        "format": "date-time"
+      },
+      "GeoPoliticalEntityTypeID": {
+        "description": "Type of geopolitical entity.",
+        "type": "string",
+        "pattern": "^[\\w\\-\\.]+:reference-data\\/GeoPoliticalEntityType:.+:[0-9]*$"
+      },
+      "GeoPoliticalEntityName": {
+        "description": "Name of the geopolitical entity.",
+        "type": "string"
+      },
+      "GeoPoliticalEntityNameAlias": {
+        "description": "Alternative names, including historical, by which this geopolitical entity is/has been known.",
+        "type": "array",
+        "items": {
+          "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
+        }
+      },
+      "ParentGeoPoliticalEntityID": {
+        "description": "The identifier of the parent GeoPoliticalEntity, for example the GeoPoliticalEntity Texas has parent ID representing the GeoPoliticalEntity USA",
+        "type": "string",
+        "pattern": "^[\\w\\-\\.]+:master-data\\/GeoPoliticalEntity:.+:[0-9]*$"
       }
-    },
-    "ParentGeoPoliticalEntityID": {
-      "description": "The identifier of the parent GeoPoliticalEntity, for example the GeoPoliticalEntity Texas has parent ID representing the GeoPoliticalEntity USA",
-      "type": "string",
-      "pattern": "^[\\w\\-\\.]+:master-data\\/GeoPoliticalEntity:.+:[0-9]*$"
     }
-  }
+  ]
 }
