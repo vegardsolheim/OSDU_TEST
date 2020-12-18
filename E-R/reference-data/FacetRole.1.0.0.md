@@ -119,7 +119,7 @@ condensate|Linked to FacetType &quot;what&quot;. Indicates that the gas is the e
 
 Usage Kind|Target Entity|Target Property|Cardinality
 -----|-----|-----|-----
-referred to by | [AbstractProperty.1.0.0](../work-product-component/AbstractProperty.1.0.0.md) | FacetIDs.FacetRole | many (as array)
+referred to by | [AbstractProperty.1.0.0](../work-product-component/AbstractProperty.1.0.0.md) | FacetIDs.FacetRoleID | many (as array)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

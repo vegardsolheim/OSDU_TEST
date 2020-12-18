@@ -1191,7 +1191,7 @@
       },
       {
         "cardinality": "*",
-        "name": "FacetIDs.FacetRole",
+        "name": "FacetIDs.FacetRoleID",
         "targetEntity": "FacetRole",
         "targetGroup": "reference-data",
         "type": "relation"

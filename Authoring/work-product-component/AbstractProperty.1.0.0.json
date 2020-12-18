@@ -85,20 +85,20 @@
             "properties": {
               "FacetTypeID": {
                 "type": "string",
-                "title": "PropertyTopologyID",
+                "title": "Facet Type ID",
                 "description": "FacetType: An 'enumeration' of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics).",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\/FacetType:.+:[0-9]*$"
               },
-              "FacetRole": {
+              "FacetRoleID": {
                 "type": "string",
-                "title": "Facet Role",
+                "title": "Facet Role ID",
                 "description": "Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as \"maximum\", \"minimum\" which apply to a lot of different property types.",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\/FacetRole:.+:[0-9]*$"
               }
             },
             "required": [
               "FacetTypeID",
-              "FacetRole"
+              "FacetRoleID"
             ]
           }
         },
