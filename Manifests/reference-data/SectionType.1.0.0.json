@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SectionType:Casing",
       "kind": "osdu:wks:reference-data.SectionType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Casing",
@@ -32,7 +29,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SectionType:Float Collar",
       "kind": "osdu:wks:reference-data.SectionType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -49,8 +45,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Float Collar",
@@ -61,7 +55,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SectionType:Hangers",
       "kind": "osdu:wks:reference-data.SectionType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -78,8 +71,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Hangers",
@@ -90,7 +81,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SectionType:Polished Bore Receptacles",
       "kind": "osdu:wks:reference-data.SectionType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -107,8 +97,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Polished Bore Receptacles",
@@ -119,7 +107,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SectionType:Packer",
       "kind": "osdu:wks:reference-data.SectionType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -136,8 +123,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Packer",
@@ -148,7 +133,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SectionType:Casing Scraper",
       "kind": "osdu:wks:reference-data.SectionType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -165,8 +149,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Casing Scraper",
@@ -177,7 +159,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SectionType:Wellbore Equipment",
       "kind": "osdu:wks:reference-data.SectionType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -194,8 +175,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Wellbore Equipment",
@@ -206,7 +185,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SectionType:Unknown",
       "kind": "osdu:wks:reference-data.SectionType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -223,8 +201,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Unknown",

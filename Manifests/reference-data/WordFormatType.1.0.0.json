@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:INT",
       "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
-      "resourceVersionCreationDateTime": "2020-07-08T22:31:27Z",
       "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
       "data": {
         "Name": "INT",
@@ -33,7 +30,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:UINT",
       "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -50,8 +46,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
-      "resourceVersionCreationDateTime": "2020-07-08T22:31:27Z",
       "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
       "data": {
         "Name": "UINT",
@@ -63,7 +57,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:IEEE_FLOAT",
       "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -80,8 +73,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
-      "resourceVersionCreationDateTime": "2020-07-08T22:31:27Z",
       "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
       "data": {
         "Name": "IEEE_FLOAT",
@@ -93,7 +84,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:IBM_FLOAT",
       "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -110,8 +100,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
-      "resourceVersionCreationDateTime": "2020-07-08T22:31:27Z",
       "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
       "data": {
         "Name": "IBM_FLOAT",
@@ -123,7 +111,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:ASCII",
       "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -140,8 +127,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
-      "resourceVersionCreationDateTime": "2020-07-08T22:31:27Z",
       "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
       "data": {
         "Name": "ASCII",
@@ -153,7 +138,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:EBCDIC",
       "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -170,8 +154,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
-      "resourceVersionCreationDateTime": "2020-07-08T22:31:27Z",
       "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
       "data": {
         "Name": "EBCDIC",
@@ -183,7 +165,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:UTF-8",
       "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -200,8 +181,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
-      "resourceVersionCreationDateTime": "2020-07-08T22:31:27Z",
       "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
       "data": {
         "Name": "UTF-8",
@@ -213,7 +192,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:UTF-16",
       "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -230,8 +208,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
-      "resourceVersionCreationDateTime": "2020-07-08T22:31:27Z",
       "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
       "data": {
         "Name": "UTF-16",
@@ -243,7 +219,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:UTF-32",
       "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -260,8 +235,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
-      "resourceVersionCreationDateTime": "2020-07-08T22:31:27Z",
       "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
       "data": {
         "Name": "UTF-32",
@@ -273,7 +246,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:UCS-2",
       "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -290,8 +262,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
-      "resourceVersionCreationDateTime": "2020-07-08T22:31:27Z",
       "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
       "data": {
         "Name": "UCS-2",
@@ -303,7 +273,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:NATIVE",
       "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -320,8 +289,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
-      "resourceVersionCreationDateTime": "2020-07-08T22:31:27Z",
       "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
       "data": {
         "Name": "NATIVE",
@@ -333,7 +300,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:FIXED_POINT_GAIN",
       "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -350,8 +316,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
-      "resourceVersionCreationDateTime": "2020-07-08T22:31:27Z",
       "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
       "data": {
         "Name": "FIXED_POINT_GAIN",
@@ -363,7 +327,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:FIXED_POINT",
       "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -380,8 +343,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-08T22:31:27Z",
-      "resourceVersionCreationDateTime": "2020-07-08T22:31:27Z",
       "source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA b6cdb88e.",
       "data": {
         "Name": "FIXED_POINT",

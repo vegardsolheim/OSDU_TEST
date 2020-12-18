@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Prop",
       "kind": "osdu:wks:reference-data.ProjectStateType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
-      "resourceVersionCreationDateTime": "2020-09-29T18:40:17Z",
       "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
       "data": {
         "Name": "Proposal",
@@ -33,7 +30,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Plan",
       "kind": "osdu:wks:reference-data.ProjectStateType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -50,8 +46,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
-      "resourceVersionCreationDateTime": "2020-09-29T18:40:17Z",
       "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
       "data": {
         "Name": "Planning",
@@ -63,7 +57,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Proc",
       "kind": "osdu:wks:reference-data.ProjectStateType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -80,8 +73,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
-      "resourceVersionCreationDateTime": "2020-09-29T18:40:17Z",
       "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
       "data": {
         "Name": "Procurement",
@@ -93,7 +84,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Reg",
       "kind": "osdu:wks:reference-data.ProjectStateType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -110,8 +100,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
-      "resourceVersionCreationDateTime": "2020-09-29T18:40:17Z",
       "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
       "data": {
         "Name": "Regulatory",
@@ -123,7 +111,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Mob",
       "kind": "osdu:wks:reference-data.ProjectStateType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -140,8 +127,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
-      "resourceVersionCreationDateTime": "2020-09-29T18:40:17Z",
       "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
       "data": {
         "Name": "Mobilization",
@@ -153,7 +138,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Exec",
       "kind": "osdu:wks:reference-data.ProjectStateType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -170,8 +154,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
-      "resourceVersionCreationDateTime": "2020-09-29T18:40:17Z",
       "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
       "data": {
         "Name": "Execution",
@@ -183,7 +165,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Demob",
       "kind": "osdu:wks:reference-data.ProjectStateType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -200,8 +181,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
-      "resourceVersionCreationDateTime": "2020-09-29T18:40:17Z",
       "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
       "data": {
         "Name": "Demobilization",
@@ -213,7 +192,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Postmort",
       "kind": "osdu:wks:reference-data.ProjectStateType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -230,8 +208,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-29T18:40:17Z",
-      "resourceVersionCreationDateTime": "2020-09-29T18:40:17Z",
       "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
       "data": {
         "Name": "Postmortem",

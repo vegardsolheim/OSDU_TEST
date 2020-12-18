@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/LegalStatus:compliant",
       "kind": "osdu:wks:reference-data.LegalStatus.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-08-31T10:54:32Z",
-      "resourceVersionCreationDateTime": "2020-08-31T10:54:32Z",
       "source": "Workbook Authoring/LegalStatus.1.0.0.xlsx; commit SHA 0d28c839.",
       "data": {
         "Name": "compliant",
@@ -35,7 +32,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/LegalStatus:incompliant",
       "kind": "osdu:wks:reference-data.LegalStatus.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -52,8 +48,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-08-31T10:54:32Z",
-      "resourceVersionCreationDateTime": "2020-08-31T10:54:32Z",
       "source": "Workbook Authoring/LegalStatus.1.0.0.xlsx; commit SHA 0d28c839.",
       "data": {
         "Name": "incompliant",

@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/DimensionType:1D",
       "kind": "osdu:wks:reference-data.DimensionType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "1D",
@@ -32,7 +29,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/DimensionType:2D",
       "kind": "osdu:wks:reference-data.DimensionType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -49,8 +45,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "2D",
@@ -61,7 +55,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/DimensionType:3D",
       "kind": "osdu:wks:reference-data.DimensionType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -78,8 +71,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "3D",
@@ -90,7 +81,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/DimensionType:1D_TL",
       "kind": "osdu:wks:reference-data.DimensionType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -107,8 +97,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "1D_TL",
@@ -119,7 +107,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/DimensionType:2D_TL",
       "kind": "osdu:wks:reference-data.DimensionType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -136,8 +123,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "2D_TL",
@@ -148,7 +133,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/DimensionType:3D_TL",
       "kind": "osdu:wks:reference-data.DimensionType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -165,8 +149,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "3D_TL",

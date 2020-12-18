@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicBinGridType:Proc",
       "kind": "osdu:wks:reference-data.SeismicBinGridType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Processing",
@@ -33,7 +30,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicBinGridType:Acq",
       "kind": "osdu:wks:reference-data.SeismicBinGridType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -50,8 +46,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Acquisition",
@@ -63,7 +57,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicBinGridType:Vel",
       "kind": "osdu:wks:reference-data.SeismicBinGridType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -80,8 +73,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Velocity",

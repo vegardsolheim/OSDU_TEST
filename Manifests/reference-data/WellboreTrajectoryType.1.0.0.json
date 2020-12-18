@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/WellboreTrajectoryType:Vertical",
       "kind": "osdu:wks:reference-data.WellboreTrajectoryType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Vertical",
@@ -34,7 +31,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/WellboreTrajectoryType:Directional",
       "kind": "osdu:wks:reference-data.WellboreTrajectoryType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -51,8 +47,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Directional",
@@ -65,7 +59,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/WellboreTrajectoryType:Horizontal",
       "kind": "osdu:wks:reference-data.WellboreTrajectoryType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -82,8 +75,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Horizontal",

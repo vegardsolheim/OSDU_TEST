@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AFN",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Afghani",
@@ -38,7 +35,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:EUR",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -55,8 +51,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Euro",
@@ -73,7 +67,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ALL",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -90,8 +83,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Lek",
@@ -108,7 +99,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:DZD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -125,8 +115,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Algerian Dinar",
@@ -143,7 +131,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:USD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -160,8 +147,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "US Dollar",
@@ -178,7 +163,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AOA",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -195,8 +179,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Kwanza",
@@ -213,7 +195,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XCD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -230,8 +211,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "East Caribbean Dollar",
@@ -248,7 +227,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ARS",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -265,8 +243,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Argentine Peso",
@@ -283,7 +259,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AMD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -300,8 +275,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Armenian Dram",
@@ -318,7 +291,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AWG",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -335,8 +307,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Aruban Florin",
@@ -353,7 +323,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AUD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -370,8 +339,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Australian Dollar",
@@ -388,7 +355,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AZN",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -405,8 +371,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Azerbaijan Manat",
@@ -423,7 +387,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BSD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -440,8 +403,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Bahamian Dollar",
@@ -458,7 +419,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BHD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -475,8 +435,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Bahraini Dinar",
@@ -493,7 +451,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BDT",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -510,8 +467,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Taka",
@@ -528,7 +483,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BBD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -545,8 +499,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Barbados Dollar",
@@ -563,7 +515,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BYN",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -580,8 +531,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Belarusian Ruble",
@@ -598,7 +547,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BZD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -615,8 +563,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Belize Dollar",
@@ -633,7 +579,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XOF",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -650,8 +595,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "CFA Franc BCEAO",
@@ -668,7 +611,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BMD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -685,8 +627,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Bermudian Dollar",
@@ -703,7 +643,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:INR",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -720,8 +659,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Indian Rupee",
@@ -738,7 +675,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BTN",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -755,8 +691,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Ngultrum",
@@ -773,7 +707,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BOB",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -790,8 +723,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Boliviano",
@@ -808,7 +739,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BOV",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -825,8 +755,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Mvdol",
@@ -842,7 +770,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BAM",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -859,8 +786,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Convertible Mark",
@@ -877,7 +802,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BWP",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -894,8 +818,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Pula",
@@ -912,7 +834,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:NOK",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -929,8 +850,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Norwegian Krone",
@@ -947,7 +866,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BRL",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -964,8 +882,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Brazilian Real",
@@ -982,7 +898,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BND",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -999,8 +914,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Brunei Dollar",
@@ -1017,7 +930,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BGN",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1034,8 +946,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Bulgarian Lev",
@@ -1052,7 +962,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BIF",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1069,8 +978,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Burundi Franc",
@@ -1087,7 +994,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CVE",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1104,8 +1010,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Cabo Verde Escudo",
@@ -1122,7 +1026,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KHR",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1139,8 +1042,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Riel",
@@ -1157,7 +1058,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XAF",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1174,8 +1074,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "CFA Franc BEAC",
@@ -1192,7 +1090,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CAD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1209,8 +1106,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Canadian Dollar",
@@ -1227,7 +1122,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KYD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1244,8 +1138,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Cayman Islands Dollar",
@@ -1262,7 +1154,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CLP",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1279,8 +1170,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Chilean Peso",
@@ -1297,7 +1186,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CLF",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1314,8 +1202,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Unidad de Fomento",
@@ -1331,7 +1217,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CNY",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1348,8 +1233,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Yuan Renminbi",
@@ -1366,7 +1249,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:COP",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1383,8 +1265,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Colombian Peso",
@@ -1401,7 +1281,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:COU",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1418,8 +1297,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Unidad de Valor Real",
@@ -1435,7 +1312,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KMF",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1452,8 +1328,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Comorian Franc ",
@@ -1470,7 +1344,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CDF",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1487,8 +1360,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Congolese Franc",
@@ -1505,7 +1376,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:NZD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1522,8 +1392,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "New Zealand Dollar",
@@ -1540,7 +1408,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CRC",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1557,8 +1424,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Costa Rican Colon",
@@ -1575,7 +1440,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:HRK",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1592,8 +1456,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Kuna",
@@ -1610,7 +1472,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CUP",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1627,8 +1488,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Cuban Peso",
@@ -1645,7 +1504,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CUC",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1662,8 +1520,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Peso Convertible",
@@ -1680,7 +1536,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ANG",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1697,8 +1552,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Netherlands Antillean Guilder",
@@ -1715,7 +1568,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CZK",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1732,8 +1584,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Czech Koruna",
@@ -1750,7 +1600,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:DKK",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1767,8 +1616,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Danish Krone",
@@ -1785,7 +1632,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:DJF",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1802,8 +1648,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Djibouti Franc",
@@ -1820,7 +1664,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:DOP",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1837,8 +1680,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Dominican Peso",
@@ -1855,7 +1696,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:EGP",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1872,8 +1712,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Egyptian Pound",
@@ -1890,7 +1728,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SVC",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1907,8 +1744,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "El Salvador Colon",
@@ -1925,7 +1760,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ERN",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1942,8 +1776,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Nakfa",
@@ -1960,7 +1792,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SZL",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1977,8 +1808,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Lilangeni",
@@ -1995,7 +1824,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ETB",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2012,8 +1840,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Ethiopian Birr",
@@ -2030,7 +1856,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:FKP",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2047,8 +1872,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Falkland Islands Pound",
@@ -2065,7 +1888,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:FJD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2082,8 +1904,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Fiji Dollar",
@@ -2100,7 +1920,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XPF",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2117,8 +1936,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "CFP Franc",
@@ -2135,7 +1952,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GMD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2152,8 +1968,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Dalasi",
@@ -2170,7 +1984,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GEL",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2187,8 +2000,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Lari",
@@ -2205,7 +2016,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GHS",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2222,8 +2032,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Ghana Cedi",
@@ -2240,7 +2048,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GIP",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2257,8 +2064,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Gibraltar Pound",
@@ -2275,7 +2080,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GTQ",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2292,8 +2096,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Quetzal",
@@ -2310,7 +2112,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GBP",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2327,8 +2128,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Pound Sterling",
@@ -2345,7 +2144,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GNF",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2362,8 +2160,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Guinean Franc",
@@ -2380,7 +2176,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GYD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2397,8 +2192,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Guyana Dollar",
@@ -2415,7 +2208,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:HTG",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2432,8 +2224,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Gourde",
@@ -2450,7 +2240,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:HNL",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2467,8 +2256,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Lempira",
@@ -2485,7 +2272,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:HKD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2502,8 +2288,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Hong Kong Dollar",
@@ -2520,7 +2304,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:HUF",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2537,8 +2320,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Forint",
@@ -2555,7 +2336,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ISK",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2572,8 +2352,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Iceland Krona",
@@ -2590,7 +2368,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:IDR",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2607,8 +2384,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Rupiah",
@@ -2625,7 +2400,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XDR",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2642,8 +2416,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "SDR (Special Drawing Right)",
@@ -2659,7 +2431,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:IRR",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2676,8 +2447,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Iranian Rial",
@@ -2694,7 +2463,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:IQD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2711,8 +2479,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Iraqi Dinar",
@@ -2729,7 +2495,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ILS",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2746,8 +2511,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "New Israeli Sheqel",
@@ -2764,7 +2527,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:JMD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2781,8 +2543,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Jamaican Dollar",
@@ -2799,7 +2559,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:JPY",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2816,8 +2575,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Yen",
@@ -2834,7 +2591,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:JOD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2851,8 +2607,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Jordanian Dinar",
@@ -2869,7 +2623,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KZT",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2886,8 +2639,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Tenge",
@@ -2904,7 +2655,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KES",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2921,8 +2671,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Kenyan Shilling",
@@ -2939,7 +2687,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KPW",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2956,8 +2703,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "North Korean Won",
@@ -2974,7 +2719,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KRW",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2991,8 +2735,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Won",
@@ -3009,7 +2751,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KWD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3026,8 +2767,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Kuwaiti Dinar",
@@ -3044,7 +2783,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KGS",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3061,8 +2799,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Som",
@@ -3079,7 +2815,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:LAK",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3096,8 +2831,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Lao Kip",
@@ -3114,7 +2847,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:LBP",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3131,8 +2863,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Lebanese Pound",
@@ -3149,7 +2879,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:LSL",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3166,8 +2895,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Loti",
@@ -3184,7 +2911,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ZAR",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3201,8 +2927,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Rand",
@@ -3219,7 +2943,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:LRD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3236,8 +2959,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Liberian Dollar",
@@ -3254,7 +2975,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:LYD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3271,8 +2991,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Libyan Dinar",
@@ -3289,7 +3007,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CHF",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3306,8 +3023,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Swiss Franc",
@@ -3324,7 +3039,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MOP",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3341,8 +3055,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Pataca",
@@ -3359,7 +3071,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MKD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3376,8 +3087,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Denar",
@@ -3394,7 +3103,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MGA",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3411,8 +3119,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Malagasy Ariary",
@@ -3429,7 +3135,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MWK",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3446,8 +3151,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Malawi Kwacha",
@@ -3464,7 +3167,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MYR",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3481,8 +3183,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Malaysian Ringgit",
@@ -3499,7 +3199,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MVR",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3516,8 +3215,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Rufiyaa",
@@ -3534,7 +3231,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MRU",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3551,8 +3247,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Ouguiya",
@@ -3569,7 +3263,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MUR",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3586,8 +3279,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Mauritius Rupee",
@@ -3604,7 +3295,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XUA",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3621,8 +3311,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "ADB Unit of Account",
@@ -3638,7 +3326,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MXN",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3655,8 +3342,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Mexican Peso",
@@ -3673,7 +3358,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MXV",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3690,8 +3374,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Mexican Unidad de Inversion (UDI)",
@@ -3707,7 +3389,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MDL",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3724,8 +3405,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Moldovan Leu",
@@ -3742,7 +3421,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MNT",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3759,8 +3437,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Tugrik",
@@ -3777,7 +3453,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MAD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3794,8 +3469,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Moroccan Dirham",
@@ -3812,7 +3485,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MZN",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3829,8 +3501,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Mozambique Metical",
@@ -3847,7 +3517,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MMK",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3864,8 +3533,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Kyat",
@@ -3882,7 +3549,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:NAD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3899,8 +3565,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Namibia Dollar",
@@ -3917,7 +3581,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:NPR",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3934,8 +3597,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Nepalese Rupee",
@@ -3952,7 +3613,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:NIO",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3969,8 +3629,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Cordoba Oro",
@@ -3987,7 +3645,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:NGN",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4004,8 +3661,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Naira",
@@ -4022,7 +3677,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:OMR",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4039,8 +3693,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Rial Omani",
@@ -4057,7 +3709,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PKR",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4074,8 +3725,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Pakistan Rupee",
@@ -4092,7 +3741,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PAB",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4109,8 +3757,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Balboa",
@@ -4127,7 +3773,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PGK",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4144,8 +3789,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Kina",
@@ -4162,7 +3805,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PYG",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4179,8 +3821,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Guarani",
@@ -4197,7 +3837,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PEN",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4214,8 +3853,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Sol",
@@ -4232,7 +3869,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PHP",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4249,8 +3885,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Philippine Peso",
@@ -4267,7 +3901,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PLN",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4284,8 +3917,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Zloty",
@@ -4302,7 +3933,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:QAR",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4319,8 +3949,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Qatari Rial",
@@ -4337,7 +3965,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:RON",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4354,8 +3981,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Romanian Leu",
@@ -4372,7 +3997,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:RUB",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4389,8 +4013,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Russian Ruble",
@@ -4407,7 +4029,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:RWF",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4424,8 +4045,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Rwanda Franc",
@@ -4442,7 +4061,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SHP",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4459,8 +4077,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Saint Helena Pound",
@@ -4477,7 +4093,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:WST",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4494,8 +4109,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Tala",
@@ -4512,7 +4125,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:STN",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4529,8 +4141,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Dobra",
@@ -4547,7 +4157,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SAR",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4564,8 +4173,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Saudi Riyal",
@@ -4582,7 +4189,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:RSD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4599,8 +4205,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Serbian Dinar",
@@ -4617,7 +4221,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SCR",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4634,8 +4237,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Seychelles Rupee",
@@ -4652,7 +4253,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SLL",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4669,8 +4269,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Leone",
@@ -4687,7 +4285,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SGD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4704,8 +4301,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Singapore Dollar",
@@ -4722,7 +4317,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XSU",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4739,8 +4333,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Sucre",
@@ -4756,7 +4348,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SBD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4773,8 +4364,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Solomon Islands Dollar",
@@ -4791,7 +4380,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SOS",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4808,8 +4396,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Somali Shilling",
@@ -4826,7 +4412,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SSP",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4843,8 +4428,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "South Sudanese Pound",
@@ -4861,7 +4444,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:LKR",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4878,8 +4460,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Sri Lanka Rupee",
@@ -4896,7 +4476,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SDG",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4913,8 +4492,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Sudanese Pound",
@@ -4931,7 +4508,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SRD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4948,8 +4524,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Surinam Dollar",
@@ -4966,7 +4540,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SEK",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4983,8 +4556,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Swedish Krona",
@@ -5001,7 +4572,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CHE",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5018,8 +4588,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "WIR Euro",
@@ -5035,7 +4603,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CHW",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5052,8 +4619,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "WIR Franc",
@@ -5069,7 +4634,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SYP",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5086,8 +4650,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Syrian Pound",
@@ -5104,7 +4666,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TWD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5121,8 +4682,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "New Taiwan Dollar",
@@ -5139,7 +4698,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TJS",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5156,8 +4714,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Somoni",
@@ -5174,7 +4730,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TZS",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5191,8 +4746,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Tanzanian Shilling",
@@ -5209,7 +4762,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:THB",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5226,8 +4778,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Baht",
@@ -5244,7 +4794,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TOP",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5261,8 +4810,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Pa\u2019anga",
@@ -5279,7 +4826,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TTD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5296,8 +4842,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Trinidad and Tobago Dollar",
@@ -5314,7 +4858,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TND",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5331,8 +4874,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Tunisian Dinar",
@@ -5349,7 +4890,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TRY",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5366,8 +4906,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Turkish Lira",
@@ -5384,7 +4922,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TMT",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5401,8 +4938,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Turkmenistan New Manat",
@@ -5419,7 +4954,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:UGX",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5436,8 +4970,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Uganda Shilling",
@@ -5454,7 +4986,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:UAH",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5471,8 +5002,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Hryvnia",
@@ -5489,7 +5018,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AED",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5506,8 +5034,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "UAE Dirham",
@@ -5524,7 +5050,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:USN",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5541,8 +5066,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "US Dollar (Next day)",
@@ -5558,7 +5081,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:UYU",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5575,8 +5097,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Peso Uruguayo",
@@ -5593,7 +5113,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:UYI",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5610,8 +5129,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Uruguay Peso en Unidades Indexadas (UI)",
@@ -5627,7 +5144,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:UYW",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5644,8 +5160,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Unidad Previsional",
@@ -5661,7 +5175,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:UZS",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5678,8 +5191,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Uzbekistan Sum",
@@ -5696,7 +5207,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:VUV",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5713,8 +5223,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Vatu",
@@ -5731,7 +5239,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:VES",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5748,8 +5255,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Bol\u00edvar Soberano",
@@ -5765,7 +5270,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:VND",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5782,8 +5286,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Dong",
@@ -5800,7 +5302,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:YER",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5817,8 +5318,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Yemeni Rial",
@@ -5835,7 +5334,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ZMW",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5852,8 +5350,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Zambian Kwacha",
@@ -5870,7 +5366,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ZWL",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5887,8 +5382,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Zimbabwe Dollar",
@@ -5904,7 +5397,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XBA",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5921,8 +5413,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Bond Markets Unit European Composite Unit (EURCO)",
@@ -5938,7 +5428,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XBB",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5955,8 +5444,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Bond Markets Unit European Monetary Unit (E.M.U.-6)",
@@ -5972,7 +5459,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XBC",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5989,8 +5475,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Bond Markets Unit European Unit of Account 9 (E.U.A.-9)",
@@ -6006,7 +5490,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XBD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6023,8 +5506,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Bond Markets Unit European Unit of Account 17 (E.U.A.-17)",
@@ -6040,7 +5521,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XTS",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6057,8 +5537,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Codes specifically reserved for testing purposes",
@@ -6074,7 +5552,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XXX",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6091,8 +5568,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "The codes assigned for transactions where no currency is involved",
@@ -6108,7 +5583,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XAU",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6125,8 +5599,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Gold",
@@ -6142,7 +5614,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XPD",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6159,8 +5630,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Palladium",
@@ -6176,7 +5645,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XPT",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6193,8 +5661,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Platinum",
@@ -6210,7 +5676,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XAG",
       "kind": "osdu:wks:reference-data.Currency.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6227,8 +5692,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-26T10:08:26Z",
-      "resourceVersionCreationDateTime": "2020-11-26T10:08:26Z",
       "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA bf0476d7.",
       "data": {
         "Name": "Silver",

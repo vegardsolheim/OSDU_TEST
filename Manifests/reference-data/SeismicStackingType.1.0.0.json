@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:Stk",
       "kind": "osdu:wks:reference-data.SeismicStackingType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-10-01T00:02:36Z",
-      "resourceVersionCreationDateTime": "2020-10-01T00:02:36Z",
       "source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.",
       "data": {
         "Name": "Full Stack",
@@ -33,7 +30,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:PartStk",
       "kind": "osdu:wks:reference-data.SeismicStackingType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -50,8 +46,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-10-01T00:02:36Z",
-      "resourceVersionCreationDateTime": "2020-10-01T00:02:36Z",
       "source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.",
       "data": {
         "Name": "Partial Stack",
@@ -63,7 +57,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:OffStk",
       "kind": "osdu:wks:reference-data.SeismicStackingType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -80,8 +73,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-10-01T00:02:36Z",
-      "resourceVersionCreationDateTime": "2020-10-01T00:02:36Z",
       "source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.",
       "data": {
         "Name": "Partial Stack - Offset",
@@ -93,7 +84,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:AngStk",
       "kind": "osdu:wks:reference-data.SeismicStackingType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -110,8 +100,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-10-01T00:02:36Z",
-      "resourceVersionCreationDateTime": "2020-10-01T00:02:36Z",
       "source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.",
       "data": {
         "Name": "Partial Stack - Angle",
@@ -123,7 +111,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:AzmStk",
       "kind": "osdu:wks:reference-data.SeismicStackingType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -140,8 +127,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-10-01T00:02:36Z",
-      "resourceVersionCreationDateTime": "2020-10-01T00:02:36Z",
       "source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.",
       "data": {
         "Name": "Partial Stack - Azimuth",
@@ -153,7 +138,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:DivStk",
       "kind": "osdu:wks:reference-data.SeismicStackingType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -170,8 +154,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-10-01T00:02:36Z",
-      "resourceVersionCreationDateTime": "2020-10-01T00:02:36Z",
       "source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.",
       "data": {
         "Name": "Diversity Stack",
@@ -183,7 +165,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:MedStk",
       "kind": "osdu:wks:reference-data.SeismicStackingType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -200,8 +181,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-10-01T00:02:36Z",
-      "resourceVersionCreationDateTime": "2020-10-01T00:02:36Z",
       "source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.",
       "data": {
         "Name": "Median Stack",

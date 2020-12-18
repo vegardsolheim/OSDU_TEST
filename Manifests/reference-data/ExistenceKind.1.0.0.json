@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ExistenceKind:Prototype",
       "kind": "osdu:wks:reference-data.ExistenceKind.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Prototype",
@@ -35,7 +32,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ExistenceKind:Planned",
       "kind": "osdu:wks:reference-data.ExistenceKind.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -52,8 +48,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Planned",
@@ -67,7 +61,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ExistenceKind:Actual",
       "kind": "osdu:wks:reference-data.ExistenceKind.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -84,8 +77,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Actual",

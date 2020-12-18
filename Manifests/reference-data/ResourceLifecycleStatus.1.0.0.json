@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ResourceLifecycleStatus:LOADING",
       "kind": "osdu:wks:reference-data.ResourceLifecycleStatus.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T18:23:30Z",
-      "resourceVersionCreationDateTime": "2020-11-29T18:23:30Z",
       "source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 03665ec6.",
       "data": {
         "Name": "LOADING",
@@ -34,7 +31,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ResourceLifecycleStatus:RECIEVED",
       "kind": "osdu:wks:reference-data.ResourceLifecycleStatus.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -51,8 +47,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T18:23:30Z",
-      "resourceVersionCreationDateTime": "2020-11-29T18:23:30Z",
       "source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 03665ec6.",
       "data": {
         "Name": "RECIEVED",
@@ -65,7 +59,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ResourceLifecycleStatus:ACCEPTED",
       "kind": "osdu:wks:reference-data.ResourceLifecycleStatus.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -82,8 +75,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T18:23:30Z",
-      "resourceVersionCreationDateTime": "2020-11-29T18:23:30Z",
       "source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 03665ec6.",
       "data": {
         "Name": "ACCEPTED",
@@ -96,7 +87,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ResourceLifecycleStatus:RESCINDED",
       "kind": "osdu:wks:reference-data.ResourceLifecycleStatus.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -113,8 +103,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T18:23:30Z",
-      "resourceVersionCreationDateTime": "2020-11-29T18:23:30Z",
       "source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 03665ec6.",
       "data": {
         "Name": "RESCINDED",

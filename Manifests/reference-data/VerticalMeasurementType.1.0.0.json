@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Plug Back depth",
       "kind": "osdu:wks:reference-data.VerticalMeasurementType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Plug Back depth",
@@ -34,7 +31,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Total Depth",
       "kind": "osdu:wks:reference-data.VerticalMeasurementType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -51,8 +47,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Total Depth",
@@ -65,7 +59,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Kelly Bushing",
       "kind": "osdu:wks:reference-data.VerticalMeasurementType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -82,8 +75,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Kelly Bushing",
@@ -96,7 +87,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Rotary Table",
       "kind": "osdu:wks:reference-data.VerticalMeasurementType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -113,8 +103,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotary Table",
@@ -127,7 +115,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Drill Floor",
       "kind": "osdu:wks:reference-data.VerticalMeasurementType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -144,8 +131,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Drill Floor",
@@ -158,7 +143,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Mudline",
       "kind": "osdu:wks:reference-data.VerticalMeasurementType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -175,8 +159,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Mudline",
@@ -189,7 +171,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Mean Sea Level",
       "kind": "osdu:wks:reference-data.VerticalMeasurementType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -206,8 +187,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Mean Sea Level",
@@ -220,7 +199,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Lowest Astronomical Tide",
       "kind": "osdu:wks:reference-data.VerticalMeasurementType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -237,8 +215,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Lowest Astronomical Tide",
@@ -251,7 +227,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Ground level",
       "kind": "osdu:wks:reference-data.VerticalMeasurementType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -268,8 +243,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Ground level",
@@ -282,7 +255,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Casing Flange",
       "kind": "osdu:wks:reference-data.VerticalMeasurementType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -299,8 +271,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Casing Flange",
@@ -313,7 +283,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Tubing Head",
       "kind": "osdu:wks:reference-data.VerticalMeasurementType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -330,8 +299,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Tubing Head",
@@ -344,7 +311,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Ellipsoid Surface",
       "kind": "osdu:wks:reference-data.VerticalMeasurementType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -361,8 +327,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Ellipsoid Surface",
@@ -375,7 +339,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Fluid Contact Surface",
       "kind": "osdu:wks:reference-data.VerticalMeasurementType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -392,8 +355,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Fluid Contact Surface",
@@ -406,7 +367,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Kick Off Point",
       "kind": "osdu:wks:reference-data.VerticalMeasurementType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -423,8 +383,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Kick Off Point",
@@ -437,7 +395,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Crown Valve",
       "kind": "osdu:wks:reference-data.VerticalMeasurementType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -454,8 +411,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Crown Valve",
@@ -468,7 +423,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/VerticalMeasurementType:Arbitrary Point",
       "kind": "osdu:wks:reference-data.VerticalMeasurementType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -485,8 +439,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Arbitrary Point",
