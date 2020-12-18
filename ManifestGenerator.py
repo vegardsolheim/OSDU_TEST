@@ -64,7 +64,7 @@ class Constants(object):
                "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…']
     RX = '[' + re.escape(''.join(SYMBOLS)) + ']'
     KEEP_ORIGINAL_ID = True
-    ADD_ENERGISTICS_PREFIX = True
+    ADD_ENERGISTICS_PREFIX = False
     # context
     CURRENT_ENTITY = ''
     SPELL = None
@@ -381,15 +381,12 @@ class ManifestGenerator(object):
 
     @staticmethod
     def __create_manifest_record(kind: str, identity: str, data: dict, date: datetime, path: str, sha: str) -> dict:
-        t = date.isoformat() + 'Z'
+        # date is not used - Storage will record the actual record creation/version dates
         manifest = {
             'id': identity,
             'kind': '{}:reference-data.{}'.format(Constants.SCHEMA_AUTHORITY_SOURCE, kind),
-            'groupType': 'reference-data',
             'acl': Constants.ACL,
             'legal': Constants.LEGAL,
-            'resourceObjectCreationDateTime': t,
-            'resourceVersionCreationDateTime': t,
             'source': 'Workbook {}; commit SHA {}.'.format(path, sha),
             'data': data
         }

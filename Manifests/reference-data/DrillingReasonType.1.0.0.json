@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Development",
       "kind": "osdu:wks:reference-data.DrillingReasonType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Development ",
@@ -34,7 +31,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Stratigraphic Test",
       "kind": "osdu:wks:reference-data.DrillingReasonType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -51,8 +47,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Stratigraphic Test ",
@@ -65,7 +59,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:New-field wildcat",
       "kind": "osdu:wks:reference-data.DrillingReasonType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -82,8 +75,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "New-field wildcat",
@@ -96,7 +87,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:New-pool wildcat",
       "kind": "osdu:wks:reference-data.DrillingReasonType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -113,8 +103,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "New-pool wildcat",
@@ -127,7 +115,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Deeper pool test",
       "kind": "osdu:wks:reference-data.DrillingReasonType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -144,8 +131,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Deeper pool test",
@@ -158,7 +143,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Shallower pool test",
       "kind": "osdu:wks:reference-data.DrillingReasonType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -175,8 +159,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Shallower pool test",
@@ -189,7 +171,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Extension",
       "kind": "osdu:wks:reference-data.DrillingReasonType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -206,8 +187,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Extension",
@@ -220,7 +199,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Service",
       "kind": "osdu:wks:reference-data.DrillingReasonType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -237,8 +215,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Service",

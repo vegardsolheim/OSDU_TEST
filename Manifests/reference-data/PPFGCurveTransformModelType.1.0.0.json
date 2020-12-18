@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Eaton",
       "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Eaton",
@@ -34,7 +31,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Bowers",
       "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -51,8 +47,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Bowers",
@@ -65,7 +59,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Equivalent Depth",
       "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -82,8 +75,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Equivalent Depth",
@@ -96,7 +87,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Diagenetic",
       "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -113,8 +103,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Diagenetic",
@@ -127,7 +115,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Eaton-Daines",
       "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -144,8 +131,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Eaton-Daines",
@@ -158,7 +143,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Apparent Poisson's Ratio",
       "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -175,8 +159,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Apparent Poisson's Ratio",
@@ -189,7 +171,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Stress Path",
       "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -206,8 +187,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Stress Path",
@@ -220,7 +199,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:K0",
       "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -237,8 +215,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "K0",

@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveProbability:Most Likely",
       "kind": "osdu:wks:reference-data.PPFGCurveProbability.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Most Likely",
@@ -34,7 +31,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveProbability:Minimum",
       "kind": "osdu:wks:reference-data.PPFGCurveProbability.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -51,8 +47,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Minimum",
@@ -65,7 +59,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveProbability:Maximum",
       "kind": "osdu:wks:reference-data.PPFGCurveProbability.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -82,8 +75,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Maximum",
@@ -96,7 +87,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveProbability:P10",
       "kind": "osdu:wks:reference-data.PPFGCurveProbability.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -113,8 +103,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "P10",
@@ -127,7 +115,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveProbability:P50",
       "kind": "osdu:wks:reference-data.PPFGCurveProbability.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -144,8 +131,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "P50",
@@ -158,7 +143,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveProbability:P90",
       "kind": "osdu:wks:reference-data.PPFGCurveProbability.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -175,8 +159,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "P90",
@@ -189,7 +171,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveProbability:Mean",
       "kind": "osdu:wks:reference-data.PPFGCurveProbability.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -206,8 +187,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Mean",
@@ -220,7 +199,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveProbability:Low",
       "kind": "osdu:wks:reference-data.PPFGCurveProbability.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -237,8 +215,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Low",
@@ -251,7 +227,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveProbability:Mid",
       "kind": "osdu:wks:reference-data.PPFGCurveProbability.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -268,8 +243,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Mid",
@@ -282,7 +255,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveProbability:High",
       "kind": "osdu:wks:reference-data.PPFGCurveProbability.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -299,8 +271,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "High",

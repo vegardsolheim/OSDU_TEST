@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ParameterType:Slot Name",
       "kind": "osdu:wks:reference-data.ParameterType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Slot Name",
@@ -34,7 +31,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ParameterType:Permit Number",
       "kind": "osdu:wks:reference-data.ParameterType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -51,8 +47,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Permit Number",

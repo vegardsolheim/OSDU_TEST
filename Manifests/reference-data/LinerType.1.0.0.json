@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/LinerType:slotted",
       "kind": "osdu:wks:reference-data.LinerType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "slotted",
@@ -32,7 +29,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/LinerType:gravel packed",
       "kind": "osdu:wks:reference-data.LinerType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -49,8 +45,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "gravel packed",
@@ -61,7 +55,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/LinerType:pre-perforated",
       "kind": "osdu:wks:reference-data.LinerType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -78,8 +71,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "pre-perforated",

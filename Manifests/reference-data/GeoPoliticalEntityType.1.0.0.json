@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Area",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Area",
@@ -33,7 +30,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:AssociatedState",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -50,8 +46,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Associated State",
@@ -63,7 +57,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:AutonomousCommunity",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -80,8 +73,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Autonomous Community",
@@ -93,7 +84,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Barony",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -110,8 +100,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Barony",
@@ -123,7 +111,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Canton",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -140,8 +127,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Canton",
@@ -153,7 +138,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:CapitalCity",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -170,8 +154,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Capital City",
@@ -183,7 +165,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:City",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -200,8 +181,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "City",
@@ -213,7 +192,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Community",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -230,8 +208,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Community",
@@ -243,7 +219,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:ConfederatedState",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -260,8 +235,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Confederated State",
@@ -273,7 +246,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Constituency",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -290,8 +262,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Constituency",
@@ -303,7 +273,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Country",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -320,8 +289,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Country",
@@ -333,7 +300,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:County",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -350,8 +316,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "County",
@@ -363,7 +327,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:CrownDependency",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -380,8 +343,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Crown Dependency",
@@ -393,7 +354,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Department",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -410,8 +370,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Department",
@@ -423,7 +381,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:District",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -440,8 +397,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "District",
@@ -453,7 +408,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Division",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -470,8 +424,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Division",
@@ -483,7 +435,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Duchy",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -500,8 +451,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Duchy",
@@ -513,7 +462,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Empire",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -530,8 +478,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Empire",
@@ -543,7 +489,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Entity",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -560,8 +505,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Entity",
@@ -573,7 +516,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:FederatedState",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -590,8 +532,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Federated state",
@@ -603,7 +543,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Governorate",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -620,8 +559,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Governorate",
@@ -633,7 +570,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Hundred",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -650,8 +586,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Hundred",
@@ -663,7 +597,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:IndianReservation",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -680,8 +613,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Indian Reservation",
@@ -693,7 +624,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:InsularArea",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -710,8 +640,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Insular Area",
@@ -723,7 +651,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Kingdom",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -740,8 +667,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Kingdom",
@@ -753,7 +678,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:LocalCouncil",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -770,8 +694,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Local Council",
@@ -783,7 +705,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:LocalGovernmentArea",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -800,8 +721,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Local Government Area",
@@ -813,7 +732,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:MetropolitanArea",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -830,8 +748,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Metropolitan Area",
@@ -843,7 +759,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Municipality",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -860,8 +775,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Municipality",
@@ -873,7 +786,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:NationalRecreationArea",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -890,8 +802,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "National Recreation Area",
@@ -903,7 +813,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Oblast",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -920,8 +829,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Oblast",
@@ -933,7 +840,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Parish",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -950,8 +856,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Parish",
@@ -963,7 +867,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Prefecture",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -980,8 +883,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Prefecture",
@@ -993,7 +894,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Principality",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1010,8 +910,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Principality",
@@ -1023,7 +921,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Province",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1040,8 +937,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Province",
@@ -1053,7 +948,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Rancheria",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1070,8 +964,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Rancheria",
@@ -1083,7 +975,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Region",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1100,8 +991,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Region",
@@ -1113,7 +1002,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:RegionalCounty",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1130,8 +1018,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Regional County",
@@ -1143,7 +1029,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Rural",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1160,8 +1045,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Rural",
@@ -1173,7 +1056,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Shire",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1190,8 +1072,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Shire",
@@ -1203,7 +1083,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:SovereignState",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1220,8 +1099,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Sovereign State",
@@ -1233,7 +1110,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:SpecialAdministrativeRegion",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1250,8 +1126,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Special Administrative Region",
@@ -1263,7 +1137,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:State",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1280,8 +1153,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "State",
@@ -1293,7 +1164,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Territory",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1310,8 +1180,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Territory",
@@ -1323,7 +1191,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Town",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1340,8 +1207,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Town",
@@ -1353,7 +1218,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Township",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1370,8 +1234,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Township",
@@ -1383,7 +1245,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:UrbanArea",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1400,8 +1261,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Urban area",
@@ -1413,7 +1272,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Village",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1430,8 +1288,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Village",
@@ -1443,7 +1299,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Voivodeship",
       "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1460,8 +1315,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T19:42:49Z",
-      "resourceVersionCreationDateTime": "2020-11-29T19:42:49Z",
       "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Voivodeship",

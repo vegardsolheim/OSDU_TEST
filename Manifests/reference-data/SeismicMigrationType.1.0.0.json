@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:TimeMig",
       "kind": "osdu:wks:reference-data.SeismicMigrationType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
-      "resourceVersionCreationDateTime": "2020-09-30T23:47:12Z",
       "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
       "data": {
         "Name": "Poststack Time",
@@ -33,7 +30,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:DepthMig",
       "kind": "osdu:wks:reference-data.SeismicMigrationType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -50,8 +46,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
-      "resourceVersionCreationDateTime": "2020-09-30T23:47:12Z",
       "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
       "data": {
         "Name": "Poststack Depth",
@@ -63,7 +57,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:PSTM",
       "kind": "osdu:wks:reference-data.SeismicMigrationType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -80,8 +73,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
-      "resourceVersionCreationDateTime": "2020-09-30T23:47:12Z",
       "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
       "data": {
         "Name": "Prestack Time",
@@ -93,7 +84,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:PSDM",
       "kind": "osdu:wks:reference-data.SeismicMigrationType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -110,8 +100,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
-      "resourceVersionCreationDateTime": "2020-09-30T23:47:12Z",
       "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
       "data": {
         "Name": "Prestack Depth",
@@ -123,7 +111,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:TimeMig-Kirch",
       "kind": "osdu:wks:reference-data.SeismicMigrationType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -140,8 +127,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
-      "resourceVersionCreationDateTime": "2020-09-30T23:47:12Z",
       "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
       "data": {
         "Name": "Poststack Time - Kirchhoff",
@@ -153,7 +138,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:DepthMig-Kirch",
       "kind": "osdu:wks:reference-data.SeismicMigrationType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -170,8 +154,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
-      "resourceVersionCreationDateTime": "2020-09-30T23:47:12Z",
       "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
       "data": {
         "Name": "Poststack Depth - Kirchhoff",
@@ -183,7 +165,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:PSTM-Kirch",
       "kind": "osdu:wks:reference-data.SeismicMigrationType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -200,8 +181,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
-      "resourceVersionCreationDateTime": "2020-09-30T23:47:12Z",
       "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
       "data": {
         "Name": "Prestack Time - Kirchhoff",
@@ -213,7 +192,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:PSDM-Kirch",
       "kind": "osdu:wks:reference-data.SeismicMigrationType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -230,8 +208,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-30T23:47:12Z",
-      "resourceVersionCreationDateTime": "2020-09-30T23:47:12Z",
       "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
       "data": {
         "Name": "Prestack Depth - Kirchhoff",

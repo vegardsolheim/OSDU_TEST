@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Abandon",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Abandon",
@@ -34,7 +31,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Decomissioned",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -51,8 +47,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Decomissioned",
@@ -65,7 +59,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Plugged",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -82,8 +75,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Plugged",
@@ -96,7 +87,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Cancel",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -113,8 +103,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Cancel",
@@ -127,7 +115,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Closeout",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -144,8 +131,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Closeout",
@@ -158,7 +143,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Completion",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -175,8 +159,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Completion",
@@ -189,7 +171,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Completion Report",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -206,8 +187,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Completion Report",
@@ -220,7 +199,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:End of Well Report",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -237,8 +215,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "End of Well Report",
@@ -251,7 +227,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Confidentiality Remove",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -268,8 +243,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Confidentiality Remove",
@@ -282,7 +255,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Contract Date",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -299,8 +271,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Contract Date",
@@ -313,7 +283,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Last Completion",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -330,8 +299,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Last Completion",
@@ -344,7 +311,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:On Injection",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -361,8 +327,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "On Injection",
@@ -375,7 +339,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:On Production",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -392,8 +355,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "On Production",
@@ -406,7 +367,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Permit",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -423,8 +383,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Permit",
@@ -437,7 +395,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Production Finish",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -454,8 +411,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Production Finish",
@@ -468,7 +423,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Production Start",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -485,8 +439,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Production Start",
@@ -499,7 +451,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Public Release",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -516,8 +467,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Public Release",
@@ -530,7 +479,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Reentry",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -547,8 +495,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Reentry",
@@ -561,7 +507,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Report To Government",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -578,8 +523,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Report To Government",
@@ -592,7 +535,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Resume",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -609,8 +551,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Resume",
@@ -623,7 +563,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Rig Release",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -640,8 +579,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rig Release",
@@ -654,7 +591,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Spud",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -671,8 +607,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Spud",
@@ -685,7 +619,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Suspension",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -702,8 +635,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Suspension",
@@ -716,7 +647,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:TD Reached",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -733,8 +663,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "TD Reached",
@@ -747,7 +675,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Workover Start",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -764,8 +691,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Workover Start",
@@ -778,7 +703,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Workover Finish",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -795,8 +719,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Workover Finish",
@@ -809,7 +731,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Shut-in",
       "kind": "osdu:wks:reference-data.FacilityEventType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -826,8 +747,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Shut-in",

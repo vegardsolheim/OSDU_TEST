@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/StringClass:Drilling",
       "kind": "osdu:wks:reference-data.StringClass.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Drilling",
@@ -32,7 +29,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/StringClass:Protective",
       "kind": "osdu:wks:reference-data.StringClass.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -49,8 +45,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Protective",
@@ -61,7 +55,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/StringClass:Production",
       "kind": "osdu:wks:reference-data.StringClass.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -78,8 +71,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Production",
@@ -90,7 +81,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/StringClass:Tubing",
       "kind": "osdu:wks:reference-data.StringClass.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -107,8 +97,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Tubing",
@@ -119,7 +107,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/StringClass:Conductor",
       "kind": "osdu:wks:reference-data.StringClass.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -136,8 +123,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Conductor",
@@ -148,7 +133,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/StringClass:Surface",
       "kind": "osdu:wks:reference-data.StringClass.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -165,8 +149,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Surface",
@@ -177,7 +159,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/StringClass:Intermediate",
       "kind": "osdu:wks:reference-data.StringClass.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -194,8 +175,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Intermediate",

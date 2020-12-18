@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/OrganisationType:Organisation Unit",
       "kind": "osdu:wks:reference-data.OrganisationType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Organisation Unit",
@@ -34,7 +31,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/OrganisationType:Government Agency",
       "kind": "osdu:wks:reference-data.OrganisationType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -51,8 +47,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Government Agency",
@@ -65,7 +59,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/OrganisationType:Academic Institution",
       "kind": "osdu:wks:reference-data.OrganisationType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -82,8 +75,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Academic Institution",
@@ -96,7 +87,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/OrganisationType:Industry Organization",
       "kind": "osdu:wks:reference-data.OrganisationType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -113,8 +103,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Industry Organization",
@@ -127,7 +115,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/OrganisationType:Non-governmental Organization",
       "kind": "osdu:wks:reference-data.OrganisationType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -144,8 +131,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Non-governmental Organization",

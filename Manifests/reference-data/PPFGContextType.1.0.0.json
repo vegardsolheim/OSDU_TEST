@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Interpretation- PreDrill",
       "kind": "osdu:wks:reference-data.PPFGContextType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Interpretation- PreDrill",
@@ -34,7 +31,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Interpretation- PostDrill",
       "kind": "osdu:wks:reference-data.PPFGContextType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -51,8 +47,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Interpretation- PostDrill",
@@ -65,7 +59,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Measured",
       "kind": "osdu:wks:reference-data.PPFGContextType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -82,8 +75,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Measured",
@@ -96,7 +87,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Inferred",
       "kind": "osdu:wks:reference-data.PPFGContextType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -113,8 +103,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Inferred",
@@ -127,7 +115,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Estimated",
       "kind": "osdu:wks:reference-data.PPFGContextType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -144,8 +131,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Estimated",
@@ -158,7 +143,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Transform",
       "kind": "osdu:wks:reference-data.PPFGContextType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -175,8 +159,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Transform",
@@ -189,7 +171,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Basin Model",
       "kind": "osdu:wks:reference-data.PPFGContextType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -206,8 +187,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Basin Model",
@@ -220,7 +199,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGContextType:RealTime",
       "kind": "osdu:wks:reference-data.PPFGContextType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -237,8 +215,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "RealTime",

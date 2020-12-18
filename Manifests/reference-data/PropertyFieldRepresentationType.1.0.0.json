@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PropertyFieldRepresentationType:Grid",
       "kind": "osdu:wks:reference-data.PropertyFieldRepresentationType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Grid",
@@ -33,7 +30,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PropertyFieldRepresentationType:Mesh",
       "kind": "osdu:wks:reference-data.PropertyFieldRepresentationType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -50,8 +46,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Mesh",
@@ -63,7 +57,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/PropertyFieldRepresentationType:Profile",
       "kind": "osdu:wks:reference-data.PropertyFieldRepresentationType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -80,8 +73,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Profile",

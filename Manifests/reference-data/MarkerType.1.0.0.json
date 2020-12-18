@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:BIOSTRATIGRAPHY",
       "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "BIOSTRATIGRAPHY",
@@ -33,7 +30,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:CHRONOSTRATIGRAPHY",
       "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -50,8 +46,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "CHRONOSTRATIGRAPHY",
@@ -63,7 +57,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:LITHOSTRATIGRAPHY",
       "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -80,8 +73,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "LITHOSTRATIGRAPHY",
@@ -93,7 +84,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:SEQUENCESTRATIGRAPHY",
       "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -110,8 +100,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "SEQUENCESTRATIGRAPHY",
@@ -123,7 +111,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:SEISMIC",
       "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -140,8 +127,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "SEISMIC",
@@ -153,7 +138,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:Fluid Stratigraphy",
       "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -170,8 +154,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Fluid Stratigraphy",
@@ -183,7 +165,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:Magnetostratigraphic",
       "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -200,8 +181,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Magnetostratigraphic",

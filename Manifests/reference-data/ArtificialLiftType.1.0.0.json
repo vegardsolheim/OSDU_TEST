@@ -3,7 +3,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:NoArtificialLift",
       "kind": "osdu:wks:reference-data.ArtificialLiftType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,8 +19,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T18:24:38Z",
-      "resourceVersionCreationDateTime": "2020-11-29T18:24:38Z",
       "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653.",
       "data": {
         "Name": "No artificial lift",
@@ -33,7 +30,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:OtherLiftType",
       "kind": "osdu:wks:reference-data.ArtificialLiftType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -50,8 +46,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T18:24:38Z",
-      "resourceVersionCreationDateTime": "2020-11-29T18:24:38Z",
       "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653.",
       "data": {
         "Name": "Other lift type",
@@ -63,7 +57,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:GasLift",
       "kind": "osdu:wks:reference-data.ArtificialLiftType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -80,8 +73,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T18:24:38Z",
-      "resourceVersionCreationDateTime": "2020-11-29T18:24:38Z",
       "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653.",
       "data": {
         "Name": "Gas lift",
@@ -93,7 +84,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:ElectricalSubmersiblePump",
       "kind": "osdu:wks:reference-data.ArtificialLiftType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -110,8 +100,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T18:24:38Z",
-      "resourceVersionCreationDateTime": "2020-11-29T18:24:38Z",
       "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653.",
       "data": {
         "Name": "Electrical submersible pump",
@@ -129,7 +117,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:BeamPump",
       "kind": "osdu:wks:reference-data.ArtificialLiftType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -146,8 +133,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T18:24:38Z",
-      "resourceVersionCreationDateTime": "2020-11-29T18:24:38Z",
       "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653.",
       "data": {
         "Name": "Beam pump",
@@ -159,7 +144,6 @@
     {
       "id": "{{NAMESPACE}}:reference-data/ArtificialLiftType:PCP",
       "kind": "osdu:wks:reference-data.ArtificialLiftType.1.0.0",
-      "groupType": "reference-data",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -176,8 +160,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T18:24:38Z",
-      "resourceVersionCreationDateTime": "2020-11-29T18:24:38Z",
       "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653.",
       "data": {
         "Name": "PCP",
