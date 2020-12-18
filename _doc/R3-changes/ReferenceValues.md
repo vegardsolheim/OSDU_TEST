@@ -58,7 +58,7 @@ Values are provided as a list, default is OSDU , e.g.:
 ```json
 {
 "x-osdu-governance-authorities": [
-    "srn:<namespace>:reference-data/OrganisationType:osdu"
+    "namespace:reference-data/OrganisationType:osdu"
   ]
 }
 ```
