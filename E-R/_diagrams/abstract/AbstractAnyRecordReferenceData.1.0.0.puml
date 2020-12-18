@@ -4,12 +4,17 @@ skinparam class {
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
     BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<Survey>> LightSkyBlue
     packageStyle rectangle
 }
 package "AbstractAnyRecordReferenceData.1.0.0 Entity" <<rectangle>>
 {
-   abstract class "AbstractAnyRecordReferenceData" <<abstract>>
+abstract class "AbstractAnyRecordReferenceData" <<abstract>>
    note top of "AbstractAnyRecordReferenceData" : Class evaluated\nin this E-R diagram
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
@@ -50,9 +55,11 @@ package "AbstractAnyRecordReferenceData.1.0.0 Entity" <<rectangle>>
    "AbstractAnyRecordReferenceData" --> "1" "ExistenceKind" : "existenceKind"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
+   abstract class "Super Type" <<Abstraction>>
    class MasterDataEntity <<master-data>>
    class WorkProductComponent <<work-product-component>>
    abstract class AbstractEntity <<abstract>>
+   "Super Type" <|-- MasterDataEntity
    MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
    WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
    MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
