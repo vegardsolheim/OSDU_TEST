@@ -76,13 +76,30 @@
           "description": "Optional element indicating the realization index (metadata). Used if the property is the result of a multi-realization process.",
           "items": {}
         },
-        "FacetID": {
+        "FacetIDs": {
           "type": "array",
-          "title": "FacetID",
+          "title": "Facet Ids",
           "description": "Ordered array with: FacetType, FacetRole, both calling specific references\n\nFacetType: Enumerations of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics). \n\nFacetRole: Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as \"maximum\", \"minimum\" which apply to a lot of different property types.",
           "items": {
-            "type": "string",
-            "pattern": "^[\\w\\-\\.]+:(reference-data\\/FacetType|reference-data\\/FacetRole):.+:[0-9]*$"
+            "type": "object",
+            "properties": {
+              "FacetTypeID": {
+                "type": "string",
+                "title": "PropertyTopologyID",
+                "description": "FacetType: An 'enumeration' of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics).",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\/FacetType:.+:[0-9]*$"
+              },
+              "FacetRole": {
+                "type": "string",
+                "title": "Facet Role",
+                "description": "Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as \"maximum\", \"minimum\" which apply to a lot of different property types.",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\/FacetRole:.+:[0-9]*$"
+              }
+            },
+            "required": [
+              "FacetTypeID",
+              "FacetRole"
+            ]
           }
         },
         "TimeValues": {

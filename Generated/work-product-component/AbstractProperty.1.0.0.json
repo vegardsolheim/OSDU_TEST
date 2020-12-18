@@ -65,17 +65,31 @@
         ]
       }
     },
-    "resourceObjectCreationDateTime": {
-      "description": "Timestamp of the time at which Version 1 of this OSDU resource object was originated.",
+    "createTime": {
+      "description": "Timestamp of the time at which initial version of this OSDU resource object was created. Set by the System. The value is a combined date-time string in ISO-8601 given in UTC.",
       "title": "Resource Object Creation DateTime",
       "type": "string",
-      "format": "date-time"
+      "format": "date-time",
+      "example": "2020-12-16T11:46:20.163Z"
     },
-    "resourceVersionCreationDateTime": {
-      "description": "Timestamp of the time when the current version of this resource entered the OSDU.",
-      "title": "Resource Version Creation DateTime",
+    "createUser": {
+      "title": "Resource Object Creation User Reference",
+      "description": "The user reference, which created the first version of this resource object. Set by the System.",
       "type": "string",
-      "format": "date-time"
+      "example": "some-user@some-company-cloud.com"
+    },
+    "modifyTime": {
+      "description": "Timestamp of the time at which this version of the OSDU resource object was created. Set by the System. The value is a combined date-time string in ISO-8601 given in UTC.",
+      "title": "Resource Object Version Creation DateTime",
+      "type": "string",
+      "format": "date-time",
+      "example": "2020-12-16T11:52:24.477Z"
+    },
+    "modifyUser": {
+      "title": "Resource Object Version Creation User Reference",
+      "description": "The user reference, which created this version of this resource object. Set by the System.",
+      "type": "string",
+      "example": "some-user@some-company-cloud.com"
     },
     "resourceCurationStatus": {
       "description": "Describes the current Curation status.",
@@ -245,22 +259,41 @@
               "description": "Optional element indicating the realization index (metadata). Used if the property is the result of a multi-realization process.",
               "items": {}
             },
-            "FacetID": {
+            "FacetIDs": {
               "type": "array",
-              "title": "FacetID",
+              "title": "Facet Ids",
               "description": "Ordered array with: FacetType, FacetRole, both calling specific references\n\nFacetType: Enumerations of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics). \n\nFacetRole: Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as \"maximum\", \"minimum\" which apply to a lot of different property types.",
               "items": {
-                "type": "string",
-                "pattern": "^[\\w\\-\\.]+:(reference-data\\/FacetType|reference-data\\/FacetRole):.+:[0-9]*$",
-                "x-osdu-relationship": [
-                  {
-                    "GroupType": "reference-data",
-                    "EntityType": "FacetType"
+                "type": "object",
+                "properties": {
+                  "FacetTypeID": {
+                    "type": "string",
+                    "title": "PropertyTopologyID",
+                    "description": "FacetType: An 'enumeration' of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics).",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\/FacetType:.+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "FacetType"
+                      }
+                    ]
                   },
-                  {
-                    "GroupType": "reference-data",
-                    "EntityType": "FacetRole"
+                  "FacetRole": {
+                    "type": "string",
+                    "title": "Facet Role",
+                    "description": "Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as \"maximum\", \"minimum\" which apply to a lot of different property types.",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\/FacetRole:.+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "FacetRole"
+                      }
+                    ]
                   }
+                },
+                "required": [
+                  "FacetTypeID",
+                  "FacetRole"
                 ]
               }
             },
