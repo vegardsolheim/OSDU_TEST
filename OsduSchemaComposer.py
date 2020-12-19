@@ -125,9 +125,7 @@ class Constants(object):
     X_NATURAL_KEY = 'x-osdu-natural-key'
     X_SCHEMA_SOURCE = 'x-osdu-schema-source'
     X_INHERITING_FROM = 'x-osdu-inheriting-from-kind'
-    ABSTRACTIONS = {'AbstractWPCActivity': 'Activity',
-                    'AbstractProjectActivity': 'Activity',
-                    'AbstractReferenceType': 'ReferenceType',
+    ABSTRACTIONS = {'AbstractReferenceType': 'ReferenceType',
                     'AbstractWPCGroupType': 'WorkProductComponent',
                     'AbstractProject': 'Project',
                     'AbstractSurvey': 'Survey'}  # this one does not exist as type

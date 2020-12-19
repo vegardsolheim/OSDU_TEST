@@ -1,6 +1,6 @@
 [
   {
-    "id": "srn:<namespace>:reference-data/CoordinateReferenceSystem:BoundCRS.SLB.23031.1613:",
+    "id": "namespace:reference-data/CoordinateReferenceSystem:BoundCRS.SLB.23031.1613:",
     "data": {
       "NameSpace": "SLB",
       "CoordinateReferenceSystemType": "ProjectedCRS",
@@ -17,7 +17,7 @@
           "Code": 4230
         },
         "Name": "ED50",
-        "BaseCRSID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:"
+        "BaseCRSID": "namespace:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:"
       },
       "SourceCRS": {
         "AuthorityCode": {
@@ -25,7 +25,7 @@
           "Code": 23031
         },
         "Name": "ED50 / UTM zone 31N",
-        "BaseCRSID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:ProjectedCRS.EPSG.23031:"
+        "BaseCRSID": "namespace:reference-data/CoordinateReferenceSystem:ProjectedCRS.EPSG.23031:"
       },
       "TargetCRS": {
         "AuthorityCode": {
@@ -33,7 +33,7 @@
           "Code": 4326
         },
         "Name": "WGS 84",
-        "BaseCRSID": "srn:<namespace>:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4326:"
+        "BaseCRSID": "namespace:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4326:"
       },
       "Transformation": {
         "AuthorityCode": {
@@ -80,7 +80,7 @@
           "Code": 4400
         },
         "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m.",
-        "HorizontalAxisUnitID": "srn:<namespace>:reference-data/UnitOfMeasure:Energistics:m"
+        "HorizontalAxisUnitID": "namespace:reference-data/UnitOfMeasure:m"
       },
       "PreferredUsage": {
         "AuthorityCode": {

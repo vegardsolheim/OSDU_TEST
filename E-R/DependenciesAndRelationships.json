@@ -1,11 +1,4 @@
 {
-  "*Activity": {
-    "dependencies": [],
-    "entity_name": "Activity",
-    "group": "abstract",
-    "inherited_from": [],
-    "relations": []
-  },
   "*Project": {
     "dependencies": [],
     "entity_name": "Project",
@@ -607,6 +600,8 @@
   "AbstractFacility.1.0.0": {
     "dependencies": [
       "AbstractFacilityOperator.1.0.0",
+      "AbstractSpatialLocation.1.0.0",
+      "AbstractGeoContext.1.0.0",
       "AbstractAliasNames.1.0.0",
       "AbstractFacilityState.1.0.0",
       "AbstractFacilityEvent.1.0.0",
@@ -650,6 +645,20 @@
         "targetEntity": "Organisation",
         "targetGroup": "master-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SpatialLocation",
+        "targetEntity": "AbstractSpatialLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "GeoContexts",
+        "targetEntity": "AbstractGeoContext.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       },
       {
         "cardinality": "1",
@@ -978,39 +987,6 @@
     "inherited_from": [],
     "relations": []
   },
-  "AbstractMaster.1.0.0": {
-    "dependencies": [
-      "AbstractAliasNames.1.0.0",
-      "AbstractGeoContext.1.0.0",
-      "AbstractSpatialLocation.1.0.0"
-    ],
-    "entity_name": "AbstractMaster",
-    "group": "abstract",
-    "inherited_from": [],
-    "relations": [
-      {
-        "cardinality": "*",
-        "name": "NameAliases",
-        "targetEntity": "AbstractAliasNames.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "GeoContexts",
-        "targetEntity": "AbstractGeoContext.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "SpatialLocation",
-        "targetEntity": "AbstractSpatialLocation.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
   "AbstractMetaItem.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractMetaItem",
@@ -1042,7 +1018,9 @@
   },
   "AbstractProject.1.0.0": {
     "dependencies": [
-      "AbstractAliasNames.1.0.0"
+      "AbstractAliasNames.1.0.0",
+      "AbstractSpatialLocation.1.0.0",
+      "AbstractGeoContext.1.0.0"
     ],
     "entity_name": "AbstractProject",
     "group": "abstract",
@@ -1103,6 +1081,20 @@
         "targetEntity": "ProjectRole",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SpatialLocation",
+        "targetEntity": "AbstractSpatialLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "GeoContexts",
+        "targetEntity": "AbstractGeoContext.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       },
       {
         "cardinality": "*",
@@ -1339,20 +1331,11 @@
     ]
   },
   "Agreement.1.0.0": {
-    "dependencies": [
-      "AbstractMaster.1.0.0"
-    ],
+    "dependencies": [],
     "entity_name": "Agreement",
     "group": "master-data",
     "inherited_from": [],
     "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
       {
         "cardinality": "1",
         "name": "AgreementParentID",
@@ -1553,20 +1536,12 @@
   },
   "Basin.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0",
       "AbstractAliasNames.1.0.0"
     ],
     "entity_name": "Basin",
     "group": "master-data",
     "inherited_from": [],
     "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
       {
         "cardinality": "*",
         "name": "BasinNameAlias",
@@ -2348,20 +2323,12 @@
   },
   "Field.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0",
       "AbstractAliasNames.1.0.0"
     ],
     "entity_name": "Field",
     "group": "master-data",
     "inherited_from": [],
     "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
       {
         "cardinality": "*",
         "name": "FieldNameAlias",
@@ -2423,20 +2390,12 @@
   },
   "GeoPoliticalEntity.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0",
       "AbstractAliasNames.1.0.0"
     ],
     "entity_name": "GeoPoliticalEntity",
     "group": "master-data",
     "inherited_from": [],
     "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
       {
         "cardinality": "1",
         "name": "GeoPoliticalEntityTypeID",
@@ -2959,20 +2918,12 @@
   },
   "Organisation.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0",
       "AbstractAliasNames.1.0.0"
     ],
     "entity_name": "Organisation",
     "group": "master-data",
     "inherited_from": [],
     "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
       {
         "cardinality": "*",
         "name": "OrganisationNameAlias",
@@ -3405,20 +3356,12 @@
   },
   "Play.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0",
       "AbstractAliasNames.1.0.0"
     ],
     "entity_name": "Play",
     "group": "master-data",
     "inherited_from": [],
     "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
       {
         "cardinality": "*",
         "name": "PlayNameAlias",
@@ -3562,20 +3505,12 @@
   },
   "Prospect.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0",
       "AbstractAliasNames.1.0.0"
     ],
     "entity_name": "Prospect",
     "group": "master-data",
     "inherited_from": [],
     "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
       {
         "cardinality": "*",
         "name": "ProspectNameAlias",
@@ -3800,7 +3735,6 @@
   },
   "Seismic2DInterpretationSurvey.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0",
       "AbstractProject.1.0.0"
     ],
     "entity_name": "Seismic2DInterpretationSurvey",
@@ -3812,13 +3746,6 @@
       }
     ],
     "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
       {
         "cardinality": "1",
         "name": "allOf",
@@ -3837,7 +3764,6 @@
   },
   "Seismic3DInterpretationSurvey.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0",
       "AbstractProject.1.0.0"
     ],
     "entity_name": "Seismic3DInterpretationSurvey",
@@ -3849,13 +3775,6 @@
       }
     ],
     "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
       {
         "cardinality": "1",
         "name": "allOf",
@@ -3874,7 +3793,6 @@
   },
   "SeismicAcquisitionProject.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0",
       "AbstractProject.1.0.0"
     ],
     "entity_name": "SeismicAcquisitionProject",
@@ -3886,13 +3804,6 @@
       }
     ],
     "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
       {
         "cardinality": "1",
         "name": "allOf",
@@ -4370,7 +4281,6 @@
   },
   "SeismicProcessingProject.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0",
       "AbstractProject.1.0.0"
     ],
     "entity_name": "SeismicProcessingProject",
@@ -4382,13 +4292,6 @@
       }
     ],
     "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
       {
         "cardinality": "1",
         "name": "allOf",
@@ -5535,7 +5438,6 @@
   },
   "Well.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0",
       "AbstractFacility.1.0.0",
       "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
@@ -5543,13 +5445,6 @@
     "group": "master-data",
     "inherited_from": [],
     "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
       {
         "cardinality": "1",
         "name": "allOf",
@@ -5727,7 +5622,6 @@
   },
   "Wellbore.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0",
       "AbstractFacility.1.0.0",
       "AbstractFacilityVerticalMeasurement.1.0.0",
       "AbstractWellboreDrillingReason.1.0.0",
@@ -5737,13 +5631,6 @@
     "group": "master-data",
     "inherited_from": [],
     "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
       {
         "cardinality": "1",
         "name": "allOf",
