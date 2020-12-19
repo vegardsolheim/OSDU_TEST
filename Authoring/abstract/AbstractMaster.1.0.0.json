@@ -21,11 +21,8 @@
       }
     },
     "SpatialLocation": {
-      "type": "array",
-      "description": "The spatial location information such as coordinates, CRS information (left empty when not appropriate).",
-      "items": {
-        "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json"
-      }
+      "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json",
+      "description": "The spatial location information such as coordinates, CRS information (left empty when not appropriate)."
     },
     "VersionCreationReason": {
       "type": "string",
