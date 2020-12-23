@@ -534,8 +534,9 @@ class ExcelProposalParser(object):
     VALIDATION_SHEET = 'Validation'
     PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
 
-    def __init__(self, spell_checker: OsduSpellChecker):
+    def __init__(self, spell_checker: OsduSpellChecker, parse_all=False):
         self.spell = spell_checker
+        self.parse_all = parse_all
         self.current_workbook = ''
         self.schema = dict()
         self.array_prp = None
@@ -544,10 +545,28 @@ class ExcelProposalParser(object):
         self.pps = None  # proposed property sheet, parsed
         all_files = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT, search_expression='*.xlsx')
         for file in all_files:
-            if not os.path.basename(file).startswith('~') and self.PROPOSAL_TEMPLATE not in file:
+            if self.__parse_this_workbook(file):
                 self.__parse_one_proposal_file(file)
         self.__fix_un_versioned_references()
         self.spell.export()
+
+    def __parse_this_workbook(self, file:str) -> bool:
+        """This is a simplistic optimisation: compare the last modified timestamps, if workbook is younger, re-parse"""
+        parse_it = False
+        if not os.path.basename(file).startswith('~') and self.PROPOSAL_TEMPLATE not in file:
+            base_name = os.path.basename(file).replace('.xlsx', Constants.JSON_EXTENSION)
+            target = Utility.get_authoring_path(base_name, False)
+            if self.parse_all:
+                parse_it = True
+            elif target is not None and os.path.isfile(target):
+                lm_js = os.path.getmtime(target)
+                lm_wb = os.path.getmtime(file)
+                parse_it = lm_wb > lm_js
+                if not parse_it:
+                    print('Skipped {} (up to date)'.format(os.path.basename(file)))
+            else:
+                parse_it = True
+        return parse_it
 
     def __parse_one_proposal_file(self, file: str):
         self.current_workbook = os.path.basename(file)
@@ -1084,11 +1103,14 @@ class OsduSchemaComposer(object):
         parser.add_argument('-speculative', action='store_true',
                             help='Create speculative schema definitions from proposals, independent of review status.',
                             default=False)
+        parser.add_argument('-force', action='store_true',
+                            help='Force the re-parsing of all proposal workbooks, independent of timestamps.',
+                            default=False)
         arguments = parser.parse_args()
         # create schema properties independent of review state?
         Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION = arguments.speculative
         self.spell = OsduSpellChecker()
-        ExcelProposalParser(self.spell)
+        ExcelProposalParser(self.spell, arguments.force)
         self.assert_file_name_uniqueness()
         self.entity_dependencies = dict()
         self.example_matches = self.__get_fixed_example_matches()
@@ -1810,7 +1832,6 @@ class OsduSchemaComposer(object):
             pattern = pattern[1:len(pattern) - 1]
             pattern = '^{}{})$'.format(Constants.SURROGATE_KEY, pattern)
             target[Constants.PATTERN] = pattern
-            print(pattern)
 
     def __copy_properties_block(self, authoring_schema):
         data = authoring_schema.get(Constants.PROPERTIES, dict())

@@ -45,7 +45,8 @@ optional arguments:
                 same name); no argument: generate all schemas
   -speculative  Create speculative schema definitions from proposals,
                 independent of review status.
-
+  -force        Force the re-parsing of all proposal workbooks, independent of
+                timestamps.
 ```
 
 ### Error messages
