@@ -19,7 +19,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 861313fc.",
       "data": {
         "Name": "x-osdu-license",
         "Description": "This custom JSON tag holds the license statement for the JSON schema as published by OSDU. Scope: Schema.",
@@ -46,7 +46,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 861313fc.",
       "data": {
         "Name": "x-osdu-frame-of-reference",
         "Description": "This custom JSON tag indicates that a property is subject to frame of reference conversions. The values contain instructions to consumers about what context the property has. The primary consumer is the normalizer available e.g. via the Storage service. Scope: Property.",
@@ -73,7 +73,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 861313fc.",
       "data": {
         "Name": "x-osdu-is-derived",
         "Description": "This custom JSON tag indicates that this property is not required to be persisted, i.e. it can be derived e.g. from related records. The primary consumer is the indexer, which can offer a flattened view of properties from different records or computed values. Scope: Property.",
@@ -100,7 +100,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 861313fc.",
       "data": {
         "Name": "x-osdu-skip-indexing",
         "Description": "This custom JSON tag indicates that a property can be skipped by the indexer. Scope: Property.",
@@ -129,7 +129,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 861313fc.",
       "data": {
         "Name": "x-osdu-review-status",
         "Description": "This custom JSON tag indicates the schema review status during development time. Scope: Schema.",
@@ -158,7 +158,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 861313fc.",
       "data": {
         "Name": "x-osdu-governance-model",
         "Description": "This custom JSON tag indicates the schema governance model for reference value schemas. Values are FIXED (like an enumeration with OSDU standard contents), OPEN (OSDU standard contents, which however be extended by customers), LOCAL (OSDU examples; contents expected to be defined by the customer). Scope: Reference value type schema. ",
@@ -187,7 +187,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 861313fc.",
       "data": {
         "Name": "x-osdu-governance-authorities",
         "Description": "This JSON tag lists the governance authorities for the schema or reference values. Scope Schema.",
@@ -216,7 +216,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 861313fc.",
       "data": {
         "Name": "x-osdu-natural-key",
         "Description": "This JSON tag indicates that a property can be treated as a natural key, i.e. records with the same value are treated as the same domain object. Scope: Property.",
@@ -245,7 +245,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 861313fc.",
       "data": {
         "Name": "x-osdu-schema-source",
         "Description": "This custom JSON tag identifies the original OSDU kind as defined by OSDU Data Definitions. The value is a string carrying the kind described by the schema. Scope: Schema.",
@@ -274,7 +274,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 861313fc.",
       "data": {
         "Name": "x-osdu-relationship",
         "Description": "This custom JSON tag declares the expected target entity types by an array of optional GroupType and EntityType names. The values must be conforming to the parallel regex pattern property for the relationship. Scope: Property.",
@@ -303,7 +303,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 861313fc.",
       "data": {
         "Name": "x-osdu-inheriting-from-kind",
         "Description": "This custom JSON tag declares single inheritance from a logical parent schema. It is expected, that all properties of the declared kind are present in the derived kind. Values are expected to be an array of kind strings. Scope: Schema.",
@@ -311,6 +311,122 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "R3",
         "ID": "x-osdu-inheriting-from-kind"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-attribution-authority",
+      "kind": "osdu:wks:reference-data.OsduJsonExtensions.1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 861313fc.",
+      "data": {
+        "Name": "x-osdu-attribution-authority",
+        "Description": "This custom JSON tag indicates that a property is derived from a standard and declares the authority for the standard.",
+        "Code": "x-osdu-attribution-authority",
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "R3",
+        "ID": "x-osdu-attribution-authority"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-attribution-publication",
+      "kind": "osdu:wks:reference-data.OsduJsonExtensions.1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 861313fc.",
+      "data": {
+        "Name": "x-osdu-attribution-publication",
+        "Description": "This custom JSON tag indicates that a property is derived from a standard and declares the refers to the standard publication.",
+        "Code": "x-osdu-attribution-publication",
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "R3",
+        "ID": "x-osdu-attribution-publication"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-attribution-revision",
+      "kind": "osdu:wks:reference-data.OsduJsonExtensions.1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 861313fc.",
+      "data": {
+        "Name": "x-osdu-attribution-revision",
+        "Description": "This custom JSON tag indicates that a property is derived from a standard and refers to the standard revision.",
+        "Code": "x-osdu-attribution-revision",
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "R3",
+        "ID": "x-osdu-attribution-revision"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-existing-standard",
+      "kind": "osdu:wks:reference-data.OsduJsonExtensions.1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legalTags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "source": "Workbook Authoring/OsduJsonExtensions.1.0.0.xlsx; commit SHA 861313fc.",
+      "data": {
+        "Name": "x-osdu-existing-standard",
+        "Description": "This custom JSON tag declares the property as derived from an existing standard. More details are provided via the x-osdu-attribution tags.",
+        "Code": "x-osdu-existing-standard",
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "R3",
+        "ID": "x-osdu-existing-standard"
       }
     }
   ]
