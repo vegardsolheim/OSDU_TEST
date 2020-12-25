@@ -1,8 +1,39 @@
 [
   {
+    "id": "{{NAMESPACE}}:type/Type:DataCollection",
+    "kind": "osdu:wks:type.Type:1.0.0",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "data": {
+      "Name": "DataCollection",
+      "Description": "Transient collection of object references used e.g. to exchange context between running applications. DataCollection is not intended to be persisted.",
+      "Schema": "http://json-schema.org/draft-07/schema#",
+      "SchemaID": "https://schema.osdu.opengroup.org/json/data-collection/DataCollection.1.0.0.json",
+      "SchemaKind": "osdu:wks:DataCollection:1.0.0",
+      "GroupType": "None",
+      "IsReferenceValueType": false,
+      "GovernanceAuthorities": [
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
+      ]
+    }
+  },
+  {
     "id": "{{NAMESPACE}}:type/Type:Manifest",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -24,41 +55,8 @@
       "Description": "Load manifest applicable for all types defined as 'kind', i.e. registered as schemas with the Schema Service. It supports loading of individual 'records' of any group-type or combinations. The load sequence follows a well-defined sequence. The 'ReferenceData' array is processed first (if populated). The 'MasterData' array is processed second (if populated) second. The 'Data' structure is processed last (if populated). Inside the 'Data' property the 'Files' array is processed first, followed by the 'WorkProductComponents' array, the 'WorkProduct' is processed last. Any arrays are ordered. should there be interdependencies, the dependent items must be placed behind their relationship targets, e.g. a master-data Well record must placed in the 'MasterData' array before its Wellbores.",
       "Schema": "http://json-schema.org/draft-07/schema#",
       "SchemaID": "https://schema.osdu.opengroup.org/json/manifest/Manifest.1.0.0.json",
-      "SchemaKind": "osdu:wks:Error.Manifest:1.0.0",
-      "GroupType": "Error",
-      "IsReferenceValueType": false,
-      "GovernanceAuthorities": [
-        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
-      ]
-    }
-  },
-  {
-    "id": "{{NAMESPACE}}:type/Type:DataCollection",
-    "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
-    "acl": {
-      "owners": [
-        "{{DATA_OWNERS_GROUP}}"
-      ],
-      "viewers": [
-        "{{DATA_VIEWERS_GROUP}}"
-      ]
-    },
-    "legal": {
-      "legaltags": [
-        "{{LEGAL_TAG}}"
-      ],
-      "otherRelevantDataCountries": [
-        "{{ISO_3166_ALPHA_2_CODE}}"
-      ]
-    },
-    "data": {
-      "Name": "DataCollection",
-      "Description": "A data collection entity.",
-      "Schema": "http://json-schema.org/draft-07/schema#",
-      "SchemaID": "https://schema.osdu.opengroup.org/json/data-collection/DataCollection.1.0.0.json",
-      "SchemaKind": "osdu:wks:data-collection.DataCollection:1.0.0",
-      "GroupType": "data-collection",
+      "SchemaKind": "osdu:wks:Manifest:1.0.0",
+      "GroupType": "None",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
         "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
@@ -68,7 +66,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:File",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -101,7 +98,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:Agreement",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -134,7 +130,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:Basin",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -167,7 +162,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:Field",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -200,7 +194,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:GeoPoliticalEntity",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -233,7 +226,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:Organisation",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -266,7 +258,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:Play",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -299,7 +290,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:Prospect",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -332,7 +322,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:Seismic2DInterpretationSurvey",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -368,7 +357,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:Seismic3DInterpretationSurvey",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -404,7 +392,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SeismicAcquisitionProject",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -440,7 +427,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SeismicProcessingProject",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -476,7 +462,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:Well",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -509,7 +494,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:Wellbore",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -542,7 +526,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:ActivityType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -580,7 +563,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:ActualIndicatorType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -618,7 +600,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:AgreementType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -656,7 +637,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:AliasNameType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -694,7 +674,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:AliasNameTypeClass",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -732,7 +711,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:AnisotropyType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -770,7 +748,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:ArtefactRole",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -808,7 +785,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:ArtificialLiftType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -846,7 +822,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:AzimuthReferenceType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -884,7 +859,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:BasinType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -922,7 +896,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:BinGridDefinitionMethodType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -960,7 +933,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:CalculationMethodType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -998,7 +970,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:CompressionMethodType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1036,7 +1007,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:ContractorType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1074,7 +1044,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:CoordinateReferenceSystem",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1112,7 +1081,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:CoordinateTransformation",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1150,7 +1118,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:Currency",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1188,7 +1155,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:CurveIndexDimensionType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1226,7 +1192,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:DimensionType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1264,7 +1229,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:DiscretizationSchemeType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1302,7 +1266,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:DocumentType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1340,7 +1303,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:DrillingReasonType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1378,7 +1340,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:EncodingFormatType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1416,7 +1377,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:ExistenceKind",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1455,7 +1415,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:FacilityEventType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1493,7 +1452,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:FacilityStateType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1531,7 +1489,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:FacilityType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1569,7 +1526,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:FeatureType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1607,7 +1563,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:GeoPoliticalEntityType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1645,7 +1600,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:GeologicalFormation",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1683,7 +1637,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:HeaderKeyName",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1721,7 +1674,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:InterpolationMethod",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1759,7 +1711,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:LegalStatus",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1797,7 +1748,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:LicenseState",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1835,7 +1785,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:LineageRelationshipType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1873,7 +1822,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:LinerType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1911,7 +1859,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:LogCurveBusinessValue",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1949,7 +1896,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:LogCurveFamily",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -1987,7 +1933,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:LogCurveMainFamily",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2025,7 +1970,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:LogCurveType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2063,7 +2007,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:LogType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2101,7 +2044,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:MarkerType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2139,7 +2081,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:MaterialType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2177,7 +2118,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:OSDURegion",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2215,7 +2155,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:ObjectiveType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2253,7 +2192,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:ObligationType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2291,7 +2229,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:OperatingEnvironment",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2329,7 +2266,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:OrganisationType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2367,7 +2303,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:OsduJsonExtensions",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2405,7 +2340,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:PPFGContextType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2443,7 +2377,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:PPFGCurveFamily",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2481,7 +2414,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:PPFGCurveLithoType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2519,7 +2451,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:PPFGCurveMainFamily",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2557,7 +2488,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:PPFGCurveMnemonic",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2595,7 +2525,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:PPFGCurveProbability",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2633,7 +2562,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:PPFGCurveProcessingType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2671,7 +2599,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:PPFGCurveTransformModelType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2709,7 +2636,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:ParameterType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2747,7 +2673,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:PetroleumSystemElementType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2785,7 +2710,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:PlayType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2823,7 +2747,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:ProcessingParameterType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2861,7 +2784,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:ProjectRole",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2899,7 +2821,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:ProjectStateType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2937,7 +2858,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:PropertyFieldRepresentationType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -2975,7 +2895,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:PropertyNameType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3013,7 +2932,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:ProspectType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3051,7 +2969,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:QualitativeSpatialAccuracyType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3089,7 +3006,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:QualityDataRule",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3127,7 +3043,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:QualityDataRuleSet",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3160,7 +3075,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:QuantitativeAccuracyBand",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3198,7 +3112,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:ResourceCurationStatus",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3236,7 +3149,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:ResourceLifecycleStatus",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3274,7 +3186,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:ResourceSecurityClassification",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3312,7 +3223,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SchemaFormatType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3350,7 +3260,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SectionType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3388,7 +3297,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SeismicAttributeType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3426,7 +3334,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SeismicBinGridType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3464,7 +3371,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SeismicDomainType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3502,7 +3408,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SeismicEnergySourceType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3540,7 +3445,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SeismicFaultType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3578,7 +3482,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SeismicFilteringType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3616,7 +3519,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SeismicGeometryType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3654,7 +3556,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SeismicHorizonType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3692,7 +3593,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SeismicMigrationType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3730,7 +3630,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SeismicPickingType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3768,7 +3667,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SeismicProcessingStageType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3806,7 +3704,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SeismicStackingType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3844,7 +3741,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SeismicTraceDataDimensionalityType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3882,7 +3778,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SeismicWaveType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3920,7 +3815,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SpatialGeometryType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3958,7 +3852,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SpatialParameterType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -3996,7 +3889,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:StringClass",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4034,7 +3926,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:TectonicSettingType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4072,7 +3963,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:TubularAssemblyStatusType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4110,7 +4000,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:TubularAssemblyType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4148,7 +4037,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:TubularComponentConnectionType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4186,7 +4074,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:TubularComponentGrade",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4224,7 +4111,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:TubularComponentPinBoxType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4262,7 +4148,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:TubularComponentType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4300,7 +4185,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:TubularUmbilicalServiceType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4338,7 +4222,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:TubularUmbilicalType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4376,7 +4259,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:UnitOfMeasure",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4414,7 +4296,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:UnitQuantity",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4452,7 +4333,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:VelocityAnalysisMethod",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4490,7 +4370,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:VelocityDirectionType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4528,7 +4407,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:VelocityType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4566,7 +4444,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:VerticalMeasurementPath",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4604,7 +4481,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:VerticalMeasurementSource",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4642,7 +4518,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:VerticalMeasurementType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4680,7 +4555,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:WellDatumType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4718,7 +4592,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:WellInterestType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4756,7 +4629,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:WellboreTrajectoryType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4794,7 +4666,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:WordFormatType",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4832,7 +4703,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:Type",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4869,7 +4739,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:DataQuality",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4902,7 +4771,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:Document",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4935,7 +4803,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:FaultSystem",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -4968,7 +4835,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:NotionalSeismicLine",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -5001,7 +4867,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:PPFGDataset",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -5034,7 +4899,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SeismicBinGrid",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -5067,7 +4931,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SeismicHorizon",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -5100,7 +4963,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SeismicLineGeometry",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -5133,7 +4995,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:SeismicTraceData",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -5166,7 +5027,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:TubularAssembly",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -5199,7 +5059,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:TubularComponent",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -5232,7 +5091,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:TubularUmbilical",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -5265,7 +5123,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:VelocityModeling",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -5298,7 +5155,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:WellLog",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -5331,7 +5187,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:WellboreMarker",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -5364,7 +5219,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:WellboreTrajectory",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
@@ -5397,7 +5251,6 @@
   {
     "id": "{{NAMESPACE}}:type/Type:WorkProduct",
     "kind": "osdu:wks:type.Type:1.0.0",
-    "groupType": "type",
     "acl": {
       "owners": [
         "{{DATA_OWNERS_GROUP}}"
