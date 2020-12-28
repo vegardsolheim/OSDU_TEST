@@ -8,12 +8,12 @@
     "PlayID": {
       "type": "string",
       "description": "Reference to the play.",
-      "pattern": "^srn:<namespace>:master-data\\/Play:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:master-data\\/Play:.+:[0-9]*$"
     },
     "GeoTypeID": {
       "type": "string",
       "description": "The PlayType reference of the Play (via PlayID) for application convenience.",
-      "pattern": "^srn:<namespace>:reference-data\\/PlayType:[^:]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/PlayType:.+:[0-9]*$"
     }
   }
 }

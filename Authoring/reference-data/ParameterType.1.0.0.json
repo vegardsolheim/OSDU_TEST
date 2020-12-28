@@ -3,6 +3,10 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ParameterType",
   "description": "Used to describe the type of parameters.",
+  "x-osdu-governance-authorities": [
+    "OSDU"
+  ],
+  "x-osdu-governance-model": "OPEN",
   "type": "object",
   "allOf": [
     {
@@ -18,7 +22,7 @@
         "DefaultUnitOfMeasureID": {
           "description": "The unit of measure for quantity.",
           "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitOfMeasure:.+:[0-9]*$"
         },
         "ParameterTypeDefaultValueQuantity": {
           "description": "This generic data element represents a parameterized numeric value.",

@@ -2,7 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/QualityDataRule.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-governance-authorities": [
-    "srn:<namespace>:reference-data/OrganisationType:osdu"
+    "namespace:reference-data/OrganisationType:osdu"
   ],
   "x-osdu-governance-model": "LOCAL",
   "title": "QualityDataRule",

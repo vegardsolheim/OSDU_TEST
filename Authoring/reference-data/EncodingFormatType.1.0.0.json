@@ -3,6 +3,10 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "EncodingFormatType",
   "description": "Used to describe the type of encoding formats.",
+  "x-osdu-governance-authorities": [
+    "None"
+  ],
+  "x-osdu-governance-model": "LOCAL",
   "type": "object",
   "allOf": [
     {

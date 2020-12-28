@@ -28,8 +28,8 @@
         "unitOfMeasureID": {
           "description": "SRN to unit of measure reference.",
           "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/UnitOfMeasure:[^:]+:[0-9]*$",
-          "example": "srn:<namespace>:reference-data/UnitOfMeasure:Energistics_UoM_ftUS:"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitOfMeasure:.+:[0-9]*$",
+          "example": "namespace:reference-data/UnitOfMeasure:Energistics_UoM_ftUS:"
         },
         "propertyNames": {
           "title": "UOM Property Names",
@@ -73,8 +73,8 @@
         "coordinateReferenceSystemID": {
           "description": "SRN to CRS reference.",
           "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/CoordinateReferenceSystem:[^:]+:[0-9]*$",
-          "example": "srn:<namespace>:reference-data/CoordinateReferenceSystem:EPSG.32615:"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateReferenceSystem:.+:[0-9]*$",
+          "example": "namespace:reference-data/CoordinateReferenceSystem:EPSG.32615:"
         },
         "propertyNames": {
           "title": "CRS Property Names",

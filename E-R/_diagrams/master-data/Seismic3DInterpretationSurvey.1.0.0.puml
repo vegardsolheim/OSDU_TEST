@@ -4,12 +4,19 @@ skinparam class {
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
     BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<Survey>> LightSkyBlue
     packageStyle rectangle
 }
 package "Seismic3DInterpretationSurvey.1.0.0 Entity" <<rectangle>>
 {
-   class "Seismic3DInterpretationSurvey" <<master-data>>
+abstract class "Abstraction of Project" <<Project>>
+"Abstraction of Project" <|-- "Seismic3DInterpretationSurvey"
+class "Seismic3DInterpretationSurvey" <<master-data>>
    note top of "Seismic3DInterpretationSurvey" : Class evaluated\nin this E-R diagram
    abstract class "AbstractProject" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
@@ -76,8 +83,8 @@ package "Seismic3DInterpretationSurvey.1.0.0 Entity" <<rectangle>>
    "AbstractProject" --> "*" "Agreement" : "ContractIDs"
    "Agreement" --> "1" "Agreement" : "AgreementParentID"
    "Agreement" --> "*" "Organisation" : "Counterparties"
-   class "AnyObject" <<any-group-type>>
-   "Agreement" --> "*" "AnyObject" : "RestrictedResources.ResourceID"
+   class "any-group-type/AnyObject" <<any-group-type>>
+   "Agreement" --> "*" "any-group-type/AnyObject" : "RestrictedResources.ResourceID"
    "AbstractProject" --> "1" "Organisation" : "Operator"
    "AbstractProject" --> "*" "Organisation" : "Contractors.ContractorOrganisationID"
    "AbstractProject" --> "*" "Organisation" : "Personnel.CompanyOrganisationID"
@@ -91,21 +98,17 @@ package "Seismic3DInterpretationSurvey.1.0.0 Entity" <<rectangle>>
    "Seismic3DInterpretationSurvey" --> "1" "SeismicBinGrid" : "SeismicBinGridID"
    abstract class "AbstractWPCGroupType" <<abstract>>
    "SeismicBinGrid" *-- "1" "AbstractWPCGroupType" : "allOf"
-   class "File" <<file>>
-   "AbstractWPCGroupType" --> "*" "File" : "Files"
-   class "HeaderKeyName" <<reference-data>>
-   "File" --> "*" "HeaderKeyName" : "VectorHeaderMapping.KeyName"
-   "File" --> "*" "UnitOfMeasure" : "VectorHeaderMapping.UoM"
+   class "file/AnyObject" <<file>>
+   "AbstractWPCGroupType" --> "*" "file/AnyObject" : "Files"
    class "ArtefactRole" <<reference-data>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-   "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceTypeID"
-   "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
+   "AbstractWPCGroupType" --> "*" "file/AnyObject" : "Artefacts.ResourceID"
    abstract class "AbstractWorkProductComponent" <<abstract>>
    "SeismicBinGrid" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts"
-   "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
+   "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
    abstract class "AbstractBinGrid" <<abstract>>
    "SeismicBinGrid" *-- "1" "AbstractBinGrid" : "allOf"
    abstract class "AbstractCoordinates" <<abstract>>
@@ -113,9 +116,11 @@ package "Seismic3DInterpretationSurvey.1.0.0 Entity" <<rectangle>>
    "AbstractBinGrid" *-- "1" "AbstractSpatialLocation" : "ABCDBinGridSpatialLocation"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
+   abstract class "Super Type" <<Abstraction>>
    class MasterDataEntity <<master-data>>
    class WorkProductComponent <<work-product-component>>
    abstract class AbstractEntity <<abstract>>
+   "Super Type" <|-- MasterDataEntity
    MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
    WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
    MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one

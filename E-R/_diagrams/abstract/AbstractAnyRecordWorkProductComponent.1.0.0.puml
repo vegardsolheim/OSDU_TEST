@@ -1,0 +1,73 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<Survey>> LightSkyBlue
+    packageStyle rectangle
+}
+package "AbstractAnyRecordWorkProductComponent.1.0.0 Entity" <<rectangle>>
+{
+abstract class "AbstractAnyRecordWorkProductComponent" <<abstract>>
+   note top of "AbstractAnyRecordWorkProductComponent" : Class evaluated\nin this E-R diagram
+   abstract class "AbstractAccessControlList" <<abstract>>
+   abstract class "AbstractLegalTags" <<abstract>>
+   abstract class "AbstractLegalParentList" <<abstract>>
+   abstract class "AbstractMetaItem" <<abstract>>
+   class "UnitOfMeasure" <<reference-data>>
+   "AbstractMetaItem" --> "1" "UnitOfMeasure" : "unitOfMeasureID"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   class "CoordinateReferenceSystem" <<reference-data>>
+   "AbstractMetaItem" --> "1" "CoordinateReferenceSystem" : "coordinateReferenceSystemID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   class "CoordinateTransformation" <<reference-data>>
+   "CoordinateReferenceSystem" --> "1" "CoordinateTransformation" : "TransformationID"
+   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations.TransformationID"
+   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
+   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   "AbstractAnyRecordWorkProductComponent" *-- "1" "AbstractAccessControlList" : "acl"
+   "AbstractAnyRecordWorkProductComponent" *-- "1" "AbstractLegalTags" : "legal"
+   class "OSDURegion" <<reference-data>>
+   "AbstractAnyRecordWorkProductComponent" --> "1" "OSDURegion" : "resourceHomeRegionID"
+   "AbstractAnyRecordWorkProductComponent" --> "*" "OSDURegion" : "resourceHostRegionIDs"
+   class "ResourceCurationStatus" <<reference-data>>
+   "AbstractAnyRecordWorkProductComponent" --> "1" "ResourceCurationStatus" : "resourceCurationStatus"
+   class "ResourceLifecycleStatus" <<reference-data>>
+   "AbstractAnyRecordWorkProductComponent" --> "1" "ResourceLifecycleStatus" : "resourceLifecycleStatus"
+   class "ResourceSecurityClassification" <<reference-data>>
+   "AbstractAnyRecordWorkProductComponent" --> "1" "ResourceSecurityClassification" : "resourceSecurityClassification"
+   "AbstractAnyRecordWorkProductComponent" *-- "1" "AbstractLegalParentList" : "ancestry"
+   "AbstractAnyRecordWorkProductComponent" *-- "*" "AbstractMetaItem" : "meta"
+   class "ExistenceKind" <<reference-data>>
+   "AbstractAnyRecordWorkProductComponent" --> "1" "ExistenceKind" : "existenceKind"
+   class "ArtefactRole" <<reference-data>>
+   "AbstractAnyRecordWorkProductComponent" --> "*" "ArtefactRole" : "Artefacts.RoleID"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   abstract class "Super Type" <<Abstraction>>
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<abstract>>
+   "Super Type" <|-- MasterDataEntity
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\nto many
+   class ReferenceEntity << reference-data >>
+   WorkProductComponent --> "1" ReferenceEntity: Named relationship\nto one
+}
+@enduml

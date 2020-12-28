@@ -3,6 +3,10 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "CurveIndexDimensionType",
   "description": "Describes the physical dimension a curve index is defined from - can be Depth, Time, Counter,...",
+  "x-osdu-governance-authorities": [
+    "None"
+  ],
+  "x-osdu-governance-model": "LOCAL",
   "type": "object",
   "allOf": [
     {

@@ -4,12 +4,19 @@ skinparam class {
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
     BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<Survey>> LightSkyBlue
     packageStyle rectangle
 }
 package "SeismicProcessingProject.1.0.0 Entity" <<rectangle>>
 {
-   class "SeismicProcessingProject" <<master-data>>
+abstract class "Abstraction of Project" <<Project>>
+"Abstraction of Project" <|-- "SeismicProcessingProject"
+class "SeismicProcessingProject" <<master-data>>
    note top of "SeismicProcessingProject" : Class evaluated\nin this E-R diagram
    abstract class "AbstractProject" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
@@ -76,8 +83,8 @@ package "SeismicProcessingProject.1.0.0 Entity" <<rectangle>>
    "AbstractProject" --> "*" "Agreement" : "ContractIDs"
    "Agreement" --> "1" "Agreement" : "AgreementParentID"
    "Agreement" --> "*" "Organisation" : "Counterparties"
-   class "AnyObject" <<any-group-type>>
-   "Agreement" --> "*" "AnyObject" : "RestrictedResources.ResourceID"
+   class "any-group-type/AnyObject" <<any-group-type>>
+   "Agreement" --> "*" "any-group-type/AnyObject" : "RestrictedResources.ResourceID"
    "AbstractProject" --> "1" "Organisation" : "Operator"
    "AbstractProject" --> "*" "Organisation" : "Contractors.ContractorOrganisationID"
    "AbstractProject" --> "*" "Organisation" : "Personnel.CompanyOrganisationID"
@@ -94,9 +101,11 @@ package "SeismicProcessingProject.1.0.0 Entity" <<rectangle>>
    "SeismicAcquisitionProject" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
+   abstract class "Super Type" <<Abstraction>>
    class MasterDataEntity <<master-data>>
    class WorkProductComponent <<work-product-component>>
    abstract class AbstractEntity <<abstract>>
+   "Super Type" <|-- MasterDataEntity
    MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
    WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
    MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one

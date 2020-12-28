@@ -4,12 +4,19 @@ skinparam class {
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
     BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<Survey>> LightSkyBlue
     packageStyle rectangle
 }
 package "Seismic2DInterpretationSurvey.1.0.0 Entity" <<rectangle>>
 {
-   class "Seismic2DInterpretationSurvey" <<master-data>>
+abstract class "Abstraction of Project" <<Project>>
+"Abstraction of Project" <|-- "Seismic2DInterpretationSurvey"
+class "Seismic2DInterpretationSurvey" <<master-data>>
    note top of "Seismic2DInterpretationSurvey" : Class evaluated\nin this E-R diagram
    abstract class "AbstractProject" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
@@ -76,8 +83,8 @@ package "Seismic2DInterpretationSurvey.1.0.0 Entity" <<rectangle>>
    "AbstractProject" --> "*" "Agreement" : "ContractIDs"
    "Agreement" --> "1" "Agreement" : "AgreementParentID"
    "Agreement" --> "*" "Organisation" : "Counterparties"
-   class "AnyObject" <<any-group-type>>
-   "Agreement" --> "*" "AnyObject" : "RestrictedResources.ResourceID"
+   class "any-group-type/AnyObject" <<any-group-type>>
+   "Agreement" --> "*" "any-group-type/AnyObject" : "RestrictedResources.ResourceID"
    "AbstractProject" --> "1" "Organisation" : "Operator"
    "AbstractProject" --> "*" "Organisation" : "Contractors.ContractorOrganisationID"
    "AbstractProject" --> "*" "Organisation" : "Personnel.CompanyOrganisationID"
@@ -91,34 +98,33 @@ package "Seismic2DInterpretationSurvey.1.0.0 Entity" <<rectangle>>
    "Seismic2DInterpretationSurvey" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries.SeismicLineGeometryID"
    abstract class "AbstractWPCGroupType" <<abstract>>
    "SeismicLineGeometry" *-- "1" "AbstractWPCGroupType" : "allOf"
-   class "File" <<file>>
-   "AbstractWPCGroupType" --> "*" "File" : "Files"
-   class "HeaderKeyName" <<reference-data>>
-   "File" --> "*" "HeaderKeyName" : "VectorHeaderMapping.KeyName"
-   "File" --> "*" "UnitOfMeasure" : "VectorHeaderMapping.UoM"
+   class "file/AnyObject" <<file>>
+   "AbstractWPCGroupType" --> "*" "file/AnyObject" : "Files"
    class "ArtefactRole" <<reference-data>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-   "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceTypeID"
-   "AbstractWPCGroupType" --> "*" "File" : "Artefacts.ResourceID"
+   "AbstractWPCGroupType" --> "*" "file/AnyObject" : "Artefacts.ResourceID"
    abstract class "AbstractWorkProductComponent" <<abstract>>
    "SeismicLineGeometry" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts"
-   "AbstractWorkProductComponent" --> "*" "AnyObject" : "LineageAssertions.ID"
+   "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
    class "NotionalSeismicLine" <<work-product-component>>
    "SeismicLineGeometry" --> "1" "NotionalSeismicLine" : "NotionalSeismicLineID"
    "NotionalSeismicLine" *-- "1" "AbstractWPCGroupType" : "allOf"
    "NotionalSeismicLine" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "Seismic2DInterpretationSurvey" <<master-data>>
    "SeismicLineGeometry" --> "1" "Seismic2DInterpretationSurvey" : "Preferred2DInterpretationSurveyID"
    "SeismicLineGeometry" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "FirstLocation"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "LastLocation"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
+   abstract class "Super Type" <<Abstraction>>
    class MasterDataEntity <<master-data>>
    class WorkProductComponent <<work-product-component>>
    abstract class AbstractEntity <<abstract>>
+   "Super Type" <|-- MasterDataEntity
    MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
    WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
    MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one

@@ -8,6 +8,10 @@ Used to maintain the OSDU resource type schemas.
    new entity schemas. More details [here](./Templates/README.md). There is a 
    convenience script [CustomizeTemplates.py](./_doc/CustomizeTemplate.md) to create 
    new entities. 
+1. **Proposal Generation** - schema development and community reviews are
+   carried out via Excel workbooks. The [ProposalGenerator](_doc/ProposalGenerator.md) 
+   can be used to create workbooks for new entities or convert existing
+   generated schemas to review workbooks.
 1. **Main [Authoring](./Authoring) area:** Schema creation and editing happens here.
 1. **The consumption area** containing the [Generated](./Generated), final schemas. 
    This area is populated by [OSDUSchemaComposer](./OsduSchemaComposer.py), more details

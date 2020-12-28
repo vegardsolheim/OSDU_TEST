@@ -3,6 +3,10 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ArtificialLiftType",
   "description": "Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 'Submersible Pump',...",
+  "x-osdu-governance-authorities": [
+    "None"
+  ],
+  "x-osdu-governance-model": "LOCAL",
   "type": "object",
   "allOf": [
     {

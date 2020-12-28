@@ -1,6 +1,6 @@
 # Script Documentation
 
-* [CustomizeTemplate](CustomizeTemplate.md)
+* [ProposalGenerator](ProposalGenerator.md)  
 * [OsduSchemaComposer](OsduSchemaComposer.md)
 * [ErAnalyzer](ErAnalyzer.md)
 

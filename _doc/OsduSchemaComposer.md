@@ -45,7 +45,8 @@ optional arguments:
                 same name); no argument: generate all schemas
   -speculative  Create speculative schema definitions from proposals,
                 independent of review status.
-
+  -force        Force the re-parsing of all proposal workbooks, independent of
+                timestamps.
 ```
 
 ### Error messages
@@ -54,12 +55,14 @@ Error message| reason
 Essential properties are missing in the schema {path} |Abort: Any of the following are missing: name, title, description, group-type, derived group-type-folder), entity name (from file name), semantic version numbers.
 Error loading JSON  {path}: {error}. | Abort: The schema file contains in valid JSON syntax. The offending file path and the JSON load error is appended to the message.
 Error: no Type schema found. | Abort: There is no Type entity schema found.
-Error: pattern for {propertyName} does not resolve: {pattern} | Abort: Relationship 'broken' because the target type identified by the pattern does not resolve to any existing schema.
+Error: relationship pattern for {propertyName} does not resolve: {pattern} | Abort: Relationship 'broken' because the target type identified by the pattern does not resolve to any existing schema.
 Error: incorrect schema inclusion reference format: {$ref value}. | Abort: The `$ref`value is malformed. No schema fragment to include is found.
 Unexpected schema error: {error} | Abort: Expected dictionary key not present; the missing key is reported.
 Error: Invalid version {entity} for schema in {path}. {error} | Abort: version could not be decoded from the file name
 Invalid entity type schema in {path}. | Abort: The `$id` is missing or the schema is not a JSON dictionary. The path is given.
 Error: entities must not exist in multiple folders. | Abort: An entity with same name is found in different group-type folders.
+Error: workbook with unevaluated formulas: open in Excel and save the file. | Abort: the proposal workbook contains unevaluated formulas. To fix, open the workbook in Excel and save it in place. This evaluates the formulas and makes the data parsable.
+Error: empty property name. | Abort: a property name is empty, which is not allowed.
 **Non Fatal Errors or Warnings** | 
 Warning: the workbook {path} does not contain the (hidden) {validation} sheet. | The workbook does not contain the required 'Validation' sheet containing the values to validate against.
 Warning {workbook}: no schema version defined for {entity} | Missing schema version.

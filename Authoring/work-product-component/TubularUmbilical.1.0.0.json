@@ -19,19 +19,19 @@
           "type": "string",
           "title": "Parent Wellbore Identifier",
           "description": "Identifier of the Parent Wellbore",
-          "pattern": "^srn:<namespace>:master-data\\/Wellbore:[^:]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:master-data\\/Wellbore:.+:[0-9]*$"
         },
         "ParentAssemblyID": {
           "type": "string",
           "title": "Parent Tubular Assembly Identifier",
           "description": "Identifier of the Parent Tubular Assembly",
-          "pattern": "^srn:<namespace>:work-product-component\\/TubularAssembly:[^:]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\/TubularAssembly:.+:[0-9]*$"
         },
         "ConnectedTubularComponentID": {
           "type": "string",
           "title": "Parent Tubular Component",
           "description": "Identifier of the Wellhead Outlet the Umbilical is connected to",
-          "pattern": "^srn:<namespace>:work-product-component\\/TubularComponent:[^:]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\/TubularComponent:.+:[0-9]*$"
         },
         "WellheadOutletKeyID": {
           "type": "string",
@@ -42,7 +42,7 @@
           "type": "string",
           "title": "Umbilical Type Identifier",
           "description": "Identifier of the Umbilical Type",
-          "pattern": "^srn:<namespace>:reference-data\\/TubularUmbilicalType:[^:]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\/TubularUmbilicalType:.+:[0-9]*$"
         },
         "Cut": {
           "type": "boolean",
@@ -53,6 +53,7 @@
           "type": "string",
           "title": "Cut Date",
           "description": "The date the cut has happened",
+          "format": "date-time",
           "x-osdu-frame-of-reference": "DateTime"
         },
         "CutMD": {
@@ -65,7 +66,7 @@
           "type": "string",
           "title": "Service Type Identifier",
           "description": "Identifier of the Type of Service the umbilical is facilitating",
-          "pattern": "^srn:<namespace>:reference-data\\/TubularUmbilicalServiceType:[^:]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\/TubularUmbilicalServiceType:.+:[0-9]*$"
         }
       },
       "required": [
