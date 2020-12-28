@@ -10,35 +10,53 @@
       "type": "string",
       "title": "Email Address",
       "description": "Contact email address. Property may be left empty where it is inappropriate to provide personally identifiable information.",
-      "example": "support@company.com"
+      "example": "support@company.com",
+      "x-osdu-attribution-authority": "The Open Group",
+      "x-osdu-attribution-publication": "The OSDU Data Platform",
+      "x-osdu-attribution-revision": "Evergreen"
     },
     "PhoneNumber": {
       "type": "string",
       "title": "Phone Number",
       "description": "Contact phone number. Property may be left empty where it is inappropriate to provide personally identifiable information.",
-      "example": "1-555-281-5555"
+      "example": "1-555-281-5555",
+      "x-osdu-attribution-authority": "The Open Group",
+      "x-osdu-attribution-publication": "The OSDU Data Platform",
+      "x-osdu-attribution-revision": "Evergreen"
     },
     "RoleTypeID": {
       "type": "string",
       "title": "Role Type ID",
       "description": "The identifier of a reference value for the role of the contact within the associated organisation, such as Account owner, Sales Representative, Technical Support, Project Manager, Party Chief, Client Representative, Senior Observer.",
-      "pattern": "^srn:<namespace>:reference-data\\/ContactRoleType:[^:]+:[0-9]*$"
+      "x-osdu-attribution-authority": "The Open Group",
+      "x-osdu-attribution-publication": "The OSDU Data Platform",
+      "x-osdu-attribution-revision": "Evergreen",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\/ContactRoleType:.+:[0-9]*$"
     },
     "Comment": {
       "type": "string",
       "title": "Comment",
-      "description": "Additional information about the contact"
+      "description": "Additional information about the contact",
+      "x-osdu-attribution-authority": "The Open Group",
+      "x-osdu-attribution-publication": "The OSDU Data Platform",
+      "x-osdu-attribution-revision": "Evergreen"
     },
     "OrganisationID": {
       "type": "string",
       "title": "Organisation ID",
       "description": "Reference to the company the contact is associated with.",
-      "pattern": "^srn:<namespace>:master-data\\/Organisation:[^:]+:[0-9]*$"
+      "x-osdu-attribution-authority": "The Open Group",
+      "x-osdu-attribution-publication": "The OSDU Data Platform",
+      "x-osdu-attribution-revision": "Evergreen",
+      "pattern": "^[\\w\\-\\.]+:master-data\\/Organisation:.+:[0-9]*$"
     },
     "Name": {
       "type": "string",
       "title": "Name",
-      "description": "Name of the individual contact. Property may be left empty where it is inappropriate to provide personally identifiable information."
+      "description": "Name of the individual contact. Property may be left empty where it is inappropriate to provide personally identifiable information.",
+      "x-osdu-attribution-authority": "The Open Group",
+      "x-osdu-attribution-publication": "The OSDU Data Platform",
+      "x-osdu-attribution-revision": "Evergreen"
     }
   }
 }

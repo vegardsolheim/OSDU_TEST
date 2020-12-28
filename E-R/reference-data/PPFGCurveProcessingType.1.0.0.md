@@ -89,26 +89,6 @@ Normalized|Applies to PPFG Dataset that has been normalized|OSDU
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for PPFGCurveProcessingType.1.0.0
-
-
-Status: Authoring
-
-
-Name|Description|AttributionAuthority
------|-----|-----
-Filtered|Applies to PPFG Dataset that has been filtered|OSDU
-Smoothed|Applies to PPFG Dataset that has been smoothed|OSDU
-Interpolated|Applies to PPFG Dataset that has been interpolated|OSDU
-Transformed|Applies to PPFG Dataset that has been transformed|OSDU
-Calibrated|Applies to PPFG Dataset that has been calibrated|OSDU
-Interpreted|Applies to PPFG Dataset that has been interpreted|OSDU
-Corrected|Applies to PPFG Dataset that has been corrected|OSDU
-Normalized|Applies to PPFG Dataset that has been normalized|OSDU
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # PPFGCurveProcessingType.1.0.0 Usage
 
 Usage Kind|Target Entity|Target Property|Cardinality

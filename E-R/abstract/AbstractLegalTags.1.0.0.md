@@ -31,14 +31,6 @@ included by | [AbstractAnyRecordMasterData.1.0.0](AbstractAnyRecordMasterData.1.
 included by | [AbstractAnyRecordReferenceData.1.0.0](AbstractAnyRecordReferenceData.1.0.0.md) | legal | one
 included by | [AbstractAnyRecordWorkProduct.1.0.0](AbstractAnyRecordWorkProduct.1.0.0.md) | legal | one
 included by | [AbstractAnyRecordWorkProductComponent.1.0.0](AbstractAnyRecordWorkProductComponent.1.0.0.md) | legal | one
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# AbstractLegalTags.1.0.0 Usage
-
-Usage Kind|Target Entity|Target Property|Cardinality
------|-----|-----|-----
 included by | [ConnectedSourceDataJob.1.0.0](../master-data/ConnectedSourceDataJob.1.0.0.md) | OnIngestionLegalTags | one
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

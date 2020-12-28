@@ -96,21 +96,6 @@ referred to by | [AbstractAnyRecordWorkProductComponent.1.0.0](../abstract/Abstr
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-
-# Reference Values for ExistenceKind.1.0.0
-
-
-Status: Authoring
-
-
-Name|Description|AttributionAuthority|Comment
------|-----|-----|-----
-Prototype|The data describes a concrete implementation currently setup on field for TEST purpose|OSDU|Proposed for Tubular (Well Delivery Schema)
-Planned|The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed|OSDU|Proposed for Tubular (Well Delivery Schema)
-Actual|The data describes a concrete, real implementation currently setup on field|OSDU|Proposed for Tubular (Well Delivery Schema)
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
  
 # E-R Diagram ExistenceKind
  

@@ -30,14 +30,6 @@ included by | [AbstractAnyRecordMasterData.1.0.0](AbstractAnyRecordMasterData.1.
 included by | [AbstractAnyRecordReferenceData.1.0.0](AbstractAnyRecordReferenceData.1.0.0.md) | acl | one
 included by | [AbstractAnyRecordWorkProduct.1.0.0](AbstractAnyRecordWorkProduct.1.0.0.md) | acl | one
 included by | [AbstractAnyRecordWorkProductComponent.1.0.0](AbstractAnyRecordWorkProductComponent.1.0.0.md) | acl | one
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# AbstractAccessControlList.1.0.0 Usage
-
-Usage Kind|Target Entity|Target Property|Cardinality
------|-----|-----|-----
 included by | [ConnectedSourceDataJob.1.0.0](../master-data/ConnectedSourceDataJob.1.0.0.md) | OnIngestionAcl | one
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

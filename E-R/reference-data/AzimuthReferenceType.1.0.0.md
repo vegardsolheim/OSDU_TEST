@@ -84,21 +84,6 @@ Magnetic North|MagN|MagNorth|Acronym|Acronym|Magnetic North depends on location 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for AzimuthReferenceType.1.0.0
-
-
-Status: Authoring
-
-
-Name|AliasName|AliasNameTypeID|Description|Code
------|-----|-----|-----|-----
-True North|Geographic North|TN|StandardIdentifier|Acronym|True North (also called geodetic north) is the direction along Earth&#x27;s surface towards the geographic North Pole or True North Pole.|TrueNorth
-Grid North|Map North|GN|StandardIdentifier|Acronym|Grid north (GN) is a navigational term referring to the direction northwards along the grid lines of a map projection.|GridNorth
-Magnetic North|MagN|MagNorth|Acronym|Acronym|Magnetic North depends on location and time. North is aligned with the direction in which the compass needle points.|MagneticNorth
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # AzimuthReferenceType.1.0.0 Usage
 
 Usage Kind|Target Entity|Target Property|Cardinality

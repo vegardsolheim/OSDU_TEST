@@ -83,20 +83,6 @@ Bottom To Top
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for TubularUmbilicalType.1.0.0
-
-
-Status: Authoring
-
-
-Name
------
-Top To Bottom
-Bottom To Top
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # TubularUmbilicalType.1.0.0 Usage
 
 Usage Kind|Target Entity|Target Property|Cardinality

@@ -84,21 +84,6 @@ pre-perforated
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for LinerType.1.0.0
-
-
-Status: Authoring
-
-
-Name
------
-slotted
-gravel packed
-pre-perforated
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # LinerType.1.0.0 Usage
 
 Usage Kind|Target Entity|Target Property|Cardinality

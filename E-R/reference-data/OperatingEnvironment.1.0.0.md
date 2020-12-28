@@ -84,21 +84,6 @@ Offshore|At sea some distance from the shore|OSDU
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for OperatingEnvironment.1.0.0
-
-
-Status: Published
-
-
-Name|Description|AttributionAuthority
------|-----|-----
-Onshore|On land|OSDU
-Midshore|Transitional marine environment|OSDU
-Offshore|At sea some distance from the shore|OSDU
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # OperatingEnvironment.1.0.0 Usage
 
 Usage Kind|Target Entity|Target Property|Cardinality

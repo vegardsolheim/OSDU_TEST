@@ -85,22 +85,6 @@ Acronym|Acronym|General purpose type for an abbreviation.|-|OSDU
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for AliasNameTypeClass.1.0.0
-
-
-Status: Authoring
-
-
-Name|ID|Description|Code|AttributionAuthority
------|-----|-----|-----|-----
-Standard Identifier|StandardIdentifier|General purpose type for standard identifier.|StandardIdentifier|OSDU
-System Identifier|SystemIdentifier|General purpose type for System Identifier.|SystemIdentifier|OSDU
-Moniker|Moniker|General purpose type for a moniker.|-|OSDU
-Acronym|Acronym|General purpose type for an abbreviation.|-|OSDU
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # AliasNameTypeClass.1.0.0 Usage
 
 Usage Kind|Target Entity|Target Property|Cardinality

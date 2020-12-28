@@ -72,6 +72,7 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Usage Kind|Target Entity|Target Property|Cardinality
 -----|-----|-----|-----
 referred to by | [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md) | DefinitionOrganisationID | one
+referred to by | [AbstractContact.1.0.0](../abstract/AbstractContact.1.0.0.md) | OrganisationID | one
 referred to by | [AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) | InitialOperatorID | one
 referred to by | [AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) | CurrentOperatorID | one
 referred to by | [AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) | DataSourceOrganisationID | one

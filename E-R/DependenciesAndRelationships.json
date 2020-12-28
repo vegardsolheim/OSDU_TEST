@@ -594,6 +594,7 @@
     "dependencies": [],
     "entity_name": "AbstractContact",
     "group": "abstract",
+    "inherited_from": [],
     "relations": [
       {
         "cardinality": "1",
@@ -1539,6 +1540,12 @@
     ],
     "entity_name": "AuthorizationType",
     "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
     "relations": [
       {
         "cardinality": "1",
@@ -1696,6 +1703,12 @@
     ],
     "entity_name": "ConnectedDataSourceType",
     "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
     "relations": [
       {
         "cardinality": "1",
@@ -1713,6 +1726,7 @@
     ],
     "entity_name": "ConnectedSourceDataJob",
     "group": "master-data",
+    "inherited_from": [],
     "relations": [
       {
         "cardinality": "1",
@@ -1750,14 +1764,8 @@
     ],
     "entity_name": "ConnectedSourceRegistryEntry",
     "group": "master-data",
+    "inherited_from": [],
     "relations": [
-      {
-        "cardinality": "1",
-        "name": "SourceID",
-        "targetEntity": "ConnectedSourceRegistryEntry",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
       {
         "cardinality": "*",
         "name": "Contacts",
@@ -1787,6 +1795,12 @@
     ],
     "entity_name": "ContactRoleType",
     "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
     "relations": [
       {
         "cardinality": "1",

@@ -88,25 +88,6 @@ Intermediate
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for StringClass.1.0.0
-
-
-Status: Authoring
-
-
-Name
------
-Drilling
-Protective
-Production
-Tubing
-Conductor
-Surface
-Intermediate
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # StringClass.1.0.0 Usage
 
 Usage Kind|Target Entity|Target Property|Cardinality
