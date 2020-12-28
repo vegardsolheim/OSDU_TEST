@@ -61,6 +61,8 @@ Unexpected schema error: {error} | Abort: Expected dictionary key not present; t
 Error: Invalid version {entity} for schema in {path}. {error} | Abort: version could not be decoded from the file name
 Invalid entity type schema in {path}. | Abort: The `$id` is missing or the schema is not a JSON dictionary. The path is given.
 Error: entities must not exist in multiple folders. | Abort: An entity with same name is found in different group-type folders.
+Error: workbook with unevaluated formulas: open in Excel and save the file. | Abort: the proposal workbook contains unevaluated formulas. To fix, open the workbook in Excel and save it in place. This evaluates the formulas and makes the data parsable.
+Error: empty property name. | Abort: a property name is empty, which is not allowed.
 **Non Fatal Errors or Warnings** | 
 Warning: the workbook {path} does not contain the (hidden) {validation} sheet. | The workbook does not contain the required 'Validation' sheet containing the values to validate against.
 Warning {workbook}: no schema version defined for {entity} | Missing schema version.

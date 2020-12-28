@@ -674,7 +674,7 @@
                   },
                   "Scope": {
                     "title": "Scope",
-                    "description": "",
+                    "description": "Scope declaration.",
                     "type": "object",
                     "properties": {
                       "AuthorityCode": {
@@ -855,7 +855,7 @@
                 },
                 "Scope": {
                   "title": "Preferred Scope",
-                  "description": "",
+                  "description": "Scope declaration.",
                   "type": "object",
                   "properties": {
                     "AuthorityCode": {

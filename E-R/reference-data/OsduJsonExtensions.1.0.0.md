@@ -88,6 +88,10 @@ x-osdu-natural-key|This JSON tag indicates that a property can be treated as a n
 x-osdu-schema-source|This custom JSON tag identifies the original OSDU kind as defined by OSDU Data Definitions. The value is a string carrying the kind described by the schema. Scope: Schema.|x-osdu-schema-source|OSDU|R3
 x-osdu-relationship|This custom JSON tag declares the expected target entity types by an array of optional GroupType and EntityType names. The values must be conforming to the parallel regex pattern property for the relationship. Scope: Property.|x-osdu-relationship|OSDU|R3
 x-osdu-inheriting-from-kind|This custom JSON tag declares single inheritance from a logical parent schema. It is expected, that all properties of the declared kind are present in the derived kind. Values are expected to be an array of kind strings. Scope: Schema.|x-osdu-inheriting-from-kind|OSDU|R3
+x-osdu-attribution-authority|This custom JSON tag indicates that a property is derived from a standard and declares the authority for the standard.|x-osdu-attribution-authority|OSDU|R3
+x-osdu-attribution-publication|This custom JSON tag indicates that a property is derived from a standard and declares the refers to the standard publication.|x-osdu-attribution-publication|OSDU|R3
+x-osdu-attribution-revision|This custom JSON tag indicates that a property is derived from a standard and refers to the standard revision.|x-osdu-attribution-revision|OSDU|R3
+x-osdu-existing-standard|This custom JSON tag declares the property as derived from an existing standard. More details are provided via the x-osdu-attribution tags.|x-osdu-existing-standard|OSDU|R3
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

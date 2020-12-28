@@ -53,6 +53,7 @@
           "type": "string",
           "title": "Cut Date",
           "description": "The date the cut has happened",
+          "format": "date-time",
           "x-osdu-frame-of-reference": "DateTime"
         },
         "CutMD": {
