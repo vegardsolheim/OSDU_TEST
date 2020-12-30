@@ -80,10 +80,12 @@ class GeoRepository(object):
     }
     TYPE_LOOKUP = {'projected': 'ProjectedCoordRefSystem',
                    'geographic 2D': 'GeodeticCoordRefSystem',
-                   'geographic 3D': 'GeodeticCoordRefSystem'}
+                   'geographic 3D': 'GeodeticCoordRefSystem',
+                   'geocentric': 'GeodeticCoordRefSystem'}
     ENUM_LOOKUP = {'projected': CoordinateReferenceSystem.CRSType.PROJECTED_CRS,
                    'geographic 2D': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
-                   'geographic 3D': CoordinateReferenceSystem.CRSType.GEODETIC_CRS}
+                   'geographic 3D': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
+                   'geocentric': CoordinateReferenceSystem.CRSType.GEODETIC_CRS}
 
     @staticmethod
     def create_path(geo_repository_type: str, code: str) -> str:
@@ -127,8 +129,8 @@ class GeoRepository(object):
         if len(j_obj) > 0:
             if 'Results' in j_obj:
                 if len(j_obj['Results']) > 0:
-                    j_obj = j_obj['Results'][0]
                     GeoRepository.__save_json(path, j_obj)
+                    j_obj = j_obj['Results'][0]
                 else:
                     j_obj = dict()
             else:
@@ -156,7 +158,7 @@ class GeoRepository(object):
     @staticmethod
     def get_trf(code: str) -> dict:
         trf_item = GeoRepository.get_item(GeoRepository.TRF, code)
-        if len(trf_item) > 0:
+        if trf_item is not None and len(trf_item) > 0:
             return trf_item
         else:
             trf_item = GeoRepository.get_item(GeoRepository.C_TRF, code)
@@ -212,6 +214,7 @@ class EpsgManifestGenerator(object):
     # property names
     NAME = 'Name'
     CODE = 'Code'
+    LATEST_VERSION_ID = '{}:'
 
     def __init__(self):
         parser = argparse.ArgumentParser(
@@ -353,8 +356,10 @@ class EpsgManifestGenerator(object):
             data.coordinate_system = self.__extract_coordinate_system(crs.get('CoordSys'))
             cs_code = data.coordinate_system.authority_code.code
             horizontal_unit_symbol, vertical_unit_symbol = GeoRepository.get_unit_for_cs_axis(cs_code)
-            data.coordinate_system.horizontal_axis_unit_id = self.units.look_up_id(horizontal_unit_symbol)
-            data.coordinate_system.vertical_axis_unit_id = self.units.look_up_id(vertical_unit_symbol)
+            data.coordinate_system.horizontal_axis_unit_id = self.__latest_version(
+                self.units.look_up_id(horizontal_unit_symbol))
+            data.coordinate_system.vertical_axis_unit_id = self.__latest_version(
+                self.units.look_up_id(vertical_unit_symbol))
             data.persistable_reference = self.__create_lb_pr(code)
             record = self.__create_manifest_record(self.CRS_KIND, data.id, data)
             self.crs_catalog[data.id] = record
@@ -371,18 +376,22 @@ class EpsgManifestGenerator(object):
             data.code_as_number = int(code)
             data.code_space = self.CODE_SPACE
             data.concatenated_transformations = self.__extract_concatenated_transformations(
-                trf.get('ConcatenatedTransformations'))
+                trf.get('CoordOperations'))
             data.method = self.__extract_trf_method(trf.get('TransformationMethod'))
             t = 'Transformation'
             if data.concatenated_transformations is not None:
                 t = 'ConcatenatedTransformation'
             data.coordinate_reference_system_type = t
             data.trf_id = '{}.{}.{}'.format(t, self.CODE_SPACE, code)
-
+            rd = trf.get('RevisionDate')
+            data.revision_date = datetime.datetime.fromisoformat(rd)
             data.source_crs = self.__extract_to_and_from_crs(trf.get('SourceCrs'), is_source=True)
             data.target_crs = self.__extract_to_and_from_crs(trf.get('TargetCrs'), is_source=False)
             if 'Usage' in trf:
                 self.__extract_trf_usage(trf, data)
+            data.coord_tfm_version = trf.get('CoordTfmVersion')
+            data.method = self.__extract_trf_method(trf.get('Method'))
+            data.persistable_reference = self.__create_s_trf_pr(code)
             record = self.__create_manifest_record(self.TRF_KIND, data.trf_id, data)
             self.trf_catalog[str(data.trf_id)] = record
             item_id = record.get('id')
@@ -395,7 +404,7 @@ class EpsgManifestGenerator(object):
             for ct in cts:
                 code = ct.get('Code')
                 if code is not None:
-                    t = self.__extract_trf
+                    t = self.__extract_trf(ct)
                     if t is not None:
                         result.append(t)
         return result
@@ -410,7 +419,7 @@ class EpsgManifestGenerator(object):
             crs.authority_code.authority = EpsgManifestGenerator.CODE_SPACE
             crs.name = base_crs_in.get(EpsgManifestGenerator.NAME)
             if code is not None:
-                crs.base_crsid = self.__create_lb_crs(str(code))
+                crs.base_crsid = self.__latest_version(self.__create_lb_crs(str(code)))
         return crs
 
     def __extract_to_and_from_crs(
@@ -419,7 +428,7 @@ class EpsgManifestGenerator(object):
         crs = None
         if crs_in is not None:
             code = crs_in.get(EpsgManifestGenerator.CODE)
-            crs_id = self.__create_lb_crs(str(code))
+            crs_id = self.__latest_version(self.__create_lb_crs(str(code)))
             if is_source:
                 crs = CoordinateTransformation.SourceCRS()
                 crs.authority_code = CoordinateTransformation.SourceCRSAuthorityCode()
@@ -428,14 +437,13 @@ class EpsgManifestGenerator(object):
                 crs = CoordinateTransformation.TargetCRS()
                 crs.authority_code = CoordinateTransformation.TargetCRSAuthorityCode()
                 crs.target_crsid = crs_id
-            code = crs_in.get(EpsgManifestGenerator.CODE)
             crs.authority_code.code = code
             crs.authority_code.authority = EpsgManifestGenerator.CODE_SPACE
             crs.name = crs_in.get(EpsgManifestGenerator.NAME)
         return crs
 
-    def __extract_trf(self, trf_in: Union[dict, None]) -> Union[
-        CoordinateTransformation.ConcatenatedTransformation, None]:
+    def __extract_trf(self, trf_in: Union[dict, None]) -> \
+            Union[CoordinateTransformation.ConcatenatedTransformation, None]:
         trf = None
         if trf_in is not None:
             trf = CoordinateTransformation.ConcatenatedTransformation()
@@ -445,7 +453,7 @@ class EpsgManifestGenerator(object):
             trf.authority_code.authority = EpsgManifestGenerator.CODE_SPACE
             trf.name = trf_in.get(EpsgManifestGenerator.NAME)
             if code is not None:
-                trf.transformation_id = self.__create_s_trf(str(code))
+                trf.transformation_id = self.__latest_version(self.__create_s_trf(str(code)))
         return trf
 
     @staticmethod
@@ -565,12 +573,12 @@ class EpsgManifestGenerator(object):
         return ensemble
 
     @staticmethod
-    def __extract_trf_method(method_in: Union[dict, None]) -> Union[
-        CoordinateTransformation.TransformationMethod, None]:
+    def __extract_trf_method(method_in: Union[dict, None]) -> \
+            Union[CoordinateTransformation.TransformationMethod, None]:
         method = None
         if method_in is not None:
             method = CoordinateTransformation.TransformationMethod()
-            method.authority_code = CoordinateTransformation.ConcatenatedTransformationAuthorityCode()
+            method.authority_code = CoordinateTransformation.MethodAuthorityCode()
             method.authority_code.code = method_in.get(EpsgManifestGenerator.CODE)
             method.authority_code.authority = EpsgManifestGenerator.CODE_SPACE
             method.name = method_in.get(EpsgManifestGenerator.NAME)
@@ -588,6 +596,26 @@ class EpsgManifestGenerator(object):
                                                        auth_code, self.PR_VERSION)
                 pr = json.dumps(lb.to_dict(), sort_keys=True, separators=(',', ':'))
         return pr
+
+    def __create_s_trf_pr(self, code: str) -> Union[str, None]:
+        pr = None
+        info = self.esri.LOOKUP_TRF.get(code)
+        if info is not None:
+            wkt = info.get('wkt')
+            name = info.get('name')
+            if wkt is not None and name is not None:
+                auth_code = PersistableReference.AuthorityCode(self.CODE_SPACE, code)
+                lb = PersistableReference.SingleCT(name, PersistableReference.SingleCTType.ST, wkt,
+                                                   auth_code, self.PR_VERSION)
+                pr = json.dumps(lb.to_dict(), sort_keys=True, separators=(',', ':'))
+        return pr
+
+    @staticmethod
+    def __latest_version(item_id: Union[str, None]) -> Union[str, None]:
+        if item_id is not None and len(item_id) > 0:
+            item_id = EpsgManifestGenerator.LATEST_VERSION_ID.format(item_id)
+            return item_id
+        return None
 
 
 class UnitOfMeasures(object):

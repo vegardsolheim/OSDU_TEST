@@ -9,6 +9,9 @@ class EsriWkt(object):
     def look_up_crs(self, code: str) -> dict:
         return self.LOOKUP_CRS.get(code, dict())
 
+    def look_up_trf(self, code: str) -> dict:
+        return self.LOOKUP_TRF.get(code, dict())
+
     def __load(self):
         self.LOOKUP_CRS = {
             "3819": {
