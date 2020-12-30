@@ -1,0 +1,72 @@
+[
+  {
+    "id": "{{NAMESPACE}}:reference-data/CoordinateTransformation:Transformation.EPSG.1613",
+    "kind": "osdu:wks:reference-data.CoordinateTransformation:1.0.0",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "data": {
+      "Code": "1613",
+      "CodeAsNumber": 1613,
+      "CodeSpace": "EPSG",
+      "ID": "Transformation.EPSG.1613",
+      "Name": "ED50 to WGS 84 (24)",
+      "SourceCRS": {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 4230
+        },
+        "Name": "ED50",
+        "SourceCRSID": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4230"
+      },
+      "TargetCRS": {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 4326
+        },
+        "Name": "WGS 84",
+        "TargetCRSID": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4326"
+      },
+      "Usages": [
+        {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 8534
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 2334
+            },
+            "BoundingBoxEastBoundLongitude": 11.14,
+            "BoundingBoxNorthBoundLatitude": 62.0,
+            "BoundingBoxSouthBoundLatitude": 56.08,
+            "BoundingBoxWestBoundLongitude": 1.37,
+            "Name": "Norway - North Sea - offshore south of 62\u00b0N"
+          },
+          "Name": "Norway - North Sea - offshore south of 62\u00b0N",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1253
+            },
+            "Name": "Approximation at the 1m level."
+          }
+        }
+      ]
+    }
+  }
+]
