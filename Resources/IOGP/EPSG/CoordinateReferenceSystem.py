@@ -35,7 +35,7 @@ def from_union(fs, x):
     for f in fs:
         try:
             return f(x)
-        except:
+        except Exception:
             pass
     return None  # changed
 
@@ -169,18 +169,24 @@ class CoordinateSystem:
     authority_code: Optional[CoordinateSystemAuthorityCode] = None
     """The name of the Coordinate System."""
     name: Optional[str] = None
+    horizontal_axis_unit_id: Optional[str] = None
+    vertical_axis_unit_id: Optional[str] = None
 
     @staticmethod
     def from_dict(obj: Any) -> 'CoordinateSystem':
         assert isinstance(obj, dict)
         authority_code = from_union([CoordinateSystemAuthorityCode.from_dict, from_none], obj.get("AuthorityCode"))
         name = from_union([from_str, from_none], obj.get("Name"))
-        return CoordinateSystem(authority_code, name)
+        horizontal_axis_unit_id = from_union([from_str, from_none], obj.get("HorizontalAxisUnitID"))
+        vertical_axis_unit_id = from_union([from_str, from_none], obj.get("VerticalAxisUnitID"))
+        return CoordinateSystem(authority_code, name, horizontal_axis_unit_id, vertical_axis_unit_id)
 
     def to_dict(self) -> dict:
         result: dict = {}
         result["AuthorityCode"] = from_union([lambda x: to_class(CoordinateSystemAuthorityCode, x), from_none], self.authority_code)
         result["Name"] = from_union([from_str, from_none], self.name)
+        result["HorizontalAxisUnitID"] = from_union([from_str, from_none], self.horizontal_axis_unit_id)
+        result["VerticalAxisUnitID"] = from_union([from_str, from_none], self.vertical_axis_unit_id)
         return result
 
 
@@ -1022,7 +1028,7 @@ class CoordinateReferenceSystem:
         datum_ensemble = from_union([DatumEnsemble.from_dict, from_none], obj.get("DatumEnsemble"))
         description = from_union([from_str, from_none], obj.get("Description"))
         horizontal_crs = from_union([HorizontalCRS.from_dict, from_none], obj.get("HorizontalCRS"))
-        id = from_union([from_str, from_none], obj.get("ID"))
+        o_id = from_union([from_str, from_none], obj.get("ID"))
         inactive_indicator = from_union([from_bool, from_none], obj.get("InactiveIndicator"))
         information_source = from_union([from_str, from_none], obj.get("InformationSource"))
         kind = from_union([from_str, from_none], obj.get("Kind"))
@@ -1037,7 +1043,7 @@ class CoordinateReferenceSystem:
         transformation = from_union([BoundTransformation.from_dict, from_none], obj.get("Transformation"))
         usages = from_union([lambda x: from_list(Usage.from_dict, x), from_none], obj.get("Usages"))
         vertical_crs = from_union([VerticalCRS.from_dict, from_none], obj.get("VerticalCRS"))
-        return CoordinateReferenceSystem(attribution_authority, attribution_publication, attribution_revision, base_crs, code, code_as_number, code_space, coordinate_reference_system_type, coordinate_system, datum, datum_ensemble, description, horizontal_crs, id, inactive_indicator, information_source, kind, name, name_alias, persistable_reference, preferred_usage, projection, revision_date, source_crs, target_crs, transformation, usages, vertical_crs)
+        return CoordinateReferenceSystem(attribution_authority, attribution_publication, attribution_revision, base_crs, code, code_as_number, code_space, coordinate_reference_system_type, coordinate_system, datum, datum_ensemble, description, horizontal_crs, o_id, inactive_indicator, information_source, kind, name, name_alias, persistable_reference, preferred_usage, projection, revision_date, source_crs, target_crs, transformation, usages, vertical_crs)
 
     def to_dict(self) -> dict:
         result: dict = {}

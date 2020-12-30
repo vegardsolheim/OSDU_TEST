@@ -3,7 +3,7 @@ import json
 import os
 import requests
 import argparse
-from typing import Union
+from typing import Union, Tuple
 import sys
 from EPSG import CoordinateReferenceSystem
 from EPSG import PersistableReference
@@ -69,6 +69,7 @@ class GeoRepository(object):
     GEO_REPOSITORY_URL = 'https://apps.epsg.org/api/v1/{}/{}'
     LOCAL_CACHE = os.path.join(os.path.dirname(__file__), '.http_cache')
     CRS = 'CoordRefSystem'
+    CS = 'CoordSystem'
     TRF = 'Transformation'
     GENERIC = [CRS, TRF]
     UTF8 = 'utf-8'
@@ -113,8 +114,7 @@ class GeoRepository(object):
                 response = requests.request("GET", url, headers=GeoRepository.HEADERS)
                 if response.status_code in range(200, 300):
                     j_obj = json.loads(response.text, encoding=GeoRepository.UTF8)
-                    count = j_obj.get('Count', 0)
-                    if count > 0:
+                    if len(j_obj) > 0:
                         os.makedirs(os.path.dirname(path), exist_ok=True)
                         with open(path, "w", encoding=GeoRepository.UTF8) as text_file:
                             json.dump(j_obj, text_file, indent=2)
@@ -135,6 +135,43 @@ class GeoRepository(object):
                 specific = GeoRepository.get_item(t, code)
                 return specific
         return dict()
+
+    @staticmethod
+    def get_unit_for_cs_axis(cs_code: int) -> Tuple[Union[str, None], Union[str, None]]:
+        h_symbol = None
+        v_symbol = None
+        coordinate_system = GeoRepository.get_item(GeoRepository.CS, str(cs_code))
+        if isinstance(coordinate_system, dict):
+            axes = coordinate_system.get('Axis')
+            if len(axes) > 0:
+                if len(axes) == 1:
+                    v_symbol = GeoRepository.__get_axis_unit(axes[0])
+                elif len(axes) == 2:
+                    h_symbol = GeoRepository.__get_axis_unit(axes[0])
+                elif len(axes) == 3:
+                    h_symbol = GeoRepository.__get_axis_unit(axes[0])
+                    v_symbol = GeoRepository.__get_axis_unit(axes[-1])
+        return h_symbol, v_symbol
+
+    @staticmethod
+    def __get_axis_unit(axis: dict) -> Union[str, None]:
+        symbol = None
+        u = axis.get('Unit', dict()).get('Code')
+        if u is not None:
+            unit = GeoRepository.get_item('Unit', u)
+            priority = dict()
+            aliases = unit.get('Alias', list())
+            for alias in aliases:
+                naming_system = alias.get('NamingSystem', dict()).get('Code', -1)
+                if naming_system in [7302, 7306]:
+                    priority[naming_system] = alias.get('Alias')
+                symbol = alias.get('Alias')
+            if len(priority) > 0:
+                if 7306 in priority:
+                    symbol = priority[7306]
+                else:
+                    symbol = priority[7302]
+        return symbol
 
 
 class EpsgManifestGenerator(object):
@@ -159,6 +196,7 @@ class EpsgManifestGenerator(object):
                             default=None)
         arguments = parser.parse_args()
         self.esri = EsriWkt.EsriWkt()
+        self.units = UnitOfMeasures()
         self.catalog = self.__load_manifest()
         self.crs = arguments.crs
         self.trf = arguments.trf
@@ -201,7 +239,6 @@ class EpsgManifestGenerator(object):
         crs_list = Cleaner.clean_nones(crs_list)
         if len(crs_list) > 0:
             path = os.path.join(*EpsgManifestGenerator.CRS_MANIFEST)
-            print(path)
             os.makedirs(os.path.dirname(path), exist_ok=True)
             with open(path, "w", encoding=GeoRepository.UTF8) as text_file:
                 json.dump(crs_list, text_file, indent=2)
@@ -242,6 +279,10 @@ class EpsgManifestGenerator(object):
             if 'Usage' in crs:
                 self.__extract_usage(crs, data)
             data.coordinate_system = self.__extract_coordinate_system(crs.get('CoordSys'))
+            cs_code = data.coordinate_system.authority_code.code
+            horizontal_unit_symbol, vertical_unit_symbol = GeoRepository.get_unit_for_cs_axis(cs_code)
+            data.coordinate_system.horizontal_axis_unit_id = self.units.look_up_id(horizontal_unit_symbol)
+            data.coordinate_system.vertical_axis_unit_id = self.units.look_up_id(vertical_unit_symbol)
             data.persistable_reference = self.__create_lb_pr(code)
             record = self.__create_manifest_record(self.SCHEMA, data.id, data)
             self.catalog[data.id] = record
@@ -358,8 +399,41 @@ class EpsgManifestGenerator(object):
                 auth_code = PersistableReference.AuthorityCode(self.CODE_SPACE, code)
                 lb = PersistableReference.LateBoundCRS(name, PersistableReference.HorzLateBoundCRSType.LBC, wkt,
                                                        auth_code, self.PR_VERSION)
-                pr = json.dumps(lb.to_dict(), sort_keys=True)
+                pr = json.dumps(lb.to_dict(), sort_keys=True, separators=(',', ':'))
         return pr
+
+
+class UnitOfMeasures(object):
+    PATH = [os.path.dirname(os.path.dirname(os.path.dirname(__file__))), 'Manifests', 'reference-data',
+            'UnitOfMeasure.1.0.0.json']
+
+    def __init__(self):
+        manifest = os.path.join(*self.PATH)
+        self.catalog = self.__load_manifest(manifest)
+
+    def look_up_id(self, code: Union[str, None]) -> Union[str, None]:
+        if code is not None:
+            try_me = self.catalog.get(code)
+            if try_me is None:
+                try_me = self.catalog.get(code + 'a')
+            if try_me is not None:
+                return try_me.get('id')
+        return None
+
+    @staticmethod
+    def __load_manifest(path: str) -> dict:
+        try:
+            with open(path, "r", encoding=GeoRepository.UTF8) as text_file:
+                j_obj = json.load(text_file)
+            items = j_obj.get('ReferenceData', list())
+            result = dict()
+            for item in items:
+                key = item.get('data', dict()).get('Code')
+                if key is not None:
+                    result[key] = item
+            return result
+        except json.decoder.JSONDecodeError as err:
+            Logger.error_abort('Error loading JSON {}: {}.'.format(path, str(err)))
 
 
 if __name__ == '__main__':
