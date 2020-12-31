@@ -345,7 +345,7 @@ class EpsgManifestGenerator(object):
             data.datum = self.__extract_datum(crs.get('Datum'))
             data.kind = crs.get('Kind')
             data.code_as_number = crs.get('Code')
-            data.base_crs = self.__extract_base_crs(crs.get('BaseCoordRefSystem'))
+            data.base_crs = self.__extract_crs(crs.get('BaseCoordRefSystem'), CoordinateReferenceSystem.BaseCRS())
             data.projection = self.__extract_projection(crs.get('Projection'))
             rd = crs.get('RevisionDate')
             data.revision_date = datetime.datetime.fromisoformat(rd)
@@ -385,8 +385,8 @@ class EpsgManifestGenerator(object):
             data.trf_id = '{}.{}.{}'.format(t, self.CODE_SPACE, code)
             rd = trf.get('RevisionDate')
             data.revision_date = datetime.datetime.fromisoformat(rd)
-            data.source_crs = self.__extract_to_and_from_crs(trf.get('SourceCrs'), is_source=True)
-            data.target_crs = self.__extract_to_and_from_crs(trf.get('TargetCrs'), is_source=False)
+            data.source_crs = self.__extract_crs(trf.get('SourceCrs'), CoordinateTransformation.SourceCRS())
+            data.target_crs = self.__extract_crs(trf.get('TargetCrs'), CoordinateTransformation.TargetCRS())
             if 'Usage' in trf:
                 self.__extract_usage(trf, data)
             data.coord_tfm_version = trf.get('CoordTfmVersion')
@@ -409,34 +409,31 @@ class EpsgManifestGenerator(object):
                         result.append(t)
         return result
 
-    def __extract_base_crs(self, base_crs_in: Union[dict, None]) -> Union[CoordinateReferenceSystem.BaseCRS, None]:
-        crs = None
-        if base_crs_in is not None:
-            crs = CoordinateReferenceSystem.BaseCRS()
-            crs.authority_code = CoordinateReferenceSystem.BaseCRSAuthorityCode()
-            code = base_crs_in.get(EpsgManifestGenerator.CODE)
-            crs.authority_code.code = code
-            crs.authority_code.authority = EpsgManifestGenerator.CODE_SPACE
-            crs.name = base_crs_in.get(EpsgManifestGenerator.NAME)
-            if code is not None:
-                crs.base_crsid = self.__latest_version(self.__create_lb_crs(str(code)))
-        return crs
-
-    def __extract_to_and_from_crs(
-            self, crs_in: Union[dict, None], is_source: bool) \
-            -> Union[CoordinateTransformation.SourceCRS, CoordinateTransformation.TargetCRS, None]:
+    def __extract_crs(
+            self, crs_in: Union[dict, None], target_type: Union[CoordinateReferenceSystem.BaseCRS,
+                                                                CoordinateTransformation.SourceCRS,
+                                                                CoordinateTransformation.TargetCRS]) \
+            -> Union[CoordinateReferenceSystem.BaseCRS,
+                     CoordinateTransformation.SourceCRS,
+                     CoordinateTransformation.TargetCRS, None]:
         crs = None
         if crs_in is not None:
+            crs = target_type
             code = crs_in.get(EpsgManifestGenerator.CODE)
             crs_id = self.__latest_version(self.__create_lb_crs(str(code)))
-            if is_source:
-                crs = CoordinateTransformation.SourceCRS()
-                crs.authority_code = CoordinateTransformation.SourceCRSAuthorityCode()
+            if isinstance(target_type, CoordinateReferenceSystem.BaseCRS):
+                family = CoordinateReferenceSystem
+                ac_constructor = family.BaseCRSAuthorityCode
+                crs.base_crsid = crs_id
+            elif isinstance(target_type, CoordinateTransformation.SourceCRS):
+                family = CoordinateTransformation
+                ac_constructor = family.SourceCRSAuthorityCode
                 crs.source_crsid = crs_id
             else:
-                crs = CoordinateTransformation.TargetCRS()
-                crs.authority_code = CoordinateTransformation.TargetCRSAuthorityCode()
+                family = CoordinateTransformation
+                ac_constructor = family.TargetCRSAuthorityCode
                 crs.target_crsid = crs_id
+            crs.authority_code = ac_constructor()
             crs.authority_code.code = code
             crs.authority_code.authority = EpsgManifestGenerator.CODE_SPACE
             crs.name = crs_in.get(EpsgManifestGenerator.NAME)
@@ -478,8 +475,11 @@ class EpsgManifestGenerator(object):
             c_sys.name = cs.get(EpsgManifestGenerator.NAME)
         return c_sys
 
-    def __extract_usage(self, trf: dict, target_object: Union[
-        CoordinateReferenceSystem.CoordinateReferenceSystem, CoordinateTransformation.CoordinateTransformation, CoordinateTransformation.ConcatenatedTransformation, None]):
+    def __extract_usage(self, trf: dict,
+                        target_object: Union[
+                            CoordinateReferenceSystem.CoordinateReferenceSystem,
+                            CoordinateTransformation.CoordinateTransformation,
+                            CoordinateTransformation.ConcatenatedTransformation]):
         if isinstance(target_object, CoordinateReferenceSystem.CoordinateReferenceSystem):
             family = CoordinateReferenceSystem
         elif isinstance(target_object, CoordinateTransformation.CoordinateTransformation):
