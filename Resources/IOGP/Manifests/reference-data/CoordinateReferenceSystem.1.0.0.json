@@ -1,5 +1,84 @@
 [
   {
+    "id": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:BoundCRS.OSDU.23031002",
+    "kind": "osdu:wks:reference-data.CoordinateReferenceSystem:1.0.0",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "data": {
+      "BaseCRS": {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 4230
+        },
+        "BaseCRSID": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:",
+        "Name": "ED50"
+      },
+      "Code": "23031002",
+      "CodeAsNumber": 23031002,
+      "CoordinateReferenceSystemType": "BoundCRS",
+      "CoordinateSystem": {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 4400
+        },
+        "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m.",
+        "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data/UnitOfMeasure:m:"
+      },
+      "ID": "BoundCRS.OSDU.23031002",
+      "Kind": "bound CRS",
+      "Name": "ED50 / UTM zone 31N * 5Nat-NSea98 [23031,8654]",
+      "PreferredUsage": {
+        "Extent": {
+          "BoundingBoxEastBoundLongitude": 6.01,
+          "BoundingBoxNorthBoundLatitude": 62.01,
+          "BoundingBoxSouthBoundLatitude": 51.03,
+          "BoundingBoxWestBoundLongitude": 0.0,
+          "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - North Sea' [1634,2330]"
+        },
+        "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - North Sea' [6394,10746]",
+        "Scope": {
+          "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Oil and gas exploration and production.' [1142,1136]"
+        }
+      },
+      "Projection": {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 16031
+        },
+        "Name": "UTM zone 31N"
+      },
+      "Usages": [
+        {
+          "Extent": {
+            "BoundingBoxEastBoundLongitude": 6.01,
+            "BoundingBoxNorthBoundLatitude": 62.01,
+            "BoundingBoxSouthBoundLatitude": 51.03,
+            "BoundingBoxWestBoundLongitude": 0.0,
+            "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - North Sea' [1634,2330]"
+          },
+          "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - North Sea' [6394,10746]",
+          "Scope": {
+            "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Oil and gas exploration and production.' [1142,1136]"
+          }
+        }
+      ]
+    }
+  },
+  {
     "id": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4230",
     "kind": "osdu:wks:reference-data.CoordinateReferenceSystem:1.0.0",
     "acl": {

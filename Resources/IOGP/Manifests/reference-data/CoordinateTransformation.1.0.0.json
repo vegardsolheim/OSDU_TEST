@@ -119,7 +119,8 @@
             "Name": "Oil and gas exploration and production."
           }
         }
-      ]
+      ],
+      "Variant": 2
     }
   },
   {
@@ -224,7 +225,8 @@
             "Name": "Not known."
           }
         }
-      ]
+      ],
+      "Variant": 1
     }
   },
   {
@@ -329,7 +331,8 @@
             "Name": "Approximation for medium and low accuracy applications ignoring static/dynamic CRS differences."
           }
         }
-      ]
+      ],
+      "Variant": 1
     }
   },
   {
@@ -433,7 +436,8 @@
             "Name": "Not known."
           }
         }
-      ]
+      ],
+      "Variant": 1
     }
   },
   {

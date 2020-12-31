@@ -3,12 +3,13 @@ import json
 import os
 import requests
 import argparse
-from typing import Union, Tuple
+from typing import Union, Tuple, List
 import sys
 from EPSG import CoordinateReferenceSystem
 from EPSG import CoordinateTransformation
 from EPSG import PersistableReference
 from EPSG import EsriWkt
+from SphericalBox import SphericalBox2, Point2
 
 # this is needed because we borrow the Constants from the general ManifestGenerator
 sys.path.append(os.path.dirname(os.path.dirname(os.path.dirname(__file__))))
@@ -85,7 +86,8 @@ class GeoRepository(object):
     ENUM_LOOKUP = {'projected': CoordinateReferenceSystem.CRSType.PROJECTED_CRS,
                    'geographic 2D': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
                    'geographic 3D': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
-                   'geocentric': CoordinateReferenceSystem.CRSType.GEODETIC_CRS}
+                   'geocentric': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
+                   'bound CRS': CoordinateReferenceSystem.CRSType.BOUND_CRS}
 
     @staticmethod
     def create_path(geo_repository_type: str, code: str) -> str:
@@ -225,9 +227,12 @@ class EpsgManifestGenerator(object):
                             default=None)
         parser.add_argument('-trf', help='The EPSG Code of the Transformation',
                             default=None)
+        parser.add_argument('-code_space', help='The Code space for non-EPSG data',
+                            default='OSDU')
         arguments = parser.parse_args()
         self.esri = EsriWkt.EsriWkt()
         self.units = UnitOfMeasures()
+        self.non_std_code_space = arguments.code_space
         self.crs_catalog = self.__load_crs_manifest()
         self.trf_catalog = self.__load_trf_manifest()
         self.crs = arguments.crs
@@ -238,6 +243,8 @@ class EpsgManifestGenerator(object):
         if self.trf is not None:
             trf = self.__create_s_trf(self.trf)
             print('Created TRF {}'.format(self.__get_trf_catalog_item_name(trf)))
+        if self.crs is not None and self.trf is not None:
+            self.__create_bound_crs()
         self.__save_crs_manifest()
         self.__save_trf_manifest()
 
@@ -309,6 +316,20 @@ class EpsgManifestGenerator(object):
         path = os.path.join(*EpsgManifestGenerator.TRF_MANIFEST)
         self.__clean_and_save_manifest(trf_list, path)
 
+    def __look_up_crs(self, code: str) -> Union[CoordinateReferenceSystem.CoordinateReferenceSystem, None]:
+        result = None
+        for key in self.crs_catalog.keys():
+            if key.split('.')[-1] == code:
+                return self.crs_catalog[key]['data']
+        return result
+
+    def __look_up_trf(self, code: str) -> Union[CoordinateTransformation.CoordinateTransformation, None]:
+        result = None
+        for key in self.trf_catalog.keys():
+            if key.split('.')[-1] == code:
+                return self.trf_catalog[key]['data']
+        return result
+
     @staticmethod
     def __clean_and_save_manifest(item_list: list, path: str):
         item_list = Cleaner.clean_nones(item_list)
@@ -329,6 +350,86 @@ class EpsgManifestGenerator(object):
             'data': data
         }
         return manifest
+
+    def __create_bound_crs(self):
+        crs = self.__look_up_crs(self.crs)
+        trf = self.__look_up_trf(self.trf)
+        data = CoordinateReferenceSystem.CoordinateReferenceSystem()
+        code = crs.code_as_number * 1000 + trf.variant
+        data.code = str(code)
+        data.code_as_number = code
+        data.kind = 'bound CRS'
+        data.coordinate_reference_system_type = CoordinateReferenceSystem.CRSType.BOUND_CRS
+        data.id = '{}.{}.{}'.format(data.coordinate_reference_system_type.value, self.non_std_code_space, code)
+        data.name = self.__create_eb_name(crs, trf)
+        record = self.__create_manifest_record(self.CRS_KIND, data.id, data)
+        # borrow from crs:
+        data.coordinate_system = crs.coordinate_system
+        data.projection = crs.projection
+        data.base_crs = crs.base_crs
+        data.preferred_usage = self.__compute_preferred_usage(crs, trf)
+        if data.preferred_usage:
+            data.usages = self.__preferred_usage_to_usages(data.preferred_usage)
+        self.crs_catalog[data.id] = record
+        item_id = record.get('id')
+        return item_id
+
+    def __create_eb_name(self,
+                         crs: CoordinateReferenceSystem.CoordinateReferenceSystem,
+                         trf: CoordinateTransformation.CoordinateTransformation) -> str:
+        trf_version = trf.coord_tfm_version
+        if crs.coordinate_reference_system_type == 'ProjectedCRS':
+            geo_name = crs.base_crs.name
+            op_name = crs.projection.name
+            name = '{} * {} / {} [{},{}]'.format(geo_name, trf_version, op_name, self.crs, self.trf)
+        else:
+            geo_name = crs.name
+            name = '{} * {} [{},{}]'.format(geo_name, trf_version, self.crs, self.trf)
+        return name
+
+    @staticmethod
+    def __preferred_usage_to_usages(pu: CoordinateReferenceSystem.PreferredUsage) -> List[
+        CoordinateReferenceSystem.Usage]:
+        as_dict = pu.to_dict()
+        usage = CoordinateReferenceSystem.Usage.from_dict(as_dict)
+        return [usage]
+
+    @staticmethod
+    def __compute_preferred_usage(crs: CoordinateReferenceSystem.CoordinateReferenceSystem,
+                                  trf: CoordinateTransformation.CoordinateTransformation) -> \
+            Union[CoordinateReferenceSystem.PreferredUsage, None]:
+        result = None
+        u_1 = crs.preferred_usage
+        u_2 = trf.preferred_usage
+        try:
+            e_1 = u_1.extent
+            e_2 = u_2.extent
+            sb_1 = SphericalBox2(Point2(e_1.bounding_box_west_bound_longitude, e_1.bounding_box_south_bound_latitude),
+                                 Point2(e_1.bounding_box_east_bound_longitude, e_1.bounding_box_north_bound_latitude))
+            sb_2 = SphericalBox2(Point2(e_2.bounding_box_west_bound_longitude, e_2.bounding_box_south_bound_latitude),
+                                 Point2(e_2.bounding_box_east_bound_longitude, e_2.bounding_box_north_bound_latitude))
+            bb = sb_1.intersect(sb_2)
+            if not bb.is_degenerate():
+                intersection = "{} intersection between '{}' and '{}' [{},{}]"
+                ext = CoordinateReferenceSystem.PreferredExtent()
+                ext.bounding_box_west_bound_longitude = bb.bottom_left.X
+                ext.bounding_box_south_bound_latitude = bb.bottom_left.Y
+                ext.bounding_box_east_bound_longitude = bb.top_right.X
+                ext.bounding_box_north_bound_latitude = bb.top_right.Y
+                ext.name = intersection.format('Extent',
+                                               str(e_1.name), str(e_2.name),
+                                               e_1.authority_code.code, e_2.authority_code.code)
+                result = CoordinateReferenceSystem.PreferredUsage()
+                result.extent = ext
+                result.name = intersection.format('Usage', str(u_1.name), str(u_2.name),
+                                                  u_1.authority_code.code, u_2.authority_code.code)
+                sc = CoordinateReferenceSystem.PreferredScope()
+                sc.name = intersection.format('Scope', str(u_1.scope.name), str(u_2.scope.name),
+                                              u_1.scope.authority_code.code, u_2.scope.authority_code.code)
+                result.scope = sc
+        except Exception:
+            pass  # whatever worked
+        return result
 
     def __create_lb_crs(self, code: str) -> str:
         item_id = ''
@@ -374,6 +475,7 @@ class EpsgManifestGenerator(object):
             data.name = trf.get(self.NAME)
             data.code = code
             data.code_as_number = int(code)
+            data.variant = trf.get('Variant')
             data.code_space = self.CODE_SPACE
             data.concatenated_transformations = self.__extract_concatenated_transformations(
                 trf.get('CoordOperations'))
@@ -509,8 +611,7 @@ class EpsgManifestGenerator(object):
             target_object.usages = usages
             target_object.preferred_usage = family.PreferredUsage.from_dict(preferred.to_dict())
 
-    def __extract_extent(self, xt: Union[dict, None],
-                         family) -> \
+    def __extract_extent(self, xt: Union[dict, None], family) -> \
             Union[CoordinateTransformation.Extent, CoordinateReferenceSystem.Extent, None]:
         extent = None
         hrf = xt.get('href', '')
