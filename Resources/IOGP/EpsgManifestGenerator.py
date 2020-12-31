@@ -388,7 +388,7 @@ class EpsgManifestGenerator(object):
             data.source_crs = self.__extract_to_and_from_crs(trf.get('SourceCrs'), is_source=True)
             data.target_crs = self.__extract_to_and_from_crs(trf.get('TargetCrs'), is_source=False)
             if 'Usage' in trf:
-                self.__extract_trf_usage(trf, data)
+                self.__extract_usage(trf, data)
             data.coord_tfm_version = trf.get('CoordTfmVersion')
             data.method = self.__extract_trf_method(trf.get('Method'))
             data.persistable_reference = self.__create_s_trf_pr(code)
@@ -478,60 +478,45 @@ class EpsgManifestGenerator(object):
             c_sys.name = cs.get(EpsgManifestGenerator.NAME)
         return c_sys
 
-    def __extract_usage(self, crs, crs_obj):
-        preferred = None
-        usages = list()
-        for u in crs.get('Usage', list()):
-            usage = CoordinateReferenceSystem.Usage()
-            usage.name = u.get(EpsgManifestGenerator.NAME)
-            usage.authority_code = CoordinateReferenceSystem.UsageAuthorityCode()
-            usage.authority_code.code = u.get(EpsgManifestGenerator.CODE)
-            usage.authority_code.authority = self.CODE_SPACE
-            usage.scope = CoordinateReferenceSystem.Scope()
-            usage.scope.authority_code = CoordinateReferenceSystem.ScopeAuthorityCode()
-            usage.scope.authority_code.code = u.get('Scope', dict()).get(EpsgManifestGenerator.CODE)
-            usage.scope.authority_code.authority = self.CODE_SPACE
-            usage.scope.name = u.get('Scope', dict()).get(EpsgManifestGenerator.NAME)
-            usage.extent = self.__extract_extent(u.get('Extent'), is_crs=True)
-            if preferred is None:
-                preferred = usage
-            usages.append(usage)
-        if len(usages) > 0:
-            crs_obj.usages = usages
-            crs_obj.preferred_usage = CoordinateReferenceSystem.PreferredUsage.from_dict(preferred.to_dict())
-
-    def __extract_trf_usage(self, trf, crs_obj):
+    def __extract_usage(self, trf: dict, target_object: Union[
+        CoordinateReferenceSystem.CoordinateReferenceSystem, CoordinateTransformation.CoordinateTransformation, CoordinateTransformation.ConcatenatedTransformation, None]):
+        if isinstance(target_object, CoordinateReferenceSystem.CoordinateReferenceSystem):
+            family = CoordinateReferenceSystem
+        elif isinstance(target_object, CoordinateTransformation.CoordinateTransformation):
+            family = CoordinateTransformation
+        elif isinstance(target_object, CoordinateTransformation.ConcatenatedTransformation):
+            family = CoordinateTransformation
+        else:
+            return
         preferred = None
         usages = list()
         for u in trf.get('Usage', list()):
-            usage = CoordinateTransformation.Usage()
+            usage = family.Usage()
             usage.name = u.get(EpsgManifestGenerator.NAME)
-            usage.authority_code = CoordinateTransformation.UsageAuthorityCode()
+            usage.authority_code = family.UsageAuthorityCode()
             usage.authority_code.code = u.get(EpsgManifestGenerator.CODE)
             usage.authority_code.authority = self.CODE_SPACE
-            usage.scope = CoordinateTransformation.Scope()
-            usage.scope.authority_code = CoordinateTransformation.ScopeAuthorityCode()
+            usage.scope = family.Scope()
+            usage.scope.authority_code = family.ScopeAuthorityCode()
             usage.scope.authority_code.code = u.get('Scope', dict()).get(EpsgManifestGenerator.CODE)
             usage.scope.authority_code.authority = self.CODE_SPACE
             usage.scope.name = u.get('Scope', dict()).get(EpsgManifestGenerator.NAME)
-            usage.extent = self.__extract_extent(u.get('Extent'), is_crs=False)
+            usage.extent = self.__extract_extent(u.get('Extent'), family)
             if preferred is None:
                 preferred = usage
             usages.append(usage)
         if len(usages) > 0:
-            crs_obj.usages = usages
-            crs_obj.preferred_usage = CoordinateReferenceSystem.PreferredUsage.from_dict(preferred.to_dict())
+            target_object.usages = usages
+            target_object.preferred_usage = family.PreferredUsage.from_dict(preferred.to_dict())
 
-    def __extract_extent(self, xt: Union[dict, None], is_crs: bool) -> \
+    def __extract_extent(self, xt: Union[dict, None],
+                         family) -> \
             Union[CoordinateTransformation.Extent, CoordinateReferenceSystem.Extent, None]:
         extent = None
         hrf = xt.get('href', '')
         parts = hrf.split('/')
         if len(parts) > 2:
-            if is_crs:
-                extent = CoordinateReferenceSystem.Extent()
-            else:
-                extent = CoordinateTransformation.Extent()
+            extent = family.Extent()
             t = parts[-2]
             c = parts[-1]
             ext = GeoRepository.get_item(t, c)
@@ -542,10 +527,7 @@ class EpsgManifestGenerator(object):
             extent.name = ext.get(EpsgManifestGenerator.NAME)
             e_code = ext.get(EpsgManifestGenerator.CODE)
             if e_code is not None:
-                if is_crs:
-                    extent.authority_code = CoordinateReferenceSystem.ExtentAuthorityCode()
-                else:
-                    extent.authority_code = CoordinateTransformation.ExtentAuthorityCode()
+                extent.authority_code = family.ExtentAuthorityCode()
                 extent.authority_code.code = e_code
                 extent.authority_code.authority = self.CODE_SPACE
         return extent
