@@ -239,31 +239,21 @@ class EpsgManifestGenerator(object):
         self.trf = arguments.trf
         if self.crs is not None:
             lb_crs = self.__create_lb_crs(self.crs)
-            print('Created CRS {}'.format(self.__get_crs_catalog_item_name(lb_crs)))
+            print('Created CRS {}'.format(self.__get_catalog_item_name(lb_crs)))
         if self.trf is not None:
             trf = self.__create_s_trf(self.trf)
-            print('Created TRF {}'.format(self.__get_trf_catalog_item_name(trf)))
+            print('Created TRF {}'.format(self.__get_catalog_item_name(trf)))
         if self.crs is not None and self.trf is not None:
-            self.__create_bound_crs()
+            eb = self.__create_bound_crs()
+            print('Created BoundCRS {}'.format(self.__get_catalog_item_name(eb)))
         self.__save_crs_manifest()
         self.__save_trf_manifest()
 
-    def __get_crs_catalog_item_name(self, cat_id: str) -> str:
+    def __get_catalog_item_name(self, cat_id: str) -> str:
         result = 'error'
-        if cat_id.startswith(Constants.SRN_NAMESPACE_PREFIX):
-            cat_id = cat_id.split('reference-data/CoordinateReferenceSystem:')[-1]
-            record = self.crs_catalog.get(cat_id, dict()).get('data')
-            if record is not None:
-                return record.name
-        return result
-
-    def __get_trf_catalog_item_name(self, cat_id: str) -> str:
-        result = 'error'
-        if cat_id.startswith(Constants.SRN_NAMESPACE_PREFIX):
-            cat_id = cat_id.split('reference-data/CoordinateTransformation:')[-1]
-            record = self.trf_catalog.get(cat_id, dict()).get('data')
-            if record is not None:
-                return record.name
+        record = self.__catalog_look_up(cat_id)
+        if record:
+            return record.name
         return result
 
     @staticmethod
@@ -316,19 +306,22 @@ class EpsgManifestGenerator(object):
         path = os.path.join(*EpsgManifestGenerator.TRF_MANIFEST)
         self.__clean_and_save_manifest(trf_list, path)
 
-    def __look_up_crs(self, code: str) -> Union[CoordinateReferenceSystem.CoordinateReferenceSystem, None]:
-        result = None
+    def __look_up_crs(self, code: str) -> Tuple[Union[CoordinateReferenceSystem.CoordinateReferenceSystem, None],
+                                                Union[str, None]]:
         for key in self.crs_catalog.keys():
             if key.split('.')[-1] == code:
-                return self.crs_catalog[key]['data']
-        return result
+                record = self.crs_catalog[key]
+                return record.get('data'), record.get('id')
+        return None, None
 
-    def __look_up_trf(self, code: str) -> Union[CoordinateTransformation.CoordinateTransformation, None]:
-        result = None
+    def __look_up_trf(self, code: str) -> Tuple[Union[CoordinateTransformation.CoordinateTransformation,
+                                                      CoordinateTransformation.ConcatenatedTransformation, None],
+                                                Union[str, None]]:
         for key in self.trf_catalog.keys():
             if key.split('.')[-1] == code:
-                return self.trf_catalog[key]['data']
-        return result
+                record = self.trf_catalog[key]
+                return record.get('data'), record.get('id')
+        return None, None
 
     @staticmethod
     def __clean_and_save_manifest(item_list: list, path: str):
@@ -352,12 +345,14 @@ class EpsgManifestGenerator(object):
         return manifest
 
     def __create_bound_crs(self):
-        crs = self.__look_up_crs(self.crs)
-        trf = self.__look_up_trf(self.trf)
+        crs, crs_id = self.__look_up_crs(self.crs)
+        trf, trf_id = self.__look_up_trf(self.trf)
         data = CoordinateReferenceSystem.CoordinateReferenceSystem()
         code = crs.code_as_number * 1000 + trf.variant
         data.code = str(code)
         data.code_as_number = code
+        data.base_crs = self.__extract_crs(crs, CoordinateReferenceSystem.BaseCRS(), crs_id)
+        data.transformation = self.__extract_trf(trf, trf_id)
         data.kind = 'bound CRS'
         data.coordinate_reference_system_type = CoordinateReferenceSystem.CRSType.BOUND_CRS
         data.id = '{}.{}.{}'.format(data.coordinate_reference_system_type.value, self.non_std_code_space, code)
@@ -368,6 +363,8 @@ class EpsgManifestGenerator(object):
         data.projection = crs.projection
         data.base_crs = crs.base_crs
         data.preferred_usage = self.__compute_preferred_usage(crs, trf)
+        data.persistable_reference = self.__create_eb_pr(data)
+        data.revision_date = datetime.datetime.now()
         if data.preferred_usage:
             data.usages = self.__preferred_usage_to_usages(data.preferred_usage)
         self.crs_catalog[data.id] = record
@@ -388,8 +385,8 @@ class EpsgManifestGenerator(object):
         return name
 
     @staticmethod
-    def __preferred_usage_to_usages(pu: CoordinateReferenceSystem.PreferredUsage) -> List[
-        CoordinateReferenceSystem.Usage]:
+    def __preferred_usage_to_usages(pu: CoordinateReferenceSystem.PreferredUsage) -> \
+            List[CoordinateReferenceSystem.Usage]:
         as_dict = pu.to_dict()
         usage = CoordinateReferenceSystem.Usage.from_dict(as_dict)
         return [usage]
@@ -446,7 +443,8 @@ class EpsgManifestGenerator(object):
             data.datum = self.__extract_datum(crs.get('Datum'))
             data.kind = crs.get('Kind')
             data.code_as_number = crs.get('Code')
-            data.base_crs = self.__extract_crs(crs.get('BaseCoordRefSystem'), CoordinateReferenceSystem.BaseCRS())
+            data.base_crs = self.__extract_crs_from_dict(crs.get('BaseCoordRefSystem'),
+                                                         CoordinateReferenceSystem.BaseCRS())
             data.projection = self.__extract_projection(crs.get('Projection'))
             rd = crs.get('RevisionDate')
             data.revision_date = datetime.datetime.fromisoformat(rd)
@@ -487,12 +485,13 @@ class EpsgManifestGenerator(object):
             data.trf_id = '{}.{}.{}'.format(t, self.CODE_SPACE, code)
             rd = trf.get('RevisionDate')
             data.revision_date = datetime.datetime.fromisoformat(rd)
-            data.source_crs = self.__extract_crs(trf.get('SourceCrs'), CoordinateTransformation.SourceCRS())
-            data.target_crs = self.__extract_crs(trf.get('TargetCrs'), CoordinateTransformation.TargetCRS())
+            data.source_crs = self.__extract_crs_from_dict(trf.get('SourceCrs'), CoordinateTransformation.SourceCRS())
+            data.target_crs = self.__extract_crs_from_dict(trf.get('TargetCrs'), CoordinateTransformation.TargetCRS())
             if 'Usage' in trf:
                 self.__extract_usage(trf, data)
             data.coord_tfm_version = trf.get('CoordTfmVersion')
             data.method = self.__extract_trf_method(trf.get('Method'))
+            data.accuracy = trf.get('Accuracy')
             data.persistable_reference = self.__create_s_trf_pr(code)
             record = self.__create_manifest_record(self.TRF_KIND, data.trf_id, data)
             self.trf_catalog[str(data.trf_id)] = record
@@ -506,12 +505,59 @@ class EpsgManifestGenerator(object):
             for ct in cts:
                 code = ct.get('Code')
                 if code is not None:
-                    t = self.__extract_trf(ct)
+                    t = self.__extract_trf_from_dict(ct)
                     if t is not None:
                         result.append(t)
         return result
 
-    def __extract_crs(
+    def __extract_crs(self,
+                      crs_in: Union[CoordinateReferenceSystem.CoordinateReferenceSystem, None],
+                      target_type: Union[CoordinateReferenceSystem.BaseCRS,
+                                         CoordinateTransformation.SourceCRS,
+                                         CoordinateTransformation.TargetCRS],
+                      crs_id: Union[str, None]) \
+            -> Union[CoordinateReferenceSystem.BaseCRS,
+                     CoordinateTransformation.SourceCRS,
+                     CoordinateTransformation.TargetCRS, None]:
+        crs = None
+        if crs_in is not None and crs_id is not None:
+            crs = target_type
+            code = crs_in.code
+            if isinstance(target_type, CoordinateReferenceSystem.BaseCRS):
+                family = CoordinateReferenceSystem
+                ac_constructor = family.BaseCRSAuthorityCode
+                crs.base_crsid = crs_id
+            elif isinstance(target_type, CoordinateTransformation.SourceCRS):
+                family = CoordinateTransformation
+                ac_constructor = family.SourceCRSAuthorityCode
+                crs.source_crsid = crs_id
+            else:
+                family = CoordinateTransformation
+                ac_constructor = family.TargetCRSAuthorityCode
+                crs.target_crsid = crs_id
+            crs.authority_code = ac_constructor()
+            crs.authority_code.code = code
+            crs.authority_code.authority = EpsgManifestGenerator.CODE_SPACE
+            crs.name = crs_in.name
+        return crs
+
+    def __extract_trf(self,
+                      trf_in: Union[CoordinateTransformation.CoordinateTransformation,
+                                    CoordinateTransformation.ConcatenatedTransformation],
+                      trf_id: Union[str, None]) -> \
+            Union[CoordinateTransformation.ConcatenatedTransformation, None]:
+        trf = None
+        if trf_in is not None and trf_id is not None:
+            trf = CoordinateTransformation.ConcatenatedTransformation()
+            trf.authority_code = CoordinateTransformation.ConcatenatedTransformationAuthorityCode()
+            trf.authority_code.code = trf_in.code
+            trf.authority_code.authority = trf_in.code_space
+            trf.name = trf_in.name
+            if trf_id is not None:
+                trf.transformation_id = self.__latest_version(trf_id)
+        return trf
+
+    def __extract_crs_from_dict(
             self, crs_in: Union[dict, None], target_type: Union[CoordinateReferenceSystem.BaseCRS,
                                                                 CoordinateTransformation.SourceCRS,
                                                                 CoordinateTransformation.TargetCRS]) \
@@ -541,7 +587,7 @@ class EpsgManifestGenerator(object):
             crs.name = crs_in.get(EpsgManifestGenerator.NAME)
         return crs
 
-    def __extract_trf(self, trf_in: Union[dict, None]) -> \
+    def __extract_trf_from_dict(self, trf_in: Union[dict, None]) -> \
             Union[CoordinateTransformation.ConcatenatedTransformation, None]:
         trf = None
         if trf_in is not None:
@@ -693,12 +739,55 @@ class EpsgManifestGenerator(object):
                 pr = json.dumps(lb.to_dict(), sort_keys=True, separators=(',', ':'))
         return pr
 
+    def __create_eb_pr(self, crs: CoordinateReferenceSystem.CoordinateReferenceSystem) -> Union[str, None]:
+        pr = None
+        try:
+            c_r = self.__catalog_look_up(crs.base_crs.base_crsid)
+            crs_pr = PersistableReference.LateBoundCRS.from_dict(json.loads(c_r.persistable_reference))
+            t_r = self.__catalog_look_up(crs.transformation.transformation_id)
+            d_t = json.loads(t_r.persistable_reference)
+            pro = {'lateBoundCRS': crs_pr.to_dict(), 'type': PersistableReference.PersistableReferenceType.EBC.value,
+                   'name': crs.name}
+            eb_pr = PersistableReference.EarlyBoundCRS.from_dict(pro)
+            eb_pr.late_bound_crs = crs_pr
+            if d_t.get('type') == 'ST':
+                trf_pr = PersistableReference.SingleCT.from_dict(d_t)
+                eb_pr.single_ct = trf_pr
+            else:
+                trf_pr = PersistableReference.CompoundCT.from_dict(d_t)
+                eb_pr.compound_ct = trf_pr
+            auth_code = PersistableReference.AuthorityCode(self.non_std_code_space, crs.code)
+            eb_pr.auth_code = auth_code
+            eb_pr.ver = self.PR_VERSION
+            d = eb_pr.to_dict()
+            pr = json.dumps(d, sort_keys=True, separators=(',', ':'))
+        except Exception as e:  # any failure returns None
+            print('Warning: No persistableReference string created: {}'.format(str(e)))
+        return pr
+
     @staticmethod
     def __latest_version(item_id: Union[str, None]) -> Union[str, None]:
         if item_id is not None and len(item_id) > 0:
             item_id = EpsgManifestGenerator.LATEST_VERSION_ID.format(item_id)
             return item_id
         return None
+
+    def __catalog_look_up(self, cat_id: str) -> \
+            Union[CoordinateReferenceSystem.CoordinateReferenceSystem,
+                  CoordinateTransformation.CoordinateTransformation,
+                  CoordinateTransformation.ConcatenatedTransformation, None]:
+        result = None
+        if cat_id.endswith(':'):
+            cat_id = cat_id[:-1]  # strip the colon
+        if cat_id.startswith(Constants.SRN_NAMESPACE_PREFIX):
+            if 'CoordinateReferenceSystem' in cat_id:
+                cat_id = cat_id.split('reference-data/CoordinateReferenceSystem:')[-1]
+                manifest = self.crs_catalog.get(cat_id)
+            else:
+                cat_id = cat_id.split('reference-data/CoordinateTransformation:')[-1]
+                manifest = self.trf_catalog.get(cat_id)
+            result = manifest.get('data')
+        return result
 
 
 class UnitOfMeasures(object):

@@ -61,6 +61,7 @@
         },
         "Name": "UTM zone 31N"
       },
+      "RevisionDate": "2021-01-01T19:49:17.768206",
       "Usages": [
         {
           "Extent": {
@@ -73,6 +74,87 @@
           "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - North Sea' [6394,10746]",
           "Scope": {
             "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Oil and gas exploration and production.' [1142,1136]"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:BoundCRS.OSDU.23031024",
+    "kind": "osdu:wks:reference-data.CoordinateReferenceSystem:1.0.0",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legalTags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "data": {
+      "BaseCRS": {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 4230
+        },
+        "BaseCRSID": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:",
+        "Name": "ED50"
+      },
+      "Code": "23031024",
+      "CodeAsNumber": 23031024,
+      "CoordinateReferenceSystemType": "BoundCRS",
+      "CoordinateSystem": {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 4400
+        },
+        "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m.",
+        "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data/UnitOfMeasure:m:"
+      },
+      "ID": "BoundCRS.OSDU.23031024",
+      "Kind": "bound CRS",
+      "Name": "ED50 / UTM zone 31N * EPSG-Nor S62 2001 [23031,1613]",
+      "PersistableReference": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031024\"},\"compoundCT\":null,\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4230\"},\"name\":\"GCS_European_1950\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433],AUTHORITY[\\\"EPSG\\\",4230]]\"},\"name\":\"ED50 / UTM zone 31N * EPSG-Nor S62 2001 [23031,1613]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1613\"},\"name\":\"ED_1950_To_WGS_1984_24\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_24\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-90.365],PARAMETER[\\\"Y_Axis_Translation\\\",-101.13],PARAMETER[\\\"Z_Axis_Translation\\\",-123.384],PARAMETER[\\\"X_Axis_Rotation\\\",0.333],PARAMETER[\\\"Y_Axis_Rotation\\\",0.077],PARAMETER[\\\"Z_Axis_Rotation\\\",0.894],PARAMETER[\\\"Scale_Difference\\\",1.994],AUTHORITY[\\\"EPSG\\\",1613]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
+      "PreferredUsage": {
+        "Extent": {
+          "BoundingBoxEastBoundLongitude": 6.01,
+          "BoundingBoxNorthBoundLatitude": 62.0,
+          "BoundingBoxSouthBoundLatitude": 56.08,
+          "BoundingBoxWestBoundLongitude": 1.37,
+          "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - North Sea - offshore south of 62\u00b0N' [1634,2334]"
+        },
+        "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - North Sea - offshore south of 62\u00b0N' [6394,8534]",
+        "Scope": {
+          "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Approximation at the 1m level.' [1142,1253]"
+        }
+      },
+      "Projection": {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 16031
+        },
+        "Name": "UTM zone 31N"
+      },
+      "RevisionDate": "2021-01-01T20:27:18.021094",
+      "Usages": [
+        {
+          "Extent": {
+            "BoundingBoxEastBoundLongitude": 6.01,
+            "BoundingBoxNorthBoundLatitude": 62.0,
+            "BoundingBoxSouthBoundLatitude": 56.08,
+            "BoundingBoxWestBoundLongitude": 1.37,
+            "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - North Sea - offshore south of 62\u00b0N' [1634,2334]"
+          },
+          "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - North Sea - offshore south of 62\u00b0N' [6394,8534]",
+          "Scope": {
+            "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Approximation at the 1m level.' [1142,1253]"
           }
         }
       ]
