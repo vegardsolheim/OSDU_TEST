@@ -80,9 +80,9 @@ Name|Description|AttributionAuthority
 Most Likely|Most Likely scenario estimated curve resulting the the Monte Carlo Analysis|OSDU
 Minimum|Minimum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU
 Maximum|Maximum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU
-P10|Curve estimated with a 10% probability of occurence (Monte Carlo Analysis)|OSDU
-P50|Curve estimated with a 50% probability of occurence (Monte Carlo Analysis)|OSDU
-P90|Curve estimated with a 90% probability of occurence (Monte Carlo Analysis)|OSDU
+P10|Curve estimated with a 10% probability of occurrence (Monte Carlo Analysis)|OSDU
+P50|Curve estimated with a 50% probability of occurrence (Monte Carlo Analysis)|OSDU
+P90|Curve estimated with a 90% probability of occurrence (Monte Carlo Analysis)|OSDU
 Mean|Mean scenario estimated curve resulting the the Monte Carlo Analysis|OSDU
 Low|Lowest scenario estimated curve resulting the the Monte Carlo Analysis|OSDU
 Mid|Average scenario estimated curve resulting the the Monte Carlo Analysis|OSDU
@@ -129,5 +129,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2020, The Open Group**_ <br/>
+_**Copyright 2021, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._
