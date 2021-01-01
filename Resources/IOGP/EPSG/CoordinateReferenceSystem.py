@@ -700,18 +700,22 @@ class BoundTransformation:
     authority_code: Optional[TransformationAuthorityCode] = None
     """The name of the Transformation."""
     name: Optional[str] = None
+    """The BoundCRS Transformation Reference."""
+    transformation_id: Optional[str] = None
 
     @staticmethod
     def from_dict(obj: Any) -> 'BoundTransformation':
         assert isinstance(obj, dict)
         authority_code = from_union([TransformationAuthorityCode.from_dict, from_none], obj.get("AuthorityCode"))
         name = from_union([from_str, from_none], obj.get("Name"))
-        return BoundTransformation(authority_code, name)
+        transformation_id = from_union([from_str, from_none], obj.get("TransformationID"))
+        return BoundTransformation(authority_code, name, transformation_id)
 
     def to_dict(self) -> dict:
         result: dict = {}
         result["AuthorityCode"] = from_union([lambda x: to_class(TransformationAuthorityCode, x), from_none], self.authority_code)
         result["Name"] = from_union([from_str, from_none], self.name)
+        result["TransformationID"] = from_union([from_str, from_none], self.transformation_id)
         return result
 
 
