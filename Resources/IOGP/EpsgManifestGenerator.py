@@ -364,7 +364,7 @@ class EpsgManifestGenerator(object):
         data.base_crs = crs.base_crs
         data.preferred_usage = self.__compute_preferred_usage(crs, trf)
         data.persistable_reference = self.__create_eb_pr(data)
-        data.revision_date = datetime.datetime.now()
+        data.revision_date = datetime.datetime.today().replace(hour=0,minute=0,second=0,microsecond=0)
         if data.preferred_usage:
             data.usages = self.__preferred_usage_to_usages(data.preferred_usage)
         self.crs_catalog[data.id] = record
@@ -481,7 +481,7 @@ class EpsgManifestGenerator(object):
             t = 'Transformation'
             if data.concatenated_transformations is not None:
                 t = 'ConcatenatedTransformation'
-            data.coordinate_reference_system_type = t
+            data.coordinate_transformation_type = t
             data.trf_id = '{}.{}.{}'.format(t, self.CODE_SPACE, code)
             rd = trf.get('RevisionDate')
             data.revision_date = datetime.datetime.fromisoformat(rd)
@@ -492,7 +492,7 @@ class EpsgManifestGenerator(object):
             data.coord_tfm_version = trf.get('CoordTfmVersion')
             data.method = self.__extract_trf_method(trf.get('Method'))
             data.accuracy = trf.get('Accuracy')
-            data.persistable_reference = self.__create_s_trf_pr(code)
+            data.persistable_reference = self.__create_s_trf_pr(code, data)
             record = self.__create_manifest_record(self.TRF_KIND, data.trf_id, data)
             self.trf_catalog[str(data.trf_id)] = record
             item_id = record.get('id')
@@ -726,18 +726,38 @@ class EpsgManifestGenerator(object):
                 pr = json.dumps(lb.to_dict(), sort_keys=True, separators=(',', ':'))
         return pr
 
-    def __create_s_trf_pr(self, code: str) -> Union[str, None]:
+    def __create_s_trf_pr(self, code: str,
+                          trf: Union[CoordinateTransformation.CoordinateTransformation]) -> Union[str, None]:
         pr = None
-        info = self.esri.LOOKUP_TRF.get(code)
-        if info is not None:
-            wkt = info.get('wkt')
-            name = info.get('name')
-            if wkt is not None and name is not None:
-                auth_code = PersistableReference.AuthorityCode(self.CODE_SPACE, code)
-                lb = PersistableReference.SingleCT(name, PersistableReference.SingleCTType.ST, wkt,
-                                                   auth_code, self.PR_VERSION)
-                pr = json.dumps(lb.to_dict(), sort_keys=True, separators=(',', ':'))
-        return pr
+        if trf.coordinate_transformation_type == 'ConcatenatedTransformation':
+            cts = list()
+            for st in trf.concatenated_transformations:
+                record = self.__catalog_look_up(st.transformation_id)
+                if record.persistable_reference:
+                    st_d = json.loads(record.persistable_reference)
+                    st_r = PersistableReference.SingleCT.from_dict(st_d)
+                else:
+                    st_r = PersistableReference.SingleCT(record.name, PersistableReference.SingleCTType.ST,
+                                                         'No_WKT')
+                cts.append(st_r)
+            pr = PersistableReference.CompoundCT(cts, trf.name,
+                                                 PersistableReference.Policy.CONCATENATED,
+                                                 PersistableReference.CompoundCTType.CT)
+            ac = PersistableReference.AuthorityCode(trf.code_space, trf.code)
+            pr.auth_code = ac
+            pr.ver = self.PR_VERSION
+        else:
+            info = self.esri.LOOKUP_TRF.get(code)
+            if info is not None:
+                wkt = info.get('wkt')
+                name = info.get('name')
+                if wkt is not None and name is not None:
+                    auth_code = PersistableReference.AuthorityCode(self.CODE_SPACE, code)
+                    pr = PersistableReference.SingleCT(name, PersistableReference.SingleCTType.ST, wkt,
+                                                       auth_code, self.PR_VERSION)
+        if pr:
+            return json.dumps(pr.to_dict(), sort_keys=True, separators=(',', ':'))
+        return None
 
     def __create_eb_pr(self, crs: CoordinateReferenceSystem.CoordinateReferenceSystem) -> Union[str, None]:
         pr = None

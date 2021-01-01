@@ -41,6 +41,7 @@
       "ID": "BoundCRS.OSDU.23031002",
       "Kind": "bound CRS",
       "Name": "ED50 / UTM zone 31N * 5Nat-NSea98 [23031,8654]",
+      "PersistableReference": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031002\"},\"compoundCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"8654\"},\"cts\":[{\"authCode\":null,\"name\":\"ED50 to ED87 (1)\",\"type\":\"ST\",\"ver\":null,\"wkt\":\"No_WKT\"},{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1146\"},\"name\":\"ED_1987_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1987_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1987\\\",DATUM[\\\"D_European_1987\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-82.981],PARAMETER[\\\"Y_Axis_Translation\\\",-99.719],PARAMETER[\\\"Z_Axis_Translation\\\",-110.709],PARAMETER[\\\"X_Axis_Rotation\\\",-0.104700015651026],PARAMETER[\\\"Y_Axis_Rotation\\\",0.0310016003789386],PARAMETER[\\\"Z_Axis_Rotation\\\",0.0804020214751182],PARAMETER[\\\"Scale_Difference\\\",-0.3143],AUTHORITY[\\\"EPSG\\\",1146]]\"},{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1149\"},\"name\":\"ETRS_1989_To_WGS_1984\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ETRS_1989_To_WGS_1984\\\",GEOGCS[\\\"GCS_ETRS_1989\\\",DATUM[\\\"D_ETRS_1989\\\",SPHEROID[\\\"GRS_1980\\\",6378137.0,298.257222101]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",0.0],PARAMETER[\\\"Y_Axis_Translation\\\",0.0],PARAMETER[\\\"Z_Axis_Translation\\\",0.0],PARAMETER[\\\"X_Axis_Rotation\\\",0.0],PARAMETER[\\\"Y_Axis_Rotation\\\",0.0],PARAMETER[\\\"Z_Axis_Rotation\\\",0.0],PARAMETER[\\\"Scale_Difference\\\",0.0],AUTHORITY[\\\"EPSG\\\",1149]]\"}],\"name\":\"ED50 to ETRS89 (2)\",\"policy\":\"Concatenated\",\"type\":\"CT\",\"ver\":\"PE_10_3_1\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4230\"},\"name\":\"GCS_European_1950\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433],AUTHORITY[\\\"EPSG\\\",4230]]\"},\"name\":\"ED50 / UTM zone 31N * 5Nat-NSea98 [23031,8654]\",\"singleCT\":null,\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
       "PreferredUsage": {
         "Extent": {
           "BoundingBoxEastBoundLongitude": 6.01,
@@ -61,7 +62,7 @@
         },
         "Name": "UTM zone 31N"
       },
-      "RevisionDate": "2021-01-01T19:49:17.768206",
+      "RevisionDate": "2021-01-01T00:00:00",
       "Usages": [
         {
           "Extent": {
@@ -142,7 +143,7 @@
         },
         "Name": "UTM zone 31N"
       },
-      "RevisionDate": "2021-01-01T20:27:18.021094",
+      "RevisionDate": "2021-01-01T00:00:00",
       "Usages": [
         {
           "Extent": {
