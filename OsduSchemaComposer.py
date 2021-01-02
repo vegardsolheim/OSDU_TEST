@@ -51,6 +51,7 @@ class Constants(object):
     NO_SYSTEM_PROPERTIES_GROUP_TYPES = ['abstract', 'manifest', 'data-collection']  # they are NOT group-types!
     ABSTRACT_ANY_RECORD = 'AbstractAnyRecord'
     REFERENCE_DATA_GROUP_TYPE = GROUP_TYPES[3]  # watch that reference-data stays
+    TYPE_GROUP_TYPE = GROUP_TYPES[6]
     NESTED = GROUP_TYPES[7]  # watch that nested stays
     NESTED_ALL_OF = GROUP_TYPES[8]  # watch that nested stays
     NESTED_OPTIONS = [NESTED, NESTED_ALL_OF]
@@ -1304,7 +1305,7 @@ class OsduSchemaComposer(object):
             self.__customize_type_record(schema, data_record, governance_model, governance_authorities)
             manifest = self.__make_manifest(data_record, record_kind)
             self.type_manifests.append(manifest)
-        path = os.path.join(Constants.REFERENCE_VALUES_REPO, *Constants.MANIFESTS_FOLDER, Constants.GROUP_TYPES[-2],
+        path = os.path.join(Constants.REFERENCE_VALUES_REPO, *Constants.MANIFESTS_FOLDER, Constants.TYPE_GROUP_TYPE,
                             Constants.TYPE_MANIFESTS.format(type_version))
         # provide a decent sorting in the array by group-type and name
         self.type_manifests = sorted(self.type_manifests,
