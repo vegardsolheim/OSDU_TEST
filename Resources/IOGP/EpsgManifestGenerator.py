@@ -265,6 +265,8 @@ class EpsgManifestGenerator(object):
         if os.path.isfile(path):
             with open(path, "r", encoding=GeoRepository.UTF8) as text_file:
                 j_obj = json.load(text_file)
+            if 'ReferenceData' in j_obj:
+                j_obj = j_obj['ReferenceData']
             for item in j_obj:
                 record = item
                 crs = CoordinateReferenceSystem.coordinate_reference_system_from_dict(item['data'])
@@ -279,6 +281,8 @@ class EpsgManifestGenerator(object):
         if os.path.isfile(path):
             with open(path, "r", encoding=GeoRepository.UTF8) as text_file:
                 j_obj = json.load(text_file)
+            if 'ReferenceData' in j_obj:
+                j_obj = j_obj['ReferenceData']
             for item in j_obj:
                 record = item
                 trf = CoordinateTransformation.coordinate_transformation_from_dict(item['data'])
@@ -331,7 +335,8 @@ class EpsgManifestGenerator(object):
         if len(item_list) > 0:
             os.makedirs(os.path.dirname(path), exist_ok=True)
             with open(path, "w", encoding=GeoRepository.UTF8) as text_file:
-                json.dump(item_list, text_file, indent=2)
+                j_obj = {'ReferenceData': item_list}
+                json.dump(j_obj, text_file, indent=2)
 
     @staticmethod
     def __create_manifest_record(kind: str, identity: str, data: CoordinateReferenceSystem) -> dict:
@@ -366,7 +371,7 @@ class EpsgManifestGenerator(object):
         data.base_crs = crs.base_crs
         data.preferred_usage = self.__compute_preferred_usage(crs, trf)
         data.persistable_reference = self.__create_eb_pr(data)
-        data.revision_date = datetime.datetime.today().replace(hour=0,minute=0,second=0,microsecond=0)
+        data.revision_date = datetime.datetime.today().replace(hour=0, minute=0, second=0, microsecond=0)
         if data.preferred_usage:
             data.usages = self.__preferred_usage_to_usages(data.preferred_usage)
         self.crs_catalog[data.id] = record
@@ -545,7 +550,7 @@ class EpsgManifestGenerator(object):
 
     def __extract_b_crs_trf(self,
                             trf_in: Union[CoordinateTransformation.CoordinateTransformation,
-                                    CoordinateTransformation.ConcatenatedTransformation],
+                                          CoordinateTransformation.ConcatenatedTransformation],
                             trf_id: Union[str, None]) -> \
             Union[CoordinateTransformation.ConcatenatedTransformation, None]:
         trf = None
