@@ -12,14 +12,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA d4e09835.",
+      "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d.",
       "data": {
         "Name": "Most Likely",
         "Description": "Most Likely scenario estimated curve resulting the the Monte Carlo Analysis",
@@ -40,14 +40,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA d4e09835.",
+      "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d.",
       "data": {
         "Name": "Minimum",
         "Description": "Minimum scenario estimated curve resulting the the Monte Carlo Analysis",
@@ -68,14 +68,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA d4e09835.",
+      "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d.",
       "data": {
         "Name": "Maximum",
         "Description": "Maximum scenario estimated curve resulting the the Monte Carlo Analysis",
@@ -96,14 +96,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA d4e09835.",
+      "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d.",
       "data": {
         "Name": "P10",
         "Description": "Curve estimated with a 10% probability of occurrence (Monte Carlo Analysis)",
@@ -124,14 +124,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA d4e09835.",
+      "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d.",
       "data": {
         "Name": "P50",
         "Description": "Curve estimated with a 50% probability of occurrence (Monte Carlo Analysis)",
@@ -152,14 +152,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA d4e09835.",
+      "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d.",
       "data": {
         "Name": "P90",
         "Description": "Curve estimated with a 90% probability of occurrence (Monte Carlo Analysis)",
@@ -180,14 +180,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA d4e09835.",
+      "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d.",
       "data": {
         "Name": "Mean",
         "Description": "Mean scenario estimated curve resulting the the Monte Carlo Analysis",
@@ -208,14 +208,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA d4e09835.",
+      "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d.",
       "data": {
         "Name": "Low",
         "Description": "Lowest scenario estimated curve resulting the the Monte Carlo Analysis",
@@ -236,14 +236,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA d4e09835.",
+      "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d.",
       "data": {
         "Name": "Mid",
         "Description": "Average scenario estimated curve resulting the the Monte Carlo Analysis",
@@ -264,14 +264,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA d4e09835.",
+      "source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d.",
       "data": {
         "Name": "High",
         "Description": "Maximum scenario estimated curve resulting the the Monte Carlo Analysis",
