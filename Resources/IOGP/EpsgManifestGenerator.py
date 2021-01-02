@@ -82,12 +82,14 @@ class GeoRepository(object):
     TYPE_LOOKUP = {'projected': 'ProjectedCoordRefSystem',
                    'geographic 2D': 'GeodeticCoordRefSystem',
                    'geographic 3D': 'GeodeticCoordRefSystem',
-                   'geocentric': 'GeodeticCoordRefSystem'}
+                   'geocentric': 'GeodeticCoordRefSystem',
+                   'vertical': 'VerticalCoordRefSystem'}
     ENUM_LOOKUP = {'projected': CoordinateReferenceSystem.CRSType.PROJECTED_CRS,
                    'geographic 2D': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
                    'geographic 3D': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
                    'geocentric': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
-                   'bound CRS': CoordinateReferenceSystem.CRSType.BOUND_CRS}
+                   'bound CRS': CoordinateReferenceSystem.CRSType.BOUND_CRS,
+                   'vertical': CoordinateReferenceSystem.CRSType.VERTICAL_CRS}
 
     @staticmethod
     def create_path(geo_repository_type: str, code: str) -> str:
@@ -241,7 +243,7 @@ class EpsgManifestGenerator(object):
             lb_crs = self.__create_lb_crs(self.crs)
             print('Created CRS {}'.format(self.__get_catalog_item_name(lb_crs)))
         if self.trf is not None:
-            trf = self.__create_s_trf(self.trf)
+            trf = self.__create_trf(self.trf)
             print('Created TRF {}'.format(self.__get_catalog_item_name(trf)))
         if self.crs is not None and self.trf is not None:
             eb = self.__create_bound_crs()
@@ -352,7 +354,7 @@ class EpsgManifestGenerator(object):
         data.code = str(code)
         data.code_as_number = code
         data.base_crs = self.__extract_crs(crs, CoordinateReferenceSystem.BaseCRS(), crs_id)
-        data.transformation = self.__extract_trf(trf, trf_id)
+        data.transformation = self.__extract_b_crs_trf(trf, trf_id)
         data.kind = 'bound CRS'
         data.coordinate_reference_system_type = CoordinateReferenceSystem.CRSType.BOUND_CRS
         data.id = '{}.{}.{}'.format(data.coordinate_reference_system_type.value, self.non_std_code_space, code)
@@ -465,7 +467,7 @@ class EpsgManifestGenerator(object):
             item_id = record.get('id')
         return item_id
 
-    def __create_s_trf(self, code: str) -> str:
+    def __create_trf(self, code: str) -> str:
         item_id = ''
         trf = GeoRepository.get_trf(code)
         if len(trf) > 0:
@@ -541,16 +543,16 @@ class EpsgManifestGenerator(object):
             crs.name = crs_in.name
         return crs
 
-    def __extract_trf(self,
-                      trf_in: Union[CoordinateTransformation.CoordinateTransformation,
+    def __extract_b_crs_trf(self,
+                            trf_in: Union[CoordinateTransformation.CoordinateTransformation,
                                     CoordinateTransformation.ConcatenatedTransformation],
-                      trf_id: Union[str, None]) -> \
+                            trf_id: Union[str, None]) -> \
             Union[CoordinateTransformation.ConcatenatedTransformation, None]:
         trf = None
         if trf_in is not None and trf_id is not None:
-            trf = CoordinateTransformation.ConcatenatedTransformation()
-            trf.authority_code = CoordinateTransformation.ConcatenatedTransformationAuthorityCode()
-            trf.authority_code.code = trf_in.code
+            trf = CoordinateReferenceSystem.BoundTransformation()
+            trf.authority_code = CoordinateReferenceSystem.TransformationAuthorityCode()
+            trf.authority_code.code = int(trf_in.code)
             trf.authority_code.authority = trf_in.code_space
             trf.name = trf_in.name
             if trf_id is not None:
@@ -598,7 +600,7 @@ class EpsgManifestGenerator(object):
             trf.authority_code.authority = EpsgManifestGenerator.CODE_SPACE
             trf.name = trf_in.get(EpsgManifestGenerator.NAME)
             if code is not None:
-                trf.transformation_id = self.__latest_version(self.__create_s_trf(str(code)))
+                trf.transformation_id = self.__latest_version(self.__create_trf(str(code)))
         return trf
 
     @staticmethod
