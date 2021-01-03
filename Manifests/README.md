@@ -19,7 +19,7 @@ CompressionMethodType.1.0.0|LOCAL|Authoring|`9efcc555`|Committed|&rarr; [Compres
 ContractorType.1.0.0|LOCAL|Published|`f4f85d65`|Committed|&rarr; [ContractorType.1.0.0.xlsx](../Published/ContractorType.1.0.0.xlsx)|&rarr; [ContractorType.1.0.0.json](../Manifests/reference-data/ContractorType.1.0.0.json)
 CoordinateReferenceSystem.1.0.0|LOCAL|Authoring|`8c7c5f5c`|Committed|&rarr; [CoordinateReferenceSystem.1.0.0.xlsx](../Authoring/CoordinateReferenceSystem.1.0.0.xlsx)|Empty workbook, no manifest file.
 CoordinateTransformation.1.0.0|LOCAL|Authoring|`8c7c5f5c`|Committed|&rarr; [CoordinateTransformation.1.0.0.xlsx](../Authoring/CoordinateTransformation.1.0.0.xlsx)|Empty workbook, no manifest file.
-Currency.1.0.0|OPEN|Authoring|`bf0476d7`|Uncommitted changes|&rarr; [Currency.1.0.0.xlsx](../Authoring/Currency.1.0.0.xlsx)|&rarr; [Currency.1.0.0.json](../Manifests/reference-data/Currency.1.0.0.json)
+Currency.1.0.0|OPEN|Authoring|`87901df8`|Committed|&rarr; [Currency.1.0.0.xlsx](../Authoring/Currency.1.0.0.xlsx)|&rarr; [Currency.1.0.0.json](../Manifests/reference-data/Currency.1.0.0.json)
 CurveIndexDimensionType.1.0.0|LOCAL|Authoring|`9efcc555`|Committed|&rarr; [CurveIndexDimensionType.1.0.0.xlsx](../Authoring/CurveIndexDimensionType.1.0.0.xlsx)|Empty workbook, no manifest file.
 DimensionType.1.0.0|OPEN|Published|`0b4db59a`|Committed|&rarr; [DimensionType.1.0.0.xlsx](../Published/DimensionType.1.0.0.xlsx)|&rarr; [DimensionType.1.0.0.json](../Manifests/reference-data/DimensionType.1.0.0.json)
 DiscretizationSchemeType.1.0.0|OPEN|Published|`0b4db59a`|Committed|&rarr; [DiscretizationSchemeType.1.0.0.xlsx](../Published/DiscretizationSchemeType.1.0.0.xlsx)|&rarr; [DiscretizationSchemeType.1.0.0.json](../Manifests/reference-data/DiscretizationSchemeType.1.0.0.json)
@@ -45,7 +45,7 @@ LogCurveMainFamily.1.0.0|LOCAL|Authoring|`9efcc555`|Committed|&rarr; [LogCurveMa
 LogCurveType.1.0.0|LOCAL|Authoring|`9efcc555`|Committed|&rarr; [LogCurveType.1.0.0.xlsx](../Authoring/LogCurveType.1.0.0.xlsx)|Empty workbook, no manifest file.
 LogType.1.0.0|LOCAL|Authoring|`9efcc555`|Committed|&rarr; [LogType.1.0.0.xlsx](../Authoring/LogType.1.0.0.xlsx)|Empty workbook, no manifest file.
 MarkerType.1.0.0|OPEN|Published|`0b4db59a`|Committed|&rarr; [MarkerType.1.0.0.xlsx](../Published/MarkerType.1.0.0.xlsx)|&rarr; [MarkerType.1.0.0.json](../Manifests/reference-data/MarkerType.1.0.0.json)
-MaterialType.1.0.0|OPEN|Authoring|`78de1860`|Uncommitted changes|&rarr; [MaterialType.1.0.0.xlsx](../Authoring/MaterialType.1.0.0.xlsx)|&rarr; [MaterialType.1.0.0.json](../Manifests/reference-data/MaterialType.1.0.0.json)
+MaterialType.1.0.0|OPEN|Authoring|`87901df8`|Committed|&rarr; [MaterialType.1.0.0.xlsx](../Authoring/MaterialType.1.0.0.xlsx)|&rarr; [MaterialType.1.0.0.json](../Manifests/reference-data/MaterialType.1.0.0.json)
 OSDURegion.1.0.0|LOCAL|Authoring|`9efcc555`|Committed|&rarr; [OSDURegion.1.0.0.xlsx](../Authoring/OSDURegion.1.0.0.xlsx)|Empty workbook, no manifest file.
 ObjectiveType.1.0.0|OPEN|Published|`0b4db59a`|Committed|&rarr; [ObjectiveType.1.0.0.xlsx](../Published/ObjectiveType.1.0.0.xlsx)|&rarr; [ObjectiveType.1.0.0.json](../Manifests/reference-data/ObjectiveType.1.0.0.json)
 ObligationType.1.0.0|LOCAL|Authoring|`9efcc555`|Committed|&rarr; [ObligationType.1.0.0.xlsx](../Authoring/ObligationType.1.0.0.xlsx)|Empty workbook, no manifest file.
@@ -70,7 +70,7 @@ PropertyFieldRepresentationType.1.0.0|OPEN|Published|`0b4db59a`|Committed|&rarr;
 PropertyNameType.1.0.0|OPEN|Published|`0b4db59a`|Committed|&rarr; [PropertyNameType.1.0.0.xlsx](../Published/PropertyNameType.1.0.0.xlsx)|&rarr; [PropertyNameType.1.0.0.json](../Manifests/reference-data/PropertyNameType.1.0.0.json)
 ProspectType.1.0.0|LOCAL|Authoring|`9efcc555`|Committed|&rarr; [ProspectType.1.0.0.xlsx](../Authoring/ProspectType.1.0.0.xlsx)|Empty workbook, no manifest file.
 QualitativeSpatialAccuracyType.1.0.0|LOCAL|Authoring|`9efcc555`|Committed|&rarr; [QualitativeSpatialAccuracyType.1.0.0.xlsx](../Authoring/QualitativeSpatialAccuracyType.1.0.0.xlsx)|Empty workbook, no manifest file.
-QualityDataRule.1.0.0|LOCAL|Authoring|`a4bfd3f4`|Uncommitted changes|&rarr; [QualityDataRule.1.0.0.xlsx](../Authoring/QualityDataRule.1.0.0.xlsx)|&rarr; [QualityDataRule.1.0.0.json](../Manifests/reference-data/QualityDataRule.1.0.0.json)
+QualityDataRule.1.0.0|LOCAL|Authoring|`87901df8`|Committed|&rarr; [QualityDataRule.1.0.0.xlsx](../Authoring/QualityDataRule.1.0.0.xlsx)|&rarr; [QualityDataRule.1.0.0.json](../Manifests/reference-data/QualityDataRule.1.0.0.json)
 QuantitativeAccuracyBand.1.0.0|OPEN|Authoring|`9efcc555`|Committed|&rarr; [QuantitativeAccuracyBand.1.0.0.xlsx](../Authoring/QuantitativeAccuracyBand.1.0.0.xlsx)|Empty workbook, no manifest file.
 ResourceCurationStatus.1.0.0|FIXED|Published|`03665ec6`|Committed|&rarr; [ResourceCurationStatus.1.0.0.xlsx](../Published/ResourceCurationStatus.1.0.0.xlsx)|&rarr; [ResourceCurationStatus.1.0.0.json](../Manifests/reference-data/ResourceCurationStatus.1.0.0.json)
 ResourceLifecycleStatus.1.0.0|FIXED|Published|`03665ec6`|Committed|&rarr; [ResourceLifecycleStatus.1.0.0.xlsx](../Published/ResourceLifecycleStatus.1.0.0.xlsx)|&rarr; [ResourceLifecycleStatus.1.0.0.json](../Manifests/reference-data/ResourceLifecycleStatus.1.0.0.json)
