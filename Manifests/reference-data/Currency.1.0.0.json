@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AFN",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -27,14 +27,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "971",
-        "CurrencySymbolText": "\u060b",
+        "CurrencyCodeNumericNumber": 971,
         "ID": "AFN"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:EUR",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -59,14 +58,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "978",
-        "CurrencySymbolText": "\u20ac",
+        "CurrencyCodeNumericNumber": 978,
         "ID": "EUR"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ALL",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -91,14 +89,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "008",
-        "CurrencySymbolText": "L",
+        "CurrencyCodeNumericNumber": 8,
         "ID": "ALL"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:DZD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -123,14 +120,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "012",
-        "CurrencySymbolText": "\u062f.\u062c",
+        "CurrencyCodeNumericNumber": 12,
         "ID": "DZD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:USD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -155,14 +151,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "840",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 840,
         "ID": "USD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AOA",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -187,14 +182,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "973",
-        "CurrencySymbolText": "Kz",
+        "CurrencyCodeNumericNumber": 973,
         "ID": "AOA"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XCD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -219,14 +213,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "951",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 951,
         "ID": "XCD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ARS",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -251,14 +244,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "032",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 32,
         "ID": "ARS"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AMD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -283,14 +275,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "051",
-        "CurrencySymbolText": "\u0564\u0580.",
+        "CurrencyCodeNumericNumber": 51,
         "ID": "AMD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AWG",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -315,14 +306,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "533",
-        "CurrencySymbolText": "\u0192",
+        "CurrencyCodeNumericNumber": 533,
         "ID": "AWG"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AUD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -347,14 +337,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "036",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 36,
         "ID": "AUD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AZN",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -379,14 +368,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "944",
-        "CurrencySymbolText": "m",
+        "CurrencyCodeNumericNumber": 944,
         "ID": "AZN"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BSD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -411,14 +399,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "044",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 44,
         "ID": "BSD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BHD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -443,14 +430,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "048",
-        "CurrencySymbolText": ".\u062f.\u0628",
+        "CurrencyCodeNumericNumber": 48,
         "ID": "BHD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BDT",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -475,14 +461,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "050",
-        "CurrencySymbolText": "\u09f3",
+        "CurrencyCodeNumericNumber": 50,
         "ID": "BDT"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BBD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -507,14 +492,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "052",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 52,
         "ID": "BBD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BYN",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -539,14 +523,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "933",
-        "CurrencySymbolText": "Br",
+        "CurrencyCodeNumericNumber": 933,
         "ID": "BYN"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BZD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -571,14 +554,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "084",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 84,
         "ID": "BZD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XOF",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -603,14 +585,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "952",
-        "CurrencySymbolText": "Fr",
+        "CurrencyCodeNumericNumber": 952,
         "ID": "XOF"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BMD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -635,14 +616,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "060",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 60,
         "ID": "BMD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:INR",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -667,14 +647,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "356",
-        "CurrencySymbolText": "\u20b9",
+        "CurrencyCodeNumericNumber": 356,
         "ID": "INR"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BTN",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -699,14 +678,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "064",
-        "CurrencySymbolText": "Nu.",
+        "CurrencyCodeNumericNumber": 64,
         "ID": "BTN"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BOB",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -731,14 +709,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "068",
-        "CurrencySymbolText": "Bs.",
+        "CurrencyCodeNumericNumber": 68,
         "ID": "BOB"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BOV",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -763,13 +740,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "984",
+        "CurrencyCodeNumericNumber": 984,
         "ID": "BOV"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BAM",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -794,14 +771,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "977",
-        "CurrencySymbolText": "\u041a\u041c",
+        "CurrencyCodeNumericNumber": 977,
         "ID": "BAM"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BWP",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -826,14 +802,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "072",
-        "CurrencySymbolText": "P",
+        "CurrencyCodeNumericNumber": 72,
         "ID": "BWP"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:NOK",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -858,14 +833,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "578",
-        "CurrencySymbolText": "kr",
+        "CurrencyCodeNumericNumber": 578,
         "ID": "NOK"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BRL",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -890,14 +864,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "986",
-        "CurrencySymbolText": "R$",
+        "CurrencyCodeNumericNumber": 986,
         "ID": "BRL"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BND",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -922,14 +895,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "096",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 96,
         "ID": "BND"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BGN",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -954,14 +926,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "975",
-        "CurrencySymbolText": "\u043b\u0432",
+        "CurrencyCodeNumericNumber": 975,
         "ID": "BGN"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:BIF",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -986,14 +957,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "108",
-        "CurrencySymbolText": "Fr",
+        "CurrencyCodeNumericNumber": 108,
         "ID": "BIF"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CVE",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1018,14 +988,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "132",
-        "CurrencySymbolText": "Esc or $",
+        "CurrencyCodeNumericNumber": 132,
         "ID": "CVE"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KHR",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1050,14 +1019,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "116",
-        "CurrencySymbolText": "\u17db",
+        "CurrencyCodeNumericNumber": 116,
         "ID": "KHR"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XAF",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1082,14 +1050,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "950",
-        "CurrencySymbolText": "Fr",
+        "CurrencyCodeNumericNumber": 950,
         "ID": "XAF"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CAD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1114,14 +1081,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "124",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 124,
         "ID": "CAD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KYD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1146,14 +1112,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "136",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 136,
         "ID": "KYD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CLP",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1178,14 +1143,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "152",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 152,
         "ID": "CLP"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CLF",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1210,13 +1174,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "990",
+        "CurrencyCodeNumericNumber": 990,
         "ID": "CLF"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CNY",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1241,14 +1205,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "156",
-        "CurrencySymbolText": "\u00a5",
+        "CurrencyCodeNumericNumber": 156,
         "ID": "CNY"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:COP",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1273,14 +1236,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "170",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 170,
         "ID": "COP"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:COU",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1305,13 +1267,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "970",
+        "CurrencyCodeNumericNumber": 970,
         "ID": "COU"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KMF",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1336,14 +1298,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "174",
-        "CurrencySymbolText": "Fr",
+        "CurrencyCodeNumericNumber": 174,
         "ID": "KMF"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CDF",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1368,14 +1329,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "976",
-        "CurrencySymbolText": "Fr",
+        "CurrencyCodeNumericNumber": 976,
         "ID": "CDF"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:NZD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1400,14 +1360,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "554",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 554,
         "ID": "NZD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CRC",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1432,14 +1391,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "188",
-        "CurrencySymbolText": "\u20a1",
+        "CurrencyCodeNumericNumber": 188,
         "ID": "CRC"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:HRK",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1464,14 +1422,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "191",
-        "CurrencySymbolText": "kn",
+        "CurrencyCodeNumericNumber": 191,
         "ID": "HRK"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CUP",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1496,14 +1453,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "192",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 192,
         "ID": "CUP"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CUC",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1528,14 +1484,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "931",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 931,
         "ID": "CUC"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ANG",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1560,14 +1515,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "532",
-        "CurrencySymbolText": "\u0192",
+        "CurrencyCodeNumericNumber": 532,
         "ID": "ANG"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CZK",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1592,14 +1546,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "203",
-        "CurrencySymbolText": "K\u010d",
+        "CurrencyCodeNumericNumber": 203,
         "ID": "CZK"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:DKK",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1624,14 +1577,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "208",
-        "CurrencySymbolText": "kr",
+        "CurrencyCodeNumericNumber": 208,
         "ID": "DKK"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:DJF",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1656,14 +1608,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "262",
-        "CurrencySymbolText": "Fr",
+        "CurrencyCodeNumericNumber": 262,
         "ID": "DJF"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:DOP",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1688,14 +1639,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "214",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 214,
         "ID": "DOP"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:EGP",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1720,14 +1670,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "818",
-        "CurrencySymbolText": "\u062c.\u0645",
+        "CurrencyCodeNumericNumber": 818,
         "ID": "EGP"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SVC",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1752,14 +1701,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "222",
-        "CurrencySymbolText": "\u20a1",
+        "CurrencyCodeNumericNumber": 222,
         "ID": "SVC"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ERN",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1784,14 +1732,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "232",
-        "CurrencySymbolText": "Nfk",
+        "CurrencyCodeNumericNumber": 232,
         "ID": "ERN"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SZL",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1816,14 +1763,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "748",
-        "CurrencySymbolText": "L",
+        "CurrencyCodeNumericNumber": 748,
         "ID": "SZL"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ETB",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1848,14 +1794,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "230",
-        "CurrencySymbolText": "Br",
+        "CurrencyCodeNumericNumber": 230,
         "ID": "ETB"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:FKP",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1880,14 +1825,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "238",
-        "CurrencySymbolText": "\u00a3",
+        "CurrencyCodeNumericNumber": 238,
         "ID": "FKP"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:FJD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1912,14 +1856,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "242",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 242,
         "ID": "FJD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XPF",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1944,14 +1887,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "953",
-        "CurrencySymbolText": "Fr",
+        "CurrencyCodeNumericNumber": 953,
         "ID": "XPF"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GMD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1976,14 +1918,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "270",
-        "CurrencySymbolText": "D",
+        "CurrencyCodeNumericNumber": 270,
         "ID": "GMD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GEL",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2008,14 +1949,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "981",
-        "CurrencySymbolText": "\u10da",
+        "CurrencyCodeNumericNumber": 981,
         "ID": "GEL"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GHS",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2040,14 +1980,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "936",
-        "CurrencySymbolText": "\u20b5",
+        "CurrencyCodeNumericNumber": 936,
         "ID": "GHS"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GIP",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2072,14 +2011,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "292",
-        "CurrencySymbolText": "\u00a3",
+        "CurrencyCodeNumericNumber": 292,
         "ID": "GIP"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GTQ",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2104,14 +2042,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "320",
-        "CurrencySymbolText": "Q",
+        "CurrencyCodeNumericNumber": 320,
         "ID": "GTQ"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GBP",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2136,14 +2073,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "826",
-        "CurrencySymbolText": "\u00a3",
+        "CurrencyCodeNumericNumber": 826,
         "ID": "GBP"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GNF",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2168,14 +2104,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "324",
-        "CurrencySymbolText": "Fr",
+        "CurrencyCodeNumericNumber": 324,
         "ID": "GNF"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:GYD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2200,14 +2135,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "328",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 328,
         "ID": "GYD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:HTG",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2232,14 +2166,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "332",
-        "CurrencySymbolText": "G",
+        "CurrencyCodeNumericNumber": 332,
         "ID": "HTG"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:HNL",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2264,14 +2197,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "340",
-        "CurrencySymbolText": "L",
+        "CurrencyCodeNumericNumber": 340,
         "ID": "HNL"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:HKD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2296,14 +2228,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "344",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 344,
         "ID": "HKD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:HUF",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2328,14 +2259,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "348",
-        "CurrencySymbolText": "Ft",
+        "CurrencyCodeNumericNumber": 348,
         "ID": "HUF"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ISK",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2360,14 +2290,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "352",
-        "CurrencySymbolText": "kr",
+        "CurrencyCodeNumericNumber": 352,
         "ID": "ISK"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:IDR",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2392,14 +2321,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "360",
-        "CurrencySymbolText": "Rp",
+        "CurrencyCodeNumericNumber": 360,
         "ID": "IDR"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XDR",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2424,13 +2352,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "960",
+        "CurrencyCodeNumericNumber": 960,
         "ID": "XDR"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:IRR",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2455,14 +2383,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "364",
-        "CurrencySymbolText": "\ufdfc",
+        "CurrencyCodeNumericNumber": 364,
         "ID": "IRR"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:IQD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2487,14 +2414,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "368",
-        "CurrencySymbolText": "\u0639.\u062f",
+        "CurrencyCodeNumericNumber": 368,
         "ID": "IQD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ILS",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2519,14 +2445,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "376",
-        "CurrencySymbolText": "\u20aa",
+        "CurrencyCodeNumericNumber": 376,
         "ID": "ILS"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:JMD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2551,14 +2476,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "388",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 388,
         "ID": "JMD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:JPY",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2583,14 +2507,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "392",
-        "CurrencySymbolText": "\u00a5",
+        "CurrencyCodeNumericNumber": 392,
         "ID": "JPY"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:JOD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2615,14 +2538,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "400",
-        "CurrencySymbolText": "\u062f.\u0627",
+        "CurrencyCodeNumericNumber": 400,
         "ID": "JOD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KZT",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2647,14 +2569,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "398",
-        "CurrencySymbolText": "\u20b8",
+        "CurrencyCodeNumericNumber": 398,
         "ID": "KZT"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KES",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2679,14 +2600,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "404",
-        "CurrencySymbolText": "Sh",
+        "CurrencyCodeNumericNumber": 404,
         "ID": "KES"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KPW",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2711,14 +2631,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "408",
-        "CurrencySymbolText": "\u20a9",
+        "CurrencyCodeNumericNumber": 408,
         "ID": "KPW"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KRW",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2743,14 +2662,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "410",
-        "CurrencySymbolText": "\u20a9",
+        "CurrencyCodeNumericNumber": 410,
         "ID": "KRW"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KWD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2775,14 +2693,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "414",
-        "CurrencySymbolText": "\u062f.\u0643",
+        "CurrencyCodeNumericNumber": 414,
         "ID": "KWD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:KGS",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2807,14 +2724,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "417",
-        "CurrencySymbolText": "\u043b\u0432",
+        "CurrencyCodeNumericNumber": 417,
         "ID": "KGS"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:LAK",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2839,14 +2755,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "418",
-        "CurrencySymbolText": "\u20ad",
+        "CurrencyCodeNumericNumber": 418,
         "ID": "LAK"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:LBP",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2871,14 +2786,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "422",
-        "CurrencySymbolText": "\u0644.\u0644",
+        "CurrencyCodeNumericNumber": 422,
         "ID": "LBP"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:LSL",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2903,14 +2817,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "426",
-        "CurrencySymbolText": "L",
+        "CurrencyCodeNumericNumber": 426,
         "ID": "LSL"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ZAR",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2935,14 +2848,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "710",
-        "CurrencySymbolText": "R",
+        "CurrencyCodeNumericNumber": 710,
         "ID": "ZAR"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:LRD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2967,14 +2879,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "430",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 430,
         "ID": "LRD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:LYD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2999,14 +2910,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "434",
-        "CurrencySymbolText": "\u0644.\u062f",
+        "CurrencyCodeNumericNumber": 434,
         "ID": "LYD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CHF",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3031,14 +2941,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "756",
-        "CurrencySymbolText": "Fr",
+        "CurrencyCodeNumericNumber": 756,
         "ID": "CHF"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MOP",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3063,14 +2972,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "446",
-        "CurrencySymbolText": "P",
+        "CurrencyCodeNumericNumber": 446,
         "ID": "MOP"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MKD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3095,14 +3003,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "807",
-        "CurrencySymbolText": "\u0434\u0435\u043d",
+        "CurrencyCodeNumericNumber": 807,
         "ID": "MKD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MGA",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3127,14 +3034,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "969",
-        "CurrencySymbolText": "Ar",
+        "CurrencyCodeNumericNumber": 969,
         "ID": "MGA"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MWK",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3159,14 +3065,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "454",
-        "CurrencySymbolText": "MK",
+        "CurrencyCodeNumericNumber": 454,
         "ID": "MWK"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MYR",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3191,14 +3096,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "458",
-        "CurrencySymbolText": "RM",
+        "CurrencyCodeNumericNumber": 458,
         "ID": "MYR"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MVR",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3223,14 +3127,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "462",
-        "CurrencySymbolText": ".\u0783",
+        "CurrencyCodeNumericNumber": 462,
         "ID": "MVR"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MRU",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3255,14 +3158,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "929",
-        "CurrencySymbolText": "UM",
+        "CurrencyCodeNumericNumber": 929,
         "ID": "MRU"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MUR",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3287,14 +3189,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "480",
-        "CurrencySymbolText": "\u20a8",
+        "CurrencyCodeNumericNumber": 480,
         "ID": "MUR"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XUA",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3319,13 +3220,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "965",
+        "CurrencyCodeNumericNumber": 965,
         "ID": "XUA"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MXN",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3350,14 +3251,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "484",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 484,
         "ID": "MXN"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MXV",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3382,13 +3282,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "979",
+        "CurrencyCodeNumericNumber": 979,
         "ID": "MXV"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MDL",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3413,14 +3313,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "498",
-        "CurrencySymbolText": "L",
+        "CurrencyCodeNumericNumber": 498,
         "ID": "MDL"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MNT",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3445,14 +3344,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "496",
-        "CurrencySymbolText": "\u20ae",
+        "CurrencyCodeNumericNumber": 496,
         "ID": "MNT"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MAD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3477,14 +3375,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "504",
-        "CurrencySymbolText": "\u062f.\u0645.",
+        "CurrencyCodeNumericNumber": 504,
         "ID": "MAD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MZN",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3509,14 +3406,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "943",
-        "CurrencySymbolText": "MT",
+        "CurrencyCodeNumericNumber": 943,
         "ID": "MZN"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:MMK",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3541,14 +3437,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "104",
-        "CurrencySymbolText": "Ks",
+        "CurrencyCodeNumericNumber": 104,
         "ID": "MMK"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:NAD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3573,14 +3468,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "516",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 516,
         "ID": "NAD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:NPR",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3605,14 +3499,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "524",
-        "CurrencySymbolText": "\u20a8",
+        "CurrencyCodeNumericNumber": 524,
         "ID": "NPR"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:NIO",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3637,14 +3530,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "558",
-        "CurrencySymbolText": "C$",
+        "CurrencyCodeNumericNumber": 558,
         "ID": "NIO"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:NGN",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3669,14 +3561,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "566",
-        "CurrencySymbolText": "\u20a6",
+        "CurrencyCodeNumericNumber": 566,
         "ID": "NGN"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:OMR",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3701,14 +3592,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "512",
-        "CurrencySymbolText": "\u0631.\u0639.",
+        "CurrencyCodeNumericNumber": 512,
         "ID": "OMR"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PKR",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3733,14 +3623,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "586",
-        "CurrencySymbolText": "\u20a8",
+        "CurrencyCodeNumericNumber": 586,
         "ID": "PKR"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PAB",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3765,14 +3654,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "590",
-        "CurrencySymbolText": "B/.",
+        "CurrencyCodeNumericNumber": 590,
         "ID": "PAB"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PGK",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3797,14 +3685,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "598",
-        "CurrencySymbolText": "K",
+        "CurrencyCodeNumericNumber": 598,
         "ID": "PGK"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PYG",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3829,14 +3716,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "600",
-        "CurrencySymbolText": "\u20b2",
+        "CurrencyCodeNumericNumber": 600,
         "ID": "PYG"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PEN",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3861,14 +3747,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "604",
-        "CurrencySymbolText": "S/.",
+        "CurrencyCodeNumericNumber": 604,
         "ID": "PEN"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PHP",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3893,14 +3778,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "608",
-        "CurrencySymbolText": "\u20b1",
+        "CurrencyCodeNumericNumber": 608,
         "ID": "PHP"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:PLN",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3925,14 +3809,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "985",
-        "CurrencySymbolText": "z\u0142",
+        "CurrencyCodeNumericNumber": 985,
         "ID": "PLN"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:QAR",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3957,14 +3840,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "634",
-        "CurrencySymbolText": "\u0631.\u0642",
+        "CurrencyCodeNumericNumber": 634,
         "ID": "QAR"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:RON",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3989,14 +3871,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "946",
-        "CurrencySymbolText": "L",
+        "CurrencyCodeNumericNumber": 946,
         "ID": "RON"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:RUB",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4021,14 +3902,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "643",
-        "CurrencySymbolText": "\u0440\u0443\u0431.",
+        "CurrencyCodeNumericNumber": 643,
         "ID": "RUB"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:RWF",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4053,14 +3933,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "646",
-        "CurrencySymbolText": "Fr",
+        "CurrencyCodeNumericNumber": 646,
         "ID": "RWF"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SHP",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4085,14 +3964,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "654",
-        "CurrencySymbolText": "\u00a3",
+        "CurrencyCodeNumericNumber": 654,
         "ID": "SHP"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:WST",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4117,14 +3995,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "882",
-        "CurrencySymbolText": "T",
+        "CurrencyCodeNumericNumber": 882,
         "ID": "WST"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:STN",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4149,14 +4026,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "930",
-        "CurrencySymbolText": "Db",
+        "CurrencyCodeNumericNumber": 930,
         "ID": "STN"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SAR",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4181,14 +4057,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "682",
-        "CurrencySymbolText": "\u0631.\u0633",
+        "CurrencyCodeNumericNumber": 682,
         "ID": "SAR"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:RSD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4213,14 +4088,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "941",
-        "CurrencySymbolText": "\u0434\u0438\u043d.",
+        "CurrencyCodeNumericNumber": 941,
         "ID": "RSD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SCR",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4245,14 +4119,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "690",
-        "CurrencySymbolText": "\u20a8",
+        "CurrencyCodeNumericNumber": 690,
         "ID": "SCR"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SLL",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4277,14 +4150,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "694",
-        "CurrencySymbolText": "Le",
+        "CurrencyCodeNumericNumber": 694,
         "ID": "SLL"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SGD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4309,14 +4181,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "702",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 702,
         "ID": "SGD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XSU",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4341,13 +4212,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "994",
+        "CurrencyCodeNumericNumber": 994,
         "ID": "XSU"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SBD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4372,14 +4243,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "090",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 90,
         "ID": "SBD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SOS",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4404,14 +4274,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "706",
-        "CurrencySymbolText": "Sh",
+        "CurrencyCodeNumericNumber": 706,
         "ID": "SOS"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SSP",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4436,14 +4305,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "728",
-        "CurrencySymbolText": "\u00a3",
+        "CurrencyCodeNumericNumber": 728,
         "ID": "SSP"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:LKR",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4468,14 +4336,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "144",
-        "CurrencySymbolText": "Rs",
+        "CurrencyCodeNumericNumber": 144,
         "ID": "LKR"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SDG",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4500,14 +4367,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "938",
-        "CurrencySymbolText": "\u00a3",
+        "CurrencyCodeNumericNumber": 938,
         "ID": "SDG"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SRD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4532,14 +4398,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "968",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 968,
         "ID": "SRD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SEK",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4564,14 +4429,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "752",
-        "CurrencySymbolText": "kr",
+        "CurrencyCodeNumericNumber": 752,
         "ID": "SEK"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CHE",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4596,13 +4460,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "947",
+        "CurrencyCodeNumericNumber": 947,
         "ID": "CHE"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:CHW",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4627,13 +4491,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "948",
+        "CurrencyCodeNumericNumber": 948,
         "ID": "CHW"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:SYP",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4658,14 +4522,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "760",
-        "CurrencySymbolText": "\u0644.\u0633",
+        "CurrencyCodeNumericNumber": 760,
         "ID": "SYP"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TWD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4690,14 +4553,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "901",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 901,
         "ID": "TWD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TJS",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4722,14 +4584,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "972",
-        "CurrencySymbolText": "\u0405\u041c",
+        "CurrencyCodeNumericNumber": 972,
         "ID": "TJS"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TZS",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4754,14 +4615,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "834",
-        "CurrencySymbolText": "Sh",
+        "CurrencyCodeNumericNumber": 834,
         "ID": "TZS"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:THB",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4786,14 +4646,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "764",
-        "CurrencySymbolText": "\u0e3f",
+        "CurrencyCodeNumericNumber": 764,
         "ID": "THB"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TOP",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4818,14 +4677,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "776",
-        "CurrencySymbolText": "T$",
+        "CurrencyCodeNumericNumber": 776,
         "ID": "TOP"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TTD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4850,14 +4708,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "780",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 780,
         "ID": "TTD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TND",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4882,14 +4739,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "788",
-        "CurrencySymbolText": "\u062f.\u062a",
+        "CurrencyCodeNumericNumber": 788,
         "ID": "TND"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TRY",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4914,14 +4770,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "949",
-        "CurrencySymbolText": "NULL",
+        "CurrencyCodeNumericNumber": 949,
         "ID": "TRY"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:TMT",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4946,14 +4801,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "934",
-        "CurrencySymbolText": "m",
+        "CurrencyCodeNumericNumber": 934,
         "ID": "TMT"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:UGX",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4978,14 +4832,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "800",
-        "CurrencySymbolText": "Sh",
+        "CurrencyCodeNumericNumber": 800,
         "ID": "UGX"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:UAH",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5010,14 +4863,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "980",
-        "CurrencySymbolText": "\u20b4",
+        "CurrencyCodeNumericNumber": 980,
         "ID": "UAH"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AED",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5042,14 +4894,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "784",
-        "CurrencySymbolText": "\u062f.\u0625",
+        "CurrencyCodeNumericNumber": 784,
         "ID": "AED"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:USN",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5074,13 +4925,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "997",
+        "CurrencyCodeNumericNumber": 997,
         "ID": "USN"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:UYU",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5105,14 +4956,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "858",
-        "CurrencySymbolText": "$",
+        "CurrencyCodeNumericNumber": 858,
         "ID": "UYU"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:UYI",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5137,13 +4987,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "940",
+        "CurrencyCodeNumericNumber": 940,
         "ID": "UYI"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:UYW",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5168,13 +5018,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "927",
+        "CurrencyCodeNumericNumber": 927,
         "ID": "UYW"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:UZS",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5199,14 +5049,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "860",
-        "CurrencySymbolText": "\u043b\u0432",
+        "CurrencyCodeNumericNumber": 860,
         "ID": "UZS"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:VUV",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5231,14 +5080,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "548",
-        "CurrencySymbolText": "Vt",
+        "CurrencyCodeNumericNumber": 548,
         "ID": "VUV"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:VES",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5263,13 +5111,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "928",
+        "CurrencyCodeNumericNumber": 928,
         "ID": "VES"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:VND",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5294,14 +5142,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "704",
-        "CurrencySymbolText": "\u20ab",
+        "CurrencyCodeNumericNumber": 704,
         "ID": "VND"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:YER",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5326,14 +5173,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "886",
-        "CurrencySymbolText": "\ufdfc",
+        "CurrencyCodeNumericNumber": 886,
         "ID": "YER"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ZMW",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5358,14 +5204,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "967",
-        "CurrencySymbolText": "ZK",
+        "CurrencyCodeNumericNumber": 967,
         "ID": "ZMW"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:ZWL",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5390,13 +5235,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "932",
+        "CurrencyCodeNumericNumber": 932,
         "ID": "ZWL"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XBA",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5421,13 +5266,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "955",
+        "CurrencyCodeNumericNumber": 955,
         "ID": "XBA"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XBB",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5452,13 +5297,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "956",
+        "CurrencyCodeNumericNumber": 956,
         "ID": "XBB"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XBC",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5483,13 +5328,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "957",
+        "CurrencyCodeNumericNumber": 957,
         "ID": "XBC"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XBD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5514,13 +5359,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "958",
+        "CurrencyCodeNumericNumber": 958,
         "ID": "XBD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XTS",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5545,13 +5390,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "963",
+        "CurrencyCodeNumericNumber": 963,
         "ID": "XTS"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XXX",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5576,13 +5421,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "999",
+        "CurrencyCodeNumericNumber": 999,
         "ID": "XXX"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XAU",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5607,13 +5452,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "959",
+        "CurrencyCodeNumericNumber": 959,
         "ID": "XAU"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XPD",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5638,13 +5483,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "964",
+        "CurrencyCodeNumericNumber": 964,
         "ID": "XPD"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XPT",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5669,13 +5514,13 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "962",
+        "CurrencyCodeNumericNumber": 962,
         "ID": "XPT"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:XAG",
-      "kind": "osdu:wks:reference-data.Currency.1.0.0",
+      "kind": "osdu:wks:reference-data.Currency:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5700,7 +5545,7 @@
         "AttributionAuthority": "ISO",
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
-        "CurrencyCodeNumericNumber": "961",
+        "CurrencyCodeNumericNumber": 961,
         "ID": "XAG"
       }
     }

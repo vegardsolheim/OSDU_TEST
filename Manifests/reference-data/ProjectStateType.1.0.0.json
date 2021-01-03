@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Prop",
-      "kind": "osdu:wks:reference-data.ProjectStateType.1.0.0",
+      "kind": "osdu:wks:reference-data.ProjectStateType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -29,7 +29,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Plan",
-      "kind": "osdu:wks:reference-data.ProjectStateType.1.0.0",
+      "kind": "osdu:wks:reference-data.ProjectStateType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -56,7 +56,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Proc",
-      "kind": "osdu:wks:reference-data.ProjectStateType.1.0.0",
+      "kind": "osdu:wks:reference-data.ProjectStateType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -83,7 +83,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Reg",
-      "kind": "osdu:wks:reference-data.ProjectStateType.1.0.0",
+      "kind": "osdu:wks:reference-data.ProjectStateType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -110,7 +110,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Mob",
-      "kind": "osdu:wks:reference-data.ProjectStateType.1.0.0",
+      "kind": "osdu:wks:reference-data.ProjectStateType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -137,7 +137,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Exec",
-      "kind": "osdu:wks:reference-data.ProjectStateType.1.0.0",
+      "kind": "osdu:wks:reference-data.ProjectStateType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -164,7 +164,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Demob",
-      "kind": "osdu:wks:reference-data.ProjectStateType.1.0.0",
+      "kind": "osdu:wks:reference-data.ProjectStateType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -191,7 +191,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectStateType:Postmort",
-      "kind": "osdu:wks:reference-data.ProjectStateType.1.0.0",
+      "kind": "osdu:wks:reference-data.ProjectStateType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

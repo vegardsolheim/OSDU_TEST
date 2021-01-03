@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityType:Well",
-      "kind": "osdu:wks:reference-data.FacilityType.1.0.0",
+      "kind": "osdu:wks:reference-data.FacilityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -30,7 +30,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacilityType:Wellbore",
-      "kind": "osdu:wks:reference-data.FacilityType.1.0.0",
+      "kind": "osdu:wks:reference-data.FacilityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

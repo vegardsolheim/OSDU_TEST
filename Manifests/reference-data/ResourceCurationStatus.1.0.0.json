@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/ResourceCurationStatus:CREATED",
-      "kind": "osdu:wks:reference-data.ResourceCurationStatus.1.0.0",
+      "kind": "osdu:wks:reference-data.ResourceCurationStatus:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -30,7 +30,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ResourceCurationStatus:CURATING",
-      "kind": "osdu:wks:reference-data.ResourceCurationStatus.1.0.0",
+      "kind": "osdu:wks:reference-data.ResourceCurationStatus:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -58,7 +58,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ResourceCurationStatus:CURATED",
-      "kind": "osdu:wks:reference-data.ResourceCurationStatus.1.0.0",
+      "kind": "osdu:wks:reference-data.ResourceCurationStatus:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

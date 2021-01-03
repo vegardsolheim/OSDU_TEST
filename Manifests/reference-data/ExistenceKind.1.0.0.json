@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/ExistenceKind:Prototype",
-      "kind": "osdu:wks:reference-data.ExistenceKind.1.0.0",
+      "kind": "osdu:wks:reference-data.ExistenceKind:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -31,7 +31,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ExistenceKind:Planned",
-      "kind": "osdu:wks:reference-data.ExistenceKind.1.0.0",
+      "kind": "osdu:wks:reference-data.ExistenceKind:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -60,7 +60,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ExistenceKind:Actual",
-      "kind": "osdu:wks:reference-data.ExistenceKind.1.0.0",
+      "kind": "osdu:wks:reference-data.ExistenceKind:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

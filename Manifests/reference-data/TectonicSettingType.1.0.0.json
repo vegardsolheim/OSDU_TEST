@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/TectonicSettingType:Compressional",
-      "kind": "osdu:wks:reference-data.TectonicSettingType.1.0.0",
+      "kind": "osdu:wks:reference-data.TectonicSettingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -30,7 +30,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/TectonicSettingType:Strike Slip",
-      "kind": "osdu:wks:reference-data.TectonicSettingType.1.0.0",
+      "kind": "osdu:wks:reference-data.TectonicSettingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -58,7 +58,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/TectonicSettingType:Extensional",
-      "kind": "osdu:wks:reference-data.TectonicSettingType.1.0.0",
+      "kind": "osdu:wks:reference-data.TectonicSettingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -86,7 +86,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/TectonicSettingType:Transpressional",
-      "kind": "osdu:wks:reference-data.TectonicSettingType.1.0.0",
+      "kind": "osdu:wks:reference-data.TectonicSettingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -114,7 +114,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/TectonicSettingType:Transtensional",
-      "kind": "osdu:wks:reference-data.TectonicSettingType.1.0.0",
+      "kind": "osdu:wks:reference-data.TectonicSettingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

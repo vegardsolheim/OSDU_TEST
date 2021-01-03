@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/AzimuthReferenceType:TrueNorth",
-      "kind": "osdu:wks:reference-data.AzimuthReferenceType.1.0.0",
+      "kind": "osdu:wks:reference-data.AzimuthReferenceType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -39,7 +39,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AzimuthReferenceType:GridNorth",
-      "kind": "osdu:wks:reference-data.AzimuthReferenceType.1.0.0",
+      "kind": "osdu:wks:reference-data.AzimuthReferenceType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -76,7 +76,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AzimuthReferenceType:MagneticNorth",
-      "kind": "osdu:wks:reference-data.AzimuthReferenceType.1.0.0",
+      "kind": "osdu:wks:reference-data.AzimuthReferenceType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
