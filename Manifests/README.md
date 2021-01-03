@@ -17,7 +17,7 @@ BinGridDefinitionMethodType.1.0.0|FIXED|Published|`1e28e1ae`|Committed|&rarr; [B
 CalculationMethodType.1.0.0|OPEN|Authoring|`9efcc555`|Committed|&rarr; [CalculationMethodType.1.0.0.xlsx](../Authoring/CalculationMethodType.1.0.0.xlsx)|Empty workbook, no manifest file.
 CompressionMethodType.1.0.0|LOCAL|Authoring|`9efcc555`|Committed|&rarr; [CompressionMethodType.1.0.0.xlsx](../Authoring/CompressionMethodType.1.0.0.xlsx)|Empty workbook, no manifest file.
 ContractorType.1.0.0|LOCAL|Published|`f4f85d65`|Committed|&rarr; [ContractorType.1.0.0.xlsx](../Published/ContractorType.1.0.0.xlsx)|&rarr; [ContractorType.1.0.0.json](../Manifests/reference-data/ContractorType.1.0.0.json)
-CoordinateReferenceSystem.1.0.0|LOCAL|Authoring|`8c7c5f5c`|Committed|&rarr; [CoordinateReferenceSystem.1.0.0.xlsx](../Authoring/CoordinateReferenceSystem.1.0.0.xlsx)|Empty workbook, no manifest file.
+CoordinateReferenceSystem.1.0.0|LOCAL|Authoring|`2cdc293f`|Committed|&rarr; [CoordinateReferenceSystem.1.0.0.xlsx](../Authoring/CoordinateReferenceSystem.1.0.0.xlsx)|Empty workbook, no manifest file.
 CoordinateTransformation.1.0.0|LOCAL|Authoring|`8c7c5f5c`|Committed|&rarr; [CoordinateTransformation.1.0.0.xlsx](../Authoring/CoordinateTransformation.1.0.0.xlsx)|Empty workbook, no manifest file.
 Currency.1.0.0|OPEN|Authoring|`87901df8`|Committed|&rarr; [Currency.1.0.0.xlsx](../Authoring/Currency.1.0.0.xlsx)|&rarr; [Currency.1.0.0.json](../Manifests/reference-data/Currency.1.0.0.json)
 CurveIndexDimensionType.1.0.0|LOCAL|Authoring|`9efcc555`|Committed|&rarr; [CurveIndexDimensionType.1.0.0.xlsx](../Authoring/CurveIndexDimensionType.1.0.0.xlsx)|Empty workbook, no manifest file.
