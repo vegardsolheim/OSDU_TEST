@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:1",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -36,7 +36,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:dimensionless",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -88,7 +88,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:1/D",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -122,7 +122,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:reciprocal temperature",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -156,7 +156,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:1/L",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -190,7 +190,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:reciprocal length",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -236,7 +236,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:1/L2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -270,7 +270,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:reciprocal area",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -310,7 +310,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:1/L3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -344,7 +344,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:reciprocal volume",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -386,7 +386,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:1/M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -420,7 +420,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:reciprocal mass",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -459,7 +459,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:1/MT",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -493,7 +493,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:reciprocal (mass time)",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -532,7 +532,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:1/T",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -566,7 +566,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:reciprocal time",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -610,7 +610,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:A",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -644,7 +644,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:plane angle",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -694,7 +694,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:A/L",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -728,7 +728,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:angle per length",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -773,7 +773,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:A/L3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -807,7 +807,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:angle per volume",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -845,7 +845,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:A/T",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -879,7 +879,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:angular velocity",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -921,7 +921,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:A/T2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -955,7 +955,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:angular acceleration",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -993,7 +993,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:D",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1027,7 +1027,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:temperature difference",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1061,7 +1061,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:D/L",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1095,7 +1095,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:temperature interval per length",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1140,7 +1140,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:D/T",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1174,7 +1174,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:temperature interval per time",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1217,7 +1217,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:DLT2/M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1251,7 +1251,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:temperature interval per pressure",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1290,7 +1290,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:DT3/L2M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1324,7 +1324,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:thermal resistance",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1361,7 +1361,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:DT3/M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1395,7 +1395,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:thermal insulance",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1435,7 +1435,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:I",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1469,7 +1469,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:electric current",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1518,7 +1518,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:I/L",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1552,7 +1552,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:magnetic field strength",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1591,7 +1591,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:I/L2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1625,7 +1625,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:electric current density",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1669,7 +1669,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:I2T2/L2M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1703,7 +1703,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:reluctance",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1740,7 +1740,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:I2T3/L2M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1774,7 +1774,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:electric conductance",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1823,7 +1823,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:I2T3/L3M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1857,7 +1857,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:electric conductivity",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1897,7 +1897,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:I2T4/L2M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1931,7 +1931,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:capacitance",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1980,7 +1980,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:I2T4/L3M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2014,7 +2014,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:permittivity",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2052,7 +2052,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:IL2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2086,7 +2086,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:electromagnetic moment",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2123,7 +2123,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:ILT",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2157,7 +2157,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:dipole moment",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2194,7 +2194,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:IT",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2228,7 +2228,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:electric charge",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2279,7 +2279,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:IT/L2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2313,7 +2313,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:electric charge per area",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2353,7 +2353,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:IT/L3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2387,7 +2387,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:electric charge per volume",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2427,7 +2427,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:IT/M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2461,7 +2461,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:electric charge per mass",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2500,7 +2500,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:IT3/L2M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2534,7 +2534,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:reciprocal electric potential difference",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2572,7 +2572,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:J",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2606,7 +2606,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:luminous intensity",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2644,7 +2644,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:J/L2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2678,7 +2678,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:luminance",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2715,7 +2715,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:JS",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2749,7 +2749,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:luminous flux",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2786,7 +2786,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:JS/L2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2820,7 +2820,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:illuminance",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2860,7 +2860,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:JST",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2894,7 +2894,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:quantity of light",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2931,7 +2931,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:JST/L2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2965,7 +2965,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:light exposure",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3003,7 +3003,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:JST3/L2M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3037,7 +3037,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:luminous efficacy",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3074,7 +3074,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:K",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3108,7 +3108,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:thermodynamic temperature",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3148,7 +3148,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3182,7 +3182,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:length",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3301,7 +3301,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L/D",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3335,7 +3335,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:length per temperature",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3373,7 +3373,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L/M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3407,7 +3407,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:length per mass",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3445,7 +3445,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L/T",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3479,7 +3479,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:length per time",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3543,7 +3543,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L/T2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3577,7 +3577,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:linear acceleration",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3621,7 +3621,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3655,7 +3655,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:area",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3705,7 +3705,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L2/DT2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3739,7 +3739,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:specific heat capacity",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3783,7 +3783,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L2/M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3817,7 +3817,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:area per mass",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3857,7 +3857,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L2/N",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3891,7 +3891,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:area per amount of substance",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3928,7 +3928,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L2/T",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3962,7 +3962,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:area per time",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4006,7 +4006,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L2/T2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4040,7 +4040,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:energy per mass",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4092,7 +4092,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L2/T3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4126,7 +4126,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:(energy per mass) per time",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4167,7 +4167,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L2M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4201,7 +4201,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:moment of inertia",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4239,7 +4239,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L2M/DNT2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4273,7 +4273,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:molar heat capacity",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4313,7 +4313,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L2M/DT2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4347,7 +4347,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:heat capacity",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4384,7 +4384,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L2M/DT3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4418,7 +4418,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:thermal conductance",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4455,7 +4455,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L2M/I2T2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4489,7 +4489,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:inductance",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4537,7 +4537,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L2M/I2T3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4571,7 +4571,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:electric resistance",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4620,7 +4620,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L2M/IT2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4654,7 +4654,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:magnetic flux",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4703,7 +4703,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L2M/IT3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4737,7 +4737,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:electric potential difference",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4785,7 +4785,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L2M/NT2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4819,7 +4819,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:molar energy",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4860,7 +4860,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L2M/ST3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4894,7 +4894,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:radiant intensity",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4931,7 +4931,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L2M/T2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4965,7 +4965,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:energy",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5057,7 +5057,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L2M/T3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5091,7 +5091,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:energy per time",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5125,7 +5125,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L2T2/M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5159,7 +5159,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:length per pressure",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5198,7 +5198,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5232,7 +5232,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:volume",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5304,7 +5304,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L3/A",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5338,7 +5338,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:volume per rotation",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5377,7 +5377,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L3/M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5411,7 +5411,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:volume per mass",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5469,7 +5469,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L3/N",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5503,7 +5503,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:molar volume",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5545,7 +5545,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L3/T",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5579,7 +5579,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:volume per time",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5647,7 +5647,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L3/T2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5681,7 +5681,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:(volume per time) per time",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5731,7 +5731,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L3M/I2T3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5765,7 +5765,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:electrical resistivity",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5807,7 +5807,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L3M/IT2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5841,7 +5841,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:magnetic dipole moment",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5878,7 +5878,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L3M/T2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5912,7 +5912,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:force area",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5957,7 +5957,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L3T/M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5991,7 +5991,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:(volume per time) per (pressure length)",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6031,7 +6031,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L4",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6065,7 +6065,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:second moment of area",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6104,7 +6104,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L4/T",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6138,7 +6138,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:(volume per time) length",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6177,7 +6177,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L4T/M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6211,7 +6211,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:(volume per time) per pressure",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6258,7 +6258,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:L4T2/M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6292,7 +6292,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:volume per pressure",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6331,7 +6331,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:LM",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6365,7 +6365,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:mass length",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6403,7 +6403,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:LM/DT3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6437,7 +6437,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:thermal conductivity",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6478,7 +6478,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:LM/I2T2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6512,7 +6512,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:magnetic permeability",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6550,7 +6550,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:LM/I2T3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6584,7 +6584,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:electric resistance per length",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6623,7 +6623,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:LM/IT2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6657,7 +6657,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:magnetic vector potential",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6695,7 +6695,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:LM/IT3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6729,7 +6729,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:electric field strength",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6770,7 +6770,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:LM/T",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6804,7 +6804,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:momentum",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6842,7 +6842,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:LM/T2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6876,7 +6876,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:force",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6939,7 +6939,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:LT2/M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -6973,7 +6973,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:reciprocal pressure",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7015,7 +7015,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7049,7 +7049,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:mass",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7111,7 +7111,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M/DLT3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7145,7 +7145,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:volumetric heat transfer coefficient",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7185,7 +7185,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M/DT3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7219,7 +7219,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:heat transfer coefficient",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7266,7 +7266,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M/ILT2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7300,7 +7300,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:magnetic flux density per length",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7339,7 +7339,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M/IT2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7373,7 +7373,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:magnetic flux density",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7434,7 +7434,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M/L",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7468,7 +7468,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:mass per length",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7509,7 +7509,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M/L2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7543,7 +7543,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:mass per area",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7584,7 +7584,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M/L2T",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7618,7 +7618,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:(mass per time) per area",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7661,7 +7661,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M/L2T2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7695,7 +7695,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:force per volume",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7748,7 +7748,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M/L3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7782,7 +7782,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:mass per volume",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7847,7 +7847,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M/L4",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7881,7 +7881,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:(mass per volume) per length",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7924,7 +7924,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M/L4T",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7958,7 +7958,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:pressure time per volume",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -7996,7 +7996,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M/L4T2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8030,7 +8030,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:pressure per volume",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8068,7 +8068,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M/LT",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8102,7 +8102,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:(mass per time) per length",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8142,7 +8142,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M/LT2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8176,7 +8176,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:energy per volume",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8235,7 +8235,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M/LT3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8269,7 +8269,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:power per volume",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8313,7 +8313,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M/N",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8347,7 +8347,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:mass per amount of substance",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8381,7 +8381,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M/ST3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8415,7 +8415,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:radiance",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8452,7 +8452,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M/T",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8486,7 +8486,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:mass per time",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8548,7 +8548,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M/T2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8582,7 +8582,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:energy per area",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8626,7 +8626,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M/T3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8660,7 +8660,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:power per area",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8708,7 +8708,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:M2/L2T4",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8742,7 +8742,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:pressure squared",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8784,7 +8784,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:N",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8818,7 +8818,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:amount of substance",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8859,7 +8859,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:N/L2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8893,7 +8893,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:amount of substance per area",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8930,7 +8930,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:N/L2T",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -8964,7 +8964,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:(amount of substance per time) per area",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9003,7 +9003,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:N/L3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9037,7 +9037,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:amount of substance per volume",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9078,7 +9078,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:N/T",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9112,7 +9112,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:amount of substance per time",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9153,7 +9153,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:S",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9187,7 +9187,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:solid angle",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9224,7 +9224,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:T",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9258,7 +9258,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:time",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9318,7 +9318,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:T/L",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9352,7 +9352,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:time per length",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9405,7 +9405,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:T/L3",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9439,7 +9439,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:time per volume",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9486,7 +9486,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:T/M",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9520,7 +9520,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:time per mass",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9557,7 +9557,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:T2/L2",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9591,7 +9591,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:mass per energy",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9632,7 +9632,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:T2/LM",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9666,7 +9666,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:reciprocal force",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9704,7 +9704,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:none",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9738,7 +9738,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:non-dimensional",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9772,7 +9772,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:volume flow rate per volume flow rate",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9814,7 +9814,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:force per force",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9855,7 +9855,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:power per power",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9896,7 +9896,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:digital storage",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9936,7 +9936,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:mass per mass",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -9989,7 +9989,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:length per length",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10038,7 +10038,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:area per area",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10082,7 +10082,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:volume per volume",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10165,7 +10165,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:amount of substance per amount of substance",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10208,7 +10208,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:time per time",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10248,7 +10248,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:linear thermal expansion",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10288,7 +10288,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:volumetric thermal expansion",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10333,7 +10333,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:area per volume",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10375,7 +10375,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:length per volume",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10419,7 +10419,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:signaling event per time",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10456,7 +10456,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:activity [of radioactivity]",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10501,7 +10501,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:frequency",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10550,7 +10550,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:data transfer speed",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10588,7 +10588,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:(volume per time) per volume",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10626,7 +10626,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:temperature interval",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10666,7 +10666,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:volume per area",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10706,7 +10706,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:(volume per time) per area",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10751,7 +10751,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:permeability rock",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10791,7 +10791,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:volume per length",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10841,7 +10841,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:kinematic viscosity",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10887,7 +10887,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:thermal diffusivity",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10930,7 +10930,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:(volume per time) per length",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -10981,7 +10981,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:diffusion coefficient",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11018,7 +11018,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:absorbed dose",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11080,7 +11080,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:dose equivalent",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11120,7 +11120,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:moment of force",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11169,7 +11169,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:heat flow rate",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11228,7 +11228,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:power",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11282,7 +11282,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:permeability length",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11323,7 +11323,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:mobility",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11366,7 +11366,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:energy length per time area temperature",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11406,7 +11406,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:energy length per area",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11444,7 +11444,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:energy per length",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11482,7 +11482,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:force length per length",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11523,7 +11523,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:isothermal compressibility",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11565,7 +11565,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:dynamic viscosity",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11622,7 +11622,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:pressure",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11701,7 +11701,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:pressure per time",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11746,7 +11746,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:pressure squared per (force time per area)",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11787,7 +11787,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:molecular weight",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11826,7 +11826,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:force per length",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11876,7 +11876,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:logarithmic power ratio",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11914,7 +11914,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:normalized power",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11954,7 +11954,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:attenuation per frequency interval",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -11992,7 +11992,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:logarithmic power ratio per length",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -12032,7 +12032,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:frequency interval",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -12069,7 +12069,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:potential difference per power drop",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -12107,7 +12107,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:API gravity",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -12144,7 +12144,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:API gamma ray",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -12181,7 +12181,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/UnitQuantity:API neutron",
-      "kind": "osdu:wks:reference-data.UnitQuantity.1.0.0",
+      "kind": "osdu:wks:reference-data.UnitQuantity:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

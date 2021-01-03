@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Pore Pressure",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -30,7 +30,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Formation Pressure",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -58,7 +58,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Fracture Pressure",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -86,7 +86,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Stress",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -114,7 +114,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Effective Stress",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -142,7 +142,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Overpressure",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -170,7 +170,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Pore Pressure Gradient",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -198,7 +198,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Formation Pressure Gradient",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -226,7 +226,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Fracture Pressure Gradient",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -254,7 +254,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Stress Gradient",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -282,7 +282,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Effective Stress Gradient",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -310,7 +310,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Overpressure Gradient",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -338,7 +338,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Compaction Trendline",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -366,7 +366,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Transform Model Parameter",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -394,7 +394,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Window",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -422,7 +422,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Margin",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -450,7 +450,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:MPD",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -478,7 +478,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Temperature",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -506,7 +506,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Sedimentation Rate",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -534,7 +534,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Reference",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -562,7 +562,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Geomechnanics",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

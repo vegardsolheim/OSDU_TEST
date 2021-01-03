@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Area",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -29,7 +29,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:AssociatedState",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -56,7 +56,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:AutonomousCommunity",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -83,7 +83,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Barony",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -110,7 +110,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Canton",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -137,7 +137,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:CapitalCity",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -164,7 +164,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:City",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -191,7 +191,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Community",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -218,7 +218,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:ConfederatedState",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -245,7 +245,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Constituency",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -272,7 +272,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Country",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -299,7 +299,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:County",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -326,7 +326,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:CrownDependency",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -353,7 +353,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Department",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -380,7 +380,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:District",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -407,7 +407,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Division",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -434,7 +434,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Duchy",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -461,7 +461,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Empire",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -488,7 +488,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Entity",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -515,7 +515,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:FederatedState",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -542,7 +542,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Governorate",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -569,7 +569,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Hundred",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -596,7 +596,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:IndianReservation",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -623,7 +623,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:InsularArea",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -650,7 +650,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Kingdom",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -677,7 +677,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:LocalCouncil",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -704,7 +704,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:LocalGovernmentArea",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -731,7 +731,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:MetropolitanArea",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -758,7 +758,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Municipality",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -785,7 +785,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:NationalRecreationArea",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -812,7 +812,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Oblast",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -839,7 +839,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Parish",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -866,7 +866,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Prefecture",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -893,7 +893,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Principality",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -920,7 +920,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Province",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -947,7 +947,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Rancheria",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -974,7 +974,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Region",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1001,7 +1001,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:RegionalCounty",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1028,7 +1028,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Rural",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1055,7 +1055,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Shire",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1082,7 +1082,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:SovereignState",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1109,7 +1109,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:SpecialAdministrativeRegion",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1136,7 +1136,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:State",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1163,7 +1163,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Territory",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1190,7 +1190,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Town",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1217,7 +1217,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Township",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1244,7 +1244,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:UrbanArea",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1271,7 +1271,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Village",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1298,7 +1298,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/GeoPoliticalEntityType:Voivodeship",
-      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType.1.0.0",
+      "kind": "osdu:wks:reference-data.GeoPoliticalEntityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

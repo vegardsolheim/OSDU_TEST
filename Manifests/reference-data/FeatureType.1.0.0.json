@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/FeatureType:Base",
-      "kind": "osdu:wks:reference-data.FeatureType.1.0.0",
+      "kind": "osdu:wks:reference-data.FeatureType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -29,7 +29,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FeatureType:Top",
-      "kind": "osdu:wks:reference-data.FeatureType.1.0.0",
+      "kind": "osdu:wks:reference-data.FeatureType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -56,7 +56,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FeatureType:Fault",
-      "kind": "osdu:wks:reference-data.FeatureType.1.0.0",
+      "kind": "osdu:wks:reference-data.FeatureType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -83,7 +83,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FeatureType:SeaFloor",
-      "kind": "osdu:wks:reference-data.FeatureType.1.0.0",
+      "kind": "osdu:wks:reference-data.FeatureType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -110,7 +110,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FeatureType:Oil/water contact",
-      "kind": "osdu:wks:reference-data.FeatureType.1.0.0",
+      "kind": "osdu:wks:reference-data.FeatureType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -137,7 +137,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FeatureType:Gas/Water Contact",
-      "kind": "osdu:wks:reference-data.FeatureType.1.0.0",
+      "kind": "osdu:wks:reference-data.FeatureType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -164,7 +164,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FeatureType:Gas/Oil Contact",
-      "kind": "osdu:wks:reference-data.FeatureType.1.0.0",
+      "kind": "osdu:wks:reference-data.FeatureType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

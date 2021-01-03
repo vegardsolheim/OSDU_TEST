@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Eaton",
-      "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -30,7 +30,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Bowers",
-      "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -58,7 +58,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Equivalent Depth",
-      "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -86,7 +86,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Diagenetic",
-      "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -114,7 +114,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Eaton-Daines",
-      "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -142,7 +142,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Apparent Poisson's Ratio",
-      "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -170,7 +170,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:Stress Path",
-      "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -198,7 +198,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveTransformModelType:K0",
-      "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType.1.0.0",
+      "kind": "osdu:wks:reference-data.PPFGCurveTransformModelType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

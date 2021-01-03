@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:INT",
-      "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
+      "kind": "osdu:wks:reference-data.WordFormatType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -29,7 +29,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:UINT",
-      "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
+      "kind": "osdu:wks:reference-data.WordFormatType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -56,7 +56,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:IEEE_FLOAT",
-      "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
+      "kind": "osdu:wks:reference-data.WordFormatType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -83,7 +83,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:IBM_FLOAT",
-      "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
+      "kind": "osdu:wks:reference-data.WordFormatType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -110,7 +110,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:ASCII",
-      "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
+      "kind": "osdu:wks:reference-data.WordFormatType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -137,7 +137,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:EBCDIC",
-      "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
+      "kind": "osdu:wks:reference-data.WordFormatType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -164,7 +164,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:UTF-8",
-      "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
+      "kind": "osdu:wks:reference-data.WordFormatType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -191,7 +191,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:UTF-16",
-      "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
+      "kind": "osdu:wks:reference-data.WordFormatType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -218,7 +218,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:UTF-32",
-      "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
+      "kind": "osdu:wks:reference-data.WordFormatType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -245,7 +245,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:UCS-2",
-      "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
+      "kind": "osdu:wks:reference-data.WordFormatType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -272,7 +272,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:NATIVE",
-      "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
+      "kind": "osdu:wks:reference-data.WordFormatType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -299,7 +299,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:FIXED_POINT_GAIN",
-      "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
+      "kind": "osdu:wks:reference-data.WordFormatType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -326,7 +326,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/WordFormatType:FIXED_POINT",
-      "kind": "osdu:wks:reference-data.WordFormatType.1.0.0",
+      "kind": "osdu:wks:reference-data.WordFormatType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

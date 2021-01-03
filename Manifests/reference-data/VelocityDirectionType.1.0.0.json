@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/VelocityDirectionType:Vertical",
-      "kind": "osdu:wks:reference-data.VelocityDirectionType.1.0.0",
+      "kind": "osdu:wks:reference-data.VelocityDirectionType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -28,7 +28,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/VelocityDirectionType:Dip-Azimuth",
-      "kind": "osdu:wks:reference-data.VelocityDirectionType.1.0.0",
+      "kind": "osdu:wks:reference-data.VelocityDirectionType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

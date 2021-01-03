@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:Stk",
-      "kind": "osdu:wks:reference-data.SeismicStackingType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicStackingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -29,7 +29,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:PartStk",
-      "kind": "osdu:wks:reference-data.SeismicStackingType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicStackingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -56,7 +56,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:OffStk",
-      "kind": "osdu:wks:reference-data.SeismicStackingType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicStackingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -83,7 +83,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:AngStk",
-      "kind": "osdu:wks:reference-data.SeismicStackingType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicStackingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -110,7 +110,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:AzmStk",
-      "kind": "osdu:wks:reference-data.SeismicStackingType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicStackingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -137,7 +137,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:DivStk",
-      "kind": "osdu:wks:reference-data.SeismicStackingType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicStackingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -164,7 +164,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicStackingType:MedStk",
-      "kind": "osdu:wks:reference-data.SeismicStackingType.1.0.0",
+      "kind": "osdu:wks:reference-data.SeismicStackingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
