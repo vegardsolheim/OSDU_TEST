@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/TubularComponentPinBoxType:BoxPin",
-      "kind": "osdu:wks:reference-data.TubularComponentPinBoxType.1.0.0",
+      "kind": "osdu:wks:reference-data.TubularComponentPinBoxType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -28,7 +28,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/TubularComponentPinBoxType:PinBox",
-      "kind": "osdu:wks:reference-data.TubularComponentPinBoxType.1.0.0",
+      "kind": "osdu:wks:reference-data.TubularComponentPinBoxType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -54,7 +54,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/TubularComponentPinBoxType:BoxBox",
-      "kind": "osdu:wks:reference-data.TubularComponentPinBoxType.1.0.0",
+      "kind": "osdu:wks:reference-data.TubularComponentPinBoxType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -80,7 +80,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/TubularComponentPinBoxType:PinPin",
-      "kind": "osdu:wks:reference-data.TubularComponentPinBoxType.1.0.0",
+      "kind": "osdu:wks:reference-data.TubularComponentPinBoxType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

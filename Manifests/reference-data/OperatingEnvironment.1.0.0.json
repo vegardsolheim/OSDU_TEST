@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/OperatingEnvironment:Onshore",
-      "kind": "osdu:wks:reference-data.OperatingEnvironment.1.0.0",
+      "kind": "osdu:wks:reference-data.OperatingEnvironment:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -30,7 +30,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OperatingEnvironment:Midshore",
-      "kind": "osdu:wks:reference-data.OperatingEnvironment.1.0.0",
+      "kind": "osdu:wks:reference-data.OperatingEnvironment:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -58,7 +58,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OperatingEnvironment:Offshore",
-      "kind": "osdu:wks:reference-data.OperatingEnvironment.1.0.0",
+      "kind": "osdu:wks:reference-data.OperatingEnvironment:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

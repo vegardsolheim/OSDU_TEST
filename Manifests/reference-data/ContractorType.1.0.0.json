@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/ContractorType:Record",
-      "kind": "osdu:wks:reference-data.ContractorType.1.0.0",
+      "kind": "osdu:wks:reference-data.ContractorType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -29,7 +29,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ContractorType:LineClear",
-      "kind": "osdu:wks:reference-data.ContractorType.1.0.0",
+      "kind": "osdu:wks:reference-data.ContractorType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -56,7 +56,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ContractorType:Position",
-      "kind": "osdu:wks:reference-data.ContractorType.1.0.0",
+      "kind": "osdu:wks:reference-data.ContractorType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -83,7 +83,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ContractorType:DataProc",
-      "kind": "osdu:wks:reference-data.ContractorType.1.0.0",
+      "kind": "osdu:wks:reference-data.ContractorType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

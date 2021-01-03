@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-license",
-      "kind": "osdu:wks:reference-data.OsduJsonExtensions.1.0.0",
+      "kind": "osdu:wks:reference-data.OsduJsonExtensions:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -29,7 +29,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-frame-of-reference",
-      "kind": "osdu:wks:reference-data.OsduJsonExtensions.1.0.0",
+      "kind": "osdu:wks:reference-data.OsduJsonExtensions:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -56,7 +56,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-is-derived",
-      "kind": "osdu:wks:reference-data.OsduJsonExtensions.1.0.0",
+      "kind": "osdu:wks:reference-data.OsduJsonExtensions:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -83,7 +83,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-skip-indexing",
-      "kind": "osdu:wks:reference-data.OsduJsonExtensions.1.0.0",
+      "kind": "osdu:wks:reference-data.OsduJsonExtensions:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -112,7 +112,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-review-status",
-      "kind": "osdu:wks:reference-data.OsduJsonExtensions.1.0.0",
+      "kind": "osdu:wks:reference-data.OsduJsonExtensions:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -141,7 +141,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-governance-model",
-      "kind": "osdu:wks:reference-data.OsduJsonExtensions.1.0.0",
+      "kind": "osdu:wks:reference-data.OsduJsonExtensions:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -170,7 +170,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-governance-authorities",
-      "kind": "osdu:wks:reference-data.OsduJsonExtensions.1.0.0",
+      "kind": "osdu:wks:reference-data.OsduJsonExtensions:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -199,7 +199,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-natural-key",
-      "kind": "osdu:wks:reference-data.OsduJsonExtensions.1.0.0",
+      "kind": "osdu:wks:reference-data.OsduJsonExtensions:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -228,7 +228,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-schema-source",
-      "kind": "osdu:wks:reference-data.OsduJsonExtensions.1.0.0",
+      "kind": "osdu:wks:reference-data.OsduJsonExtensions:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -257,7 +257,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-relationship",
-      "kind": "osdu:wks:reference-data.OsduJsonExtensions.1.0.0",
+      "kind": "osdu:wks:reference-data.OsduJsonExtensions:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -286,7 +286,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-inheriting-from-kind",
-      "kind": "osdu:wks:reference-data.OsduJsonExtensions.1.0.0",
+      "kind": "osdu:wks:reference-data.OsduJsonExtensions:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -315,7 +315,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-attribution-authority",
-      "kind": "osdu:wks:reference-data.OsduJsonExtensions.1.0.0",
+      "kind": "osdu:wks:reference-data.OsduJsonExtensions:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -344,7 +344,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-attribution-publication",
-      "kind": "osdu:wks:reference-data.OsduJsonExtensions.1.0.0",
+      "kind": "osdu:wks:reference-data.OsduJsonExtensions:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -373,7 +373,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-attribution-revision",
-      "kind": "osdu:wks:reference-data.OsduJsonExtensions.1.0.0",
+      "kind": "osdu:wks:reference-data.OsduJsonExtensions:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -402,7 +402,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OsduJsonExtensions:x-osdu-existing-standard",
-      "kind": "osdu:wks:reference-data.OsduJsonExtensions.1.0.0",
+      "kind": "osdu:wks:reference-data.OsduJsonExtensions:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

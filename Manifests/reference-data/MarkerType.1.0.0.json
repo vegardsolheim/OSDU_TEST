@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:BIOSTRATIGRAPHY",
-      "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
+      "kind": "osdu:wks:reference-data.MarkerType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -29,7 +29,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:CHRONOSTRATIGRAPHY",
-      "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
+      "kind": "osdu:wks:reference-data.MarkerType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -56,7 +56,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:LITHOSTRATIGRAPHY",
-      "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
+      "kind": "osdu:wks:reference-data.MarkerType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -83,7 +83,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:SEQUENCESTRATIGRAPHY",
-      "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
+      "kind": "osdu:wks:reference-data.MarkerType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -110,7 +110,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:SEISMIC",
-      "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
+      "kind": "osdu:wks:reference-data.MarkerType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -137,7 +137,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:Fluid Stratigraphy",
-      "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
+      "kind": "osdu:wks:reference-data.MarkerType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -164,7 +164,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MarkerType:Magnetostratigraphic",
-      "kind": "osdu:wks:reference-data.MarkerType.1.0.0",
+      "kind": "osdu:wks:reference-data.MarkerType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

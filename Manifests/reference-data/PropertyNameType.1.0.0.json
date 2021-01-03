@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/PropertyNameType:V0",
-      "kind": "osdu:wks:reference-data.PropertyNameType.1.0.0",
+      "kind": "osdu:wks:reference-data.PropertyNameType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -28,7 +28,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PropertyNameType:Vnmo",
-      "kind": "osdu:wks:reference-data.PropertyNameType.1.0.0",
+      "kind": "osdu:wks:reference-data.PropertyNameType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -54,7 +54,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PropertyNameType:Vp",
-      "kind": "osdu:wks:reference-data.PropertyNameType.1.0.0",
+      "kind": "osdu:wks:reference-data.PropertyNameType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -80,7 +80,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PropertyNameType:Vs",
-      "kind": "osdu:wks:reference-data.PropertyNameType.1.0.0",
+      "kind": "osdu:wks:reference-data.PropertyNameType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -106,7 +106,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PropertyNameType:Delta",
-      "kind": "osdu:wks:reference-data.PropertyNameType.1.0.0",
+      "kind": "osdu:wks:reference-data.PropertyNameType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -132,7 +132,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PropertyNameType:Eta",
-      "kind": "osdu:wks:reference-data.PropertyNameType.1.0.0",
+      "kind": "osdu:wks:reference-data.PropertyNameType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -158,7 +158,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PropertyNameType:Epsilon",
-      "kind": "osdu:wks:reference-data.PropertyNameType.1.0.0",
+      "kind": "osdu:wks:reference-data.PropertyNameType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

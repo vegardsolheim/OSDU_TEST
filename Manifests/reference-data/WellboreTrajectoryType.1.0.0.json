@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/WellboreTrajectoryType:Vertical",
-      "kind": "osdu:wks:reference-data.WellboreTrajectoryType.1.0.0",
+      "kind": "osdu:wks:reference-data.WellboreTrajectoryType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -30,7 +30,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/WellboreTrajectoryType:Directional",
-      "kind": "osdu:wks:reference-data.WellboreTrajectoryType.1.0.0",
+      "kind": "osdu:wks:reference-data.WellboreTrajectoryType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -58,7 +58,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/WellboreTrajectoryType:Horizontal",
-      "kind": "osdu:wks:reference-data.WellboreTrajectoryType.1.0.0",
+      "kind": "osdu:wks:reference-data.WellboreTrajectoryType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

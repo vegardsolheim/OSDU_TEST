@@ -380,8 +380,9 @@ class ManifestGenerator(object):
         return result
 
     @staticmethod
-    def __create_manifest_record(kind: str, identity: str, data: dict, date: datetime, path: str, sha: str) -> dict:
+    def __create_manifest_record(entity: str, identity: str, data: dict, date: datetime, path: str, sha: str) -> dict:
         # date is not used - Storage will record the actual record creation/version dates
+        kind = entity.replace('.', ':', 1)
         manifest = {
             'id': identity,
             'kind': '{}:reference-data.{}'.format(Constants.SCHEMA_AUTHORITY_SOURCE, kind),

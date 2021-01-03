@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/WellInterestType:Operated",
-      "kind": "osdu:wks:reference-data.WellInterestType.1.0.0",
+      "kind": "osdu:wks:reference-data.WellInterestType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -30,7 +30,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/WellInterestType:Non Operated Joint Venture",
-      "kind": "osdu:wks:reference-data.WellInterestType.1.0.0",
+      "kind": "osdu:wks:reference-data.WellInterestType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -58,7 +58,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/WellInterestType:Competitor",
-      "kind": "osdu:wks:reference-data.WellInterestType.1.0.0",
+      "kind": "osdu:wks:reference-data.WellInterestType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

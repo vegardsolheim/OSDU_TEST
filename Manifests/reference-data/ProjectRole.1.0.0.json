@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectRole:ProjMgr",
-      "kind": "osdu:wks:reference-data.ProjectRole.1.0.0",
+      "kind": "osdu:wks:reference-data.ProjectRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -29,7 +29,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectRole:PartyChief",
-      "kind": "osdu:wks:reference-data.ProjectRole.1.0.0",
+      "kind": "osdu:wks:reference-data.ProjectRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -56,7 +56,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectRole:ClientRep",
-      "kind": "osdu:wks:reference-data.ProjectRole.1.0.0",
+      "kind": "osdu:wks:reference-data.ProjectRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -83,7 +83,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectRole:SnrObs",
-      "kind": "osdu:wks:reference-data.ProjectRole.1.0.0",
+      "kind": "osdu:wks:reference-data.ProjectRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

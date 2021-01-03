@@ -2,7 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/StringClass:Drilling",
-      "kind": "osdu:wks:reference-data.StringClass.1.0.0",
+      "kind": "osdu:wks:reference-data.StringClass:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -28,7 +28,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/StringClass:Protective",
-      "kind": "osdu:wks:reference-data.StringClass.1.0.0",
+      "kind": "osdu:wks:reference-data.StringClass:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -54,7 +54,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/StringClass:Production",
-      "kind": "osdu:wks:reference-data.StringClass.1.0.0",
+      "kind": "osdu:wks:reference-data.StringClass:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -80,7 +80,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/StringClass:Tubing",
-      "kind": "osdu:wks:reference-data.StringClass.1.0.0",
+      "kind": "osdu:wks:reference-data.StringClass:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -106,7 +106,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/StringClass:Conductor",
-      "kind": "osdu:wks:reference-data.StringClass.1.0.0",
+      "kind": "osdu:wks:reference-data.StringClass:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -132,7 +132,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/StringClass:Surface",
-      "kind": "osdu:wks:reference-data.StringClass.1.0.0",
+      "kind": "osdu:wks:reference-data.StringClass:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -158,7 +158,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/StringClass:Intermediate",
-      "kind": "osdu:wks:reference-data.StringClass.1.0.0",
+      "kind": "osdu:wks:reference-data.StringClass:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
