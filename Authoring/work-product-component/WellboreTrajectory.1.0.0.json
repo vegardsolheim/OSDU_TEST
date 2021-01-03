@@ -121,7 +121,7 @@
         "WellboreID",
         "TopDepthMeasuredDepth",
         "BaseDepthMeasuredDepth",
-        "VerticalMeasurementID"
+        "VerticalMeasurement"
       ]
     }
   ]
