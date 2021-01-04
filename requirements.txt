@@ -2,3 +2,4 @@ jsonschema
 openpyxl
 pyspellchecker
 parse
+XlsxWriter

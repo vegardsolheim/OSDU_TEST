@@ -15,6 +15,7 @@ from spellchecker import SpellChecker  # this is weird but the package is called
 
 class Constants(object):
     JSON_EXTENSION = '.json'
+    EXCEL_EXTENSION = '.xlsx'
     UTF8 = 'utf-8'
     SCHEMA_ROOT = os.path.abspath(os.path.dirname(__file__))
     TEMPLATE = 'Template.json'
@@ -25,12 +26,12 @@ class Constants(object):
     PROPOSALS_FOLDER = ['Proposals']
     MANIFESTS_FOLDER = ['Manifests']
     REFERENCE_VALUES_REPO = os.getenv('REFERENCE_VALUES_REPO')
+    PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
     ER_FOLDER = ['E-R']
     DIAGRAMS_FOLDER = '_diagrams'
     RESOURCES = 'SystemProperties.json'
     LICENSE_TEXT = 'License.txt'
     LICENSE_KEY = 'x-osdu-license'
-    SYS_GROUP_TYPE = 'groupType'  # system property tag
     SYS_ID = 'id'
     SYS_KIND = 'kind'
     SYS_DATA = 'data'
@@ -44,12 +45,16 @@ class Constants(object):
         'data-collection',
         'file',
         'type',
-        'nested'
+        'nested',
+        'nested-allOf'
     ]
     NO_SYSTEM_PROPERTIES_GROUP_TYPES = ['abstract', 'manifest', 'data-collection']  # they are NOT group-types!
     ABSTRACT_ANY_RECORD = 'AbstractAnyRecord'
     REFERENCE_DATA_GROUP_TYPE = GROUP_TYPES[3]  # watch that reference-data stays
+    TYPE_GROUP_TYPE = GROUP_TYPES[6]
     NESTED = GROUP_TYPES[7]  # watch that nested stays
+    NESTED_ALL_OF = GROUP_TYPES[8]  # watch that nested stays
+    NESTED_OPTIONS = [NESTED, NESTED_ALL_OF]
     ANY_OBJECT = 'AnyObject'
     ANY_GROUP = 'any-group-type'
     EMPTY_OBJECT = {'type': 'object'}
@@ -78,6 +83,10 @@ class Constants(object):
     REQUIRED = 'required'
     TITLE = 'title'
     DESCRIPTION = 'description'
+    ENUM = 'enum'
+    STRING_FORMATS = ['date-time', 'date', 'time', 'email', 'idn-email', 'hostname', 'idn-hostname', 'ipv4', 'ipv6',
+                      'uri', 'uri-reference', 'iri', 'iri-reference', 'uri-template', 'json-pointer',
+                      'relative-json-pointer', 'regex']
     HASH_DEFINITIONS = '#/definitions/'
     # special group-type
     ABSTRACT = 'abstract'
@@ -120,6 +129,10 @@ class Constants(object):
     OSDU_DERIVED_TAG = 'x-osdu-is-derived'
     OSDU_SKIP_INDEXING_TAG = 'x-osdu-skip-indexing'
     OSDU_REVIEW_STATUS = 'x-osdu-review-status'
+    OSDU_ATTRIBUTION_AUTHORITY = 'x-osdu-attribution-authority'
+    OSDU_ATTRIBUTION_PUBLICATION = 'x-osdu-attribution-publication'
+    OSDU_ATTRIBUTION_REVISION = 'x-osdu-attribution-revision'
+    OSDU_EXISTING_STANDARD = 'x-osdu-existing-standard'
     X_GOVERNANCE_MODEL = 'x-osdu-governance-model'
     X_GOVERNANCE_AUTHORITIES = 'x-osdu-governance-authorities'
     X_NATURAL_KEY = 'x-osdu-natural-key'
@@ -411,7 +424,7 @@ class Logger(object):
     @staticmethod
     def error_abort(error_message: str):
         Logger.log_error_or_warning(error_message)
-        Logger.report()
+        Logger.report(False)
         exit(-1)
 
 
@@ -511,7 +524,7 @@ class ExcelProposalParser(object):
     HDR_GOV_AUTHORITIES = 6
     HDR_PRP = ['Name', 'Title', 'Description', 'Type', 'Format', 'Constant', 'Example', 'Referenced Object',
                'RO Version', 'RO Group Type', 'Is Required?', 'Is Derived?', 'Is Indexed?', 'State', 'Action',
-               'Frame of Reference']
+               'Frame of Reference', 'Authority', 'Publication', 'Revision', 'Existing Standard']
     HDR_PRP_NAM = 0
     HDR_PRP_TIT = 1
     HDR_PRP_DSC = 2
@@ -528,14 +541,19 @@ class ExcelProposalParser(object):
     HDR_PRP_STS = 13
     HDR_PRP_ACT = 14
     HDR_PRP_FOR = 15
+    HDR_PRP_ATA = 16
+    HDR_PRP_ATP = 17
+    HDR_PRP_ATR = 18
+    HDR_PRP_EST = 19
     STATE = HDR_PRP[HDR_PRP_STS]
     ACTION = HDR_PRP[HDR_PRP_ACT]
     PRIMITIVES = ['object', 'string', 'number', 'integer', 'boolean', 'const']
     VALIDATION_SHEET = 'Validation'
-    PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
+    PROPOSAL_TEMPLATE = Constants.PROPOSAL_TEMPLATE
 
-    def __init__(self, spell_checker: OsduSpellChecker):
+    def __init__(self, spell_checker: OsduSpellChecker, parse_all=False):
         self.spell = spell_checker
+        self.parse_all = parse_all
         self.current_workbook = ''
         self.schema = dict()
         self.array_prp = None
@@ -544,10 +562,28 @@ class ExcelProposalParser(object):
         self.pps = None  # proposed property sheet, parsed
         all_files = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT, search_expression='*.xlsx')
         for file in all_files:
-            if not os.path.basename(file).startswith('~') and self.PROPOSAL_TEMPLATE not in file:
+            if self.__parse_this_workbook(file):
                 self.__parse_one_proposal_file(file)
         self.__fix_un_versioned_references()
         self.spell.export()
+
+    def __parse_this_workbook(self, file: str) -> bool:
+        """This is a simplistic optimisation: compare the last modified timestamps, if workbook is younger, re-parse"""
+        parse_it = False
+        if not os.path.basename(file).startswith('~') and self.PROPOSAL_TEMPLATE not in file:
+            base_name = os.path.basename(file).replace(Constants.EXCEL_EXTENSION, Constants.JSON_EXTENSION)
+            target = Utility.get_authoring_path(base_name, False)
+            if self.parse_all:
+                parse_it = True
+            elif target is not None and os.path.isfile(target):
+                lm_js = os.path.getmtime(target)
+                lm_wb = os.path.getmtime(file)
+                parse_it = lm_wb > lm_js
+                if not parse_it:
+                    print('Skipped {} (up to date)'.format(os.path.basename(file)))
+            else:
+                parse_it = True
+        return parse_it
 
     def __parse_one_proposal_file(self, file: str):
         self.current_workbook = os.path.basename(file)
@@ -645,11 +681,34 @@ class ExcelProposalParser(object):
                 prp[proposal.name] = schema
         return required
 
-    def import_from_sheet(self, prp_dict: dict, rfo: str):
+    def import_from_sheet(self, prp_dict: dict, rfo: str, is_all_of: bool):
         if rfo in self.named_objects:
             pps = self.named_objects[rfo]
-            for p in pps.properties:
-                self.__add_nested_member(p, prp_dict)
+            title = pps.header_obj_values.get(self.HDR_OBJ[self.HDR_TITLE])
+            if title and len(title) > 0 and Constants.TITLE not in prp_dict:
+                prp_dict[Constants.TITLE] = title
+            description = pps.header_obj_values.get(self.HDR_OBJ[self.HDR_DESCRIPTION])
+            if description and len(description) > 0 and Constants.DESCRIPTION not in prp_dict:
+                prp_dict[Constants.DESCRIPTION] = description
+            if is_all_of:
+                self.__import_all_of_from_sheet(prp_dict, pps)
+            else:
+                for p in pps.properties:
+                    self.__add_nested_member(p, prp_dict)
+
+    def __import_all_of_from_sheet(self, prp_dict, pps):
+        d = {Constants.TYPE: Constants.OBJECT}
+        prp_dict[Constants.ALL_OF].append(d)
+        for p in pps.properties:
+            all_of = False
+            if p[self.HDR_PRP[self.HDR_PRP_NAM]] == Constants.ALL_OF:
+                all_of = True
+                d = {Constants.TYPE: Constants.OBJECT}
+            self.__add_nested_member(p, d)
+            if all_of:
+                fragment = d.get(Constants.PROPERTIES, dict()).get(Constants.ALL_OF)
+                if len(fragment) > 0:
+                    prp_dict[Constants.ALL_OF].append(fragment)
 
     def __add_nested_member(self, p, prp_dict):
         self.spell.context = self.current_workbook
@@ -716,13 +775,8 @@ class ExcelProposalParser(object):
         if gov_authorities is None or not isinstance(gov_authorities, str):
             self.schema = self.__delete_schema_key(self.schema, Constants.X_GOVERNANCE_AUTHORITIES)
         else:
-            authorities = list()
             org_codes = gov_authorities.split(Constants.WORKBOOK_ARRAY_SEPARATOR)
-            for org in org_codes:
-                authorities.append('{}:{}/Organisation:{}'.format(Constants.DEFAULT_SRN_NAMESPACE,
-                                                                  Constants.REFERENCE_DATA_GROUP_TYPE,
-                                                                  org))
-            self.schema[Constants.X_GOVERNANCE_AUTHORITIES] = authorities
+            self.schema[Constants.X_GOVERNANCE_AUTHORITIES] = org_codes
 
     @staticmethod
     def __delete_schema_key(schema: dict, key: str) -> dict:
@@ -889,8 +943,14 @@ class ProposalSheet(object):
                 'Not all property headers found. Expected: {}'.format(', '.join(ExcelProposalParser.HDR_PRP)))
         if len(message) == 0:
             message = self.__assert_header_consistency(message)
+            abort = False
+        else:
+            abort = True
         if len(message) > 0:
-            Logger.error_abort('\n'.join(message))
+            if abort:
+                Logger.error_abort('\n'.join(message))
+            else:
+                Logger.log_error_or_warning('\n'.join(message))
 
     def __assert_header_consistency(self, message):
         self.entity_type = self.header_obj_values.get(ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_ENTITY_TYPE],
@@ -911,7 +971,7 @@ class ProposalSheet(object):
             if sheet_group_type.split('/')[0] != self.group_type:
                 message.append('Inconsistent group-type in file path and Group Type cell')
         elif self.header_obj_values.get(ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_GROUP_TYPE],
-                                        'None') != 'nested':
+                                        'None') not in Constants.NESTED_OPTIONS:
             message.append(
                 'Unexpected group-type "{}", expected "nested" '
                 'because the sheet name does not contain a semantic version number.'.format(
@@ -926,8 +986,11 @@ class ProposalRecord(object):
         self.prp = prp
         self.title = self.__set_string(ExcelProposalParser.HDR_PRP_TIT)
         self.name = self.__set_string(ExcelProposalParser.HDR_PRP_NAM)
-        if self.name is None:
-            Logger.error_abort('Error: empty property name.')
+        if self.name is None or not isinstance(self.name, str):
+            if self.name == 0:
+                Logger.error_abort('Error: workbook with unevaluated formulas: open in Excel and save the file.')
+            else:
+                Logger.error_abort('Error: empty property name.')
         self.type = self.__set_string(ExcelProposalParser.HDR_PRP_TYP, 'none').lower()
         self.description = self.__set_string(ExcelProposalParser.HDR_PRP_DSC)
         self.example = self.__set_string(ExcelProposalParser.HDR_PRP_EXP)
@@ -941,7 +1004,11 @@ class ProposalRecord(object):
         self.is_derived = self.__set_boolean(ExcelProposalParser.HDR_PRP_DRV)
         self.format = self.__set_string(ExcelProposalParser.HDR_PRP_FMT)
         self.is_indexed = self.__set_boolean(ExcelProposalParser.HDR_PRP_IDX, True)
-        self.frame_of_reference = self.__set_string(ExcelProposalParser.HDR_PRP_FOR, None)
+        self.frame_of_reference = self.__set_string(ExcelProposalParser.HDR_PRP_FOR)
+        self.attribution_authority = self.__set_string(ExcelProposalParser.HDR_PRP_ATA)
+        self.attribution_publication = self.__set_string(ExcelProposalParser.HDR_PRP_ATP)
+        self.attribution_revision = self.__set_string(ExcelProposalParser.HDR_PRP_ATR)
+        self.existing_standard = self.__set_string(ExcelProposalParser.HDR_PRP_EST)
         if self.__set_boolean(ExcelProposalParser.HDR_PRP_REQ):
             self.required = [self.name]
         else:
@@ -985,6 +1052,8 @@ class ProposalRecord(object):
             self.__set_record_json_schema_properties(prp_dict)
             if self.referenced_obj_group_type == Constants.NESTED:
                 self.__add_nested_structure(excel_proposal_parser, prp_dict)
+            elif self.referenced_obj_group_type == Constants.NESTED_ALL_OF:
+                self.__add_nested_structure(excel_proposal_parser, prp_dict, True)
             else:
                 if self.type == Constants.ARRAY:
                     if self.referenced_obj in ExcelProposalParser.PRIMITIVES:
@@ -996,13 +1065,16 @@ class ProposalRecord(object):
                     self.create_pattern_or_dollar_ref(schema=prp_dict)
             return self.required
 
-    def __add_nested_structure(self, excel_proposal_parser: ExcelProposalParser, prp_dict: dict):
+    def __add_nested_structure(self, excel_proposal_parser: ExcelProposalParser, prp_dict: dict, is_all_of=False):
         target = prp_dict
         if self.type == Constants.ARRAY:
             prp_dict[Constants.TYPE] = self.type
-            prp_dict[Constants.ITEMS] = {Constants.TYPE: Constants.OBJECT}
+            if is_all_of:
+                prp_dict[Constants.ITEMS] = {Constants.ALL_OF: []}
+            else:
+                prp_dict[Constants.ITEMS] = {Constants.TYPE: Constants.OBJECT}
             target = prp_dict[Constants.ITEMS]
-        excel_proposal_parser.import_from_sheet(target, self.referenced_obj)
+        excel_proposal_parser.import_from_sheet(target, self.referenced_obj, is_all_of)
 
     def __is_dollar_ref(self) -> bool:
         return self.referenced_obj_group_type == Constants.ABSTRACT
@@ -1025,14 +1097,40 @@ class ProposalRecord(object):
         self.set_record_decorations(prp_dict)
 
     def set_record_decorations(self, prp_dict: dict):
-        if self.example:
-            prp_dict[Constants.EXAMPLE] = self.example
+        if self.format in Constants.STRING_FORMATS or \
+                (isinstance(self.format, str) and self.format.startswith('int')):  # not pure JSON
+            prp_dict[Constants.FORMAT] = self.format
+        if self.example is not None:
+            self.__example_or_enum(prp_dict)
         if self.is_derived:
             prp_dict[Constants.OSDU_DERIVED_TAG] = True
         if not self.is_indexed:
             prp_dict[Constants.OSDU_SKIP_INDEXING_TAG] = True
         if self.frame_of_reference:
             prp_dict[Constants.OSDU_FOR_TAG] = self.frame_of_reference
+        if self.attribution_authority:
+            prp_dict[Constants.OSDU_ATTRIBUTION_AUTHORITY] = self.attribution_authority
+        if self.attribution_publication:
+            prp_dict[Constants.OSDU_ATTRIBUTION_PUBLICATION] = self.attribution_publication
+        if self.attribution_revision:
+            prp_dict[Constants.OSDU_ATTRIBUTION_REVISION] = self.attribution_revision
+        if self.existing_standard:
+            prp_dict[Constants.OSDU_EXISTING_STANDARD] = self.existing_standard
+
+    def __example_or_enum(self, prp_dict: dict):
+        example = self.example
+        typ = prp_dict.get(Constants.TYPE, 'string')
+        if isinstance(example, str):
+            if example.startswith(Constants.ENUM + ':'):  # exception for enum
+                ens = example[5:].split('|')
+                prp_dict[Constants.ENUM] = ens
+                return
+            elif typ != Constants.STRING:  # PersistableReference strings must stay string!
+                try:
+                    example = json.loads(self.example, encoding=Constants.UTF8)
+                except Exception:
+                    example = self.example  # keep unchanged
+        prp_dict[Constants.EXAMPLE] = example
 
     def create_pattern_or_dollar_ref(self, n=None, p=None, prp=None, schema=None):
         if schema is None:
@@ -1084,11 +1182,14 @@ class OsduSchemaComposer(object):
         parser.add_argument('-speculative', action='store_true',
                             help='Create speculative schema definitions from proposals, independent of review status.',
                             default=False)
+        parser.add_argument('-force', action='store_true',
+                            help='Force the re-parsing of all proposal workbooks, independent of timestamps.',
+                            default=False)
         arguments = parser.parse_args()
         # create schema properties independent of review state?
         Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION = arguments.speculative
         self.spell = OsduSpellChecker()
-        ExcelProposalParser(self.spell)
+        ExcelProposalParser(self.spell, arguments.force)
         self.assert_file_name_uniqueness()
         self.entity_dependencies = dict()
         self.example_matches = self.__get_fixed_example_matches()
@@ -1126,6 +1227,7 @@ class OsduSchemaComposer(object):
                     self.__add_resources()
                     self.__merge_data()
                 self.__test_patterns()
+                self.__test_uom_hints()
                 self.__check_spelling()
                 self.__decorate_relationships(self.schema)
                 os.makedirs(os.path.dirname(target), exist_ok=True)
@@ -1168,7 +1270,7 @@ class OsduSchemaComposer(object):
                 self.type_repo[entity] = target
 
     def __save_type_repo(self):
-        if Constants.REFERENCE_VALUES_REPO is None:
+        if Constants.REFERENCE_VALUES_REPO is None or self.do_one:
             return
         grp_type_constant = 'GroupType'
         type_version = pathlib.Path(self.type_repo.get('Type', '')).as_posix().split('/')[-1].replace(
@@ -1204,7 +1306,7 @@ class OsduSchemaComposer(object):
             self.__customize_type_record(schema, data_record, governance_model, governance_authorities)
             manifest = self.__make_manifest(data_record, record_kind)
             self.type_manifests.append(manifest)
-        path = os.path.join(Constants.REFERENCE_VALUES_REPO, *Constants.MANIFESTS_FOLDER, Constants.GROUP_TYPES[-2],
+        path = os.path.join(Constants.REFERENCE_VALUES_REPO, *Constants.MANIFESTS_FOLDER, Constants.TYPE_GROUP_TYPE,
                             Constants.TYPE_MANIFESTS.format(type_version))
         # provide a decent sorting in the array by group-type and name
         self.type_manifests = sorted(self.type_manifests,
@@ -1309,7 +1411,6 @@ class OsduSchemaComposer(object):
         manifest = {
             Constants.SYS_ID: type_id,
             Constants.SYS_KIND: record_kind,
-            Constants.SYS_GROUP_TYPE: 'type',  # fixed to type
             Constants.SYS_ACL: {'owners': [Constants.DATA_OWNERS_GROUP], 'viewers': [Constants.DATA_VIEWERS_GROUP]},
             Constants.SYS_LEGAL: {'legaltags': Constants.LEGAL_TAGS,
                                   'otherRelevantDataCountries': Constants.OTHER_RELEVANT_COUNTRIES
@@ -1564,6 +1665,30 @@ class OsduSchemaComposer(object):
             if n_mismatches == 0 or n_matches == 0:
                 Logger.log_error_or_warning('Warning: no examples matching this pattern: {}'.format(pattern))
 
+    def __test_uom_hints(self):
+        uom_hints = {Constants.PROPERTIES: list(), 'unitReferences': list()}
+        self.__find_uom_hints(self.schema, '', uom_hints)
+        for uom_spec in uom_hints['unitReferences']:
+            for prp, uom in uom_spec.items():
+                found = self.__search_referenced_uom_property(prp, uom, uom_hints[Constants.PROPERTIES])
+                if not found:
+                    Logger.log_error_or_warning(
+                        'Error: {} has "{}" with UOM_via_property, which refers to property "{}", '
+                        'which is not found in the schema.'.format(self.entity_info.entity_type,
+                                                                   prp.split('.')[-1], uom))
+
+    def __search_referenced_uom_property(self, prp, uom, property_candidates):
+        found = False
+        for p in property_candidates:
+            if p.endswith(uom):
+                double_check = prp.replace(prp.split('.')[-1], uom) == p
+                if not double_check:
+                    Logger.log_error_or_warning(
+                        'Warning: {}: UOM_via_property reference not same level for "{}" "{}". '
+                        'The normalizer may not support that.'.format(self.entity_info.entity_type, prp, p))
+                found = True
+        return found
+
     def __check_spelling(self):
         self.spell.context = '{}/{}.{}.{}.{}'.format(self.entity_info.group_type, self.entity_info.entity_type,
                                                      self.entity_info.major_version, self.entity_info.minor_version,
@@ -1600,6 +1725,37 @@ class OsduSchemaComposer(object):
         elif isinstance(schema, list):
             for item in schema:
                 OsduSchemaComposer.__find_patterns(item, patterns)
+
+    @staticmethod
+    def __find_uom_hints(schema, cumulative_key: str, uom_hints):
+        if isinstance(schema, dict):
+            OsduSchemaComposer.__find_uom_hints_in_dict(schema, cumulative_key, uom_hints)
+        elif isinstance(schema, list):
+            for item in schema:
+                OsduSchemaComposer.__find_uom_hints(item, cumulative_key, uom_hints)
+
+    @staticmethod
+    def __find_uom_hints_in_dict(schema: dict, cumulative_key: str, uom_hints: dict):
+        if Constants.OSDU_FOR_TAG in schema:
+            uom_hint = schema[Constants.OSDU_FOR_TAG]
+            if uom_hint.startswith('UOM_via_property'):
+                uom_hint = uom_hint.split(':')[-1]
+                element = {cumulative_key: uom_hint}
+                uom_hints['unitReferences'].append(element)
+        else:
+            for key, value in schema.items():
+                k = cumulative_key + '.' + key
+                if OsduSchemaComposer.__is_a_relation_candidate(value):
+                    uom_hints[Constants.PROPERTIES].append(k)
+                OsduSchemaComposer.__find_uom_hints(value, k, uom_hints)
+
+    @staticmethod
+    def __is_a_relation_candidate(schema) -> bool:
+        if isinstance(schema, dict):
+            p_type = schema.get(Constants.TYPE)
+            if p_type and p_type == Constants.STRING:
+                return True
+        return False
 
     @staticmethod
     def __get_fixed_example_matches():
@@ -1810,7 +1966,6 @@ class OsduSchemaComposer(object):
             pattern = pattern[1:len(pattern) - 1]
             pattern = '^{}{})$'.format(Constants.SURROGATE_KEY, pattern)
             target[Constants.PATTERN] = pattern
-            print(pattern)
 
     def __copy_properties_block(self, authoring_schema):
         data = authoring_schema.get(Constants.PROPERTIES, dict())

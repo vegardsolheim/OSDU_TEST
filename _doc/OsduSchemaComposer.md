@@ -45,7 +45,8 @@ optional arguments:
                 same name); no argument: generate all schemas
   -speculative  Create speculative schema definitions from proposals,
                 independent of review status.
-
+  -force        Force the re-parsing of all proposal workbooks, independent of
+                timestamps.
 ```
 
 ### Error messages
@@ -60,6 +61,8 @@ Unexpected schema error: {error} | Abort: Expected dictionary key not present; t
 Error: Invalid version {entity} for schema in {path}. {error} | Abort: version could not be decoded from the file name
 Invalid entity type schema in {path}. | Abort: The `$id` is missing or the schema is not a JSON dictionary. The path is given.
 Error: entities must not exist in multiple folders. | Abort: An entity with same name is found in different group-type folders.
+Error: workbook with unevaluated formulas: open in Excel and save the file. | Abort: the proposal workbook contains unevaluated formulas. To fix, open the workbook in Excel and save it in place. This evaluates the formulas and makes the data parsable.
+Error: empty property name. | Abort: a property name is empty, which is not allowed.
 **Non Fatal Errors or Warnings** | 
 Warning: the workbook {path} does not contain the (hidden) {validation} sheet. | The workbook does not contain the required 'Validation' sheet containing the values to validate against.
 Warning {workbook}: no schema version defined for {entity} | Missing schema version.
@@ -73,7 +76,10 @@ Warning: inconsistent entity name in $id ({id}) and file name ({file}). The gene
 Warning: inconsistent group name in $id ({id}) and file name({file}). The generated schema will use the file name derived group. | As explained.
 Warning: The title property is missing in the schema: {entity} | Missing title.
 Warning: The entity's description is missing: {entity} | Missing description.
-Error: {entity} in {file-paths} | The same entity name/version exists in multiple group-type folders.
+Error: {entity} in {file-paths} | The same entity name/version exists in multiple group-type folders. This is not recommended.
+Error: VelocityModeling has "RecordLength" with UOM_via_property, which refers to property "SeismicDomainUoM", which is not found in the schema. | The `UOM_via_property:SomeOtherProperty` refers to another property with name SomeOtherProperty - but this property is not defined in the schema.
+Warning: VelocityModeling: UOM_via_property reference not same level for "{}" "{}". The normalizer may not support that. | The `UOM_via_property:SomeOtherProperty` _should_ refer to s sibling of the current property. The Normalizer many not know how to navigate to the property. Up to now such complex UnitOfMeasure references have been avoided. 
+
 
 # Schema Composition Sequence
 ![Successful sequence diagram for the script](OsduSchemaComposer.png) 
