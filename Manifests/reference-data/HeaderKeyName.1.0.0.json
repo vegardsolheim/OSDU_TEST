@@ -2,8 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:CMPX",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -13,15 +12,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "CMPX",
@@ -32,8 +29,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:CMPY",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -43,15 +39,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "CMPY",
@@ -62,8 +56,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:SRCX",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -73,15 +66,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "SRCX",
@@ -92,8 +83,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:SRCY",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -103,15 +93,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "SRCY",
@@ -122,8 +110,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:RECX",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -133,15 +120,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "RECX",
@@ -152,8 +137,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:RECY",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -163,15 +147,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "RECY",
@@ -182,8 +164,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:CMP",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -193,15 +174,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "CMP",
@@ -212,8 +191,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:SP",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -223,15 +201,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "SP",
@@ -242,8 +218,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:INLINE",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -253,15 +228,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "INLINE",
@@ -272,8 +245,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:CROSSLINE",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -283,15 +255,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "CROSSLINE",
@@ -302,8 +272,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:XYSCALAR",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -313,15 +282,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "XYSCALAR",
@@ -332,8 +299,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:ZSCALAR",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -343,15 +309,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "ZSCALAR",
@@ -362,8 +326,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:SPSCALAR",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -373,15 +336,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "SPSCALAR",
@@ -392,8 +353,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:NSAMP",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -403,15 +363,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "NSAMP",
@@ -422,8 +380,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:SAMPINT",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -433,15 +390,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "SAMPINT",
@@ -452,8 +407,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:STARTTIME",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -463,15 +417,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "STARTTIME",
@@ -482,8 +434,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:TIMEDATUM",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -493,15 +444,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "TIMEDATUM",
@@ -512,8 +461,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:RECELEV",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -523,15 +471,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "RECELEV",
@@ -542,8 +488,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:SRCELEV",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -553,15 +498,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "SRCELEV",
@@ -572,8 +515,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:SRCZ",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -583,15 +525,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "SRCZ",
@@ -602,8 +542,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:RECWATERZ",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -613,15 +552,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "RECWATERZ",
@@ -632,8 +569,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:SRCWATERZ",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -643,15 +579,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "SRCWATERZ",
@@ -662,8 +596,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:DATUMELEVSRC",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -673,15 +606,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "DATUMELEVSRC",
@@ -692,8 +623,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/HeaderKeyName:DATUMELEVREC",
-      "kind": "osdu:wks:reference-data.HeaderKeyName.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -703,15 +633,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "DATUMELEVREC",

@@ -2,8 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectRole:ProjMgr",
-      "kind": "osdu:wks:reference-data.ProjectRole.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.ProjectRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -13,15 +12,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-29T18:29:35Z",
-      "resourceVersionCreationDateTime": "2020-09-29T18:29:35Z",
       "source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.",
       "data": {
         "Name": "Project Manager",
@@ -32,8 +29,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectRole:PartyChief",
-      "kind": "osdu:wks:reference-data.ProjectRole.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.ProjectRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -43,15 +39,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-29T18:29:35Z",
-      "resourceVersionCreationDateTime": "2020-09-29T18:29:35Z",
       "source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.",
       "data": {
         "Name": "Party Chief",
@@ -62,8 +56,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectRole:ClientRep",
-      "kind": "osdu:wks:reference-data.ProjectRole.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.ProjectRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -73,15 +66,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-29T18:29:35Z",
-      "resourceVersionCreationDateTime": "2020-09-29T18:29:35Z",
       "source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.",
       "data": {
         "Name": "Client Representative",
@@ -92,8 +83,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ProjectRole:SnrObs",
-      "kind": "osdu:wks:reference-data.ProjectRole.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.ProjectRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -103,15 +93,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-29T18:29:35Z",
-      "resourceVersionCreationDateTime": "2020-09-29T18:29:35Z",
       "source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.",
       "data": {
         "Name": "Senior Observer",

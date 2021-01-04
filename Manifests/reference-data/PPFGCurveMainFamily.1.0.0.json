@@ -2,8 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Pore Pressure",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -13,15 +12,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Pore Pressure",
@@ -33,8 +30,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Formation Pressure",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -44,15 +40,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Formation Pressure",
@@ -64,8 +58,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Fracture Pressure",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -75,15 +68,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Fracture Pressure",
@@ -95,8 +86,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Stress",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -106,15 +96,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Stress",
@@ -126,8 +114,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Effective Stress",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -137,15 +124,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Effective Stress",
@@ -157,8 +142,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Overpressure",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -168,15 +152,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Overpressure",
@@ -188,8 +170,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Pore Pressure Gradient",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -199,15 +180,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Pore Pressure Gradient",
@@ -219,8 +198,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Formation Pressure Gradient",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -230,15 +208,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Formation Pressure Gradient",
@@ -250,8 +226,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Fracture Pressure Gradient",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -261,15 +236,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Fracture Pressure Gradient",
@@ -281,8 +254,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Stress Gradient",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -292,15 +264,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Stress Gradient",
@@ -312,8 +282,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Effective Stress Gradient",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -323,15 +292,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Effective Stress Gradient",
@@ -343,8 +310,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Overpressure Gradient",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -354,15 +320,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Overpressure Gradient",
@@ -374,8 +338,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Compaction Trendline",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -385,15 +348,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Compaction Trendline",
@@ -405,8 +366,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Transform Model Parameter",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -416,15 +376,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Transform Model Parameter",
@@ -436,8 +394,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Window",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -447,15 +404,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Window",
@@ -467,8 +422,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Margin",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -478,15 +432,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Margin",
@@ -498,8 +450,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:MPD",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -509,15 +460,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "MPD ",
@@ -529,8 +478,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Temperature",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -540,15 +488,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Temperature",
@@ -560,8 +506,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Sedimentation Rate",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -571,15 +516,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Sedimentation Rate",
@@ -591,8 +534,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Reference",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -602,15 +544,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Reference ",
@@ -622,8 +562,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/PPFGCurveMainFamily:Geomechnanics",
-      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -633,15 +572,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Geomechnanics",

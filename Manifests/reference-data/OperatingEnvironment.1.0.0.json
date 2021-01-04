@@ -2,8 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/OperatingEnvironment:Onshore",
-      "kind": "osdu:wks:reference-data.OperatingEnvironment.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.OperatingEnvironment:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -13,16 +12,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-01T12:51:42Z",
-      "resourceVersionCreationDateTime": "2020-12-01T12:51:42Z",
-      "source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 262d11ac.",
+      "source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 8c7c5f5c.",
       "data": {
         "Name": "Onshore",
         "Description": "On land",
@@ -33,8 +30,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OperatingEnvironment:Midshore",
-      "kind": "osdu:wks:reference-data.OperatingEnvironment.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.OperatingEnvironment:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -44,16 +40,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-01T12:51:42Z",
-      "resourceVersionCreationDateTime": "2020-12-01T12:51:42Z",
-      "source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 262d11ac.",
+      "source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 8c7c5f5c.",
       "data": {
         "Name": "Midshore",
         "Description": "Transitional marine environment",
@@ -64,8 +58,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/OperatingEnvironment:Offshore",
-      "kind": "osdu:wks:reference-data.OperatingEnvironment.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.OperatingEnvironment:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -75,16 +68,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-01T12:51:42Z",
-      "resourceVersionCreationDateTime": "2020-12-01T12:51:42Z",
-      "source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 262d11ac.",
+      "source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 8c7c5f5c.",
       "data": {
         "Name": "Offshore",
         "Description": "At sea some distance from the shore",

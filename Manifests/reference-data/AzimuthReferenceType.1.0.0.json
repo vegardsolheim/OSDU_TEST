@@ -2,8 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/AzimuthReferenceType:TrueNorth",
-      "kind": "osdu:wks:reference-data.AzimuthReferenceType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.AzimuthReferenceType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -13,15 +12,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T18:48:42Z",
-      "resourceVersionCreationDateTime": "2020-11-29T18:48:42Z",
       "source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 063ca907.",
       "data": {
         "Name": "True North",
@@ -42,8 +39,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AzimuthReferenceType:GridNorth",
-      "kind": "osdu:wks:reference-data.AzimuthReferenceType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.AzimuthReferenceType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -53,15 +49,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T18:48:42Z",
-      "resourceVersionCreationDateTime": "2020-11-29T18:48:42Z",
       "source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 063ca907.",
       "data": {
         "Name": "Grid North",
@@ -82,8 +76,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AzimuthReferenceType:MagneticNorth",
-      "kind": "osdu:wks:reference-data.AzimuthReferenceType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.AzimuthReferenceType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -93,15 +86,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T18:48:42Z",
-      "resourceVersionCreationDateTime": "2020-11-29T18:48:42Z",
       "source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 063ca907.",
       "data": {
         "Name": "Magnetic North",

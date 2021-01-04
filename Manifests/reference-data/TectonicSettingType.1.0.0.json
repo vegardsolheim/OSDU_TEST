@@ -2,8 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/TectonicSettingType:Compressional",
-      "kind": "osdu:wks:reference-data.TectonicSettingType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.TectonicSettingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -13,15 +12,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Compressional",
@@ -33,8 +30,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/TectonicSettingType:Strike Slip",
-      "kind": "osdu:wks:reference-data.TectonicSettingType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.TectonicSettingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -44,15 +40,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Strike Slip",
@@ -64,8 +58,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/TectonicSettingType:Extensional",
-      "kind": "osdu:wks:reference-data.TectonicSettingType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.TectonicSettingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -75,15 +68,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Extensional",
@@ -95,8 +86,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/TectonicSettingType:Transpressional",
-      "kind": "osdu:wks:reference-data.TectonicSettingType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.TectonicSettingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -106,15 +96,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Transpressional",
@@ -126,8 +114,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/TectonicSettingType:Transtensional",
-      "kind": "osdu:wks:reference-data.TectonicSettingType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.TectonicSettingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -137,15 +124,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Transtensional",

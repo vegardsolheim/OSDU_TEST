@@ -50,7 +50,7 @@ class Constants(object):
     VALUES_FOR_TAGS = []
     # composed, fixed values
     ACL = {'owners': [DATA_OWNERS_GROUP], 'viewers': [DATA_VIEWERS_GROUP]}
-    LEGAL = {'legalTags': [LEGAL_TAG], 'otherRelevantDataCountries': [ISO_3166_ALPHA_2_CODE]}
+    LEGAL = {'legaltags': [LEGAL_TAG], 'otherRelevantDataCountries': [ISO_3166_ALPHA_2_CODE]}
     UTF8 = 'utf-8'
     # exclusions
     EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State']
@@ -64,7 +64,7 @@ class Constants(object):
                "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…']
     RX = '[' + re.escape(''.join(SYMBOLS)) + ']'
     KEEP_ORIGINAL_ID = True
-    ADD_ENERGISTICS_PREFIX = True
+    ADD_ENERGISTICS_PREFIX = False
     # context
     CURRENT_ENTITY = ''
     SPELL = None
@@ -382,16 +382,14 @@ class ManifestGenerator(object):
         return result
 
     @staticmethod
-    def __create_manifest_record(kind: str, identity: str, data: dict, date: datetime, path: str, sha: str) -> dict:
-        t = date.isoformat() + 'Z'
+    def __create_manifest_record(entity: str, identity: str, data: dict, date: datetime, path: str, sha: str) -> dict:
+        # date is not used - Storage will record the actual record creation/version dates
+        kind = entity.replace('.', ':', 1)
         manifest = {
             'id': identity,
             'kind': '{}:reference-data.{}'.format(Constants.SCHEMA_AUTHORITY_SOURCE, kind),
-            'groupType': 'reference-data',
             'acl': Constants.ACL,
             'legal': Constants.LEGAL,
-            'resourceObjectCreationDateTime': t,
-            'resourceVersionCreationDateTime': t,
             'source': 'Workbook {}; commit SHA {}.'.format(path, sha),
             'data': data
         }

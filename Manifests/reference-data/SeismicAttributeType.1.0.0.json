@@ -2,8 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Amplitude",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -13,15 +12,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Amplitude",
@@ -32,8 +29,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Phase",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -43,15 +39,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Phase",
@@ -62,8 +56,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Dip",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -73,15 +66,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Dip",
@@ -92,8 +83,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Azimuth",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -103,15 +93,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Azimuth",
@@ -122,8 +110,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Coherence",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -133,15 +120,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Coherence",
@@ -152,8 +137,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Curvature",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -163,15 +147,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Curvature",
@@ -182,8 +164,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Amplitude - Peak",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -193,15 +174,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Amplitude - Peak",
@@ -212,8 +191,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Amplitude - Average",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -223,15 +201,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Amplitude - Average",
@@ -242,8 +218,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Amplitude - Envelope",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -253,15 +228,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Amplitude - Envelope",
@@ -272,8 +245,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Amplitude - RMS",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -283,15 +255,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Amplitude - RMS",
@@ -302,8 +272,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Amplitude - Instantaneous",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -313,15 +282,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Amplitude - Instantaneous",
@@ -332,8 +299,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Frequency - Instantaneous",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -343,15 +309,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Frequency - Instantaneous",
@@ -362,8 +326,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Phase - Instantaneous",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -373,15 +336,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Phase - Instantaneous",
@@ -392,8 +353,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:AVO - Intercept",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -403,15 +363,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "AVO - Intercept",
@@ -422,8 +380,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:AVO - Gradient",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -433,15 +390,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "AVO - Gradient",
@@ -452,8 +407,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Time domain seismic data",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -463,15 +417,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Time domain seismic data",
@@ -484,8 +436,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Uphole",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -495,15 +446,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Uphole",
@@ -516,8 +465,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Sweep",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -527,15 +475,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Sweep",
@@ -548,8 +494,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Timing",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -559,15 +504,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Timing",
@@ -580,8 +523,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Waterbreak",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -591,15 +533,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Waterbreak",
@@ -612,8 +552,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Near-field gun signature",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -623,15 +562,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Near-field gun signature",
@@ -644,8 +581,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Far-field gun signature",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -655,15 +591,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Far-field gun signature",
@@ -676,8 +610,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Seismic pressure sensor",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -687,15 +620,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Seismic pressure sensor",
@@ -708,8 +639,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Multicomponent seismic sensor \u2013 Vertical component",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -719,15 +649,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Multicomponent seismic sensor \u2013 Vertical component",
@@ -740,8 +668,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Multicomponent seismic sensor \u2013 Cross-line component",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -751,15 +678,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Multicomponent seismic sensor \u2013 Cross-line component",
@@ -772,8 +697,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Multicomponent seismic sensor \u2013 In-line component",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -783,15 +707,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Multicomponent seismic sensor \u2013 In-line component",
@@ -804,8 +726,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotated multicomponent seismic sensor \u2013 Vertical component",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -815,15 +736,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotated multicomponent seismic sensor \u2013 Vertical component",
@@ -836,8 +755,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotated multicomponent seismic sensor \u2013 Transverse component",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -847,15 +765,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotated multicomponent seismic sensor \u2013 Transverse component",
@@ -868,8 +784,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotated multicomponent seismic sensor \u2013 Radial component",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -879,15 +794,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotated multicomponent seismic sensor \u2013 Radial component",
@@ -900,8 +813,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Vibrator reaction mass",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -911,15 +823,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Vibrator reaction mass",
@@ -932,8 +842,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Vibrator baseplate",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -943,15 +852,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Vibrator baseplate",
@@ -964,8 +871,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Vibrator estimated ground force",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -975,15 +881,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Vibrator estimated ground force",
@@ -996,8 +900,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Vibrator reference",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1007,15 +910,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Vibrator reference",
@@ -1028,8 +929,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Time-velocity pairs",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1039,15 +939,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Time-velocity pairs",
@@ -1060,8 +958,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Time-depth pairs",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1071,15 +968,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Time-depth pairs",
@@ -1092,8 +987,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Depth-velocity pairs",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1103,15 +997,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Depth-velocity pairs",
@@ -1124,8 +1016,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Depth domain seismic data",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1135,15 +1026,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Depth domain seismic data",
@@ -1156,8 +1045,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Gravity potential",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1167,15 +1055,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Gravity potential",
@@ -1188,8 +1074,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Electric field \u2013 Vertical component",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1199,15 +1084,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Electric field \u2013 Vertical component",
@@ -1220,8 +1103,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Electric field \u2013 Cross-line component",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1231,15 +1113,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Electric field \u2013 Cross-line component",
@@ -1252,8 +1132,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Electric field \u2013 In-line component",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1263,15 +1142,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Electric field \u2013 In-line component",
@@ -1284,8 +1161,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotated electric field \u2013 Vertical component",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1295,15 +1171,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotated electric field \u2013 Vertical component",
@@ -1316,8 +1190,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotated electric field \u2013 Transverse component",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1327,15 +1200,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotated electric field \u2013 Transverse component",
@@ -1348,8 +1219,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotated electric field \u2013 Radial component",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1359,15 +1229,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotated electric field \u2013 Radial component",
@@ -1380,8 +1248,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Magnetic field \u2013 Vertical component",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1391,15 +1258,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Magnetic field \u2013 Vertical component",
@@ -1412,8 +1277,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Magnetic field \u2013 Cross-line component",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1423,15 +1287,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Magnetic field \u2013 Cross-line component",
@@ -1444,8 +1306,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Magnetic field \u2013 In-line component",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1455,15 +1316,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Magnetic field \u2013 In-line component",
@@ -1476,8 +1335,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotated magnetic field \u2013 Vertical component",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1487,15 +1345,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotated magnetic field \u2013 Vertical component",
@@ -1508,8 +1364,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotated magnetic field \u2013 Transverse component",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1519,15 +1374,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotated magnetic field \u2013 Transverse component",
@@ -1540,8 +1393,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotated magnetic field \u2013 Radial component",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1551,15 +1403,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotated magnetic field \u2013 Radial component",
@@ -1572,8 +1422,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotational sensor \u2013 Pitch",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1583,15 +1432,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotational sensor \u2013 Pitch",
@@ -1604,8 +1451,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotational sensor \u2013 Roll",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1615,15 +1461,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotational sensor \u2013 Roll",
@@ -1636,8 +1480,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicAttributeType:Rotational sensor \u2013 Yaw",
-      "kind": "osdu:wks:reference-data.SeismicAttributeType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1647,15 +1490,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotational sensor \u2013 Yaw",

@@ -2,8 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:If the well status indicates production, the on-production date must not be null",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -13,16 +12,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "If the well status indicates production, the on-production date must not be null",
         "Description": "If a well or wellbore has reported production, there must be a date for the start of this production",
@@ -31,15 +28,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "If WELLBORE.FacilityState indicates production then FacilityEventType.ON_PRODUCTION must be not be null",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 5,
+        "ExternalRuleID": "5",
         "ID": "If the well status indicates production, the on-production date must not be null",
         "Code": "If the well status indicates production, the on-production date must not be null"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:If a well has a status of completed, the completion date must not be null",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -49,16 +45,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "If a well has a status of completed, the completion date must not be null",
         "Description": "A completion date is necessary information for any completed well",
@@ -67,15 +61,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "If WELLBORE.FacilityState indicates production then FacilityEventType.LAST_COMPLETION must be not be null",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 53,
+        "ExternalRuleID": "53",
         "ID": "If a well has a status of completed, the completion date must not be null",
         "Code": "If a well has a status of completed, the completion date must not be null"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:The geopolitical context for a facility must not be null.",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -85,16 +78,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "The geopolitical context for a facility must not be null.",
         "Description": "The name or code for administrative (country), licensing, surveying, or operating area must be populated for any facility.",
@@ -103,15 +94,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "GeoPoliticalContext must not be NULL.",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 60,
+        "ExternalRuleID": "60",
         "ID": "The geopolitical context for a facility must not be null.",
         "Code": "The geopolitical context for a facility must not be null."
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:Total Depth must be a positive number greater than zero and less than 50,000 feet or 15240 meters.",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -121,16 +111,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Total Depth must be a positive number greater than zero and less than 50,000 feet or 15240 meters. ",
         "Description": "Ensure that well total depth is not a negative number and falls within generally agreed upon maximum depth based on technology",
@@ -139,15 +127,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "VerticalMeasurement for a wellbore must be less than 50,000 feet or 15240 meters when VerticalMeasurementType is Total Depth",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 66,
+        "ExternalRuleID": "66",
         "ID": "Total Depth must be a positive number greater than zero and less than 50,000 feet or 15240 meters.",
         "Code": "Total Depth must be a positive number greater than zero and less than 50,000 feet or 15240 meters. "
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:The drilling floor elevation for an offshore well should be between 1 and 40 m.",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -157,16 +144,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "The drilling floor elevation for an offshore well should be between 1 and 40 m.",
         "Description": "The drilling floor elevation for an offshore well should be between 1 and 40 m.",
@@ -175,15 +160,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "VerticalMeasurement for a wellbore must be between  1 meter and 40 meters if OperatingEnvironment indicates offshore and VerticalMeasurementType is Derrick Floor, Kelly Bushing, or Rotary Table",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 76,
+        "ExternalRuleID": "76",
         "ID": "The drilling floor elevation for an offshore well should be between 1 and 40 m.",
         "Code": "The drilling floor elevation for an offshore well should be between 1 and 40 m."
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:PPDM",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -193,16 +177,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "PPDM",
         "Description": "ppdm but adjust height",
@@ -217,8 +199,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:The basin name or code for a well should not be null.",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -228,16 +209,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "The basin name or code for a well should not be null.",
         "Description": "The name or code for a geologic basin is useful information for any well",
@@ -246,15 +225,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "For a well facility the name or code for AbstractGeoBasinContext must not be null",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 92,
+        "ExternalRuleID": "92",
         "ID": "The basin name or code for a well should not be null.",
         "Code": "The basin name or code for a well should not be null."
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:The ground elevation must be less than the kelly bushing elevation (KB).",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -264,16 +242,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "The ground elevation must be less than the kelly bushing elevation (KB).",
         "Description": "The kelly bushing (KB) is a part of the drilling rig and therefore is always above the ground surface.",
@@ -282,15 +258,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "VerticalMeasurementType Ground Level must be less than VerticalMeasurementType Kelly Bushing ",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 95,
+        "ExternalRuleID": "95",
         "ID": "The ground elevation must be less than the kelly bushing elevation (KB).",
         "Code": "The ground elevation must be less than the kelly bushing elevation (KB)."
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:Ground elevation should be less than 2000 m. Remark: Make it a bigger number, to be on the safe side",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -300,16 +275,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Ground elevation should be less than 2000 m. Remark: Make it a bigger number, to be on the safe side",
         "Description": "The elevation must be reasonable for the well's geographic locality",
@@ -318,15 +291,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "VerticalMeasurement for a wellbore must be less than 2000 meters when VerticalMeasurementType is Ground Level",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 100,
+        "ExternalRuleID": "100",
         "ID": "Ground elevation should be less than 2000 m. Remark",
         "Code": "Ground elevation should be less than 2000 m. Remark: Make it a bigger number, to be on the safe side"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:Well location type should not be null. Remark: with enum = INFORMATION",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -336,16 +308,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Well location type should not be null. Remark: with enum = INFORMATION",
         "Description": "A location associated with a well could be any point in 3D space, on the surface or in the subsurface. The geographic coordinates or other survey information for a well should be explicitly connected to a type of location e.g. well origin, subsea slot.",
@@ -354,15 +324,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "For a well AbstractSpatialLocation must be populated",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 117,
+        "ExternalRuleID": "117",
         "ID": "Well location type should not be null. Remark",
         "Code": "Well location type should not be null. Remark: with enum = INFORMATION"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:Well profile type should not be null. Remark: with enum = INFORMATION",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -372,16 +341,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Well profile type should not be null. Remark: with enum = INFORMATION",
         "Description": "The well profile described the general construction of a well or wellbore, e.g. vertical, deviated, horizontal",
@@ -390,15 +357,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "For a wellbore TrajectoryType must not be null for drilled wellbores",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 127,
+        "ExternalRuleID": "127",
         "ID": "Well profile type should not be null. Remark",
         "Code": "Well profile type should not be null. Remark: with enum = INFORMATION"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:The well spud date should be later than year 1900.",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -408,16 +374,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "The well spud date should be later than year 1900.",
         "Description": "This is a simple test for to check for an obvious error in date format or range. It is a range validity rule. A date before 1859 is probably a data entry error or a date format error. The rule can be adapted to a specific region where the date of the earliest well is known, e.g. Ohio 1859, Norway 1966.",
@@ -426,15 +390,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "For a well FacilityEventType any date must not be before year 1900 and not later than year 2100",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 145,
+        "ExternalRuleID": "145",
         "ID": "The well spud date should be later than year 1900.",
         "Code": "The well spud date should be later than year 1900."
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:Spud date must be less than current date",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -444,16 +407,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Spud date must be less than current date",
         "Description": "The start of drilling (spud) is always a past event, unless predicted at the planning stage",
@@ -462,15 +423,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "For a well FacilityEventType Spud must not be later than current date",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 146,
+        "ExternalRuleID": "146",
         "ID": "Spud date must be less than current date",
         "Code": "Spud date must be less than current date"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:Spud date must be less than rig release date.",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -480,16 +440,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Spud date must be less than rig release date.",
         "Description": "The rule checks for the logical sequence of dates. The drilling rig cannot be released until after drilling has started (spud.)",
@@ -498,15 +456,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "For a well FacilityEventType Spud must be less than FacilityEventType Rig Release ",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 151,
+        "ExternalRuleID": "151",
         "ID": "Spud date must be less than rig release date.",
         "Code": "Spud date must be less than rig release date."
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:Well final drill date should be greater than 1900",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -516,16 +473,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Well final drill date should be greater than 1900",
         "Description": "A date that is too old is an indicator of bad data. The date should be adjusted to the locality of interest",
@@ -534,15 +489,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "For a well FacilityEventType TD Reached must be later than 1900 ",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 183,
+        "ExternalRuleID": "183",
         "ID": "Well final drill date should be greater than 1900",
         "Code": "Well final drill date should be greater than 1900"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:Well name should not be null",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -552,16 +506,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Well name should not be null",
         "Description": "Most wells are labelled with a name even if they also have other identifiers",
@@ -570,15 +522,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "FacilityName must not be null",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 188,
+        "ExternalRuleID": "188",
         "ID": "Well name should not be null",
         "Code": "Well name should not be null"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:The name of the company that conducted a seismic survey should not be null",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -588,16 +539,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "The name of the company that conducted a seismic survey should not be null",
         "Description": "The company that acquired the seismic data in the field is valuable information",
@@ -606,15 +555,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "SeismicAcquisitionProject.Contractors.ContractorOrganisationID is not null and SeismicAcquisitionProject.ContractorsContractorTypeID = Recording",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 27,
+        "ExternalRuleID": "27",
         "ID": "The name of the company that conducted a seismic survey should not be null",
         "Code": "The name of the company that conducted a seismic survey should not be null"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:The seismic survey client company should not be null",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -624,16 +572,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "The seismic survey client company should not be null",
         "Description": "The company that contracted for the seismic survey is valuable information",
@@ -642,15 +588,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "SeismicAcquisitionProject.Operator is not null",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 28,
+        "ExternalRuleID": "28",
         "ID": "The seismic survey client company should not be null",
         "Code": "The seismic survey client company should not be null"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:Seismic acquisition start date is less than completed date",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -660,16 +605,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Seismic acquisition start date is less than completed date",
         "Description": "As in all date pairs, the start date is less than the end date",
@@ -678,15 +621,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "SeismicAcquisitionProject.ProjectBeginDate < SeismicAcquisitionProject.ProjectEndDate ",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 904,
+        "ExternalRuleID": "904",
         "ID": "Seismic acquisition start date is less than completed date",
         "Code": "Seismic acquisition start date is less than completed date"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:For a group of seismic points, the datum to which the elevations or depths have been referenced should be recorded.",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -696,16 +638,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "For a group of seismic points, the datum to which the elevations or depths have been referenced should be recorded.",
         "Description": "Seismic point groups should have the reference datum specified.",
@@ -714,15 +654,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "if SeismicTraceData.VerticalDatumOffset is not null then SeismicTraceData.VerticalMeasurementTypeID is not null",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 1852,
+        "ExternalRuleID": "1852",
         "ID": "For a group of seismic points, the datum to which the elevations or depths have been referenced should be recorded.",
         "Code": "For a group of seismic points, the datum to which the elevations or depths have been referenced should be recorded."
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:In defining a seismic bin grid each corner must have a latitude and a longitude",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -732,16 +671,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "In defining a seismic bin grid each corner must have a latitude and a longitude",
         "Description": "As a minimum set of spatial information about a geographic area, the key locations should be reported. A rectangular bin grid can be defined by 3 corners. The details of the shape and extent may be stored elsewhere.",
@@ -750,15 +687,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "Count( SeismicBinGrid.ABCDBinGridSpatialLocation.Coordinates ) = 4",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 2357,
+        "ExternalRuleID": "2357",
         "ID": "In defining a seismic bin grid each corner must have a latitude and a longitude",
         "Code": "In defining a seismic bin grid each corner must have a latitude and a longitude"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:The end time of a seismic activity must have the time zone.",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -768,16 +704,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "The end time of a seismic activity must have the time zone.",
         "Description": "Clock time can be wrong or uncertain without the time zone.",
@@ -786,15 +720,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "if match (SeismicProcessingProject.ProjectEndDate, \"T\") then match( SeismicProcessingProject.ProjectEndDate, \"T*[Z-]\" )",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 2421,
+        "ExternalRuleID": "2421",
         "ID": "The end time of a seismic activity must have the time zone.",
         "Code": "The end time of a seismic activity must have the time zone."
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:The inline minimum number for a seismic bin grid is less than the inline maximum number",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -804,16 +737,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "The inline minimum number for a seismic bin grid is less than the inline maximum number",
         "Description": "For any value tracked, the minimum should be less than the average which is less than the maximum",
@@ -822,15 +753,14 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[0] = SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[1] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[1] < SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[2] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[2] = SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[3] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.Y[0] < SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[1] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.Y[1] > SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[2] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.Y[0] < SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[1] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.Y[2] < SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[3]",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 2618,
+        "ExternalRuleID": "2618",
         "ID": "The inline minimum number for a seismic bin grid is less than the inline maximum number",
         "Code": "The inline minimum number for a seismic bin grid is less than the inline maximum number"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:A seismic bin grid angle of rotation is less than 360 degrees.",
-      "kind": "osdu:wks:reference-data.QualityDataRule.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -840,16 +770,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-19T12:55:30Z",
-      "resourceVersionCreationDateTime": "2020-11-19T12:55:30Z",
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA a4bfd3f4.",
+      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "A seismic bin grid angle of rotation is less than 360 degrees.",
         "Description": "The bin grid orientation can be related to the map grid North by the clockwise rotation of the J axis.",
@@ -858,7 +786,7 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "SeismicBinGrid.P6MapGridBearingOfBinGridJAxis >=0 and SeismicBinGrid.P6MapGridBearingOfBinGridJAxis < 360",
         "DataRuleStatus": "Preliminary",
-        "ExternalRuleID": 3052,
+        "ExternalRuleID": "3052",
         "ID": "A seismic bin grid angle of rotation is less than 360 degrees.",
         "Code": "A seismic bin grid angle of rotation is less than 360 degrees."
       }

@@ -2,8 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/ResourceCurationStatus:CREATED",
-      "kind": "osdu:wks:reference-data.ResourceCurationStatus.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.ResourceCurationStatus:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -13,15 +12,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T18:23:30Z",
-      "resourceVersionCreationDateTime": "2020-11-29T18:23:30Z",
       "source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 03665ec6.",
       "data": {
         "Name": "CREATED",
@@ -33,8 +30,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ResourceCurationStatus:CURATING",
-      "kind": "osdu:wks:reference-data.ResourceCurationStatus.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.ResourceCurationStatus:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -44,15 +40,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T18:23:30Z",
-      "resourceVersionCreationDateTime": "2020-11-29T18:23:30Z",
       "source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 03665ec6.",
       "data": {
         "Name": "CURATING",
@@ -64,8 +58,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/ResourceCurationStatus:CURATED",
-      "kind": "osdu:wks:reference-data.ResourceCurationStatus.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.ResourceCurationStatus:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -75,15 +68,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T18:23:30Z",
-      "resourceVersionCreationDateTime": "2020-11-29T18:23:30Z",
       "source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 03665ec6.",
       "data": {
         "Name": "CURATED",

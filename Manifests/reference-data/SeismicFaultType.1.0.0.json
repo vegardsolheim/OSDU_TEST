@@ -2,8 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFaultType:Thrust",
-      "kind": "osdu:wks:reference-data.SeismicFaultType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicFaultType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -13,15 +12,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Thrust",
@@ -31,8 +28,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFaultType:Reverse",
-      "kind": "osdu:wks:reference-data.SeismicFaultType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicFaultType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -42,15 +38,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Reverse",
@@ -60,8 +54,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFaultType:Normal",
-      "kind": "osdu:wks:reference-data.SeismicFaultType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicFaultType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -71,15 +64,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Normal",
@@ -89,8 +80,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFaultType:Strike-slip",
-      "kind": "osdu:wks:reference-data.SeismicFaultType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicFaultType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -100,15 +90,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Strike-slip",

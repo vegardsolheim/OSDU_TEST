@@ -2,8 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/SpatialGeometryType:Point",
-      "kind": "osdu:wks:reference-data.SpatialGeometryType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SpatialGeometryType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -13,15 +12,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Point",
@@ -32,8 +29,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SpatialGeometryType:MultiPoint",
-      "kind": "osdu:wks:reference-data.SpatialGeometryType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SpatialGeometryType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -43,15 +39,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "MultiPoint",
@@ -62,8 +56,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SpatialGeometryType:Line",
-      "kind": "osdu:wks:reference-data.SpatialGeometryType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SpatialGeometryType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -73,15 +66,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Line",
@@ -92,8 +83,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SpatialGeometryType:MultiLine",
-      "kind": "osdu:wks:reference-data.SpatialGeometryType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SpatialGeometryType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -103,15 +93,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "MultiLine",
@@ -122,8 +110,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SpatialGeometryType:MultiLine Segment",
-      "kind": "osdu:wks:reference-data.SpatialGeometryType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SpatialGeometryType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -133,15 +120,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "MultiLine Segment",
@@ -152,8 +137,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SpatialGeometryType:Ring",
-      "kind": "osdu:wks:reference-data.SpatialGeometryType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SpatialGeometryType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -163,15 +147,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Ring",
@@ -182,8 +164,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SpatialGeometryType:Polygon",
-      "kind": "osdu:wks:reference-data.SpatialGeometryType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SpatialGeometryType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -193,15 +174,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Polygon",
@@ -212,8 +191,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SpatialGeometryType:MultiPolygon",
-      "kind": "osdu:wks:reference-data.SpatialGeometryType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SpatialGeometryType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -223,15 +201,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "MultiPolygon",

@@ -2,8 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameTypeClass:StandardIdentifier",
-      "kind": "osdu:wks:reference-data.AliasNameTypeClass.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.AliasNameTypeClass:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -13,15 +12,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:46:10Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:46:10Z",
       "source": "Workbook Authoring/AliasNameTypeClass.1.0.0.xlsx; commit SHA a17e49ae.",
       "data": {
         "Name": "Standard Identifier",
@@ -33,8 +30,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameTypeClass:SystemIdentifier",
-      "kind": "osdu:wks:reference-data.AliasNameTypeClass.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.AliasNameTypeClass:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -44,15 +40,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:46:10Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:46:10Z",
       "source": "Workbook Authoring/AliasNameTypeClass.1.0.0.xlsx; commit SHA a17e49ae.",
       "data": {
         "Name": "System Identifier",
@@ -64,8 +58,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameTypeClass:Moniker",
-      "kind": "osdu:wks:reference-data.AliasNameTypeClass.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.AliasNameTypeClass:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -75,15 +68,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:46:10Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:46:10Z",
       "source": "Workbook Authoring/AliasNameTypeClass.1.0.0.xlsx; commit SHA a17e49ae.",
       "data": {
         "Name": "Moniker",
@@ -95,8 +86,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameTypeClass:Acronym",
-      "kind": "osdu:wks:reference-data.AliasNameTypeClass.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.AliasNameTypeClass:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -106,15 +96,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:46:10Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:46:10Z",
       "source": "Workbook Authoring/AliasNameTypeClass.1.0.0.xlsx; commit SHA a17e49ae.",
       "data": {
         "Name": "Acronym",

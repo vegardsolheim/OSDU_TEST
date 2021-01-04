@@ -2,8 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/BinGridDefinitionMethodType:4Corner",
-      "kind": "osdu:wks:reference-data.BinGridDefinitionMethodType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.BinGridDefinitionMethodType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -13,15 +12,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-30T23:10:54Z",
-      "resourceVersionCreationDateTime": "2020-09-30T23:10:54Z",
       "source": "Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 1e28e1ae.",
       "data": {
         "Name": "4 Corner Points",
@@ -32,8 +29,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/BinGridDefinitionMethodType:P6",
-      "kind": "osdu:wks:reference-data.BinGridDefinitionMethodType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.BinGridDefinitionMethodType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -43,15 +39,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-09-30T23:10:54Z",
-      "resourceVersionCreationDateTime": "2020-09-30T23:10:54Z",
       "source": "Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 1e28e1ae.",
       "data": {
         "Name": "P6",

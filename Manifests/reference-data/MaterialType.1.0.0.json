@@ -2,8 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:STEEL",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -13,16 +12,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "STEEL",
         "AttributionAuthority": "OSDU",
@@ -33,8 +30,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:BRASS",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -44,16 +40,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "BRASS",
         "AttributionAuthority": "OSDU",
@@ -64,8 +58,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:MONEL",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -75,16 +68,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "MONEL",
         "AttributionAuthority": "OSDU",
@@ -95,8 +86,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:STAINLESS STEEL",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -106,16 +96,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "STAINLESS STEEL",
         "AttributionAuthority": "OSDU",
@@ -126,8 +114,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:2535 25Cr32Ni3Mo",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -137,16 +124,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "2535 25Cr32Ni3Mo",
         "AttributionAuthority": "OSDU",
@@ -157,8 +142,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Super 13Cr5Ni1Mo",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -168,16 +152,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Super 13Cr5Ni1Mo",
         "AttributionAuthority": "OSDU",
@@ -188,8 +170,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:9Cr L80, Casing & Tubing",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -199,16 +180,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "9Cr L80, Casing & Tubing",
         "AttributionAuthority": "OSDU",
@@ -219,8 +198,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Steel, Drill Collar",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -230,16 +208,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Steel, Drill Collar",
         "AttributionAuthority": "OSDU",
@@ -250,8 +226,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Super 13Cr4Ni1Mo",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -261,16 +236,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Super 13Cr4Ni1Mo",
         "AttributionAuthority": "OSDU",
@@ -281,8 +254,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Alloy 25, Drill Collar",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -292,16 +264,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Alloy 25, Drill Collar",
         "AttributionAuthority": "OSDU",
@@ -312,8 +282,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Alloy 28 27Cr31Ni4Mo",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -323,16 +292,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Alloy 28 27Cr31Ni4Mo",
         "AttributionAuthority": "OSDU",
@@ -343,8 +310,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:13Cr1Ni",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -354,16 +320,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "13Cr1Ni",
         "AttributionAuthority": "OSDU",
@@ -374,8 +338,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Super Duplex 26Cr6Ni3Mo",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -385,16 +348,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Super Duplex 26Cr6Ni3Mo",
         "AttributionAuthority": "OSDU",
@@ -405,8 +366,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Super Duplex 25Cr7Ni4Mo",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -416,16 +376,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Super Duplex 25Cr7Ni4Mo",
         "AttributionAuthority": "OSDU",
@@ -436,8 +394,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Steel, Line Pipe ASTM",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -447,16 +404,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Steel, Line Pipe ASTM",
         "AttributionAuthority": "OSDU",
@@ -467,8 +422,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Steel, Casing & Tubing",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -478,16 +432,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Steel, Casing & Tubing",
         "AttributionAuthority": "OSDU",
@@ -498,8 +450,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Steel, Drill Pipe",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -509,16 +460,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Steel, Drill Pipe",
         "AttributionAuthority": "OSDU",
@@ -529,8 +478,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Steel, Line Pipe",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -540,16 +488,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Steel, Line Pipe",
         "AttributionAuthority": "OSDU",
@@ -560,8 +506,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Steel, Coiled Tubing",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -571,16 +516,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Steel, Coiled Tubing",
         "AttributionAuthority": "OSDU",
@@ -591,8 +534,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:15-15LC, Drill Collar",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -602,16 +544,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "15-15LC, Drill Collar",
         "AttributionAuthority": "OSDU",
@@ -622,8 +562,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:15-15LC,",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -633,16 +572,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "15-15LC,",
         "AttributionAuthority": "OSDU",
@@ -653,8 +590,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:CRA C-276 15Cr60Ni16Mo",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -664,16 +600,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "CRA C-276 15Cr60Ni16Mo",
         "AttributionAuthority": "OSDU",
@@ -684,8 +618,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:13Cr L80, Casing & Tubing",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -695,16 +628,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "13Cr L80, Casing & Tubing",
         "AttributionAuthority": "OSDU",
@@ -715,8 +646,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Steel, Low Alloy Steel",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -726,16 +656,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Steel, Low Alloy Steel",
         "AttributionAuthority": "OSDU",
@@ -746,8 +674,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:13Cr",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -757,16 +684,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "13Cr",
         "AttributionAuthority": "OSDU",
@@ -777,8 +702,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Duplex 25Cr7Ni3Mo",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -788,16 +712,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Duplex 25Cr7Ni3Mo",
         "AttributionAuthority": "OSDU",
@@ -808,8 +730,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Super 13Cr5Ni2Mo",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -819,16 +740,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Super 13Cr5Ni2Mo",
         "AttributionAuthority": "OSDU",
@@ -839,8 +758,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Super 13Cr5Ni3Mo",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -850,16 +768,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Super 13Cr5Ni3Mo",
         "AttributionAuthority": "OSDU",
@@ -870,8 +786,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:Duplex 22Cr5Ni3Mo",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -881,16 +796,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Duplex 22Cr5Ni3Mo",
         "AttributionAuthority": "OSDU",
@@ -901,8 +814,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:2035 22Cr35Ni4Mo",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -912,16 +824,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "2035 22Cr35Ni4Mo",
         "AttributionAuthority": "OSDU",
@@ -932,8 +842,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:2550 25Cr50Ni6Mo",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -943,16 +852,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "2550 25Cr50Ni6Mo",
         "AttributionAuthority": "OSDU",
@@ -963,8 +870,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:825 21Cr42Ni3Mo",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -974,16 +880,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "825 21Cr42Ni3Mo",
         "AttributionAuthority": "OSDU",
@@ -994,8 +898,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:G3 22Cr50Ni7Mo",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1005,16 +908,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "G3 22Cr50Ni7Mo",
         "AttributionAuthority": "OSDU",
@@ -1025,8 +926,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:9Cr1Mo",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1036,16 +936,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "9Cr1Mo",
         "AttributionAuthority": "OSDU",
@@ -1056,8 +954,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:CS",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1067,16 +964,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "CS",
         "AttributionAuthority": "OSDU",
@@ -1087,8 +982,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:SST",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1098,16 +992,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "SST",
         "AttributionAuthority": "OSDU",
@@ -1118,8 +1010,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:718",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1129,28 +1020,25 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
-        "Name": 718,
+        "Name": "718",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "718",
-        "Code": 718
+        "Code": "718"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:925",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1160,28 +1048,25 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
-        "Name": 925,
+        "Name": "925",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "925",
-        "Code": 925
+        "Code": "925"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:17-4 PH",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1191,16 +1076,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "17-4 PH",
         "AttributionAuthority": "OSDU",
@@ -1211,8 +1094,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:4140",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1222,28 +1104,25 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
-        "Name": 4140,
+        "Name": "4140",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "4140",
-        "Code": 4140
+        "Code": "4140"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:42Cr4Mo",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1253,16 +1132,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "42Cr4Mo",
         "AttributionAuthority": "OSDU",
@@ -1273,8 +1150,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/MaterialType:4140-110",
-      "kind": "osdu:wks:reference-data.MaterialType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.MaterialType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1284,16 +1160,14 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-09T08:54:14Z",
-      "resourceVersionCreationDateTime": "2020-11-09T08:54:14Z",
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 78de1860.",
+      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "4140-110",
         "AttributionAuthority": "OSDU",

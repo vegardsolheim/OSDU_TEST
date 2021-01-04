@@ -2,8 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Regulatory Identifier",
-      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.AliasNameType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -13,15 +12,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Regulatory Identifier ",
@@ -33,8 +30,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Common Name",
-      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.AliasNameType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -44,15 +40,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Common Name",
@@ -64,8 +58,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Subscription Well Name",
-      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.AliasNameType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -75,15 +68,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Subscription Well Name",
@@ -95,8 +86,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Lease Identifier",
-      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.AliasNameType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -106,15 +96,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Lease Identifier",
@@ -126,8 +114,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Local Language Name",
-      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.AliasNameType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -137,15 +124,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Local Language Name",
@@ -157,8 +142,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Preferred Name",
-      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.AliasNameType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -168,15 +152,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Preferred Name",
@@ -188,8 +170,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Regulatory Name",
-      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.AliasNameType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -199,15 +180,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Regulatory Name",
@@ -219,8 +198,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Short Name",
-      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.AliasNameType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -230,15 +208,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Short Name",
@@ -249,8 +225,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Unique Identifier",
-      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.AliasNameType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -260,15 +235,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Unique Identifier",
@@ -280,8 +253,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Project Number",
-      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.AliasNameType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -291,15 +263,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Project Number",
@@ -311,8 +281,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Wellbore Number",
-      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.AliasNameType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -322,15 +291,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Wellbore Number",
@@ -341,8 +308,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Industry Name",
-      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.AliasNameType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -352,15 +318,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Industry Name",
@@ -372,8 +336,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/AliasNameType:Industry Code",
-      "kind": "osdu:wks:reference-data.AliasNameType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.AliasNameType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -383,15 +346,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-15T14:39:30Z",
-      "resourceVersionCreationDateTime": "2020-11-15T14:39:30Z",
       "source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Industry Code",

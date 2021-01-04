@@ -2,8 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:Low Cut",
-      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -13,15 +12,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Low Cut",
@@ -31,8 +28,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:High Cut",
-      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -42,15 +38,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "High Cut",
@@ -60,8 +54,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:Spiking Deconvolution",
-      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -71,15 +64,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Spiking Deconvolution",
@@ -89,8 +80,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:Multiple Elimination",
-      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -100,15 +90,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Multiple Elimination",
@@ -118,8 +106,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:Notch",
-      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -129,15 +116,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Notch",
@@ -147,8 +132,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:Predictive Deconvolution",
-      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -158,15 +142,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Predictive Deconvolution",
@@ -176,8 +158,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:Wiener",
-      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -187,15 +168,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Wiener",
@@ -205,8 +184,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:Maximum Entropy",
-      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -216,15 +194,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Maximum Entropy",
@@ -234,8 +210,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:Minimum Entropy",
-      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -245,15 +220,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Minimum Entropy",
@@ -263,8 +236,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:F-K",
-      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -274,15 +246,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "F-K",
@@ -292,8 +262,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:Tau-P",
-      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -303,15 +272,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Tau-P",
@@ -321,8 +288,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:K-L",
-      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -332,15 +298,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "K-L",
@@ -350,8 +314,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/SeismicFilteringType:Bandpass",
-      "kind": "osdu:wks:reference-data.SeismicFilteringType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -361,15 +324,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-04T15:46:16Z",
-      "resourceVersionCreationDateTime": "2020-07-04T15:46:16Z",
       "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Bandpass",

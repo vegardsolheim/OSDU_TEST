@@ -2,8 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/LineageRelationshipType:Direct",
-      "kind": "osdu:wks:reference-data.LineageRelationshipType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.LineageRelationshipType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -13,15 +12,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-08T22:29:46Z",
-      "resourceVersionCreationDateTime": "2020-07-08T22:29:46Z",
       "source": "Workbook Published/LineageRelationshipType.1.0.0.xlsx; commit SHA 15ca18c1.",
       "data": {
         "Name": "Direct",
@@ -32,8 +29,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/LineageRelationshipType:Indirect",
-      "kind": "osdu:wks:reference-data.LineageRelationshipType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.LineageRelationshipType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -43,15 +39,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-08T22:29:46Z",
-      "resourceVersionCreationDateTime": "2020-07-08T22:29:46Z",
       "source": "Workbook Published/LineageRelationshipType.1.0.0.xlsx; commit SHA 15ca18c1.",
       "data": {
         "Name": "Indirect",
@@ -62,8 +56,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/LineageRelationshipType:Reference",
-      "kind": "osdu:wks:reference-data.LineageRelationshipType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.LineageRelationshipType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -73,15 +66,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-07-08T22:29:46Z",
-      "resourceVersionCreationDateTime": "2020-07-08T22:29:46Z",
       "source": "Workbook Published/LineageRelationshipType.1.0.0.xlsx; commit SHA 15ca18c1.",
       "data": {
         "Name": "Reference",

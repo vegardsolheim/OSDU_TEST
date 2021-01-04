@@ -2,8 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/TubularUmbilicalType:Top To Bottom",
-      "kind": "osdu:wks:reference-data.TubularUmbilicalType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.TubularUmbilicalType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -13,15 +12,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/TubularUmbilicalType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Top To Bottom",
@@ -31,8 +28,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/TubularUmbilicalType:Bottom To Top",
-      "kind": "osdu:wks:reference-data.TubularUmbilicalType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.TubularUmbilicalType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -42,15 +38,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-11-29T14:13:34Z",
-      "resourceVersionCreationDateTime": "2020-11-29T14:13:34Z",
       "source": "Workbook Authoring/TubularUmbilicalType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Bottom To Top",
