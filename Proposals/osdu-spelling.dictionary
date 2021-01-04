@@ -7,8 +7,8 @@
 abcd
 accuracies
 affine
-annums
 anisotropy
+annums
 aou
 auth
 autotracked
@@ -46,10 +46,11 @@ crsid
 ct
 cts
 curation
-datetime
 d
 datasets
+datetime
 datums
+dd
 ddmmyyyy
 deconvolution
 denormalized
@@ -71,11 +72,12 @@ ed50
 endian
 endianness
 energistics
-env
 enumerations
+env
 epsg
 esri
 extensible
+facies
 favored
 fiber
 finalization
@@ -182,9 +184,9 @@ pvt
 pwls
 regex
 reprojected
-resqml
 resistivity
 resolvable
+resqml
 rev2
 rms
 rop
@@ -207,6 +209,7 @@ spline
 srn
 ss
 st
+std
 stratigraphic
 stringified
 submitter
@@ -270,6 +273,7 @@ wp
 wpc
 www
 x
+x000d
 xline
 yyyy
 z

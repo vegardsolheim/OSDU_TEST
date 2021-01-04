@@ -6,7 +6,7 @@
 # IndexableElement [Status: NOT APPROVED!]
 IndexableElement follows the RESQML pattern. IndexableElement is used to 1) contain geometry within a representation, 2) attach properties to a representation, 3) identify portions of a representation when expressing a representation identity, and 4) construct a sub-representation from an existing representation. Several specialized indexable elements, e.g., hinge node faces, have been included to add higher order geometry to a grid representation, and are not available for other purposes.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data.IndexableElement:1.0.0`
-* Governance Authorities: namespace:reference-data/Organisation:Energistics, namespace:reference-data/Organisation:OSDU
+* Governance Authorities: Energistics, OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema IndexableElement.1.0.0](../../Authoring/reference-data/IndexableElement.1.0.0.json)
 * Link to &rarr; [Generated Schema IndexableElement.1.0.0](../../Generated/reference-data/IndexableElement.1.0.0.json)
@@ -146,5 +146,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2020, The Open Group**_ <br/>
+_**Copyright 2021, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

@@ -1,5 +1,5 @@
 {
-  "x-osdu-license": "Copyright 2020, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "x-osdu-license": "Copyright 2021, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/AbstractProperty.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:work-product-component.AbstractProperty:1.0.0",
@@ -171,12 +171,18 @@
             "PropertyTopologyID": {
               "type": "string",
               "title": "PropertyTopologyID",
-              "description": "The srn of the topology the property refers to (WPC srn)"
+              "description": "The srn of the topology the property refers to (WPC srn)",
+              "format": "json-pointer",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform"
             },
             "IndexableElementID": {
               "type": "string",
               "title": "IndexableElementID",
               "description": "Indexable elements are used to link property values and geometry to a representation - for instance a property could be attached to a flow grid's cell or face, or to a Triangulated surface's point",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-existing-standard": "RESQML",
               "pattern": "^[\\w\\-\\.]+:reference-data\\/IndexableElement:.+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -189,6 +195,8 @@
               "type": "string",
               "title": "CategoryID",
               "description": "The category the property belongs to. It can be either discrete, categorical, Continuous, Comment or a Boolean",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-existing-standard": "RESQML",
               "pattern": "^[\\w\\-\\.]+:reference-data\\/PropertyCategory:.+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -200,27 +208,38 @@
             "MaxValue": {
               "type": "number",
               "title": "MaxValue",
-              "description": "Maximum value of the Property"
+              "description": "Maximum value of the Property",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform"
             },
             "MeanValue": {
               "type": "number",
               "title": "MeanValue",
-              "description": "Mean value of the Property"
+              "description": "Mean value of the Property",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform"
             },
             "MinValue": {
               "type": "number",
               "title": "MinValue",
-              "description": "Min value of the Property"
+              "description": "Min value of the Property",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform"
             },
             "StdDeviation": {
               "type": "number",
               "title": "StdDeviation",
-              "description": "Standard deviation value of the Property"
+              "description": "Standard deviation value of the Property",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform"
             },
             "UnitOfMeasureID": {
               "type": "string",
               "title": "PropertyUnit",
               "description": "Unit of Measure of the property",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-existing-standard": "FrameOfReference",
               "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitOfMeasure:.+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -233,6 +252,9 @@
               "type": "string",
               "title": "ClassificationTableID",
               "description": "The srn of the Classification table associated to a categorical property. Can be based on a defined dictionary of rock types",
+              "format": "json-pointer",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
               "pattern": "^[\\w\\-\\.]+:work-product-component\\/ClassificationTable:.+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -245,6 +267,9 @@
               "type": "string",
               "title": "PropertyTypeID",
               "description": "A description of a property name relative to a standard definition. For example, you may specify if the property kind is abstract, the dictionary in which the property is unique, and the representative unit of measure. Property Kind Name provides global semantics about the meaning of the property values (for example, porosity, permeability, saturation, etc",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-existing-standard": "PWLS 3.0",
               "pattern": "^[\\w\\-\\.]+:reference-data\\/PropertyType:.+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -257,19 +282,30 @@
               "type": "array",
               "title": "RealizationIndices",
               "description": "Optional element indicating the realization index (metadata). Used if the property is the result of a multi-realization process.",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
               "items": {}
             },
             "FacetIDs": {
               "type": "array",
               "title": "Facet Ids",
               "description": "Ordered array with: FacetType, FacetRole, both calling specific references\n\nFacetType: Enumerations of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics). \n\nFacetRole: Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as \"maximum\", \"minimum\" which apply to a lot of different property types.",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-existing-standard": "RESQML",
               "items": {
                 "type": "object",
+                "title": "Facet",
+                "description": "A tuple FacetType, FacetRole, both calling specific references_x000D__x000D_FacetType: Enumeration of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics). _x000D__x000D_FacetRole: Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as \"maximum\", \"minimum\" which apply to a lot of different property types.",
                 "properties": {
                   "FacetTypeID": {
                     "type": "string",
                     "title": "Facet Type ID",
                     "description": "FacetType: An 'enumeration' of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics).",
+                    "format": "json-pointer",
+                    "x-osdu-attribution-authority": "Energistics",
+                    "x-osdu-attribution-publication": "The OSDU Data Platform",
+                    "x-osdu-existing-standard": "RESQML",
                     "pattern": "^[\\w\\-\\.]+:reference-data\\/FacetType:.+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
@@ -282,6 +318,10 @@
                     "type": "string",
                     "title": "Facet Role ID",
                     "description": "Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as \"maximum\", \"minimum\" which apply to a lot of different property types.",
+                    "format": "json-pointer",
+                    "x-osdu-attribution-authority": "Energistics",
+                    "x-osdu-attribution-publication": "The OSDU Data Platform",
+                    "x-osdu-existing-standard": "RESQML",
                     "pattern": "^[\\w\\-\\.]+:reference-data\\/FacetRole:.+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
@@ -301,17 +341,25 @@
               "type": "array",
               "title": "TimeValues",
               "description": "Always present when attached to time values, even when time values defined through time series (array of date-times). If the property is attached to a time-series object, denormalized array of time to ease search",
+              "format": "date-time",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
               "items": {}
             },
             "TimeIndices": {
               "type": "number",
               "title": "TimeIndices",
-              "description": "When using time series, allow to associate a single stamp to the property, if not present the property contains all time stamps of the time series."
+              "description": "When using time series, allow to associate a single stamp to the property, if not present the property contains all time stamps of the time series.",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "The OSDU Data Platform"
             },
             "TimeSeriesID": {
               "type": "string",
               "title": "TimeSeriesID",
               "description": "Time series the property is associated to (srn)",
+              "format": "json-pointer",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
               "pattern": "^[\\w\\-\\.]+:work-product-component\\/TimeSeries:.+:[0-9]*$",
               "x-osdu-relationship": [
                 {

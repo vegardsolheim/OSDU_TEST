@@ -24,13 +24,17 @@
           "type": "string",
           "title": "Property Type Numerical Table Lookup ID",
           "description": "UID of the table lookup associates indices to a cell inside a table of values. Example of use: storage of indices associated with empirical tables, such as PVT table, relative permeability etc\u2026",
-          "example": "Categorical"
+          "example": "Categorical",
+          "x-osdu-attribution-authority": "Energistics",
+          "x-osdu-attribution-publication": "The OSDU Data Platform"
         },
         "PropertyTableLookupType": {
           "type": "string",
           "title": "PropertyTableLookupType",
           "description": "Defines the type of Property table lookup. It can be either a StringTableLookup or a DoubleTableLookup. \nString to Integer Lookup table, used to associate a integer to a string value, commonly used in Facies property description.\nDouble lookup table, used to associated key value pairs",
           "example": "StringTable or DoubleTable",
+          "x-osdu-attribution-authority": "Energistics",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
           "pattern": "^[\\w\\-\\.]+:reference-data\\/PropertyTableLookupType:.+:[0-9]*$"
         }
       }

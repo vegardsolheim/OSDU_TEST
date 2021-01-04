@@ -2,7 +2,7 @@
   "x-osdu-review-status": "NOT APPROVED!",
   "x-osdu-governance-model": "FIXED",
   "x-osdu-governance-authorities": [
-    "namespace:reference-data/Organisation:Energistics"
+    "Energistics"
   ],
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/FacetType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
