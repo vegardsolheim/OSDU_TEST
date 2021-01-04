@@ -1125,7 +1125,7 @@ class ProposalRecord(object):
                 ens = example[5:].split('|')
                 prp_dict[Constants.ENUM] = ens
                 return
-            elif typ != Constants.STRING: # PersistableReference strings must stay string!
+            elif typ != Constants.STRING:  # PersistableReference strings must stay string!
                 try:
                     example = json.loads(self.example, encoding=Constants.UTF8)
                 except Exception:
@@ -1227,6 +1227,7 @@ class OsduSchemaComposer(object):
                     self.__add_resources()
                     self.__merge_data()
                 self.__test_patterns()
+                self.__test_uom_hints()
                 self.__check_spelling()
                 self.__decorate_relationships(self.schema)
                 os.makedirs(os.path.dirname(target), exist_ok=True)
@@ -1269,7 +1270,7 @@ class OsduSchemaComposer(object):
                 self.type_repo[entity] = target
 
     def __save_type_repo(self):
-        if Constants.REFERENCE_VALUES_REPO is None:
+        if Constants.REFERENCE_VALUES_REPO is None or self.do_one:
             return
         grp_type_constant = 'GroupType'
         type_version = pathlib.Path(self.type_repo.get('Type', '')).as_posix().split('/')[-1].replace(
@@ -1664,6 +1665,30 @@ class OsduSchemaComposer(object):
             if n_mismatches == 0 or n_matches == 0:
                 Logger.log_error_or_warning('Warning: no examples matching this pattern: {}'.format(pattern))
 
+    def __test_uom_hints(self):
+        uom_hints = {Constants.PROPERTIES: list(), 'unitReferences': list()}
+        self.__find_uom_hints(self.schema, '', uom_hints)
+        for uom_spec in uom_hints['unitReferences']:
+            for prp, uom in uom_spec.items():
+                found = self.__search_referenced_uom_property(prp, uom, uom_hints[Constants.PROPERTIES])
+                if not found:
+                    Logger.log_error_or_warning(
+                        'Error: {} has "{}" with UOM_via_property, which refers to property "{}", '
+                        'which is not found in the schema.'.format(self.entity_info.entity_type,
+                                                                   prp.split('.')[-1], uom))
+
+    def __search_referenced_uom_property(self, prp, uom, property_candidates):
+        found = False
+        for p in property_candidates:
+            if p.endswith(uom):
+                double_check = prp.replace(prp.split('.')[-1], uom) == p
+                if not double_check:
+                    Logger.log_error_or_warning(
+                        'Warning: {}: UOM_via_property reference not same level for "{}" "{}". '
+                        'The normalizer may not support that.'.format(self.entity_info.entity_type, prp, p))
+                found = True
+        return found
+
     def __check_spelling(self):
         self.spell.context = '{}/{}.{}.{}.{}'.format(self.entity_info.group_type, self.entity_info.entity_type,
                                                      self.entity_info.major_version, self.entity_info.minor_version,
@@ -1700,6 +1725,37 @@ class OsduSchemaComposer(object):
         elif isinstance(schema, list):
             for item in schema:
                 OsduSchemaComposer.__find_patterns(item, patterns)
+
+    @staticmethod
+    def __find_uom_hints(schema, cumulative_key: str, uom_hints):
+        if isinstance(schema, dict):
+            OsduSchemaComposer.__find_uom_hints_in_dict(schema, cumulative_key, uom_hints)
+        elif isinstance(schema, list):
+            for item in schema:
+                OsduSchemaComposer.__find_uom_hints(item, cumulative_key, uom_hints)
+
+    @staticmethod
+    def __find_uom_hints_in_dict(schema: dict, cumulative_key: str, uom_hints: dict):
+        if Constants.OSDU_FOR_TAG in schema:
+            uom_hint = schema[Constants.OSDU_FOR_TAG]
+            if uom_hint.startswith('UOM_via_property'):
+                uom_hint = uom_hint.split(':')[-1]
+                element = {cumulative_key: uom_hint}
+                uom_hints['unitReferences'].append(element)
+        else:
+            for key, value in schema.items():
+                k = cumulative_key + '.' + key
+                if OsduSchemaComposer.__is_a_relation_candidate(value):
+                    uom_hints[Constants.PROPERTIES].append(k)
+                OsduSchemaComposer.__find_uom_hints(value, k, uom_hints)
+
+    @staticmethod
+    def __is_a_relation_candidate(schema) -> bool:
+        if isinstance(schema, dict):
+            p_type = schema.get(Constants.TYPE)
+            if p_type and p_type == Constants.STRING:
+                return True
+        return False
 
     @staticmethod
     def __get_fixed_example_matches():
