@@ -76,7 +76,10 @@ Warning: inconsistent entity name in $id ({id}) and file name ({file}). The gene
 Warning: inconsistent group name in $id ({id}) and file name({file}). The generated schema will use the file name derived group. | As explained.
 Warning: The title property is missing in the schema: {entity} | Missing title.
 Warning: The entity's description is missing: {entity} | Missing description.
-Error: {entity} in {file-paths} | The same entity name/version exists in multiple group-type folders.
+Error: {entity} in {file-paths} | The same entity name/version exists in multiple group-type folders. This is not recommended.
+Error: VelocityModeling has "RecordLength" with UOM_via_property, which refers to property "SeismicDomainUoM", which is not found in the schema. | The `UOM_via_property:SomeOtherProperty` refers to another property with name SomeOtherProperty - but this property is not defined in the schema.
+Warning: VelocityModeling: UOM_via_property reference not same level for "{}" "{}". The normalizer may not support that. | The `UOM_via_property:SomeOtherProperty` _should_ refer to s sibling of the current property. The Normalizer many not know how to navigate to the property. Up to now such complex UnitOfMeasure references have been avoided. 
+
 
 # Schema Composition Sequence
 ![Successful sequence diagram for the script](OsduSchemaComposer.png) 
