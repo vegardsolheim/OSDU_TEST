@@ -2,8 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/FacetType:conditions",
-      "kind": "osdu:wks:reference-data.FacetType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.FacetType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -13,15 +12,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "conditions",
@@ -34,8 +31,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetType:direction",
-      "kind": "osdu:wks:reference-data.FacetType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.FacetType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -45,15 +41,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "direction",
@@ -66,8 +60,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetType:netgross",
-      "kind": "osdu:wks:reference-data.FacetType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.FacetType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -77,15 +70,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "netgross",
@@ -98,8 +89,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetType:qualifier",
-      "kind": "osdu:wks:reference-data.FacetType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.FacetType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -109,15 +99,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "qualifier",
@@ -130,8 +118,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetType:statistics",
-      "kind": "osdu:wks:reference-data.FacetType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.FacetType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -141,15 +128,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "statistics",
@@ -162,8 +147,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/FacetType:what",
-      "kind": "osdu:wks:reference-data.FacetType.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.FacetType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -173,15 +157,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "what",

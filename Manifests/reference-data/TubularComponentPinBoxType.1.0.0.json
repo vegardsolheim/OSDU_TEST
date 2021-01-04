@@ -19,7 +19,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+      "source": "Workbook Authoring/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA 262d11ac.",
       "data": {
         "Name": "BoxPin",
         "ID": "BoxPin",
@@ -45,7 +45,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+      "source": "Workbook Authoring/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA 262d11ac.",
       "data": {
         "Name": "PinBox",
         "ID": "PinBox",
@@ -71,7 +71,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+      "source": "Workbook Authoring/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA 262d11ac.",
       "data": {
         "Name": "BoxBox",
         "ID": "BoxBox",
@@ -97,7 +97,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+      "source": "Workbook Authoring/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA 262d11ac.",
       "data": {
         "Name": "PinPin",
         "ID": "PinPin",

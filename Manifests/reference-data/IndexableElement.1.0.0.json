@@ -2,8 +2,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:cells",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -13,15 +12,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "cells",
@@ -34,8 +31,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:column edges",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -45,15 +41,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "column edges",
@@ -66,8 +60,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:columns",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -77,15 +70,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "columns",
@@ -98,8 +89,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:contacts",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -109,15 +99,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "contacts",
@@ -130,8 +118,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:coordinate lines",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -141,15 +128,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "coordinate lines",
@@ -162,8 +147,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:edges",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -173,15 +157,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "edges",
@@ -194,8 +176,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:edges per column",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -205,15 +186,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "edges per column",
@@ -226,8 +205,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:enumerated elements",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -237,15 +215,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "enumerated elements",
@@ -258,8 +234,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:faces",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -269,15 +244,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "faces",
@@ -290,8 +263,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:faces per cell",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -301,15 +273,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "faces per cell",
@@ -322,8 +292,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:interval edges",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -333,15 +302,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "interval edges",
@@ -354,8 +321,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:intervals",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -365,15 +331,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "intervals",
@@ -386,8 +350,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:I0",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -397,15 +360,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "I0",
@@ -418,8 +379,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:I0 edges",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -429,15 +389,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "I0 edges",
@@ -450,8 +408,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:J0",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -461,15 +418,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "J0",
@@ -482,8 +437,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:J0 edges",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -493,15 +447,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "J0 edges",
@@ -514,8 +466,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:layers",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -525,15 +476,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "layers",
@@ -546,8 +495,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:nodes",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -557,15 +505,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "nodes",
@@ -578,8 +524,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:nodes per cell",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -589,15 +534,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "nodes per cell",
@@ -610,8 +553,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:nodes per edge",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -621,15 +563,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "nodes per edge",
@@ -642,8 +582,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:nodes per face",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -653,15 +592,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "nodes per face",
@@ -674,8 +611,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:patches",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -685,15 +621,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "patches",
@@ -706,8 +640,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:pillars",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -717,15 +650,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "pillars",
@@ -738,8 +669,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:regions",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -749,15 +679,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "regions",
@@ -770,8 +698,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:representation",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -781,15 +708,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "representation",
@@ -802,8 +727,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:subnodes",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -813,15 +737,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "subnodes",
@@ -834,8 +756,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data/IndexableElement:triangles",
-      "kind": "osdu:wks:reference-data.IndexableElement.1.0.0",
-      "groupType": "reference-data",
+      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -845,15 +766,13 @@
         ]
       },
       "legal": {
-        "legalTags": [
+        "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "resourceObjectCreationDateTime": "2020-12-04T18:59:54Z",
-      "resourceVersionCreationDateTime": "2020-12-04T18:59:54Z",
       "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "triangles",
