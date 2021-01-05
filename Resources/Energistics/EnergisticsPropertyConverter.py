@@ -9,8 +9,10 @@ class EnergisticsPropertyConverter(object):
     PROPERTIES_XLSX = 'PWLS 3 properties RC v01.xlsx'
     PROPERTY_KEY = 'Property GUID'
     PARENT = 'parent property'
+    SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
 
     def __init__(self):
+        self.unit_quantity_look_up = UnitQuantity().unit_quantities
         self.ws_property = self.read_properties()
         self.title = self.ws_property.cell(row=1, column=1).value
         self.date = '2020-05-12T01:42:00Z'
@@ -152,13 +154,23 @@ class EnergisticsPropertyConverter(object):
             for k, v in item.items():
                 key = translate.get(k, '')
                 column = look_up.get(key)
+                final_value = self.__handle_relationships(key, v)
                 if column is not None:
-                    ws.cell(row, column, v)
+                    ws.cell(row, column, final_value)
             for k, v in fixed.items():
                 column = look_up.get(k)
                 if column is not None:
                     ws.cell(row, column, v)
             row += 1
+
+    def __handle_relationships(self, column_name: str, raw_value: str) -> str:
+        if column_name == 'ParentPropertyTypeID':
+            value = '{}:reference-data/PropertyType:{}:'.format(self.SRN_NAMESPACE_PREFIX, raw_value)
+        elif column_name == 'UnitQuantityID':
+            value = '{}:reference-data/UnitQuantity:{}:'.format(self.SRN_NAMESPACE_PREFIX, raw_value)
+        else:
+            value = raw_value
+        return value
 
     @staticmethod
     def __get_workbook_look_up(ws: Worksheet) -> dict:
@@ -171,6 +183,20 @@ class EnergisticsPropertyConverter(object):
                     look_up[cell.column] = value
             break
         return look_up
+
+
+class UnitQuantity(object):
+    def __init__(self):
+        file_path = os.path.abspath(__file__)
+        root = os.path.dirname(os.path.dirname(os.path.dirname(file_path)))
+        path = os.path.join(root, 'Manifests', 'reference-data', 'UnitQuantity.1.0.0.json')
+        manifest = UnitOfMeasure.load_json(path)
+        self.unit_quantities = dict()
+        for uq in manifest.get('ReferenceData'):
+            uq_id = uq.get('id')
+            uq_code = uq.get('data', dict()).get('Code')
+            if uq_id and uq_code:
+                self.unit_quantities[uq_code] = uq_id
 
 
 class UnitOfMeasure(object):
