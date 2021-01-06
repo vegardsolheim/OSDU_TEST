@@ -402,7 +402,7 @@ class ReferenceValueWorkbookReader(object):
                 elements = list()
                 for key in self.headers:
                     value = item.get(key, '-')
-                    if '[]' in key:
+                    if '[]' in key or '|' in value:  # these are encoded array elements
                         value = ', '.join(value.split('|'))
                     elements.append(value)
                 lines.append('|'.join(elements))
