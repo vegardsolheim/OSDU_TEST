@@ -1413,6 +1413,81 @@
     }
   },
   {
+    "id": "{{NAMESPACE}}:type/Type:FacetRole",
+    "kind": "osdu:wks:type.Type:1.0.0",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "data": {
+      "Name": "FacetRole",
+      "Description": "The role of a facet, e.g. maximum threshold, cumulative, surface condition, reservoir condition, oil, water, gas, condensate.",
+      "Schema": "http://json-schema.org/draft-07/schema#",
+      "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FacetRole.1.0.0.json",
+      "SchemaKind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "GroupType": "reference-data",
+      "IsReferenceValueType": true,
+      "GovernanceAuthorities": [
+        "Energistics",
+        "OSDU"
+      ],
+      "NaturalKeys": [
+        "data.Code",
+        "data.Name"
+      ],
+      "GovernanceModel": "OPEN"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:type/Type:FacetType",
+    "kind": "osdu:wks:type.Type:1.0.0",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "data": {
+      "Name": "FacetType",
+      "Description": "Description missing!",
+      "Schema": "http://json-schema.org/draft-07/schema#",
+      "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FacetType.1.0.0.json",
+      "SchemaKind": "osdu:wks:reference-data.FacetType:1.0.0",
+      "GroupType": "reference-data",
+      "IsReferenceValueType": true,
+      "GovernanceAuthorities": [
+        "Energistics"
+      ],
+      "NaturalKeys": [
+        "data.Code",
+        "data.Name"
+      ],
+      "GovernanceModel": "FIXED"
+    }
+  },
+  {
     "id": "{{NAMESPACE}}:type/Type:FacilityEventType",
     "kind": "osdu:wks:type.Type:1.0.0",
     "acl": {
@@ -1669,6 +1744,44 @@
         "data.Name"
       ],
       "GovernanceModel": "OPEN"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:type/Type:IndexableElement",
+    "kind": "osdu:wks:type.Type:1.0.0",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "data": {
+      "Name": "IndexableElement",
+      "Description": "IndexableElement follows the RESQML pattern. IndexableElement is used to 1) contain geometry within a representation, 2) attach properties to a representation, 3) identify portions of a representation when expressing a representation identity, and 4) construct a sub-representation from an existing representation. Several specialized indexable elements, e.g., hinge node faces, have been included to add higher order geometry to a grid representation, and are not available for other purposes.",
+      "Schema": "http://json-schema.org/draft-07/schema#",
+      "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/IndexableElement.1.0.0.json",
+      "SchemaKind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "GroupType": "reference-data",
+      "IsReferenceValueType": true,
+      "GovernanceAuthorities": [
+        "Energistics",
+        "OSDU"
+      ],
+      "NaturalKeys": [
+        "data.Code",
+        "data.Name"
+      ],
+      "GovernanceModel": "FIXED"
     }
   },
   {
@@ -2856,6 +2969,43 @@
     }
   },
   {
+    "id": "{{NAMESPACE}}:type/Type:PropertyCategory",
+    "kind": "osdu:wks:type.Type:1.0.0",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "data": {
+      "Name": "PropertyCategory",
+      "Description": "Description Missing!",
+      "Schema": "http://json-schema.org/draft-07/schema#",
+      "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PropertyCategory.1.0.0.json",
+      "SchemaKind": "osdu:wks:reference-data.PropertyCategory:1.0.0",
+      "GroupType": "reference-data",
+      "IsReferenceValueType": true,
+      "GovernanceAuthorities": [
+        "Energistics"
+      ],
+      "NaturalKeys": [
+        "data.Code",
+        "data.Name"
+      ],
+      "GovernanceModel": "FIXED"
+    }
+  },
+  {
     "id": "{{NAMESPACE}}:type/Type:PropertyFieldRepresentationType",
     "kind": "osdu:wks:type.Type:1.0.0",
     "acl": {
@@ -2921,6 +3071,80 @@
       "IsReferenceValueType": true,
       "GovernanceAuthorities": [
         "OSDU"
+      ],
+      "NaturalKeys": [
+        "data.Code",
+        "data.Name"
+      ],
+      "GovernanceModel": "OPEN"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:type/Type:PropertyTableLookupType",
+    "kind": "osdu:wks:type.Type:1.0.0",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "data": {
+      "Name": "PropertyTableLookupType",
+      "Description": "Description missing!",
+      "Schema": "http://json-schema.org/draft-07/schema#",
+      "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PropertyTableLookupType.1.0.0.json",
+      "SchemaKind": "osdu:wks:reference-data.PropertyTableLookupType:1.0.0",
+      "GroupType": "reference-data",
+      "IsReferenceValueType": true,
+      "GovernanceAuthorities": [
+        "Energistics"
+      ],
+      "NaturalKeys": [
+        "data.Code",
+        "data.Name"
+      ],
+      "GovernanceModel": "FIXED"
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:type/Type:PropertyType",
+    "kind": "osdu:wks:type.Type:1.0.0",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "data": {
+      "Name": "PropertyType",
+      "Description": "PropertyType is part of Energistics PWLS 3, which defines a detailed hierarchy of properties linked to the Energistics UnitQuantity/UnitOfMeasure.",
+      "Schema": "http://json-schema.org/draft-07/schema#",
+      "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PropertyType.1.0.0.json",
+      "SchemaKind": "osdu:wks:reference-data.PropertyType:1.0.0",
+      "GroupType": "reference-data",
+      "IsReferenceValueType": true,
+      "GovernanceAuthorities": [
+        "Energistics"
       ],
       "NaturalKeys": [
         "data.Code",
@@ -4737,6 +4961,70 @@
     }
   },
   {
+    "id": "{{NAMESPACE}}:type/Type:AbstractProperty",
+    "kind": "osdu:wks:type.Type:1.0.0",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "data": {
+      "Name": "AbstractProperty",
+      "Description": "The reservoir property representation record, derived from the RESQML AbstractProperty. In RESQML, all subsurface or surface values tied to specific topological locations (or IndexableElements) in a model are carried by any concrete data object that derives from abstract property (contained in the properties package) attached to one or more representations. A representation can have several properties and provides the indexable elements for these lists of values (for more information see IndexableElement).",
+      "Schema": "http://json-schema.org/draft-07/schema#",
+      "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/AbstractProperty.1.0.0.json",
+      "SchemaKind": "osdu:wks:work-product-component.AbstractProperty:1.0.0",
+      "GroupType": "work-product-component",
+      "IsReferenceValueType": false,
+      "GovernanceAuthorities": [
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
+      ]
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:type/Type:ClassificationTable",
+    "kind": "osdu:wks:type.Type:1.0.0",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "data": {
+      "Name": "ClassificationTable",
+      "Description": "Missing Description!",
+      "Schema": "http://json-schema.org/draft-07/schema#",
+      "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ClassificationTable.1.0.0.json",
+      "SchemaKind": "osdu:wks:work-product-component.ClassificationTable:1.0.0",
+      "GroupType": "work-product-component",
+      "IsReferenceValueType": false,
+      "GovernanceAuthorities": [
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
+      ]
+    }
+  },
+  {
     "id": "{{NAMESPACE}}:type/Type:DataQuality",
     "kind": "osdu:wks:type.Type:1.0.0",
     "acl": {
@@ -5017,6 +5305,38 @@
       "Schema": "http://json-schema.org/draft-07/schema#",
       "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SeismicTraceData.1.0.0.json",
       "SchemaKind": "osdu:wks:work-product-component.SeismicTraceData:1.0.0",
+      "GroupType": "work-product-component",
+      "IsReferenceValueType": false,
+      "GovernanceAuthorities": [
+        "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
+      ]
+    }
+  },
+  {
+    "id": "{{NAMESPACE}}:type/Type:TimeSeries",
+    "kind": "osdu:wks:type.Type:1.0.0",
+    "acl": {
+      "owners": [
+        "{{DATA_OWNERS_GROUP}}"
+      ],
+      "viewers": [
+        "{{DATA_VIEWERS_GROUP}}"
+      ]
+    },
+    "legal": {
+      "legaltags": [
+        "{{LEGAL_TAG}}"
+      ],
+      "otherRelevantDataCountries": [
+        "{{ISO_3166_ALPHA_2_CODE}}"
+      ]
+    },
+    "data": {
+      "Name": "TimeSeries",
+      "Description": "Description missing!",
+      "Schema": "http://json-schema.org/draft-07/schema#",
+      "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/TimeSeries.1.0.0.json",
+      "SchemaKind": "osdu:wks:work-product-component.TimeSeries:1.0.0",
       "GroupType": "work-product-component",
       "IsReferenceValueType": false,
       "GovernanceAuthorities": [
