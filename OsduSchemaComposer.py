@@ -8,7 +8,7 @@ import re
 import pathlib
 import openpyxl
 import datetime
-from typing import Union, Tuple
+from typing import Union, Tuple, Any
 # noinspection PyPackageRequirements
 from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
 
@@ -1001,7 +1001,7 @@ class ProposalRecord(object):
         self.referenced_obj_version = self.__set_version_number(ExcelProposalParser.HDR_PRP_ROV)
         self.referenced_obj_group_type = self.__set_string(ExcelProposalParser.HDR_PRP_GRP)
         self.constant = self.__set_string(ExcelProposalParser.HDR_PRP_CON)
-        self.is_derived = self.__set_boolean(ExcelProposalParser.HDR_PRP_DRV)
+        self.is_derived = self.__set_string(ExcelProposalParser.HDR_PRP_DRV)
         self.format = self.__set_string(ExcelProposalParser.HDR_PRP_FMT)
         self.is_indexed = self.__set_boolean(ExcelProposalParser.HDR_PRP_IDX, True)
         self.frame_of_reference = self.__set_string(ExcelProposalParser.HDR_PRP_FOR)
@@ -1102,8 +1102,9 @@ class ProposalRecord(object):
             prp_dict[Constants.FORMAT] = self.format
         if self.example is not None:
             self.__example_or_enum(prp_dict)
-        if self.is_derived:
-            prp_dict[Constants.OSDU_DERIVED_TAG] = True
+        derived = self.__is_derived_value_for_schema_definition()
+        if derived is not None:
+            prp_dict[Constants.OSDU_DERIVED_TAG] = derived
         if not self.is_indexed:
             prp_dict[Constants.OSDU_SKIP_INDEXING_TAG] = True
         if self.frame_of_reference:
@@ -1116,6 +1117,14 @@ class ProposalRecord(object):
             prp_dict[Constants.OSDU_ATTRIBUTION_REVISION] = self.attribution_revision
         if self.existing_standard:
             prp_dict[Constants.OSDU_EXISTING_STANDARD] = self.existing_standard
+
+    def __is_derived_value_for_schema_definition(self) -> Union[str, None]:
+        value = None
+        if self.is_derived is not None and self.is_derived != 'N':
+            value = self.is_derived
+            if self.is_derived.startswith('Y:'):
+                value = self.is_derived[2:]
+        return value
 
     def __example_or_enum(self, prp_dict: dict):
         example = self.example
@@ -1228,6 +1237,7 @@ class OsduSchemaComposer(object):
                     self.__merge_data()
                 self.__test_patterns()
                 self.__test_uom_hints()
+                self.__test_derived_properties()
                 self.__check_spelling()
                 self.__decorate_relationships(self.schema)
                 os.makedirs(os.path.dirname(target), exist_ok=True)
@@ -1664,6 +1674,72 @@ class OsduSchemaComposer(object):
                     n_mismatches += 1
             if n_mismatches == 0 or n_matches == 0:
                 Logger.log_error_or_warning('Warning: no examples matching this pattern: {}'.format(pattern))
+
+    def __test_derived_properties(self):
+        derived_properties = dict()
+        self.__find_derived_property_info(self.schema, '', derived_properties)
+        for entity, infos in derived_properties.items():
+            search_for = '{}.*{}'.format(entity, Constants.JSON_EXTENSION)
+            paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, search_for)
+            if len(paths) > 0:
+                target_schema = Utility.load_json(paths[0])
+                prp_list = dict()
+                self.__create_property_list(target_schema, '', prp_list)
+                for info in infos:
+                    check = '.data.' + info.get('targetProperty', '') + '.' + Constants.TYPE
+                    if check not in prp_list.keys():
+                        Logger.log_error_or_warning(
+                            'Error in derived property definition: entity {}, derived property {}.'.
+                                format(self.entity_info.entity_type, info.get('sourceProperty')))
+                    elif prp_list[check] != info[Constants.TYPE]:
+                        Logger.log_error_or_warning(
+                            'Error in derived property, mismatching value types: entity {}, derived property {}.'.
+                                format(self.entity_info.entity_type, info.get('sourceProperty')))
+
+    def __find_derived_property_info(self, schema: Any, cumulative_key: str, derived_properties: dict):
+        if isinstance(schema, dict):
+            self.__find_derived_property_info_in_dict(schema, cumulative_key, derived_properties)
+        elif isinstance(schema, list):
+            for fragment in schema:
+                self.__find_derived_property_info(fragment, cumulative_key, derived_properties)
+
+    def __find_derived_property_info_in_dict(self, schema: dict, cumulative_key: str, derived_properties: dict):
+        for key, fragment in schema.items():
+            derived = schema.get(Constants.OSDU_DERIVED_TAG)
+            p_type = schema.get(Constants.TYPE, '')
+            if derived and derived != 'N' and key == Constants.TYPE:
+                entity = derived.split(':')[0]
+                prp = derived.split(':')[-1]
+                info = derived_properties.get(entity, list())
+                item = {'targetProperty': prp, 'sourceProperty': cumulative_key, Constants.TYPE: p_type}
+                info.append(item)
+                derived_properties[entity] = info
+            else:
+                k = cumulative_key + '.' + key
+                self.__find_derived_property_info(fragment, k, derived_properties)
+
+    @staticmethod
+    def __create_property_list(schema: Any, cumulative_key: str, prp_list: dict):
+        if isinstance(schema, dict):
+            p_type = schema.get(Constants.TYPE)
+            for key, fragment in schema.items():
+                k = OsduSchemaComposer.__filter_json_artefacts(schema, fragment, cumulative_key, key)
+                if p_type is not None:
+                    prp_list[k] = p_type
+                OsduSchemaComposer.__create_property_list(fragment, k, prp_list)
+        elif isinstance(schema, list):
+            for fragment in schema:
+                OsduSchemaComposer.__create_property_list(fragment, cumulative_key, prp_list)
+
+    @staticmethod
+    def __filter_json_artefacts(schema: Any, fragment: Any, cumulative_key: str, key: str) -> str:
+        if isinstance(schema, dict) and \
+                schema.get(Constants.TYPE, '') == Constants.OBJECT and key == Constants.PROPERTIES or \
+                key == 'allOf' or key == 'oneOf':
+            result = cumulative_key
+        else:
+            result = cumulative_key + '.' + key
+        return result
 
     def __test_uom_hints(self):
         uom_hints = {Constants.PROPERTIES: list(), 'unitReferences': list()}
