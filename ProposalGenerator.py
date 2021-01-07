@@ -220,7 +220,7 @@ class ProposalGenerator(object):
         else:
             result[self.REC_IDX] = 'N'
         if prp.get(Constants.OSDU_DERIVED_TAG, False):
-            result[self.REC_IDR] = 'Y'
+            result[self.REC_IDR] = 'Y:' + prp.get(Constants.OSDU_DERIVED_TAG)
         else:
             result[self.REC_IDR] = 'N'
 
@@ -230,6 +230,7 @@ class ProposalGenerator(object):
         self.__make_relationship(item, result)
         sheet_name = self.__create_sheet_name(result)
         if Constants.PROPERTIES in item:
+            self.__duplicate_decorations_in_item(prp, item)
             self.__set_up_nested_sheet(result, item, sheet_name, parent_name, Constants.NESTED)
         elif Constants.ALL_OF in item:
             self.__set_up_nested_sheet(result, item, sheet_name, parent_name, Constants.NESTED_ALL_OF)
@@ -245,6 +246,15 @@ class ProposalGenerator(object):
             ws = self.workbook.add_nested_sheet(info)
             self.__scan_properties(ws, item)
             self.sheets[name] = {'sheet': ws, 'schema': item}
+
+    @staticmethod
+    def __duplicate_decorations_in_item(prp: dict, item: dict):
+        title = prp.get(Constants.TITLE)
+        description = prp.get(Constants.DESCRIPTION)
+        if title is not None and Constants.TITLE not in item:
+            item[Constants.TITLE] = title
+        if description is not None and Constants.DESCRIPTION not in item:
+            item[Constants.DESCRIPTION] = description
 
     @staticmethod
     def __singularise(name: str) -> str:
@@ -505,10 +515,14 @@ class OsduTemplate(object):
                                                    'input_title': 'Select a FoR Style:',
                                                    'source': '=FoR',
                                                    'error_type': 'warning',
-                                                   'error_title': 'Invalid FoR Style!',
-                                                   'error_message': 'Frame of Reference style is not in list.',
+                                                   'error_title': 'Special FoR Style!',
+                                                   'error_message': 'Frame of Reference style is not in list. Check '
+                                                                    'that the referenced UnitQuantity or PropertyName '
+                                                                    'exist. The workbook does not validate this.',
                                                    'input_message': 'Allowed are additional instructions with colon : '
-                                                                    'separator after the following keywords:\nUOM\nCRS'
+                                                                    'separator after the following keywords:\rUOM'
+                                                                    '\rUOM:<UnitQuantity>'
+                                                                    '\rUOM_via_property:<PropertyName>\rCRS'
                                                                     '\rDateTime\rAzimuthReference\r<empty>'})
         col = self.__look_up_record_column_no('RO Group Type')
         ws.data_validation(sr, col, sr + nr, col, {'validate': 'list',
@@ -525,9 +539,13 @@ class OsduTemplate(object):
         col = self.__look_up_record_column_no('Is Derived?')
         ws.data_validation(sr, col, sr + nr, col, {'validate': 'list',
                                                    'input_title': 'Is property derived?',
-                                                   'source': ['Y', 'N'],
-                                                   'error_title': self.INVALID_CHOICE,
-                                                   'error_message': self.SELECT_Y_N})
+                                                   'error_type': 'warning',
+                                                   'source': ['N', 'Y:which-entity:which-property'],
+                                                   'error_title': 'Check your choice',
+                                                   'input_message': 'Default N - or Y:which-entity:which-property '
+                                                                    'indicating the entity and property names, '
+                                                                    'from which the value is derived from.',
+                                                   'error_message': 'N or Y:which-entity:which-property to derive from'})
         col = self.__look_up_record_column_no('Is Indexed?')
         ws.data_validation(sr, col, sr + nr, col, {'validate': 'list',
                                                    'input_title': 'Is property indexed?',
@@ -619,7 +637,8 @@ class OsduTemplate(object):
                                    'relative-json-pointer', 'regex'], 'column': 11},
             'ROGroupType': {'options': ['nested', 'abstract', 'master-data', 'reference-data',
                                         'work-product-component', 'nested-allOf'], 'column': 13},
-            'FoR': {'options': ['AzimuthReference', 'CRS', 'DateTime', 'Unit'], 'column': 15},
+            'FoR': {'options': ['UOM', 'UOM:<UnitQuantity>', 'UOM_via_property:<PropertyName>', 'CRS', 'DateTime',
+                                'AzimuthReference'], 'column': 15},
             'Governance': {'options': ['Fixed', 'Open', 'Local'], 'column': 17}
         }
         for name, definition in named_ranges.items():
@@ -638,7 +657,7 @@ class OsduTemplate(object):
             last_row = item.get(self.LAST_ROW, 100)
             sheet = item.get(self.SHEET)
             if sheet:
-                last_row = self.add_empty_records_to_sheet(sheet, last_row-3)
+                last_row = self.add_empty_records_to_sheet(sheet, last_row - 3)
                 sheet.autofilter(self.start_row - 1, self.min_col, last_row, self.max_col)
 
     def __header_names_and_formats(self) -> dict:
