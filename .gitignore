@@ -22,8 +22,7 @@ osdu-spelling-error-report.txt
 Proposals/*/ProposalTest.xlsx
 /*/*/ProposalTest*.*
 
-# Examples, SelfContainedSchemas folders not to be uploaded
-/Examples/
+# SelfContainedSchemas folders not to be uploaded
 /SelfContainedSchemas/
 
 .DS_Store
