@@ -185,7 +185,7 @@
               "type": "string",
               "title": "Parent Name",
               "description": "The name of the parent PropertyType.",
-              "x-osdu-is-derived": true,
+              "x-osdu-is-derived": "PropertyType:Name",
               "x-osdu-attribution-authority": "Energistics",
               "x-osdu-attribution-publication": "PWLS 3",
               "x-osdu-attribution-revision": 3
