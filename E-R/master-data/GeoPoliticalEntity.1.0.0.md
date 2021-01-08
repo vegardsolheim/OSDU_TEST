@@ -9,6 +9,7 @@ A named geographical area which is defined and administered by an official entit
 * Governance Authorities: namespace:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema GeoPoliticalEntity.1.0.0](../../Authoring/master-data/GeoPoliticalEntity.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoPoliticalEntity.1.0.0](../../Generated/master-data/GeoPoliticalEntity.1.0.0.json)
+* Link to &rarr; [Example Record GeoPoliticalEntity.1.0.0](../../Examples/master-data/GeoPoliticalEntity.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -10,6 +10,7 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema SeismicEnergySourceType.1.0.0](../../Authoring/reference-data/SeismicEnergySourceType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicEnergySourceType.1.0.0](../../Generated/reference-data/SeismicEnergySourceType.1.0.0.json)
+* Link to &rarr; [Example Record SeismicEnergySourceType.1.0.0](../../Examples/reference-data/SeismicEnergySourceType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

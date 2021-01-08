@@ -9,6 +9,7 @@ A seismic processing project is a type of business project which manages the cre
 * Governance Authorities: namespace:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema SeismicProcessingProject.1.0.0](../../Authoring/master-data/SeismicProcessingProject.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicProcessingProject.1.0.0](../../Generated/master-data/SeismicProcessingProject.1.0.0.json)
+* Link to &rarr; [Example Record SeismicProcessingProject.1.0.0](../../Examples/master-data/SeismicProcessingProject.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

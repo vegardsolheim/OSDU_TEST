@@ -9,6 +9,7 @@ A named area or location, likely containing commercial deposits of a mineral, th
 * Governance Authorities: namespace:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema Prospect.1.0.0](../../Authoring/master-data/Prospect.1.0.0.json)
 * Link to &rarr; [Generated Schema Prospect.1.0.0](../../Generated/master-data/Prospect.1.0.0.json)
+* Link to &rarr; [Example Record Prospect.1.0.0](../../Examples/master-data/Prospect.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

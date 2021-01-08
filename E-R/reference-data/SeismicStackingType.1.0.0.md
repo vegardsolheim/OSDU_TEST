@@ -10,6 +10,7 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema SeismicStackingType.1.0.0](../../Authoring/reference-data/SeismicStackingType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicStackingType.1.0.0](../../Generated/reference-data/SeismicStackingType.1.0.0.json)
+* Link to &rarr; [Example Record SeismicStackingType.1.0.0](../../Examples/reference-data/SeismicStackingType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

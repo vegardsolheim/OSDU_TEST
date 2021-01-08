@@ -10,6 +10,7 @@ The mnemonic of the PPFG Curve is the value as received either from Raw Provider
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PPFGCurveMnemonic.1.0.0](../../Authoring/reference-data/PPFGCurveMnemonic.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGCurveMnemonic.1.0.0](../../Generated/reference-data/PPFGCurveMnemonic.1.0.0.json)
+* Link to &rarr; [Example Record PPFGCurveMnemonic.1.0.0](../../Examples/reference-data/PPFGCurveMnemonic.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

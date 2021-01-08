@@ -10,6 +10,7 @@ Used to describe the type of vertical measurement sources.
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema VerticalMeasurementSource.1.0.0](../../Authoring/reference-data/VerticalMeasurementSource.1.0.0.json)
 * Link to &rarr; [Generated Schema VerticalMeasurementSource.1.0.0](../../Generated/reference-data/VerticalMeasurementSource.1.0.0.json)
+* Link to &rarr; [Example Record VerticalMeasurementSource.1.0.0](../../Examples/reference-data/VerticalMeasurementSource.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

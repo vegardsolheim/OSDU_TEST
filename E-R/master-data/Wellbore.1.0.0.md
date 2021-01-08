@@ -9,6 +9,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 * Governance Authorities: namespace:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema Wellbore.1.0.0](../../Authoring/master-data/Wellbore.1.0.0.json)
 * Link to &rarr; [Generated Schema Wellbore.1.0.0](../../Generated/master-data/Wellbore.1.0.0.json)
+* Link to &rarr; [Example Record Wellbore.1.0.0](../../Examples/master-data/Wellbore.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

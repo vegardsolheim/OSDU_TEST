@@ -10,6 +10,7 @@ Used by LineageAssertion to describe the nature of the line of descent of a work
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema LineageRelationshipType.1.0.0](../../Authoring/reference-data/LineageRelationshipType.1.0.0.json)
 * Link to &rarr; [Generated Schema LineageRelationshipType.1.0.0](../../Generated/reference-data/LineageRelationshipType.1.0.0.json)
+* Link to &rarr; [Example Record LineageRelationshipType.1.0.0](../../Examples/reference-data/LineageRelationshipType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

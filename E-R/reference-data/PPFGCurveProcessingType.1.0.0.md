@@ -10,6 +10,7 @@ Describes the level of processing each PPFG curve went through
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PPFGCurveProcessingType.1.0.0](../../Authoring/reference-data/PPFGCurveProcessingType.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGCurveProcessingType.1.0.0](../../Generated/reference-data/PPFGCurveProcessingType.1.0.0.json)
+* Link to &rarr; [Example Record PPFGCurveProcessingType.1.0.0](../../Examples/reference-data/PPFGCurveProcessingType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

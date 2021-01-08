@@ -10,6 +10,7 @@ PlayType further classifies a play.
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PlayType.1.0.0](../../Authoring/reference-data/PlayType.1.0.0.json)
 * Link to &rarr; [Generated Schema PlayType.1.0.0](../../Generated/reference-data/PlayType.1.0.0.json)
+* Link to &rarr; [Example Record PlayType.1.0.0](../../Examples/reference-data/PlayType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -9,6 +9,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 * Governance Authorities: namespace:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema DataQuality.1.0.0](../../Authoring/work-product-component/DataQuality.1.0.0.json)
 * Link to &rarr; [Generated Schema DataQuality.1.0.0](../../Generated/work-product-component/DataQuality.1.0.0.json)
+* Link to &rarr; [Example Record DataQuality.1.0.0](../../Examples/work-product-component/DataQuality.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

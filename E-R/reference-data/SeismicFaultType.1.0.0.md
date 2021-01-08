@@ -10,6 +10,7 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema SeismicFaultType.1.0.0](../../Authoring/reference-data/SeismicFaultType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicFaultType.1.0.0](../../Generated/reference-data/SeismicFaultType.1.0.0.json)
+* Link to &rarr; [Example Record SeismicFaultType.1.0.0](../../Examples/reference-data/SeismicFaultType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

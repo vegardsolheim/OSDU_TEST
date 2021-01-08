@@ -10,6 +10,7 @@ Used to describe the type of drilling reasons.
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema DrillingReasonType.1.0.0](../../Authoring/reference-data/DrillingReasonType.1.0.0.json)
 * Link to &rarr; [Generated Schema DrillingReasonType.1.0.0](../../Generated/reference-data/DrillingReasonType.1.0.0.json)
+* Link to &rarr; [Example Record DrillingReasonType.1.0.0](../../Examples/reference-data/DrillingReasonType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

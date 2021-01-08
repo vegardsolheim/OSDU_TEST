@@ -10,6 +10,7 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema TectonicSettingType.1.0.0](../../Authoring/reference-data/TectonicSettingType.1.0.0.json)
 * Link to &rarr; [Generated Schema TectonicSettingType.1.0.0](../../Generated/reference-data/TectonicSettingType.1.0.0.json)
+* Link to &rarr; [Example Record TectonicSettingType.1.0.0](../../Examples/reference-data/TectonicSettingType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

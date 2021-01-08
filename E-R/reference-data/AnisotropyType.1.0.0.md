@@ -10,6 +10,7 @@ Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HT
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema AnisotropyType.1.0.0](../../Authoring/reference-data/AnisotropyType.1.0.0.json)
 * Link to &rarr; [Generated Schema AnisotropyType.1.0.0](../../Generated/reference-data/AnisotropyType.1.0.0.json)
+* Link to &rarr; [Example Record AnisotropyType.1.0.0](../../Examples/reference-data/AnisotropyType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

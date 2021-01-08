@@ -10,6 +10,7 @@ Reference data for header names of standard fields used in storage file formats,
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema HeaderKeyName.1.0.0](../../Authoring/reference-data/HeaderKeyName.1.0.0.json)
 * Link to &rarr; [Generated Schema HeaderKeyName.1.0.0](../../Generated/reference-data/HeaderKeyName.1.0.0.json)
+* Link to &rarr; [Example Record HeaderKeyName.1.0.0](../../Examples/reference-data/HeaderKeyName.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

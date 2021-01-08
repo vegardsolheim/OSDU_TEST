@@ -10,6 +10,7 @@ Reference data for primitive data format types which describe the computer inter
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema WordFormatType.1.0.0](../../Authoring/reference-data/WordFormatType.1.0.0.json)
 * Link to &rarr; [Generated Schema WordFormatType.1.0.0](../../Generated/reference-data/WordFormatType.1.0.0.json)
+* Link to &rarr; [Example Record WordFormatType.1.0.0](../../Examples/reference-data/WordFormatType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

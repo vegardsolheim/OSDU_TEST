@@ -10,6 +10,7 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema SeismicFilteringType.1.0.0](../../Authoring/reference-data/SeismicFilteringType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicFilteringType.1.0.0](../../Generated/reference-data/SeismicFilteringType.1.0.0.json)
+* Link to &rarr; [Example Record SeismicFilteringType.1.0.0](../../Examples/reference-data/SeismicFilteringType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -10,6 +10,7 @@ Purpose or intended use of a work product component, such as Stacking, Depth Mig
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema ObjectiveType.1.0.0](../../Authoring/reference-data/ObjectiveType.1.0.0.json)
 * Link to &rarr; [Generated Schema ObjectiveType.1.0.0](../../Generated/reference-data/ObjectiveType.1.0.0.json)
+* Link to &rarr; [Example Record ObjectiveType.1.0.0](../../Examples/reference-data/ObjectiveType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

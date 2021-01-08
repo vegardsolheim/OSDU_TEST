@@ -9,6 +9,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 * Governance Authorities: namespace:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema WellboreMarker.1.0.0](../../Authoring/work-product-component/WellboreMarker.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreMarker.1.0.0](../../Generated/work-product-component/WellboreMarker.1.0.0.json)
+* Link to &rarr; [Example Record WellboreMarker.1.0.0](../../Examples/work-product-component/WellboreMarker.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

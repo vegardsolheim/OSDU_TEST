@@ -9,6 +9,7 @@ A seismic 3D interpretation survey is a collection of trace datasets with a comm
 * Governance Authorities: namespace:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema Seismic3DInterpretationSurvey.1.0.0](../../Authoring/master-data/Seismic3DInterpretationSurvey.1.0.0.json)
 * Link to &rarr; [Generated Schema Seismic3DInterpretationSurvey.1.0.0](../../Generated/master-data/Seismic3DInterpretationSurvey.1.0.0.json)
+* Link to &rarr; [Example Record Seismic3DInterpretationSurvey.1.0.0](../../Examples/master-data/Seismic3DInterpretationSurvey.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -10,6 +10,7 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema LogCurveType.1.0.0](../../Authoring/reference-data/LogCurveType.1.0.0.json)
 * Link to &rarr; [Generated Schema LogCurveType.1.0.0](../../Generated/reference-data/LogCurveType.1.0.0.json)
+* Link to &rarr; [Example Record LogCurveType.1.0.0](../../Examples/reference-data/LogCurveType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

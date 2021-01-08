@@ -10,6 +10,7 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema PropertyNameType.1.0.0](../../Authoring/reference-data/PropertyNameType.1.0.0.json)
 * Link to &rarr; [Generated Schema PropertyNameType.1.0.0](../../Generated/reference-data/PropertyNameType.1.0.0.json)
+* Link to &rarr; [Example Record PropertyNameType.1.0.0](../../Examples/reference-data/PropertyNameType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

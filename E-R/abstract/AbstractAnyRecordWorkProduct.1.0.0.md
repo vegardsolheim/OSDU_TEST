@@ -8,6 +8,7 @@ Essential schema for work-product group-type records.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product.AbstractAnyRecordWorkProduct:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractAnyRecordWorkProduct.1.0.0](../../Authoring/abstract/AbstractAnyRecordWorkProduct.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractAnyRecordWorkProduct.1.0.0](../../Generated/abstract/AbstractAnyRecordWorkProduct.1.0.0.json)
+* Link to &rarr; [Example Record AbstractAnyRecordWorkProduct.1.0.0](../../Examples/abstract/AbstractAnyRecordWorkProduct.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

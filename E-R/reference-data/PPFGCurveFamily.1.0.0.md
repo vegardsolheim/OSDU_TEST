@@ -10,6 +10,7 @@ The PPFG Curve Family reflects the 'Detailed' Geological Physical Quantity Measu
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PPFGCurveFamily.1.0.0](../../Authoring/reference-data/PPFGCurveFamily.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGCurveFamily.1.0.0](../../Generated/reference-data/PPFGCurveFamily.1.0.0.json)
+* Link to &rarr; [Example Record PPFGCurveFamily.1.0.0](../../Examples/reference-data/PPFGCurveFamily.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

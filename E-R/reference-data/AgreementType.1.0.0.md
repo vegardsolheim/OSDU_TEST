@@ -10,6 +10,7 @@ Used to describe the type of agreements.
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema AgreementType.1.0.0](../../Authoring/reference-data/AgreementType.1.0.0.json)
 * Link to &rarr; [Generated Schema AgreementType.1.0.0](../../Generated/reference-data/AgreementType.1.0.0.json)
+* Link to &rarr; [Example Record AgreementType.1.0.0](../../Examples/reference-data/AgreementType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
