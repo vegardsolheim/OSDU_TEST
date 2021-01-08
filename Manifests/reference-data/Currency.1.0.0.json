@@ -1,4 +1,5 @@
 {
+  "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/Currency:AFN",
@@ -19,7 +20,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Afghani",
         "Description": "Currency used in Afghanistan.",
@@ -28,6 +29,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 971,
+        "CurrencySymbolText": "\u060b",
         "ID": "AFN"
       }
     },
@@ -50,7 +52,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Euro",
         "Description": "Currency used in \u00c5land Islands, Andorra, Austria, Belgium, Cyprus, Estonia, Finland, France, French Guiana, French Southern Territories (the), Germany, Greece, Guadeloupe, Holy See (the), Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Martinique, Mayotte, Monaco, Montenegro, Netherlands (the), Portugal, R\u00e9union, Saint Barth\u00e9lemy, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Slovakia, Slovenia, Spain.",
@@ -59,6 +61,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 978,
+        "CurrencySymbolText": "\u20ac",
         "ID": "EUR"
       }
     },
@@ -81,7 +84,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Lek",
         "Description": "Currency used in Albania.",
@@ -90,6 +93,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 8,
+        "CurrencySymbolText": "L",
         "ID": "ALL"
       }
     },
@@ -112,7 +116,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Algerian Dinar",
         "Description": "Currency used in Algeria.",
@@ -121,6 +125,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 12,
+        "CurrencySymbolText": "\u062f.\u062c",
         "ID": "DZD"
       }
     },
@@ -143,7 +148,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "US Dollar",
         "Description": "Currency used in American Samoa, Bonaire, Sint Eustatius and Saba, British Indian Ocean Territory (the), Ecuador, El Salvador, Guam, Haiti, Marshall Islands (the), Micronesia (Federated States of), Northern Mariana Islands (the), Palau, Panama, Puerto Rico, Timor-Leste, Turks and Caicos Islands (the), United States Minor Outlying Islands (the), United States of America (the), Virgin Islands (British), Virgin Islands (U.S.).",
@@ -152,6 +157,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 840,
+        "CurrencySymbolText": "$",
         "ID": "USD"
       }
     },
@@ -174,7 +180,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Kwanza",
         "Description": "Currency used in Angola.",
@@ -183,6 +189,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 973,
+        "CurrencySymbolText": "Kz",
         "ID": "AOA"
       }
     },
@@ -205,7 +212,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "East Caribbean Dollar",
         "Description": "Currency used in Anguilla, Antigua and Barbuda, Dominica, Grenada, Montserrat, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines.",
@@ -214,6 +221,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 951,
+        "CurrencySymbolText": "$",
         "ID": "XCD"
       }
     },
@@ -236,7 +244,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Argentine Peso",
         "Description": "Currency used in Argentina.",
@@ -245,6 +253,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 32,
+        "CurrencySymbolText": "$",
         "ID": "ARS"
       }
     },
@@ -267,7 +276,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Armenian Dram",
         "Description": "Currency used in Armenia.",
@@ -276,6 +285,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 51,
+        "CurrencySymbolText": "\u0564\u0580.",
         "ID": "AMD"
       }
     },
@@ -298,7 +308,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Aruban Florin",
         "Description": "Currency used in Aruba.",
@@ -307,6 +317,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 533,
+        "CurrencySymbolText": "\u0192",
         "ID": "AWG"
       }
     },
@@ -329,7 +340,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Australian Dollar",
         "Description": "Currency used in Australia, Christmas Island, Cocos (Keeling) Islands (the), Heard Island and McDonald Islands, Kiribati, Nauru, Norfolk Island, Tuvalu.",
@@ -338,6 +349,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 36,
+        "CurrencySymbolText": "$",
         "ID": "AUD"
       }
     },
@@ -360,7 +372,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Azerbaijan Manat",
         "Description": "Currency used in Azerbaijan.",
@@ -369,6 +381,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 944,
+        "CurrencySymbolText": "m",
         "ID": "AZN"
       }
     },
@@ -391,7 +404,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Bahamian Dollar",
         "Description": "Currency used in Bahamas (the).",
@@ -400,6 +413,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 44,
+        "CurrencySymbolText": "$",
         "ID": "BSD"
       }
     },
@@ -422,7 +436,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Bahraini Dinar",
         "Description": "Currency used in Bahrain.",
@@ -431,6 +445,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 48,
+        "CurrencySymbolText": ".\u062f.\u0628",
         "ID": "BHD"
       }
     },
@@ -453,7 +468,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Taka",
         "Description": "Currency used in Bangladesh.",
@@ -462,6 +477,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 50,
+        "CurrencySymbolText": "\u09f3",
         "ID": "BDT"
       }
     },
@@ -484,7 +500,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Barbados Dollar",
         "Description": "Currency used in Barbados.",
@@ -493,6 +509,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 52,
+        "CurrencySymbolText": "$",
         "ID": "BBD"
       }
     },
@@ -515,7 +532,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Belarusian Ruble",
         "Description": "Currency used in Belarus.",
@@ -524,6 +541,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 933,
+        "CurrencySymbolText": "Br",
         "ID": "BYN"
       }
     },
@@ -546,7 +564,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Belize Dollar",
         "Description": "Currency used in Belize.",
@@ -555,6 +573,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 84,
+        "CurrencySymbolText": "$",
         "ID": "BZD"
       }
     },
@@ -577,7 +596,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "CFA Franc BCEAO",
         "Description": "Currency used in Benin, Burkina Faso, C\u00f4te d'Ivoire, Guinea-Bissau, Mali, Niger (the), Senegal, Togo.",
@@ -586,6 +605,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 952,
+        "CurrencySymbolText": "Fr",
         "ID": "XOF"
       }
     },
@@ -608,7 +628,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Bermudian Dollar",
         "Description": "Currency used in Bermuda.",
@@ -617,6 +637,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 60,
+        "CurrencySymbolText": "$",
         "ID": "BMD"
       }
     },
@@ -639,7 +660,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Indian Rupee",
         "Description": "Currency used in Bhutan, India.",
@@ -648,6 +669,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 356,
+        "CurrencySymbolText": "\u20b9",
         "ID": "INR"
       }
     },
@@ -670,7 +692,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Ngultrum",
         "Description": "Currency used in Bhutan.",
@@ -679,6 +701,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 64,
+        "CurrencySymbolText": "Nu.",
         "ID": "BTN"
       }
     },
@@ -701,7 +724,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Boliviano",
         "Description": "Currency used in Bolivia (Plurinational State of).",
@@ -710,6 +733,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 68,
+        "CurrencySymbolText": "Bs.",
         "ID": "BOB"
       }
     },
@@ -732,7 +756,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Mvdol",
         "Description": "Currency used in Bolivia (Plurinational State of).",
@@ -763,7 +787,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Convertible Mark",
         "Description": "Currency used in Bosnia and Herzegovina.",
@@ -772,6 +796,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 977,
+        "CurrencySymbolText": "\u041a\u041c",
         "ID": "BAM"
       }
     },
@@ -794,7 +819,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Pula",
         "Description": "Currency used in Botswana.",
@@ -803,6 +828,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 72,
+        "CurrencySymbolText": "P",
         "ID": "BWP"
       }
     },
@@ -825,7 +851,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Norwegian Krone",
         "Description": "Currency used in Bouvet Island, Norway, Svalbard and Jan Mayen.",
@@ -834,6 +860,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 578,
+        "CurrencySymbolText": "kr",
         "ID": "NOK"
       }
     },
@@ -856,7 +883,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Brazilian Real",
         "Description": "Currency used in Brazil.",
@@ -865,6 +892,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 986,
+        "CurrencySymbolText": "R$",
         "ID": "BRL"
       }
     },
@@ -887,7 +915,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Brunei Dollar",
         "Description": "Currency used in Brunei Darussalam.",
@@ -896,6 +924,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 96,
+        "CurrencySymbolText": "$",
         "ID": "BND"
       }
     },
@@ -918,7 +947,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Bulgarian Lev",
         "Description": "Currency used in Bulgaria.",
@@ -927,6 +956,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 975,
+        "CurrencySymbolText": "\u043b\u0432",
         "ID": "BGN"
       }
     },
@@ -949,7 +979,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Burundi Franc",
         "Description": "Currency used in Burundi.",
@@ -958,6 +988,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 108,
+        "CurrencySymbolText": "Fr",
         "ID": "BIF"
       }
     },
@@ -980,7 +1011,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Cabo Verde Escudo",
         "Description": "Currency used in Cabo Verde.",
@@ -989,6 +1020,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 132,
+        "CurrencySymbolText": "Esc or $",
         "ID": "CVE"
       }
     },
@@ -1011,7 +1043,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Riel",
         "Description": "Currency used in Cambodia.",
@@ -1020,6 +1052,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 116,
+        "CurrencySymbolText": "\u17db",
         "ID": "KHR"
       }
     },
@@ -1042,7 +1075,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "CFA Franc BEAC",
         "Description": "Currency used in Cameroon, Central African Republic (the), Chad, Congo (the), Equatorial Guinea, Gabon.",
@@ -1051,6 +1084,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 950,
+        "CurrencySymbolText": "Fr",
         "ID": "XAF"
       }
     },
@@ -1073,7 +1107,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Canadian Dollar",
         "Description": "Currency used in Canada.",
@@ -1082,6 +1116,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 124,
+        "CurrencySymbolText": "$",
         "ID": "CAD"
       }
     },
@@ -1104,7 +1139,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Cayman Islands Dollar",
         "Description": "Currency used in Cayman Islands (the).",
@@ -1113,6 +1148,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 136,
+        "CurrencySymbolText": "$",
         "ID": "KYD"
       }
     },
@@ -1135,7 +1171,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Chilean Peso",
         "Description": "Currency used in Chile.",
@@ -1144,6 +1180,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 152,
+        "CurrencySymbolText": "$",
         "ID": "CLP"
       }
     },
@@ -1166,7 +1203,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Unidad de Fomento",
         "Description": "Currency used in Chile.",
@@ -1197,7 +1234,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Yuan Renminbi",
         "Description": "Currency used in China.",
@@ -1206,6 +1243,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 156,
+        "CurrencySymbolText": "\u00a5",
         "ID": "CNY"
       }
     },
@@ -1228,7 +1266,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Colombian Peso",
         "Description": "Currency used in Colombia.",
@@ -1237,6 +1275,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 170,
+        "CurrencySymbolText": "$",
         "ID": "COP"
       }
     },
@@ -1259,7 +1298,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Unidad de Valor Real",
         "Description": "Currency used in Colombia.",
@@ -1290,7 +1329,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Comorian Franc ",
         "Description": "Currency used in Comoros (the).",
@@ -1299,6 +1338,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 174,
+        "CurrencySymbolText": "Fr",
         "ID": "KMF"
       }
     },
@@ -1321,7 +1361,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Congolese Franc",
         "Description": "Currency used in Congo (the Democratic Republic of the).",
@@ -1330,6 +1370,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 976,
+        "CurrencySymbolText": "Fr",
         "ID": "CDF"
       }
     },
@@ -1352,7 +1393,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "New Zealand Dollar",
         "Description": "Currency used in Cook Islands (the), New Zealand, Niue, Pitcairn, Tokelau.",
@@ -1361,6 +1402,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 554,
+        "CurrencySymbolText": "$",
         "ID": "NZD"
       }
     },
@@ -1383,7 +1425,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Costa Rican Colon",
         "Description": "Currency used in Costa Rica.",
@@ -1392,6 +1434,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 188,
+        "CurrencySymbolText": "\u20a1",
         "ID": "CRC"
       }
     },
@@ -1414,7 +1457,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Kuna",
         "Description": "Currency used in Croatia.",
@@ -1423,6 +1466,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 191,
+        "CurrencySymbolText": "kn",
         "ID": "HRK"
       }
     },
@@ -1445,7 +1489,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Cuban Peso",
         "Description": "Currency used in Cuba.",
@@ -1454,6 +1498,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 192,
+        "CurrencySymbolText": "$",
         "ID": "CUP"
       }
     },
@@ -1476,7 +1521,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Peso Convertible",
         "Description": "Currency used in Cuba.",
@@ -1485,6 +1530,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 931,
+        "CurrencySymbolText": "$",
         "ID": "CUC"
       }
     },
@@ -1507,7 +1553,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Netherlands Antillean Guilder",
         "Description": "Currency used in Cura\u00e7ao, Sint Maarten (Dutch part).",
@@ -1516,6 +1562,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 532,
+        "CurrencySymbolText": "\u0192",
         "ID": "ANG"
       }
     },
@@ -1538,7 +1585,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Czech Koruna",
         "Description": "Currency used in Czechia.",
@@ -1547,6 +1594,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 203,
+        "CurrencySymbolText": "K\u010d",
         "ID": "CZK"
       }
     },
@@ -1569,7 +1617,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Danish Krone",
         "Description": "Currency used in Denmark, Faroe Islands (the), Greenland.",
@@ -1578,6 +1626,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 208,
+        "CurrencySymbolText": "kr",
         "ID": "DKK"
       }
     },
@@ -1600,7 +1649,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Djibouti Franc",
         "Description": "Currency used in Djibouti.",
@@ -1609,6 +1658,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 262,
+        "CurrencySymbolText": "Fr",
         "ID": "DJF"
       }
     },
@@ -1631,7 +1681,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Dominican Peso",
         "Description": "Currency used in Dominican Republic (the).",
@@ -1640,6 +1690,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 214,
+        "CurrencySymbolText": "$",
         "ID": "DOP"
       }
     },
@@ -1662,7 +1713,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Egyptian Pound",
         "Description": "Currency used in Egypt.",
@@ -1671,6 +1722,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 818,
+        "CurrencySymbolText": "\u062c.\u0645",
         "ID": "EGP"
       }
     },
@@ -1693,7 +1745,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "El Salvador Colon",
         "Description": "Currency used in El Salvador.",
@@ -1702,6 +1754,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 222,
+        "CurrencySymbolText": "\u20a1",
         "ID": "SVC"
       }
     },
@@ -1724,7 +1777,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Nakfa",
         "Description": "Currency used in Eritrea.",
@@ -1733,6 +1786,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 232,
+        "CurrencySymbolText": "Nfk",
         "ID": "ERN"
       }
     },
@@ -1755,7 +1809,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Lilangeni",
         "Description": "Currency used in Eswatini.",
@@ -1764,6 +1818,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 748,
+        "CurrencySymbolText": "L",
         "ID": "SZL"
       }
     },
@@ -1786,7 +1841,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Ethiopian Birr",
         "Description": "Currency used in Ethiopia.",
@@ -1795,6 +1850,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 230,
+        "CurrencySymbolText": "Br",
         "ID": "ETB"
       }
     },
@@ -1817,7 +1873,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Falkland Islands Pound",
         "Description": "Currency used in Falkland Islands (the) [Malvinas].",
@@ -1826,6 +1882,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 238,
+        "CurrencySymbolText": "\u00a3",
         "ID": "FKP"
       }
     },
@@ -1848,7 +1905,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Fiji Dollar",
         "Description": "Currency used in Fiji.",
@@ -1857,6 +1914,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 242,
+        "CurrencySymbolText": "$",
         "ID": "FJD"
       }
     },
@@ -1879,7 +1937,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "CFP Franc",
         "Description": "Currency used in French Polynesia, New Caledonia, Wallis and Futuna.",
@@ -1888,6 +1946,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 953,
+        "CurrencySymbolText": "Fr",
         "ID": "XPF"
       }
     },
@@ -1910,7 +1969,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Dalasi",
         "Description": "Currency used in Gambia (the).",
@@ -1919,6 +1978,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 270,
+        "CurrencySymbolText": "D",
         "ID": "GMD"
       }
     },
@@ -1941,7 +2001,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Lari",
         "Description": "Currency used in Georgia.",
@@ -1950,6 +2010,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 981,
+        "CurrencySymbolText": "\u10da",
         "ID": "GEL"
       }
     },
@@ -1972,7 +2033,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Ghana Cedi",
         "Description": "Currency used in Ghana.",
@@ -1981,6 +2042,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 936,
+        "CurrencySymbolText": "\u20b5",
         "ID": "GHS"
       }
     },
@@ -2003,7 +2065,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Gibraltar Pound",
         "Description": "Currency used in Gibraltar.",
@@ -2012,6 +2074,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 292,
+        "CurrencySymbolText": "\u00a3",
         "ID": "GIP"
       }
     },
@@ -2034,7 +2097,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Quetzal",
         "Description": "Currency used in Guatemala.",
@@ -2043,6 +2106,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 320,
+        "CurrencySymbolText": "Q",
         "ID": "GTQ"
       }
     },
@@ -2065,7 +2129,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Pound Sterling",
         "Description": "Currency used in Guernsey, Isle of Man, Jersey, United Kingdom of Great Britain and Northern Ireland (the).",
@@ -2074,6 +2138,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 826,
+        "CurrencySymbolText": "\u00a3",
         "ID": "GBP"
       }
     },
@@ -2096,7 +2161,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Guinean Franc",
         "Description": "Currency used in Guinea.",
@@ -2105,6 +2170,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 324,
+        "CurrencySymbolText": "Fr",
         "ID": "GNF"
       }
     },
@@ -2127,7 +2193,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Guyana Dollar",
         "Description": "Currency used in Guyana.",
@@ -2136,6 +2202,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 328,
+        "CurrencySymbolText": "$",
         "ID": "GYD"
       }
     },
@@ -2158,7 +2225,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Gourde",
         "Description": "Currency used in Haiti.",
@@ -2167,6 +2234,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 332,
+        "CurrencySymbolText": "G",
         "ID": "HTG"
       }
     },
@@ -2189,7 +2257,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Lempira",
         "Description": "Currency used in Honduras.",
@@ -2198,6 +2266,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 340,
+        "CurrencySymbolText": "L",
         "ID": "HNL"
       }
     },
@@ -2220,7 +2289,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Hong Kong Dollar",
         "Description": "Currency used in Hong Kong.",
@@ -2229,6 +2298,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 344,
+        "CurrencySymbolText": "$",
         "ID": "HKD"
       }
     },
@@ -2251,7 +2321,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Forint",
         "Description": "Currency used in Hungary.",
@@ -2260,6 +2330,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 348,
+        "CurrencySymbolText": "Ft",
         "ID": "HUF"
       }
     },
@@ -2282,7 +2353,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Iceland Krona",
         "Description": "Currency used in Iceland.",
@@ -2291,6 +2362,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 352,
+        "CurrencySymbolText": "kr",
         "ID": "ISK"
       }
     },
@@ -2313,7 +2385,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Rupiah",
         "Description": "Currency used in Indonesia.",
@@ -2322,6 +2394,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 360,
+        "CurrencySymbolText": "Rp",
         "ID": "IDR"
       }
     },
@@ -2344,7 +2417,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "SDR (Special Drawing Right)",
         "Description": "Currency used in .",
@@ -2375,7 +2448,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Iranian Rial",
         "Description": "Currency used in Iran (Islamic Republic of).",
@@ -2384,6 +2457,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 364,
+        "CurrencySymbolText": "\ufdfc",
         "ID": "IRR"
       }
     },
@@ -2406,7 +2480,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Iraqi Dinar",
         "Description": "Currency used in Iraq.",
@@ -2415,6 +2489,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 368,
+        "CurrencySymbolText": "\u0639.\u062f",
         "ID": "IQD"
       }
     },
@@ -2437,7 +2512,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "New Israeli Sheqel",
         "Description": "Currency used in Israel.",
@@ -2446,6 +2521,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 376,
+        "CurrencySymbolText": "\u20aa",
         "ID": "ILS"
       }
     },
@@ -2468,7 +2544,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Jamaican Dollar",
         "Description": "Currency used in Jamaica.",
@@ -2477,6 +2553,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 388,
+        "CurrencySymbolText": "$",
         "ID": "JMD"
       }
     },
@@ -2499,7 +2576,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Yen",
         "Description": "Currency used in Japan.",
@@ -2508,6 +2585,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 392,
+        "CurrencySymbolText": "\u00a5",
         "ID": "JPY"
       }
     },
@@ -2530,7 +2608,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Jordanian Dinar",
         "Description": "Currency used in Jordan.",
@@ -2539,6 +2617,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 400,
+        "CurrencySymbolText": "\u062f.\u0627",
         "ID": "JOD"
       }
     },
@@ -2561,7 +2640,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Tenge",
         "Description": "Currency used in Kazakhstan.",
@@ -2570,6 +2649,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 398,
+        "CurrencySymbolText": "\u20b8",
         "ID": "KZT"
       }
     },
@@ -2592,7 +2672,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Kenyan Shilling",
         "Description": "Currency used in Kenya.",
@@ -2601,6 +2681,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 404,
+        "CurrencySymbolText": "Sh",
         "ID": "KES"
       }
     },
@@ -2623,7 +2704,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "North Korean Won",
         "Description": "Currency used in .",
@@ -2632,6 +2713,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 408,
+        "CurrencySymbolText": "\u20a9",
         "ID": "KPW"
       }
     },
@@ -2654,7 +2736,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Won",
         "Description": "Currency used in Korea (the Republic of).",
@@ -2663,6 +2745,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 410,
+        "CurrencySymbolText": "\u20a9",
         "ID": "KRW"
       }
     },
@@ -2685,7 +2768,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Kuwaiti Dinar",
         "Description": "Currency used in Kuwait.",
@@ -2694,6 +2777,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 414,
+        "CurrencySymbolText": "\u062f.\u0643",
         "ID": "KWD"
       }
     },
@@ -2716,7 +2800,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Som",
         "Description": "Currency used in Kyrgyzstan.",
@@ -2725,6 +2809,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 417,
+        "CurrencySymbolText": "\u043b\u0432",
         "ID": "KGS"
       }
     },
@@ -2747,7 +2832,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Lao Kip",
         "Description": "Currency used in .",
@@ -2756,6 +2841,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 418,
+        "CurrencySymbolText": "\u20ad",
         "ID": "LAK"
       }
     },
@@ -2778,7 +2864,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Lebanese Pound",
         "Description": "Currency used in Lebanon.",
@@ -2787,6 +2873,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 422,
+        "CurrencySymbolText": "\u0644.\u0644",
         "ID": "LBP"
       }
     },
@@ -2809,7 +2896,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Loti",
         "Description": "Currency used in Lesotho.",
@@ -2818,6 +2905,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 426,
+        "CurrencySymbolText": "L",
         "ID": "LSL"
       }
     },
@@ -2840,7 +2928,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Rand",
         "Description": "Currency used in Lesotho, Namibia, South Africa.",
@@ -2849,6 +2937,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 710,
+        "CurrencySymbolText": "R",
         "ID": "ZAR"
       }
     },
@@ -2871,7 +2960,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Liberian Dollar",
         "Description": "Currency used in Liberia.",
@@ -2880,6 +2969,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 430,
+        "CurrencySymbolText": "$",
         "ID": "LRD"
       }
     },
@@ -2902,7 +2992,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Libyan Dinar",
         "Description": "Currency used in Libya.",
@@ -2911,6 +3001,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 434,
+        "CurrencySymbolText": "\u0644.\u062f",
         "ID": "LYD"
       }
     },
@@ -2933,7 +3024,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Swiss Franc",
         "Description": "Currency used in Liechtenstein, Switzerland.",
@@ -2942,6 +3033,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 756,
+        "CurrencySymbolText": "Fr",
         "ID": "CHF"
       }
     },
@@ -2964,7 +3056,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Pataca",
         "Description": "Currency used in Macao.",
@@ -2973,6 +3065,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 446,
+        "CurrencySymbolText": "P",
         "ID": "MOP"
       }
     },
@@ -2995,7 +3088,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Denar",
         "Description": "Currency used in North Macedonia.",
@@ -3004,6 +3097,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 807,
+        "CurrencySymbolText": "\u0434\u0435\u043d",
         "ID": "MKD"
       }
     },
@@ -3026,7 +3120,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Malagasy Ariary",
         "Description": "Currency used in Madagascar.",
@@ -3035,6 +3129,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 969,
+        "CurrencySymbolText": "Ar",
         "ID": "MGA"
       }
     },
@@ -3057,7 +3152,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Malawi Kwacha",
         "Description": "Currency used in Malawi.",
@@ -3066,6 +3161,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 454,
+        "CurrencySymbolText": "MK",
         "ID": "MWK"
       }
     },
@@ -3088,7 +3184,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Malaysian Ringgit",
         "Description": "Currency used in Malaysia.",
@@ -3097,6 +3193,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 458,
+        "CurrencySymbolText": "RM",
         "ID": "MYR"
       }
     },
@@ -3119,7 +3216,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Rufiyaa",
         "Description": "Currency used in Maldives.",
@@ -3128,6 +3225,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 462,
+        "CurrencySymbolText": ".\u0783",
         "ID": "MVR"
       }
     },
@@ -3150,7 +3248,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Ouguiya",
         "Description": "Currency used in Mauritania.",
@@ -3159,6 +3257,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 929,
+        "CurrencySymbolText": "UM",
         "ID": "MRU"
       }
     },
@@ -3181,7 +3280,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Mauritius Rupee",
         "Description": "Currency used in Mauritius.",
@@ -3190,6 +3289,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 480,
+        "CurrencySymbolText": "\u20a8",
         "ID": "MUR"
       }
     },
@@ -3212,7 +3312,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "ADB Unit of Account",
         "Description": "Currency used in .",
@@ -3243,7 +3343,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Mexican Peso",
         "Description": "Currency used in Mexico.",
@@ -3252,6 +3352,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 484,
+        "CurrencySymbolText": "$",
         "ID": "MXN"
       }
     },
@@ -3274,7 +3375,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Mexican Unidad de Inversion (UDI)",
         "Description": "Currency used in Mexico.",
@@ -3305,7 +3406,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Moldovan Leu",
         "Description": "Currency used in Moldova (the Republic of).",
@@ -3314,6 +3415,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 498,
+        "CurrencySymbolText": "L",
         "ID": "MDL"
       }
     },
@@ -3336,7 +3438,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Tugrik",
         "Description": "Currency used in Mongolia.",
@@ -3345,6 +3447,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 496,
+        "CurrencySymbolText": "\u20ae",
         "ID": "MNT"
       }
     },
@@ -3367,7 +3470,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Moroccan Dirham",
         "Description": "Currency used in Morocco.",
@@ -3376,6 +3479,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 504,
+        "CurrencySymbolText": "\u062f.\u0645.",
         "ID": "MAD"
       }
     },
@@ -3398,7 +3502,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Mozambique Metical",
         "Description": "Currency used in Mozambique.",
@@ -3407,6 +3511,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 943,
+        "CurrencySymbolText": "MT",
         "ID": "MZN"
       }
     },
@@ -3429,7 +3534,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Kyat",
         "Description": "Currency used in Myanmar.",
@@ -3438,6 +3543,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 104,
+        "CurrencySymbolText": "Ks",
         "ID": "MMK"
       }
     },
@@ -3460,7 +3566,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Namibia Dollar",
         "Description": "Currency used in Namibia.",
@@ -3469,6 +3575,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 516,
+        "CurrencySymbolText": "$",
         "ID": "NAD"
       }
     },
@@ -3491,7 +3598,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Nepalese Rupee",
         "Description": "Currency used in Nepal.",
@@ -3500,6 +3607,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 524,
+        "CurrencySymbolText": "\u20a8",
         "ID": "NPR"
       }
     },
@@ -3522,7 +3630,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Cordoba Oro",
         "Description": "Currency used in Nicaragua.",
@@ -3531,6 +3639,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 558,
+        "CurrencySymbolText": "C$",
         "ID": "NIO"
       }
     },
@@ -3553,7 +3662,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Naira",
         "Description": "Currency used in Nigeria.",
@@ -3562,6 +3671,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 566,
+        "CurrencySymbolText": "\u20a6",
         "ID": "NGN"
       }
     },
@@ -3584,7 +3694,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Rial Omani",
         "Description": "Currency used in Oman.",
@@ -3593,6 +3703,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 512,
+        "CurrencySymbolText": "\u0631.\u0639.",
         "ID": "OMR"
       }
     },
@@ -3615,7 +3726,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Pakistan Rupee",
         "Description": "Currency used in Pakistan.",
@@ -3624,6 +3735,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 586,
+        "CurrencySymbolText": "\u20a8",
         "ID": "PKR"
       }
     },
@@ -3646,7 +3758,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Balboa",
         "Description": "Currency used in Panama.",
@@ -3655,6 +3767,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 590,
+        "CurrencySymbolText": "B/.",
         "ID": "PAB"
       }
     },
@@ -3677,7 +3790,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Kina",
         "Description": "Currency used in Papua New Guinea.",
@@ -3686,6 +3799,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 598,
+        "CurrencySymbolText": "K",
         "ID": "PGK"
       }
     },
@@ -3708,7 +3822,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Guarani",
         "Description": "Currency used in Paraguay.",
@@ -3717,6 +3831,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 600,
+        "CurrencySymbolText": "\u20b2",
         "ID": "PYG"
       }
     },
@@ -3739,7 +3854,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Sol",
         "Description": "Currency used in Peru.",
@@ -3748,6 +3863,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 604,
+        "CurrencySymbolText": "S/.",
         "ID": "PEN"
       }
     },
@@ -3770,7 +3886,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Philippine Peso",
         "Description": "Currency used in Philippines (the).",
@@ -3779,6 +3895,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 608,
+        "CurrencySymbolText": "\u20b1",
         "ID": "PHP"
       }
     },
@@ -3801,7 +3918,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Zloty",
         "Description": "Currency used in Poland.",
@@ -3810,6 +3927,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 985,
+        "CurrencySymbolText": "z\u0142",
         "ID": "PLN"
       }
     },
@@ -3832,7 +3950,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Qatari Rial",
         "Description": "Currency used in Qatar.",
@@ -3841,6 +3959,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 634,
+        "CurrencySymbolText": "\u0631.\u0642",
         "ID": "QAR"
       }
     },
@@ -3863,7 +3982,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Romanian Leu",
         "Description": "Currency used in Romania.",
@@ -3872,6 +3991,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 946,
+        "CurrencySymbolText": "L",
         "ID": "RON"
       }
     },
@@ -3894,7 +4014,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Russian Ruble",
         "Description": "Currency used in Russian Federation (the).",
@@ -3903,6 +4023,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 643,
+        "CurrencySymbolText": "\u0440\u0443\u0431.",
         "ID": "RUB"
       }
     },
@@ -3925,7 +4046,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Rwanda Franc",
         "Description": "Currency used in Rwanda.",
@@ -3934,6 +4055,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 646,
+        "CurrencySymbolText": "Fr",
         "ID": "RWF"
       }
     },
@@ -3956,7 +4078,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Saint Helena Pound",
         "Description": "Currency used in Saint Helena, Ascension and Tristan da Cunha.",
@@ -3965,6 +4087,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 654,
+        "CurrencySymbolText": "\u00a3",
         "ID": "SHP"
       }
     },
@@ -3987,7 +4110,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Tala",
         "Description": "Currency used in Samoa.",
@@ -3996,6 +4119,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 882,
+        "CurrencySymbolText": "T",
         "ID": "WST"
       }
     },
@@ -4018,7 +4142,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Dobra",
         "Description": "Currency used in Sao Tome and Principe.",
@@ -4027,6 +4151,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 930,
+        "CurrencySymbolText": "Db",
         "ID": "STN"
       }
     },
@@ -4049,7 +4174,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Saudi Riyal",
         "Description": "Currency used in Saudi Arabia.",
@@ -4058,6 +4183,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 682,
+        "CurrencySymbolText": "\u0631.\u0633",
         "ID": "SAR"
       }
     },
@@ -4080,7 +4206,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Serbian Dinar",
         "Description": "Currency used in Serbia.",
@@ -4089,6 +4215,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 941,
+        "CurrencySymbolText": "\u0434\u0438\u043d.",
         "ID": "RSD"
       }
     },
@@ -4111,7 +4238,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Seychelles Rupee",
         "Description": "Currency used in Seychelles.",
@@ -4120,6 +4247,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 690,
+        "CurrencySymbolText": "\u20a8",
         "ID": "SCR"
       }
     },
@@ -4142,7 +4270,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Leone",
         "Description": "Currency used in Sierra Leone.",
@@ -4151,6 +4279,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 694,
+        "CurrencySymbolText": "Le",
         "ID": "SLL"
       }
     },
@@ -4173,7 +4302,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Singapore Dollar",
         "Description": "Currency used in Singapore.",
@@ -4182,6 +4311,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 702,
+        "CurrencySymbolText": "$",
         "ID": "SGD"
       }
     },
@@ -4204,7 +4334,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Sucre",
         "Description": "Currency used in .",
@@ -4235,7 +4365,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Solomon Islands Dollar",
         "Description": "Currency used in Solomon Islands.",
@@ -4244,6 +4374,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 90,
+        "CurrencySymbolText": "$",
         "ID": "SBD"
       }
     },
@@ -4266,7 +4397,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Somali Shilling",
         "Description": "Currency used in Somalia.",
@@ -4275,6 +4406,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 706,
+        "CurrencySymbolText": "Sh",
         "ID": "SOS"
       }
     },
@@ -4297,7 +4429,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "South Sudanese Pound",
         "Description": "Currency used in South Sudan.",
@@ -4306,6 +4438,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 728,
+        "CurrencySymbolText": "\u00a3",
         "ID": "SSP"
       }
     },
@@ -4328,7 +4461,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Sri Lanka Rupee",
         "Description": "Currency used in Sri Lanka.",
@@ -4337,6 +4470,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 144,
+        "CurrencySymbolText": "Rs",
         "ID": "LKR"
       }
     },
@@ -4359,7 +4493,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Sudanese Pound",
         "Description": "Currency used in Sudan (the).",
@@ -4368,6 +4502,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 938,
+        "CurrencySymbolText": "\u00a3",
         "ID": "SDG"
       }
     },
@@ -4390,7 +4525,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Surinam Dollar",
         "Description": "Currency used in Suriname.",
@@ -4399,6 +4534,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 968,
+        "CurrencySymbolText": "$",
         "ID": "SRD"
       }
     },
@@ -4421,7 +4557,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Swedish Krona",
         "Description": "Currency used in Sweden.",
@@ -4430,6 +4566,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 752,
+        "CurrencySymbolText": "kr",
         "ID": "SEK"
       }
     },
@@ -4452,7 +4589,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "WIR Euro",
         "Description": "Currency used in Switzerland.",
@@ -4483,7 +4620,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "WIR Franc",
         "Description": "Currency used in Switzerland.",
@@ -4514,7 +4651,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Syrian Pound",
         "Description": "Currency used in .",
@@ -4523,6 +4660,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 760,
+        "CurrencySymbolText": "\u0644.\u0633",
         "ID": "SYP"
       }
     },
@@ -4545,7 +4683,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "New Taiwan Dollar",
         "Description": "Currency used in Taiwan (Province of China).",
@@ -4554,6 +4692,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 901,
+        "CurrencySymbolText": "$",
         "ID": "TWD"
       }
     },
@@ -4576,7 +4715,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Somoni",
         "Description": "Currency used in Tajikistan.",
@@ -4585,6 +4724,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 972,
+        "CurrencySymbolText": "\u0405\u041c",
         "ID": "TJS"
       }
     },
@@ -4607,7 +4747,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Tanzanian Shilling",
         "Description": "Currency used in .",
@@ -4616,6 +4756,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 834,
+        "CurrencySymbolText": "Sh",
         "ID": "TZS"
       }
     },
@@ -4638,7 +4779,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Baht",
         "Description": "Currency used in Thailand.",
@@ -4647,6 +4788,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 764,
+        "CurrencySymbolText": "\u0e3f",
         "ID": "THB"
       }
     },
@@ -4669,7 +4811,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Pa\u2019anga",
         "Description": "Currency used in Tonga.",
@@ -4678,6 +4820,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 776,
+        "CurrencySymbolText": "T$",
         "ID": "TOP"
       }
     },
@@ -4700,7 +4843,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Trinidad and Tobago Dollar",
         "Description": "Currency used in Trinidad and Tobago.",
@@ -4709,6 +4852,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 780,
+        "CurrencySymbolText": "$",
         "ID": "TTD"
       }
     },
@@ -4731,7 +4875,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Tunisian Dinar",
         "Description": "Currency used in Tunisia.",
@@ -4740,6 +4884,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 788,
+        "CurrencySymbolText": "\u062f.\u062a",
         "ID": "TND"
       }
     },
@@ -4762,7 +4907,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Turkish Lira",
         "Description": "Currency used in Turkey.",
@@ -4771,6 +4916,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 949,
+        "CurrencySymbolText": "NULL",
         "ID": "TRY"
       }
     },
@@ -4793,7 +4939,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Turkmenistan New Manat",
         "Description": "Currency used in Turkmenistan.",
@@ -4802,6 +4948,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 934,
+        "CurrencySymbolText": "m",
         "ID": "TMT"
       }
     },
@@ -4824,7 +4971,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Uganda Shilling",
         "Description": "Currency used in Uganda.",
@@ -4833,6 +4980,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 800,
+        "CurrencySymbolText": "Sh",
         "ID": "UGX"
       }
     },
@@ -4855,7 +5003,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Hryvnia",
         "Description": "Currency used in Ukraine.",
@@ -4864,6 +5012,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 980,
+        "CurrencySymbolText": "\u20b4",
         "ID": "UAH"
       }
     },
@@ -4886,7 +5035,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "UAE Dirham",
         "Description": "Currency used in United Arab Emirates (the).",
@@ -4895,6 +5044,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 784,
+        "CurrencySymbolText": "\u062f.\u0625",
         "ID": "AED"
       }
     },
@@ -4917,7 +5067,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "US Dollar (Next day)",
         "Description": "Currency used in United States of America (the).",
@@ -4948,7 +5098,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Peso Uruguayo",
         "Description": "Currency used in Uruguay.",
@@ -4957,6 +5107,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 858,
+        "CurrencySymbolText": "$",
         "ID": "UYU"
       }
     },
@@ -4979,7 +5130,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Uruguay Peso en Unidades Indexadas (UI)",
         "Description": "Currency used in Uruguay.",
@@ -5010,7 +5161,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Unidad Previsional",
         "Description": "Currency used in Uruguay.",
@@ -5041,7 +5192,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Uzbekistan Sum",
         "Description": "Currency used in Uzbekistan.",
@@ -5050,6 +5201,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 860,
+        "CurrencySymbolText": "\u043b\u0432",
         "ID": "UZS"
       }
     },
@@ -5072,7 +5224,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Vatu",
         "Description": "Currency used in Vanuatu.",
@@ -5081,6 +5233,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 548,
+        "CurrencySymbolText": "Vt",
         "ID": "VUV"
       }
     },
@@ -5103,7 +5256,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Bol\u00edvar Soberano",
         "Description": "Currency used in Venezuela (Bolivarian Republic of).",
@@ -5134,7 +5287,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Dong",
         "Description": "Currency used in Viet Nam.",
@@ -5143,6 +5296,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 704,
+        "CurrencySymbolText": "\u20ab",
         "ID": "VND"
       }
     },
@@ -5165,7 +5319,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Yemeni Rial",
         "Description": "Currency used in Yemen.",
@@ -5174,6 +5328,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 886,
+        "CurrencySymbolText": "\ufdfc",
         "ID": "YER"
       }
     },
@@ -5196,7 +5351,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Zambian Kwacha",
         "Description": "Currency used in Zambia.",
@@ -5205,6 +5360,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 967,
+        "CurrencySymbolText": "ZK",
         "ID": "ZMW"
       }
     },
@@ -5227,7 +5383,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Zimbabwe Dollar",
         "Description": "Currency used in Zimbabwe.",
@@ -5258,7 +5414,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Bond Markets Unit European Composite Unit (EURCO)",
         "Description": "Currency used in .",
@@ -5289,7 +5445,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Bond Markets Unit European Monetary Unit (E.M.U.-6)",
         "Description": "Currency used in .",
@@ -5320,7 +5476,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Bond Markets Unit European Unit of Account 9 (E.U.A.-9)",
         "Description": "Currency used in .",
@@ -5351,7 +5507,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Bond Markets Unit European Unit of Account 17 (E.U.A.-17)",
         "Description": "Currency used in .",
@@ -5382,7 +5538,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Codes specifically reserved for testing purposes",
         "Description": "Currency used in .",
@@ -5413,7 +5569,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "The codes assigned for transactions where no currency is involved",
         "Description": "Currency used in .",
@@ -5444,7 +5600,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Gold",
         "Description": "Currency used in .",
@@ -5475,7 +5631,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Palladium",
         "Description": "Currency used in .",
@@ -5506,7 +5662,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Platinum",
         "Description": "Currency used in .",
@@ -5537,7 +5693,7 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 87901df8.",
+      "source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776.",
       "data": {
         "Name": "Silver",
         "Description": "Currency used in .",

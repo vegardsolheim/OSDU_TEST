@@ -1,4 +1,5 @@
 {
+  "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/QualityDataRule:If the well status indicates production, the on-production date must not be null",
