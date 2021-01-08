@@ -25,6 +25,7 @@ class Constants(object):
     AUTHORING_FOLDER = ['Authoring']
     PROPOSALS_FOLDER = ['Proposals']
     MANIFESTS_FOLDER = ['Manifests']
+    EXAMPLES_FOLDER = ['Examples']
     REFERENCE_VALUES_REPO = os.getenv('REFERENCE_VALUES_REPO')
     PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
     ER_FOLDER = ['E-R']

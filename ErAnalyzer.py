@@ -1052,8 +1052,12 @@ class Report(object):
     def __links_to_json_schemas(entity, path, md_path, lines):
         authoring = Report.__get_authoring_schema(path, md_path)
         generated = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
+        example_p = Report.__get_example_record_path(path, md_path)
         lines.append('* Link to &rarr; [Authoring Schema {}]({})'.format(entity, authoring))
         lines.append('* Link to &rarr; [Generated Schema {}]({})'.format(entity, generated))
+        if example_p is not None:
+            lines.append('* Link to &rarr; [Example Record {}]({}) **Note:** this is auto-generated and '
+                         'not intended to be meaningful from a domain perspective.'.format(entity, example_p))
 
     def __find_relations_by_cumulative(self, cumulative):
         dependencies = list()
@@ -1145,6 +1149,14 @@ class Report(object):
             return rel_path
         else:
             Logger.log_error_or_warning('Error: no schema at {}.'.format(path))
+        return None
+
+    @staticmethod
+    def __get_example_record_path(path, md_path):
+        path = Utility.get_target_path(path, Constants.EXAMPLES_FOLDER[0])
+        if os.path.isfile(path):
+            rel_path = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
+            return rel_path
         return None
 
     @staticmethod
