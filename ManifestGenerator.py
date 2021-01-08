@@ -278,6 +278,7 @@ class WorkbookReader(object):
 
 
 class ManifestGenerator(object):
+    MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'  # the schema version of the Manifest
     ALIAS_PRP = ['AliasName', 'AliasNameTypeID', 'DefinitionOrganisationID', 'EffectiveDateTime', 'TerminationDateTime']
     NAME_ALIAS = 'NameAlias'
 
@@ -319,7 +320,7 @@ class ManifestGenerator(object):
             data = self.__create_data_block(row, identity)
             records.append(self.__create_manifest_record(reader.entity, identity, data, date, reader.path, sha))
         records = self.__swap_placeholders(records)
-        self.__save_json(file_path, {'ReferenceData': records})
+        self.__save_json(file_path, {'kind': self.MANIFEST_KIND, 'ReferenceData': records})
 
     @staticmethod
     def __create_data_block(row: dict, identity: str) -> dict:
