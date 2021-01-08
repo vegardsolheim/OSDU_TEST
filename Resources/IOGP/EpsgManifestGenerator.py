@@ -209,6 +209,7 @@ class GeoRepository(object):
 class EpsgManifestGenerator(object):
     #  Avoid conflict with the workbook-generated manifests - for the moment
     ROOT = os.path.dirname(__file__)
+    MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'
     CRS_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateReferenceSystem.1.0.0.json']
     TRF_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateTransformation.1.0.0.json']
     CODE_SPACE = 'EPSG'
@@ -335,7 +336,7 @@ class EpsgManifestGenerator(object):
         if len(item_list) > 0:
             os.makedirs(os.path.dirname(path), exist_ok=True)
             with open(path, "w", encoding=GeoRepository.UTF8) as text_file:
-                j_obj = {'ReferenceData': item_list}
+                j_obj = {'kind': EpsgManifestGenerator.MANIFEST_KIND, 'ReferenceData': item_list}
                 json.dump(j_obj, text_file, indent=2)
 
     @staticmethod
