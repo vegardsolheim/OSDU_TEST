@@ -1,4 +1,5 @@
 {
+  "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data/PropertyType:a48c9c25-1e3a-43c8-be6a-044224cc69cb",
