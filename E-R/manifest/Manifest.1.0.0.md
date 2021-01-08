@@ -6,8 +6,10 @@
 # Load Manifest Schema 
 Load manifest applicable for all types defined as 'kind', i.e. registered as schemas with the Schema Service. It supports loading of individual 'records' of any group-type or combinations. The load sequence follows a well-defined sequence. The 'ReferenceData' array is processed first (if populated). The 'MasterData' array is processed second (if populated) second. The 'Data' structure is processed last (if populated). Inside the 'Data' property the 'Files' array is processed first, followed by the 'WorkProductComponents' array, the 'WorkProduct' is processed last. Any arrays are ordered. should there be interdependencies, the dependent items must be placed behind their relationship targets, e.g. a master-data Well record must placed in the 'MasterData' array before its Wellbores.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:Manifest:1.0.0`
+* Governance Authorities: namespace:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema Manifest.1.0.0](../../Authoring/manifest/Manifest.1.0.0.json)
 * Link to &rarr; [Generated Schema Manifest.1.0.0](../../Generated/manifest/Manifest.1.0.0.json)
+* Link to &rarr; [Example Record Manifest.1.0.0](../../Examples/manifest/Manifest.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -15,6 +17,7 @@ Load manifest applicable for all types defined as 'kind', i.e. registered as sch
  
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
+kind| |string|optional|Manifest  Kind|The schema identification for the manifest record following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|osdu:wks:Manifest:1.0.0
 _ReferenceData[]_|_[AbstractAnyRecordReferenceData.1.0.0](../abstract/AbstractAnyRecordReferenceData.1.0.0.md)_|_object_|_optional_|_AbstractAnyRecordReferenceData_|_Essential schema for reference-data group-type records._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(Not skipped for indexing)_|_(Not derived)_|_(No natural key)_|_(No example)_
 ReferenceData[].id|[AbstractAnyRecordReferenceData.1.0.0](../abstract/AbstractAnyRecordReferenceData.1.0.0.md)|string|required|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\/[\w\-\.]+:.+$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|namespace:reference-data/AbstractAnyRecordReferenceData:71e87d3d-4963-52dc-94c4-22312765146b
 ReferenceData[].kind|[AbstractAnyRecordReferenceData.1.0.0](../abstract/AbstractAnyRecordReferenceData.1.0.0.md)|string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|osdu:wks:reference-data.AbstractAnyRecordReferenceData:1.0.0

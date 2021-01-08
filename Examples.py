@@ -134,8 +134,13 @@ class MainExampleGenerator(object):
         entities = list()
         for path in paths:
             schema = Utility.load_json(path)
-            if isinstance(schema, dict) and schema.get(Constants.PROPERTIES, dict()).get(Constants.SYS_ID) is not None:
-                entities.append(path)
+            if isinstance(schema, dict):
+                if schema.get(Constants.PROPERTIES, dict()).get(Constants.SYS_ID) is not None:
+                    entities.append(path)
+                else:
+                    kind = schema.get(Constants.X_SCHEMA_SOURCE, '')
+                    if kind.startswith('osdu:wks:Manifest'):
+                        entities.append(path)
         return sorted(entities)
 
     @staticmethod
