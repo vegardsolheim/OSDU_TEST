@@ -10,6 +10,7 @@ Mathematical form of velocity interpolation between discretely sample nodes, suc
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema InterpolationMethod.1.0.0](../../Authoring/reference-data/InterpolationMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema InterpolationMethod.1.0.0](../../Generated/reference-data/InterpolationMethod.1.0.0.json)
+* Link to &rarr; [Example Record InterpolationMethod.1.0.0](../../Examples/reference-data/InterpolationMethod.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

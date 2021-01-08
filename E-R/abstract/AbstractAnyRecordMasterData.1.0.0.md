@@ -8,6 +8,7 @@ Essential schema for master-data group-type records.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data.AbstractAnyRecordMasterData:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractAnyRecordMasterData.1.0.0](../../Authoring/abstract/AbstractAnyRecordMasterData.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractAnyRecordMasterData.1.0.0](../../Generated/abstract/AbstractAnyRecordMasterData.1.0.0.json)
+* Link to &rarr; [Example Record AbstractAnyRecordMasterData.1.0.0](../../Examples/abstract/AbstractAnyRecordMasterData.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

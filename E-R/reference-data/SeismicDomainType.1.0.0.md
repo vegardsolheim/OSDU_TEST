@@ -10,6 +10,7 @@ Nature of the vertical axis in the trace data set, usually Depth or Time.  Indic
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema SeismicDomainType.1.0.0](../../Authoring/reference-data/SeismicDomainType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicDomainType.1.0.0](../../Generated/reference-data/SeismicDomainType.1.0.0.json)
+* Link to &rarr; [Example Record SeismicDomainType.1.0.0](../../Examples/reference-data/SeismicDomainType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

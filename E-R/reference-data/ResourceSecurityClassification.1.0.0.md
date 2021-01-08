@@ -10,6 +10,7 @@ Used to describe the resource security classifications.
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ResourceSecurityClassification.1.0.0](../../Authoring/reference-data/ResourceSecurityClassification.1.0.0.json)
 * Link to &rarr; [Generated Schema ResourceSecurityClassification.1.0.0](../../Generated/reference-data/ResourceSecurityClassification.1.0.0.json)
+* Link to &rarr; [Example Record ResourceSecurityClassification.1.0.0](../../Examples/reference-data/ResourceSecurityClassification.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

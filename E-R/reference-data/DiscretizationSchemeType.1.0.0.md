@@ -10,6 +10,7 @@ Describes geometrically where in a discretized cell representation of a velocity
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema DiscretizationSchemeType.1.0.0](../../Authoring/reference-data/DiscretizationSchemeType.1.0.0.json)
 * Link to &rarr; [Generated Schema DiscretizationSchemeType.1.0.0](../../Generated/reference-data/DiscretizationSchemeType.1.0.0.json)
+* Link to &rarr; [Example Record DiscretizationSchemeType.1.0.0](../../Examples/reference-data/DiscretizationSchemeType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

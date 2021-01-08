@@ -9,6 +9,7 @@ A collection of work product components such as might be produced by a business 
 * Governance Authorities: namespace:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema WorkProduct.1.0.0](../../Authoring/work-product/WorkProduct.1.0.0.json)
 * Link to &rarr; [Generated Schema WorkProduct.1.0.0](../../Generated/work-product/WorkProduct.1.0.0.json)
+* Link to &rarr; [Example Record WorkProduct.1.0.0](../../Examples/work-product/WorkProduct.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

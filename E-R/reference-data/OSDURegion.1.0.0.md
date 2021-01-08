@@ -10,6 +10,7 @@ Used to describe the OSDU regions.
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema OSDURegion.1.0.0](../../Authoring/reference-data/OSDURegion.1.0.0.json)
 * Link to &rarr; [Generated Schema OSDURegion.1.0.0](../../Generated/reference-data/OSDURegion.1.0.0.json)
+* Link to &rarr; [Example Record OSDURegion.1.0.0](../../Examples/reference-data/OSDURegion.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

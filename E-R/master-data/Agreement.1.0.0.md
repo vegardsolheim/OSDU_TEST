@@ -9,6 +9,7 @@ A contract or other covenant between Company and counterparties which is relevan
 * Governance Authorities: namespace:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema Agreement.1.0.0](../../Authoring/master-data/Agreement.1.0.0.json)
 * Link to &rarr; [Generated Schema Agreement.1.0.0](../../Generated/master-data/Agreement.1.0.0.json)
+* Link to &rarr; [Example Record Agreement.1.0.0](../../Examples/master-data/Agreement.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

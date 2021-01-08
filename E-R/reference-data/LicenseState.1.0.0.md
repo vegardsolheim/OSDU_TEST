@@ -10,6 +10,7 @@ The record's license state. Typical values are: "Proprietary", "Licensed", "Unli
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema LicenseState.1.0.0](../../Authoring/reference-data/LicenseState.1.0.0.json)
 * Link to &rarr; [Generated Schema LicenseState.1.0.0](../../Generated/reference-data/LicenseState.1.0.0.json)
+* Link to &rarr; [Example Record LicenseState.1.0.0](../../Examples/reference-data/LicenseState.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

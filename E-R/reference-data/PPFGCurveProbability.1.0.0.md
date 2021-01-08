@@ -10,6 +10,7 @@ The PPFG Curve Family reflects the level of probability associated to the Curve 
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PPFGCurveProbability.1.0.0](../../Authoring/reference-data/PPFGCurveProbability.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGCurveProbability.1.0.0](../../Generated/reference-data/PPFGCurveProbability.1.0.0.json)
+* Link to &rarr; [Example Record PPFGCurveProbability.1.0.0](../../Examples/reference-data/PPFGCurveProbability.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

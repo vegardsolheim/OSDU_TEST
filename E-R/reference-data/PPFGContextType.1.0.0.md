@@ -10,6 +10,7 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PPFGContextType.1.0.0](../../Authoring/reference-data/PPFGContextType.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGContextType.1.0.0](../../Generated/reference-data/PPFGContextType.1.0.0.json)
+* Link to &rarr; [Example Record PPFGContextType.1.0.0](../../Examples/reference-data/PPFGContextType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -10,6 +10,7 @@ The role of an individual supporting a Project, such as Project Manager, Party C
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ProjectRole.1.0.0](../../Authoring/reference-data/ProjectRole.1.0.0.json)
 * Link to &rarr; [Generated Schema ProjectRole.1.0.0](../../Generated/reference-data/ProjectRole.1.0.0.json)
+* Link to &rarr; [Example Record ProjectRole.1.0.0](../../Examples/reference-data/ProjectRole.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

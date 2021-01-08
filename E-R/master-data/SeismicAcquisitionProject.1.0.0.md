@@ -9,6 +9,7 @@ A seismic acquisition project is a type of business project that deploys resourc
 * Governance Authorities: namespace:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema SeismicAcquisitionProject.1.0.0](../../Authoring/master-data/SeismicAcquisitionProject.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicAcquisitionProject.1.0.0](../../Generated/master-data/SeismicAcquisitionProject.1.0.0.json)
+* Link to &rarr; [Example Record SeismicAcquisitionProject.1.0.0](../../Examples/master-data/SeismicAcquisitionProject.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

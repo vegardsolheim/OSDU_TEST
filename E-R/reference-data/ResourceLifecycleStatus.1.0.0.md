@@ -10,6 +10,7 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema ResourceLifecycleStatus.1.0.0](../../Authoring/reference-data/ResourceLifecycleStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema ResourceLifecycleStatus.1.0.0](../../Generated/reference-data/ResourceLifecycleStatus.1.0.0.json)
+* Link to &rarr; [Example Record ResourceLifecycleStatus.1.0.0](../../Examples/reference-data/ResourceLifecycleStatus.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

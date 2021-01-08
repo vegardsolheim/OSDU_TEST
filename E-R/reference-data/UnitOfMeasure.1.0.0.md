@@ -10,6 +10,7 @@ Used to describe the unit of measures.
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema UnitOfMeasure.1.0.0](../../Authoring/reference-data/UnitOfMeasure.1.0.0.json)
 * Link to &rarr; [Generated Schema UnitOfMeasure.1.0.0](../../Generated/reference-data/UnitOfMeasure.1.0.0.json)
+* Link to &rarr; [Example Record UnitOfMeasure.1.0.0](../../Examples/reference-data/UnitOfMeasure.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

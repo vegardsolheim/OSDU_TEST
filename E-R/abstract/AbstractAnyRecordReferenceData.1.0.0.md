@@ -8,6 +8,7 @@ Essential schema for reference-data group-type records.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data.AbstractAnyRecordReferenceData:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractAnyRecordReferenceData.1.0.0](../../Authoring/abstract/AbstractAnyRecordReferenceData.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractAnyRecordReferenceData.1.0.0](../../Generated/abstract/AbstractAnyRecordReferenceData.1.0.0.json)
+* Link to &rarr; [Example Record AbstractAnyRecordReferenceData.1.0.0](../../Examples/abstract/AbstractAnyRecordReferenceData.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -10,6 +10,7 @@ Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema SeismicMigrationType.1.0.0](../../Authoring/reference-data/SeismicMigrationType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicMigrationType.1.0.0](../../Generated/reference-data/SeismicMigrationType.1.0.0.json)
+* Link to &rarr; [Example Record SeismicMigrationType.1.0.0](../../Examples/reference-data/SeismicMigrationType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

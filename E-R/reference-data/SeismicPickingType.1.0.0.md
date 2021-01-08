@@ -10,6 +10,7 @@ Picking method used for horizons, faults, and other feature types, such as Prima
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema SeismicPickingType.1.0.0](../../Authoring/reference-data/SeismicPickingType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicPickingType.1.0.0](../../Generated/reference-data/SeismicPickingType.1.0.0.json)
+* Link to &rarr; [Example Record SeismicPickingType.1.0.0](../../Examples/reference-data/SeismicPickingType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

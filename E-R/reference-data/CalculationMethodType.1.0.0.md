@@ -10,6 +10,7 @@ Used to describe the type of calculation methods.
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema CalculationMethodType.1.0.0](../../Authoring/reference-data/CalculationMethodType.1.0.0.json)
 * Link to &rarr; [Generated Schema CalculationMethodType.1.0.0](../../Generated/reference-data/CalculationMethodType.1.0.0.json)
+* Link to &rarr; [Example Record CalculationMethodType.1.0.0](../../Examples/reference-data/CalculationMethodType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

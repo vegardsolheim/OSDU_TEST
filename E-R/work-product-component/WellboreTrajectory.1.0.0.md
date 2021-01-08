@@ -9,6 +9,7 @@ Work Product Component describing an individual instance of a wellbore trajector
 * Governance Authorities: namespace:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema WellboreTrajectory.1.0.0](../../Authoring/work-product-component/WellboreTrajectory.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreTrajectory.1.0.0](../../Generated/work-product-component/WellboreTrajectory.1.0.0.json)
+* Link to &rarr; [Example Record WellboreTrajectory.1.0.0](../../Examples/work-product-component/WellboreTrajectory.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

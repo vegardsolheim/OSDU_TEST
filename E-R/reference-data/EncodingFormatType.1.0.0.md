@@ -10,6 +10,7 @@ Used to describe the type of encoding formats.
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema EncodingFormatType.1.0.0](../../Authoring/reference-data/EncodingFormatType.1.0.0.json)
 * Link to &rarr; [Generated Schema EncodingFormatType.1.0.0](../../Generated/reference-data/EncodingFormatType.1.0.0.json)
+* Link to &rarr; [Example Record EncodingFormatType.1.0.0](../../Examples/reference-data/EncodingFormatType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

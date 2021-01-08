@@ -9,6 +9,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 * Governance Authorities: namespace:reference-data/OrganisationType:osdu
 * Link to &rarr; [Authoring Schema SeismicLineGeometry.1.0.0](../../Authoring/work-product-component/SeismicLineGeometry.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicLineGeometry.1.0.0](../../Generated/work-product-component/SeismicLineGeometry.1.0.0.json)
+* Link to &rarr; [Example Record SeismicLineGeometry.1.0.0](../../Examples/work-product-component/SeismicLineGeometry.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

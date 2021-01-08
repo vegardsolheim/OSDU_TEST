@@ -10,6 +10,7 @@ The role of a contractor providing services, such as Recording, Line Clearing, P
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ContractorType.1.0.0](../../Authoring/reference-data/ContractorType.1.0.0.json)
 * Link to &rarr; [Generated Schema ContractorType.1.0.0](../../Generated/reference-data/ContractorType.1.0.0.json)
+* Link to &rarr; [Example Record ContractorType.1.0.0](../../Examples/reference-data/ContractorType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

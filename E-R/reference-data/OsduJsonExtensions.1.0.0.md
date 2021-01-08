@@ -10,6 +10,7 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema OsduJsonExtensions.1.0.0](../../Authoring/reference-data/OsduJsonExtensions.1.0.0.json)
 * Link to &rarr; [Generated Schema OsduJsonExtensions.1.0.0](../../Generated/reference-data/OsduJsonExtensions.1.0.0.json)
+* Link to &rarr; [Example Record OsduJsonExtensions.1.0.0](../../Examples/reference-data/OsduJsonExtensions.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

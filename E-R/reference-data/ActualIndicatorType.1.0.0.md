@@ -10,6 +10,7 @@ Object that describes the actual planning status of an object - such as Tubular 
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ActualIndicatorType.1.0.0](../../Authoring/reference-data/ActualIndicatorType.1.0.0.json)
 * Link to &rarr; [Generated Schema ActualIndicatorType.1.0.0](../../Generated/reference-data/ActualIndicatorType.1.0.0.json)
+* Link to &rarr; [Example Record ActualIndicatorType.1.0.0](../../Examples/reference-data/ActualIndicatorType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

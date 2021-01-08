@@ -10,6 +10,7 @@ Used to describe the type of facility states.
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema FacilityStateType.1.0.0](../../Authoring/reference-data/FacilityStateType.1.0.0.json)
 * Link to &rarr; [Generated Schema FacilityStateType.1.0.0](../../Generated/reference-data/FacilityStateType.1.0.0.json)
+* Link to &rarr; [Example Record FacilityStateType.1.0.0](../../Examples/reference-data/FacilityStateType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

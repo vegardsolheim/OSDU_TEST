@@ -10,6 +10,7 @@ LogCurveFamily is the detailed Geological Physical Quantity Measured - such as n
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema LogCurveFamily.1.0.0](../../Authoring/reference-data/LogCurveFamily.1.0.0.json)
 * Link to &rarr; [Generated Schema LogCurveFamily.1.0.0](../../Generated/reference-data/LogCurveFamily.1.0.0.json)
+* Link to &rarr; [Example Record LogCurveFamily.1.0.0](../../Examples/reference-data/LogCurveFamily.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
