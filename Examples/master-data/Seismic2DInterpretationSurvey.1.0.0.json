@@ -180,7 +180,7 @@
         "ProjectSpecificationDateTime": "2020-02-13T09:13:15.55Z",
         "ProjectSpecificationIndicator": true,
         "ProjectSpecificationText": "Example ProjectSpecificationText",
-        "UnitOfMeasureID": "namespace:reference-data/UnitOfMeasure:dB:",
+        "UnitOfMeasureID": "namespace:reference-data/UnitOfMeasure:m:",
         "ParameterTypeID": "namespace:reference-data/ParameterType:Slot Name:"
       }
     ],

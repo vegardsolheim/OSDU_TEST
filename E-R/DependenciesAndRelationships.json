@@ -5101,15 +5101,7 @@
     "entity_name": "Type",
     "group": "type",
     "inherited_from": [],
-    "relations": [
-      {
-        "cardinality": "*",
-        "name": "GovernanceAuthorities",
-        "targetEntity": "OrganisationType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      }
-    ]
+    "relations": []
   },
   "UnitOfMeasure.1.0.0": {
     "dependencies": [

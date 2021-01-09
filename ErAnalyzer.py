@@ -1437,7 +1437,7 @@ class ReferenceValueRepoScanner(object):
             path = list(reversed(result))[0]
             catalog = dict()
             raw_catalog = Utility.load_json(path)
-            for item in raw_catalog:
+            for item in raw_catalog.get(Constants.MANIFEST_REF_DATA):
                 data = item.get(Constants.SYS_DATA, dict())
                 name = data.get('Name', '')
                 if name.startswith(Constants.SKIP_THIS):

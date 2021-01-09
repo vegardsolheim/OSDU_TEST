@@ -6,7 +6,7 @@
 # GeoPoliticalEntity 
 A named geographical area which is defined and administered by an official entity.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data.GeoPoliticalEntity:1.0.0`
-* Governance Authorities: namespace:reference-data/OrganisationType:osdu
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema GeoPoliticalEntity.1.0.0](../../Authoring/master-data/GeoPoliticalEntity.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoPoliticalEntity.1.0.0](../../Generated/master-data/GeoPoliticalEntity.1.0.0.json)
 * Link to &rarr; [Example Record GeoPoliticalEntity.1.0.0](../../Examples/master-data/GeoPoliticalEntity.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

@@ -209,14 +209,7 @@
               "description": "The Authorities governing the contents.",
               "type": "array",
               "items": {
-                "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\/OrganisationType:.+:[0-9]*$",
-                "x-osdu-relationship": [
-                  {
-                    "GroupType": "reference-data",
-                    "EntityType": "OrganisationType"
-                  }
-                ]
+                "type": "string"
               }
             },
             "GovernanceModel": {

@@ -267,7 +267,7 @@
     "Seismic2DInterpretationSurveyID": "namespace:master-data/Seismic2DInterpretationSurvey:SomeUniqueSeismic2DInterpretationSurveyID:",
     "SeismicPickingTypeID": "namespace:reference-data/SeismicPickingType:Primary Seed:",
     "SeismicDomainTypeID": "namespace:reference-data/SeismicDomainType:Time:",
-    "SeismicDomainUOM": "namespace:reference-data/UnitOfMeasure:dB:",
+    "SeismicDomainUOM": "namespace:reference-data/UnitOfMeasure:m:",
     "VerticalDatumOffset": 12345.6,
     "VerticalMeasurementTypeID": "namespace:reference-data/VerticalMeasurementType:Plug Back depth:",
     "ReplacementVelocity": 12345.6,
@@ -280,7 +280,7 @@
     "SeismicAttributes": [
       {
         "SeismicAttributeTypeID": "namespace:reference-data/SeismicAttributeType:Amplitude:",
-        "SeismicAttributeUOM": "namespace:reference-data/UnitOfMeasure:dB:",
+        "SeismicAttributeUOM": "namespace:reference-data/UnitOfMeasure:m:",
         "SeismicAttributeMaxNumber": 12345.6,
         "SeismicAttributeMinNumber": 12345.6,
         "SeismicAttributeMeanNumber": 12345.6

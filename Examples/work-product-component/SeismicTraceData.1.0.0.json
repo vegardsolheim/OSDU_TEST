@@ -407,7 +407,7 @@
     "EndDepth": 12345.6,
     "TraceCount": 2,
     "TraceLength": 12345.6,
-    "TraceDomainUOM": "namespace:reference-data/UnitOfMeasure:dB:",
+    "TraceDomainUOM": "namespace:reference-data/UnitOfMeasure:m:",
     "FirstShotPoint": 12345.6,
     "LastShotPoint": 12345.6,
     "FirstCMP": 12345.6,

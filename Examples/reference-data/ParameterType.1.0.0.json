@@ -55,7 +55,7 @@
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
     "QuantityTypeID": "Example QuantityTypeID",
-    "DefaultUnitOfMeasureID": "namespace:reference-data/UnitOfMeasure:dB:",
+    "DefaultUnitOfMeasureID": "namespace:reference-data/UnitOfMeasure:m:",
     "ParameterTypeDefaultValueQuantity": 12345.6,
     "ParameterTypeDefaultValueText": "Example ParameterTypeDefaultValueText",
     "ParameterTypeDefaultValueDate": "2020-02-13",

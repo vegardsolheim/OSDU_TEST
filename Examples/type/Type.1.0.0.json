@@ -47,7 +47,7 @@
     "SchemaKind": "osdu:wks:SomeType:2.5.110",
     "IsReferenceValueType": true,
     "GovernanceAuthorities": [
-      "namespace:reference-data/OrganisationType:Organisation Unit:"
+      "Example GovernanceAuthorities"
     ],
     "GovernanceModel": "FIXED",
     "ExtensionProperties": {}

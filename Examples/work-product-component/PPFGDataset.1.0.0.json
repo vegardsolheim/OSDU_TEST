@@ -275,7 +275,7 @@
       "VerticalMeasurementPathID": "namespace:reference-data/VerticalMeasurementPath:SomeUniqueVerticalMeasurementPathID:",
       "VerticalMeasurementSourceID": "namespace:reference-data/VerticalMeasurementSource:SomeUniqueVerticalMeasurementSourceID:",
       "WellboreTVDTrajectoryID": "namespace:work-product-component/WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-      "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data/UnitOfMeasure:dB:",
+      "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data/UnitOfMeasure:m:",
       "VerticalCRSID": "namespace:reference-data/CoordinateReferenceSystem:SomeUniqueCoordinateReferenceSystemID:",
       "VerticalReferenceID": "Example VerticalReferenceID",
       "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
@@ -293,7 +293,7 @@
         ],
         "CurveLithologyID": "namespace:reference-data/PPFGCurveLithoType:Sand:",
         "CurveTransformModelTypeID": "namespace:reference-data/PPFGCurveTransformModelType:Eaton:",
-        "CurveUOM": "namespace:reference-data/UnitOfMeasure:dB:"
+        "CurveUOM": "namespace:reference-data/UnitOfMeasure:m:"
       }
     ],
     "ExtensionProperties": {}

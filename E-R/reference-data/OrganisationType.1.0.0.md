@@ -92,7 +92,6 @@ Non-governmental Organization|Not-for-profit private agency.|OSDU
 Usage Kind|Target Entity|Target Property|Cardinality
 -----|-----|-----|-----
 referred to by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | OrganisationTypeID | one
-referred to by | [Type.1.0.0](../type/Type.1.0.0.md) | GovernanceAuthorities | many (as array)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
