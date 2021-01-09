@@ -291,10 +291,10 @@
     "DataSourceSystem": "Example DataSourceSystem",
     "InterpolationMethodID": "namespace:reference-data/InterpolationMethod:Linear In Space:",
     "PropertyUOMID": [
-      "namespace:reference-data/UnitOfMeasure:dB:"
+      "namespace:reference-data/UnitOfMeasure:m:"
     ],
     "SeismicDomainTypeID": "namespace:reference-data/SeismicDomainType:Time:",
-    "SeismicDomainUOM": "namespace:reference-data/UnitOfMeasure:dB:",
+    "SeismicDomainUOM": "namespace:reference-data/UnitOfMeasure:m:",
     "RecordLength": 12345.6,
     "HorizontalCRSID": "namespace:reference-data/CoordinateReferenceSystem:SomeUniqueCoordinateReferenceSystemID:",
     "VelocityAnalysisMethodID": "namespace:reference-data/VelocityAnalysisMethod:NMO:",

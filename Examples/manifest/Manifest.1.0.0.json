@@ -108,7 +108,7 @@
   ],
   "Data": {
     "WorkProduct": {
-      "id": "namespace:work-product/AbstractAnyRecordWorkProduct:ccdcc046-7895-5529-ac22-db9aa4d2eb7a",
+      "id": "surrogate-key:wp-id-1",
       "kind": "osdu:wks:work-product.AbstractAnyRecordWorkProduct:1.0.0",
       "version": 1562066009929332,
       "acl": {
@@ -158,7 +158,7 @@
       "existenceKind": "namespace:reference-data/ExistenceKind:Prototype:",
       "data": {
         "Components": [
-          "surrogate-key:.+"
+          "surrogate-key:wpc-id-1"
         ],
         "IsExtendedLoad": true,
         "IsDiscoverable": true,
@@ -366,7 +366,7 @@
     },
     "WorkProductComponents": [
       {
-        "id": "namespace:work-product-component/AbstractAnyRecordWorkProductComponent:42d73b2f-23c1-5c1a-bd3c-d2796a22c544",
+        "id": "surrogate-key:wpc-id-1",
         "kind": "osdu:wks:work-product-component.AbstractAnyRecordWorkProductComponent:1.0.0",
         "version": 1562066009929332,
         "acl": {
@@ -416,13 +416,13 @@
         "existenceKind": "namespace:reference-data/ExistenceKind:Prototype:",
         "data": {
           "Files": [
-            "surrogate-key:.+"
+            "surrogate-key:file-1"
           ],
           "Artefacts": [
             {
               "RoleID": "namespace:reference-data/ArtefactRole:SomeUniqueArtefactRoleID:",
               "ResourceKind": "namespace:source_name:group_type.IndividualType:0.0.0",
-              "ResourceID": "surrogate-key:.+"
+              "ResourceID": "surrogate-key:file-2"
             }
           ],
           "IsExtendedLoad": true,
@@ -432,7 +432,58 @@
     ],
     "Files": [
       {
-        "id": "namespace:file/AbstractAnyRecordFile:23270a0b-0090-5570-8259-3424eb8cd2cf",
+        "id": "surrogate-key:file-1",
+        "kind": "osdu:wks:file.AbstractAnyRecordFile:1.0.0",
+        "version": 1562066009929332,
+        "acl": {
+          "owners": [
+            "someone@company.com"
+          ],
+          "viewers": [
+            "someone@company.com"
+          ]
+        },
+        "legal": {
+          "legaltags": [
+            "Example legaltags"
+          ],
+          "otherRelevantDataCountries": [
+            "US"
+          ],
+          "status": "compliant"
+        },
+        "resourceHomeRegionID": "namespace:reference-data/OSDURegion:SomeUniqueOSDURegionID:",
+        "resourceHostRegionIDs": [
+          "namespace:reference-data/OSDURegion:SomeUniqueOSDURegionID:"
+        ],
+        "createTime": "2020-12-16T11:46:20.163Z",
+        "createUser": "some-user@some-company-cloud.com",
+        "modifyTime": "2020-12-16T11:52:24.477Z",
+        "modifyUser": "some-user@some-company-cloud.com",
+        "resourceCurationStatus": "namespace:reference-data/ResourceCurationStatus:CREATED:",
+        "resourceLifecycleStatus": "namespace:reference-data/ResourceLifecycleStatus:LOADING:",
+        "resourceSecurityClassification": "namespace:reference-data/ResourceSecurityClassification:SomeUniqueResourceSecurityClassificationID:",
+        "ancestry": {
+          "parents": []
+        },
+        "meta": [
+          {
+            "kind": "CRS",
+            "name": "NAD27 * OGP-Usa Conus / North Dakota South [32021,15851]",
+            "persistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32615\"},\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"name\":\"WGS_1984_UTM_Zone_15N\",\"wkt\":\"PROJCS[\\\"WGS_1984_UTM_Zone_15N\\\",GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-93.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",32615]]\"}",
+            "coordinateReferenceSystemID": "namespace:reference-data/CoordinateReferenceSystem:EPSG.32615:",
+            "propertyNames": [
+              "KickOffPosition.X",
+              "KickOffPosition.Y"
+            ]
+          }
+        ],
+        "source": "Example Data Source",
+        "existenceKind": "namespace:reference-data/ExistenceKind:Prototype:",
+        "data": {}
+      },
+      {
+        "id": "surrogate-key:file-2",
         "kind": "osdu:wks:file.AbstractAnyRecordFile:1.0.0",
         "version": 1562066009929332,
         "acl": {

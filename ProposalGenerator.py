@@ -4,7 +4,7 @@ import json
 import xlsxwriter
 import xlsxwriter.worksheet as WS
 import xlsxwriter.utility as xls_utility
-from OsduSchemaComposer import Utility, Constants, Logger
+from OsduSchemaComposer import Utility, Constants, Logger, DerivedPropertiesAndRelationships
 
 
 class ProposalGenerator(object):
@@ -219,10 +219,8 @@ class ProposalGenerator(object):
             result[self.REC_IDX] = 'Y'
         else:
             result[self.REC_IDX] = 'N'
-        if prp.get(Constants.OSDU_DERIVED_TAG, False):
-            result[self.REC_IDR] = 'Y:' + prp.get(Constants.OSDU_DERIVED_TAG)
-        else:
-            result[self.REC_IDR] = 'N'
+        derived = prp.get(Constants.OSDU_DERIVED_TAG)
+        result[self.REC_IDR] = DerivedPropertiesAndRelationships.json_schema_to_proposal_cell(derived)
 
     def __make_array(self, prp: dict, result: dict, parent_name: str):
         item = prp.get(Constants.ITEMS, dict())
@@ -520,10 +518,10 @@ class OsduTemplate(object):
                                                                     'that the referenced UnitQuantity or PropertyName '
                                                                     'exist. The workbook does not validate this.',
                                                    'input_message': 'Allowed are additional instructions with colon : '
-                                                                    'separator after the following keywords:\rUOM'
-                                                                    '\rUOM:<UnitQuantity>'
-                                                                    '\rUOM_via_property:<PropertyName>\rCRS'
-                                                                    '\rDateTime\rAzimuthReference\r<empty>'})
+                                                                    'separator after the following keywords: UOM'
+                                                                    'or UOM:<UnitQuantity>'
+                                                                    'or UOM_via_property:<PropertyName> or CRS'
+                                                                    'or DateTime or AzimuthReference or <empty>'})
         col = self.__look_up_record_column_no('RO Group Type')
         ws.data_validation(sr, col, sr + nr, col, {'validate': 'list',
                                                    'input_title': 'Select a group-type:',
@@ -540,11 +538,12 @@ class OsduTemplate(object):
         ws.data_validation(sr, col, sr + nr, col, {'validate': 'list',
                                                    'input_title': 'Is property derived?',
                                                    'error_type': 'warning',
-                                                   'source': ['N', 'Y:which-entity:which-property'],
+                                                   'source': ['N', 'Y:which-relationID:which-property'],
                                                    'error_title': 'Check your choice',
-                                                   'input_message': 'Default N - or Y:which-entity:which-property '
-                                                                    'indicating the entity and property names, '
-                                                                    'from which the value is derived from.',
+                                                   'input_message': 'Default N - or Y:which-relationID:which-property '
+                                                                    'indicating the source property holding the '
+                                                                    'which-relationID to the target object to extract '
+                                                                    'the which-property name.',
                                                    'error_message': 'N or Y:which-entity:which-property to derive from'})
         col = self.__look_up_record_column_no('Is Indexed?')
         ws.data_validation(sr, col, sr + nr, col, {'validate': 'list',

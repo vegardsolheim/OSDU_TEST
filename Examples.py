@@ -2,12 +2,13 @@ import argparse
 import os
 import json
 import jsonschema
+import copy
 from typing import Union, Tuple
 from OsduSchemaComposer import Constants, Utility
 
 
 class MainExampleGenerator(object):
-    MANIFEST_REF_DATA = 'ReferenceData'
+    MANIFEST_REF_DATA = Constants.MANIFEST_REF_DATA
     VAL_ERROR = 'Error: {} failed validation.'
 
     def __init__(self):
@@ -250,18 +251,24 @@ class ReferenceValueExamples(object):
                                                          Constants.SRN_NAMESPACE_PREFIX)
                 if et not in ReferenceValueExamples.EXAMPLE:
                     ReferenceValueExamples.EXAMPLE[et] = dict()
-                ReferenceValueExamples.EXAMPLE[et]['default'] = iid
                 if et != 'UnitOfMeasure':
+                    ReferenceValueExamples.EXAMPLE[et]['default'] = iid
                     break
                 else:
-                    um = item.get('data', dict()).get('UnitDimensionName')
-                    if um and um not in ReferenceValueExamples.EXAMPLE[et]:
-                        ReferenceValueExamples.EXAMPLE[et][um] = iid
-                        pr = item.get(Constants.SYS_DATA, dict()).get('PersistableReference')
-                        name = item.get(Constants.SYS_DATA, dict()).get('Code')
-                        ReferenceValueExamples.UOM[um] = {Constants.SYS_ID: iid,
-                                                          'persistableReference': pr,
-                                                          'name': name}
+                    ReferenceValueExamples.__built_uom_references(et, item, iid)
+
+    @staticmethod
+    def __built_uom_references(et: str, item: dict, iid: str):
+        um = item.get('data', dict()).get('UnitDimensionName')
+        if um and um not in ReferenceValueExamples.EXAMPLE[et]:
+            ReferenceValueExamples.EXAMPLE[et][um] = iid
+            pr = item.get(Constants.SYS_DATA, dict()).get('PersistableReference')
+            name = item.get(Constants.SYS_DATA, dict()).get('Code')
+            ReferenceValueExamples.UOM[um] = {Constants.SYS_ID: iid,
+                                              'persistableReference': pr,
+                                              'name': name}
+            if 'default' not in ReferenceValueExamples.EXAMPLE[et] and um == 'length':
+                ReferenceValueExamples.EXAMPLE[et]['default'] = iid
 
 
 class ExampleGenerator(object):
@@ -299,6 +306,8 @@ class ExampleGenerator(object):
             self.__generate_recursive(example, '', schema)
         self.__adjust_kind(example)
         self.__update_meta(example)
+        if 'Manifest' in example.get(Constants.SYS_KIND, ''):
+            self.__post_process_manifest(example)
         return example
 
     def __update_meta(self, example: dict):
@@ -521,6 +530,13 @@ class ExampleGenerator(object):
         return False
 
     @staticmethod
+    def __is_object_type_array_all_of_item(schema_fragment) -> bool:
+        if isinstance(schema_fragment, dict) and Constants.ITEMS in schema_fragment and \
+                Constants.ALL_OF in schema_fragment[Constants.ITEMS]:
+            return True
+        return False
+
+    @staticmethod
     def __get_value_type_format(schema_fragment):
         v_t = ''
         if isinstance(schema_fragment, dict):
@@ -564,6 +580,8 @@ class ExampleGenerator(object):
                 self.__generate_recursive(example, key + '[]', value)
         elif self.__is_object_type_array_item(schema_fragment):
             self.__generate_array(example, key, schema_fragment)
+        elif self.__is_object_type_array_all_of_item(schema_fragment):
+            self.__generate_all_any_one_of(example, key + '[]', schema_fragment.get(Constants.ITEMS, dict()))
         else:
             self.__generate_process_dictionary(example, key, schema_fragment)
 
@@ -743,6 +761,20 @@ class ExampleGenerator(object):
                                             'persistableReference': uom['persistableReference'],
                                             'unitOfMeasureID': uom[Constants.SYS_ID] + ':',
                                             'propertyNames': [key]})
+
+    @staticmethod
+    def __post_process_manifest(example: dict):
+        wpc_key = 'surrogate-key:wpc-id-1'
+        file_key = 'surrogate-key:file-1'
+        artefact_key = 'surrogate-key:file-2'
+        example['Data']['WorkProduct'][Constants.SYS_ID] = 'surrogate-key:wp-id-1'
+        example['Data']['WorkProduct'][Constants.SYS_DATA]['Components'] = [wpc_key]
+        example['Data']['WorkProductComponents'][0][Constants.SYS_ID] = wpc_key
+        example['Data']['WorkProductComponents'][0][Constants.SYS_DATA]['Files'] = [file_key]
+        example['Data']['WorkProductComponents'][0][Constants.SYS_DATA]['Artefacts'][0]['ResourceID'] = artefact_key
+        example['Data']['Files'][0][Constants.SYS_ID] = file_key
+        example['Data']['Files'].append(copy.deepcopy(example['Data']['Files'][0]))
+        example['Data']['Files'][1][Constants.SYS_ID] = artefact_key
 
 
 class ExampleValidator(object):

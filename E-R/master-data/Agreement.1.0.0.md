@@ -6,7 +6,7 @@
 # Agreement 
 A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data.Agreement:1.0.0`
-* Governance Authorities: namespace:reference-data/OrganisationType:osdu
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema Agreement.1.0.0](../../Authoring/master-data/Agreement.1.0.0.json)
 * Link to &rarr; [Generated Schema Agreement.1.0.0](../../Generated/master-data/Agreement.1.0.0.json)
 * Link to &rarr; [Example Record Agreement.1.0.0](../../Examples/master-data/Agreement.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

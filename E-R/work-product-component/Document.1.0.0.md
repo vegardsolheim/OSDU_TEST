@@ -6,7 +6,7 @@
 # Document 
 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component.Document:1.0.0`
-* Governance Authorities: namespace:reference-data/OrganisationType:osdu
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema Document.1.0.0](../../Authoring/work-product-component/Document.1.0.0.json)
 * Link to &rarr; [Generated Schema Document.1.0.0](../../Generated/work-product-component/Document.1.0.0.json)
 * Link to &rarr; [Example Record Document.1.0.0](../../Examples/work-product-component/Document.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

@@ -180,12 +180,28 @@
         "FacilitySpecificationDateTime": "2020-02-13T09:13:15.55Z",
         "FacilitySpecificationIndicator": true,
         "FacilitySpecificationText": "Example FacilitySpecificationText",
-        "UnitOfMeasureID": "namespace:reference-data/UnitOfMeasure:dB:",
+        "UnitOfMeasureID": "namespace:reference-data/UnitOfMeasure:m:",
         "ParameterTypeID": "namespace:reference-data/ParameterType:Slot Name:"
       }
     ],
     "DefaultVerticalMeasurementID": "Example DefaultVerticalMeasurementID",
     "DefaultVerticalCRSID": "namespace:reference-data/CoordinateReferenceSystem:SomeUniqueCoordinateReferenceSystemID:",
+    "VerticalMeasurements": [
+      {
+        "VerticalMeasurementID": "Example VerticalMeasurementID",
+        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+        "VerticalMeasurement": 12345.6,
+        "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+        "VerticalMeasurementTypeID": "namespace:reference-data/VerticalMeasurementType:Plug Back depth:",
+        "VerticalMeasurementPathID": "namespace:reference-data/VerticalMeasurementPath:SomeUniqueVerticalMeasurementPathID:",
+        "VerticalMeasurementSourceID": "namespace:reference-data/VerticalMeasurementSource:SomeUniqueVerticalMeasurementSourceID:",
+        "WellboreTVDTrajectoryID": "namespace:work-product-component/WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data/UnitOfMeasure:m:",
+        "VerticalCRSID": "namespace:reference-data/CoordinateReferenceSystem:SomeUniqueCoordinateReferenceSystemID:",
+        "VerticalReferenceID": "Example VerticalReferenceID",
+        "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
+      }
+    ],
     "InterestTypeID": "namespace:reference-data/WellInterestType:Operated:",
     "ExtensionProperties": {}
   }

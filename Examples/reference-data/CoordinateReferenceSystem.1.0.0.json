@@ -162,8 +162,8 @@
         "Code": 4400
       },
       "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m.",
-      "HorizontalAxisUnitID": "namespace:reference-data/UnitOfMeasure:dB:",
-      "VerticalAxisUnitID": "namespace:reference-data/UnitOfMeasure:dB:"
+      "HorizontalAxisUnitID": "namespace:reference-data/UnitOfMeasure:m:",
+      "VerticalAxisUnitID": "namespace:reference-data/UnitOfMeasure:m:"
     },
     "PreferredUsage": {
       "AuthorityCode": {

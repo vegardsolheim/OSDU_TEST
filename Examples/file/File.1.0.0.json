@@ -53,7 +53,7 @@
         "WordFormat": "namespace:reference-data/WordFormatType:INT:",
         "WordWidth": 2,
         "Position": 2,
-        "UoM": "namespace:reference-data/UnitOfMeasure:dB:",
+        "UoM": "namespace:reference-data/UnitOfMeasure:m:",
         "ScalarIndicator": "STANDARD",
         "ScalarOverride": 12345.6
       }

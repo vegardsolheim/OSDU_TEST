@@ -6,7 +6,7 @@
 # Well 
 The origin of a set of wellbores.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data.Well:1.0.0`
-* Governance Authorities: namespace:reference-data/OrganisationType:osdu
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema Well.1.0.0](../../Authoring/master-data/Well.1.0.0.json)
 * Link to &rarr; [Generated Schema Well.1.0.0](../../Generated/master-data/Well.1.0.0.json)
 * Link to &rarr; [Example Record Well.1.0.0](../../Examples/master-data/Well.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

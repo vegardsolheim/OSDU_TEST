@@ -6,7 +6,7 @@
 # Basin 
 A natural geographic area covering a single depositional system.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data.Basin:1.0.0`
-* Governance Authorities: namespace:reference-data/OrganisationType:osdu
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema Basin.1.0.0](../../Authoring/master-data/Basin.1.0.0.json)
 * Link to &rarr; [Generated Schema Basin.1.0.0](../../Generated/master-data/Basin.1.0.0.json)
 * Link to &rarr; [Example Record Basin.1.0.0](../../Examples/master-data/Basin.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

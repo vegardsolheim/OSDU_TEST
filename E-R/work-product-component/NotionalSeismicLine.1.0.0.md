@@ -6,7 +6,7 @@
 # NotionalSeismicLine 
 The set of geometries comprising a full seismic transect (referenced through parent-child relationships).  This entity encompasses the concept of a logical processed line.  The parts comprising it cover things like extensions and boundary crossings.  It is largely a data management object to help collect all the geometries pertaining to a transect.  It is not needed for interpretation.  The universal WPC Name property is essential for describing the principal, preferred line name for the full transect.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component.NotionalSeismicLine:1.0.0`
-* Governance Authorities: namespace:reference-data/OrganisationType:osdu
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema NotionalSeismicLine.1.0.0](../../Authoring/work-product-component/NotionalSeismicLine.1.0.0.json)
 * Link to &rarr; [Generated Schema NotionalSeismicLine.1.0.0](../../Generated/work-product-component/NotionalSeismicLine.1.0.0.json)
 * Link to &rarr; [Example Record NotionalSeismicLine.1.0.0](../../Examples/work-product-component/NotionalSeismicLine.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

@@ -6,7 +6,7 @@
 # WellboreTrajectory 
 Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component.WellboreTrajectory:1.0.0`
-* Governance Authorities: namespace:reference-data/OrganisationType:osdu
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema WellboreTrajectory.1.0.0](../../Authoring/work-product-component/WellboreTrajectory.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreTrajectory.1.0.0](../../Generated/work-product-component/WellboreTrajectory.1.0.0.json)
 * Link to &rarr; [Example Record WellboreTrajectory.1.0.0](../../Examples/work-product-component/WellboreTrajectory.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

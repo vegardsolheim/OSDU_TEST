@@ -119,7 +119,7 @@ class Constants(object):
     MANIFEST_NAMESPACE = 'osdu'  # Namespace or authority
     WKS = 'wks'
     MANIFEST_SRN_NAMESPACE = '{{NAMESPACE}}'  # same as in reference-values repository (ManifestGenerator.py)
-    DEFAULT_AUTHORITY = ['namespace:reference-data/OrganisationType:osdu']
+    DEFAULT_AUTHORITY = ['OSDU']
     DEFAULT_SRN_NAMESPACE = 'namespace'
     DEFAULT_KIND_AUTHORITY = 'osdu'
     DATA_OWNERS_GROUP = '{{DATA_OWNERS_GROUP}}'
@@ -146,6 +146,7 @@ class Constants(object):
     WORKBOOK_ARRAY_SEPARATOR = '|'
     SKIP_THIS = 'ProposalTest'
     PROPOSAL_SPECULATIVE_PROPERTY_CREATION = False  # this is not a constant, set by OsduSchemaComposer arguments
+    MANIFEST_REF_DATA = 'ReferenceData'
 
     @staticmethod
     def create_pattern(group_type: str, entity_type: str) -> str:
@@ -167,7 +168,7 @@ class Constants(object):
     def unpack_pattern(in_pattern: str) -> Tuple[list, list]:
         group_types = list()
         entity_types = list()
-        if in_pattern == Constants.ANY_KIND_PATTERN:
+        if in_pattern is None or in_pattern == Constants.ANY_KIND_PATTERN:
             return group_types, entity_types
         pattern = Constants.__remove_standard_elements(in_pattern)
         if pattern != in_pattern and pattern != Constants.ANY_KIND_PATTERN:
@@ -1119,12 +1120,10 @@ class ProposalRecord(object):
         if self.existing_standard:
             prp_dict[Constants.OSDU_EXISTING_STANDARD] = self.existing_standard
 
-    def __is_derived_value_for_schema_definition(self) -> Union[str, None]:
+    def __is_derived_value_for_schema_definition(self) -> Union[dict, None]:
         value = None
-        if self.is_derived is not None and self.is_derived != 'N':
-            value = self.is_derived
-            if self.is_derived.startswith('Y:'):
-                value = self.is_derived[2:]
+        if self.is_derived is not None and self.is_derived.startswith('Y'):
+            value = DerivedPropertiesAndRelationships.proposal_cell_to_json_schema(self.is_derived)
         return value
 
     def __example_or_enum(self, prp_dict: dict):
@@ -1176,6 +1175,48 @@ class ProposalRecord(object):
         if value is not None and str(value).lower() != 'n/a':
             return True, value
         return False, None
+
+
+class DerivedPropertiesAndRelationships(object):
+    TARGET_PROPERTY = 'TargetPropertyName'
+    EXPECTED_TYPE = 'ExpectedType'
+    DERIVE_PROPERTY_NAME = 'RelationshipPropertyName'
+
+    def __init__(self):
+        self.name_to_pattern = dict()
+        self.derived_property_info = dict()
+
+    def add_property_name_to_pattern_lookup(self, property_name: str, pattern: str):
+        self.name_to_pattern[property_name] = pattern
+
+    def add_derived_info(self, derived_property_name: str,
+                         relation_property: str, target_property: str, property_type: str):
+        infos = self.derived_property_info.get(relation_property, list())
+        info = {self.DERIVE_PROPERTY_NAME: derived_property_name,
+                self.TARGET_PROPERTY: target_property,
+                self.EXPECTED_TYPE: property_type}
+        infos.append(info)
+        self.derived_property_info[relation_property] = infos
+
+    @staticmethod
+    def json_schema_to_proposal_cell(schema: Union[dict, None]) -> str:
+        if schema is not None:
+            relationship = schema.get(DerivedPropertiesAndRelationships.DERIVE_PROPERTY_NAME,
+                                      'UndefinedRelationshipName')
+            target_prp = schema.get(DerivedPropertiesAndRelationships.TARGET_PROPERTY,
+                                    'UndefinedTargetPropertyName')
+            return 'Y:{}:{}'.format(relationship, target_prp)
+        else:
+            return 'N'
+
+    @staticmethod
+    def proposal_cell_to_json_schema(proposal: str) -> dict:
+        if proposal.startswith('Y:'):
+            proposal = proposal[2:]
+        relationship = proposal.split(':')[0]
+        target_prp = proposal.split(':')[-1]
+        return {DerivedPropertiesAndRelationships.DERIVE_PROPERTY_NAME: relationship,
+                DerivedPropertiesAndRelationships.TARGET_PROPERTY: target_prp}
 
 
 class OsduSchemaComposer(object):
@@ -1323,7 +1364,8 @@ class OsduSchemaComposer(object):
         self.type_manifests = sorted(self.type_manifests,
                                      key=lambda x: x[Constants.SYS_DATA][grp_type_constant] + x[Constants.SYS_DATA][
                                          'Name'])
-        Utility.save_json(self.type_manifests, path)
+        manifest = {Constants.SYS_KIND: 'osdu:wks:Manifest:1.0.0', Constants.MANIFEST_REF_DATA: self.type_manifests}
+        Utility.save_json(manifest, path)
         print('Generated {}'.format(path))
 
     def __customize_type_record(self, schema: dict, data_record: dict,
@@ -1677,46 +1719,60 @@ class OsduSchemaComposer(object):
                 Logger.log_error_or_warning('Warning: no examples matching this pattern: {}'.format(pattern))
 
     def __test_derived_properties(self):
-        derived_properties = dict()
+        derived_properties = DerivedPropertiesAndRelationships()
         self.__find_derived_property_info(self.schema, '', derived_properties)
-        for entity, infos in derived_properties.items():
-            search_for = '{}.*{}'.format(entity, Constants.JSON_EXTENSION)
-            paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, search_for)
-            if len(paths) > 0:
-                target_schema = Utility.load_json(paths[0])
-                prp_list = dict()
-                self.__create_property_list(target_schema, '', prp_list)
-                for info in infos:
-                    check = '.data.' + info.get('targetProperty', '') + '.' + Constants.TYPE
-                    if check not in prp_list.keys():
-                        Logger.log_error_or_warning(
-                            'Error in derived property definition: entity {}, derived property {}.'.
-                                format(self.entity_info.entity_type, info.get('sourceProperty')))
-                    elif prp_list[check] != info[Constants.TYPE]:
-                        Logger.log_error_or_warning(
-                            'Error in derived property, mismatching value types: entity {}, derived property {}.'.
-                                format(self.entity_info.entity_type, info.get('sourceProperty')))
+        for rel_name, infos in derived_properties.derived_property_info.items():
+            for info in infos:
+                pattern = derived_properties.name_to_pattern.get(rel_name)
+                groups, entities = Constants.unpack_pattern(pattern)
+                for i, entity in enumerate(entities):
+                    self.__check_that_property_exists_in_target(entity, info)
+                if len(entities) == 0:
+                    prp = info.get(DerivedPropertiesAndRelationships.DERIVE_PROPERTY_NAME).split('.')[-1]
+                    Logger.log_error_or_warning(
+                        'Error in derived property for entity {} {}; target could not be found via pattern {}.'.
+                            format(self.entity_info.entity_type, prp, pattern))
 
-    def __find_derived_property_info(self, schema: Any, cumulative_key: str, derived_properties: dict):
+    def __check_that_property_exists_in_target(self, entity, info):
+        search_for = '{}.*{}'.format(entity, Constants.JSON_EXTENSION)
+        paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, search_for)
+        if len(paths) > 0:
+            target_schema = Utility.load_json(paths[0])
+            prp_list = dict()
+            self.__create_property_list(target_schema, '', prp_list)
+            check = '.data.{}.{}'.format(
+                info.get(DerivedPropertiesAndRelationships.TARGET_PROPERTY, ''), Constants.TYPE)
+            if check not in prp_list.keys():
+                Logger.log_error_or_warning(
+                    'Error in derived property definition: entity {}, derived property {}.'.
+                        format(self.entity_info.entity_type, info.get('sourceProperty')))
+            elif prp_list[check] != info[DerivedPropertiesAndRelationships.EXPECTED_TYPE]:
+                Logger.log_error_or_warning(
+                    'Error in derived property, mismatching value types: entity {}, derived property {}.'.
+                        format(self.entity_info.entity_type, info.get('sourceProperty')))
+
+    def __find_derived_property_info(self, schema: Any, cumulative_key: str,
+                                     derived_properties: DerivedPropertiesAndRelationships):
         if isinstance(schema, dict):
             self.__find_derived_property_info_in_dict(schema, cumulative_key, derived_properties)
         elif isinstance(schema, list):
             for fragment in schema:
                 self.__find_derived_property_info(fragment, cumulative_key, derived_properties)
 
-    def __find_derived_property_info_in_dict(self, schema: dict, cumulative_key: str, derived_properties: dict):
+    def __find_derived_property_info_in_dict(self, schema: dict, cumulative_key: str,
+                                             derived_properties: DerivedPropertiesAndRelationships):
         for key, fragment in schema.items():
             derived = schema.get(Constants.OSDU_DERIVED_TAG)
+            pattern = schema.get(Constants.PATTERN)
             p_type = schema.get(Constants.TYPE, '')
-            if derived and derived != 'N' and key == Constants.TYPE:
-                entity = derived.split(':')[0]
-                prp = derived.split(':')[-1]
-                info = derived_properties.get(entity, list())
-                item = {'targetProperty': prp, 'sourceProperty': cumulative_key, Constants.TYPE: p_type}
-                info.append(item)
-                derived_properties[entity] = info
+            if derived is not None and key == Constants.TYPE:
+                relation = derived.get(DerivedPropertiesAndRelationships.DERIVE_PROPERTY_NAME)
+                target_property = derived.get(DerivedPropertiesAndRelationships.TARGET_PROPERTY)
+                derived_properties.add_derived_info(cumulative_key, relation, target_property, p_type)
+            elif pattern is not None and key == Constants.TYPE:
+                derived_properties.add_property_name_to_pattern_lookup(cumulative_key.split('.')[-1], pattern)
             else:
-                k = cumulative_key + '.' + key
+                k = self.__filter_json_artefacts(schema, cumulative_key, key)
                 self.__find_derived_property_info(fragment, k, derived_properties)
 
     @staticmethod
@@ -1724,7 +1780,7 @@ class OsduSchemaComposer(object):
         if isinstance(schema, dict):
             p_type = schema.get(Constants.TYPE)
             for key, fragment in schema.items():
-                k = OsduSchemaComposer.__filter_json_artefacts(schema, fragment, cumulative_key, key)
+                k = OsduSchemaComposer.__filter_json_artefacts(schema, cumulative_key, key)
                 if p_type is not None:
                     prp_list[k] = p_type
                 OsduSchemaComposer.__create_property_list(fragment, k, prp_list)
@@ -1733,7 +1789,7 @@ class OsduSchemaComposer(object):
                 OsduSchemaComposer.__create_property_list(fragment, cumulative_key, prp_list)
 
     @staticmethod
-    def __filter_json_artefacts(schema: Any, fragment: Any, cumulative_key: str, key: str) -> str:
+    def __filter_json_artefacts(schema: Any, cumulative_key: str, key: str) -> str:
         if isinstance(schema, dict) and \
                 schema.get(Constants.TYPE, '') == Constants.OBJECT and key == Constants.PROPERTIES or \
                 key == 'allOf' or key == 'oneOf':

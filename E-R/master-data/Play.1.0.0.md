@@ -6,7 +6,7 @@
 # Play 
 A named area that likely contains a combination of certain geological factors making it prospective for mineral exploration. It is often considered to be a set of prospects with a common set of characteristics.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data.Play:1.0.0`
-* Governance Authorities: namespace:reference-data/OrganisationType:osdu
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema Play.1.0.0](../../Authoring/master-data/Play.1.0.0.json)
 * Link to &rarr; [Generated Schema Play.1.0.0](../../Generated/master-data/Play.1.0.0.json)
 * Link to &rarr; [Example Record Play.1.0.0](../../Examples/master-data/Play.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

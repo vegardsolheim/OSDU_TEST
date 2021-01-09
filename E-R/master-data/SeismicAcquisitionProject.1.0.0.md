@@ -6,7 +6,7 @@
 # SeismicAcquisitionProject 
 A seismic acquisition project is a type of business project that deploys resources to the field to record seismic data.  It may be referred to as a field survey, acquisition survey, or field program.  It is not the same as the geometry of the deployed equipment (nav), which is a work product component.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data.SeismicAcquisitionProject:1.0.0`
-* Governance Authorities: namespace:reference-data/OrganisationType:osdu
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema SeismicAcquisitionProject.1.0.0](../../Authoring/master-data/SeismicAcquisitionProject.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicAcquisitionProject.1.0.0](../../Generated/master-data/SeismicAcquisitionProject.1.0.0.json)
 * Link to &rarr; [Example Record SeismicAcquisitionProject.1.0.0](../../Examples/master-data/SeismicAcquisitionProject.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

@@ -6,7 +6,7 @@
 # Type 
 The generic type entity.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:type.Type:1.0.0`
-* Governance Authorities: namespace:reference-data/OrganisationType:osdu
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema Type.1.0.0](../../Authoring/type/Type.1.0.0.json)
 * Link to &rarr; [Generated Schema Type.1.0.0](../../Generated/type/Type.1.0.0.json)
 * Link to &rarr; [Example Record Type.1.0.0](../../Examples/type/Type.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -56,7 +56,7 @@ data.SchemaID| |string|optional|Schema ID|The schema ID corresponding to the typ
 data.Name| |string|optional|Type Name|The name of the type, or entity type name. The name represents a concept. It is expected that the concept, e.g. Wellbore, can be described by multiple different schemas, which are closely associated with the original data source. Eventually one normalized schema kind is identified, into which the individual contributions can be merged. It is expected that this schema is or is close to the OSDU data definition where defined.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|0|(No example)
 data.SchemaKind| |string|optional|Schema Kind|The latest schema kind as registered with the schema service. The evaluation is based on the semantic version number of the schema.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|osdu:wks:SomeType:2.5.110
 data.IsReferenceValueType| |boolean|optional|Reference Value Type Flag|The flag indicating that this type is a reference value type.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-data.GovernanceAuthorities[] &rarr; [OrganisationType](../reference-data/OrganisationType.1.0.0.md)| |string|optional|Governance Authorities|The Authorities governing the contents.|<code>^[\w\-\.]+:reference-data\/OrganisationType:.+:[0-9]*$</code> &rarr; [OrganisationType](../reference-data/OrganisationType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+data.GovernanceAuthorities[]| |string|optional|Governance Authorities|The Authorities governing the contents.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
 data.GovernanceModel| |enum string|optional|Governance for Reference Values|The style of governance (only relevant for IsReferenceValueType==true) - it can be FIXED (content must not be augmented), OPEN (additions and changes allowed) or LOCAL (content is exclusively governed by operator).|<code>FIXED&#124;OPEN&#124;LOCAL</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|FIXED
 data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
  
