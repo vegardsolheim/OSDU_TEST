@@ -355,12 +355,12 @@ class ProposalGenerator(object):
 
     def __extract_entity_properties(self) -> dict:
         result = dict()
-        kind = self.generated.get(Constants.X_SCHEMA_SOURCE, 'ns:wks:<Group Type>.NoObjectName:NoVersion')
+        kind = self.generated.get(Constants.X_SCHEMA_SOURCE, 'ns:wks:<Group Type>/NoObjectName:NoVersion')
         result[self.HDR_VER] = kind.split(':')[-1]
-        result[self.HDR_NAM] = kind.split(':')[-2].split('.')[-1]
+        result[self.HDR_NAM] = kind.split(':')[-2].split('/')[-1]
         result[self.HDR_TIT] = self.generated.get(Constants.TITLE, 'No Title')
         result[self.HDR_DSC] = self.generated.get(Constants.DESCRIPTION, 'No Description')
-        result[self.HDR_GTY] = kind.split(':')[-2].split('.')[0]
+        result[self.HDR_GTY] = kind.split(':')[-2].split('/')[0]
         result[self.HDR_GOV] = self.generated.get(Constants.X_GOVERNANCE_MODEL, '')
         result[self.HDR_AUT] = self.generated.get(Constants.X_GOVERNANCE_AUTHORITIES, '')
         if result[self.HDR_GTY] == result[self.HDR_NAM]:  # this is not a real group-type
