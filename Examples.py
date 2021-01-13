@@ -432,8 +432,10 @@ class ExampleGenerator(object):
             for rel in relationship_hint:
                 if Constants.GROUP_TYPE_LABEL in rel:
                     gt = rel.get(Constants.GROUP_TYPE_LABEL)
+                    gt = gt.replace('*', 'Any')
                 if Constants.ENTITY_TYPE_LABEL in rel:
                     ty = rel.get(Constants.ENTITY_TYPE_LABEL)
+                    ty = ty.replace('*', 'Any')
             ty = ExampleGenerator.__improve_type_name(gt, ty)
         return gt, ty
 
