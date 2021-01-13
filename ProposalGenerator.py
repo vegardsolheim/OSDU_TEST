@@ -404,6 +404,7 @@ class OsduTemplate(object):
     LAST_ROW = 'last_row'
     SHEET = 'sheet'
     RECORDS = 'records'
+    DERIVED_C_NO = 25  # this is column Z, where the formula should be in the cell instead of the value
 
     def __init__(self, path: str):
         self.start_row = 4
@@ -607,7 +608,10 @@ class OsduTemplate(object):
         for key, item in self.headers.items():
             c_no = item['no']
             ws.write(0, c_no, item[self.T_HDR_NAM], item[self.T_HDR_FMT])
-            v = entity_prp.get(item[self.T_HDR_NAM])
+            if c_no >= self.DERIVED_C_NO:  # insert formula
+                v = None
+            else:
+                v = entity_prp.get(item[self.T_HDR_NAM])
             if v is None:
                 v = item.get(self.T_XPR, '')
             elif isinstance(v, list):
@@ -770,7 +774,7 @@ class OsduTemplate(object):
         for key, item in self.headers.items():
             col = item['no']
             v = record.get(item[self.R_HDR_NAM])
-            if v is None or col >= 25:
+            if v is None or col >= self.DERIVED_C_NO:  # insert formula
                 v = item.get(self.R_XPR)
                 if v is not None:
                     v = v.format(row + 1, row + 1)
@@ -800,7 +804,7 @@ class OsduTemplate(object):
                 col = item['no']
                 row = self.start_row + idx + i
                 v = ''
-                if col >= 25:
+                if col >= self.DERIVED_C_NO:  # insert formula
                     v = item.get(self.R_XPR)
                     if v is not None:
                         v = v.format(row + 1, row + 1)
