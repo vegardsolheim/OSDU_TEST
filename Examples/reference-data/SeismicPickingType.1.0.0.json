@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/SeismicPickingType:b5331a1b-1b95-5193-b5da-ca86d89afb7a",
-  "kind": "osdu:wks:reference-data.SeismicPickingType:1.0.0",
+  "kind": "osdu:wks:reference-data/SeismicPickingType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

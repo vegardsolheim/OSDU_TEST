@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data/Basin:3a07be3e-2c6b-5854-8548-3e088ecfdf3a",
-  "kind": "osdu:wks:master-data.Basin:1.0.0",
+  "kind": "osdu:wks:master-data/Basin:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

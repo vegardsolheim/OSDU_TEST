@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/QualitativeSpatialAccuracyType:bbcc7ef9-d7a1-57cd-abb5-b4b2022a7c85",
-  "kind": "osdu:wks:reference-data.QualitativeSpatialAccuracyType:1.0.0",
+  "kind": "osdu:wks:reference-data/QualitativeSpatialAccuracyType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/PPFGCurveMainFamily:4fcc196e-320c-5132-9878-3b442930bf2e",
-  "kind": "osdu:wks:reference-data.PPFGCurveMainFamily:1.0.0",
+  "kind": "osdu:wks:reference-data/PPFGCurveMainFamily:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

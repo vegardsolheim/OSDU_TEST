@@ -1,6 +1,6 @@
 {
   "id": "namespace:file/AbstractAnyRecordFile:23270a0b-0090-5570-8259-3424eb8cd2cf",
-  "kind": "osdu:wks:file.AbstractAnyRecordFile:1.0.0",
+  "kind": "osdu:wks:file/AbstractAnyRecordFile:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

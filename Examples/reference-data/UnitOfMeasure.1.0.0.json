@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/UnitOfMeasure:b4fc5db8-7310-5cdb-8192-5bef4ded8cd3",
-  "kind": "osdu:wks:reference-data.UnitOfMeasure:1.0.0",
+  "kind": "osdu:wks:reference-data/UnitOfMeasure:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/LogCurveFamily:219081b5-03d5-57fd-831c-81973e61674c",
-  "kind": "osdu:wks:reference-data.LogCurveFamily:1.0.0",
+  "kind": "osdu:wks:reference-data/LogCurveFamily:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

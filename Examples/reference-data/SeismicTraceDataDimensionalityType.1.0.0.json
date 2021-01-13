@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/SeismicTraceDataDimensionalityType:51be7661-8cf5-5c29-81c3-be1fc669ff4d",
-  "kind": "osdu:wks:reference-data.SeismicTraceDataDimensionalityType:1.0.0",
+  "kind": "osdu:wks:reference-data/SeismicTraceDataDimensionalityType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

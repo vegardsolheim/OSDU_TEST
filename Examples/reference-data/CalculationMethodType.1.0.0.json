@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/CalculationMethodType:7d9a315a-66ef-5e5b-a0af-06b2691ad249",
-  "kind": "osdu:wks:reference-data.CalculationMethodType:1.0.0",
+  "kind": "osdu:wks:reference-data/CalculationMethodType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

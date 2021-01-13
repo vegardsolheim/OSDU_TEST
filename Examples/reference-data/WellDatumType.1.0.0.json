@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/WellDatumType:628f8f7d-8389-5d99-ae02-990d766c9866",
-  "kind": "osdu:wks:reference-data.WellDatumType:1.0.0",
+  "kind": "osdu:wks:reference-data/WellDatumType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

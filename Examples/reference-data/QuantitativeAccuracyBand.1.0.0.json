@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/QuantitativeAccuracyBand:c94044dc-3919-597c-b79a-df7fd0ee30c0",
-  "kind": "osdu:wks:reference-data.QuantitativeAccuracyBand:1.0.0",
+  "kind": "osdu:wks:reference-data/QuantitativeAccuracyBand:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

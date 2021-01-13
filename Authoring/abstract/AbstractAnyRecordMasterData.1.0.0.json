@@ -1,7 +1,7 @@
 {
   "$id": "https://schema.osdu.opengroup.org/json/master-data/AbstractAnyRecordMasterData.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "x-osdu-schema-source": "osdu:wks:master-data.AbstractAnyRecordMasterData:1.0.0",
+  "x-osdu-schema-source": "osdu:wks:master-data/AbstractAnyRecordMasterData:1.0.0",
   "title": "AbstractAnyRecordMasterData",
   "description": "Essential schema for master-data group-type records.",
   "type": "object",
@@ -17,8 +17,8 @@
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
-      "example": "osdu:wks:master-data.AbstractAnyRecordMasterData:1.0.0"
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
+      "example": "osdu:wks:master-data/AbstractAnyRecordMasterData:1.0.0"
     },
     "version": {
       "description": "The version number of this OSDU resource; set by the framework.",

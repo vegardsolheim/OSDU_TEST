@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data/Play:70615a18-dfc2-5240-bc89-06fcbcc6a8db",
-  "kind": "osdu:wks:master-data.Play:1.0.0",
+  "kind": "osdu:wks:master-data/Play:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

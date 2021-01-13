@@ -1,6 +1,6 @@
 {
   "id": "namespace:file/File:6039b91f-04a5-5c02-b4ed-413f565e561c",
-  "kind": "osdu:wks:file.File:1.0.0",
+  "kind": "osdu:wks:file/File:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

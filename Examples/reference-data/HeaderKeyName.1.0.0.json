@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/HeaderKeyName:da55cfa6-6c60-5324-a963-eecfe9e19471",
-  "kind": "osdu:wks:reference-data.HeaderKeyName:1.0.0",
+  "kind": "osdu:wks:reference-data/HeaderKeyName:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

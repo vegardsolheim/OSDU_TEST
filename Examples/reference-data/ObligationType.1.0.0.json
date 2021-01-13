@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/ObligationType:3382c1cf-b58e-582e-9301-d290f1bef6ba",
-  "kind": "osdu:wks:reference-data.ObligationType:1.0.0",
+  "kind": "osdu:wks:reference-data/ObligationType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

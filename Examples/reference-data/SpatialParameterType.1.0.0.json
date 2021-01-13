@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/SpatialParameterType:e52567dc-2dd2-5e9f-9d16-0f85c4fb9756",
-  "kind": "osdu:wks:reference-data.SpatialParameterType:1.0.0",
+  "kind": "osdu:wks:reference-data/SpatialParameterType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

@@ -1,6 +1,6 @@
 {
   "id": "namespace:work-product/WorkProduct:146156b3-06aa-5195-b2f3-61c429f9f6ba",
-  "kind": "osdu:wks:work-product.WorkProduct:1.0.0",
+  "kind": "osdu:wks:work-product/WorkProduct:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/ContractorType:4ad7af55-6a83-5ac0-b0fa-1b6cd484389e",
-  "kind": "osdu:wks:reference-data.ContractorType:1.0.0",
+  "kind": "osdu:wks:reference-data/ContractorType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

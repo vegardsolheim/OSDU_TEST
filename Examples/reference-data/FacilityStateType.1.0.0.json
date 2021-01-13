@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/FacilityStateType:58f5b2fa-02a8-5560-bdd0-57df06c573bb",
-  "kind": "osdu:wks:reference-data.FacilityStateType:1.0.0",
+  "kind": "osdu:wks:reference-data/FacilityStateType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

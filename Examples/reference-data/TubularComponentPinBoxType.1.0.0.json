@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/TubularComponentPinBoxType:1cc7b1a3-7557-52db-a43d-e95df77c3718",
-  "kind": "osdu:wks:reference-data.TubularComponentPinBoxType:1.0.0",
+  "kind": "osdu:wks:reference-data/TubularComponentPinBoxType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

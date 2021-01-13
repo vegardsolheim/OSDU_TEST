@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/TubularComponentGrade:3c952590-39d1-56ec-9eb1-979289c09461",
-  "kind": "osdu:wks:reference-data.TubularComponentGrade:1.0.0",
+  "kind": "osdu:wks:reference-data/TubularComponentGrade:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

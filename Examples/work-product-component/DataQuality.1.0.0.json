@@ -1,6 +1,6 @@
 {
   "id": "namespace:work-product-component/DataQuality:9e9f39da-6df2-5416-bfb0-b301ee4c1173",
-  "kind": "osdu:wks:work-product-component.DataQuality:1.0.0",
+  "kind": "osdu:wks:work-product-component/DataQuality:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -43,7 +43,7 @@
     "Artefacts": [
       {
         "RoleID": "namespace:reference-data/ArtefactRole:SomeUniqueArtefactRoleID:",
-        "ResourceKind": "namespace:source_name:group_type.IndividualType:0.0.0",
+        "ResourceKind": "namespace:source_name:group_type/IndividualType:0.0.0",
         "ResourceID": "namespace:file/AnyFile:AnyFile-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
       }
     ],

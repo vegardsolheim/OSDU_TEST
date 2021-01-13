@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/PropertyFieldRepresentationType:5195e74c-4412-541a-b382-1a4b3dc41bcf",
-  "kind": "osdu:wks:reference-data.PropertyFieldRepresentationType:1.0.0",
+  "kind": "osdu:wks:reference-data/PropertyFieldRepresentationType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

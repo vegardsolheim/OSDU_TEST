@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/VerticalMeasurementPath:72746ae9-55ce-56fe-967d-5f2c29d6e19c",
-  "kind": "osdu:wks:reference-data.VerticalMeasurementPath:1.0.0",
+  "kind": "osdu:wks:reference-data/VerticalMeasurementPath:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

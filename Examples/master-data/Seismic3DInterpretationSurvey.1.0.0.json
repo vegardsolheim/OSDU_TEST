@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data/Seismic3DInterpretationSurvey:deea1101-cfb6-5da9-a26d-50aa5e726eb7",
-  "kind": "osdu:wks:master-data.Seismic3DInterpretationSurvey:1.0.0",
+  "kind": "osdu:wks:master-data/Seismic3DInterpretationSurvey:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

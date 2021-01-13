@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/ArtefactRole:fcc52d1d-609f-5d2b-b428-18303e2e8a88",
-  "kind": "osdu:wks:reference-data.ArtefactRole:1.0.0",
+  "kind": "osdu:wks:reference-data/ArtefactRole:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

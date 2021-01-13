@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/GeologicalFormation:e604c82a-3308-5ef9-a073-c61508e5df14",
-  "kind": "osdu:wks:reference-data.GeologicalFormation:1.0.0",
+  "kind": "osdu:wks:reference-data/GeologicalFormation:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

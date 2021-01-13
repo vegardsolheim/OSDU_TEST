@@ -1,6 +1,6 @@
 {
   "id": "namespace:work-product-component/NotionalSeismicLine:14368eaf-9b94-56e3-9c44-27bbc2c71e0d",
-  "kind": "osdu:wks:work-product-component.NotionalSeismicLine:1.0.0",
+  "kind": "osdu:wks:work-product-component/NotionalSeismicLine:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -43,7 +43,7 @@
     "Artefacts": [
       {
         "RoleID": "namespace:reference-data/ArtefactRole:SomeUniqueArtefactRoleID:",
-        "ResourceKind": "namespace:source_name:group_type.IndividualType:0.0.0",
+        "ResourceKind": "namespace:source_name:group_type/IndividualType:0.0.0",
         "ResourceID": "namespace:file/AnyFile:AnyFile-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
       }
     ],

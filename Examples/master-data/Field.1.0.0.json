@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data/Field:19262f16-a56f-5864-a719-d7274c3fdf2f",
-  "kind": "osdu:wks:master-data.Field:1.0.0",
+  "kind": "osdu:wks:master-data/Field:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

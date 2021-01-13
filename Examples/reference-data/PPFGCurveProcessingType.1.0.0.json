@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/PPFGCurveProcessingType:3d63af4d-da7c-5aaa-a44a-034b11b989e5",
-  "kind": "osdu:wks:reference-data.PPFGCurveProcessingType:1.0.0",
+  "kind": "osdu:wks:reference-data/PPFGCurveProcessingType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

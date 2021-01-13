@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/QualityDataRule:63aa2344-edfa-5944-8e26-476025df8141",
-  "kind": "osdu:wks:reference-data.QualityDataRule:1.0.0",
+  "kind": "osdu:wks:reference-data/QualityDataRule:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

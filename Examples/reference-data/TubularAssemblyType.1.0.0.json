@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/TubularAssemblyType:ee046f77-4900-58f7-86ea-1c598352a30c",
-  "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+  "kind": "osdu:wks:reference-data/TubularAssemblyType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

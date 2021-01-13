@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/LogCurveBusinessValue:6fa48c49-2905-5f36-adad-7b15d8ab8659",
-  "kind": "osdu:wks:reference-data.LogCurveBusinessValue:1.0.0",
+  "kind": "osdu:wks:reference-data/LogCurveBusinessValue:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

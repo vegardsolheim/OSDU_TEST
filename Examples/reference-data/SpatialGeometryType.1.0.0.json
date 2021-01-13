@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/SpatialGeometryType:dacd36c2-3b85-5c68-8484-5f055a2d08b8",
-  "kind": "osdu:wks:reference-data.SpatialGeometryType:1.0.0",
+  "kind": "osdu:wks:reference-data/SpatialGeometryType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

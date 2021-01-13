@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/SeismicBinGridType:e92d1e39-4a8d-5b14-90c4-94134a6b7bb5",
-  "kind": "osdu:wks:reference-data.SeismicBinGridType:1.0.0",
+  "kind": "osdu:wks:reference-data/SeismicBinGridType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
