@@ -12,10 +12,10 @@ skinparam class {
     BackgroundColor<<Survey>> LightSkyBlue
     packageStyle rectangle
 }
-package "AbstractAnyRecordFile.1.0.0 Entity" <<rectangle>>
+package "GenericMasterData.1.0.0 Entity" <<rectangle>>
 {
-abstract class "AbstractAnyRecordFile" <<abstract>>
-   note top of "AbstractAnyRecordFile" : Class evaluated\nin this E-R diagram
+class "GenericMasterData" <<master-data>>
+   note top of "GenericMasterData" : Class evaluated\nin this E-R diagram
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
@@ -38,21 +38,21 @@ abstract class "AbstractAnyRecordFile" <<abstract>>
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
-   "AbstractAnyRecordFile" *-- "1" "AbstractAccessControlList" : "acl"
-   "AbstractAnyRecordFile" *-- "1" "AbstractLegalTags" : "legal"
+   "GenericMasterData" *-- "1" "AbstractAccessControlList" : "acl"
+   "GenericMasterData" *-- "1" "AbstractLegalTags" : "legal"
    class "OSDURegion" <<reference-data>>
-   "AbstractAnyRecordFile" --> "1" "OSDURegion" : "resourceHomeRegionID"
-   "AbstractAnyRecordFile" --> "*" "OSDURegion" : "resourceHostRegionIDs"
+   "GenericMasterData" --> "1" "OSDURegion" : "resourceHomeRegionID"
+   "GenericMasterData" --> "*" "OSDURegion" : "resourceHostRegionIDs"
    class "ResourceCurationStatus" <<reference-data>>
-   "AbstractAnyRecordFile" --> "1" "ResourceCurationStatus" : "resourceCurationStatus"
+   "GenericMasterData" --> "1" "ResourceCurationStatus" : "resourceCurationStatus"
    class "ResourceLifecycleStatus" <<reference-data>>
-   "AbstractAnyRecordFile" --> "1" "ResourceLifecycleStatus" : "resourceLifecycleStatus"
+   "GenericMasterData" --> "1" "ResourceLifecycleStatus" : "resourceLifecycleStatus"
    class "ResourceSecurityClassification" <<reference-data>>
-   "AbstractAnyRecordFile" --> "1" "ResourceSecurityClassification" : "resourceSecurityClassification"
-   "AbstractAnyRecordFile" *-- "1" "AbstractLegalParentList" : "ancestry"
-   "AbstractAnyRecordFile" *-- "*" "AbstractMetaItem" : "meta"
+   "GenericMasterData" --> "1" "ResourceSecurityClassification" : "resourceSecurityClassification"
+   "GenericMasterData" *-- "1" "AbstractLegalParentList" : "ancestry"
+   "GenericMasterData" *-- "*" "AbstractMetaItem" : "meta"
    class "ExistenceKind" <<reference-data>>
-   "AbstractAnyRecordFile" --> "1" "ExistenceKind" : "existenceKind"
+   "GenericMasterData" --> "1" "ExistenceKind" : "existenceKind"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

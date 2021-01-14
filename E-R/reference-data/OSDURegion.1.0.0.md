@@ -74,16 +74,16 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 
 Usage Kind|Target Entity|Target Property|Cardinality
 -----|-----|-----|-----
-referred to by | [AbstractAnyRecordFile.1.0.0](../abstract/AbstractAnyRecordFile.1.0.0.md) | resourceHomeRegionID | one
-referred to by | [AbstractAnyRecordFile.1.0.0](../abstract/AbstractAnyRecordFile.1.0.0.md) | resourceHostRegionIDs | many (as array)
-referred to by | [AbstractAnyRecordMasterData.1.0.0](../abstract/AbstractAnyRecordMasterData.1.0.0.md) | resourceHomeRegionID | one
-referred to by | [AbstractAnyRecordMasterData.1.0.0](../abstract/AbstractAnyRecordMasterData.1.0.0.md) | resourceHostRegionIDs | many (as array)
-referred to by | [AbstractAnyRecordReferenceData.1.0.0](../abstract/AbstractAnyRecordReferenceData.1.0.0.md) | resourceHomeRegionID | one
-referred to by | [AbstractAnyRecordReferenceData.1.0.0](../abstract/AbstractAnyRecordReferenceData.1.0.0.md) | resourceHostRegionIDs | many (as array)
-referred to by | [AbstractAnyRecordWorkProduct.1.0.0](../abstract/AbstractAnyRecordWorkProduct.1.0.0.md) | resourceHomeRegionID | one
-referred to by | [AbstractAnyRecordWorkProduct.1.0.0](../abstract/AbstractAnyRecordWorkProduct.1.0.0.md) | resourceHostRegionIDs | many (as array)
-referred to by | [AbstractAnyRecordWorkProductComponent.1.0.0](../abstract/AbstractAnyRecordWorkProductComponent.1.0.0.md) | resourceHomeRegionID | one
-referred to by | [AbstractAnyRecordWorkProductComponent.1.0.0](../abstract/AbstractAnyRecordWorkProductComponent.1.0.0.md) | resourceHostRegionIDs | many (as array)
+referred to by | [GenericFile.1.0.0](../file/GenericFile.1.0.0.md) | resourceHomeRegionID | one
+referred to by | [GenericFile.1.0.0](../file/GenericFile.1.0.0.md) | resourceHostRegionIDs | many (as array)
+referred to by | [GenericMasterData.1.0.0](../master-data/GenericMasterData.1.0.0.md) | resourceHomeRegionID | one
+referred to by | [GenericMasterData.1.0.0](../master-data/GenericMasterData.1.0.0.md) | resourceHostRegionIDs | many (as array)
+referred to by | [GenericReferenceData.1.0.0](GenericReferenceData.1.0.0.md) | resourceHomeRegionID | one
+referred to by | [GenericReferenceData.1.0.0](GenericReferenceData.1.0.0.md) | resourceHostRegionIDs | many (as array)
+referred to by | [GenericWorkProduct.1.0.0](../work-product/GenericWorkProduct.1.0.0.md) | resourceHomeRegionID | one
+referred to by | [GenericWorkProduct.1.0.0](../work-product/GenericWorkProduct.1.0.0.md) | resourceHostRegionIDs | many (as array)
+referred to by | [GenericWorkProductComponent.1.0.0](../work-product-component/GenericWorkProductComponent.1.0.0.md) | resourceHomeRegionID | one
+referred to by | [GenericWorkProductComponent.1.0.0](../work-product-component/GenericWorkProductComponent.1.0.0.md) | resourceHostRegionIDs | many (as array)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

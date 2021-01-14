@@ -74,8 +74,8 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 
 Usage Kind|Target Entity|Target Property|Cardinality
 -----|-----|-----|-----
-referred to by | [AbstractAnyRecordWorkProductComponent.1.0.0](../abstract/AbstractAnyRecordWorkProductComponent.1.0.0.md) | Artefacts.RoleID | many (as array)
 referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts.RoleID | many (as array)
+referred to by | [GenericWorkProductComponent.1.0.0](../work-product-component/GenericWorkProductComponent.1.0.0.md) | Artefacts.RoleID | many (as array)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
