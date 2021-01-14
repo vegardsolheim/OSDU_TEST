@@ -99,7 +99,7 @@ class Constants(object):
     ANY_GROUP_PATTERN = '[\\w\\-\\.]+'
     ANY_ENTITY_PATTERN = ANY_GROUP_PATTERN
     ANY_GROUP_ENTITY_PATTERN_PREFIX = '[\\w\\-\\.]*'
-    ANY_KIND_PATTERN = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$'
+    ANY_KIND_PATTERN = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$'
     WILDCARD = '*'
     CARDINALITY_MANY = WILDCARD
     SURROGATE_KEY = '(surrogate-key:.+|'
@@ -448,7 +448,7 @@ class EntityInfo(object):
         return '{}.{}'.format(self.entity_type, self.version())
 
     def kind_entity_type(self) -> str:
-        return '{}.{}'.format(self.group_type, self.entity_type)
+        return '{}/{}'.format(self.group_type, self.entity_type)
 
     def is_ok(self):
         return self.group_type is not None and \
@@ -1388,7 +1388,7 @@ class OsduSchemaComposer(object):
         if entity_info.group_type_folder not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
             parts.append(entity_info.group_type)
         parts.append(entity_info.entity_type)
-        entity_type = '.'.join(parts)
+        entity_type = '/'.join(parts)
 
         schema_kind = '{}:{}:{}:{}.{}.{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
                                                  entity_type, entity_info.major_version, entity_info.minor_version,
@@ -1408,7 +1408,7 @@ class OsduSchemaComposer(object):
         else:
             group_type = 'None'
         entity_type_parts.append(entity)
-        entity_type = '.'.join(entity_type_parts)
+        entity_type = '/'.join(entity_type_parts)
         schema_kind = '{}:{}:{}:{}.{}.{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
                                                  entity_type, fnp[-4], fnp[-3], fnp[-2])
         return group_type, schema_kind

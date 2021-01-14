@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/ResourceLifecycleStatus:68d3a8a1-f04c-54b1-9f2d-947cec3408c6",
-  "kind": "osdu:wks:reference-data.ResourceLifecycleStatus:1.0.0",
+  "kind": "osdu:wks:reference-data/ResourceLifecycleStatus:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/LogCurveType:d646a4d2-eaf8-5699-8ef9-70be626ee704",
-  "kind": "osdu:wks:reference-data.LogCurveType:1.0.0",
+  "kind": "osdu:wks:reference-data/LogCurveType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

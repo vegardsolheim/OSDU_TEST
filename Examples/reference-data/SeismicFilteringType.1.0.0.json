@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/SeismicFilteringType:a3299adb-7002-557b-ba3f-5a8ee2a1a364",
-  "kind": "osdu:wks:reference-data.SeismicFilteringType:1.0.0",
+  "kind": "osdu:wks:reference-data/SeismicFilteringType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

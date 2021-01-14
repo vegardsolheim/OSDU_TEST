@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data/Prospect:f20ec12e-65b0-5b4c-b9a9-407034ba69a7",
-  "kind": "osdu:wks:master-data.Prospect:1.0.0",
+  "kind": "osdu:wks:master-data/Prospect:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/VelocityDirectionType:3703b8ff-c23f-5364-8256-86c5db61af62",
-  "kind": "osdu:wks:reference-data.VelocityDirectionType:1.0.0",
+  "kind": "osdu:wks:reference-data/VelocityDirectionType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

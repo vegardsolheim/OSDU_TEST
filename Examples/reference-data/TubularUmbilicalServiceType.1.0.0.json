@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/TubularUmbilicalServiceType:b3d0d0f9-b2c6-5284-8027-8203dae16dc1",
-  "kind": "osdu:wks:reference-data.TubularUmbilicalServiceType:1.0.0",
+  "kind": "osdu:wks:reference-data/TubularUmbilicalServiceType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

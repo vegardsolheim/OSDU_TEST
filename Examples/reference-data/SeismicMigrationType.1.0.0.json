@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/SeismicMigrationType:df2bd615-a9a5-5b78-82fd-125bcd5ac233",
-  "kind": "osdu:wks:reference-data.SeismicMigrationType:1.0.0",
+  "kind": "osdu:wks:reference-data/SeismicMigrationType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

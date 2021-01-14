@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/AzimuthReferenceType:482e789d-021e-5bfa-bf0f-689ab0d83c6d",
-  "kind": "osdu:wks:reference-data.AzimuthReferenceType:1.0.0",
+  "kind": "osdu:wks:reference-data/AzimuthReferenceType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

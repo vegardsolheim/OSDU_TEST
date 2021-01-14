@@ -414,7 +414,7 @@ class ExampleGenerator(object):
     def __reference_from_relationship_pattern(pattern: str, relationship_hint: Union[list, None]) -> str:
         if pattern == Constants.ANY_KIND_PATTERN:
             return '{}:{}:{}:0.0.0'.format(Constants.SRN_NAMESPACE_PREFIX, 'source_name',
-                                           'group_type.IndividualType')
+                                           'group_type/IndividualType')
         gt, ty = ExampleGenerator.__handle_pattern_wildcards(relationship_hint)
         reference = ExampleGenerator.__try_find_a_reference_value(gt, ty)
         if reference is None:

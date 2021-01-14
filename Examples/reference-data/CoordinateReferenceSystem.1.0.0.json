@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/CoordinateReferenceSystem:c0e20b5e-86fa-55a4-96e0-e2c3ba7e717f",
-  "kind": "osdu:wks:reference-data.CoordinateReferenceSystem:1.0.0",
+  "kind": "osdu:wks:reference-data/CoordinateReferenceSystem:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data/Wellbore:2adac27b-5d84-5bcd-89f2-93ee709c06d9",
-  "kind": "osdu:wks:master-data.Wellbore:1.0.0",
+  "kind": "osdu:wks:master-data/Wellbore:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

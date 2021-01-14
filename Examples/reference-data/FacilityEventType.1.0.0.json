@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/FacilityEventType:69072c80-56fd-5977-8ab5-b266a52e8fda",
-  "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+  "kind": "osdu:wks:reference-data/FacilityEventType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

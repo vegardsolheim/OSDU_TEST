@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data/GeoPoliticalEntity:bb06ff84-035f-5ae6-8ef2-70f9e4f6200f",
-  "kind": "osdu:wks:master-data.GeoPoliticalEntity:1.0.0",
+  "kind": "osdu:wks:master-data/GeoPoliticalEntity:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

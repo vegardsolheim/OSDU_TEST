@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/ProspectType:5aa6b6ee-caa6-5da6-9eec-11d9a47a630e",
-  "kind": "osdu:wks:reference-data.ProspectType:1.0.0",
+  "kind": "osdu:wks:reference-data/ProspectType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/SeismicHorizonType:8d60e3cc-e6d6-5fe2-aed4-9ce61e6f3a8b",
-  "kind": "osdu:wks:reference-data.SeismicHorizonType:1.0.0",
+  "kind": "osdu:wks:reference-data/SeismicHorizonType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

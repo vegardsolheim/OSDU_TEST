@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/SeismicWaveType:256fff00-650d-523c-b246-8f5b567ce3b3",
-  "kind": "osdu:wks:reference-data.SeismicWaveType:1.0.0",
+  "kind": "osdu:wks:reference-data/SeismicWaveType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

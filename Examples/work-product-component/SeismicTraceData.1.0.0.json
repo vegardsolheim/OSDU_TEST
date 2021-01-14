@@ -1,6 +1,6 @@
 {
   "id": "namespace:work-product-component/SeismicTraceData:1f855537-dea8-5b2a-a6d6-63fc9a0bbac1",
-  "kind": "osdu:wks:work-product-component.SeismicTraceData:1.0.0",
+  "kind": "osdu:wks:work-product-component/SeismicTraceData:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -82,7 +82,7 @@
     "Artefacts": [
       {
         "RoleID": "namespace:reference-data/ArtefactRole:SomeUniqueArtefactRoleID:",
-        "ResourceKind": "namespace:source_name:group_type.IndividualType:0.0.0",
+        "ResourceKind": "namespace:source_name:group_type/IndividualType:0.0.0",
         "ResourceID": "namespace:file/AnyFile:AnyFile-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
       }
     ],

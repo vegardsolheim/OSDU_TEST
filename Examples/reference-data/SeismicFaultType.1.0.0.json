@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/SeismicFaultType:cf178714-9887-5ed0-87d2-601318b7be45",
-  "kind": "osdu:wks:reference-data.SeismicFaultType:1.0.0",
+  "kind": "osdu:wks:reference-data/SeismicFaultType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

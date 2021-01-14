@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/ResourceSecurityClassification:1244da3a-2c1c-58b9-b650-ef607d39caa9",
-  "kind": "osdu:wks:reference-data.ResourceSecurityClassification:1.0.0",
+  "kind": "osdu:wks:reference-data/ResourceSecurityClassification:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

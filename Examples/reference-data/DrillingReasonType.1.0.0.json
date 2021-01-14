@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/DrillingReasonType:f61049cd-7a21-570d-b2ec-e360e3479beb",
-  "kind": "osdu:wks:reference-data.DrillingReasonType:1.0.0",
+  "kind": "osdu:wks:reference-data/DrillingReasonType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

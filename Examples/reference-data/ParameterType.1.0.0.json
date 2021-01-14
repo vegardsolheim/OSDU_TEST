@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/ParameterType:3270eac8-328e-5a29-9df5-ee46ed84ada3",
-  "kind": "osdu:wks:reference-data.ParameterType:1.0.0",
+  "kind": "osdu:wks:reference-data/ParameterType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

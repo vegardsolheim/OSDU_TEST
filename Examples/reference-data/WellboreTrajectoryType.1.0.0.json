@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/WellboreTrajectoryType:81c4eed9-da90-528a-8986-9944869c7175",
-  "kind": "osdu:wks:reference-data.WellboreTrajectoryType:1.0.0",
+  "kind": "osdu:wks:reference-data/WellboreTrajectoryType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

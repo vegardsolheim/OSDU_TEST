@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/OSDURegion:663a24c9-9ad3-5e29-ac9b-0f069559165b",
-  "kind": "osdu:wks:reference-data.OSDURegion:1.0.0",
+  "kind": "osdu:wks:reference-data/OSDURegion:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

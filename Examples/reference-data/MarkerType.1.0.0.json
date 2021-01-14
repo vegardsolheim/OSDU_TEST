@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/MarkerType:0b0179eb-5978-5938-a68d-120aba9a633e",
-  "kind": "osdu:wks:reference-data.MarkerType:1.0.0",
+  "kind": "osdu:wks:reference-data/MarkerType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

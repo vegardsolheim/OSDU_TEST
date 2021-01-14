@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data/Agreement:727de5db-ff06-53a8-95af-a24816e1e96a",
-  "kind": "osdu:wks:master-data.Agreement:1.0.0",
+  "kind": "osdu:wks:master-data/Agreement:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

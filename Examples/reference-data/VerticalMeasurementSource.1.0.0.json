@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/VerticalMeasurementSource:6bdf9ea2-5287-5f0a-b905-939523eacd0d",
-  "kind": "osdu:wks:reference-data.VerticalMeasurementSource:1.0.0",
+  "kind": "osdu:wks:reference-data/VerticalMeasurementSource:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/PPFGContextType:94d93c58-910e-54c4-a2cd-39b181c8c9ba",
-  "kind": "osdu:wks:reference-data.PPFGContextType:1.0.0",
+  "kind": "osdu:wks:reference-data/PPFGContextType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

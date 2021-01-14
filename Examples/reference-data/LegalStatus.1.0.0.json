@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/LegalStatus:7a01a6d8-625a-5219-85d1-26c6364eee73",
-  "kind": "osdu:wks:reference-data.LegalStatus:1.0.0",
+  "kind": "osdu:wks:reference-data/LegalStatus:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/PPFGCurveMnemonic:cacf1e30-530e-51f0-bfe8-3c95fad8053d",
-  "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+  "kind": "osdu:wks:reference-data/PPFGCurveMnemonic:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

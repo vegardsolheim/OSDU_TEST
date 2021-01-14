@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/SeismicStackingType:83d7f647-5173-5fd0-a74c-3bc2c5b3b67b",
-  "kind": "osdu:wks:reference-data.SeismicStackingType:1.0.0",
+  "kind": "osdu:wks:reference-data/SeismicStackingType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

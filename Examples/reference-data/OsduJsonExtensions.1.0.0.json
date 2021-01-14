@@ -1,6 +1,6 @@
 {
   "id": "namespace:reference-data/OsduJsonExtensions:a360ba64-12d7-59da-a3fd-8fca0d12c1b7",
-  "kind": "osdu:wks:reference-data.OsduJsonExtensions:1.0.0",
+  "kind": "osdu:wks:reference-data/OsduJsonExtensions:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

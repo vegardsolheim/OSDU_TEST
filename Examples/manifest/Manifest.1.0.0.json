@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "namespace:reference-data/AbstractAnyRecordReferenceData:71e87d3d-4963-52dc-94c4-22312765146b",
-      "kind": "osdu:wks:reference-data.AbstractAnyRecordReferenceData:1.0.0",
+      "kind": "osdu:wks:reference-data/AbstractAnyRecordReferenceData:1.0.0",
       "version": 1562066009929332,
       "acl": {
         "owners": [
@@ -56,7 +56,7 @@
   "MasterData": [
     {
       "id": "namespace:master-data/AbstractAnyRecordMasterData:ceebd853-f26c-5fd8-a405-01fb1e11ca64",
-      "kind": "osdu:wks:master-data.AbstractAnyRecordMasterData:1.0.0",
+      "kind": "osdu:wks:master-data/AbstractAnyRecordMasterData:1.0.0",
       "version": 1562066009929332,
       "acl": {
         "owners": [
@@ -109,7 +109,7 @@
   "Data": {
     "WorkProduct": {
       "id": "surrogate-key:wp-id-1",
-      "kind": "osdu:wks:work-product.AbstractAnyRecordWorkProduct:1.0.0",
+      "kind": "osdu:wks:work-product/AbstractAnyRecordWorkProduct:1.0.0",
       "version": 1562066009929332,
       "acl": {
         "owners": [
@@ -367,7 +367,7 @@
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-id-1",
-        "kind": "osdu:wks:work-product-component.AbstractAnyRecordWorkProductComponent:1.0.0",
+        "kind": "osdu:wks:work-product-component/AbstractAnyRecordWorkProductComponent:1.0.0",
         "version": 1562066009929332,
         "acl": {
           "owners": [
@@ -421,7 +421,7 @@
           "Artefacts": [
             {
               "RoleID": "namespace:reference-data/ArtefactRole:SomeUniqueArtefactRoleID:",
-              "ResourceKind": "namespace:source_name:group_type.IndividualType:0.0.0",
+              "ResourceKind": "namespace:source_name:group_type/IndividualType:0.0.0",
               "ResourceID": "surrogate-key:file-2"
             }
           ],
@@ -433,7 +433,7 @@
     "Files": [
       {
         "id": "surrogate-key:file-1",
-        "kind": "osdu:wks:file.AbstractAnyRecordFile:1.0.0",
+        "kind": "osdu:wks:file/AbstractAnyRecordFile:1.0.0",
         "version": 1562066009929332,
         "acl": {
           "owners": [
@@ -484,7 +484,7 @@
       },
       {
         "id": "surrogate-key:file-2",
-        "kind": "osdu:wks:file.AbstractAnyRecordFile:1.0.0",
+        "kind": "osdu:wks:file/AbstractAnyRecordFile:1.0.0",
         "version": 1562066009929332,
         "acl": {
           "owners": [
