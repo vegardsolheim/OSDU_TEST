@@ -1,24 +1,24 @@
 {
-  "$id": "https://schema.osdu.opengroup.org/json/reference-data/AbstractAnyRecordReferenceData.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/GenericMasterData.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "x-osdu-schema-source": "osdu:wks:reference-data/AbstractAnyRecordReferenceData:1.0.0",
-  "title": "AbstractAnyRecordReferenceData",
-  "description": "Essential schema for reference-data group-type records.",
+  "x-osdu-schema-source": "osdu:wks:master-data/GenericMasterData:1.0.0",
+  "title": "GenericMasterData",
+  "description": "Essential schema for master-data group-type records.",
   "type": "object",
   "properties": {
     "id": {
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\/[\\w\\-\\.]+:.+$",
-      "example": "namespace:reference-data/AbstractAnyRecordReferenceData:71e87d3d-4963-52dc-94c4-22312765146b"
+      "pattern": "^[\\w\\-\\.]+:master-data\\/GenericMasterData:.+$",
+      "example": "namespace:master-data/GenericMasterData:b07aae0e-9c50-5f45-9f63-b22e68e1fab7"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
       "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
-      "example": "osdu:wks:reference-data/AbstractAnyRecordReferenceData:1.0.0"
+      "example": "osdu:wks:master-data/GenericMasterData:1.0.0"
     },
     "version": {
       "description": "The version number of this OSDU resource; set by the framework.",

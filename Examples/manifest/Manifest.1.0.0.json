@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "namespace:reference-data/AbstractAnyRecordReferenceData:71e87d3d-4963-52dc-94c4-22312765146b",
-      "kind": "osdu:wks:reference-data/AbstractAnyRecordReferenceData:1.0.0",
+      "id": "namespace:reference-data/GenericReferenceData:e9715ae6-abcd-54cc-b552-550f7bdad2db",
+      "kind": "osdu:wks:reference-data/GenericReferenceData:1.0.0",
       "version": 1562066009929332,
       "acl": {
         "owners": [
@@ -55,8 +55,8 @@
   ],
   "MasterData": [
     {
-      "id": "namespace:master-data/AbstractAnyRecordMasterData:ceebd853-f26c-5fd8-a405-01fb1e11ca64",
-      "kind": "osdu:wks:master-data/AbstractAnyRecordMasterData:1.0.0",
+      "id": "namespace:master-data/GenericMasterData:b07aae0e-9c50-5f45-9f63-b22e68e1fab7",
+      "kind": "osdu:wks:master-data/GenericMasterData:1.0.0",
       "version": 1562066009929332,
       "acl": {
         "owners": [
@@ -109,7 +109,7 @@
   "Data": {
     "WorkProduct": {
       "id": "surrogate-key:wp-id-1",
-      "kind": "osdu:wks:work-product/AbstractAnyRecordWorkProduct:1.0.0",
+      "kind": "osdu:wks:work-product/GenericWorkProduct:1.0.0",
       "version": 1562066009929332,
       "acl": {
         "owners": [
@@ -367,7 +367,7 @@
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-id-1",
-        "kind": "osdu:wks:work-product-component/AbstractAnyRecordWorkProductComponent:1.0.0",
+        "kind": "osdu:wks:work-product-component/GenericWorkProductComponent:1.0.0",
         "version": 1562066009929332,
         "acl": {
           "owners": [
@@ -433,7 +433,7 @@
     "Files": [
       {
         "id": "surrogate-key:file-1",
-        "kind": "osdu:wks:file/AbstractAnyRecordFile:1.0.0",
+        "kind": "osdu:wks:file/GenericFile:1.0.0",
         "version": 1562066009929332,
         "acl": {
           "owners": [
@@ -484,7 +484,7 @@
       },
       {
         "id": "surrogate-key:file-2",
-        "kind": "osdu:wks:file/AbstractAnyRecordFile:1.0.0",
+        "kind": "osdu:wks:file/GenericFile:1.0.0",
         "version": 1562066009929332,
         "acl": {
           "owners": [
