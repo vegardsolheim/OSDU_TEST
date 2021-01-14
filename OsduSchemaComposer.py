@@ -50,7 +50,7 @@ class Constants(object):
         'nested-allOf'
     ]
     NO_SYSTEM_PROPERTIES_GROUP_TYPES = ['abstract', 'manifest', 'data-collection']  # they are NOT group-types!
-    ABSTRACT_ANY_RECORD = 'AbstractAnyRecord'
+    GENERIC = 'Generic'
     REFERENCE_DATA_GROUP_TYPE = GROUP_TYPES[3]  # watch that reference-data stays
     TYPE_GROUP_TYPE = GROUP_TYPES[6]
     NESTED = GROUP_TYPES[7]  # watch that nested stays
@@ -970,8 +970,9 @@ class ProposalSheet(object):
                 message.append('Inconsistent version in Sheet name and Version property')
             sheet_group_type = self.header_obj_values.get(
                 ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_GROUP_TYPE], 'None')
-            if sheet_group_type.split('/')[0] != self.group_type:
-                message.append('Inconsistent group-type in file path and Group Type cell')
+            if not isinstance(sheet_group_type, str) or sheet_group_type.split('/')[0] != self.group_type:
+                message.append('Inconsistent group-type in file path and Group Type cell: '
+                               '{}'.format(str(sheet_group_type)))
         elif self.header_obj_values.get(ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_GROUP_TYPE],
                                         'None') not in Constants.NESTED_OPTIONS:
             message.append(
@@ -1271,7 +1272,7 @@ class OsduSchemaComposer(object):
             if not self.entity_info.is_ok():
                 Logger.error_abort('Essential properties are missing in the schema: {}'.format(path))
             if self.__chase_dependencies():
-                if self.entity_info.group_type in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
+                if self.__must_treat_as_abstract():
                     self.__customize_abstract()
                 else:
                     self.__customize()
@@ -1297,6 +1298,13 @@ class OsduSchemaComposer(object):
         self.__save_type_repo()
         Logger.report()
         self.spell.export()
+
+    def __must_treat_as_abstract(self) -> bool:
+        if self.entity_info.group_type in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
+            return True
+        else:
+            generic = self.__make_generic_name(self.entity_info.group_type)
+            return generic == self.entity_info.entity_type
 
     def __customize_abstract(self):
         self.schema = {Constants.LICENSE_KEY: self.license_text}
@@ -1967,7 +1975,7 @@ class OsduSchemaComposer(object):
             Logger.log_error_or_warning('Warning: inconsistent entity name in $id ({}) and file name ({}). '
                                         'The generated schema will use the file name derived '
                                         'entity.'.format(entity_id, entity_path))
-        if group_id != group_path and not entity_id.startswith(Constants.ABSTRACT_ANY_RECORD):
+        if group_id != group_path and not entity_id.startswith(Constants.GENERIC):
             Logger.log_error_or_warning('Warning: inconsistent group name in $id ({}) and file name({}). '
                                         'The generated schema will use the file name derived '
                                         'group.'.format(group_id, group_path))
@@ -2109,24 +2117,30 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __get_manifest_entity_info(group_type: str) -> EntityInfo:
-        name = ''
-        for part in group_type.split('-'):
-            name += part.title()
         ei = EntityInfo()
-        ei.entity_type = '{}{}'.format(Constants.ABSTRACT_ANY_RECORD, name)
+        ei.entity_type = OsduSchemaComposer.__make_generic_name(group_type)
         ei.group_type = group_type
         ei.group_type_folder = group_type
         ei.major_version = '1'
         ei.minor_version = '0'
         ei.patch_version = '0'
-        ei.description = 'A placeholder schema representing {} group-type records in ' \
-                         'data loading/ingestion/creation manifests.'.format(ei.group_type)
+        ei.description = 'An auto-generated placeholder schema representing {} group-type records in ' \
+                         'data loading/ingestion/creation manifests. Do not use this kind for actual ' \
+                         'records.'.format(ei.group_type)
         return ei
+
+    @staticmethod
+    def __make_generic_name(group_type: str) -> str:
+        name = ''
+        for part in group_type.split('-'):
+            name += part.title()
+        generic_name = Constants.GENERIC + name
+        return generic_name
 
     @staticmethod
     def __create_authoring_manifest_record_path(entity_info: EntityInfo) -> str:
         f_name = '{}{}'.format(entity_info.entity_version(), Constants.JSON_EXTENSION)
-        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, Constants.ABSTRACT, f_name)
+        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, entity_info.group_type, f_name)
         return path
 
     def __customize_id(self):
