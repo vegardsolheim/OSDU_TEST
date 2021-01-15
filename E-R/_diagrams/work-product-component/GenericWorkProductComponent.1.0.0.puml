@@ -12,10 +12,10 @@ skinparam class {
     BackgroundColor<<Survey>> LightSkyBlue
     packageStyle rectangle
 }
-package "AbstractAnyRecordReferenceData.1.0.0 Entity" <<rectangle>>
+package "GenericWorkProductComponent.1.0.0 Entity" <<rectangle>>
 {
-abstract class "AbstractAnyRecordReferenceData" <<abstract>>
-   note top of "AbstractAnyRecordReferenceData" : Class evaluated\nin this E-R diagram
+class "GenericWorkProductComponent" <<work-product-component>>
+   note top of "GenericWorkProductComponent" : Class evaluated\nin this E-R diagram
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
@@ -38,21 +38,23 @@ abstract class "AbstractAnyRecordReferenceData" <<abstract>>
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
-   "AbstractAnyRecordReferenceData" *-- "1" "AbstractAccessControlList" : "acl"
-   "AbstractAnyRecordReferenceData" *-- "1" "AbstractLegalTags" : "legal"
+   "GenericWorkProductComponent" *-- "1" "AbstractAccessControlList" : "acl"
+   "GenericWorkProductComponent" *-- "1" "AbstractLegalTags" : "legal"
    class "OSDURegion" <<reference-data>>
-   "AbstractAnyRecordReferenceData" --> "1" "OSDURegion" : "resourceHomeRegionID"
-   "AbstractAnyRecordReferenceData" --> "*" "OSDURegion" : "resourceHostRegionIDs"
+   "GenericWorkProductComponent" --> "1" "OSDURegion" : "resourceHomeRegionID"
+   "GenericWorkProductComponent" --> "*" "OSDURegion" : "resourceHostRegionIDs"
    class "ResourceCurationStatus" <<reference-data>>
-   "AbstractAnyRecordReferenceData" --> "1" "ResourceCurationStatus" : "resourceCurationStatus"
+   "GenericWorkProductComponent" --> "1" "ResourceCurationStatus" : "resourceCurationStatus"
    class "ResourceLifecycleStatus" <<reference-data>>
-   "AbstractAnyRecordReferenceData" --> "1" "ResourceLifecycleStatus" : "resourceLifecycleStatus"
+   "GenericWorkProductComponent" --> "1" "ResourceLifecycleStatus" : "resourceLifecycleStatus"
    class "ResourceSecurityClassification" <<reference-data>>
-   "AbstractAnyRecordReferenceData" --> "1" "ResourceSecurityClassification" : "resourceSecurityClassification"
-   "AbstractAnyRecordReferenceData" *-- "1" "AbstractLegalParentList" : "ancestry"
-   "AbstractAnyRecordReferenceData" *-- "*" "AbstractMetaItem" : "meta"
+   "GenericWorkProductComponent" --> "1" "ResourceSecurityClassification" : "resourceSecurityClassification"
+   "GenericWorkProductComponent" *-- "1" "AbstractLegalParentList" : "ancestry"
+   "GenericWorkProductComponent" *-- "*" "AbstractMetaItem" : "meta"
    class "ExistenceKind" <<reference-data>>
-   "AbstractAnyRecordReferenceData" --> "1" "ExistenceKind" : "existenceKind"
+   "GenericWorkProductComponent" --> "1" "ExistenceKind" : "existenceKind"
+   class "ArtefactRole" <<reference-data>>
+   "GenericWorkProductComponent" --> "*" "ArtefactRole" : "Artefacts.RoleID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

@@ -1,6 +1,6 @@
 {
-  "id": "namespace:work-product-component/AbstractAnyRecordWorkProductComponent:42d73b2f-23c1-5c1a-bd3c-d2796a22c544",
-  "kind": "osdu:wks:work-product-component/AbstractAnyRecordWorkProductComponent:1.0.0",
+  "id": "namespace:file/GenericFile:4deb54fc-0350-5443-8e67-80bbb688a4dd",
+  "kind": "osdu:wks:file/GenericFile:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -36,18 +36,5 @@
   "meta": [],
   "source": "Example Data Source",
   "existenceKind": "namespace:reference-data/ExistenceKind:Prototype:",
-  "data": {
-    "Files": [
-      "surrogate-key:.+"
-    ],
-    "Artefacts": [
-      {
-        "RoleID": "namespace:reference-data/ArtefactRole:SomeUniqueArtefactRoleID:",
-        "ResourceKind": "namespace:source_name:group_type/IndividualType:0.0.0",
-        "ResourceID": "surrogate-key:.+"
-      }
-    ],
-    "IsExtendedLoad": true,
-    "IsDiscoverable": true
-  }
+  "data": {}
 }

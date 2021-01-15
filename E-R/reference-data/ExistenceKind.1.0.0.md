@@ -89,11 +89,11 @@ Actual|The data describes a concrete, real implementation currently setup on fie
 
 Usage Kind|Target Entity|Target Property|Cardinality
 -----|-----|-----|-----
-referred to by | [AbstractAnyRecordFile.1.0.0](../abstract/AbstractAnyRecordFile.1.0.0.md) | existenceKind | one
-referred to by | [AbstractAnyRecordMasterData.1.0.0](../abstract/AbstractAnyRecordMasterData.1.0.0.md) | existenceKind | one
-referred to by | [AbstractAnyRecordReferenceData.1.0.0](../abstract/AbstractAnyRecordReferenceData.1.0.0.md) | existenceKind | one
-referred to by | [AbstractAnyRecordWorkProduct.1.0.0](../abstract/AbstractAnyRecordWorkProduct.1.0.0.md) | existenceKind | one
-referred to by | [AbstractAnyRecordWorkProductComponent.1.0.0](../abstract/AbstractAnyRecordWorkProductComponent.1.0.0.md) | existenceKind | one
+referred to by | [GenericFile.1.0.0](../file/GenericFile.1.0.0.md) | existenceKind | one
+referred to by | [GenericMasterData.1.0.0](../master-data/GenericMasterData.1.0.0.md) | existenceKind | one
+referred to by | [GenericReferenceData.1.0.0](GenericReferenceData.1.0.0.md) | existenceKind | one
+referred to by | [GenericWorkProduct.1.0.0](../work-product/GenericWorkProduct.1.0.0.md) | existenceKind | one
+referred to by | [GenericWorkProductComponent.1.0.0](../work-product-component/GenericWorkProductComponent.1.0.0.md) | existenceKind | one
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

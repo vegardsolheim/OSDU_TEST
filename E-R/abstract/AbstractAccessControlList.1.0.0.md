@@ -25,11 +25,11 @@ viewers[]| |string|required|List of Viewers|The list of viewers to which this da
 
 Usage Kind|Target Entity|Target Property|Cardinality
 -----|-----|-----|-----
-included by | [AbstractAnyRecordFile.1.0.0](AbstractAnyRecordFile.1.0.0.md) | acl | one
-included by | [AbstractAnyRecordMasterData.1.0.0](AbstractAnyRecordMasterData.1.0.0.md) | acl | one
-included by | [AbstractAnyRecordReferenceData.1.0.0](AbstractAnyRecordReferenceData.1.0.0.md) | acl | one
-included by | [AbstractAnyRecordWorkProduct.1.0.0](AbstractAnyRecordWorkProduct.1.0.0.md) | acl | one
-included by | [AbstractAnyRecordWorkProductComponent.1.0.0](AbstractAnyRecordWorkProductComponent.1.0.0.md) | acl | one
+included by | [GenericFile.1.0.0](../file/GenericFile.1.0.0.md) | acl | one
+included by | [GenericMasterData.1.0.0](../master-data/GenericMasterData.1.0.0.md) | acl | one
+included by | [GenericReferenceData.1.0.0](../reference-data/GenericReferenceData.1.0.0.md) | acl | one
+included by | [GenericWorkProduct.1.0.0](../work-product/GenericWorkProduct.1.0.0.md) | acl | one
+included by | [GenericWorkProductComponent.1.0.0](../work-product-component/GenericWorkProductComponent.1.0.0.md) | acl | one
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

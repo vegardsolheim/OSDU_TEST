@@ -1,6 +1,6 @@
 {
-  "id": "namespace:master-data/AbstractAnyRecordMasterData:ceebd853-f26c-5fd8-a405-01fb1e11ca64",
-  "kind": "osdu:wks:master-data/AbstractAnyRecordMasterData:1.0.0",
+  "id": "namespace:reference-data/GenericReferenceData:e9715ae6-abcd-54cc-b552-550f7bdad2db",
+  "kind": "osdu:wks:reference-data/GenericReferenceData:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
