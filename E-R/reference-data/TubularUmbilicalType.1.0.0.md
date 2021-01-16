@@ -76,10 +76,10 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Authoring
 
 
-Name
------
-Top To Bottom
-Bottom To Top
+|Name|
+|-----|
+|Top To Bottom|
+|Bottom To Top|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

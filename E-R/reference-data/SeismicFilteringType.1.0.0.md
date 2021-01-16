@@ -76,21 +76,21 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name
------
-Low Cut
-High Cut
-Spiking Deconvolution
-Multiple Elimination
-Notch
-Predictive Deconvolution
-Wiener
-Maximum Entropy
-Minimum Entropy
-F-K
-Tau-P
-K-L
-Bandpass
+|Name|
+|-----|
+|Low Cut|
+|High Cut|
+|Spiking Deconvolution|
+|Multiple Elimination|
+|Notch|
+|Predictive Deconvolution|
+|Wiener|
+|Maximum Entropy|
+|Minimum Entropy|
+|F-K|
+|Tau-P|
+|K-L|
+|Bandpass|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

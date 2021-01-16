@@ -76,11 +76,11 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name
------
-Vertex
-Center
-Average
+|Name|
+|-----|
+|Vertex|
+|Center|
+|Average|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

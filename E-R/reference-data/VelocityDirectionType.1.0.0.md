@@ -76,10 +76,10 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name
------
-Vertical
-Dip-Azimuth
+|Name|
+|-----|
+|Vertical|
+|Dip-Azimuth|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

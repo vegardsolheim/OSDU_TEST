@@ -76,17 +76,17 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name
------
-RMS
-Average
-Interval
-Instantaneous
-Stacking
-Migration
-Apparent
-NMO
-Dix
+|Name|
+|-----|
+|RMS|
+|Average|
+|Interval|
+|Instantaneous|
+|Stacking|
+|Migration|
+|Apparent|
+|NMO|
+|Dix|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

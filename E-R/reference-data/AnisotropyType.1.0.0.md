@@ -76,13 +76,13 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name
------
-Isotropic
-VTI
-HTI
-TTI
-Orthorhombic
+|Name|
+|-----|
+|Isotropic|
+|VTI|
+|HTI|
+|TTI|
+|Orthorhombic|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

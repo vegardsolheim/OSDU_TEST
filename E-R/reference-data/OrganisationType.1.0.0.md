@@ -76,13 +76,13 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name|Description|AttributionAuthority
------|-----|-----
-Organisation Unit|Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit). |OSDU
-Government Agency|An organization performing an official governmental function.  |OSDU
-Academic Institution|Institution of higher learning.|OSDU
-Industry Organization|Association of industry companies for benefit of common good.|OSDU
-Non-governmental Organization|Not-for-profit private agency.|OSDU
+|Name|Description|AttributionAuthority|
+|-----|-----|-----|
+|Organisation Unit|Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit). |OSDU|
+|Government Agency|An organization performing an official governmental function.  |OSDU|
+|Academic Institution|Institution of higher learning.|OSDU|
+|Industry Organization|Association of industry companies for benefit of common good.|OSDU|
+|Non-governmental Organization|Not-for-profit private agency.|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

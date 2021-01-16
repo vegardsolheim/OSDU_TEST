@@ -76,16 +76,16 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name
------
-Linear In Space
-Bicubic Spline
-Linear In Time
-Trilinear
-Horizon Based
-Constant Vertically Up
-Constant Vertically Down
-Constant Vertically Midway
+|Name|
+|-----|
+|Linear In Space|
+|Bicubic Spline|
+|Linear In Time|
+|Trilinear|
+|Horizon Based|
+|Constant Vertically Up|
+|Constant Vertically Down|
+|Constant Vertically Midway|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

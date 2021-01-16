@@ -76,12 +76,12 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name
------
-Stacking
-Depth Migration
-Time Migration
-Time Depth Conversion
+|Name|
+|-----|
+|Stacking|
+|Depth Migration|
+|Time Migration|
+|Time Depth Conversion|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

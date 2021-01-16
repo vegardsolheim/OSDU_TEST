@@ -76,11 +76,11 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Authoring
 
 
-Name
------
-slotted
-gravel packed
-pre-perforated
+|Name|
+|-----|
+|slotted|
+|gravel packed|
+|pre-perforated|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

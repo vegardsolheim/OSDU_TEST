@@ -76,10 +76,10 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name|Description|AttributionAuthority
------|-----|-----
-Well|A well is an actual or proposed hole in the ground, designed to exchange fluids between a subsurface reservoir and the surface (or another reservoir) or to enable the detection and measurement of rock properties.  A well may consist of zero, one, or more wellbores. [Source:PPDM]|PPDM
-Wellbore|A Wellbore is a path of drilled footage, from the Well (top/start) to a terminating point (bottom/end). [Source:PPDM]|PPDM
+|Name|Description|AttributionAuthority|
+|-----|-----|-----|
+|Well|A well is an actual or proposed hole in the ground, designed to exchange fluids between a subsurface reservoir and the surface (or another reservoir) or to enable the detection and measurement of rock properties.  A well may consist of zero, one, or more wellbores. [Source:PPDM]|PPDM|
+|Wellbore|A Wellbore is a path of drilled footage, from the Well (top/start) to a terminating point (bottom/end). [Source:PPDM]|PPDM|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

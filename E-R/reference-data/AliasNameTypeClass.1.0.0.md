@@ -76,12 +76,12 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Authoring
 
 
-Name|ID|Description|Code|AttributionAuthority
------|-----|-----|-----|-----
-Standard Identifier|StandardIdentifier|General purpose type for standard identifier.|StandardIdentifier|OSDU
-System Identifier|SystemIdentifier|General purpose type for System Identifier.|SystemIdentifier|OSDU
-Moniker|Moniker|General purpose type for a moniker.|-|OSDU
-Acronym|Acronym|General purpose type for an abbreviation.|-|OSDU
+|Name|ID|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|-----|
+|Standard Identifier|StandardIdentifier|General purpose type for standard identifier.|StandardIdentifier|OSDU|
+|System Identifier|SystemIdentifier|General purpose type for System Identifier.|SystemIdentifier|OSDU|
+|Moniker|Moniker|General purpose type for a moniker.|-|OSDU|
+|Acronym|Acronym|General purpose type for an abbreviation.|-|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

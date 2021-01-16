@@ -76,12 +76,12 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name
------
-Reservoir
-Source
-Seal
-Geometry
+|Name|
+|-----|
+|Reservoir|
+|Source|
+|Seal|
+|Geometry|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

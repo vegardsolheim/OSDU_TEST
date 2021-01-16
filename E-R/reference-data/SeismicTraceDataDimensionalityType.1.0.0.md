@@ -76,12 +76,12 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name|Description|Code
------|-----|-----
-1D|Trace dataset represents a single depth point (e.g. seismogram)|1D
-2D|Trace dataset represents depth points along a line (e.g. section)|2D
-3D|Trace dataset represents  depth points across a plane (e.g. volume)|3D
-4D|Trace dataset represents depth points with time lapse|4D
+|Name|Description|Code|
+|-----|-----|-----|
+|1D|Trace dataset represents a single depth point (e.g. seismogram)|1D|
+|2D|Trace dataset represents depth points along a line (e.g. section)|2D|
+|3D|Trace dataset represents  depth points across a plane (e.g. volume)|3D|
+|4D|Trace dataset represents depth points with time lapse|4D|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

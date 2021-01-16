@@ -76,21 +76,21 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name|Description
------|-----
-INT|Signed two&#x27;s complement integer
-UINT|Unsigned integer
-IEEE_FLOAT|IEEE Floating point
-IBM_FLOAT|IBM Floating point
-ASCII|ASCII character (only - cannot represent additional unicodes)
-EBCDIC|EBCDIC character
-UTF-8|Unicode character of 1-4 bytes
-UTF-16|Unicode character of 2 or 4 bytes
-UTF-32|Unicode character of 4 bytes
-UCS-2|Universal character of 2 bytes
-NATIVE|Word format is non-standard but follows the rules of the file&#x27;s format specification and is deduced from context
-FIXED_POINT_GAIN|Fixed point using one byte to hold binary gain values.
-FIXED_POINT|Signed integer using a sign bit
+|Name|Description|
+|-----|-----|
+|INT|Signed two&#x27;s complement integer|
+|UINT|Unsigned integer|
+|IEEE_FLOAT|IEEE Floating point|
+|IBM_FLOAT|IBM Floating point|
+|ASCII|ASCII character (only - cannot represent additional unicodes)|
+|EBCDIC|EBCDIC character|
+|UTF-8|Unicode character of 1-4 bytes|
+|UTF-16|Unicode character of 2 or 4 bytes|
+|UTF-32|Unicode character of 4 bytes|
+|UCS-2|Universal character of 2 bytes|
+|NATIVE|Word format is non-standard but follows the rules of the file&#x27;s format specification and is deduced from context|
+|FIXED_POINT_GAIN|Fixed point using one byte to hold binary gain values.|
+|FIXED_POINT|Signed integer using a sign bit|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -76,12 +76,12 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name|Description|Code
------|-----|-----
-Airgun|Uses impulsive release of compressed gas within water column|Airgun
-Vibroseis|Uses oscillating mass coupled to Earth&#x27;s surface onshore|Vibroseis
-Dynamite|Uses chemical explosives|Dynamite
-Watergun|Uses impulsive release of water within water column|Watergun
+|Name|Description|Code|
+|-----|-----|-----|
+|Airgun|Uses impulsive release of compressed gas within water column|Airgun|
+|Vibroseis|Uses oscillating mass coupled to Earth&#x27;s surface onshore|Vibroseis|
+|Dynamite|Uses chemical explosives|Dynamite|
+|Watergun|Uses impulsive release of water within water column|Watergun|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

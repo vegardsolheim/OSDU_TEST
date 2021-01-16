@@ -76,16 +76,16 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Authoring
 
 
-Name|Description|AttributionAuthority
------|-----|-----
-Eaton|PPFG curve computed based on an Eaton calibrated model |OSDU
-Bowers|PPFG curve computed based on a Bowers calibrated model |OSDU
-Equivalent Depth|PPFG curve computed based on an &quot;Equivalent Depth&quot; calibrated model |OSDU
-Diagenetic|PPFG curve computed based on a Diagenetic calibrated model |OSDU
-Eaton-Daines|PPFG curve computed based on an Eaton-Daines calibrated model |OSDU
-Apparent Poisson&#x27;s Ratio|PPFG curve computed based on an apparent Poisson&#x27;s Ratio calibrated model |OSDU
-Stress Path|PPFG curve computed based on a &quot;Stress Path&quot; calibrated model |OSDU
-K0|PPFG curve computed based on a K0 calibrated model |OSDU
+|Name|Description|AttributionAuthority|
+|-----|-----|-----|
+|Eaton|PPFG curve computed based on an Eaton calibrated model |OSDU|
+|Bowers|PPFG curve computed based on a Bowers calibrated model |OSDU|
+|Equivalent Depth|PPFG curve computed based on an &quot;Equivalent Depth&quot; calibrated model |OSDU|
+|Diagenetic|PPFG curve computed based on a Diagenetic calibrated model |OSDU|
+|Eaton-Daines|PPFG curve computed based on an Eaton-Daines calibrated model |OSDU|
+|Apparent Poisson&#x27;s Ratio|PPFG curve computed based on an apparent Poisson&#x27;s Ratio calibrated model |OSDU|
+|Stress Path|PPFG curve computed based on a &quot;Stress Path&quot; calibrated model |OSDU|
+|K0|PPFG curve computed based on a K0 calibrated model |OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

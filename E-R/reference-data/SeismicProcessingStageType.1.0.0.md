@@ -76,15 +76,15 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name
------
-Migration
-Modeling Result
-Synthetic Model
-Inversion
-Phase Rotation
-Stack
-Field
+|Name|
+|-----|
+|Migration|
+|Modeling Result|
+|Synthetic Model|
+|Inversion|
+|Phase Rotation|
+|Stack|
+|Field|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

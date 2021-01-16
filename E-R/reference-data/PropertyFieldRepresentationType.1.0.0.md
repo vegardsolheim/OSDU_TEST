@@ -76,11 +76,11 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name|Description
------|-----
-Grid|Regularized set of nodes positioned with constant spacing along every cartesian axis.
-Mesh|Irregular cloud of discrete velocity nodes.
-Profile|Velocities specified at set of spatial locations and velocities vertically below this may be irregularly spaced, and different from each location.
+|Name|Description|
+|-----|-----|
+|Grid|Regularized set of nodes positioned with constant spacing along every cartesian axis.|
+|Mesh|Irregular cloud of discrete velocity nodes.|
+|Profile|Velocities specified at set of spatial locations and velocities vertically below this may be irregularly spaced, and different from each location.|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

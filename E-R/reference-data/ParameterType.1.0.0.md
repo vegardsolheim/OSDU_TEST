@@ -89,10 +89,10 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name|Description|AttributionAuthority
------|-----|-----
-Slot Name|Slot Name|OSDU
-Permit Number|Permit Number|OSDU
+|Name|Description|AttributionAuthority|
+|-----|-----|-----|
+|Slot Name|Slot Name|OSDU|
+|Permit Number|Permit Number|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -76,12 +76,12 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Authoring
 
 
-Name
------
-BoxPin
-PinBox
-BoxBox
-PinPin
+|Name|
+|-----|
+|BoxPin|
+|PinBox|
+|BoxBox|
+|PinPin|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

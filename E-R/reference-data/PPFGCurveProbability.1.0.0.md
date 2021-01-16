@@ -76,18 +76,18 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Authoring
 
 
-Name|Description|AttributionAuthority
------|-----|-----
-Most Likely|Most Likely scenario estimated curve resulting the the Monte Carlo Analysis|OSDU
-Minimum|Minimum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU
-Maximum|Maximum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU
-P10|Curve estimated with a 10% probability of occurrence (Monte Carlo Analysis)|OSDU
-P50|Curve estimated with a 50% probability of occurrence (Monte Carlo Analysis)|OSDU
-P90|Curve estimated with a 90% probability of occurrence (Monte Carlo Analysis)|OSDU
-Mean|Mean scenario estimated curve resulting the the Monte Carlo Analysis|OSDU
-Low|Lowest scenario estimated curve resulting the the Monte Carlo Analysis|OSDU
-Mid|Average scenario estimated curve resulting the the Monte Carlo Analysis|OSDU
-High|Maximum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU
+|Name|Description|AttributionAuthority|
+|-----|-----|-----|
+|Most Likely|Most Likely scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
+|Minimum|Minimum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
+|Maximum|Maximum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
+|P10|Curve estimated with a 10% probability of occurrence (Monte Carlo Analysis)|OSDU|
+|P50|Curve estimated with a 50% probability of occurrence (Monte Carlo Analysis)|OSDU|
+|P90|Curve estimated with a 90% probability of occurrence (Monte Carlo Analysis)|OSDU|
+|Mean|Mean scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
+|Low|Lowest scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
+|Mid|Average scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
+|High|Maximum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

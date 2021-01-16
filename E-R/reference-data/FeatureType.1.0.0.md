@@ -76,15 +76,15 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name|AttributionAuthority
------|-----
-Base|OSDU
-Top|OSDU
-Fault|OSDU
-SeaFloor|OSDU
-Oil/water contact|OSDU
-Gas/Water Contact|OSDU
-Gas/Oil Contact|OSDU
+|Name|AttributionAuthority|
+|-----|-----|
+|Base|OSDU|
+|Top|OSDU|
+|Fault|OSDU|
+|SeaFloor|OSDU|
+|Oil/water contact|OSDU|
+|Gas/Water Contact|OSDU|
+|Gas/Oil Contact|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -76,14 +76,14 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Authoring
 
 
-Name|Description|AttributionAuthority
------|-----|-----
-Sand|Curve associated to a sand dominant lithology|OSDU
-Shale|Curve associated to a shale dominant lithology|OSDU
-Carbonate|Curve associated to a carbonate dominant lithology|OSDU
-Salt|Curve associated to a salt dominant lithology|OSDU
-Igneous|Curve associated to a igneous rock dominant lithology|OSDU
-Composite|Curve associated to a composite lithology|OSDU
+|Name|Description|AttributionAuthority|
+|-----|-----|-----|
+|Sand|Curve associated to a sand dominant lithology|OSDU|
+|Shale|Curve associated to a shale dominant lithology|OSDU|
+|Carbonate|Curve associated to a carbonate dominant lithology|OSDU|
+|Salt|Curve associated to a salt dominant lithology|OSDU|
+|Igneous|Curve associated to a igneous rock dominant lithology|OSDU|
+|Composite|Curve associated to a composite lithology|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

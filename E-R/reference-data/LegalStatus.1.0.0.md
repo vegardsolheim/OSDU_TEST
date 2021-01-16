@@ -76,10 +76,10 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Authoring
 
 
-Name|Description|Code|AttributionAuthority|AttributionRevision
------|-----|-----|-----|-----
-compliant|The Storage record status is compliant.|compliant|OSDU|R3
-incompliant|The record fails to comply with the legal rules associated with the record&#x27;s legal tag, see Compliance Service.|incompliant|OSDU|R3
+|Name|Description|Code|AttributionAuthority|AttributionRevision|
+|-----|-----|-----|-----|-----|
+|compliant|The Storage record status is compliant.|compliant|OSDU|R3|
+|incompliant|The record fails to comply with the legal rules associated with the record&#x27;s legal tag, see Compliance Service.|incompliant|OSDU|R3|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

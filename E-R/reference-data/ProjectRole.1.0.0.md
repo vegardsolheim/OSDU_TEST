@@ -76,12 +76,12 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name|Description|Code
------|-----|-----
-Project Manager|Leads project on behalf of operator.|ProjMgr
-Party Chief|Leads crew responsible for execution.|PartyChief
-Client Representative|Primary liason between contractor and operator.|ClientRep
-Senior Observer|Leads team responsible for recording (data acquisition).|SnrObs
+|Name|Description|Code|
+|-----|-----|-----|
+|Project Manager|Leads project on behalf of operator.|ProjMgr|
+|Party Chief|Leads crew responsible for execution.|PartyChief|
+|Client Representative|Primary liason between contractor and operator.|ClientRep|
+|Senior Observer|Leads team responsible for recording (data acquisition).|SnrObs|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

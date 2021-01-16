@@ -76,50 +76,50 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Authoring
 
 
-Name|AttributionAuthority|Comment
------|-----|-----
-STEEL|OSDU|TubularComponent Value
-BRASS|OSDU|TubularComponent Value
-MONEL|OSDU|TubularComponent Value
-STAINLESS STEEL|OSDU|TubularComponent Value
-2535 25Cr32Ni3Mo|OSDU|TubularComponent Value
-Super 13Cr5Ni1Mo|OSDU|TubularComponent Value
-9Cr L80, Casing &amp; Tubing|OSDU|TubularComponent Value
-Steel, Drill Collar|OSDU|TubularComponent Value
-Super 13Cr4Ni1Mo|OSDU|TubularComponent Value
-Alloy 25, Drill Collar|OSDU|TubularComponent Value
-Alloy 28 27Cr31Ni4Mo|OSDU|TubularComponent Value
-13Cr1Ni|OSDU|TubularComponent Value
-Super Duplex 26Cr6Ni3Mo|OSDU|TubularComponent Value
-Super Duplex 25Cr7Ni4Mo|OSDU|TubularComponent Value
-Steel, Line Pipe ASTM|OSDU|TubularComponent Value
-Steel, Casing &amp; Tubing|OSDU|TubularComponent Value
-Steel, Drill Pipe|OSDU|TubularComponent Value
-Steel, Line Pipe|OSDU|TubularComponent Value
-Steel, Coiled Tubing|OSDU|TubularComponent Value
-15-15LC, Drill Collar|OSDU|TubularComponent Value
-15-15LC,|OSDU|TubularComponent Value
-CRA C-276 15Cr60Ni16Mo|OSDU|TubularComponent Value
-13Cr L80, Casing &amp; Tubing|OSDU|TubularComponent Value
-Steel, Low Alloy Steel|OSDU|TubularComponent Value
-13Cr|OSDU|TubularComponent Value
-Duplex 25Cr7Ni3Mo|OSDU|TubularComponent Value
-Super 13Cr5Ni2Mo|OSDU|TubularComponent Value
-Super 13Cr5Ni3Mo|OSDU|TubularComponent Value
-Duplex 22Cr5Ni3Mo|OSDU|TubularComponent Value
-2035 22Cr35Ni4Mo|OSDU|TubularComponent Value
-2550 25Cr50Ni6Mo|OSDU|TubularComponent Value
-825 21Cr42Ni3Mo|OSDU|TubularComponent Value
-G3 22Cr50Ni7Mo|OSDU|TubularComponent Value
-9Cr1Mo|OSDU|TubularComponent Value
-CS|OSDU|TubularComponent Value
-SST|OSDU|TubularComponent Value
-718|OSDU|TubularComponent Value
-925|OSDU|TubularComponent Value
-17-4 PH|OSDU|TubularComponent Value
-4140|OSDU|TubularComponent Value
-42Cr4Mo|OSDU|TubularComponent Value
-4140-110|OSDU|TubularComponent Value
+|Name|AttributionAuthority|Comment|
+|-----|-----|-----|
+|STEEL|OSDU|TubularComponent Value|
+|BRASS|OSDU|TubularComponent Value|
+|MONEL|OSDU|TubularComponent Value|
+|STAINLESS STEEL|OSDU|TubularComponent Value|
+|2535 25Cr32Ni3Mo|OSDU|TubularComponent Value|
+|Super 13Cr5Ni1Mo|OSDU|TubularComponent Value|
+|9Cr L80, Casing &amp; Tubing|OSDU|TubularComponent Value|
+|Steel, Drill Collar|OSDU|TubularComponent Value|
+|Super 13Cr4Ni1Mo|OSDU|TubularComponent Value|
+|Alloy 25, Drill Collar|OSDU|TubularComponent Value|
+|Alloy 28 27Cr31Ni4Mo|OSDU|TubularComponent Value|
+|13Cr1Ni|OSDU|TubularComponent Value|
+|Super Duplex 26Cr6Ni3Mo|OSDU|TubularComponent Value|
+|Super Duplex 25Cr7Ni4Mo|OSDU|TubularComponent Value|
+|Steel, Line Pipe ASTM|OSDU|TubularComponent Value|
+|Steel, Casing &amp; Tubing|OSDU|TubularComponent Value|
+|Steel, Drill Pipe|OSDU|TubularComponent Value|
+|Steel, Line Pipe|OSDU|TubularComponent Value|
+|Steel, Coiled Tubing|OSDU|TubularComponent Value|
+|15-15LC, Drill Collar|OSDU|TubularComponent Value|
+|15-15LC,|OSDU|TubularComponent Value|
+|CRA C-276 15Cr60Ni16Mo|OSDU|TubularComponent Value|
+|13Cr L80, Casing &amp; Tubing|OSDU|TubularComponent Value|
+|Steel, Low Alloy Steel|OSDU|TubularComponent Value|
+|13Cr|OSDU|TubularComponent Value|
+|Duplex 25Cr7Ni3Mo|OSDU|TubularComponent Value|
+|Super 13Cr5Ni2Mo|OSDU|TubularComponent Value|
+|Super 13Cr5Ni3Mo|OSDU|TubularComponent Value|
+|Duplex 22Cr5Ni3Mo|OSDU|TubularComponent Value|
+|2035 22Cr35Ni4Mo|OSDU|TubularComponent Value|
+|2550 25Cr50Ni6Mo|OSDU|TubularComponent Value|
+|825 21Cr42Ni3Mo|OSDU|TubularComponent Value|
+|G3 22Cr50Ni7Mo|OSDU|TubularComponent Value|
+|9Cr1Mo|OSDU|TubularComponent Value|
+|CS|OSDU|TubularComponent Value|
+|SST|OSDU|TubularComponent Value|
+|718|OSDU|TubularComponent Value|
+|925|OSDU|TubularComponent Value|
+|17-4 PH|OSDU|TubularComponent Value|
+|4140|OSDU|TubularComponent Value|
+|42Cr4Mo|OSDU|TubularComponent Value|
+|4140-110|OSDU|TubularComponent Value|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -76,12 +76,12 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name
------
-Thrust
-Reverse
-Normal
-Strike-slip
+|Name|
+|-----|
+|Thrust|
+|Reverse|
+|Normal|
+|Strike-slip|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

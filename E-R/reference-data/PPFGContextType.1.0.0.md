@@ -76,16 +76,16 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Authoring
 
 
-Name|Description|AttributionAuthority
------|-----|-----
-Interpretation- PreDrill|Dataset resulting from a PreDrill Interpretation|OSDU
-Interpretation- PostDrill|Dataset resulting from a PostDrill Interpretation|OSDU
-Measured|Dataset resulting from raw measurement on site|OSDU
-Inferred|Dataset deducted from a parent data|OSDU
-Estimated|Dataset built as an estimation from other datasource|OSDU
-Transform|Dataset resulting from a transformation|OSDU
-Basin Model|Dataset resulting from a general basin modeling|OSDU
-RealTime|Raw dataset resulting from a real time acquisition|OSDU
+|Name|Description|AttributionAuthority|
+|-----|-----|-----|
+|Interpretation- PreDrill|Dataset resulting from a PreDrill Interpretation|OSDU|
+|Interpretation- PostDrill|Dataset resulting from a PostDrill Interpretation|OSDU|
+|Measured|Dataset resulting from raw measurement on site|OSDU|
+|Inferred|Dataset deducted from a parent data|OSDU|
+|Estimated|Dataset built as an estimation from other datasource|OSDU|
+|Transform|Dataset resulting from a transformation|OSDU|
+|Basin Model|Dataset resulting from a general basin modeling|OSDU|
+|RealTime|Raw dataset resulting from a real time acquisition|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

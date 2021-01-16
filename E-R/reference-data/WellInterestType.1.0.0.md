@@ -76,11 +76,11 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name|Description|AttributionAuthority
------|-----|-----
-Operated|Operated|OSDU
-Non Operated Joint Venture|Non Operated Joint Venture|OSDU
-Competitor|Competitor|OSDU
+|Name|Description|AttributionAuthority|
+|-----|-----|-----|
+|Operated|Operated|OSDU|
+|Non Operated Joint Venture|Non Operated Joint Venture|OSDU|
+|Competitor|Competitor|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

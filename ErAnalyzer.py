@@ -350,6 +350,7 @@ class EntityTypeToMarkdown(object):
 
 class ReferenceValueWorkbookReader(object):
     """given a filepath to a reference value workbook, read the workbook and prepare a in-memory table."""
+    COL_SEP = '|'
 
     def __init__(self, published_proposed_priority: list):
         self.wb = None
@@ -402,10 +403,10 @@ class ReferenceValueWorkbookReader(object):
                 elements = list()
                 for key in self.headers:
                     value = item.get(key, '-')
-                    if '[]' in key or '|' in value:  # these are encoded array elements
-                        value = ', '.join(value.split('|'))
+                    if '[]' in key or self.COL_SEP in value:  # these are encoded array elements
+                        value = ', '.join(value.split(self.COL_SEP))
                     elements.append(value)
-                lines.append('|'.join(elements))
+                lines.append(self.COL_SEP + self.COL_SEP.join(elements) + self.COL_SEP)
                 n += 1
                 if n > 100:
                     lines.append('\n**_This reference value type contains more than 100 entries and is therefore '
@@ -420,11 +421,11 @@ class ReferenceValueWorkbookReader(object):
         for hdr in sorted(self.header_set):
             if hdr not in self.headers:
                 self.headers.append(hdr)
-        lines = ['\n', '|'.join(self.headers)]
+        lines = ['\n', self.COL_SEP + self.COL_SEP.join(self.headers) + self.COL_SEP]
         sep = ['-----']
         for _ in range(1, len(self.headers)):
             sep.append(sep[0])
-        lines.append('|'.join(sep))
+        lines.append(self.COL_SEP + self.COL_SEP.join(sep) + self.COL_SEP)
         return lines
 
     @staticmethod

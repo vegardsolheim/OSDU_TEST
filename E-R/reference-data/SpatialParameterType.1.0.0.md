@@ -76,12 +76,12 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name|Description
------|-----
-Outline|Outline
-Onshore Outline|Onshore Outline
-State Offshore Outline|State Offshore Outline
-Federal Offshore Outline|Federal Offshore Outline
+|Name|Description|
+|-----|-----|
+|Outline|Outline|
+|Onshore Outline|Onshore Outline|
+|State Offshore Outline|State Offshore Outline|
+|Federal Offshore Outline|Federal Offshore Outline|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

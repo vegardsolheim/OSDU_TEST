@@ -76,11 +76,11 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name|Description|AttributionAuthority
------|-----|-----
-Onshore|On land|OSDU
-Midshore|Transitional marine environment|OSDU
-Offshore|At sea some distance from the shore|OSDU
+|Name|Description|AttributionAuthority|
+|-----|-----|-----|
+|Onshore|On land|OSDU|
+|Midshore|Transitional marine environment|OSDU|
+|Offshore|At sea some distance from the shore|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

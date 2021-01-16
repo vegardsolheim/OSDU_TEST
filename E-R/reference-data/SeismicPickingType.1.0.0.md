@@ -76,13 +76,13 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name
------
-Primary Seed
-Interpolated Seed
-Autotracked
-Mixed
-Manual
+|Name|
+|-----|
+|Primary Seed|
+|Interpolated Seed|
+|Autotracked|
+|Mixed|
+|Manual|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

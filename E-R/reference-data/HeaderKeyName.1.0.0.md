@@ -76,32 +76,32 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name|Description
------|-----
-CMPX|X coordinate of bin center
-CMPY|Y coordinate of bin center
-SRCX|X coordinate of energy source
-SRCY|Y coordinate of energy source
-RECX|X coordinate of receiver
-RECY|Y coordinate of receiver
-CMP|Bin number for 2D
-SP|Shotpoint number
-INLINE|Inline coordinate of bin center
-CROSSLINE|Crossline coordinate of bin center
-XYSCALAR|Scalar for position coordinates
-ZSCALAR|Scalar for elevations
-SPSCALAR|Scalar for Shotpoint number
-NSAMP|Number of samples
-SAMPINT|Sample interval
-STARTTIME|The time associated with the first sample, often the delay recording time.
-TIMEDATUM|Elevation at zero time, usually referenced to MSL.
-RECELEV|Receiver elevation
-SRCELEV|Source ground elevation
-SRCZ|Source depth
-RECWATERZ|Receiver water depth
-SRCWATERZ|Source water depth
-DATUMELEVSRC|Elevation of vertical datum at source, referenced to geodetic datum of CRS
-DATUMELEVREC|Elevation of vertical datum at receiver, referenced to geodetic datum of CRS
+|Name|Description|
+|-----|-----|
+|CMPX|X coordinate of bin center|
+|CMPY|Y coordinate of bin center|
+|SRCX|X coordinate of energy source|
+|SRCY|Y coordinate of energy source|
+|RECX|X coordinate of receiver|
+|RECY|Y coordinate of receiver|
+|CMP|Bin number for 2D|
+|SP|Shotpoint number|
+|INLINE|Inline coordinate of bin center|
+|CROSSLINE|Crossline coordinate of bin center|
+|XYSCALAR|Scalar for position coordinates|
+|ZSCALAR|Scalar for elevations|
+|SPSCALAR|Scalar for Shotpoint number|
+|NSAMP|Number of samples|
+|SAMPINT|Sample interval|
+|STARTTIME|The time associated with the first sample, often the delay recording time.|
+|TIMEDATUM|Elevation at zero time, usually referenced to MSL.|
+|RECELEV|Receiver elevation|
+|SRCELEV|Source ground elevation|
+|SRCZ|Source depth|
+|RECWATERZ|Receiver water depth|
+|SRCWATERZ|Source water depth|
+|DATUMELEVSRC|Elevation of vertical datum at source, referenced to geodetic datum of CRS|
+|DATUMELEVREC|Elevation of vertical datum at receiver, referenced to geodetic datum of CRS|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -76,14 +76,14 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Authoring
 
 
-Name|AliasName|AliasNameTypeID|Code|AttributionAuthority
------|-----|-----|-----|-----
-No artificial lift|-|-|NoArtificialLift|OSDU
-Other lift type|-|-|OtherLiftType|OSDU
-Gas lift|-|-|GasLift|OSDU
-Electrical submersible pump|ESP|Acronym|ElectricalSubmersiblePump|OSDU
-Beam pump|-|-|BeamPump|OSDU
-PCP|-|-|PCP|OSDU
+|Name|AliasName|AliasNameTypeID|Code|AttributionAuthority|
+|-----|-----|-----|-----|-----|
+|No artificial lift|-|-|NoArtificialLift|OSDU|
+|Other lift type|-|-|OtherLiftType|OSDU|
+|Gas lift|-|-|GasLift|OSDU|
+|Electrical submersible pump|ESP|Acronym|ElectricalSubmersiblePump|OSDU|
+|Beam pump|-|-|BeamPump|OSDU|
+|PCP|-|-|PCP|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

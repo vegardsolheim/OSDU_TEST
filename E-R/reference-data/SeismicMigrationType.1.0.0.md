@@ -76,16 +76,16 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name|Description|Code
------|-----|-----
-Poststack Time|Imaging with approximately flat earth assumption applied to stacked traces|TimeMig
-Poststack Depth|Imaging with lateral velocity gradients applied to stacked traces|DepthMig
-Prestack Time|Imaging with approximately flat earth assumption applied to gathers|PSTM
-Prestack Depth|Imaging with lateral velocity gradients applied to gathers|PSDM
-Poststack Time - Kirchhoff|Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm|TimeMig-Kirch
-Poststack Depth - Kirchhoff|Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm|DepthMig-Kirch
-Prestack Time - Kirchhoff|Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm|PSTM-Kirch
-Prestack Depth - Kirchhoff|Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm|PSDM-Kirch
+|Name|Description|Code|
+|-----|-----|-----|
+|Poststack Time|Imaging with approximately flat earth assumption applied to stacked traces|TimeMig|
+|Poststack Depth|Imaging with lateral velocity gradients applied to stacked traces|DepthMig|
+|Prestack Time|Imaging with approximately flat earth assumption applied to gathers|PSTM|
+|Prestack Depth|Imaging with lateral velocity gradients applied to gathers|PSDM|
+|Poststack Time - Kirchhoff|Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm|TimeMig-Kirch|
+|Poststack Depth - Kirchhoff|Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm|DepthMig-Kirch|
+|Prestack Time - Kirchhoff|Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm|PSTM-Kirch|
+|Prestack Depth - Kirchhoff|Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm|PSDM-Kirch|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

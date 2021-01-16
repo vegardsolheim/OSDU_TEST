@@ -76,16 +76,16 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Authoring
 
 
-Name
------
-Casing
-Float Collar
-Hangers
-Polished Bore Receptacles
-Packer
-Casing Scraper
-Wellbore Equipment
-Unknown
+|Name|
+|-----|
+|Casing|
+|Float Collar|
+|Hangers|
+|Polished Bore Receptacles|
+|Packer|
+|Casing Scraper|
+|Wellbore Equipment|
+|Unknown|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

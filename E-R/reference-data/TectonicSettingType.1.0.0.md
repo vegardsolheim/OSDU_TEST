@@ -76,13 +76,13 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Authoring
 
 
-Name|Description|AttributionAuthority
------|-----|-----
-Compressional|Dataset computed within a compressional tectonic context|OSDU
-Strike Slip|Dataset computed within a StrikeSlip tectonic context|OSDU
-Extensional|Dataset computed within an extensional tectonic context|OSDU
-Transpressional|Dataset computed within a transpressional tectonic context|OSDU
-Transtensional|Dataset computed within a transtensional tectonic context|OSDU
+|Name|Description|AttributionAuthority|
+|-----|-----|-----|
+|Compressional|Dataset computed within a compressional tectonic context|OSDU|
+|Strike Slip|Dataset computed within a StrikeSlip tectonic context|OSDU|
+|Extensional|Dataset computed within an extensional tectonic context|OSDU|
+|Transpressional|Dataset computed within a transpressional tectonic context|OSDU|
+|Transtensional|Dataset computed within a transtensional tectonic context|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

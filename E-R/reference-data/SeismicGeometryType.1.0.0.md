@@ -77,12 +77,12 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name|Description|Code
------|-----|-----
-Borehole|Receivers and/or energy sources in wellbore(s)|Borehole
-2D|Receivers and energy sources roughly colinear in single line near Earth&#x27;s surface|2D
-3D|Receivers and energy source distributed spatially near Earth&#x27;s surface|3D
-4D|Recorded intentionally with time lapse|4D
+|Name|Description|Code|
+|-----|-----|-----|
+|Borehole|Receivers and/or energy sources in wellbore(s)|Borehole|
+|2D|Receivers and energy sources roughly colinear in single line near Earth&#x27;s surface|2D|
+|3D|Receivers and energy source distributed spatially near Earth&#x27;s surface|3D|
+|4D|Recorded intentionally with time lapse|4D|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

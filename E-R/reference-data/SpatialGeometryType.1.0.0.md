@@ -76,16 +76,16 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name|Description
------|-----
-Point|Point
-MultiPoint|MultiPoint
-Line|Line
-MultiLine|MultiLine
-MultiLine Segment|Geometry PolylineSegment defines a homogeneous segment of a Geometry Polyline. Each Geometry PolylineSegment shall be in, at most, one Geometry Polyline (adapted from ISO/TC 211).
-Ring|A Geometry Ring is a closed curve made of one or several Geometry Polylines connected in a cycle. The EndPoint of each Geometry Polyline in the sequence is the StartPoint of the next Geometry Polyline in the sequence (adapted from ISO/TC 211). Geometry Polylines in a Geometry Ring do not intersect each other.
-Polygon|Polygon
-MultiPolygon|MultiPolygon
+|Name|Description|
+|-----|-----|
+|Point|Point|
+|MultiPoint|MultiPoint|
+|Line|Line|
+|MultiLine|MultiLine|
+|MultiLine Segment|Geometry PolylineSegment defines a homogeneous segment of a Geometry Polyline. Each Geometry PolylineSegment shall be in, at most, one Geometry Polyline (adapted from ISO/TC 211).|
+|Ring|A Geometry Ring is a closed curve made of one or several Geometry Polylines connected in a cycle. The EndPoint of each Geometry Polyline in the sequence is the StartPoint of the next Geometry Polyline in the sequence (adapted from ISO/TC 211). Geometry Polylines in a Geometry Ring do not intersect each other.|
+|Polygon|Polygon|
+|MultiPolygon|MultiPolygon|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

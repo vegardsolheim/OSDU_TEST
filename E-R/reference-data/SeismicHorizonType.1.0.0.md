@@ -76,13 +76,13 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name
------
-Peak
-Trough
-Plus to Minus Zero Crossing
-Minus to Plus Zero Crossing
-Envelope
+|Name|
+|-----|
+|Peak|
+|Trough|
+|Plus to Minus Zero Crossing|
+|Minus to Plus Zero Crossing|
+|Envelope|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -76,16 +76,16 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name|Description|AttributionAuthority
------|-----|-----
-Development |A wellbore drilled in a zone in an area already proved productive. (POSC definition – Development)|AAPG
-Stratigraphic Test |Wellbore drilled to test geology.|AAPG
-New-field wildcat|Exploratory well on untested structure|AAPG
-New-pool wildcat|Exploratory well on tested structure outside known production|AAPG
-Deeper pool test|Exploratory well within known production but deeper than deepest test|AAPG
-Shallower pool test|Exploratory well within known production but shallower than deepest test|AAPG
-Extension|Well to significantly extend partly developed pool|AAPG
-Service|Well to support production (injection, disposal, observation)|AAPG
+|Name|Description|AttributionAuthority|
+|-----|-----|-----|
+|Development |A wellbore drilled in a zone in an area already proved productive. (POSC definition – Development)|AAPG|
+|Stratigraphic Test |Wellbore drilled to test geology.|AAPG|
+|New-field wildcat|Exploratory well on untested structure|AAPG|
+|New-pool wildcat|Exploratory well on tested structure outside known production|AAPG|
+|Deeper pool test|Exploratory well within known production but deeper than deepest test|AAPG|
+|Shallower pool test|Exploratory well within known production but shallower than deepest test|AAPG|
+|Extension|Well to significantly extend partly developed pool|AAPG|
+|Service|Well to support production (injection, disposal, observation)|AAPG|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

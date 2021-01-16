@@ -76,12 +76,12 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name|Description|Code
------|-----|-----
-Recording|Performs data acquisition|Record
-Line Clearing|Prepares onshore swath access|LineClear
-Positioning|Establishes location of surface equipment|Position
-Data Processing|Transforms data|DataProc
+|Name|Description|Code|
+|-----|-----|-----|
+|Recording|Performs data acquisition|Record|
+|Line Clearing|Prepares onshore swath access|LineClear|
+|Positioning|Establishes location of surface equipment|Position|
+|Data Processing|Transforms data|DataProc|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

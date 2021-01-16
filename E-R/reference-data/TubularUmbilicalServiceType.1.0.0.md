@@ -76,19 +76,19 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Authoring
 
 
-Name
------
-E1
-E2
-E3
-E4
-E5
-Standard Service
-H2S Sour Service
-CO2 Service
-Special Service
-H2S Sour
-CO2 Service
+|Name|
+|-----|
+|E1|
+|E2|
+|E3|
+|E4|
+|E5|
+|Standard Service|
+|H2S Sour Service|
+|CO2 Service|
+|Special Service|
+|H2S Sour|
+|CO2 Service|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

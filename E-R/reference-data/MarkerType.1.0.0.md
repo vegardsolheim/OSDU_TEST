@@ -76,15 +76,15 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name|AttributionAuthority
------|-----
-BIOSTRATIGRAPHY|OSDU
-CHRONOSTRATIGRAPHY|OSDU
-LITHOSTRATIGRAPHY|OSDU
-SEQUENCESTRATIGRAPHY|OSDU
-SEISMIC|OSDU
-Fluid Stratigraphy|OSDU
-Magnetostratigraphic|OSDU
+|Name|AttributionAuthority|
+|-----|-----|
+|BIOSTRATIGRAPHY|OSDU|
+|CHRONOSTRATIGRAPHY|OSDU|
+|LITHOSTRATIGRAPHY|OSDU|
+|SEQUENCESTRATIGRAPHY|OSDU|
+|SEISMIC|OSDU|
+|Fluid Stratigraphy|OSDU|
+|Magnetostratigraphic|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

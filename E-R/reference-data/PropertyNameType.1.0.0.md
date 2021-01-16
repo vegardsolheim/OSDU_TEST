@@ -76,15 +76,15 @@ data.ExtensionProperties| |object|optional|Extension Properties|(No description)
 Status: Published
 
 
-Name
------
-V0
-Vnmo
-Vp
-Vs
-Delta
-Eta
-Epsilon
+|Name|
+|-----|
+|V0|
+|Vnmo|
+|Vp|
+|Vs|
+|Delta|
+|Eta|
+|Epsilon|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
