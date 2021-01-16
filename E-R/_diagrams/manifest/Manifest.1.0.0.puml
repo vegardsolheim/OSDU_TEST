@@ -16,21 +16,21 @@ package "Manifest.1.0.0 Entity" <<rectangle>>
 {
 class "Manifest" <<manifest>>
    note top of "Manifest" : Class evaluated\nin this E-R diagram
-   abstract class "AbstractAnyRecordReferenceData" <<abstract>>
+   class "GenericReferenceData" <<reference-data>>
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
    abstract class "AbstractMetaItem" <<abstract>>
-   "AbstractAnyRecordReferenceData" *-- "1" "AbstractAccessControlList" : "acl"
-   "AbstractAnyRecordReferenceData" *-- "1" "AbstractLegalTags" : "legal"
-   abstract class "AbstractAnyRecordMasterData" <<abstract>>
+   "GenericReferenceData" *-- "1" "AbstractAccessControlList" : "acl"
+   "GenericReferenceData" *-- "1" "AbstractLegalTags" : "legal"
+   class "GenericMasterData" <<master-data>>
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
    abstract class "AbstractMetaItem" <<abstract>>
-   "AbstractAnyRecordMasterData" *-- "1" "AbstractAccessControlList" : "acl"
-   "AbstractAnyRecordMasterData" *-- "1" "AbstractLegalTags" : "legal"
-   abstract class "AbstractAnyRecordWorkProduct" <<abstract>>
+   "GenericMasterData" *-- "1" "AbstractAccessControlList" : "acl"
+   "GenericMasterData" *-- "1" "AbstractLegalTags" : "legal"
+   class "GenericWorkProduct" <<work-product>>
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
@@ -60,33 +60,33 @@ class "Manifest" <<manifest>>
    "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
    "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "AsIngestedCoordinates"
    "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   "AbstractAnyRecordWorkProduct" *-- "1" "AbstractAccessControlList" : "acl"
-   "AbstractAnyRecordWorkProduct" *-- "1" "AbstractLegalTags" : "legal"
-   "AbstractAnyRecordWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
-   "AbstractAnyRecordWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+   "GenericWorkProduct" *-- "1" "AbstractAccessControlList" : "acl"
+   "GenericWorkProduct" *-- "1" "AbstractLegalTags" : "legal"
+   "GenericWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+   "GenericWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
    class "any-group-type/AnyObject" <<any-group-type>>
-   "AbstractAnyRecordWorkProduct" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
-   abstract class "AbstractAnyRecordWorkProductComponent" <<abstract>>
+   "GenericWorkProduct" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
+   class "GenericWorkProductComponent" <<work-product-component>>
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
    abstract class "AbstractMetaItem" <<abstract>>
-   "AbstractAnyRecordWorkProductComponent" *-- "1" "AbstractAccessControlList" : "acl"
-   "AbstractAnyRecordWorkProductComponent" *-- "1" "AbstractLegalTags" : "legal"
+   "GenericWorkProductComponent" *-- "1" "AbstractAccessControlList" : "acl"
+   "GenericWorkProductComponent" *-- "1" "AbstractLegalTags" : "legal"
    class "ArtefactRole" <<reference-data>>
-   "AbstractAnyRecordWorkProductComponent" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-   abstract class "AbstractAnyRecordFile" <<abstract>>
+   "GenericWorkProductComponent" --> "*" "ArtefactRole" : "Artefacts.RoleID"
+   class "GenericFile" <<file>>
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
    abstract class "AbstractMetaItem" <<abstract>>
-   "AbstractAnyRecordFile" *-- "1" "AbstractAccessControlList" : "acl"
-   "AbstractAnyRecordFile" *-- "1" "AbstractLegalTags" : "legal"
-   "Manifest" *-- "*" "AbstractAnyRecordReferenceData" : "ReferenceData"
-   "Manifest" *-- "*" "AbstractAnyRecordMasterData" : "MasterData"
-   "Manifest" *-- "1" "AbstractAnyRecordWorkProduct" : "WorkProduct"
-   "Manifest" *-- "*" "AbstractAnyRecordWorkProductComponent" : "WorkProductComponents"
-   "Manifest" *-- "*" "AbstractAnyRecordFile" : "Files"
+   "GenericFile" *-- "1" "AbstractAccessControlList" : "acl"
+   "GenericFile" *-- "1" "AbstractLegalTags" : "legal"
+   "Manifest" *-- "*" "GenericReferenceData" : "ReferenceData"
+   "Manifest" *-- "*" "GenericMasterData" : "MasterData"
+   "Manifest" *-- "1" "GenericWorkProduct" : "WorkProduct"
+   "Manifest" *-- "*" "GenericWorkProductComponent" : "WorkProductComponents"
+   "Manifest" *-- "*" "GenericFile" : "Files"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

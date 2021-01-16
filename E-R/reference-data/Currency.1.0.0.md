@@ -5,11 +5,12 @@
 
 # Currency 
 Used to describe the type of currencies.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data.Currency:1.0.0`
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data/Currency:1.0.0`
 * Governance Authorities: ISO
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema Currency.1.0.0](../../Authoring/reference-data/Currency.1.0.0.json)
 * Link to &rarr; [Generated Schema Currency.1.0.0](../../Generated/reference-data/Currency.1.0.0.json)
+* Link to &rarr; [Example Record Currency.1.0.0](../../Examples/reference-data/Currency.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -18,7 +19,7 @@ Used to describe the type of currencies.
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
 id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\/Currency:.+$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|namespace:reference-data/Currency:d0e041f2-ce8c-5d13-a71f-0c9599ce0d3e
-kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|osdu:wks:reference-data.Currency:1.0.0
+kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\/]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|osdu:wks:reference-data/Currency:1.0.0
 version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|1562066009929332
 _acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(Not skipped for indexing)_|_(Not derived)_|_(No natural key)_|_(No example)_
 acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
@@ -81,33 +82,33 @@ Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRev
 -----|-----|-----|-----|-----|-----|-----|-----
 Afghani|Currency used in Afghanistan.|AFN|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|971|؋
 Euro|Currency used in Åland Islands, Andorra, Austria, Belgium, Cyprus, Estonia, Finland, France, French Guiana, French Southern Territories (the), Germany, Greece, Guadeloupe, Holy See (the), Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Martinique, Mayotte, Monaco, Montenegro, Netherlands (the), Portugal, Réunion, Saint Barthélemy, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Slovakia, Slovenia, Spain.|EUR|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|978|€
-Lek|Currency used in Albania.|ALL|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|008|L
-Algerian Dinar|Currency used in Algeria.|DZD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|012|د.ج
+Lek|Currency used in Albania.|ALL|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|8|L
+Algerian Dinar|Currency used in Algeria.|DZD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|12|د.ج
 US Dollar|Currency used in American Samoa, Bonaire, Sint Eustatius and Saba, British Indian Ocean Territory (the), Ecuador, El Salvador, Guam, Haiti, Marshall Islands (the), Micronesia (Federated States of), Northern Mariana Islands (the), Palau, Panama, Puerto Rico, Timor-Leste, Turks and Caicos Islands (the), United States Minor Outlying Islands (the), United States of America (the), Virgin Islands (British), Virgin Islands (U.S.).|USD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|840|$
 Kwanza|Currency used in Angola.|AOA|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|973|Kz
 East Caribbean Dollar|Currency used in Anguilla, Antigua and Barbuda, Dominica, Grenada, Montserrat, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines.|XCD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|951|$
-Argentine Peso|Currency used in Argentina.|ARS|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|032|$
-Armenian Dram|Currency used in Armenia.|AMD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|051|դր.
+Argentine Peso|Currency used in Argentina.|ARS|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|32|$
+Armenian Dram|Currency used in Armenia.|AMD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|51|դր.
 Aruban Florin|Currency used in Aruba.|AWG|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|533|ƒ
-Australian Dollar|Currency used in Australia, Christmas Island, Cocos (Keeling) Islands (the), Heard Island and McDonald Islands, Kiribati, Nauru, Norfolk Island, Tuvalu.|AUD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|036|$
+Australian Dollar|Currency used in Australia, Christmas Island, Cocos (Keeling) Islands (the), Heard Island and McDonald Islands, Kiribati, Nauru, Norfolk Island, Tuvalu.|AUD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|36|$
 Azerbaijan Manat|Currency used in Azerbaijan.|AZN|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|944|m
-Bahamian Dollar|Currency used in Bahamas (the).|BSD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|044|$
-Bahraini Dinar|Currency used in Bahrain.|BHD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|048|.د.ب
-Taka|Currency used in Bangladesh.|BDT|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|050|৳
-Barbados Dollar|Currency used in Barbados.|BBD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|052|$
+Bahamian Dollar|Currency used in Bahamas (the).|BSD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|44|$
+Bahraini Dinar|Currency used in Bahrain.|BHD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|48|.د.ب
+Taka|Currency used in Bangladesh.|BDT|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|50|৳
+Barbados Dollar|Currency used in Barbados.|BBD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|52|$
 Belarusian Ruble|Currency used in Belarus.|BYN|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|933|Br
-Belize Dollar|Currency used in Belize.|BZD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|084|$
+Belize Dollar|Currency used in Belize.|BZD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|84|$
 CFA Franc BCEAO|Currency used in Benin, Burkina Faso, Côte d&#x27;Ivoire, Guinea-Bissau, Mali, Niger (the), Senegal, Togo.|XOF|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|952|Fr
-Bermudian Dollar|Currency used in Bermuda.|BMD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|060|$
+Bermudian Dollar|Currency used in Bermuda.|BMD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|60|$
 Indian Rupee|Currency used in Bhutan, India.|INR|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|356|₹
-Ngultrum|Currency used in Bhutan.|BTN|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|064|Nu.
-Boliviano|Currency used in Bolivia (Plurinational State of).|BOB|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|068|Bs.
+Ngultrum|Currency used in Bhutan.|BTN|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|64|Nu.
+Boliviano|Currency used in Bolivia (Plurinational State of).|BOB|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|68|Bs.
 Mvdol|Currency used in Bolivia (Plurinational State of).|BOV|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|984|-
 Convertible Mark|Currency used in Bosnia and Herzegovina.|BAM|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|977|КМ
-Pula|Currency used in Botswana.|BWP|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|072|P
+Pula|Currency used in Botswana.|BWP|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|72|P
 Norwegian Krone|Currency used in Bouvet Island, Norway, Svalbard and Jan Mayen.|NOK|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|578|kr
 Brazilian Real|Currency used in Brazil.|BRL|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|986|R$
-Brunei Dollar|Currency used in Brunei Darussalam.|BND|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|096|$
+Brunei Dollar|Currency used in Brunei Darussalam.|BND|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|96|$
 Bulgarian Lev|Currency used in Bulgaria.|BGN|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|975|лв
 Burundi Franc|Currency used in Burundi.|BIF|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|108|Fr
 Cabo Verde Escudo|Currency used in Cabo Verde.|CVE|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|132|Esc or $
@@ -225,5 +226,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2020, The Open Group**_ <br/>
+_**Copyright 2021, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

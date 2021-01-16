@@ -5,11 +5,12 @@
 
 # OsduJsonExtensions 
 These records build the catalog of OSDU JSON extensions tags, which are known to the system.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data.OsduJsonExtensions:1.0.0`
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data/OsduJsonExtensions:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema OsduJsonExtensions.1.0.0](../../Authoring/reference-data/OsduJsonExtensions.1.0.0.json)
 * Link to &rarr; [Generated Schema OsduJsonExtensions.1.0.0](../../Generated/reference-data/OsduJsonExtensions.1.0.0.json)
+* Link to &rarr; [Example Record OsduJsonExtensions.1.0.0](../../Examples/reference-data/OsduJsonExtensions.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -18,7 +19,7 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
 Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
 id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\/OsduJsonExtensions:.+$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|namespace:reference-data/OsduJsonExtensions:a360ba64-12d7-59da-a3fd-8fca0d12c1b7
-kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|osdu:wks:reference-data.OsduJsonExtensions:1.0.0
+kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\/]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|osdu:wks:reference-data/OsduJsonExtensions:1.0.0
 version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|1562066009929332
 _acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(Not skipped for indexing)_|_(Not derived)_|_(No natural key)_|_(No example)_
 acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
@@ -88,6 +89,10 @@ x-osdu-natural-key|This JSON tag indicates that a property can be treated as a n
 x-osdu-schema-source|This custom JSON tag identifies the original OSDU kind as defined by OSDU Data Definitions. The value is a string carrying the kind described by the schema. Scope: Schema.|x-osdu-schema-source|OSDU|R3
 x-osdu-relationship|This custom JSON tag declares the expected target entity types by an array of optional GroupType and EntityType names. The values must be conforming to the parallel regex pattern property for the relationship. Scope: Property.|x-osdu-relationship|OSDU|R3
 x-osdu-inheriting-from-kind|This custom JSON tag declares single inheritance from a logical parent schema. It is expected, that all properties of the declared kind are present in the derived kind. Values are expected to be an array of kind strings. Scope: Schema.|x-osdu-inheriting-from-kind|OSDU|R3
+x-osdu-attribution-authority|This custom JSON tag indicates that a property is derived from a standard and declares the authority for the standard.|x-osdu-attribution-authority|OSDU|R3
+x-osdu-attribution-publication|This custom JSON tag indicates that a property is derived from a standard and declares the refers to the standard publication.|x-osdu-attribution-publication|OSDU|R3
+x-osdu-attribution-revision|This custom JSON tag indicates that a property is derived from a standard and refers to the standard revision.|x-osdu-attribution-revision|OSDU|R3
+x-osdu-existing-standard|This custom JSON tag declares the property as derived from an existing standard. More details are provided via the x-osdu-attribution tags.|x-osdu-existing-standard|OSDU|R3
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -121,5 +126,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2020, The Open Group**_ <br/>
+_**Copyright 2021, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

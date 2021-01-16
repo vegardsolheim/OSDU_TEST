@@ -21,7 +21,7 @@ With the output of the [OsduSchemaComposer](OsduSchemaComposer.md)'s
 can be generated and rendered via [PlantUML](https://plantuml.com/class-diagram). 
 
 When arguments are passed with the -e directive, a single, specified entity E-R diagram is 
-generated. Without arguments a all JSON schemas under the Generated folder are generated. In addition,
+generated. Without arguments all JSON schemas under the Generated folder are generated. In addition,
 for each entity a markdown documentation is created listing the result of the composition process, i.e. 
 all properties, which are included via abstract schema fragments.
 

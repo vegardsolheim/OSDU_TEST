@@ -28,7 +28,7 @@
         "IsBaseUnit": {
           "title": "Base Unit Flag",
           "description": "True if the unit is a base unit for the unit quantity. If the property is absent, it means the unit is not a base unit.",
-          "type": "string",
+          "type": "boolean",
           "example": false
         },
         "UnitDimensionName": {
