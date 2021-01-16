@@ -49,6 +49,9 @@
         }
       ],
       "source": "Example Data Source",
+      "tags": {
+        "Label": "Label Value"
+      },
       "existenceKind": "namespace:reference-data/ExistenceKind:Prototype:",
       "data": {}
     }
@@ -102,6 +105,9 @@
         }
       ],
       "source": "Example Data Source",
+      "tags": {
+        "Label": "Label Value"
+      },
       "existenceKind": "namespace:reference-data/ExistenceKind:Prototype:",
       "data": {}
     }
@@ -155,6 +161,9 @@
         }
       ],
       "source": "Example Data Source",
+      "tags": {
+        "Label": "Label Value"
+      },
       "existenceKind": "namespace:reference-data/ExistenceKind:Prototype:",
       "data": {
         "Components": [
@@ -413,6 +422,9 @@
           }
         ],
         "source": "Example Data Source",
+        "tags": {
+          "Label": "Label Value"
+        },
         "existenceKind": "namespace:reference-data/ExistenceKind:Prototype:",
         "data": {
           "Files": [
@@ -479,6 +491,9 @@
           }
         ],
         "source": "Example Data Source",
+        "tags": {
+          "Label": "Label Value"
+        },
         "existenceKind": "namespace:reference-data/ExistenceKind:Prototype:",
         "data": {}
       },
@@ -530,6 +545,9 @@
           }
         ],
         "source": "Example Data Source",
+        "tags": {
+          "Label": "Label Value"
+        },
         "existenceKind": "namespace:reference-data/ExistenceKind:Prototype:",
         "data": {}
       }
