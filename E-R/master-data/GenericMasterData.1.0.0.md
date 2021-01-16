@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # GenericMasterData 
-Essential schema for master-data group-type records.
+Template schema for master-data group-type records. This schema needs to be understood as a master-data abstraction. Manifests will refer to concrete master-data types.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data/GenericMasterData:1.0.0`
 * Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema GenericMasterData.1.0.0](../../Authoring/master-data/GenericMasterData.1.0.0.json)

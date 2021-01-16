@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # GenericFile 
-Essential schema for file group-type records.
+Template schema for file group-type records. This schema needs to be understood as a file abstraction. Manifests will refer to concrete file types.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:file/GenericFile:1.0.0`
 * Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema GenericFile.1.0.0](../../Authoring/file/GenericFile.1.0.0.json)

@@ -2068,7 +2068,7 @@ class OsduSchemaComposer(object):
             self.schema = copy.deepcopy(self.resources)
             self.entity_info = self.__get_manifest_entity_info(group_type)
             self.__customize()
-            self.__customize_id()
+            self.__customize_manifest_component_headers()
             self.__add_resources()
             if group_type == 'work-product':
                 self.__customize_work_product()
@@ -2161,12 +2161,15 @@ class OsduSchemaComposer(object):
         path = os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, entity_info.group_type, f_name)
         return path
 
-    def __customize_id(self):
+    def __customize_manifest_component_headers(self):
+        gt = self.entity_info.group_type
         self.schema[Constants.D_ID] = Constants.DOLLAR_ID.format(self.entity_info.group_type,
                                                                  self.entity_info.entity_type,
                                                                  self.entity_info.version())
-        self.schema[Constants.DESCRIPTION] = 'Essential schema for {} group-type records.'.format(
-            self.entity_info.group_type)
+        description = 'Template schema for {} group-type records. ' \
+                      'This schema needs to be understood as a {} abstraction. ' \
+                      'Manifests will refer to concrete {} types.'.format(gt, gt, gt)
+        self.schema[Constants.DESCRIPTION] = description
         self.schema[Constants.TITLE] = self.entity_info.entity_type
         if self.entity_info.group_type in ['master-data', 'reference-data']:
             self.schema[Constants.REQUIRED].insert(0, 'id')  # add mandatory id for master and reference data

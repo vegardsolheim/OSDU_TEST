@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # GenericReferenceData 
-Essential schema for reference-data group-type records.
+Template schema for reference-data group-type records. This schema needs to be understood as a reference-data abstraction. Manifests will refer to concrete reference-data types.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data/GenericReferenceData:1.0.0`
 * Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema GenericReferenceData.1.0.0](../../Authoring/reference-data/GenericReferenceData.1.0.0.json)

@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # GenericWorkProductComponent 
-Essential schema for work-product-component group-type records.
+Template schema for work-product-component group-type records. This schema needs to be understood as a work-product-component abstraction. Manifests will refer to concrete work-product-component types.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component/GenericWorkProductComponent:1.0.0`
 * Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema GenericWorkProductComponent.1.0.0](../../Authoring/work-product-component/GenericWorkProductComponent.1.0.0.json)
