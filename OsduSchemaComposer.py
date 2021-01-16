@@ -104,6 +104,7 @@ class Constants(object):
     CARDINALITY_MANY = WILDCARD
     SURROGATE_KEY = '(surrogate-key:.+|'
     COLLECTION_PATTERN = '(work-product|work-product-component)'
+    ANY_NUMBER_PATTERN = '^[0-9]+$'
     GROUP_TYPE_LABEL = 'GroupType'
     ENTITY_TYPE_LABEL = 'EntityType'
     DOLLAR_ID = 'https://schema.osdu.opengroup.org/json/{}/{}.{}.json'
@@ -1103,6 +1104,8 @@ class ProposalRecord(object):
         if self.format in Constants.STRING_FORMATS or \
                 (isinstance(self.format, str) and self.format.startswith('int')):  # not pure JSON
             prp_dict[Constants.FORMAT] = self.format
+            if self.format.startswith('int'):
+                prp_dict[Constants.PATTERN] = Constants.ANY_NUMBER_PATTERN
         if self.example is not None:
             self.__example_or_enum(prp_dict)
         derived = self.__is_derived_value_for_schema_definition()
@@ -1406,7 +1409,7 @@ class OsduSchemaComposer(object):
     @staticmethod
     def __kind_from_entity_file_name(entity: str, path: str):
         fnp = path.split(os.sep)[-1].split('.')
-        if len(fnp) != 5:
+        if len(fnp) < 5:
             return None, None
         entity_type_parts = list()
         folder = OsduSchemaComposer.__get_group_from_entity(path)
@@ -1914,6 +1917,8 @@ class OsduSchemaComposer(object):
             'XX',  # 2-letter country code as in legal
             'compliant',  # AbstractLegaltags status
             'XXX',  # matches nothing
+            '2476492310478788247734784',  # large number as string
+            '24764923104787x8824773474',  # invalid large number as string
         ]
         all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
         for file in all_files:
@@ -1922,11 +1927,23 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __create_entity_ref_examples(file_name):
-        entity = os.path.basename(file_name).replace(Constants.JSON_EXTENSION, '').split('.')[0]
+        entity = OsduSchemaComposer.__extract_entity_name_from_path(os.path.basename(file_name))
         group = os.path.basename(os.path.dirname(file_name))
         guid = uuid.uuid5(uuid.NAMESPACE_URL, '{}/{}'.format(group, entity))  # deterministic guid
         example = '{}:{}/{}:UniqueName-{}'.format(Constants.SRN_NAMESPACE_PREFIX, group, entity, guid)
         return [example, example + ':123456', '_invalid_' + example, '_invalid' + example + ':123456']
+
+    @staticmethod
+    def __extract_entity_name_from_path(path: str) -> str:
+        entity_path = path.split('/')[-1].replace(Constants.JSON_EXTENSION, '')
+        versions = entity_path.split('.')
+        try:
+            sem_version = '.' + '.'.join(versions[-3:])
+            result = entity_path.replace(sem_version, '')
+            return result
+        except (ValueError, IndexError) as err:
+            Logger.error_abort(
+                'Error: Invalid version {} for schema in {}. {}'.format(entity_path, path, str(err)))
 
     @staticmethod
     def __get_entity_info(schema, path):
@@ -1940,7 +1957,6 @@ class OsduSchemaComposer(object):
             entity_path = path.split('/')[-1].replace(Constants.JSON_EXTENSION, '')
             group_path = path.split('/')[-2]
             OsduSchemaComposer._report_inconsistencies(group_id, group_path, entity_id, entity_path)
-            ei.entity_type = entity_path.split('.')[0]
             ei.group_type = group_path
             ei.group_type_folder = group_path
             versions = entity_path.split('.')
@@ -1948,6 +1964,8 @@ class OsduSchemaComposer(object):
                 ei.major_version = int(versions[-3])
                 ei.minor_version = int(versions[-2])
                 ei.patch_version = int(versions[-1])
+                sem_version = '.' + '.'.join(versions[-3:])
+                ei.entity_type = entity_path.replace(sem_version, '')
             except (ValueError, IndexError) as err:
                 Logger.error_abort(
                     'Error: Invalid version {} for schema in {}. {}'.format(entity_path, path, str(err)))
