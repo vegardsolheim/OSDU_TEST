@@ -41,7 +41,7 @@
     "PreLoadFilePath": "Example PreLoadFilePath",
     "FileSource": "Example FileSource",
     "FileSize": 2,
-    "EncodingFormatTypeID": "namespace:reference-data/EncodingFormatType:SomeUniqueEncodingFormatTypeID:",
+    "EncodingFormatTypeID": "namespace:reference-data/EncodingFormatType:UTF-8:",
     "Endian": "BIG",
     "LossyCompressionIndicator": true,
     "CompressionMethodTypeID": "namespace:reference-data/CompressionMethodType:SomeUniqueCompressionMethodTypeID:",

@@ -35,7 +35,7 @@ SpatialGeometryTypeID &rarr; [SpatialGeometryType](../reference-data/SpatialGeom
 Usage Kind|Target Entity|Target Property|Cardinality
 -----|-----|-----|-----
 included by | [AbstractBinGrid.1.0.0](AbstractBinGrid.1.0.0.md) | ABCDBinGridSpatialLocation | one
-included by | [AbstractMaster.1.0.0](AbstractMaster.1.0.0.md) | SpatialLocation | many (as array)
+included by | [AbstractMaster.1.0.0](AbstractMaster.1.0.0.md) | SpatialLocation | one
 included by | [AbstractWorkProductComponent.1.0.0](AbstractWorkProductComponent.1.0.0.md) | SpatialPoint | one
 included by | [AbstractWorkProductComponent.1.0.0](AbstractWorkProductComponent.1.0.0.md) | SpatialArea | one
 included by | [GenericWorkProduct.1.0.0](../work-product/GenericWorkProduct.1.0.0.md) | SpatialPoint | one
