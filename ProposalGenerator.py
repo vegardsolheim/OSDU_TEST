@@ -332,13 +332,13 @@ class ProposalGenerator(object):
         return wb_path
 
     def __create_entity_properties(self, group_type: str) -> dict:
-        fn = os.path.basename(self.workbook_path)
+        fn = os.path.basename(self.workbook_path).replace(Constants.EXCEL_EXTENSION, '')
         parts = fn.split('.')
-        if len(parts) != 5:
+        if len(parts) < 4:
             Logger.error_abort('Incorrect entity.version structure {} - it should be SomeEntity.2.3.4'.format(
                 fn.replace(Constants.EXCEL_EXTENSION, '')))
-        en = parts[0]
-        version = '.'.join(parts[1:4])
+        version = '.'.join(parts[-3:])  # with xlsx extension
+        en = fn.replace('.' + version, '')  # strip version
         result = dict()
         result[self.HDR_VER] = version
         result[self.HDR_NAM] = en

@@ -13,21 +13,21 @@ The organisation that was responsible for a facility at some point in time.
  
 ## Table of AbstractFacilityOperator Properties (Version 1.0.0)
  
-Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
-FacilityOperatorID| |string|optional|Facility Operator ID|Internal, unique identifier for an item 'AbstractFacilityOperator'. This identifier is used by 'AbstractFacility.CurrentOperatorID' and 'AbstractFacility.InitialOperatorID'.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-FacilityOperatorOrganisationID &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Facility Operator Organisation Id|The company that currently operates, or previously operated the facility|<code>^[\w\-\.]+:master-data\/Organisation:.+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the facility operator becomes effective.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the facility operator is no longer in effect. If the operator is still effective, the 'TerminationDateTime' is left absent.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|FacilityOperatorID| |string|optional|Facility Operator ID|Internal, unique identifier for an item 'AbstractFacilityOperator'. This identifier is used by 'AbstractFacility.CurrentOperatorID' and 'AbstractFacility.InitialOperatorID'.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|FacilityOperatorOrganisationID &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Facility Operator Organisation Id|The company that currently operates, or previously operated the facility|<code>^[\w\-\.]+:master-data\/Organisation:.+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the facility operator becomes effective.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the facility operator is no longer in effect. If the operator is still effective, the 'TerminationDateTime' is left absent.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
 # AbstractFacilityOperator.1.0.0 Usage
 
-Usage Kind|Target Entity|Target Property|Cardinality
------|-----|-----|-----
-included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityOperator | many (as array)
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityOperator | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

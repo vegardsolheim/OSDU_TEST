@@ -13,30 +13,30 @@ A list of alternative names for an object.  The preferred name is in a separate,
  
 ## Table of AbstractAliasNames Properties (Version 1.0.0)
  
-Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
-AliasName| |string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-AliasNameTypeID &rarr; [AliasNameType](../reference-data/AliasNameType.1.0.0.md)| |string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\/AliasNameType:.+:[0-9]*$</code> &rarr; [AliasNameType](../reference-data/AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-DefinitionOrganisationID &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Definition Organisation Id|Organisation that provided the name (the source).|<code>^[\w\-\.]+:master-data\/Organisation:.+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-EffectiveDateTime| |string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-TerminationDateTime| |string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|AliasName| |string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|AliasNameTypeID &rarr; [AliasNameType](../reference-data/AliasNameType.1.0.0.md)| |string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\/AliasNameType:.+:[0-9]*$</code> &rarr; [AliasNameType](../reference-data/AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|DefinitionOrganisationID &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Definition Organisation Id|Organisation that provided the name (the source).|<code>^[\w\-\.]+:master-data\/Organisation:.+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|EffectiveDateTime| |string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|TerminationDateTime| |string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
 # AbstractAliasNames.1.0.0 Usage
 
-Usage Kind|Target Entity|Target Property|Cardinality
------|-----|-----|-----
-included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityNameAlias | many (as array)
-included by | [AbstractProject.1.0.0](AbstractProject.1.0.0.md) | ProjectNames | many (as array)
-included by | [AbstractReferenceType.1.0.0](AbstractReferenceType.1.0.0.md) | NameAlias | many (as array)
-included by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | BasinNameAlias | many (as array)
-included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | FieldNameAlias | many (as array)
-included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | GeoPoliticalEntityNameAlias | many (as array)
-included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | OrganisationNameAlias | many (as array)
-included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | PlayNameAlias | many (as array)
-included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | ProspectNameAlias | many (as array)
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityNameAlias | many (as array) |
+| included by | [AbstractProject.1.0.0](AbstractProject.1.0.0.md) | ProjectNames | many (as array) |
+| included by | [AbstractReferenceType.1.0.0](AbstractReferenceType.1.0.0.md) | NameAlias | many (as array) |
+| included by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | BasinNameAlias | many (as array) |
+| included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | FieldNameAlias | many (as array) |
+| included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | GeoPoliticalEntityNameAlias | many (as array) |
+| included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | OrganisationNameAlias | many (as array) |
+| included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | PlayNameAlias | many (as array) |
+| included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | ProspectNameAlias | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
