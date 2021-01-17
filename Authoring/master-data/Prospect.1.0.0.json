@@ -4,35 +4,40 @@
   "title": "Prospect",
   "description": "A named area or location, likely containing commercial deposits of a mineral, that is a candidate for extraction.  This normally means a candidate drilling location..",
   "type": "object",
-  "properties": {
-    "ProspectID": {
-      "description": "System generated unique identifier for a Prospect.",
-      "type": "string"
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
     },
-    "ProspectName": {
-      "description": "Preferred name for a Prospect, which may or may not coincide with a well or field.",
-      "type": "string"
-    },
-    "ProspectNameAlias": {
-      "description": "Set of alternative names for a Prospect.",
-      "type": "array",
-      "items": {
-        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
+    {
+      "ProspectID": {
+        "description": "System generated unique identifier for a Prospect.",
+        "type": "string"
+      },
+      "ProspectName": {
+        "description": "Preferred name for a Prospect, which may or may not coincide with a well or field.",
+        "type": "string"
+      },
+      "ProspectNameAlias": {
+        "description": "Set of alternative names for a Prospect.",
+        "type": "array",
+        "items": {
+          "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
+        }
+      },
+      "ProspectDescription": {
+        "description": "Textual description about a Prospect.",
+        "type": "string"
+      },
+      "EffectiveDate": {
+        "description": "Date when a Prospect goes into effect.",
+        "type": "string",
+        "format": "date-time"
+      },
+      "TerminationDate": {
+        "description": "Date when a Prospect is no longer in effect.",
+        "type": "string",
+        "format": "date-time"
       }
-    },
-    "ProspectDescription": {
-      "description": "Textual description about a Prospect.",
-      "type": "string"
-    },
-    "EffectiveDate": {
-      "description": "Date when a Prospect goes into effect.",
-      "type": "string",
-      "format": "date-time"
-    },
-    "TerminationDate": {
-      "description": "Date when a Prospect is no longer in effect.",
-      "type": "string",
-      "format": "date-time"
     }
-  }
+  ]
 }

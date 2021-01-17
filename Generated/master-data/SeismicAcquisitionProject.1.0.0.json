@@ -160,6 +160,9 @@
     "data": {
       "allOf": [
         {
+          "$ref": "../abstract/AbstractMaster.1.0.0.json"
+        },
+        {
           "$ref": "../abstract/AbstractProject.1.0.0.json"
         },
         {

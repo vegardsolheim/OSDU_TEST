@@ -37,9 +37,7 @@
   "source": "Example Data Source",
   "existenceKind": "namespace:reference-data/ExistenceKind:Prototype:",
   "data": {
-    "ProjectID": "Example ProjectID",
-    "ProjectName": "Example ProjectName",
-    "ProjectNames": [
+    "NameAliases": [
       {
         "AliasName": "Example AliasName",
         "AliasNameTypeID": "namespace:reference-data/AliasNameType:Regulatory Identifier:",
@@ -48,33 +46,10 @@
         "TerminationDateTime": "2020-02-13T09:13:15.55Z"
       }
     ],
-    "Purpose": "Example Purpose",
-    "ProjectBeginDate": "2020-02-13T09:13:15.55Z",
-    "ProjectEndDate": "2020-02-13T09:13:15.55Z",
-    "FundsAuthorization": [
+    "GeoContexts": [
       {
-        "AuthorizationID": "Example AuthorizationID",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "FundsAmount": "2020-02-13T09:13:15.55Z",
-        "CurrencyID": "namespace:reference-data/Currency:AFN:"
-      }
-    ],
-    "ContractIDs": [
-      "namespace:master-data/Agreement:SomeUniqueAgreementID:"
-    ],
-    "Operator": "namespace:master-data/Organisation:SomeUniqueOrganisationID:",
-    "Contractors": [
-      {
-        "ContractorOrganisationID": "namespace:master-data/Organisation:SomeUniqueOrganisationID:",
-        "ContractorCrew": "Example ContractorCrew",
-        "ContractorTypeID": "namespace:reference-data/ContractorType:Record:"
-      }
-    ],
-    "Personnel": [
-      {
-        "PersonName": "Example PersonName",
-        "CompanyOrganisationID": "namespace:master-data/Organisation:SomeUniqueOrganisationID:",
-        "ProjectRoleID": "namespace:reference-data/ProjectRole:ProjMgr:"
+        "BasinID": "namespace:master-data/Basin:SomeUniqueBasinID:",
+        "GeoTypeID": "namespace:reference-data/BasinType:SomeUniqueBasinTypeID:"
       }
     ],
     "SpatialLocation": {
@@ -166,10 +141,45 @@
       "SpatialParameterTypeID": "namespace:reference-data/SpatialParameterType:Outline:",
       "SpatialGeometryTypeID": "namespace:reference-data/SpatialGeometryType:Point:"
     },
-    "GeoContexts": [
+    "VersionCreationReason": "Example VersionCreationReason",
+    "ProjectID": "Example ProjectID",
+    "ProjectName": "Example ProjectName",
+    "ProjectNames": [
       {
-        "BasinID": "namespace:master-data/Basin:SomeUniqueBasinID:",
-        "GeoTypeID": "namespace:reference-data/BasinType:SomeUniqueBasinTypeID:"
+        "AliasName": "Example AliasName",
+        "AliasNameTypeID": "namespace:reference-data/AliasNameType:Regulatory Identifier:",
+        "DefinitionOrganisationID": "namespace:master-data/Organisation:SomeUniqueOrganisationID:",
+        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
+      }
+    ],
+    "Purpose": "Example Purpose",
+    "ProjectBeginDate": "2020-02-13T09:13:15.55Z",
+    "ProjectEndDate": "2020-02-13T09:13:15.55Z",
+    "FundsAuthorization": [
+      {
+        "AuthorizationID": "Example AuthorizationID",
+        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+        "FundsAmount": "2020-02-13T09:13:15.55Z",
+        "CurrencyID": "namespace:reference-data/Currency:AFN:"
+      }
+    ],
+    "ContractIDs": [
+      "namespace:master-data/Agreement:SomeUniqueAgreementID:"
+    ],
+    "Operator": "namespace:master-data/Organisation:SomeUniqueOrganisationID:",
+    "Contractors": [
+      {
+        "ContractorOrganisationID": "namespace:master-data/Organisation:SomeUniqueOrganisationID:",
+        "ContractorCrew": "Example ContractorCrew",
+        "ContractorTypeID": "namespace:reference-data/ContractorType:Record:"
+      }
+    ],
+    "Personnel": [
+      {
+        "PersonName": "Example PersonName",
+        "CompanyOrganisationID": "namespace:master-data/Organisation:SomeUniqueOrganisationID:",
+        "ProjectRoleID": "namespace:reference-data/ProjectRole:ProjMgr:"
       }
     ],
     "ProjectSpecification": [

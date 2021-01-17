@@ -22,8 +22,76 @@ class "SpatialParameterType" <<reference-data>>
    abstract class "AbstractAliasNames" <<abstract>>
    class "Organisation" <<master-data>>
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
-   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
+   abstract class "AbstractMaster" <<abstract>>
+   "Organisation" *-- "1" "AbstractMaster" : "allOf"
+   "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases"
+   abstract class "AbstractGeoContext" <<abstract>>
+   "AbstractMaster" *-- "*" "AbstractGeoContext" : "GeoContexts"
+   abstract class "AbstractGeoPoliticalContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
+   class "GeoPoliticalEntity" <<master-data>>
+   "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+   "GeoPoliticalEntity" *-- "1" "AbstractMaster" : "allOf"
+   abstract class "AbstractSpatialLocation" <<abstract>>
+   "AbstractMaster" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
+   class "QuantitativeAccuracyBand" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+   "QuantitativeAccuracyBand" *-- "1" "AbstractReferenceType" : "allOf"
    "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias"
+   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "AsIngestedCoordinates"
+   class "CoordinateReferenceSystem" <<reference-data>>
+   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
+   "CoordinateReferenceSystem" *-- "1" "AbstractReferenceType" : "allOf"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   class "CoordinateTransformation" <<reference-data>>
+   "CoordinateReferenceSystem" --> "1" "CoordinateTransformation" : "TransformationID"
+   "CoordinateTransformation" *-- "1" "AbstractReferenceType" : "allOf"
+   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations.TransformationID"
+   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   class "UnitOfMeasure" <<reference-data>>
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
+   "UnitOfMeasure" *-- "1" "AbstractReferenceType" : "allOf"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   "UnitQuantity" *-- "1" "AbstractReferenceType" : "allOf"
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
+   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
+   abstract class "AbstractFeatureCollection" <<abstract>>
+   "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
+   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+   abstract class "AbstractGeoBasinContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
+   class "Basin" <<master-data>>
+   "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
+   "Basin" *-- "1" "AbstractMaster" : "allOf"
+   "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAlias"
+   "Basin" --> "1" "Basin" : "ParentBasinID"
+   abstract class "AbstractGeoFieldContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
+   class "Field" <<master-data>>
+   "AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
+   "Field" *-- "1" "AbstractMaster" : "allOf"
+   "Field" *-- "*" "AbstractAliasNames" : "FieldNameAlias"
+   abstract class "AbstractGeoPlayContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoPlayContext" : "oneOf"
+   class "Play" <<master-data>>
+   "AbstractGeoPlayContext" --> "1" "Play" : "PlayID"
+   "Play" *-- "1" "AbstractMaster" : "allOf"
+   "Play" *-- "*" "AbstractAliasNames" : "PlayNameAlias"
+   abstract class "AbstractGeoProspectContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
+   class "Prospect" <<master-data>>
+   "AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
+   "Prospect" *-- "1" "AbstractMaster" : "allOf"
+   "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAlias"
+   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
    "SpatialParameterType" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

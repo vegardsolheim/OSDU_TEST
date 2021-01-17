@@ -809,10 +809,12 @@ class ExcelProposalParser(object):
         group_type = sheet_group_type.split('/')[0]
         sub_type = sheet_group_type.split('/')[-1]
         all_of = list()
-        if group_type == 'master-data' and sub_type == 'Facility':
-            all_of.append({Constants.D_REF: '../abstract/AbstractFacility.1.0.0.json'})
-        elif group_type == 'master-data' and sub_type == 'Project':
-            all_of.append({Constants.D_REF: '../abstract/AbstractProject.1.0.0.json'})
+        if group_type == 'master-data':
+            all_of.append({Constants.D_REF: '../abstract/AbstractMaster.1.0.0.json'})
+            if sub_type == 'Facility':
+                all_of.append({Constants.D_REF: '../abstract/AbstractFacility.1.0.0.json'})
+            elif sub_type == 'Project':
+                all_of.append({Constants.D_REF: '../abstract/AbstractProject.1.0.0.json'})
         elif group_type == 'reference-data':
             all_of.append({Constants.D_REF: '../abstract/AbstractReferenceType.1.0.0.json'})
         elif group_type == 'work-product-component':
