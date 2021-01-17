@@ -13,20 +13,20 @@ The life cycle status of a facility at some point in time.
  
 ## Table of AbstractFacilityState Properties (Version 1.0.0)
  
-Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
-EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the facility state becomes effective.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the facility state is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-FacilityStateTypeID &rarr; [FacilityStateType](../reference-data/FacilityStateType.1.0.0.md)| |string|optional|Facility State Type Id|The facility life cycle state from planning to abandonment.|<code>^[\w\-\.]+:reference-data\/FacilityStateType:.+:[0-9]*$</code> &rarr; [FacilityStateType](../reference-data/FacilityStateType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the facility state becomes effective.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the facility state is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|FacilityStateTypeID &rarr; [FacilityStateType](../reference-data/FacilityStateType.1.0.0.md)| |string|optional|Facility State Type Id|The facility life cycle state from planning to abandonment.|<code>^[\w\-\.]+:reference-data\/FacilityStateType:.+:[0-9]*$</code> &rarr; [FacilityStateType](../reference-data/FacilityStateType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
 # AbstractFacilityState.1.0.0 Usage
 
-Usage Kind|Target Entity|Target Property|Cardinality
------|-----|-----|-----
-included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityState | many (as array)
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityState | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
