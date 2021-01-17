@@ -83,19 +83,6 @@ Status: Authoring
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for EncodingFormatType.1.0.0
-
-
-Status: Authoring
-
-
-Name|AliasName|ID|Description|Code|AttributionAuthority
------|-----|-----|-----|-----|-----
-UTF-8|utf-8|UTF-8|UTF-8 is a variable-width character encoding used for electronic communication. Defined by the Unicode Standard, the name is derived from Unicode (or Universal Coded Character Set) Transformation Format – 8-bit.|UTF-8|Unicode Standard
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # EncodingFormatType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
