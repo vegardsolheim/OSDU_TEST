@@ -2074,12 +2074,9 @@ class OsduSchemaComposer(object):
             self.__add_resources()
             if group_type == 'work-product':
                 self.__customize_work_product()
-                self.__set_alternative_surrogate_key_pattern(self.schema)
             elif group_type == 'work-product-component':
                 self.__customize_work_product_component()
-                self.__set_alternative_surrogate_key_pattern(self.schema)
-            elif group_type == 'file':
-                self.__set_alternative_surrogate_key_pattern(self.schema)
+            self.__set_alternative_surrogate_key_pattern(self.schema)
             target = self.__create_authoring_manifest_record_path(self.entity_info)
             os.makedirs(os.path.dirname(target), exist_ok=True)
             Utility.save_json(self.schema, target)
