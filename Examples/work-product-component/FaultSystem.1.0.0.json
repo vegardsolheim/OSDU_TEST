@@ -46,9 +46,6 @@
     }
   ],
   "source": "Example Data Source",
-  "tags": {
-    "Label": "Label Value"
-  },
   "existenceKind": "namespace:reference-data/ExistenceKind:Prototype:",
   "data": {
     "Files": [

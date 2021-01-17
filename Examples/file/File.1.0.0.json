@@ -35,9 +35,6 @@
   },
   "meta": [],
   "source": "Example Data Source",
-  "tags": {
-    "Label": "Label Value"
-  },
   "existenceKind": "namespace:reference-data/ExistenceKind:Prototype:",
   "data": {
     "SchemaFormatTypeID": "namespace:reference-data/SchemaFormatType:SomeUniqueSchemaFormatTypeID:",
