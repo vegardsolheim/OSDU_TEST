@@ -13,24 +13,24 @@ Legal meta data like legal tags, relevant other countries, legal status. This st
  
 ## Table of Legal Meta Data Properties (Version 1.0.0)
  
-Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
-legaltags[]| |string|required|Legal Tags|The list of legal tags, which resolve to legal properties (like country of origin, export classification code, etc.) and rules with the help of the Compliance Service.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-otherRelevantDataCountries[]| |string|required|Other Relevant Data Countries|The list of other relevant data countries as an array of two-letter country codes, see https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2.|<code>^[A-Z]{2}$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-status| |string|optional|Legal Status|The legal status. Set by the system after evaluation against the compliance rules associated with the "legaltags" using the Compliance Service.|<code>^(compliant&#124;uncompliant)$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|legaltags[]| |string|required|Legal Tags|The list of legal tags, which resolve to legal properties (like country of origin, export classification code, etc.) and rules with the help of the Compliance Service.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|otherRelevantDataCountries[]| |string|required|Other Relevant Data Countries|The list of other relevant data countries as an array of two-letter country codes, see https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2.|<code>^[A-Z]{2}$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|status| |string|optional|Legal Status|The legal status. Set by the system after evaluation against the compliance rules associated with the "legaltags" using the Compliance Service.|<code>^(compliant&#124;uncompliant)$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
 # AbstractLegalTags.1.0.0 Usage
 
-Usage Kind|Target Entity|Target Property|Cardinality
------|-----|-----|-----
-included by | [GenericFile.1.0.0](../file/GenericFile.1.0.0.md) | legal | one
-included by | [GenericMasterData.1.0.0](../master-data/GenericMasterData.1.0.0.md) | legal | one
-included by | [GenericReferenceData.1.0.0](../reference-data/GenericReferenceData.1.0.0.md) | legal | one
-included by | [GenericWorkProduct.1.0.0](../work-product/GenericWorkProduct.1.0.0.md) | legal | one
-included by | [GenericWorkProductComponent.1.0.0](../work-product-component/GenericWorkProductComponent.1.0.0.md) | legal | one
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| included by | [GenericFile.1.0.0](../file/GenericFile.1.0.0.md) | legal | one |
+| included by | [GenericMasterData.1.0.0](../master-data/GenericMasterData.1.0.0.md) | legal | one |
+| included by | [GenericReferenceData.1.0.0](../reference-data/GenericReferenceData.1.0.0.md) | legal | one |
+| included by | [GenericWorkProduct.1.0.0](../work-product/GenericWorkProduct.1.0.0.md) | legal | one |
+| included by | [GenericWorkProductComponent.1.0.0](../work-product-component/GenericWorkProductComponent.1.0.0.md) | legal | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

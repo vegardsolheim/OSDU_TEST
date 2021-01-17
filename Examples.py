@@ -316,10 +316,11 @@ class ExampleGenerator(object):
 
     def __adjust_kind(self, example: dict):
         entity = self.__schema_id.split(os.path.sep)[-1]
-        version = entity.split('.')
-        if len(version) >= 4:
+        parts = entity.split('.')
+        if len(parts) >= 4:
+            sem_version = '.'.join(parts[-4:-1])  # .json removed
             kind_parts = example[Constants.SYS_KIND].split(':')
-            kind_parts[-1] = '.'.join(version[1:4])
+            kind_parts[-1] = sem_version
             example[Constants.SYS_KIND] = ':'.join(kind_parts)
 
     def de_schema(self):
@@ -687,8 +688,11 @@ class ExampleGenerator(object):
             item['subSchema'] = self.sub_schema_stack[len(self.sub_schema_stack) - 1]
         self.all_properties.append(item)
 
-    def __merge_example(self, example: dict, key_string: str, value, v_type=''):
+    def __merge_example(self, example: dict, key_string: str, in_value, v_type=''):
         self.__make_de_schema(v_type, key_string)
+        value = in_value
+        if v_type is not None and v_type == 'string' and not isinstance(in_value, list):
+            value = str(in_value)
         d = example
         keys = key_string.split('.')
         for i in range(1, len(keys)):
