@@ -467,6 +467,7 @@ class Report(object):
     RV_COLUMNS = ['Name', 'Code', 'Description', 'Authority', 'Publication']
     CONTEXT = ''
     NA = 'n/a'
+    COL_SEP = '|'
 
     def __init__(self, entity: str, dependencies: dict, workbook_reader: ReferenceValueWorkbookReader,
                  generate_review_proposal: str, suppressed_items: list):
@@ -532,7 +533,7 @@ class Report(object):
                 self.__back_to_overview(lines)
                 lines.append('\n## Table of {} Data Properties (Version {})\n'.format(title, version))
                 self.__add_table_header(lines, Report.COLUMN_HS)
-            lines.append('|'.join(parts))
+            lines.append(self.COL_SEP + self.COL_SEP.join(parts) + self.COL_SEP)
             prev = cum_name
 
         self.__reference_values(lines)
@@ -638,11 +639,11 @@ class Report(object):
 
     @staticmethod
     def __add_table_header(lines, headers):
-        lines.append('|'.join(headers))
+        lines.append(Report.COL_SEP + Report.COL_SEP.join(headers) + Report.COL_SEP)
         sep = ['-----']
         for _ in range(1, len(headers)):
             sep.append(sep[0])
-        lines.append('|'.join(sep))
+        lines.append(Report.COL_SEP + Report.COL_SEP.join(sep) + Report.COL_SEP)
 
     def __reference_values(self, lines: list):
         self.workbook_reader.read_by_entity_name(self.entity)
@@ -680,7 +681,7 @@ class Report(object):
                 what = 'many (as array)'
             else:
                 what = 'one'
-            lines.append('{} | [{}]({}) | {} | {}'.format(how, other_entity, rel_path, name, what))
+            lines.append('| {} | [{}]({}) | {} | {} |'.format(how, other_entity, rel_path, name, what))
 
     def __usage_table_header(self, lines: list):
         self.__back_to_overview(lines)
