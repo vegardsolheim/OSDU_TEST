@@ -11,7 +11,7 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^(surrogate-key:.+|[\\w\\-\\.]+:work-product\\/GenericWorkProduct:.+)$",
+      "pattern": "^(surrogate-key:.+|[\\w\\-\\.]+:work-product\\/[\\w\\-\\.]+:.+)$",
       "example": "namespace:work-product/GenericWorkProduct:7f718b23-9dde-5ed7-b773-b4818a852690"
     },
     "kind": {

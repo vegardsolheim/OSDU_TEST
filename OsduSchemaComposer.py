@@ -1062,14 +1062,19 @@ class ProposalRecord(object):
                 self.__add_nested_structure(excel_proposal_parser, prp_dict, True)
             else:
                 if self.type == Constants.ARRAY:
-                    if self.referenced_obj in ExcelProposalParser.PRIMITIVES:
-                        prp_dict[Constants.ITEMS] = {Constants.TYPE: self.referenced_obj}
-                    else:
-                        prp_dict[Constants.ITEMS] = {}
-                        self.create_pattern_or_dollar_ref(schema=prp_dict[Constants.ITEMS])
+                    self.__add_array_items(prp_dict)
                 else:
                     self.create_pattern_or_dollar_ref(schema=prp_dict)
             return self.required
+
+    def __add_array_items(self, prp_dict: dict):
+        if self.referenced_obj in ExcelProposalParser.PRIMITIVES:
+            prp_dict[Constants.ITEMS] = {Constants.TYPE: self.referenced_obj}
+        else:
+            prp_dict[Constants.ITEMS] = {}
+            self.create_pattern_or_dollar_ref(schema=prp_dict[Constants.ITEMS])
+            if len(prp_dict[Constants.ITEMS]) == 0:
+                prp_dict[Constants.ITEMS] = {Constants.TYPE: self.format}
 
     def __add_nested_structure(self, excel_proposal_parser: ExcelProposalParser, prp_dict: dict, is_all_of=False):
         target = prp_dict
@@ -2077,6 +2082,9 @@ class OsduSchemaComposer(object):
             elif group_type == 'work-product-component':
                 self.__customize_work_product_component()
             self.__set_alternative_surrogate_key_pattern(self.schema)
+            pattern = self.schema[Constants.PROPERTIES][Constants.SYS_ID][Constants.PATTERN]
+            pattern = pattern.replace(self.entity_info.entity_type, Constants.ANY_ENTITY_PATTERN)
+            self.schema[Constants.PROPERTIES][Constants.SYS_ID][Constants.PATTERN] = pattern
             target = self.__create_authoring_manifest_record_path(self.entity_info)
             os.makedirs(os.path.dirname(target), exist_ok=True)
             Utility.save_json(self.schema, target)

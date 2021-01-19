@@ -163,34 +163,37 @@
           "$ref": "../abstract/AbstractMaster.1.0.0.json"
         },
         {
-          "PlayID": {
-            "description": "System generated unique identifier for a Play.",
-            "type": "string"
-          },
-          "PlayName": {
-            "description": "Preferred name for a Play.",
-            "type": "string"
-          },
-          "PlayNameAlias": {
-            "description": "Set of alternative names for a Play.",
-            "type": "array",
-            "items": {
-              "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
+          "type": "object",
+          "properties": {
+            "PlayID": {
+              "description": "System generated unique identifier for a Play.",
+              "type": "string"
+            },
+            "PlayName": {
+              "description": "Preferred name for a Play.",
+              "type": "string"
+            },
+            "PlayNameAlias": {
+              "description": "Set of alternative names for a Play.",
+              "type": "array",
+              "items": {
+                "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
+              }
+            },
+            "PlayDescription": {
+              "description": "Textual description about a Play.",
+              "type": "string"
+            },
+            "EffectiveDate": {
+              "description": "Date when a Play goes into effect.",
+              "type": "string",
+              "format": "date-time"
+            },
+            "TerminationDate": {
+              "description": "Date when a Play is no longer in effect.",
+              "type": "string",
+              "format": "date-time"
             }
-          },
-          "PlayDescription": {
-            "description": "Textual description about a Play.",
-            "type": "string"
-          },
-          "EffectiveDate": {
-            "description": "Date when a Play goes into effect.",
-            "type": "string",
-            "format": "date-time"
-          },
-          "TerminationDate": {
-            "description": "Date when a Play is no longer in effect.",
-            "type": "string",
-            "format": "date-time"
           }
         },
         {

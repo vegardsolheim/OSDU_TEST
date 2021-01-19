@@ -10,7 +10,7 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^(surrogate-key:.+|[\\w\\-\\.]+:file\\/GenericFile:.+)$",
+      "pattern": "^(surrogate-key:.+|[\\w\\-\\.]+:file\\/[\\w\\-\\.]+:.+)$",
       "example": "namespace:file/GenericFile:4deb54fc-0350-5443-8e67-80bbb688a4dd"
     },
     "kind": {
