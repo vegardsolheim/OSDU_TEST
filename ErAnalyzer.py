@@ -186,7 +186,8 @@ class ErAnalyzer(object):
                 name = abstraction.get('name', 'No name')
                 cd = 'abstract class "{}" <<{}>>'.format(prefix + name, name)
                 lines.append('{}'.format(cd))
-                cd = '"{}" <|-- "{}"'.format(prefix + name, entity_name)
+                # swap . with : to prevent hiccups in puml
+                cd = '"{}" <|-- "{}"'.format(prefix + name, self.__swap_dots_remove_version_no(entity_name))
                 lines.append('{}'.format(cd))
         lines.append('{}'.format(class_def))
         return lines
@@ -285,6 +286,8 @@ class ErAnalyzer(object):
             relation = relation.split('.')[0]
         if cardinality is not None:
             crd = '"{}"'.format(cardinality)
+        entity = ErAnalyzer.__swap_dots_remove_version_no(entity)  # swap . with : to prevent hiccups in puml
+        # relationship name can stay as is
         return '   "{}" {} {} "{}" : "{}"'.format(entity, arrow, crd, relation, name)
 
     @staticmethod
@@ -293,7 +296,7 @@ class ErAnalyzer(object):
             group_type = ErAnalyzer.__get_group_type(name)
         if group_type == Constants.COLLECTION_PATTERN:
             group_type = 'work-product-{component}'
-        entity = name.split('.')[0]
+        entity = ErAnalyzer.__swap_dots_remove_version_no(name)  # swap . with : to prevent hiccups in puml
         prefix = '   '
         if main_class:
             prefix = ''
@@ -303,6 +306,15 @@ class ErAnalyzer(object):
         if entity == Constants.ANY_OBJECT:
             entity = '{}/{}'.format(group_type, entity)
         return '{}class "{}" <<{}>>'.format(prefix, entity, stereotype), entity
+
+    @staticmethod
+    def __swap_dots_remove_version_no(name: str) -> str:
+        parts = name.split('.')
+        if len(parts) >= 4:
+            name = ':'.join(parts[:len(parts)-3])
+        else:
+            name = ':'.join(parts)
+        return name
 
     @staticmethod
     def __get_group_type(entity):
