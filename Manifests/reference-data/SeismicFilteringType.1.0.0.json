@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Low Cut",
         "ID": "Low Cut",
-        "Code": "Low Cut"
+        "Code": "Low Cut",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "High Cut",
         "ID": "High Cut",
-        "Code": "High Cut"
+        "Code": "High Cut",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -72,11 +72,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Spiking Deconvolution",
         "ID": "Spiking Deconvolution",
-        "Code": "Spiking Deconvolution"
+        "Code": "Spiking Deconvolution",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -98,11 +98,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Multiple Elimination",
         "ID": "Multiple Elimination",
-        "Code": "Multiple Elimination"
+        "Code": "Multiple Elimination",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -124,11 +124,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Notch",
         "ID": "Notch",
-        "Code": "Notch"
+        "Code": "Notch",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -150,11 +150,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Predictive Deconvolution",
         "ID": "Predictive Deconvolution",
-        "Code": "Predictive Deconvolution"
+        "Code": "Predictive Deconvolution",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -176,11 +176,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Wiener",
         "ID": "Wiener",
-        "Code": "Wiener"
+        "Code": "Wiener",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -202,11 +202,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Maximum Entropy",
         "ID": "Maximum Entropy",
-        "Code": "Maximum Entropy"
+        "Code": "Maximum Entropy",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -228,11 +228,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Minimum Entropy",
         "ID": "Minimum Entropy",
-        "Code": "Minimum Entropy"
+        "Code": "Minimum Entropy",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -254,11 +254,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "F-K",
         "ID": "F-K",
-        "Code": "F-K"
+        "Code": "F-K",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -280,11 +280,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Tau-P",
         "ID": "Tau-P",
-        "Code": "Tau-P"
+        "Code": "Tau-P",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -306,11 +306,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "K-L",
         "ID": "K-L",
-        "Code": "K-L"
+        "Code": "K-L",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -332,11 +332,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Bandpass",
         "ID": "Bandpass",
-        "Code": "Bandpass"
+        "Code": "Bandpass",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

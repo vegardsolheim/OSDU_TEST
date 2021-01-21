@@ -20,13 +20,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Organisation Unit",
         "Description": "Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit). ",
         "AttributionAuthority": "OSDU",
         "ID": "Organisation Unit",
-        "Code": "Organisation Unit"
+        "Code": "Organisation Unit",
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -48,13 +48,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Government Agency",
         "Description": "An organization performing an official governmental function. \u00a0",
         "AttributionAuthority": "OSDU",
         "ID": "Government Agency",
-        "Code": "Government Agency"
+        "Code": "Government Agency",
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -76,13 +76,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Academic Institution",
         "Description": "Institution of higher learning.",
         "AttributionAuthority": "OSDU",
         "ID": "Academic Institution",
-        "Code": "Academic Institution"
+        "Code": "Academic Institution",
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -104,13 +104,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Industry Organization",
         "Description": "Association of industry companies for benefit of common good.",
         "AttributionAuthority": "OSDU",
         "ID": "Industry Organization",
-        "Code": "Industry Organization"
+        "Code": "Industry Organization",
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -132,13 +132,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Non-governmental Organization",
         "Description": "Not-for-profit private agency.",
         "AttributionAuthority": "OSDU",
         "ID": "Non-governmental Organization",
-        "Code": "Non-governmental Organization"
+        "Code": "Non-governmental Organization",
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

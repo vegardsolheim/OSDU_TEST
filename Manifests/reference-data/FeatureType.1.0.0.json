@@ -20,12 +20,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Base",
         "AttributionAuthority": "OSDU",
         "ID": "Base",
-        "Code": "Base"
+        "Code": "Base",
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -47,12 +47,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Top",
         "AttributionAuthority": "OSDU",
         "ID": "Top",
-        "Code": "Top"
+        "Code": "Top",
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -74,12 +74,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Fault",
         "AttributionAuthority": "OSDU",
         "ID": "Fault",
-        "Code": "Fault"
+        "Code": "Fault",
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -101,12 +101,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "SeaFloor",
         "AttributionAuthority": "OSDU",
         "ID": "SeaFloor",
-        "Code": "SeaFloor"
+        "Code": "SeaFloor",
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -128,12 +128,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Oil/water contact",
         "AttributionAuthority": "OSDU",
         "ID": "Oil/water contact",
-        "Code": "Oil/water contact"
+        "Code": "Oil/water contact",
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -155,12 +155,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Gas/Water Contact",
         "AttributionAuthority": "OSDU",
         "ID": "Gas/Water Contact",
-        "Code": "Gas/Water Contact"
+        "Code": "Gas/Water Contact",
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -182,12 +182,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Gas/Oil Contact",
         "AttributionAuthority": "OSDU",
         "ID": "Gas/Oil Contact",
-        "Code": "Gas/Oil Contact"
+        "Code": "Gas/Oil Contact",
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

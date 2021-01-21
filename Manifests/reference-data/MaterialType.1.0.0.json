@@ -20,13 +20,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "STEEL",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "STEEL",
-        "Code": "STEEL"
+        "Code": "STEEL",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -48,13 +48,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "BRASS",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "BRASS",
-        "Code": "BRASS"
+        "Code": "BRASS",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -76,13 +76,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "MONEL",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "MONEL",
-        "Code": "MONEL"
+        "Code": "MONEL",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -104,13 +104,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "STAINLESS STEEL",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "STAINLESS STEEL",
-        "Code": "STAINLESS STEEL"
+        "Code": "STAINLESS STEEL",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -132,13 +132,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "2535 25Cr32Ni3Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "2535 25Cr32Ni3Mo",
-        "Code": "2535 25Cr32Ni3Mo"
+        "Code": "2535 25Cr32Ni3Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -160,13 +160,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Super 13Cr5Ni1Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "Super 13Cr5Ni1Mo",
-        "Code": "Super 13Cr5Ni1Mo"
+        "Code": "Super 13Cr5Ni1Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -188,13 +188,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "9Cr L80, Casing & Tubing",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "9Cr L80, Casing & Tubing",
-        "Code": "9Cr L80, Casing & Tubing"
+        "Code": "9Cr L80, Casing & Tubing",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -216,13 +216,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Steel, Drill Collar",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "Steel, Drill Collar",
-        "Code": "Steel, Drill Collar"
+        "Code": "Steel, Drill Collar",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -244,13 +244,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Super 13Cr4Ni1Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "Super 13Cr4Ni1Mo",
-        "Code": "Super 13Cr4Ni1Mo"
+        "Code": "Super 13Cr4Ni1Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -272,13 +272,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Alloy 25, Drill Collar",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "Alloy 25, Drill Collar",
-        "Code": "Alloy 25, Drill Collar"
+        "Code": "Alloy 25, Drill Collar",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -300,13 +300,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Alloy 28 27Cr31Ni4Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "Alloy 28 27Cr31Ni4Mo",
-        "Code": "Alloy 28 27Cr31Ni4Mo"
+        "Code": "Alloy 28 27Cr31Ni4Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -328,13 +328,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "13Cr1Ni",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "13Cr1Ni",
-        "Code": "13Cr1Ni"
+        "Code": "13Cr1Ni",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -356,13 +356,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Super Duplex 26Cr6Ni3Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "Super Duplex 26Cr6Ni3Mo",
-        "Code": "Super Duplex 26Cr6Ni3Mo"
+        "Code": "Super Duplex 26Cr6Ni3Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -384,13 +384,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Super Duplex 25Cr7Ni4Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "Super Duplex 25Cr7Ni4Mo",
-        "Code": "Super Duplex 25Cr7Ni4Mo"
+        "Code": "Super Duplex 25Cr7Ni4Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -412,13 +412,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Steel, Line Pipe ASTM",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "Steel, Line Pipe ASTM",
-        "Code": "Steel, Line Pipe ASTM"
+        "Code": "Steel, Line Pipe ASTM",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -440,13 +440,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Steel, Casing & Tubing",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "Steel, Casing & Tubing",
-        "Code": "Steel, Casing & Tubing"
+        "Code": "Steel, Casing & Tubing",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -468,13 +468,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Steel, Drill Pipe",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "Steel, Drill Pipe",
-        "Code": "Steel, Drill Pipe"
+        "Code": "Steel, Drill Pipe",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -496,13 +496,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Steel, Line Pipe",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "Steel, Line Pipe",
-        "Code": "Steel, Line Pipe"
+        "Code": "Steel, Line Pipe",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -524,13 +524,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Steel, Coiled Tubing",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "Steel, Coiled Tubing",
-        "Code": "Steel, Coiled Tubing"
+        "Code": "Steel, Coiled Tubing",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -552,13 +552,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "15-15LC, Drill Collar",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "15-15LC, Drill Collar",
-        "Code": "15-15LC, Drill Collar"
+        "Code": "15-15LC, Drill Collar",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -580,13 +580,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "15-15LC,",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "15-15LC,",
-        "Code": "15-15LC,"
+        "Code": "15-15LC,",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -608,13 +608,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "CRA C-276 15Cr60Ni16Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "CRA C-276 15Cr60Ni16Mo",
-        "Code": "CRA C-276 15Cr60Ni16Mo"
+        "Code": "CRA C-276 15Cr60Ni16Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -636,13 +636,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "13Cr L80, Casing & Tubing",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "13Cr L80, Casing & Tubing",
-        "Code": "13Cr L80, Casing & Tubing"
+        "Code": "13Cr L80, Casing & Tubing",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -664,13 +664,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Steel, Low Alloy Steel",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "Steel, Low Alloy Steel",
-        "Code": "Steel, Low Alloy Steel"
+        "Code": "Steel, Low Alloy Steel",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -692,13 +692,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "13Cr",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "13Cr",
-        "Code": "13Cr"
+        "Code": "13Cr",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -720,13 +720,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Duplex 25Cr7Ni3Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "Duplex 25Cr7Ni3Mo",
-        "Code": "Duplex 25Cr7Ni3Mo"
+        "Code": "Duplex 25Cr7Ni3Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -748,13 +748,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Super 13Cr5Ni2Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "Super 13Cr5Ni2Mo",
-        "Code": "Super 13Cr5Ni2Mo"
+        "Code": "Super 13Cr5Ni2Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -776,13 +776,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Super 13Cr5Ni3Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "Super 13Cr5Ni3Mo",
-        "Code": "Super 13Cr5Ni3Mo"
+        "Code": "Super 13Cr5Ni3Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -804,13 +804,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Duplex 22Cr5Ni3Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "Duplex 22Cr5Ni3Mo",
-        "Code": "Duplex 22Cr5Ni3Mo"
+        "Code": "Duplex 22Cr5Ni3Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -832,13 +832,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "2035 22Cr35Ni4Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "2035 22Cr35Ni4Mo",
-        "Code": "2035 22Cr35Ni4Mo"
+        "Code": "2035 22Cr35Ni4Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -860,13 +860,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "2550 25Cr50Ni6Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "2550 25Cr50Ni6Mo",
-        "Code": "2550 25Cr50Ni6Mo"
+        "Code": "2550 25Cr50Ni6Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -888,13 +888,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "825 21Cr42Ni3Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "825 21Cr42Ni3Mo",
-        "Code": "825 21Cr42Ni3Mo"
+        "Code": "825 21Cr42Ni3Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -916,13 +916,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "G3 22Cr50Ni7Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "G3 22Cr50Ni7Mo",
-        "Code": "G3 22Cr50Ni7Mo"
+        "Code": "G3 22Cr50Ni7Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -944,13 +944,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "9Cr1Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "9Cr1Mo",
-        "Code": "9Cr1Mo"
+        "Code": "9Cr1Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -972,13 +972,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "CS",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "CS",
-        "Code": "CS"
+        "Code": "CS",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -1000,13 +1000,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "SST",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "SST",
-        "Code": "SST"
+        "Code": "SST",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -1028,13 +1028,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "718",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "718",
-        "Code": "718"
+        "Code": "718",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -1056,13 +1056,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "925",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "925",
-        "Code": "925"
+        "Code": "925",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -1084,13 +1084,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "17-4 PH",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "17-4 PH",
-        "Code": "17-4 PH"
+        "Code": "17-4 PH",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -1112,13 +1112,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "4140",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "4140",
-        "Code": "4140"
+        "Code": "4140",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -1140,13 +1140,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "42Cr4Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "42Cr4Mo",
-        "Code": "42Cr4Mo"
+        "Code": "42Cr4Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -1168,13 +1168,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "4140-110",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponent Value",
         "ID": "4140-110",
-        "Code": "4140-110"
+        "Code": "4140-110",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
       }
     }
   ]

@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Isotropic",
         "ID": "Isotropic",
-        "Code": "Isotropic"
+        "Code": "Isotropic",
+        "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "VTI",
         "ID": "VTI",
-        "Code": "VTI"
+        "Code": "VTI",
+        "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -72,11 +72,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "HTI",
         "ID": "HTI",
-        "Code": "HTI"
+        "Code": "HTI",
+        "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -98,11 +98,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "TTI",
         "ID": "TTI",
-        "Code": "TTI"
+        "Code": "TTI",
+        "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -124,11 +124,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Orthorhombic",
         "ID": "Orthorhombic",
-        "Code": "Orthorhombic"
+        "Code": "Orthorhombic",
+        "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

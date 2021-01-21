@@ -20,7 +20,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "If the well status indicates production, the on-production date must not be null",
         "Description": "If a well or wellbore has reported production, there must be a date for the start of this production",
@@ -31,7 +30,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "5",
         "ID": "If the well status indicates production, the on-production date must not be null",
-        "Code": "If the well status indicates production, the on-production date must not be null"
+        "Code": "If the well status indicates production, the on-production date must not be null",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -53,7 +53,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "If a well has a status of completed, the completion date must not be null",
         "Description": "A completion date is necessary information for any completed well",
@@ -64,7 +63,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "53",
         "ID": "If a well has a status of completed, the completion date must not be null",
-        "Code": "If a well has a status of completed, the completion date must not be null"
+        "Code": "If a well has a status of completed, the completion date must not be null",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -86,7 +86,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "The geopolitical context for a facility must not be null.",
         "Description": "The name or code for administrative (country), licensing, surveying, or operating area must be populated for any facility.",
@@ -97,7 +96,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "60",
         "ID": "The geopolitical context for a facility must not be null.",
-        "Code": "The geopolitical context for a facility must not be null."
+        "Code": "The geopolitical context for a facility must not be null.",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -119,7 +119,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Total Depth must be a positive number greater than zero and less than 50,000 feet or 15240 meters. ",
         "Description": "Ensure that well total depth is not a negative number and falls within generally agreed upon maximum depth based on technology",
@@ -130,7 +129,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "66",
         "ID": "Total Depth must be a positive number greater than zero and less than 50,000 feet or 15240 meters.",
-        "Code": "Total Depth must be a positive number greater than zero and less than 50,000 feet or 15240 meters. "
+        "Code": "Total Depth must be a positive number greater than zero and less than 50,000 feet or 15240 meters. ",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -152,7 +152,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "The drilling floor elevation for an offshore well should be between 1 and 40 m.",
         "Description": "The drilling floor elevation for an offshore well should be between 1 and 40 m.",
@@ -163,7 +162,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "76",
         "ID": "The drilling floor elevation for an offshore well should be between 1 and 40 m.",
-        "Code": "The drilling floor elevation for an offshore well should be between 1 and 40 m."
+        "Code": "The drilling floor elevation for an offshore well should be between 1 and 40 m.",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -185,7 +185,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "PPDM",
         "Description": "ppdm but adjust height",
@@ -195,7 +194,8 @@
         "DataRuleStatement": "VerticalMeasurement for a wellbore must be less than 3000 meters if OperatingEnvironment indicates onshore and VerticalMeasurementType is Derrick Floor, Kelly Bushing, or Rotary Table",
         "DataRuleStatus": "Preliminary",
         "ID": "PPDM",
-        "Code": "PPDM"
+        "Code": "PPDM",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -217,7 +217,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "The basin name or code for a well should not be null.",
         "Description": "The name or code for a geologic basin is useful information for any well",
@@ -228,7 +227,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "92",
         "ID": "The basin name or code for a well should not be null.",
-        "Code": "The basin name or code for a well should not be null."
+        "Code": "The basin name or code for a well should not be null.",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -250,7 +250,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "The ground elevation must be less than the kelly bushing elevation (KB).",
         "Description": "The kelly bushing (KB) is a part of the drilling rig and therefore is always above the ground surface.",
@@ -261,7 +260,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "95",
         "ID": "The ground elevation must be less than the kelly bushing elevation (KB).",
-        "Code": "The ground elevation must be less than the kelly bushing elevation (KB)."
+        "Code": "The ground elevation must be less than the kelly bushing elevation (KB).",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -283,7 +283,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Ground elevation should be less than 2000 m. Remark: Make it a bigger number, to be on the safe side",
         "Description": "The elevation must be reasonable for the well's geographic locality",
@@ -294,7 +293,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "100",
         "ID": "Ground elevation should be less than 2000 m. Remark",
-        "Code": "Ground elevation should be less than 2000 m. Remark: Make it a bigger number, to be on the safe side"
+        "Code": "Ground elevation should be less than 2000 m. Remark: Make it a bigger number, to be on the safe side",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -316,7 +316,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Well location type should not be null. Remark: with enum = INFORMATION",
         "Description": "A location associated with a well could be any point in 3D space, on the surface or in the subsurface. The geographic coordinates or other survey information for a well should be explicitly connected to a type of location e.g. well origin, subsea slot.",
@@ -327,7 +326,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "117",
         "ID": "Well location type should not be null. Remark",
-        "Code": "Well location type should not be null. Remark: with enum = INFORMATION"
+        "Code": "Well location type should not be null. Remark: with enum = INFORMATION",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -349,7 +349,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Well profile type should not be null. Remark: with enum = INFORMATION",
         "Description": "The well profile described the general construction of a well or wellbore, e.g. vertical, deviated, horizontal",
@@ -360,7 +359,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "127",
         "ID": "Well profile type should not be null. Remark",
-        "Code": "Well profile type should not be null. Remark: with enum = INFORMATION"
+        "Code": "Well profile type should not be null. Remark: with enum = INFORMATION",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -382,7 +382,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "The well spud date should be later than year 1900.",
         "Description": "This is a simple test for to check for an obvious error in date format or range. It is a range validity rule. A date before 1859 is probably a data entry error or a date format error. The rule can be adapted to a specific region where the date of the earliest well is known, e.g. Ohio 1859, Norway 1966.",
@@ -393,7 +392,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "145",
         "ID": "The well spud date should be later than year 1900.",
-        "Code": "The well spud date should be later than year 1900."
+        "Code": "The well spud date should be later than year 1900.",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -415,7 +415,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Spud date must be less than current date",
         "Description": "The start of drilling (spud) is always a past event, unless predicted at the planning stage",
@@ -426,7 +425,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "146",
         "ID": "Spud date must be less than current date",
-        "Code": "Spud date must be less than current date"
+        "Code": "Spud date must be less than current date",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -448,7 +448,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Spud date must be less than rig release date.",
         "Description": "The rule checks for the logical sequence of dates. The drilling rig cannot be released until after drilling has started (spud.)",
@@ -459,7 +458,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "151",
         "ID": "Spud date must be less than rig release date.",
-        "Code": "Spud date must be less than rig release date."
+        "Code": "Spud date must be less than rig release date.",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -481,7 +481,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Well final drill date should be greater than 1900",
         "Description": "A date that is too old is an indicator of bad data. The date should be adjusted to the locality of interest",
@@ -492,7 +491,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "183",
         "ID": "Well final drill date should be greater than 1900",
-        "Code": "Well final drill date should be greater than 1900"
+        "Code": "Well final drill date should be greater than 1900",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -514,7 +514,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Well name should not be null",
         "Description": "Most wells are labelled with a name even if they also have other identifiers",
@@ -525,7 +524,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "188",
         "ID": "Well name should not be null",
-        "Code": "Well name should not be null"
+        "Code": "Well name should not be null",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -547,7 +547,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "The name of the company that conducted a seismic survey should not be null",
         "Description": "The company that acquired the seismic data in the field is valuable information",
@@ -558,7 +557,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "27",
         "ID": "The name of the company that conducted a seismic survey should not be null",
-        "Code": "The name of the company that conducted a seismic survey should not be null"
+        "Code": "The name of the company that conducted a seismic survey should not be null",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -580,7 +580,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "The seismic survey client company should not be null",
         "Description": "The company that contracted for the seismic survey is valuable information",
@@ -591,7 +590,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "28",
         "ID": "The seismic survey client company should not be null",
-        "Code": "The seismic survey client company should not be null"
+        "Code": "The seismic survey client company should not be null",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -613,7 +613,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "Seismic acquisition start date is less than completed date",
         "Description": "As in all date pairs, the start date is less than the end date",
@@ -624,7 +623,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "904",
         "ID": "Seismic acquisition start date is less than completed date",
-        "Code": "Seismic acquisition start date is less than completed date"
+        "Code": "Seismic acquisition start date is less than completed date",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -646,7 +646,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "For a group of seismic points, the datum to which the elevations or depths have been referenced should be recorded.",
         "Description": "Seismic point groups should have the reference datum specified.",
@@ -657,7 +656,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "1852",
         "ID": "For a group of seismic points, the datum to which the elevations or depths have been referenced should be recorded.",
-        "Code": "For a group of seismic points, the datum to which the elevations or depths have been referenced should be recorded."
+        "Code": "For a group of seismic points, the datum to which the elevations or depths have been referenced should be recorded.",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -679,7 +679,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "In defining a seismic bin grid each corner must have a latitude and a longitude",
         "Description": "As a minimum set of spatial information about a geographic area, the key locations should be reported. A rectangular bin grid can be defined by 3 corners. The details of the shape and extent may be stored elsewhere.",
@@ -690,7 +689,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "2357",
         "ID": "In defining a seismic bin grid each corner must have a latitude and a longitude",
-        "Code": "In defining a seismic bin grid each corner must have a latitude and a longitude"
+        "Code": "In defining a seismic bin grid each corner must have a latitude and a longitude",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -712,7 +712,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "The end time of a seismic activity must have the time zone.",
         "Description": "Clock time can be wrong or uncertain without the time zone.",
@@ -723,7 +722,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "2421",
         "ID": "The end time of a seismic activity must have the time zone.",
-        "Code": "The end time of a seismic activity must have the time zone."
+        "Code": "The end time of a seismic activity must have the time zone.",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -745,7 +745,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "The inline minimum number for a seismic bin grid is less than the inline maximum number",
         "Description": "For any value tracked, the minimum should be less than the average which is less than the maximum",
@@ -756,7 +755,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "2618",
         "ID": "The inline minimum number for a seismic bin grid is less than the inline maximum number",
-        "Code": "The inline minimum number for a seismic bin grid is less than the inline maximum number"
+        "Code": "The inline minimum number for a seismic bin grid is less than the inline maximum number",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     },
     {
@@ -778,7 +778,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8.",
       "data": {
         "Name": "A seismic bin grid angle of rotation is less than 360 degrees.",
         "Description": "The bin grid orientation can be related to the map grid North by the clockwise rotation of the J axis.",
@@ -789,7 +788,8 @@
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "3052",
         "ID": "A seismic bin grid angle of rotation is less than 360 degrees.",
-        "Code": "A seismic bin grid angle of rotation is less than 360 degrees."
+        "Code": "A seismic bin grid angle of rotation is less than 360 degrees.",
+        "Source": "Workbook Authoring/QualityDataRule.1.0.0.xlsx; commit SHA 87901df8."
       }
     }
   ]

@@ -20,13 +20,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Eaton",
         "Description": "PPFG curve computed based on an Eaton calibrated model ",
         "AttributionAuthority": "OSDU",
         "ID": "Eaton",
-        "Code": "Eaton"
+        "Code": "Eaton",
+        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -48,13 +48,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Bowers",
         "Description": "PPFG curve computed based on a Bowers calibrated model ",
         "AttributionAuthority": "OSDU",
         "ID": "Bowers",
-        "Code": "Bowers"
+        "Code": "Bowers",
+        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -76,13 +76,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Equivalent Depth",
         "Description": "PPFG curve computed based on an \"Equivalent Depth\" calibrated model ",
         "AttributionAuthority": "OSDU",
         "ID": "Equivalent Depth",
-        "Code": "Equivalent Depth"
+        "Code": "Equivalent Depth",
+        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -104,13 +104,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Diagenetic",
         "Description": "PPFG curve computed based on a Diagenetic calibrated model ",
         "AttributionAuthority": "OSDU",
         "ID": "Diagenetic",
-        "Code": "Diagenetic"
+        "Code": "Diagenetic",
+        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -132,13 +132,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Eaton-Daines",
         "Description": "PPFG curve computed based on an Eaton-Daines calibrated model ",
         "AttributionAuthority": "OSDU",
         "ID": "Eaton-Daines",
-        "Code": "Eaton-Daines"
+        "Code": "Eaton-Daines",
+        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -160,13 +160,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Apparent Poisson's Ratio",
         "Description": "PPFG curve computed based on an apparent Poisson's Ratio calibrated model ",
         "AttributionAuthority": "OSDU",
         "ID": "Apparent Poisson's Ratio",
-        "Code": "Apparent Poisson's Ratio"
+        "Code": "Apparent Poisson's Ratio",
+        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -188,13 +188,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Stress Path",
         "Description": "PPFG curve computed based on a \"Stress Path\" calibrated model ",
         "AttributionAuthority": "OSDU",
         "ID": "Stress Path",
-        "Code": "Stress Path"
+        "Code": "Stress Path",
+        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -216,13 +216,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "K0",
         "Description": "PPFG curve computed based on a K0 calibrated model ",
         "AttributionAuthority": "OSDU",
         "ID": "K0",
-        "Code": "K0"
+        "Code": "K0",
+        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096."
       }
     }
   ]

@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "RMS",
         "ID": "RMS",
-        "Code": "RMS"
+        "Code": "RMS",
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Average",
         "ID": "Average",
-        "Code": "Average"
+        "Code": "Average",
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -72,11 +72,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Interval",
         "ID": "Interval",
-        "Code": "Interval"
+        "Code": "Interval",
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -98,11 +98,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Instantaneous",
         "ID": "Instantaneous",
-        "Code": "Instantaneous"
+        "Code": "Instantaneous",
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -124,11 +124,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Stacking",
         "ID": "Stacking",
-        "Code": "Stacking"
+        "Code": "Stacking",
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -150,11 +150,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Migration",
         "ID": "Migration",
-        "Code": "Migration"
+        "Code": "Migration",
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -176,11 +176,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Apparent",
         "ID": "Apparent",
-        "Code": "Apparent"
+        "Code": "Apparent",
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -202,11 +202,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "NMO",
         "ID": "NMO",
-        "Code": "NMO"
+        "Code": "NMO",
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -228,11 +228,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Dix",
         "ID": "Dix",
-        "Code": "Dix"
+        "Code": "Dix",
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

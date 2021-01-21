@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Vertical",
         "ID": "Vertical",
-        "Code": "Vertical"
+        "Code": "Vertical",
+        "Source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Dip-Azimuth",
         "ID": "Dip-Azimuth",
-        "Code": "Dip-Azimuth"
+        "Code": "Dip-Azimuth",
+        "Source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

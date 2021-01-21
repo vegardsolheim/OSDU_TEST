@@ -393,9 +393,9 @@ class ManifestGenerator(object):
                                                    kind),
             'acl': Constants.ACL,
             'legal': Constants.LEGAL,
-            'source': 'Workbook {}; commit SHA {}.'.format(path, sha),
             'data': data
         }
+        manifest['data']['Source'] = 'Workbook {}; commit SHA {}.'.format(path, sha)
         return manifest
 
     @staticmethod

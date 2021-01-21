@@ -20,14 +20,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Prototype",
         "Description": "The data describes a concrete implementation currently setup on field for TEST purpose",
         "AttributionAuthority": "OSDU",
         "Comment": "Proposed for Tubular (Well Delivery Schema)",
         "ID": "Prototype",
-        "Code": "Prototype"
+        "Code": "Prototype",
+        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -49,14 +49,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Planned",
         "Description": "The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed",
         "AttributionAuthority": "OSDU",
         "Comment": "Proposed for Tubular (Well Delivery Schema)",
         "ID": "Planned",
-        "Code": "Planned"
+        "Code": "Planned",
+        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -78,14 +78,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Actual",
         "Description": "The data describes a concrete, real implementation currently setup on field",
         "AttributionAuthority": "OSDU",
         "Comment": "Proposed for Tubular (Well Delivery Schema)",
         "ID": "Actual",
-        "Code": "Actual"
+        "Code": "Actual",
+        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA dc28d096."
       }
     }
   ]

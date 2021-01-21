@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "NMO",
         "ID": "NMO",
-        "Code": "NMO"
+        "Code": "NMO",
+        "Source": "Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Tomography",
         "ID": "Tomography",
-        "Code": "Tomography"
+        "Code": "Tomography",
+        "Source": "Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

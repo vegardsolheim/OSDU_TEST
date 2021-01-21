@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "P",
         "ID": "P",
-        "Code": "P"
+        "Code": "P",
+        "Source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Sh",
         "ID": "Sh",
-        "Code": "Sh"
+        "Code": "Sh",
+        "Source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -72,11 +72,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Sv",
         "ID": "Sv",
-        "Code": "Sv"
+        "Code": "Sv",
+        "Source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -98,11 +98,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "P-Sv",
         "ID": "P-Sv",
-        "Code": "P-Sv"
+        "Code": "P-Sv",
+        "Source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -124,11 +124,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "P-Sh",
         "ID": "P-Sh",
-        "Code": "P-Sh"
+        "Code": "P-Sh",
+        "Source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

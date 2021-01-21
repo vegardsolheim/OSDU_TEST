@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Reservoir",
         "ID": "Reservoir",
-        "Code": "Reservoir"
+        "Code": "Reservoir",
+        "Source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Source",
         "ID": "Source",
-        "Code": "Source"
+        "Code": "Source",
+        "Source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -72,11 +72,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Seal",
         "ID": "Seal",
-        "Code": "Seal"
+        "Code": "Seal",
+        "Source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -98,11 +98,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Geometry",
         "ID": "Geometry",
-        "Code": "Geometry"
+        "Code": "Geometry",
+        "Source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

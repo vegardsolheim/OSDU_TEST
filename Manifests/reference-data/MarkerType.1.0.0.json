@@ -20,12 +20,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "BIOSTRATIGRAPHY",
         "AttributionAuthority": "OSDU",
         "ID": "BIOSTRATIGRAPHY",
-        "Code": "BIOSTRATIGRAPHY"
+        "Code": "BIOSTRATIGRAPHY",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -47,12 +47,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "CHRONOSTRATIGRAPHY",
         "AttributionAuthority": "OSDU",
         "ID": "CHRONOSTRATIGRAPHY",
-        "Code": "CHRONOSTRATIGRAPHY"
+        "Code": "CHRONOSTRATIGRAPHY",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -74,12 +74,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "LITHOSTRATIGRAPHY",
         "AttributionAuthority": "OSDU",
         "ID": "LITHOSTRATIGRAPHY",
-        "Code": "LITHOSTRATIGRAPHY"
+        "Code": "LITHOSTRATIGRAPHY",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -101,12 +101,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "SEQUENCESTRATIGRAPHY",
         "AttributionAuthority": "OSDU",
         "ID": "SEQUENCESTRATIGRAPHY",
-        "Code": "SEQUENCESTRATIGRAPHY"
+        "Code": "SEQUENCESTRATIGRAPHY",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -128,12 +128,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "SEISMIC",
         "AttributionAuthority": "OSDU",
         "ID": "SEISMIC",
-        "Code": "SEISMIC"
+        "Code": "SEISMIC",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -155,12 +155,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Fluid Stratigraphy",
         "AttributionAuthority": "OSDU",
         "ID": "Fluid Stratigraphy",
-        "Code": "Fluid Stratigraphy"
+        "Code": "Fluid Stratigraphy",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -182,12 +182,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Magnetostratigraphic",
         "AttributionAuthority": "OSDU",
         "ID": "Magnetostratigraphic",
-        "Code": "Magnetostratigraphic"
+        "Code": "Magnetostratigraphic",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

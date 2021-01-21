@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularUmbilicalType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Top To Bottom",
         "ID": "Top To Bottom",
-        "Code": "Top To Bottom"
+        "Code": "Top To Bottom",
+        "Source": "Workbook Authoring/TubularUmbilicalType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularUmbilicalType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Bottom To Top",
         "ID": "Bottom To Top",
-        "Code": "Bottom To Top"
+        "Code": "Bottom To Top",
+        "Source": "Workbook Authoring/TubularUmbilicalType.1.0.0.xlsx; commit SHA dc28d096."
       }
     }
   ]

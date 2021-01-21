@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Launcher",
         "ID": "Launcher",
-        "Code": "Launcher"
+        "Code": "Launcher",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Exit Sub",
         "ID": "Exit Sub",
-        "Code": "Exit Sub"
+        "Code": "Exit Sub",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -72,11 +72,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Drop-off Tool",
         "ID": "Liner Drop-off Tool",
-        "Code": "Liner Drop-off Tool"
+        "Code": "Liner Drop-off Tool",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -98,11 +98,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Flag Joint",
         "ID": "Flag Joint",
-        "Code": "Flag Joint"
+        "Code": "Flag Joint",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -124,11 +124,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Pup Joint With Centralizer",
         "ID": "Pup Joint With Centralizer",
-        "Code": "Pup Joint With Centralizer"
+        "Code": "Pup Joint With Centralizer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -150,11 +150,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Blind Pipe",
         "ID": "Blind Pipe",
-        "Code": "Blind Pipe"
+        "Code": "Blind Pipe",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -176,11 +176,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Ball catcher Sub",
         "ID": "Liner Ball catcher Sub",
-        "Code": "Liner Ball catcher Sub"
+        "Code": "Liner Ball catcher Sub",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -202,11 +202,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Hot Oil Circulating String",
         "ID": "Hot Oil Circulating String",
-        "Code": "Hot Oil Circulating String"
+        "Code": "Hot Oil Circulating String",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -228,11 +228,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Holed Casing",
         "ID": "Holed Casing",
-        "Code": "Holed Casing"
+        "Code": "Holed Casing",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -254,11 +254,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Crossover (diameter change) up",
         "ID": "Crossover (diameter change) up",
-        "Code": "Crossover (diameter change) up"
+        "Code": "Crossover (diameter change) up",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -280,11 +280,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "External casing Patch",
         "ID": "External casing Patch",
-        "Code": "External casing Patch"
+        "Code": "External casing Patch",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -306,11 +306,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Milled Window",
         "ID": "Milled Window",
-        "Code": "Milled Window"
+        "Code": "Milled Window",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -332,11 +332,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Casing Swivel",
         "ID": "Casing Swivel",
-        "Code": "Casing Swivel"
+        "Code": "Casing Swivel",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -358,11 +358,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Tieback Seal Assembly",
         "ID": "Liner Tieback Seal Assembly",
-        "Code": "Liner Tieback Seal Assembly"
+        "Code": "Liner Tieback Seal Assembly",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -384,11 +384,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Slotted Telltale",
         "ID": "Liner Slotted Telltale",
-        "Code": "Liner Slotted Telltale"
+        "Code": "Liner Slotted Telltale",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -410,11 +410,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner WWS Telltale",
         "ID": "Liner WWS Telltale",
-        "Code": "Liner WWS Telltale"
+        "Code": "Liner WWS Telltale",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -436,11 +436,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Lateral Window",
         "ID": "Lateral Window",
-        "Code": "Lateral Window"
+        "Code": "Lateral Window",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -462,11 +462,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner (WWS)",
         "ID": "Liner (WWS)",
-        "Code": "Liner (WWS)"
+        "Code": "Liner (WWS)",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -488,11 +488,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner X/O Bushing",
         "ID": "Liner X/O Bushing",
-        "Code": "Liner X/O Bushing"
+        "Code": "Liner X/O Bushing",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -514,11 +514,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Mud Line Suspension Cap",
         "ID": "Mud Line Suspension Cap",
-        "Code": "Mud Line Suspension Cap"
+        "Code": "Mud Line Suspension Cap",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -540,11 +540,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Bullnose",
         "ID": "Liner Bullnose",
-        "Code": "Liner Bullnose"
+        "Code": "Liner Bullnose",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -566,11 +566,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Landing Collar",
         "ID": "Landing Collar",
-        "Code": "Landing Collar"
+        "Code": "Landing Collar",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -592,11 +592,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Flapper Valve",
         "ID": "Liner Flapper Valve",
-        "Code": "Liner Flapper Valve"
+        "Code": "Liner Flapper Valve",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -618,11 +618,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Casing MLS Hanger",
         "ID": "Casing MLS Hanger",
-        "Code": "Casing MLS Hanger"
+        "Code": "Casing MLS Hanger",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -644,11 +644,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Funnel",
         "ID": "Liner Funnel",
-        "Code": "Liner Funnel"
+        "Code": "Liner Funnel",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -670,11 +670,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Hanger",
         "ID": "Liner Hanger",
-        "Code": "Liner Hanger"
+        "Code": "Liner Hanger",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -696,11 +696,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Hanger/Nipple Sub-Assy",
         "ID": "Liner Hanger/Nipple Sub-Assy",
-        "Code": "Liner Hanger/Nipple Sub-Assy"
+        "Code": "Liner Hanger/Nipple Sub-Assy",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -722,11 +722,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Collar",
         "ID": "Liner Collar",
-        "Code": "Liner Collar"
+        "Code": "Liner Collar",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -748,11 +748,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Non Return Valve",
         "ID": "Liner Non Return Valve",
-        "Code": "Liner Non Return Valve"
+        "Code": "Liner Non Return Valve",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -774,11 +774,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Overshot",
         "ID": "Liner Overshot",
-        "Code": "Liner Overshot"
+        "Code": "Liner Overshot",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -800,11 +800,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Plug Bushing Holder",
         "ID": "Liner Plug Bushing Holder",
-        "Code": "Liner Plug Bushing Holder"
+        "Code": "Liner Plug Bushing Holder",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -826,11 +826,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Reverse Plug Cutter",
         "ID": "Liner Reverse Plug Cutter",
-        "Code": "Liner Reverse Plug Cutter"
+        "Code": "Liner Reverse Plug Cutter",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -852,11 +852,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Shear Sub",
         "ID": "Liner Shear Sub",
-        "Code": "Liner Shear Sub"
+        "Code": "Liner Shear Sub",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -878,11 +878,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Setting Sleeve",
         "ID": "Liner Setting Sleeve",
-        "Code": "Liner Setting Sleeve"
+        "Code": "Liner Setting Sleeve",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -904,11 +904,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Swivel",
         "ID": "Liner Swivel",
-        "Code": "Liner Swivel"
+        "Code": "Liner Swivel",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -930,11 +930,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Casing MLS Running Tool",
         "ID": "Casing MLS Running Tool",
-        "Code": "Casing MLS Running Tool"
+        "Code": "Casing MLS Running Tool",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -956,11 +956,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Tie Back Seal",
         "ID": "Liner Tie Back Seal",
-        "Code": "Liner Tie Back Seal"
+        "Code": "Liner Tie Back Seal",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -982,11 +982,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Perforated Joint(s)",
         "ID": "Perforated Joint(s)",
-        "Code": "Perforated Joint(s)"
+        "Code": "Perforated Joint(s)",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1008,11 +1008,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Pup Joint",
         "ID": "Pup Joint",
-        "Code": "Pup Joint"
+        "Code": "Pup Joint",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1034,11 +1034,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Slotted Casing",
         "ID": "Slotted Casing",
-        "Code": "Slotted Casing"
+        "Code": "Slotted Casing",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1060,11 +1060,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Stage Collar",
         "ID": "Stage Collar",
-        "Code": "Stage Collar"
+        "Code": "Stage Collar",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1086,11 +1086,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Tail End (For Pipe w/o shoe)",
         "ID": "Tail End (For Pipe w/o shoe)",
-        "Code": "Tail End (For Pipe w/o shoe)"
+        "Code": "Tail End (For Pipe w/o shoe)",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1112,11 +1112,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Tieback Receptacle",
         "ID": "Liner Tieback Receptacle",
-        "Code": "Liner Tieback Receptacle"
+        "Code": "Liner Tieback Receptacle",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1138,11 +1138,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Tieback Sleeve",
         "ID": "Liner Tieback Sleeve",
-        "Code": "Liner Tieback Sleeve"
+        "Code": "Liner Tieback Sleeve",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1164,11 +1164,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Tail Joint",
         "ID": "Tail Joint",
-        "Code": "Tail Joint"
+        "Code": "Tail Joint",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1190,11 +1190,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Crossover (diameter change) down",
         "ID": "Crossover (diameter change) down",
-        "Code": "Crossover (diameter change) down"
+        "Code": "Crossover (diameter change) down",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1216,11 +1216,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Crossover (thread change)",
         "ID": "Crossover (thread change)",
-        "Code": "Crossover (thread change)"
+        "Code": "Crossover (thread change)",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1242,11 +1242,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Casing",
         "ID": "Casing",
-        "Code": "Casing"
+        "Code": "Casing",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1268,11 +1268,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Casing Collar",
         "ID": "Casing Collar",
-        "Code": "Casing Collar"
+        "Code": "Casing Collar",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1294,11 +1294,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Casing Head Housing",
         "ID": "Casing Head Housing",
-        "Code": "Casing Head Housing"
+        "Code": "Casing Head Housing",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1320,11 +1320,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Connector. Collar. Coupling",
         "ID": "Connector. Collar. Coupling",
-        "Code": "Connector. Collar. Coupling"
+        "Code": "Connector. Collar. Coupling",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1346,11 +1346,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Conductor. Stove Pipe",
         "ID": "Conductor. Stove Pipe",
-        "Code": "Conductor. Stove Pipe"
+        "Code": "Conductor. Stove Pipe",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1372,11 +1372,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Casing Patch",
         "ID": "Casing Patch",
-        "Code": "Casing Patch"
+        "Code": "Casing Patch",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1398,11 +1398,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Circulating String",
         "ID": "Circulating String",
-        "Code": "Circulating String"
+        "Code": "Circulating String",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1424,11 +1424,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Expandable Solid Casing",
         "ID": "Expandable Solid Casing",
-        "Code": "Expandable Solid Casing"
+        "Code": "Expandable Solid Casing",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1450,11 +1450,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Float Collar",
         "ID": "Float Collar",
-        "Code": "Float Collar"
+        "Code": "Float Collar",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1476,11 +1476,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Dual Pack Off Tubing Hanger",
         "ID": "Dual Pack Off Tubing Hanger",
-        "Code": "Dual Pack Off Tubing Hanger"
+        "Code": "Dual Pack Off Tubing Hanger",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1502,11 +1502,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Tubing Hanger (tension)",
         "ID": "Tubing Hanger (tension)",
-        "Code": "Tubing Hanger (tension)"
+        "Code": "Tubing Hanger (tension)",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1528,11 +1528,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Tubing Hanger (bowl weevil)",
         "ID": "Tubing Hanger (bowl weevil)",
-        "Code": "Tubing Hanger (bowl weevil)"
+        "Code": "Tubing Hanger (bowl weevil)",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1554,11 +1554,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Tubing Hanger",
         "ID": "Tubing Hanger",
-        "Code": "Tubing Hanger"
+        "Code": "Tubing Hanger",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1580,11 +1580,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Split",
         "ID": "Split",
-        "Code": "Split"
+        "Code": "Split",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1606,11 +1606,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Slip and Seal",
         "ID": "Slip and Seal",
-        "Code": "Slip and Seal"
+        "Code": "Slip and Seal",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1632,11 +1632,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Casing",
         "ID": "Casing",
-        "Code": "Casing"
+        "Code": "Casing",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1658,11 +1658,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Boll Weevil",
         "ID": "Boll Weevil",
-        "Code": "Boll Weevil"
+        "Code": "Boll Weevil",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1684,11 +1684,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Pack Off Tubing Hanger",
         "ID": "Pack Off Tubing Hanger",
-        "Code": "Pack Off Tubing Hanger"
+        "Code": "Pack Off Tubing Hanger",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1710,11 +1710,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Dual Tubing",
         "ID": "Dual Tubing",
-        "Code": "Dual Tubing"
+        "Code": "Dual Tubing",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1736,11 +1736,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Extended neck",
         "ID": "Extended neck",
-        "Code": "Extended neck"
+        "Code": "Extended neck",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1762,11 +1762,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Flex Lock Tubing Hanger",
         "ID": "Flex Lock Tubing Hanger",
-        "Code": "Flex Lock Tubing Hanger"
+        "Code": "Flex Lock Tubing Hanger",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1788,11 +1788,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Mandrel Insert",
         "ID": "Mandrel Insert",
-        "Code": "Mandrel Insert"
+        "Code": "Mandrel Insert",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1814,11 +1814,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Mud-Line Tubing Hanger",
         "ID": "Mud-Line Tubing Hanger",
-        "Code": "Mud-Line Tubing Hanger"
+        "Code": "Mud-Line Tubing Hanger",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1840,11 +1840,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Polished Bore Receptacles",
         "ID": "Polished Bore Receptacles",
-        "Code": "Polished Bore Receptacles"
+        "Code": "Polished Bore Receptacles",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1866,11 +1866,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "PBR Traveller",
         "ID": "PBR Traveller",
-        "Code": "PBR Traveller"
+        "Code": "PBR Traveller",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1892,11 +1892,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "PBR With Seal Stem",
         "ID": "PBR With Seal Stem",
-        "Code": "PBR With Seal Stem"
+        "Code": "PBR With Seal Stem",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1918,11 +1918,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "PBR Female",
         "ID": "PBR Female",
-        "Code": "PBR Female"
+        "Code": "PBR Female",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1944,11 +1944,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Extenda",
         "ID": "Extenda",
-        "Code": "Extenda"
+        "Code": "Extenda",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1970,11 +1970,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Extra Long Tubing Seal Receptacle",
         "ID": "Extra Long Tubing Seal Receptacle",
-        "Code": "Extra Long Tubing Seal Receptacle"
+        "Code": "Extra Long Tubing Seal Receptacle",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -1996,11 +1996,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Packer",
         "ID": "Packer",
-        "Code": "Packer"
+        "Code": "Packer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2022,11 +2022,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Annulus Barrier",
         "ID": "Annulus Barrier",
-        "Code": "Annulus Barrier"
+        "Code": "Annulus Barrier",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2048,11 +2048,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Annular Safety Valve Packer",
         "ID": "Annular Safety Valve Packer",
-        "Code": "Annular Safety Valve Packer"
+        "Code": "Annular Safety Valve Packer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2074,11 +2074,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Casing External Packer",
         "ID": "Casing External Packer",
-        "Code": "Casing External Packer"
+        "Code": "Casing External Packer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2100,11 +2100,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Dual Packer",
         "ID": "Dual Packer",
-        "Code": "Dual Packer"
+        "Code": "Dual Packer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2126,11 +2126,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Debra Seal Packer",
         "ID": "Debra Seal Packer",
-        "Code": "Debra Seal Packer"
+        "Code": "Debra Seal Packer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2152,11 +2152,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "ESP Packer",
         "ID": "ESP Packer",
-        "Code": "ESP Packer"
+        "Code": "ESP Packer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2178,11 +2178,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Gravel Packer",
         "ID": "Gravel Packer",
-        "Code": "Gravel Packer"
+        "Code": "Gravel Packer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2204,11 +2204,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Hydraulic Packer",
         "ID": "Hydraulic Packer",
-        "Code": "Hydraulic Packer"
+        "Code": "Hydraulic Packer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2230,11 +2230,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Inflatable Packer",
         "ID": "Inflatable Packer",
-        "Code": "Inflatable Packer"
+        "Code": "Inflatable Packer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2256,11 +2256,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Inject through Packer",
         "ID": "Inject through Packer",
-        "Code": "Inject through Packer"
+        "Code": "Inject through Packer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2282,11 +2282,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Hanger Packer",
         "ID": "Liner Hanger Packer",
-        "Code": "Liner Hanger Packer"
+        "Code": "Liner Hanger Packer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2308,11 +2308,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Packer",
         "ID": "Liner Packer",
-        "Code": "Liner Packer"
+        "Code": "Liner Packer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2334,11 +2334,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Liner Tie Back Packer",
         "ID": "Liner Tie Back Packer",
-        "Code": "Liner Tie Back Packer"
+        "Code": "Liner Tie Back Packer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2360,11 +2360,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Mechanical Packer",
         "ID": "Mechanical Packer",
-        "Code": "Mechanical Packer"
+        "Code": "Mechanical Packer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2386,11 +2386,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Open Hole Packer",
         "ID": "Open Hole Packer",
-        "Code": "Open Hole Packer"
+        "Code": "Open Hole Packer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2412,11 +2412,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Permanent Packer",
         "ID": "Permanent Packer",
-        "Code": "Permanent Packer"
+        "Code": "Permanent Packer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2438,11 +2438,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Retrievable Packer",
         "ID": "Retrievable Packer",
-        "Code": "Retrievable Packer"
+        "Code": "Retrievable Packer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2464,11 +2464,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Squeeze Packer",
         "ID": "Squeeze Packer",
-        "Code": "Squeeze Packer"
+        "Code": "Squeeze Packer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2490,11 +2490,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Straddle Packer",
         "ID": "Straddle Packer",
-        "Code": "Straddle Packer"
+        "Code": "Straddle Packer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2516,11 +2516,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Swelling Packer",
         "ID": "Swelling Packer",
-        "Code": "Swelling Packer"
+        "Code": "Swelling Packer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2542,11 +2542,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Casing Scraper",
         "ID": "Casing Scraper",
-        "Code": "Casing Scraper"
+        "Code": "Casing Scraper",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2568,11 +2568,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Unknown",
         "ID": "Unknown",
-        "Code": "Unknown"
+        "Code": "Unknown",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2594,11 +2594,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Circulating Sleeve",
         "ID": "Circulating Sleeve",
-        "Code": "Circulating Sleeve"
+        "Code": "Circulating Sleeve",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2620,11 +2620,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Tubing Drain",
         "ID": "Tubing Drain",
-        "Code": "Tubing Drain"
+        "Code": "Tubing Drain",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2646,11 +2646,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Wellbore Equipment",
         "ID": "Wellbore Equipment",
-        "Code": "Wellbore Equipment"
+        "Code": "Wellbore Equipment",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2672,11 +2672,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Millout Extension",
         "ID": "Millout Extension",
-        "Code": "Millout Extension"
+        "Code": "Millout Extension",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2698,11 +2698,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Mono Lock Plug",
         "ID": "Mono Lock Plug",
-        "Code": "Mono Lock Plug"
+        "Code": "Mono Lock Plug",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2724,11 +2724,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "No Go Nipple",
         "ID": "No Go Nipple",
-        "Code": "No Go Nipple"
+        "Code": "No Go Nipple",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2750,11 +2750,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "On-Off Tool",
         "ID": "On-Off Tool",
-        "Code": "On-Off Tool"
+        "Code": "On-Off Tool",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2776,11 +2776,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Orienting Sub",
         "ID": "Orienting Sub",
-        "Code": "Orienting Sub"
+        "Code": "Orienting Sub",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2802,11 +2802,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Permanent Downhole Sensor",
         "ID": "Permanent Downhole Sensor",
-        "Code": "Permanent Downhole Sensor"
+        "Code": "Permanent Downhole Sensor",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2828,11 +2828,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Perforated Nipple (w straddle)",
         "ID": "Perforated Nipple (w straddle)",
-        "Code": "Perforated Nipple (w straddle)"
+        "Code": "Perforated Nipple (w straddle)",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2854,11 +2854,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Plug",
         "ID": "Plug",
-        "Code": "Plug"
+        "Code": "Plug",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2880,11 +2880,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Bull Plug",
         "ID": "Bull Plug",
-        "Code": "Bull Plug"
+        "Code": "Bull Plug",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2906,11 +2906,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Plunger Lift",
         "ID": "Plunger Lift",
-        "Code": "Plunger Lift"
+        "Code": "Plunger Lift",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2932,11 +2932,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Profile Nipple",
         "ID": "Profile Nipple",
-        "Code": "Profile Nipple"
+        "Code": "Profile Nipple",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2958,11 +2958,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Pop-Out Plug",
         "ID": "Pop-Out Plug",
-        "Code": "Pop-Out Plug"
+        "Code": "Pop-Out Plug",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -2984,11 +2984,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Parallel String Catcher",
         "ID": "Parallel String Catcher",
-        "Code": "Parallel String Catcher"
+        "Code": "Parallel String Catcher",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3010,11 +3010,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "PTS Chamber",
         "ID": "PTS Chamber",
-        "Code": "PTS Chamber"
+        "Code": "PTS Chamber",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3036,11 +3036,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Punch Communication Nipple",
         "ID": "Punch Communication Nipple",
-        "Code": "Punch Communication Nipple"
+        "Code": "Punch Communication Nipple",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3062,11 +3062,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Re-entry Guide",
         "ID": "Re-entry Guide",
-        "Code": "Re-entry Guide"
+        "Code": "Re-entry Guide",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3088,11 +3088,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Ratch Latch",
         "ID": "Ratch Latch",
-        "Code": "Ratch Latch"
+        "Code": "Ratch Latch",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3114,11 +3114,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Ratcheting Mule Shoe",
         "ID": "Ratcheting Mule Shoe",
-        "Code": "Ratcheting Mule Shoe"
+        "Code": "Ratcheting Mule Shoe",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3140,11 +3140,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Running Tool",
         "ID": "Running Tool",
-        "Code": "Running Tool"
+        "Code": "Running Tool",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3166,11 +3166,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Seal Assembly",
         "ID": "Seal Assembly",
-        "Code": "Seal Assembly"
+        "Code": "Seal Assembly",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3192,11 +3192,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Sealbore Extension",
         "ID": "Sealbore Extension",
-        "Code": "Sealbore Extension"
+        "Code": "Sealbore Extension",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3218,11 +3218,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Seating Nipple",
         "ID": "Seating Nipple",
-        "Code": "Seating Nipple"
+        "Code": "Seating Nipple",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3244,11 +3244,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Selection Nipple",
         "ID": "Selection Nipple",
-        "Code": "Selection Nipple"
+        "Code": "Selection Nipple",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3270,11 +3270,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Snap Latch",
         "ID": "Snap Latch",
-        "Code": "Snap Latch"
+        "Code": "Snap Latch",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3296,11 +3296,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Shear Out Sub",
         "ID": "Shear Out Sub",
-        "Code": "Shear Out Sub"
+        "Code": "Shear Out Sub",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3322,11 +3322,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Spacer",
         "ID": "Spacer",
-        "Code": "Spacer"
+        "Code": "Spacer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3348,11 +3348,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Sliding Sleeve",
         "ID": "Sliding Sleeve",
-        "Code": "Sliding Sleeve"
+        "Code": "Sliding Sleeve",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3374,11 +3374,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Sliding Side Door",
         "ID": "Sliding Side Door",
-        "Code": "Sliding Side Door"
+        "Code": "Sliding Side Door",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3400,11 +3400,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Subsurface Safety Valve Dummy",
         "ID": "Subsurface Safety Valve Dummy",
-        "Code": "Subsurface Safety Valve Dummy"
+        "Code": "Subsurface Safety Valve Dummy",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3426,11 +3426,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "SSSV Nipple",
         "ID": "SSSV Nipple",
-        "Code": "SSSV Nipple"
+        "Code": "SSSV Nipple",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3452,11 +3452,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "TCP Release Sub / WETEA",
         "ID": "TCP Release Sub / WETEA",
-        "Code": "TCP Release Sub / WETEA"
+        "Code": "TCP Release Sub / WETEA",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3478,11 +3478,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Gun Release",
         "ID": "Gun Release",
-        "Code": "Gun Release"
+        "Code": "Gun Release",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3504,11 +3504,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Tripping/Packing Nipple",
         "ID": "Tripping/Packing Nipple",
-        "Code": "Tripping/Packing Nipple"
+        "Code": "Tripping/Packing Nipple",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3530,11 +3530,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Two Way Check Valve",
         "ID": "Two Way Check Valve",
-        "Code": "Two Way Check Valve"
+        "Code": "Two Way Check Valve",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3556,11 +3556,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Whipstock",
         "ID": "Whipstock",
-        "Code": "Whipstock"
+        "Code": "Whipstock",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3582,11 +3582,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Communication Coupling",
         "ID": "Communication Coupling",
-        "Code": "Communication Coupling"
+        "Code": "Communication Coupling",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3608,11 +3608,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Wireline Nipple",
         "ID": "Wireline Nipple",
-        "Code": "Wireline Nipple"
+        "Code": "Wireline Nipple",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3634,11 +3634,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Wireline Re-entry",
         "ID": "Wireline Re-entry",
-        "Code": "Wireline Re-entry"
+        "Code": "Wireline Re-entry",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3660,11 +3660,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Wireline SCSSSV Nipple",
         "ID": "Wireline SCSSSV Nipple",
-        "Code": "Wireline SCSSSV Nipple"
+        "Code": "Wireline SCSSSV Nipple",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3686,11 +3686,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Wireline SSSV Nipple",
         "ID": "Wireline SSSV Nipple",
-        "Code": "Wireline SSSV Nipple"
+        "Code": "Wireline SSSV Nipple",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3712,11 +3712,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Wear Sleeve",
         "ID": "Wear Sleeve",
-        "Code": "Wear Sleeve"
+        "Code": "Wear Sleeve",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3738,11 +3738,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Y-Tool",
         "ID": "Y-Tool",
-        "Code": "Y-Tool"
+        "Code": "Y-Tool",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3764,11 +3764,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Guide String",
         "ID": "Guide String",
-        "Code": "Guide String"
+        "Code": "Guide String",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3790,11 +3790,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Indicating Sub",
         "ID": "Indicating Sub",
-        "Code": "Indicating Sub"
+        "Code": "Indicating Sub",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3816,11 +3816,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Mule Shoe",
         "ID": "Mule Shoe",
-        "Code": "Mule Shoe"
+        "Code": "Mule Shoe",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3842,11 +3842,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Isolation Valve",
         "ID": "Isolation Valve",
-        "Code": "Isolation Valve"
+        "Code": "Isolation Valve",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3868,11 +3868,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Knock Out Isolation Valve",
         "ID": "Knock Out Isolation Valve",
-        "Code": "Knock Out Isolation Valve"
+        "Code": "Knock Out Isolation Valve",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3894,11 +3894,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Kill Valve",
         "ID": "Kill Valve",
-        "Code": "Kill Valve"
+        "Code": "Kill Valve",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3920,11 +3920,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Loc/Anch seal nipple B x P",
         "ID": "Loc/Anch seal nipple B x P",
-        "Code": "Loc/Anch seal nipple B x P"
+        "Code": "Loc/Anch seal nipple B x P",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3946,11 +3946,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Lock Sub",
         "ID": "Lock Sub",
-        "Code": "Lock Sub"
+        "Code": "Lock Sub",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3972,11 +3972,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Locator Seal assy w/wo HMS",
         "ID": "Locator Seal assy w/wo HMS",
-        "Code": "Locator Seal assy w/wo HMS"
+        "Code": "Locator Seal assy w/wo HMS",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -3998,11 +3998,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Lubricating Valve",
         "ID": "Lubricating Valve",
-        "Code": "Lubricating Valve"
+        "Code": "Lubricating Valve",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4024,11 +4024,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Tubing Conveyed Perforating Gun",
         "ID": "Tubing Conveyed Perforating Gun",
-        "Code": "Tubing Conveyed Perforating Gun"
+        "Code": "Tubing Conveyed Perforating Gun",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4050,11 +4050,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Anchor/Catcher",
         "ID": "Anchor/Catcher",
-        "Code": "Anchor/Catcher"
+        "Code": "Anchor/Catcher",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4076,11 +4076,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Anchor Seal Assembly",
         "ID": "Anchor Seal Assembly",
-        "Code": "Anchor Seal Assembly"
+        "Code": "Anchor Seal Assembly",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4102,11 +4102,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Adjustable Union",
         "ID": "Adjustable Union",
-        "Code": "Adjustable Union"
+        "Code": "Adjustable Union",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4128,11 +4128,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Back Flow Valve",
         "ID": "Back Flow Valve",
-        "Code": "Back Flow Valve"
+        "Code": "Back Flow Valve",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4154,11 +4154,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Bottom Hole Spring",
         "ID": "Bottom Hole Spring",
-        "Code": "Bottom Hole Spring"
+        "Code": "Bottom Hole Spring",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4180,11 +4180,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Blast Joint(s)",
         "ID": "Blast Joint(s)",
-        "Code": "Blast Joint(s)"
+        "Code": "Blast Joint(s)",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4206,11 +4206,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Blanking Sleeve",
         "ID": "Blanking Sleeve",
-        "Code": "Blanking Sleeve"
+        "Code": "Blanking Sleeve",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4232,11 +4232,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Bridge Plug",
         "ID": "Bridge Plug",
-        "Code": "Bridge Plug"
+        "Code": "Bridge Plug",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4258,11 +4258,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Ball Shear Sub",
         "ID": "Ball Shear Sub",
-        "Code": "Ball Shear Sub"
+        "Code": "Ball Shear Sub",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4284,11 +4284,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Frac Plug",
         "ID": "Frac Plug",
-        "Code": "Frac Plug"
+        "Code": "Frac Plug",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4310,11 +4310,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Tubing Swivel",
         "ID": "Tubing Swivel",
-        "Code": "Tubing Swivel"
+        "Code": "Tubing Swivel",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4336,11 +4336,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Drillable Bridge Plug",
         "ID": "Drillable Bridge Plug",
-        "Code": "Drillable Bridge Plug"
+        "Code": "Drillable Bridge Plug",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4362,11 +4362,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Deflector",
         "ID": "Deflector",
-        "Code": "Deflector"
+        "Code": "Deflector",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4388,11 +4388,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Drag Spring",
         "ID": "Drag Spring",
-        "Code": "Drag Spring"
+        "Code": "Drag Spring",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4414,11 +4414,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Debris Sub",
         "ID": "Debris Sub",
-        "Code": "Debris Sub"
+        "Code": "Debris Sub",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4440,11 +4440,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Disappointment Plug",
         "ID": "Disappointment Plug",
-        "Code": "Disappointment Plug"
+        "Code": "Disappointment Plug",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4466,11 +4466,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Back Pressure Valve",
         "ID": "Back Pressure Valve",
-        "Code": "Back Pressure Valve"
+        "Code": "Back Pressure Valve",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4492,11 +4492,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Dual Tubing Hanger",
         "ID": "Dual Tubing Hanger",
-        "Code": "Dual Tubing Hanger"
+        "Code": "Dual Tubing Hanger",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4518,11 +4518,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Entry Guide_Half Mule Shoe",
         "ID": "Entry Guide_Half Mule Shoe",
-        "Code": "Entry Guide_Half Mule Shoe"
+        "Code": "Entry Guide_Half Mule Shoe",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4544,11 +4544,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Expansion Joint",
         "ID": "Expansion Joint",
-        "Code": "Expansion Joint"
+        "Code": "Expansion Joint",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4570,11 +4570,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Expansion Joint With Nipple",
         "ID": "Expansion Joint With Nipple",
-        "Code": "Expansion Joint With Nipple"
+        "Code": "Expansion Joint With Nipple",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4596,11 +4596,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Equalising Sub",
         "ID": "Equalising Sub",
-        "Code": "Equalising Sub"
+        "Code": "Equalising Sub",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4622,11 +4622,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Flow Coupling",
         "ID": "Flow Coupling",
-        "Code": "Flow Coupling"
+        "Code": "Flow Coupling",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4648,11 +4648,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Fluted Centralizer",
         "ID": "Fluted Centralizer",
-        "Code": "Fluted Centralizer"
+        "Code": "Fluted Centralizer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4674,11 +4674,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Filter Unit",
         "ID": "Filter Unit",
-        "Code": "Filter Unit"
+        "Code": "Filter Unit",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4700,11 +4700,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Gas Anchor",
         "ID": "Gas Anchor",
-        "Code": "Gas Anchor"
+        "Code": "Gas Anchor",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4726,11 +4726,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Gas Anchor Adapter Sub",
         "ID": "Gas Anchor Adapter Sub",
-        "Code": "Gas Anchor Adapter Sub"
+        "Code": "Gas Anchor Adapter Sub",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4752,11 +4752,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Gas Anchor Bull Plug",
         "ID": "Gas Anchor Bull Plug",
-        "Code": "Gas Anchor Bull Plug"
+        "Code": "Gas Anchor Bull Plug",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4778,11 +4778,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Gun Bull Nose",
         "ID": "Gun Bull Nose",
-        "Code": "Gun Bull Nose"
+        "Code": "Gun Bull Nose",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4804,11 +4804,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Gauge Carrier",
         "ID": "Gauge Carrier",
-        "Code": "Gauge Carrier"
+        "Code": "Gauge Carrier",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4830,11 +4830,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Gravel Pack Extension",
         "ID": "Gravel Pack Extension",
-        "Code": "Gravel Pack Extension"
+        "Code": "Gravel Pack Extension",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4856,11 +4856,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Gravelpack O-Ring Sub",
         "ID": "Gravelpack O-Ring Sub",
-        "Code": "Gravelpack O-Ring Sub"
+        "Code": "Gravelpack O-Ring Sub",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4882,11 +4882,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Gravel Pack Sealbore",
         "ID": "Gravel Pack Sealbore",
-        "Code": "Gravel Pack Sealbore"
+        "Code": "Gravel Pack Sealbore",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4908,11 +4908,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Cement Stage Tool",
         "ID": "Cement Stage Tool",
-        "Code": "Cement Stage Tool"
+        "Code": "Cement Stage Tool",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4934,11 +4934,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Burst Disc",
         "ID": "Burst Disc",
-        "Code": "Burst Disc"
+        "Code": "Burst Disc",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4960,11 +4960,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Bull Nose",
         "ID": "Bull Nose",
-        "Code": "Bull Nose"
+        "Code": "Bull Nose",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -4986,11 +4986,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Spacer Sub",
         "ID": "Spacer Sub",
-        "Code": "Spacer Sub"
+        "Code": "Spacer Sub",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -5012,11 +5012,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Steam Sub",
         "ID": "Steam Sub",
-        "Code": "Steam Sub"
+        "Code": "Steam Sub",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -5038,11 +5038,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Mirage Plug",
         "ID": "Mirage Plug",
-        "Code": "Mirage Plug"
+        "Code": "Mirage Plug",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -5064,11 +5064,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Annular Isolation Valve",
         "ID": "Annular Isolation Valve",
-        "Code": "Annular Isolation Valve"
+        "Code": "Annular Isolation Valve",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -5090,11 +5090,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Cement Retainer",
         "ID": "Cement Retainer",
-        "Code": "Cement Retainer"
+        "Code": "Cement Retainer",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -5116,11 +5116,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Annular Dump Valve",
         "ID": "Annular Dump Valve",
-        "Code": "Annular Dump Valve"
+        "Code": "Annular Dump Valve",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -5142,11 +5142,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Perforating Gun",
         "ID": "Perforating Gun",
-        "Code": "Perforating Gun"
+        "Code": "Perforating Gun",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -5168,11 +5168,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Ported Sub",
         "ID": "Ported Sub",
-        "Code": "Ported Sub"
+        "Code": "Ported Sub",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -5194,11 +5194,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Chemical Injection Valve",
         "ID": "Chemical Injection Valve",
-        "Code": "Chemical Injection Valve"
+        "Code": "Chemical Injection Valve",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -5220,11 +5220,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Wireline General Equipment",
         "ID": "Wireline General Equipment",
-        "Code": "Wireline General Equipment"
+        "Code": "Wireline General Equipment",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -5246,11 +5246,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Stim Gun",
         "ID": "Stim Gun",
-        "Code": "Stim Gun"
+        "Code": "Stim Gun",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -5272,11 +5272,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Wireline Plugs",
         "ID": "Wireline Plugs",
-        "Code": "Wireline Plugs"
+        "Code": "Wireline Plugs",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -5298,11 +5298,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Collar Latch",
         "ID": "Collar Latch",
-        "Code": "Collar Latch"
+        "Code": "Collar Latch",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -5324,11 +5324,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Control Line Anchor",
         "ID": "Control Line Anchor",
-        "Code": "Control Line Anchor"
+        "Code": "Control Line Anchor",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -5350,11 +5350,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Wireline Retrievable Bridge Plug",
         "ID": "Wireline Retrievable Bridge Plug",
-        "Code": "Wireline Retrievable Bridge Plug"
+        "Code": "Wireline Retrievable Bridge Plug",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -5376,11 +5376,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Choke Sleeve",
         "ID": "Choke Sleeve",
-        "Code": "Choke Sleeve"
+        "Code": "Choke Sleeve",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -5402,11 +5402,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Casing Sealbore",
         "ID": "Casing Sealbore",
-        "Code": "Casing Sealbore"
+        "Code": "Casing Sealbore",
+        "Source": "Workbook Authoring/TubularComponentType.1.0.0.xlsx; commit SHA dc28d096."
       }
     }
   ]

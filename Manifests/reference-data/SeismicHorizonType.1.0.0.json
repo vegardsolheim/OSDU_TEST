@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Peak",
         "ID": "Peak",
-        "Code": "Peak"
+        "Code": "Peak",
+        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Trough",
         "ID": "Trough",
-        "Code": "Trough"
+        "Code": "Trough",
+        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -72,11 +72,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Plus to Minus Zero Crossing",
         "ID": "Plus to Minus Zero Crossing",
-        "Code": "Plus to Minus Zero Crossing"
+        "Code": "Plus to Minus Zero Crossing",
+        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -98,11 +98,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Minus to Plus Zero Crossing",
         "ID": "Minus to Plus Zero Crossing",
-        "Code": "Minus to Plus Zero Crossing"
+        "Code": "Minus to Plus Zero Crossing",
+        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -124,11 +124,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Envelope",
         "ID": "Envelope",
-        "Code": "Envelope"
+        "Code": "Envelope",
+        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

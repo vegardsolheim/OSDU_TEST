@@ -20,12 +20,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Recording",
         "Description": "Performs data acquisition",
         "Code": "Record",
-        "ID": "Record"
+        "ID": "Record",
+        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -47,12 +47,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Line Clearing",
         "Description": "Prepares onshore swath access",
         "Code": "LineClear",
-        "ID": "LineClear"
+        "ID": "LineClear",
+        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -74,12 +74,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Positioning",
         "Description": "Establishes location of surface equipment",
         "Code": "Position",
-        "ID": "Position"
+        "ID": "Position",
+        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -101,12 +101,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Data Processing",
         "Description": "Transforms data",
         "Code": "DataProc",
-        "ID": "DataProc"
+        "ID": "DataProc",
+        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65."
       }
     }
   ]

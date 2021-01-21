@@ -20,12 +20,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicDomainType.1.0.0.xlsx; commit SHA 59321cb6.",
       "data": {
         "Name": "Time",
         "Description": "Vertical dimension is in seismic time (ambiguous in one-way or two-way)",
         "Code": "Time",
-        "ID": "Time"
+        "ID": "Time",
+        "Source": "Workbook Published/SeismicDomainType.1.0.0.xlsx; commit SHA 59321cb6."
       }
     },
     {
@@ -47,12 +47,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicDomainType.1.0.0.xlsx; commit SHA 59321cb6.",
       "data": {
         "Name": "Depth",
         "Description": "Vertical dimension is in converted or imaged depth below datum.",
         "Code": "Depth",
-        "ID": "Depth"
+        "ID": "Depth",
+        "Source": "Workbook Published/SeismicDomainType.1.0.0.xlsx; commit SHA 59321cb6."
       }
     }
   ]

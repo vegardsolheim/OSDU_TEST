@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Drilling",
         "ID": "Drilling",
-        "Code": "Drilling"
+        "Code": "Drilling",
+        "Source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Protective",
         "ID": "Protective",
-        "Code": "Protective"
+        "Code": "Protective",
+        "Source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -72,11 +72,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Production",
         "ID": "Production",
-        "Code": "Production"
+        "Code": "Production",
+        "Source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -98,11 +98,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Tubing",
         "ID": "Tubing",
-        "Code": "Tubing"
+        "Code": "Tubing",
+        "Source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -124,11 +124,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Conductor",
         "ID": "Conductor",
-        "Code": "Conductor"
+        "Code": "Conductor",
+        "Source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -150,11 +150,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Surface",
         "ID": "Surface",
-        "Code": "Surface"
+        "Code": "Surface",
+        "Source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -176,11 +176,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Intermediate",
         "ID": "Intermediate",
-        "Code": "Intermediate"
+        "Code": "Intermediate",
+        "Source": "Workbook Authoring/StringClass.1.0.0.xlsx; commit SHA dc28d096."
       }
     }
   ]

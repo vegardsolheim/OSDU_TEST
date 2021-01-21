@@ -20,12 +20,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653.",
       "data": {
         "Name": "No artificial lift",
         "Code": "NoArtificialLift",
         "AttributionAuthority": "OSDU",
-        "ID": "NoArtificialLift"
+        "ID": "NoArtificialLift",
+        "Source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653."
       }
     },
     {
@@ -47,12 +47,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653.",
       "data": {
         "Name": "Other lift type",
         "Code": "OtherLiftType",
         "AttributionAuthority": "OSDU",
-        "ID": "OtherLiftType"
+        "ID": "OtherLiftType",
+        "Source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653."
       }
     },
     {
@@ -74,12 +74,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653.",
       "data": {
         "Name": "Gas lift",
         "Code": "GasLift",
         "AttributionAuthority": "OSDU",
-        "ID": "GasLift"
+        "ID": "GasLift",
+        "Source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653."
       }
     },
     {
@@ -101,7 +101,6 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653.",
       "data": {
         "Name": "Electrical submersible pump",
         "NameAlias": [
@@ -112,7 +111,8 @@
         ],
         "Code": "ElectricalSubmersiblePump",
         "AttributionAuthority": "OSDU",
-        "ID": "ElectricalSubmersiblePump"
+        "ID": "ElectricalSubmersiblePump",
+        "Source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653."
       }
     },
     {
@@ -134,12 +134,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653.",
       "data": {
         "Name": "Beam pump",
         "Code": "BeamPump",
         "AttributionAuthority": "OSDU",
-        "ID": "BeamPump"
+        "ID": "BeamPump",
+        "Source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653."
       }
     },
     {
@@ -161,12 +161,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653.",
       "data": {
         "Name": "PCP",
         "Code": "PCP",
         "AttributionAuthority": "OSDU",
-        "ID": "PCP"
+        "ID": "PCP",
+        "Source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653."
       }
     }
   ]
