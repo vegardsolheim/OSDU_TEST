@@ -1,6 +1,6 @@
 {
-  "id": "namespace:reference-data/QualityDataRuleSet:f7ca8d3c-559f-5b94-b3e1-7062a5889067",
-  "kind": "osdu:wks:reference-data/QualityDataRuleSet:1.0.0",
+  "id": "namespace:reference-data--QualityDataRuleSet:ddb4a48e-4a6c-5b24-8163-b73157564deb",
+  "kind": "osdu:wks:reference-data--QualityDataRuleSet:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -19,29 +19,29 @@
     ],
     "status": "compliant"
   },
-  "resourceHomeRegionID": "namespace:reference-data/OSDURegion:SomeUniqueOSDURegionID:",
+  "resourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
   "resourceHostRegionIDs": [
-    "namespace:reference-data/OSDURegion:SomeUniqueOSDURegionID:"
+    "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
   ],
   "createTime": "2020-12-16T11:46:20.163Z",
   "createUser": "some-user@some-company-cloud.com",
   "modifyTime": "2020-12-16T11:52:24.477Z",
   "modifyUser": "some-user@some-company-cloud.com",
-  "resourceCurationStatus": "namespace:reference-data/ResourceCurationStatus:CREATED:",
-  "resourceLifecycleStatus": "namespace:reference-data/ResourceLifecycleStatus:LOADING:",
-  "resourceSecurityClassification": "namespace:reference-data/ResourceSecurityClassification:SomeUniqueResourceSecurityClassificationID:",
+  "resourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+  "resourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+  "resourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:SomeUniqueResourceSecurityClassificationID:",
   "ancestry": {
     "parents": []
   },
   "meta": [],
   "source": "Example Data Source",
-  "existenceKind": "namespace:reference-data/ExistenceKind:Prototype:",
+  "existenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
   "data": {
     "Name": "Example Name",
     "Description": "Example Description",
     "DataRules": [
       {
-        "DataRuleID": "namespace:reference-data/QualityDataRule:If the well status indicates production, the on-production date must not be null:",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:If the well status indicates production, the on-production date must not be null:",
         "DataRulePurposeClass": "ERROR"
       }
     ],
