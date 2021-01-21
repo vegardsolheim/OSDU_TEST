@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# AbstractGeoProspectContext 
+# AbstractGeoProspectContext [Status: Accepted]
 A single, typed Prospect entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGeoProspectContext:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractGeoProspectContext.1.0.0](../../Authoring/abstract/AbstractGeoProspectContext.1.0.0.json)
@@ -16,7 +16,7 @@ A single, typed Prospect entity reference, which is 'abstracted' to AbstractGeoC
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |ProspectID &rarr; [Prospect](../master-data/Prospect.1.0.0.md)| |string|optional|Prospect Id|Reference to the prospect.|<code>^[\w\-\.]+:master-data\-\-Prospect:.+:[0-9]*$</code> &rarr; [Prospect](../master-data/Prospect.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
-|GeoTypeID &rarr; [ProspectType](../reference-data/ProspectType.1.0.0.md)| |string|optional|Geo Type Id|The ProspectType reference of the Prospect (via ProspectID) for application convenience.|<code>^[\w\-\.]+:reference-data\-\-ProspectType:.+:[0-9]*$</code> &rarr; [ProspectType](../reference-data/ProspectType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|GeoTypeID &rarr; [ProspectType](../reference-data/ProspectType.1.0.0.md)| |string|optional|Geo Type Id|The ProspectType reference of the Prospect (via ProspectID) for application convenience.|<code>^[\w\-\.]+:reference-data\-\-ProspectType:.+:[0-9]*$</code> &rarr; [ProspectType](../reference-data/ProspectType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|{"RelationshipPropertyName": "ProspectID", "TargetPropertyName": "ProspectTypeID"}|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

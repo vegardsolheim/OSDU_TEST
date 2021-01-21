@@ -142,7 +142,7 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "ProspectID": "Example ProspectID",
+    "ProspectID": "Example Prospect ID",
     "ProspectName": "Example ProspectName",
     "ProspectNameAlias": [
       {
@@ -156,6 +156,7 @@
     "ProspectDescription": "Example ProspectDescription",
     "EffectiveDate": "2020-02-13T09:13:15.55Z",
     "TerminationDate": "2020-02-13T09:13:15.55Z",
+    "ProspectTypeID": "namespace:reference-data--ProspectType:SomeUniqueProspectTypeID:",
     "ExtensionProperties": {}
   }
 }

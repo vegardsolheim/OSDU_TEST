@@ -3418,6 +3418,13 @@
         "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "PlayTypeID",
+        "targetEntity": "PlayType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },
@@ -3575,6 +3582,13 @@
         "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ProspectTypeID",
+        "targetEntity": "ProspectType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },
