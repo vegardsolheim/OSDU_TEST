@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProbability:Most Likely",
-      "kind": "osdu:wks:reference-data.PPFGCurveProbability:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveProbability:Most Likely",
+      "kind": "osdu:wks:reference-data--PPFGCurveProbability:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -30,8 +30,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProbability:Minimum",
-      "kind": "osdu:wks:reference-data.PPFGCurveProbability:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveProbability:Minimum",
+      "kind": "osdu:wks:reference-data--PPFGCurveProbability:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -58,8 +58,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProbability:Maximum",
-      "kind": "osdu:wks:reference-data.PPFGCurveProbability:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveProbability:Maximum",
+      "kind": "osdu:wks:reference-data--PPFGCurveProbability:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -86,8 +86,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProbability:P10",
-      "kind": "osdu:wks:reference-data.PPFGCurveProbability:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveProbability:P10",
+      "kind": "osdu:wks:reference-data--PPFGCurveProbability:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -114,8 +114,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProbability:P50",
-      "kind": "osdu:wks:reference-data.PPFGCurveProbability:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveProbability:P50",
+      "kind": "osdu:wks:reference-data--PPFGCurveProbability:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -142,8 +142,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProbability:P90",
-      "kind": "osdu:wks:reference-data.PPFGCurveProbability:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveProbability:P90",
+      "kind": "osdu:wks:reference-data--PPFGCurveProbability:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -170,8 +170,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProbability:Mean",
-      "kind": "osdu:wks:reference-data.PPFGCurveProbability:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveProbability:Mean",
+      "kind": "osdu:wks:reference-data--PPFGCurveProbability:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -198,8 +198,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProbability:Low",
-      "kind": "osdu:wks:reference-data.PPFGCurveProbability:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveProbability:Low",
+      "kind": "osdu:wks:reference-data--PPFGCurveProbability:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -226,8 +226,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProbability:Mid",
-      "kind": "osdu:wks:reference-data.PPFGCurveProbability:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveProbability:Mid",
+      "kind": "osdu:wks:reference-data--PPFGCurveProbability:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -254,8 +254,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProbability:High",
-      "kind": "osdu:wks:reference-data.PPFGCurveProbability:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveProbability:High",
+      "kind": "osdu:wks:reference-data--PPFGCurveProbability:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

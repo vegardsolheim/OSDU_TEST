@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicDomainType:Time",
-      "kind": "osdu:wks:reference-data.SeismicDomainType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicDomainType:Time",
+      "kind": "osdu:wks:reference-data--SeismicDomainType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -29,8 +29,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicDomainType:Depth",
-      "kind": "osdu:wks:reference-data.SeismicDomainType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicDomainType:Depth",
+      "kind": "osdu:wks:reference-data--SeismicDomainType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

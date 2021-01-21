@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:TimeMig",
-      "kind": "osdu:wks:reference-data.SeismicMigrationType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicMigrationType:TimeMig",
+      "kind": "osdu:wks:reference-data--SeismicMigrationType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -29,8 +29,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:DepthMig",
-      "kind": "osdu:wks:reference-data.SeismicMigrationType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicMigrationType:DepthMig",
+      "kind": "osdu:wks:reference-data--SeismicMigrationType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -56,8 +56,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:PSTM",
-      "kind": "osdu:wks:reference-data.SeismicMigrationType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicMigrationType:PSTM",
+      "kind": "osdu:wks:reference-data--SeismicMigrationType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -83,8 +83,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:PSDM",
-      "kind": "osdu:wks:reference-data.SeismicMigrationType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicMigrationType:PSDM",
+      "kind": "osdu:wks:reference-data--SeismicMigrationType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -110,8 +110,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:TimeMig-Kirch",
-      "kind": "osdu:wks:reference-data.SeismicMigrationType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicMigrationType:TimeMig-Kirch",
+      "kind": "osdu:wks:reference-data--SeismicMigrationType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -137,8 +137,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:DepthMig-Kirch",
-      "kind": "osdu:wks:reference-data.SeismicMigrationType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicMigrationType:DepthMig-Kirch",
+      "kind": "osdu:wks:reference-data--SeismicMigrationType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -164,8 +164,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:PSTM-Kirch",
-      "kind": "osdu:wks:reference-data.SeismicMigrationType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicMigrationType:PSTM-Kirch",
+      "kind": "osdu:wks:reference-data--SeismicMigrationType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -191,8 +191,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicMigrationType:PSDM-Kirch",
-      "kind": "osdu:wks:reference-data.SeismicMigrationType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicMigrationType:PSDM-Kirch",
+      "kind": "osdu:wks:reference-data--SeismicMigrationType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

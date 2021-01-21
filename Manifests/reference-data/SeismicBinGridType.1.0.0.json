@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicBinGridType:Proc",
-      "kind": "osdu:wks:reference-data.SeismicBinGridType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicBinGridType:Proc",
+      "kind": "osdu:wks:reference-data--SeismicBinGridType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -29,8 +29,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicBinGridType:Acq",
-      "kind": "osdu:wks:reference-data.SeismicBinGridType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicBinGridType:Acq",
+      "kind": "osdu:wks:reference-data--SeismicBinGridType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -56,8 +56,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicBinGridType:Vel",
-      "kind": "osdu:wks:reference-data.SeismicBinGridType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicBinGridType:Vel",
+      "kind": "osdu:wks:reference-data--SeismicBinGridType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

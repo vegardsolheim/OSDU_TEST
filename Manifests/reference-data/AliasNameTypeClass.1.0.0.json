@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/AliasNameTypeClass:StandardIdentifier",
-      "kind": "osdu:wks:reference-data.AliasNameTypeClass:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:StandardIdentifier",
+      "kind": "osdu:wks:reference-data--AliasNameTypeClass:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -30,8 +30,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/AliasNameTypeClass:SystemIdentifier",
-      "kind": "osdu:wks:reference-data.AliasNameTypeClass:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier",
+      "kind": "osdu:wks:reference-data--AliasNameTypeClass:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -58,8 +58,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/AliasNameTypeClass:Moniker",
-      "kind": "osdu:wks:reference-data.AliasNameTypeClass:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:Moniker",
+      "kind": "osdu:wks:reference-data--AliasNameTypeClass:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -86,8 +86,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/AliasNameTypeClass:Acronym",
-      "kind": "osdu:wks:reference-data.AliasNameTypeClass:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:Acronym",
+      "kind": "osdu:wks:reference-data--AliasNameTypeClass:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

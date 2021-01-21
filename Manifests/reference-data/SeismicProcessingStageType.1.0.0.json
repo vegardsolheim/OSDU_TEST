@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Migration",
-      "kind": "osdu:wks:reference-data.SeismicProcessingStageType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicProcessingStageType:Migration",
+      "kind": "osdu:wks:reference-data--SeismicProcessingStageType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -28,8 +28,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Modeling Result",
-      "kind": "osdu:wks:reference-data.SeismicProcessingStageType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicProcessingStageType:Modeling Result",
+      "kind": "osdu:wks:reference-data--SeismicProcessingStageType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -54,8 +54,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Synthetic Model",
-      "kind": "osdu:wks:reference-data.SeismicProcessingStageType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicProcessingStageType:Synthetic Model",
+      "kind": "osdu:wks:reference-data--SeismicProcessingStageType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -80,8 +80,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Inversion",
-      "kind": "osdu:wks:reference-data.SeismicProcessingStageType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicProcessingStageType:Inversion",
+      "kind": "osdu:wks:reference-data--SeismicProcessingStageType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -106,8 +106,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Phase Rotation",
-      "kind": "osdu:wks:reference-data.SeismicProcessingStageType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicProcessingStageType:Phase Rotation",
+      "kind": "osdu:wks:reference-data--SeismicProcessingStageType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -132,8 +132,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Stack",
-      "kind": "osdu:wks:reference-data.SeismicProcessingStageType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicProcessingStageType:Stack",
+      "kind": "osdu:wks:reference-data--SeismicProcessingStageType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -158,8 +158,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicProcessingStageType:Field",
-      "kind": "osdu:wks:reference-data.SeismicProcessingStageType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicProcessingStageType:Field",
+      "kind": "osdu:wks:reference-data--SeismicProcessingStageType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

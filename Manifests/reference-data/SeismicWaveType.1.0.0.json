@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicWaveType:P",
-      "kind": "osdu:wks:reference-data.SeismicWaveType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:P",
+      "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -28,8 +28,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicWaveType:Sh",
-      "kind": "osdu:wks:reference-data.SeismicWaveType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:Sh",
+      "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -54,8 +54,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicWaveType:Sv",
-      "kind": "osdu:wks:reference-data.SeismicWaveType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:Sv",
+      "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -80,8 +80,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicWaveType:P-Sv",
-      "kind": "osdu:wks:reference-data.SeismicWaveType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:P-Sv",
+      "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -106,8 +106,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SeismicWaveType:P-Sh",
-      "kind": "osdu:wks:reference-data.SeismicWaveType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:P-Sh",
+      "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

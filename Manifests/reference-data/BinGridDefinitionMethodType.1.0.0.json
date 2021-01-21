@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/BinGridDefinitionMethodType:4Corner",
-      "kind": "osdu:wks:reference-data.BinGridDefinitionMethodType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--BinGridDefinitionMethodType:4Corner",
+      "kind": "osdu:wks:reference-data--BinGridDefinitionMethodType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -29,8 +29,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/BinGridDefinitionMethodType:P6",
-      "kind": "osdu:wks:reference-data.BinGridDefinitionMethodType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--BinGridDefinitionMethodType:P6",
+      "kind": "osdu:wks:reference-data--BinGridDefinitionMethodType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

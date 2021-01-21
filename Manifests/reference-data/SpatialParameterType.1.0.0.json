@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/SpatialParameterType:Outline",
-      "kind": "osdu:wks:reference-data.SpatialParameterType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SpatialParameterType:Outline",
+      "kind": "osdu:wks:reference-data--SpatialParameterType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -29,8 +29,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SpatialParameterType:Onshore Outline",
-      "kind": "osdu:wks:reference-data.SpatialParameterType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SpatialParameterType:Onshore Outline",
+      "kind": "osdu:wks:reference-data--SpatialParameterType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -56,8 +56,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SpatialParameterType:State Offshore Outline",
-      "kind": "osdu:wks:reference-data.SpatialParameterType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SpatialParameterType:State Offshore Outline",
+      "kind": "osdu:wks:reference-data--SpatialParameterType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -83,8 +83,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/SpatialParameterType:Federal Offshore Outline",
-      "kind": "osdu:wks:reference-data.SpatialParameterType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SpatialParameterType:Federal Offshore Outline",
+      "kind": "osdu:wks:reference-data--SpatialParameterType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

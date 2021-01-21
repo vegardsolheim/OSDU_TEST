@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:CRA C-276-125 15Cr60Ni16Mo, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA C-276-125 15Cr60Ni16Mo, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -28,8 +28,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:CRA C-276-140 15Cr60Ni16Mo, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA C-276-140 15Cr60Ni16Mo, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -54,8 +54,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:JFE HP1-13Cr-95 (Super13Cr4Ni1Mo)",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:JFE HP1-13Cr-95 (Super13Cr4Ni1Mo)",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -80,8 +80,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:JFE HP1-13Cr-110 (Super13Cr4Ni1Mo)",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:JFE HP1-13Cr-110 (Super13Cr4Ni1Mo)",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -106,8 +106,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:SM 13CrM-110 (Super13Cr5Ni1Mo)",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM 13CrM-110 (Super13Cr5Ni1Mo)",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -132,8 +132,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:L360 or X52, ISO 3183/API 5L",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L360 or X52, ISO 3183/API 5L",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -158,8 +158,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Coil X56C, API 5CP",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Coil X56C, API 5CP",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -184,8 +184,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:SM 13CrS-110 (Super13Cr5Ni2Mo)",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM 13CrS-110 (Super13Cr5Ni2Mo)",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -210,8 +210,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:JFE HP2-13Cr-95 (Super13Cr5Ni2Mo)",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:JFE HP2-13Cr-95 (Super13Cr5Ni2Mo)",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -236,8 +236,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:JFE HP2-13Cr-110 (Super13Cr5Ni2Mo)",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:JFE HP2-13Cr-110 (Super13Cr5Ni2Mo)",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -262,8 +262,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:SM 22Cr-125 (Dup22Cr5Ni3Mo)",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM 22Cr-125 (Dup22Cr5Ni3Mo)",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -288,8 +288,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:SM 25CrW-125 (Dup25Cr7Ni4Mo)",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM 25CrW-125 (Dup25Cr7Ni4Mo)",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -314,8 +314,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Coil X60C, API 5CP",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Coil X60C, API 5CP",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -340,8 +340,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Coil X65C, API 5CP",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Coil X65C, API 5CP",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -366,8 +366,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:L390 or X56, ISO 3183/API 5L",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L390 or X56, ISO 3183/API 5L",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -392,8 +392,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:P110, ISO 11960/API 5CT",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:P110, ISO 11960/API 5CT",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -418,8 +418,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:L245 or B, ISO 3183/API 5L",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L245 or B, ISO 3183/API 5L",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -444,8 +444,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:L415 or X60, ISO 3183/API 5L",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L415 or X60, ISO 3183/API 5L",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -470,8 +470,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:L290 or X42, ISO 3183/API 5L",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L290 or X42, ISO 3183/API 5L",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -496,8 +496,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:N80 Type Q, ISO 11960/API 5CT",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:N80 Type Q, ISO 11960/API 5CT",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -522,8 +522,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:L450 or X65, ISO 3183/API 5L",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L450 or X65, ISO 3183/API 5L",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -548,8 +548,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:L485 or X80, ISO 3183/API 5L",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L485 or X80, ISO 3183/API 5L",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -574,8 +574,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Coil X70C, API 5CP",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Coil X70C, API 5CP",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -600,8 +600,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:CRA Alloy 28-125 27Cr31Ni4Mo, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA Alloy 28-125 27Cr31Ni4Mo, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -626,8 +626,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:SM 2535-110 (2535-110 25Cr32Ni3Mo)",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM 2535-110 (2535-110 25Cr32Ni3Mo)",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -652,8 +652,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Dup25Cr7Ni3Mo-125, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Dup25Cr7Ni3Mo-125, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -678,8 +678,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Dup25Cr7Ni4Mo-110, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Dup25Cr7Ni4Mo-110, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -704,8 +704,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Dup25Cr7Ni4Mo-125, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Dup25Cr7Ni4Mo-125, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -730,8 +730,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Dup25Cr7Ni4Mo-140, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Dup25Cr7Ni4Mo-140, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -756,8 +756,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Dup26Cr6Ni3Mo-110, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Dup26Cr6Ni3Mo-110, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -782,8 +782,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:C75, ISO 11960/API 5CT Custom",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:C75, ISO 11960/API 5CT Custom",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -808,8 +808,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:L80 9Cr, ISO 11960/API 5CT",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L80 9Cr, ISO 11960/API 5CT",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -834,8 +834,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Dup26Cr6Ni3Mo-125, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Dup26Cr6Ni3Mo-125, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -860,8 +860,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:SM 2535-125 (CRA 2535-125 25Cr32Ni3Mo)",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM 2535-125 (CRA 2535-125 25Cr32Ni3Mo)",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -886,8 +886,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:SM 2242-125 (CRA 825-125 21Cr42Ni3Mo)",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM 2242-125 (CRA 825-125 21Cr42Ni3Mo)",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -912,8 +912,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:15-15LC Gr100, API 7 (Non-Mag SS) Custom",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:15-15LC Gr100, API 7 (Non-Mag SS) Custom",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -938,8 +938,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:X-95, ISO 11961/API 5D/7",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:X-95, ISO 11961/API 5D/7",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -964,8 +964,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:R95, ISO 11960/API 5CT",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:R95, ISO 11960/API 5CT",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -990,8 +990,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Tool Joint-120, ISO 11961/API 5D/7",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Tool Joint-120, ISO 11961/API 5D/7",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1016,8 +1016,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:L485 or X70, ISO 3183/API 5L",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L485 or X70, ISO 3183/API 5L",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1042,8 +1042,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:C90, ISO 11960/API 5CT",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:C90, ISO 11960/API 5CT",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1068,8 +1068,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:C95, ISO 11960/API 5CT",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:C95, ISO 11960/API 5CT",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1094,8 +1094,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:H40, ISO 11960/API 5CT",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:H40, ISO 11960/API 5CT",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1120,8 +1120,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:J55, ISO 11960/API 5CT",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:J55, ISO 11960/API 5CT",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1146,8 +1146,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:P105, ISO 11960/API 5CT Custom",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:P105, ISO 11960/API 5CT Custom",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1172,8 +1172,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:C105, ISO 11960/API 5CT Custom",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:C105, ISO 11960/API 5CT Custom",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1198,8 +1198,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:4145 Gr120, AISI/ ASTM  A29",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:4145 Gr120, AISI/ ASTM  A29",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1224,8 +1224,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:13Cr1Ni-80, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:13Cr1Ni-80, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1250,8 +1250,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:13Cr1Ni-95, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:13Cr1Ni-95, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1276,8 +1276,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:13Cr1Ni-110, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:13Cr1Ni-110, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1302,8 +1302,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Super13Cr4Ni1Mo-80, ISO 13680 Custom",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr4Ni1Mo-80, ISO 13680 Custom",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1328,8 +1328,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Super13Cr5Ni2Mo-80, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr5Ni2Mo-80, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1354,8 +1354,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Super13Cr5Ni2Mo-90, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr5Ni2Mo-90, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1380,8 +1380,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Super13Cr5Ni2Mo-95, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr5Ni2Mo-95, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1406,8 +1406,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Super13Cr5Ni2Mo-110, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr5Ni2Mo-110, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1432,8 +1432,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Super13Cr5Ni3Mo-125, ISO 13680 Custom",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr5Ni3Mo-125, ISO 13680 Custom",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1458,8 +1458,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Dup25Cr7Ni3Mo-110, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Dup25Cr7Ni3Mo-110, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1484,8 +1484,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:CRA 2535-110 25Cr32Ni3Mo, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA 2535-110 25Cr32Ni3Mo, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1510,8 +1510,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:CRA 2550-125 25Cr50Ni6Mo, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA 2550-125 25Cr50Ni6Mo, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1536,8 +1536,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:CRA 2550-130 25Cr50Ni6Mo, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA 2550-130 25Cr50Ni6Mo, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1562,8 +1562,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:CRA 2550-140 25Cr50Ni6Mo, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA 2550-140 25Cr50Ni6Mo, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1588,8 +1588,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:CRA G3-125 22Cr50Ni7Mo, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA G3-125 22Cr50Ni7Mo, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1614,8 +1614,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:CRA G3-140 22Cr50Ni7Mo, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA G3-140 22Cr50Ni7Mo, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1640,8 +1640,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Drill Collars-100, API 7 (Steel)",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Drill Collars-100, API 7 (Steel)",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1666,8 +1666,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Drill Collars-110, API 7 (Steel)",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Drill Collars-110, API 7 (Steel)",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1692,8 +1692,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:SM 2731-110 (CRA Alloy 28-110 27Cr31Ni4Mo)",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM 2731-110 (CRA Alloy 28-110 27Cr31Ni4Mo)",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1718,8 +1718,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:CRA Alloy 28-110 27Cr31Ni4Mo, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA Alloy 28-110 27Cr31Ni4Mo, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1744,8 +1744,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:C100, ISO 11960/API 5CT Custom",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:C100, ISO 11960/API 5CT Custom",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1770,8 +1770,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Coil X80C, API 5CP",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Coil X80C, API 5CP",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1796,8 +1796,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:S-135, ISO 11961/API 5D/7",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:S-135, ISO 11961/API 5D/7",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1822,8 +1822,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Coil X90C, API 5CP",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Coil X90C, API 5CP",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1848,8 +1848,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:L80 13Cr, ISO 11960/API 5CT",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L80 13Cr, ISO 11960/API 5CT",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1874,8 +1874,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:13Cr Gr80 S42000, ISO 13680 Custom",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:13Cr Gr80 S42000, ISO 13680 Custom",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1900,8 +1900,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:13Cr Gr85 S42000, ISO 13680 Custom",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:13Cr Gr85 S42000, ISO 13680 Custom",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1926,8 +1926,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:13Cr Gr95 S42000, ISO 13680 Custom",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:13Cr Gr95 S42000, ISO 13680 Custom",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1952,8 +1952,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:CRA 2535-125 25Cr32Ni3Mo, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA 2535-125 25Cr32Ni3Mo, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1978,8 +1978,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:CRA 825-125 21Cr42Ni3Mo, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA 825-125 21Cr42Ni3Mo, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2004,8 +2004,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Dup22Cr5Ni3Mo-110, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Dup22Cr5Ni3Mo-110, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2030,8 +2030,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Dup22Cr5Ni3Mo-125, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Dup22Cr5Ni3Mo-125, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2056,8 +2056,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Dup22Cr5Ni3Mo-140, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Dup22Cr5Ni3Mo-140, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2082,8 +2082,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Super13Cr4Ni1Mo-110, ISO 13680 Custom",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr4Ni1Mo-110, ISO 13680 Custom",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2108,8 +2108,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Super13Cr4Ni1Mo-95, ISO 13680 Custom",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr4Ni1Mo-95, ISO 13680 Custom",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2134,8 +2134,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Super13Cr5Ni1Mo-110, ISO 13680 Custom",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr5Ni1Mo-110, ISO 13680 Custom",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2160,8 +2160,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Super13Cr5Ni1Mo-80, ISO 13680 Custom",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr5Ni1Mo-80, ISO 13680 Custom",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2186,8 +2186,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Super13Cr5Ni1Mo-95, ISO 13680 Custom",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr5Ni1Mo-95, ISO 13680 Custom",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2212,8 +2212,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Alloy 25 Gr100, API 7 (Non-Mag BeCu) Custom",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Alloy 25 Gr100, API 7 (Non-Mag BeCu) Custom",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2238,8 +2238,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Alloy 25 Gr110, API 7 (Non-Mag BeCu) Custom",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Alloy 25 Gr110, API 7 (Non-Mag BeCu) Custom",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2264,8 +2264,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:CRA 2035-110 22Cr35Ni4Mo, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA 2035-110 22Cr35Ni4Mo, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2290,8 +2290,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:CRA 2035-125 22Cr35Ni4Mo, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA 2035-125 22Cr35Ni4Mo, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2316,8 +2316,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:CRA 2035-140 22Cr35Ni4Mo, ISO 13680",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA 2035-140 22Cr35Ni4Mo, ISO 13680",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2342,8 +2342,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:L80 1Cr, ISO 11960/API 5CT Custom",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L80 1Cr, ISO 11960/API 5CT Custom",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2368,8 +2368,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:C110, ISO 11960/API 5CT",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:C110, ISO 11960/API 5CT",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2394,8 +2394,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:K55, ISO 11960/API 5CT",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:K55, ISO 11960/API 5CT",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2420,8 +2420,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:L80, ISO 11960/API 5CT",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L80, ISO 11960/API 5CT",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2446,8 +2446,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:N80, ISO 11960/API 5CT",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:N80, ISO 11960/API 5CT",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2472,8 +2472,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Q125, ISO 11960/API 5CT",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Q125, ISO 11960/API 5CT",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2498,8 +2498,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:T95, ISO 11960/API 5CT",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:T95, ISO 11960/API 5CT",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2524,8 +2524,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:4145 Gr100, AISI/ ASTM  A29",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:4145 Gr100, AISI/ ASTM  A29",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2550,8 +2550,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:ASTM A106 GrB, ASTM A106",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:ASTM A106 GrB, ASTM A106",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2576,8 +2576,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:E-75, ISO 11961/API 5D/7",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:E-75, ISO 11961/API 5D/7",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2602,8 +2602,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:G-105, ISO 11961/API 5D/7",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:G-105, ISO 11961/API 5D/7",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2628,8 +2628,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:1340 Gr55, AISI/ ASTM  A29",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:1340 Gr55, AISI/ ASTM  A29",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2654,8 +2654,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:15-15LC Gr110, API 7 (Non-Mag SS) Custom",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:15-15LC Gr110, API 7 (Non-Mag SS) Custom",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2680,8 +2680,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:4145 Gr110, AISI/ ASTM  A29",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:4145 Gr110, AISI/ ASTM  A29",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2706,8 +2706,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:M65, ISO 11960/API 5CT",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:M65, ISO 11960/API 5CT",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2732,8 +2732,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:Coil X52C, API 5CP",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Coil X52C, API 5CP",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2758,8 +2758,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:L320 or X46, ISO 3183/API 5L",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L320 or X46, ISO 3183/API 5L",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2784,8 +2784,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:WS-1 CS",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:WS-1 CS",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2810,8 +2810,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:WS-2 13Cr",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:WS-2 13Cr",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2836,8 +2836,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:WS-3 9Cr1Mo",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:WS-3 9Cr1Mo",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2862,8 +2862,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:WS-4 SST",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:WS-4 SST",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2888,8 +2888,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:WS-5 718",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:WS-5 718",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2914,8 +2914,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:WS-6 925",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:WS-6 925",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2940,8 +2940,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:WS-7 17-4 PH",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:WS-7 17-4 PH",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2966,8 +2966,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:WS-8 4140",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:WS-8 4140",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2992,8 +2992,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:WS-9 42Cr4Mo",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:WS-9 42Cr4Mo",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3018,8 +3018,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:SM 2731-125 (CRA Alloy 28-125 27Cr31Ni4Mo)",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM 2731-125 (CRA Alloy 28-125 27Cr31Ni4Mo)",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3044,8 +3044,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:V-150",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:V-150",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3070,8 +3070,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:UD-165",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:UD-165",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3096,8 +3096,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:SM-110XS, ISO 13679: CALIV",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM-110XS, ISO 13679: CALIV",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3122,8 +3122,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:SM-130CY, ISO 13679: CALIV",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM-130CY, ISO 13679: CALIV",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3148,8 +3148,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:VM110SS",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:VM110SS",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3174,8 +3174,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:SM 125-TT",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM 125-TT",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3200,8 +3200,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:VM95SS",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:VM95SS",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3226,8 +3226,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:4140-110",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:4140-110",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3252,8 +3252,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:VM140-CY",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:VM140-CY",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3278,8 +3278,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:VM125 HC",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:VM125 HC",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3304,8 +3304,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularAssemblyType:EX-80",
-      "kind": "osdu:wks:reference-data.TubularAssemblyType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:EX-80",
+      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Interpretation- PreDrill",
-      "kind": "osdu:wks:reference-data.PPFGContextType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:Interpretation- PreDrill",
+      "kind": "osdu:wks:reference-data--PPFGContextType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -30,8 +30,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Interpretation- PostDrill",
-      "kind": "osdu:wks:reference-data.PPFGContextType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:Interpretation- PostDrill",
+      "kind": "osdu:wks:reference-data--PPFGContextType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -58,8 +58,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Measured",
-      "kind": "osdu:wks:reference-data.PPFGContextType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:Measured",
+      "kind": "osdu:wks:reference-data--PPFGContextType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -86,8 +86,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Inferred",
-      "kind": "osdu:wks:reference-data.PPFGContextType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:Inferred",
+      "kind": "osdu:wks:reference-data--PPFGContextType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -114,8 +114,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Estimated",
-      "kind": "osdu:wks:reference-data.PPFGContextType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:Estimated",
+      "kind": "osdu:wks:reference-data--PPFGContextType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -142,8 +142,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Transform",
-      "kind": "osdu:wks:reference-data.PPFGContextType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:Transform",
+      "kind": "osdu:wks:reference-data--PPFGContextType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -170,8 +170,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGContextType:Basin Model",
-      "kind": "osdu:wks:reference-data.PPFGContextType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:Basin Model",
+      "kind": "osdu:wks:reference-data--PPFGContextType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -198,8 +198,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGContextType:RealTime",
-      "kind": "osdu:wks:reference-data.PPFGContextType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:RealTime",
+      "kind": "osdu:wks:reference-data--PPFGContextType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

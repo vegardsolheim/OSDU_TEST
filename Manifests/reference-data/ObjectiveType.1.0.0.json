@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/ObjectiveType:Stacking",
-      "kind": "osdu:wks:reference-data.ObjectiveType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--ObjectiveType:Stacking",
+      "kind": "osdu:wks:reference-data--ObjectiveType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -28,8 +28,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/ObjectiveType:Depth Migration",
-      "kind": "osdu:wks:reference-data.ObjectiveType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--ObjectiveType:Depth Migration",
+      "kind": "osdu:wks:reference-data--ObjectiveType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -54,8 +54,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/ObjectiveType:Time Migration",
-      "kind": "osdu:wks:reference-data.ObjectiveType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--ObjectiveType:Time Migration",
+      "kind": "osdu:wks:reference-data--ObjectiveType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -80,8 +80,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/ObjectiveType:Time Depth Conversion",
-      "kind": "osdu:wks:reference-data.ObjectiveType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--ObjectiveType:Time Depth Conversion",
+      "kind": "osdu:wks:reference-data--ObjectiveType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

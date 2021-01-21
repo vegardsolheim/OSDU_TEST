@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Development",
-      "kind": "osdu:wks:reference-data.DrillingReasonType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DrillingReasonType:Development",
+      "kind": "osdu:wks:reference-data--DrillingReasonType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -30,8 +30,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Stratigraphic Test",
-      "kind": "osdu:wks:reference-data.DrillingReasonType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DrillingReasonType:Stratigraphic Test",
+      "kind": "osdu:wks:reference-data--DrillingReasonType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -58,8 +58,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:New-field wildcat",
-      "kind": "osdu:wks:reference-data.DrillingReasonType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DrillingReasonType:New-field wildcat",
+      "kind": "osdu:wks:reference-data--DrillingReasonType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -86,8 +86,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:New-pool wildcat",
-      "kind": "osdu:wks:reference-data.DrillingReasonType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DrillingReasonType:New-pool wildcat",
+      "kind": "osdu:wks:reference-data--DrillingReasonType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -114,8 +114,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Deeper pool test",
-      "kind": "osdu:wks:reference-data.DrillingReasonType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DrillingReasonType:Deeper pool test",
+      "kind": "osdu:wks:reference-data--DrillingReasonType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -142,8 +142,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Shallower pool test",
-      "kind": "osdu:wks:reference-data.DrillingReasonType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DrillingReasonType:Shallower pool test",
+      "kind": "osdu:wks:reference-data--DrillingReasonType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -170,8 +170,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Extension",
-      "kind": "osdu:wks:reference-data.DrillingReasonType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DrillingReasonType:Extension",
+      "kind": "osdu:wks:reference-data--DrillingReasonType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -198,8 +198,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/DrillingReasonType:Service",
-      "kind": "osdu:wks:reference-data.DrillingReasonType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DrillingReasonType:Service",
+      "kind": "osdu:wks:reference-data--DrillingReasonType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

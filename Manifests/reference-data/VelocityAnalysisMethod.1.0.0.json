@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/VelocityAnalysisMethod:NMO",
-      "kind": "osdu:wks:reference-data.VelocityAnalysisMethod:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--VelocityAnalysisMethod:NMO",
+      "kind": "osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -28,8 +28,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/VelocityAnalysisMethod:Tomography",
-      "kind": "osdu:wks:reference-data.VelocityAnalysisMethod:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--VelocityAnalysisMethod:Tomography",
+      "kind": "osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
