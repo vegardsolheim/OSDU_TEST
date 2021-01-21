@@ -464,7 +464,8 @@ class ManifestGenerator(object):
         for key in sorted_keys:
             data = self.data.get(key)
             versioned_type = key.replace('.xlsx', '')
-            gov_model = self.type_catalog.governance_model(versioned_type)
+            full_type = '{}{}{}'.format(Constants.REF_DATA, Constants.GROUP_TYPE_SEPARATOR, versioned_type)
+            gov_model = self.type_catalog.governance_model(full_type)
             d, folder = self.__get_folder_and_record(data)
             if d is not None:
                 if Constants.PATH in d:
