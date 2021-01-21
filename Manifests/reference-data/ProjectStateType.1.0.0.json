@@ -20,12 +20,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
       "data": {
         "Name": "Proposal",
         "Description": "Under consideration for action.",
         "Code": "Prop",
-        "ID": "Prop"
+        "ID": "Prop",
+        "Source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a."
       }
     },
     {
@@ -47,12 +47,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
       "data": {
         "Name": "Planning",
         "Description": "Provisionally accepted while details are fleshed out.",
         "Code": "Plan",
-        "ID": "Plan"
+        "ID": "Plan",
+        "Source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a."
       }
     },
     {
@@ -74,12 +74,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
       "data": {
         "Name": "Procurement",
         "Description": "Funding approved and materiel and personnel getting acquired.",
         "Code": "Proc",
-        "ID": "Proc"
+        "ID": "Proc",
+        "Source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a."
       }
     },
     {
@@ -101,12 +101,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
       "data": {
         "Name": "Regulatory",
         "Description": "Government approvals in progress.",
         "Code": "Reg",
-        "ID": "Reg"
+        "ID": "Reg",
+        "Source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a."
       }
     },
     {
@@ -128,12 +128,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
       "data": {
         "Name": "Mobilization",
         "Description": "Execution approved and getting staged.",
         "Code": "Mob",
-        "ID": "Mob"
+        "ID": "Mob",
+        "Source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a."
       }
     },
     {
@@ -155,12 +155,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
       "data": {
         "Name": "Execution",
         "Description": "Project underway.",
         "Code": "Exec",
-        "ID": "Exec"
+        "ID": "Exec",
+        "Source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a."
       }
     },
     {
@@ -182,12 +182,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
       "data": {
         "Name": "Demobilization",
         "Description": "Project goals completed or terminated and execution components getting removed.",
         "Code": "Demob",
-        "ID": "Demob"
+        "ID": "Demob",
+        "Source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a."
       }
     },
     {
@@ -209,12 +209,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
       "data": {
         "Name": "Postmortem",
         "Description": "Execution completed and under review.",
         "Code": "Postmort",
-        "ID": "Postmort"
+        "ID": "Postmort",
+        "Source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a."
       }
     }
   ]

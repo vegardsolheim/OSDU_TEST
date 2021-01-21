@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Linear In Space",
         "ID": "Linear In Space",
-        "Code": "Linear In Space"
+        "Code": "Linear In Space",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Bicubic Spline",
         "ID": "Bicubic Spline",
-        "Code": "Bicubic Spline"
+        "Code": "Bicubic Spline",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -72,11 +72,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Linear In Time",
         "ID": "Linear In Time",
-        "Code": "Linear In Time"
+        "Code": "Linear In Time",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -98,11 +98,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Trilinear",
         "ID": "Trilinear",
-        "Code": "Trilinear"
+        "Code": "Trilinear",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -124,11 +124,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Horizon Based",
         "ID": "Horizon Based",
-        "Code": "Horizon Based"
+        "Code": "Horizon Based",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -150,11 +150,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Constant Vertically Up",
         "ID": "Constant Vertically Up",
-        "Code": "Constant Vertically Up"
+        "Code": "Constant Vertically Up",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -176,11 +176,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Constant Vertically Down",
         "ID": "Constant Vertically Down",
-        "Code": "Constant Vertically Down"
+        "Code": "Constant Vertically Down",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -202,11 +202,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Constant Vertically Midway",
         "ID": "Constant Vertically Midway",
-        "Code": "Constant Vertically Midway"
+        "Code": "Constant Vertically Midway",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

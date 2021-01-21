@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "V0",
         "ID": "V0",
-        "Code": "V0"
+        "Code": "V0",
+        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Vnmo",
         "ID": "Vnmo",
-        "Code": "Vnmo"
+        "Code": "Vnmo",
+        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -72,11 +72,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Vp",
         "ID": "Vp",
-        "Code": "Vp"
+        "Code": "Vp",
+        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -98,11 +98,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Vs",
         "ID": "Vs",
-        "Code": "Vs"
+        "Code": "Vs",
+        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -124,11 +124,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Delta",
         "ID": "Delta",
-        "Code": "Delta"
+        "Code": "Delta",
+        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -150,11 +150,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Eta",
         "ID": "Eta",
-        "Code": "Eta"
+        "Code": "Eta",
+        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -176,11 +176,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Epsilon",
         "ID": "Epsilon",
-        "Code": "Epsilon"
+        "Code": "Epsilon",
+        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

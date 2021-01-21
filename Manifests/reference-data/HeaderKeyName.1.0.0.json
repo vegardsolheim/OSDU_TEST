@@ -20,12 +20,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "CMPX",
         "Description": "X coordinate of bin center",
         "ID": "CMPX",
-        "Code": "CMPX"
+        "Code": "CMPX",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -47,12 +47,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "CMPY",
         "Description": "Y coordinate of bin center",
         "ID": "CMPY",
-        "Code": "CMPY"
+        "Code": "CMPY",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -74,12 +74,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "SRCX",
         "Description": "X coordinate of energy source",
         "ID": "SRCX",
-        "Code": "SRCX"
+        "Code": "SRCX",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -101,12 +101,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "SRCY",
         "Description": "Y coordinate of energy source",
         "ID": "SRCY",
-        "Code": "SRCY"
+        "Code": "SRCY",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -128,12 +128,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "RECX",
         "Description": "X coordinate of receiver",
         "ID": "RECX",
-        "Code": "RECX"
+        "Code": "RECX",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -155,12 +155,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "RECY",
         "Description": "Y coordinate of receiver",
         "ID": "RECY",
-        "Code": "RECY"
+        "Code": "RECY",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -182,12 +182,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "CMP",
         "Description": "Bin number for 2D",
         "ID": "CMP",
-        "Code": "CMP"
+        "Code": "CMP",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -209,12 +209,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "SP",
         "Description": "Shotpoint number",
         "ID": "SP",
-        "Code": "SP"
+        "Code": "SP",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -236,12 +236,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "INLINE",
         "Description": "Inline coordinate of bin center",
         "ID": "INLINE",
-        "Code": "INLINE"
+        "Code": "INLINE",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -263,12 +263,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "CROSSLINE",
         "Description": "Crossline coordinate of bin center",
         "ID": "CROSSLINE",
-        "Code": "CROSSLINE"
+        "Code": "CROSSLINE",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -290,12 +290,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "XYSCALAR",
         "Description": "Scalar for position coordinates",
         "ID": "XYSCALAR",
-        "Code": "XYSCALAR"
+        "Code": "XYSCALAR",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -317,12 +317,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "ZSCALAR",
         "Description": "Scalar for elevations",
         "ID": "ZSCALAR",
-        "Code": "ZSCALAR"
+        "Code": "ZSCALAR",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -344,12 +344,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "SPSCALAR",
         "Description": "Scalar for Shotpoint number",
         "ID": "SPSCALAR",
-        "Code": "SPSCALAR"
+        "Code": "SPSCALAR",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -371,12 +371,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "NSAMP",
         "Description": "Number of samples",
         "ID": "NSAMP",
-        "Code": "NSAMP"
+        "Code": "NSAMP",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -398,12 +398,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "SAMPINT",
         "Description": "Sample interval",
         "ID": "SAMPINT",
-        "Code": "SAMPINT"
+        "Code": "SAMPINT",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -425,12 +425,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "STARTTIME",
         "Description": "The time associated with the first sample, often the delay recording time.",
         "ID": "STARTTIME",
-        "Code": "STARTTIME"
+        "Code": "STARTTIME",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -452,12 +452,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "TIMEDATUM",
         "Description": "Elevation at zero time, usually referenced to MSL.",
         "ID": "TIMEDATUM",
-        "Code": "TIMEDATUM"
+        "Code": "TIMEDATUM",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -479,12 +479,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "RECELEV",
         "Description": "Receiver elevation",
         "ID": "RECELEV",
-        "Code": "RECELEV"
+        "Code": "RECELEV",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -506,12 +506,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "SRCELEV",
         "Description": "Source ground elevation",
         "ID": "SRCELEV",
-        "Code": "SRCELEV"
+        "Code": "SRCELEV",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -533,12 +533,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "SRCZ",
         "Description": "Source depth",
         "ID": "SRCZ",
-        "Code": "SRCZ"
+        "Code": "SRCZ",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -560,12 +560,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "RECWATERZ",
         "Description": "Receiver water depth",
         "ID": "RECWATERZ",
-        "Code": "RECWATERZ"
+        "Code": "RECWATERZ",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -587,12 +587,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "SRCWATERZ",
         "Description": "Source water depth",
         "ID": "SRCWATERZ",
-        "Code": "SRCWATERZ"
+        "Code": "SRCWATERZ",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -614,12 +614,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "DATUMELEVSRC",
         "Description": "Elevation of vertical datum at source, referenced to geodetic datum of CRS",
         "ID": "DATUMELEVSRC",
-        "Code": "DATUMELEVSRC"
+        "Code": "DATUMELEVSRC",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -641,12 +641,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "DATUMELEVREC",
         "Description": "Elevation of vertical datum at receiver, referenced to geodetic datum of CRS",
         "ID": "DATUMELEVREC",
-        "Code": "DATUMELEVREC"
+        "Code": "DATUMELEVREC",
+        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA f4f85d65."
       }
     }
   ]

@@ -20,12 +20,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Amplitude",
         "AttributionAuthority": "OSDU",
         "ID": "Amplitude",
-        "Code": "Amplitude"
+        "Code": "Amplitude",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -47,12 +47,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Phase",
         "AttributionAuthority": "OSDU",
         "ID": "Phase",
-        "Code": "Phase"
+        "Code": "Phase",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -74,12 +74,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Dip",
         "AttributionAuthority": "OSDU",
         "ID": "Dip",
-        "Code": "Dip"
+        "Code": "Dip",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -101,12 +101,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Azimuth",
         "AttributionAuthority": "OSDU",
         "ID": "Azimuth",
-        "Code": "Azimuth"
+        "Code": "Azimuth",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -128,12 +128,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Coherence",
         "AttributionAuthority": "OSDU",
         "ID": "Coherence",
-        "Code": "Coherence"
+        "Code": "Coherence",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -155,12 +155,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Curvature",
         "AttributionAuthority": "OSDU",
         "ID": "Curvature",
-        "Code": "Curvature"
+        "Code": "Curvature",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -182,12 +182,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Amplitude - Peak",
         "AttributionAuthority": "OSDU",
         "ID": "Amplitude - Peak",
-        "Code": "Amplitude - Peak"
+        "Code": "Amplitude - Peak",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -209,12 +209,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Amplitude - Average",
         "AttributionAuthority": "OSDU",
         "ID": "Amplitude - Average",
-        "Code": "Amplitude - Average"
+        "Code": "Amplitude - Average",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -236,12 +236,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Amplitude - Envelope",
         "AttributionAuthority": "OSDU",
         "ID": "Amplitude - Envelope",
-        "Code": "Amplitude - Envelope"
+        "Code": "Amplitude - Envelope",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -263,12 +263,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Amplitude - RMS",
         "AttributionAuthority": "OSDU",
         "ID": "Amplitude - RMS",
-        "Code": "Amplitude - RMS"
+        "Code": "Amplitude - RMS",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -290,12 +290,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Amplitude - Instantaneous",
         "AttributionAuthority": "OSDU",
         "ID": "Amplitude - Instantaneous",
-        "Code": "Amplitude - Instantaneous"
+        "Code": "Amplitude - Instantaneous",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -317,12 +317,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Frequency - Instantaneous",
         "AttributionAuthority": "OSDU",
         "ID": "Frequency - Instantaneous",
-        "Code": "Frequency - Instantaneous"
+        "Code": "Frequency - Instantaneous",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -344,12 +344,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Phase - Instantaneous",
         "AttributionAuthority": "OSDU",
         "ID": "Phase - Instantaneous",
-        "Code": "Phase - Instantaneous"
+        "Code": "Phase - Instantaneous",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -371,12 +371,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "AVO - Intercept",
         "AttributionAuthority": "OSDU",
         "ID": "AVO - Intercept",
-        "Code": "AVO - Intercept"
+        "Code": "AVO - Intercept",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -398,12 +398,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "AVO - Gradient",
         "AttributionAuthority": "OSDU",
         "ID": "AVO - Gradient",
-        "Code": "AVO - Gradient"
+        "Code": "AVO - Gradient",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -425,14 +425,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Time domain seismic data",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Time domain seismic data",
-        "Code": "Time domain seismic data"
+        "Code": "Time domain seismic data",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -454,14 +454,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Uphole",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Uphole",
-        "Code": "Uphole"
+        "Code": "Uphole",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -483,14 +483,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Sweep",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Sweep",
-        "Code": "Sweep"
+        "Code": "Sweep",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -512,14 +512,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Timing",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Timing",
-        "Code": "Timing"
+        "Code": "Timing",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -541,14 +541,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Waterbreak",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Waterbreak",
-        "Code": "Waterbreak"
+        "Code": "Waterbreak",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -570,14 +570,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Near-field gun signature",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Near-field gun signature",
-        "Code": "Near-field gun signature"
+        "Code": "Near-field gun signature",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -599,14 +599,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Far-field gun signature",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Far-field gun signature",
-        "Code": "Far-field gun signature"
+        "Code": "Far-field gun signature",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -628,14 +628,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Seismic pressure sensor",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Seismic pressure sensor",
-        "Code": "Seismic pressure sensor"
+        "Code": "Seismic pressure sensor",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -657,14 +657,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Multicomponent seismic sensor \u2013 Vertical component",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Multicomponent seismic sensor \u2013 Vertical component",
-        "Code": "Multicomponent seismic sensor \u2013 Vertical component"
+        "Code": "Multicomponent seismic sensor \u2013 Vertical component",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -686,14 +686,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Multicomponent seismic sensor \u2013 Cross-line component",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Multicomponent seismic sensor \u2013 Cross-line component",
-        "Code": "Multicomponent seismic sensor \u2013 Cross-line component"
+        "Code": "Multicomponent seismic sensor \u2013 Cross-line component",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -715,14 +715,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Multicomponent seismic sensor \u2013 In-line component",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Multicomponent seismic sensor \u2013 In-line component",
-        "Code": "Multicomponent seismic sensor \u2013 In-line component"
+        "Code": "Multicomponent seismic sensor \u2013 In-line component",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -744,14 +744,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotated multicomponent seismic sensor \u2013 Vertical component",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Rotated multicomponent seismic sensor \u2013 Vertical component",
-        "Code": "Rotated multicomponent seismic sensor \u2013 Vertical component"
+        "Code": "Rotated multicomponent seismic sensor \u2013 Vertical component",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -773,14 +773,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotated multicomponent seismic sensor \u2013 Transverse component",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Rotated multicomponent seismic sensor \u2013 Transverse component",
-        "Code": "Rotated multicomponent seismic sensor \u2013 Transverse component"
+        "Code": "Rotated multicomponent seismic sensor \u2013 Transverse component",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -802,14 +802,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotated multicomponent seismic sensor \u2013 Radial component",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Rotated multicomponent seismic sensor \u2013 Radial component",
-        "Code": "Rotated multicomponent seismic sensor \u2013 Radial component"
+        "Code": "Rotated multicomponent seismic sensor \u2013 Radial component",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -831,14 +831,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Vibrator reaction mass",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Vibrator reaction mass",
-        "Code": "Vibrator reaction mass"
+        "Code": "Vibrator reaction mass",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -860,14 +860,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Vibrator baseplate",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Vibrator baseplate",
-        "Code": "Vibrator baseplate"
+        "Code": "Vibrator baseplate",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -889,14 +889,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Vibrator estimated ground force",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Vibrator estimated ground force",
-        "Code": "Vibrator estimated ground force"
+        "Code": "Vibrator estimated ground force",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -918,14 +918,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Vibrator reference",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Vibrator reference",
-        "Code": "Vibrator reference"
+        "Code": "Vibrator reference",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -947,14 +947,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Time-velocity pairs",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Time-velocity pairs",
-        "Code": "Time-velocity pairs"
+        "Code": "Time-velocity pairs",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -976,14 +976,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Time-depth pairs",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Time-depth pairs",
-        "Code": "Time-depth pairs"
+        "Code": "Time-depth pairs",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -1005,14 +1005,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Depth-velocity pairs",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Depth-velocity pairs",
-        "Code": "Depth-velocity pairs"
+        "Code": "Depth-velocity pairs",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -1034,14 +1034,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Depth domain seismic data",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Depth domain seismic data",
-        "Code": "Depth domain seismic data"
+        "Code": "Depth domain seismic data",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -1063,14 +1063,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Gravity potential",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Gravity potential",
-        "Code": "Gravity potential"
+        "Code": "Gravity potential",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -1092,14 +1092,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Electric field \u2013 Vertical component",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Electric field \u2013 Vertical component",
-        "Code": "Electric field \u2013 Vertical component"
+        "Code": "Electric field \u2013 Vertical component",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -1121,14 +1121,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Electric field \u2013 Cross-line component",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Electric field \u2013 Cross-line component",
-        "Code": "Electric field \u2013 Cross-line component"
+        "Code": "Electric field \u2013 Cross-line component",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -1150,14 +1150,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Electric field \u2013 In-line component",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Electric field \u2013 In-line component",
-        "Code": "Electric field \u2013 In-line component"
+        "Code": "Electric field \u2013 In-line component",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -1179,14 +1179,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotated electric field \u2013 Vertical component",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Rotated electric field \u2013 Vertical component",
-        "Code": "Rotated electric field \u2013 Vertical component"
+        "Code": "Rotated electric field \u2013 Vertical component",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -1208,14 +1208,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotated electric field \u2013 Transverse component",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Rotated electric field \u2013 Transverse component",
-        "Code": "Rotated electric field \u2013 Transverse component"
+        "Code": "Rotated electric field \u2013 Transverse component",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -1237,14 +1237,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotated electric field \u2013 Radial component",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Rotated electric field \u2013 Radial component",
-        "Code": "Rotated electric field \u2013 Radial component"
+        "Code": "Rotated electric field \u2013 Radial component",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -1266,14 +1266,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Magnetic field \u2013 Vertical component",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Magnetic field \u2013 Vertical component",
-        "Code": "Magnetic field \u2013 Vertical component"
+        "Code": "Magnetic field \u2013 Vertical component",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -1295,14 +1295,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Magnetic field \u2013 Cross-line component",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Magnetic field \u2013 Cross-line component",
-        "Code": "Magnetic field \u2013 Cross-line component"
+        "Code": "Magnetic field \u2013 Cross-line component",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -1324,14 +1324,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Magnetic field \u2013 In-line component",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Magnetic field \u2013 In-line component",
-        "Code": "Magnetic field \u2013 In-line component"
+        "Code": "Magnetic field \u2013 In-line component",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -1353,14 +1353,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotated magnetic field \u2013 Vertical component",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Rotated magnetic field \u2013 Vertical component",
-        "Code": "Rotated magnetic field \u2013 Vertical component"
+        "Code": "Rotated magnetic field \u2013 Vertical component",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -1382,14 +1382,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotated magnetic field \u2013 Transverse component",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Rotated magnetic field \u2013 Transverse component",
-        "Code": "Rotated magnetic field \u2013 Transverse component"
+        "Code": "Rotated magnetic field \u2013 Transverse component",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -1411,14 +1411,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotated magnetic field \u2013 Radial component",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Rotated magnetic field \u2013 Radial component",
-        "Code": "Rotated magnetic field \u2013 Radial component"
+        "Code": "Rotated magnetic field \u2013 Radial component",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -1440,14 +1440,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotational sensor \u2013 Pitch",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Rotational sensor \u2013 Pitch",
-        "Code": "Rotational sensor \u2013 Pitch"
+        "Code": "Rotational sensor \u2013 Pitch",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -1469,14 +1469,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotational sensor \u2013 Roll",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Rotational sensor \u2013 Roll",
-        "Code": "Rotational sensor \u2013 Roll"
+        "Code": "Rotational sensor \u2013 Roll",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -1498,14 +1498,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Rotational sensor \u2013 Yaw",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Rotational sensor \u2013 Yaw",
-        "Code": "Rotational sensor \u2013 Yaw"
+        "Code": "Rotational sensor \u2013 Yaw",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

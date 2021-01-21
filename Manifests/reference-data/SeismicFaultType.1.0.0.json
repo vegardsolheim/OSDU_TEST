@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Thrust",
         "ID": "Thrust",
-        "Code": "Thrust"
+        "Code": "Thrust",
+        "Source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Reverse",
         "ID": "Reverse",
-        "Code": "Reverse"
+        "Code": "Reverse",
+        "Source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -72,11 +72,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Normal",
         "ID": "Normal",
-        "Code": "Normal"
+        "Code": "Normal",
+        "Source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -98,11 +98,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Strike-slip",
         "ID": "Strike-slip",
-        "Code": "Strike-slip"
+        "Code": "Strike-slip",
+        "Source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

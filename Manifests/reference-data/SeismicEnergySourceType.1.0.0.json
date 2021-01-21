@@ -20,12 +20,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA e5161bbd.",
       "data": {
         "Name": "Airgun",
         "Description": "Uses impulsive release of compressed gas within water column",
         "Code": "Airgun",
-        "ID": "Airgun"
+        "ID": "Airgun",
+        "Source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA e5161bbd."
       }
     },
     {
@@ -47,12 +47,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA e5161bbd.",
       "data": {
         "Name": "Vibroseis",
         "Description": "Uses oscillating mass coupled to Earth's surface onshore",
         "Code": "Vibroseis",
-        "ID": "Vibroseis"
+        "ID": "Vibroseis",
+        "Source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA e5161bbd."
       }
     },
     {
@@ -74,12 +74,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA e5161bbd.",
       "data": {
         "Name": "Dynamite",
         "Description": "Uses chemical explosives",
         "Code": "Dynamite",
-        "ID": "Dynamite"
+        "ID": "Dynamite",
+        "Source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA e5161bbd."
       }
     },
     {
@@ -101,12 +101,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA e5161bbd.",
       "data": {
         "Name": "Watergun",
         "Description": "Uses impulsive release of water within water column",
         "Code": "Watergun",
-        "ID": "Watergun"
+        "ID": "Watergun",
+        "Source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA e5161bbd."
       }
     }
   ]

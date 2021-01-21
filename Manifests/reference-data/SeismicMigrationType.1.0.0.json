@@ -20,12 +20,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
       "data": {
         "Name": "Poststack Time",
         "Description": "Imaging with approximately flat earth assumption applied to stacked traces",
         "Code": "TimeMig",
-        "ID": "TimeMig"
+        "ID": "TimeMig",
+        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
       }
     },
     {
@@ -47,12 +47,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
       "data": {
         "Name": "Poststack Depth",
         "Description": "Imaging with lateral velocity gradients applied to stacked traces",
         "Code": "DepthMig",
-        "ID": "DepthMig"
+        "ID": "DepthMig",
+        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
       }
     },
     {
@@ -74,12 +74,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
       "data": {
         "Name": "Prestack Time",
         "Description": "Imaging with approximately flat earth assumption applied to gathers",
         "Code": "PSTM",
-        "ID": "PSTM"
+        "ID": "PSTM",
+        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
       }
     },
     {
@@ -101,12 +101,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
       "data": {
         "Name": "Prestack Depth",
         "Description": "Imaging with lateral velocity gradients applied to gathers",
         "Code": "PSDM",
-        "ID": "PSDM"
+        "ID": "PSDM",
+        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
       }
     },
     {
@@ -128,12 +128,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
       "data": {
         "Name": "Poststack Time - Kirchhoff",
         "Description": "Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm",
         "Code": "TimeMig-Kirch",
-        "ID": "TimeMig-Kirch"
+        "ID": "TimeMig-Kirch",
+        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
       }
     },
     {
@@ -155,12 +155,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
       "data": {
         "Name": "Poststack Depth - Kirchhoff",
         "Description": "Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm",
         "Code": "DepthMig-Kirch",
-        "ID": "DepthMig-Kirch"
+        "ID": "DepthMig-Kirch",
+        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
       }
     },
     {
@@ -182,12 +182,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
       "data": {
         "Name": "Prestack Time - Kirchhoff",
         "Description": "Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm",
         "Code": "PSTM-Kirch",
-        "ID": "PSTM-Kirch"
+        "ID": "PSTM-Kirch",
+        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
       }
     },
     {
@@ -209,12 +209,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
       "data": {
         "Name": "Prestack Depth - Kirchhoff",
         "Description": "Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm",
         "Code": "PSDM-Kirch",
-        "ID": "PSDM-Kirch"
+        "ID": "PSDM-Kirch",
+        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
       }
     }
   ]

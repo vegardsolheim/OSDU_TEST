@@ -20,13 +20,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Slot Name",
         "Description": "Slot Name",
         "AttributionAuthority": "OSDU",
         "ID": "Slot Name",
-        "Code": "Slot Name"
+        "Code": "Slot Name",
+        "Source": "Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -48,13 +48,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Permit Number",
         "Description": "Permit Number",
         "AttributionAuthority": "OSDU",
         "ID": "Permit Number",
-        "Code": "Permit Number"
+        "Code": "Permit Number",
+        "Source": "Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

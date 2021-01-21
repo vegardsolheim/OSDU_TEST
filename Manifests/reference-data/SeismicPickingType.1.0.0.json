@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Primary Seed",
         "ID": "Primary Seed",
-        "Code": "Primary Seed"
+        "Code": "Primary Seed",
+        "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Interpolated Seed",
         "ID": "Interpolated Seed",
-        "Code": "Interpolated Seed"
+        "Code": "Interpolated Seed",
+        "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -72,11 +72,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Autotracked",
         "ID": "Autotracked",
-        "Code": "Autotracked"
+        "Code": "Autotracked",
+        "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -98,11 +98,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Mixed",
         "ID": "Mixed",
-        "Code": "Mixed"
+        "Code": "Mixed",
+        "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -124,11 +124,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Manual",
         "ID": "Manual",
-        "Code": "Manual"
+        "Code": "Manual",
+        "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

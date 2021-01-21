@@ -20,12 +20,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Processing",
         "Description": "Created by data processing activity.",
         "Code": "Proc",
-        "ID": "Proc"
+        "ID": "Proc",
+        "Source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -47,12 +47,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Acquisition",
         "Description": "Created based on nominal acquisition design.",
         "Code": "Acq",
-        "ID": "Acq"
+        "ID": "Acq",
+        "Source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA f4f85d65."
       }
     },
     {
@@ -74,12 +74,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA f4f85d65.",
       "data": {
         "Name": "Velocity",
         "Description": "Created brom velocity modeling.",
         "Code": "Vel",
-        "ID": "Vel"
+        "ID": "Vel",
+        "Source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA f4f85d65."
       }
     }
   ]

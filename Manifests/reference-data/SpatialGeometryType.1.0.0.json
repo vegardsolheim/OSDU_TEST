@@ -20,12 +20,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Point",
         "Description": "Point",
         "ID": "Point",
-        "Code": "Point"
+        "Code": "Point",
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -47,12 +47,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "MultiPoint",
         "Description": "MultiPoint",
         "ID": "MultiPoint",
-        "Code": "MultiPoint"
+        "Code": "MultiPoint",
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -74,12 +74,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Line",
         "Description": "Line",
         "ID": "Line",
-        "Code": "Line"
+        "Code": "Line",
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -101,12 +101,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "MultiLine",
         "Description": "MultiLine",
         "ID": "MultiLine",
-        "Code": "MultiLine"
+        "Code": "MultiLine",
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -128,12 +128,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "MultiLine Segment",
         "Description": "Geometry PolylineSegment defines a homogeneous segment of a Geometry Polyline. Each Geometry PolylineSegment shall be in, at most, one Geometry Polyline (adapted from ISO/TC 211).",
         "ID": "MultiLine Segment",
-        "Code": "MultiLine Segment"
+        "Code": "MultiLine Segment",
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -155,12 +155,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Ring",
         "Description": "A Geometry Ring is a closed curve made of one or several Geometry Polylines connected in a cycle. The EndPoint of each Geometry Polyline in the sequence is the StartPoint of the next Geometry Polyline in the sequence (adapted from ISO/TC 211). Geometry Polylines in a Geometry Ring do not intersect each other.",
         "ID": "Ring",
-        "Code": "Ring"
+        "Code": "Ring",
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -182,12 +182,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Polygon",
         "Description": "Polygon",
         "ID": "Polygon",
-        "Code": "Polygon"
+        "Code": "Polygon",
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -209,12 +209,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "MultiPolygon",
         "Description": "MultiPolygon",
         "ID": "MultiPolygon",
-        "Code": "MultiPolygon"
+        "Code": "MultiPolygon",
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

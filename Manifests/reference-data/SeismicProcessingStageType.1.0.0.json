@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Migration",
         "ID": "Migration",
-        "Code": "Migration"
+        "Code": "Migration",
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Modeling Result",
         "ID": "Modeling Result",
-        "Code": "Modeling Result"
+        "Code": "Modeling Result",
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -72,11 +72,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Synthetic Model",
         "ID": "Synthetic Model",
-        "Code": "Synthetic Model"
+        "Code": "Synthetic Model",
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -98,11 +98,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Inversion",
         "ID": "Inversion",
-        "Code": "Inversion"
+        "Code": "Inversion",
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -124,11 +124,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Phase Rotation",
         "ID": "Phase Rotation",
-        "Code": "Phase Rotation"
+        "Code": "Phase Rotation",
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -150,11 +150,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Stack",
         "ID": "Stack",
-        "Code": "Stack"
+        "Code": "Stack",
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -176,11 +176,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Field",
         "ID": "Field",
-        "Code": "Field"
+        "Code": "Field",
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

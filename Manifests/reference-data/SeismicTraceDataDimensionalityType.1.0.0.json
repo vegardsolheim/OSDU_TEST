@@ -20,12 +20,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.",
       "data": {
         "Name": "1D",
         "Description": "Trace dataset represents a single depth point (e.g. seismogram)",
         "Code": "1D",
-        "ID": "1D"
+        "ID": "1D",
+        "Source": "Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c."
       }
     },
     {
@@ -47,12 +47,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.",
       "data": {
         "Name": "2D",
         "Description": "Trace dataset represents depth points along a line (e.g. section)",
         "Code": "2D",
-        "ID": "2D"
+        "ID": "2D",
+        "Source": "Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c."
       }
     },
     {
@@ -74,12 +74,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.",
       "data": {
         "Name": "3D",
         "Description": "Trace dataset represents  depth points across a plane (e.g. volume)",
         "Code": "3D",
-        "ID": "3D"
+        "ID": "3D",
+        "Source": "Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c."
       }
     },
     {
@@ -101,12 +101,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.",
       "data": {
         "Name": "4D",
         "Description": "Trace dataset represents depth points with time lapse",
         "Code": "4D",
-        "ID": "4D"
+        "ID": "4D",
+        "Source": "Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c."
       }
     }
   ]

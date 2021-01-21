@@ -20,12 +20,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Area",
         "Code": "Area",
         "AttributionAuthority": "OSDU",
-        "ID": "Area"
+        "ID": "Area",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -47,12 +47,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Associated State",
         "Code": "AssociatedState",
         "AttributionAuthority": "OSDU",
-        "ID": "AssociatedState"
+        "ID": "AssociatedState",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -74,12 +74,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Autonomous Community",
         "Code": "AutonomousCommunity",
         "AttributionAuthority": "OSDU",
-        "ID": "AutonomousCommunity"
+        "ID": "AutonomousCommunity",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -101,12 +101,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Barony",
         "Code": "Barony",
         "AttributionAuthority": "OSDU",
-        "ID": "Barony"
+        "ID": "Barony",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -128,12 +128,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Canton",
         "Code": "Canton",
         "AttributionAuthority": "OSDU",
-        "ID": "Canton"
+        "ID": "Canton",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -155,12 +155,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Capital City",
         "Code": "CapitalCity",
         "AttributionAuthority": "OSDU",
-        "ID": "CapitalCity"
+        "ID": "CapitalCity",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -182,12 +182,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "City",
         "Code": "City",
         "AttributionAuthority": "OSDU",
-        "ID": "City"
+        "ID": "City",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -209,12 +209,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Community",
         "Code": "Community",
         "AttributionAuthority": "OSDU",
-        "ID": "Community"
+        "ID": "Community",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -236,12 +236,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Confederated State",
         "Code": "ConfederatedState",
         "AttributionAuthority": "OSDU",
-        "ID": "ConfederatedState"
+        "ID": "ConfederatedState",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -263,12 +263,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Constituency",
         "Code": "Constituency",
         "AttributionAuthority": "OSDU",
-        "ID": "Constituency"
+        "ID": "Constituency",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -290,12 +290,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Country",
         "Code": "Country",
         "AttributionAuthority": "OSDU",
-        "ID": "Country"
+        "ID": "Country",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -317,12 +317,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "County",
         "Code": "County",
         "AttributionAuthority": "OSDU",
-        "ID": "County"
+        "ID": "County",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -344,12 +344,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Crown Dependency",
         "Code": "CrownDependency",
         "AttributionAuthority": "OSDU",
-        "ID": "CrownDependency"
+        "ID": "CrownDependency",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -371,12 +371,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Department",
         "Code": "Department",
         "AttributionAuthority": "OSDU",
-        "ID": "Department"
+        "ID": "Department",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -398,12 +398,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "District",
         "Code": "District",
         "AttributionAuthority": "OSDU",
-        "ID": "District"
+        "ID": "District",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -425,12 +425,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Division",
         "Code": "Division",
         "AttributionAuthority": "OSDU",
-        "ID": "Division"
+        "ID": "Division",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -452,12 +452,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Duchy",
         "Code": "Duchy",
         "AttributionAuthority": "OSDU",
-        "ID": "Duchy"
+        "ID": "Duchy",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -479,12 +479,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Empire",
         "Code": "Empire",
         "AttributionAuthority": "OSDU",
-        "ID": "Empire"
+        "ID": "Empire",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -506,12 +506,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Entity",
         "Code": "Entity",
         "AttributionAuthority": "OSDU",
-        "ID": "Entity"
+        "ID": "Entity",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -533,12 +533,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Federated state",
         "Code": "FederatedState",
         "AttributionAuthority": "OSDU",
-        "ID": "FederatedState"
+        "ID": "FederatedState",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -560,12 +560,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Governorate",
         "Code": "Governorate",
         "AttributionAuthority": "OSDU",
-        "ID": "Governorate"
+        "ID": "Governorate",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -587,12 +587,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Hundred",
         "Code": "Hundred",
         "AttributionAuthority": "OSDU",
-        "ID": "Hundred"
+        "ID": "Hundred",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -614,12 +614,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Indian Reservation",
         "Code": "IndianReservation",
         "AttributionAuthority": "OSDU",
-        "ID": "IndianReservation"
+        "ID": "IndianReservation",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -641,12 +641,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Insular Area",
         "Code": "InsularArea",
         "AttributionAuthority": "OSDU",
-        "ID": "InsularArea"
+        "ID": "InsularArea",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -668,12 +668,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Kingdom",
         "Code": "Kingdom",
         "AttributionAuthority": "OSDU",
-        "ID": "Kingdom"
+        "ID": "Kingdom",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -695,12 +695,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Local Council",
         "Code": "LocalCouncil",
         "AttributionAuthority": "OSDU",
-        "ID": "LocalCouncil"
+        "ID": "LocalCouncil",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -722,12 +722,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Local Government Area",
         "Code": "LocalGovernmentArea",
         "AttributionAuthority": "OSDU",
-        "ID": "LocalGovernmentArea"
+        "ID": "LocalGovernmentArea",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -749,12 +749,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Metropolitan Area",
         "Code": "MetropolitanArea",
         "AttributionAuthority": "OSDU",
-        "ID": "MetropolitanArea"
+        "ID": "MetropolitanArea",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -776,12 +776,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Municipality",
         "Code": "Municipality",
         "AttributionAuthority": "OSDU",
-        "ID": "Municipality"
+        "ID": "Municipality",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -803,12 +803,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "National Recreation Area",
         "Code": "NationalRecreationArea",
         "AttributionAuthority": "OSDU",
-        "ID": "NationalRecreationArea"
+        "ID": "NationalRecreationArea",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -830,12 +830,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Oblast",
         "Code": "Oblast",
         "AttributionAuthority": "OSDU",
-        "ID": "Oblast"
+        "ID": "Oblast",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -857,12 +857,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Parish",
         "Code": "Parish",
         "AttributionAuthority": "OSDU",
-        "ID": "Parish"
+        "ID": "Parish",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -884,12 +884,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Prefecture",
         "Code": "Prefecture",
         "AttributionAuthority": "OSDU",
-        "ID": "Prefecture"
+        "ID": "Prefecture",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -911,12 +911,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Principality",
         "Code": "Principality",
         "AttributionAuthority": "OSDU",
-        "ID": "Principality"
+        "ID": "Principality",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -938,12 +938,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Province",
         "Code": "Province",
         "AttributionAuthority": "OSDU",
-        "ID": "Province"
+        "ID": "Province",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -965,12 +965,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Rancheria",
         "Code": "Rancheria",
         "AttributionAuthority": "OSDU",
-        "ID": "Rancheria"
+        "ID": "Rancheria",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -992,12 +992,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Region",
         "Code": "Region",
         "AttributionAuthority": "OSDU",
-        "ID": "Region"
+        "ID": "Region",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -1019,12 +1019,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Regional County",
         "Code": "RegionalCounty",
         "AttributionAuthority": "OSDU",
-        "ID": "RegionalCounty"
+        "ID": "RegionalCounty",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -1046,12 +1046,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Rural",
         "Code": "Rural",
         "AttributionAuthority": "OSDU",
-        "ID": "Rural"
+        "ID": "Rural",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -1073,12 +1073,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Shire",
         "Code": "Shire",
         "AttributionAuthority": "OSDU",
-        "ID": "Shire"
+        "ID": "Shire",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -1100,12 +1100,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Sovereign State",
         "Code": "SovereignState",
         "AttributionAuthority": "OSDU",
-        "ID": "SovereignState"
+        "ID": "SovereignState",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -1127,12 +1127,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Special Administrative Region",
         "Code": "SpecialAdministrativeRegion",
         "AttributionAuthority": "OSDU",
-        "ID": "SpecialAdministrativeRegion"
+        "ID": "SpecialAdministrativeRegion",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -1154,12 +1154,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "State",
         "Code": "State",
         "AttributionAuthority": "OSDU",
-        "ID": "State"
+        "ID": "State",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -1181,12 +1181,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Territory",
         "Code": "Territory",
         "AttributionAuthority": "OSDU",
-        "ID": "Territory"
+        "ID": "Territory",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -1208,12 +1208,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Town",
         "Code": "Town",
         "AttributionAuthority": "OSDU",
-        "ID": "Town"
+        "ID": "Town",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -1235,12 +1235,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Township",
         "Code": "Township",
         "AttributionAuthority": "OSDU",
-        "ID": "Township"
+        "ID": "Township",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -1262,12 +1262,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Urban area",
         "Code": "UrbanArea",
         "AttributionAuthority": "OSDU",
-        "ID": "UrbanArea"
+        "ID": "UrbanArea",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -1289,12 +1289,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Village",
         "Code": "Village",
         "AttributionAuthority": "OSDU",
-        "ID": "Village"
+        "ID": "Village",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     },
     {
@@ -1316,12 +1316,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79.",
       "data": {
         "Name": "Voivodeship",
         "Code": "Voivodeship",
         "AttributionAuthority": "OSDU",
-        "ID": "Voivodeship"
+        "ID": "Voivodeship",
+        "Source": "Workbook Authoring/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 788e2b79."
       }
     }
   ]

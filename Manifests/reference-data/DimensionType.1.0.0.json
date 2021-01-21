@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "1D",
         "ID": "1D",
-        "Code": "1D"
+        "Code": "1D",
+        "Source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "2D",
         "ID": "2D",
-        "Code": "2D"
+        "Code": "2D",
+        "Source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -72,11 +72,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "3D",
         "ID": "3D",
-        "Code": "3D"
+        "Code": "3D",
+        "Source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -98,11 +98,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "1D_TL",
         "ID": "1D_TL",
-        "Code": "1D_TL"
+        "Code": "1D_TL",
+        "Source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -124,11 +124,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "2D_TL",
         "ID": "2D_TL",
-        "Code": "2D_TL"
+        "Code": "2D_TL",
+        "Source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -150,11 +150,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "3D_TL",
         "ID": "3D_TL",
-        "Code": "3D_TL"
+        "Code": "3D_TL",
+        "Source": "Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

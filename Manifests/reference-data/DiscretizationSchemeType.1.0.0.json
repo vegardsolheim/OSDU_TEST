@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/DiscretizationSchemeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Vertex",
         "ID": "Vertex",
-        "Code": "Vertex"
+        "Code": "Vertex",
+        "Source": "Workbook Published/DiscretizationSchemeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/DiscretizationSchemeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Center",
         "ID": "Center",
-        "Code": "Center"
+        "Code": "Center",
+        "Source": "Workbook Published/DiscretizationSchemeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -72,11 +72,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/DiscretizationSchemeType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Average",
         "ID": "Average",
-        "Code": "Average"
+        "Code": "Average",
+        "Source": "Workbook Published/DiscretizationSchemeType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

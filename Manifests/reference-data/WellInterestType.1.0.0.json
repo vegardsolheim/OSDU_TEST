@@ -20,13 +20,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Operated",
         "Description": "Operated",
         "AttributionAuthority": "OSDU",
         "ID": "Operated",
-        "Code": "Operated"
+        "Code": "Operated",
+        "Source": "Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -48,13 +48,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Non Operated Joint Venture",
         "Description": "Non Operated Joint Venture",
         "AttributionAuthority": "OSDU",
         "ID": "Non Operated Joint Venture",
-        "Code": "Non Operated Joint Venture"
+        "Code": "Non Operated Joint Venture",
+        "Source": "Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -76,13 +76,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Competitor",
         "Description": "Competitor",
         "AttributionAuthority": "OSDU",
         "ID": "Competitor",
-        "Code": "Competitor"
+        "Code": "Competitor",
+        "Source": "Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]

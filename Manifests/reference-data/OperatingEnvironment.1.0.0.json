@@ -20,13 +20,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 8c7c5f5c.",
       "data": {
         "Name": "Onshore",
         "Description": "On land",
         "AttributionAuthority": "OSDU",
         "ID": "Onshore",
-        "Code": "Onshore"
+        "Code": "Onshore",
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 8c7c5f5c."
       }
     },
     {
@@ -48,13 +48,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 8c7c5f5c.",
       "data": {
         "Name": "Midshore",
         "Description": "Transitional marine environment",
         "AttributionAuthority": "OSDU",
         "ID": "Midshore",
-        "Code": "Midshore"
+        "Code": "Midshore",
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 8c7c5f5c."
       }
     },
     {
@@ -76,13 +76,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 8c7c5f5c.",
       "data": {
         "Name": "Offshore",
         "Description": "At sea some distance from the shore",
         "AttributionAuthority": "OSDU",
         "ID": "Offshore",
-        "Code": "Offshore"
+        "Code": "Offshore",
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 8c7c5f5c."
       }
     }
   ]

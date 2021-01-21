@@ -20,13 +20,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Compressional",
         "Description": "Dataset computed within a compressional tectonic context",
         "AttributionAuthority": "OSDU",
         "ID": "Compressional",
-        "Code": "Compressional"
+        "Code": "Compressional",
+        "Source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -48,13 +48,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Strike Slip",
         "Description": "Dataset computed within a StrikeSlip tectonic context",
         "AttributionAuthority": "OSDU",
         "ID": "Strike Slip",
-        "Code": "Strike Slip"
+        "Code": "Strike Slip",
+        "Source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -76,13 +76,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Extensional",
         "Description": "Dataset computed within an extensional tectonic context",
         "AttributionAuthority": "OSDU",
         "ID": "Extensional",
-        "Code": "Extensional"
+        "Code": "Extensional",
+        "Source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -104,13 +104,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Transpressional",
         "Description": "Dataset computed within a transpressional tectonic context",
         "AttributionAuthority": "OSDU",
         "ID": "Transpressional",
-        "Code": "Transpressional"
+        "Code": "Transpressional",
+        "Source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -132,13 +132,13 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Transtensional",
         "Description": "Dataset computed within a transtensional tectonic context",
         "AttributionAuthority": "OSDU",
         "ID": "Transtensional",
-        "Code": "Transtensional"
+        "Code": "Transtensional",
+        "Source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096."
       }
     }
   ]

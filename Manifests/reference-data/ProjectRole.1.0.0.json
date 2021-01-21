@@ -20,12 +20,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.",
       "data": {
         "Name": "Project Manager",
         "Description": "Leads project on behalf of operator.",
         "Code": "ProjMgr",
-        "ID": "ProjMgr"
+        "ID": "ProjMgr",
+        "Source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1."
       }
     },
     {
@@ -47,12 +47,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.",
       "data": {
         "Name": "Party Chief",
         "Description": "Leads crew responsible for execution.",
         "Code": "PartyChief",
-        "ID": "PartyChief"
+        "ID": "PartyChief",
+        "Source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1."
       }
     },
     {
@@ -74,12 +74,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.",
       "data": {
         "Name": "Client Representative",
         "Description": "Primary liason between contractor and operator.",
         "Code": "ClientRep",
-        "ID": "ClientRep"
+        "ID": "ClientRep",
+        "Source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1."
       }
     },
     {
@@ -101,12 +101,12 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.",
       "data": {
         "Name": "Senior Observer",
         "Description": "Leads team responsible for recording (data acquisition).",
         "Code": "SnrObs",
-        "ID": "SnrObs"
+        "ID": "SnrObs",
+        "Source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1."
       }
     }
   ]

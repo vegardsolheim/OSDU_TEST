@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Casing",
         "ID": "Casing",
-        "Code": "Casing"
+        "Code": "Casing",
+        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Float Collar",
         "ID": "Float Collar",
-        "Code": "Float Collar"
+        "Code": "Float Collar",
+        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -72,11 +72,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Hangers",
         "ID": "Hangers",
-        "Code": "Hangers"
+        "Code": "Hangers",
+        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -98,11 +98,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Polished Bore Receptacles",
         "ID": "Polished Bore Receptacles",
-        "Code": "Polished Bore Receptacles"
+        "Code": "Polished Bore Receptacles",
+        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -124,11 +124,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Packer",
         "ID": "Packer",
-        "Code": "Packer"
+        "Code": "Packer",
+        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -150,11 +150,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Casing Scraper",
         "ID": "Casing Scraper",
-        "Code": "Casing Scraper"
+        "Code": "Casing Scraper",
+        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -176,11 +176,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Wellbore Equipment",
         "ID": "Wellbore Equipment",
-        "Code": "Wellbore Equipment"
+        "Code": "Wellbore Equipment",
+        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -202,11 +202,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "Unknown",
         "ID": "Unknown",
-        "Code": "Unknown"
+        "Code": "Unknown",
+        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096."
       }
     }
   ]

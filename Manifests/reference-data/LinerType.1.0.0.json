@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "slotted",
         "ID": "slotted",
-        "Code": "slotted"
+        "Code": "slotted",
+        "Source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "gravel packed",
         "ID": "gravel packed",
-        "Code": "gravel packed"
+        "Code": "gravel packed",
+        "Source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
@@ -72,11 +72,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA dc28d096.",
       "data": {
         "Name": "pre-perforated",
         "ID": "pre-perforated",
-        "Code": "pre-perforated"
+        "Code": "pre-perforated",
+        "Source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA dc28d096."
       }
     }
   ]

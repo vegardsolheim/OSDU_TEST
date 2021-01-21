@@ -20,11 +20,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Stacking",
         "ID": "Stacking",
-        "Code": "Stacking"
+        "Code": "Stacking",
+        "Source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -46,11 +46,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Depth Migration",
         "ID": "Depth Migration",
-        "Code": "Depth Migration"
+        "Code": "Depth Migration",
+        "Source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -72,11 +72,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Time Migration",
         "ID": "Time Migration",
-        "Code": "Time Migration"
+        "Code": "Time Migration",
+        "Source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     },
     {
@@ -98,11 +98,11 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 0b4db59a.",
       "data": {
         "Name": "Time Depth Conversion",
         "ID": "Time Depth Conversion",
-        "Code": "Time Depth Conversion"
+        "Code": "Time Depth Conversion",
+        "Source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 0b4db59a."
       }
     }
   ]
