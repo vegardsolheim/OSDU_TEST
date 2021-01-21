@@ -1,0 +1,245 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:RESTRICTED",
+      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RESTRICTED",
+        "Description": "Original SDU classification label 'restricted'.",
+        "Code": "RESTRICTED",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "SDU",
+        "AttributionRevision": "R1",
+        "ID": "RESTRICTED",
+        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 52482344."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:CLASSIFIED",
+      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CLASSIFIED",
+        "Description": "Original SDU classification label 'classified'.",
+        "Code": "CLASSIFIED",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "SDU",
+        "AttributionRevision": "R1",
+        "ID": "CLASSIFIED",
+        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 52482344."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:CONFIDENTIAL",
+      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CONFIDENTIAL",
+        "Description": "Original SDU classification label 'confidential'.",
+        "Code": "CONFIDENTIAL",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "SDU",
+        "AttributionRevision": "R1",
+        "ID": "CONFIDENTIAL",
+        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 52482344."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:MOST-CONFIDENTIAL",
+      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "MOST-CONFIDENTIAL",
+        "Description": "Original SDU classification label 'most-confidential'.",
+        "Code": "MOST-CONFIDENTIAL",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "SDU",
+        "AttributionRevision": "R1",
+        "ID": "MOST-CONFIDENTIAL",
+        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 52482344."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:Public",
+      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Public",
+        "Description": "Applies to information which the company or individual routinely makes available to customers and third parties. ",
+        "Code": "Public",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU",
+        "AttributionRevision": "R3",
+        "ID": "Public",
+        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 52482344."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:Private",
+      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Private",
+        "Description": "Applies to information available to employees and authorized third parties (e.g. contractors, interns) as part of routine business. A security incident involving unauthorized access to private information will have a severity level of Serious or Major, depending on the financial or time-to-recover impact, but never less than Serious. Unlabeled Information Assets are considered private by default.",
+        "Code": "Private",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU",
+        "AttributionRevision": "R3",
+        "ID": "Private",
+        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 52482344."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:Confidential",
+      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Confidential",
+        "Description": "Applies to information which, if disclosed, would be prejudicial to the interests of the company or would cause serious damage to the interest of the company or its employees. A security incident involving unauthorized access to Confidential information will have a severity level of Major or Catastrophic, depending on the financial or time-to-recover impact, but never less than Major.",
+        "Code": "Confidential",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU",
+        "AttributionRevision": "R3",
+        "ID": "Confidential",
+        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 52482344."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:Secret",
+      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Secret",
+        "Description": "Information is classified as Secret when it provides the company with a significant competitive edge, or shows specific business strategies and organizational directions, or is essential to the technical or financial success of a specific product or service. Unauthorized disclosure would cause serious damage to the interests of the company. The severity of an information security incident involving unauthorized access to Secret information will be reported as Catastrophic or Multi-Catastrophic, depending on the financial or time-to-recover impact, but never less than Catastrophic. ",
+        "Code": "Secret",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU",
+        "AttributionRevision": "R3",
+        "ID": "Secret",
+        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 52482344."
+      }
+    }
+  ]
+}
