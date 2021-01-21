@@ -1,6 +1,6 @@
 {
-  "id": "namespace:reference-data/CoordinateReferenceSystem:c0e20b5e-86fa-55a4-96e0-e2c3ba7e717f",
-  "kind": "osdu:wks:reference-data/CoordinateReferenceSystem:1.0.0",
+  "id": "namespace:reference-data--CoordinateReferenceSystem:8cfcd4e5-9fda-5a85-93cd-4562b92e6172",
+  "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -19,30 +19,30 @@
     ],
     "status": "compliant"
   },
-  "resourceHomeRegionID": "namespace:reference-data/OSDURegion:SomeUniqueOSDURegionID:",
+  "resourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
   "resourceHostRegionIDs": [
-    "namespace:reference-data/OSDURegion:SomeUniqueOSDURegionID:"
+    "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
   ],
   "createTime": "2020-12-16T11:46:20.163Z",
   "createUser": "some-user@some-company-cloud.com",
   "modifyTime": "2020-12-16T11:52:24.477Z",
   "modifyUser": "some-user@some-company-cloud.com",
-  "resourceCurationStatus": "namespace:reference-data/ResourceCurationStatus:CREATED:",
-  "resourceLifecycleStatus": "namespace:reference-data/ResourceLifecycleStatus:LOADING:",
-  "resourceSecurityClassification": "namespace:reference-data/ResourceSecurityClassification:SomeUniqueResourceSecurityClassificationID:",
+  "resourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+  "resourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+  "resourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:SomeUniqueResourceSecurityClassificationID:",
   "ancestry": {
     "parents": []
   },
   "meta": [],
   "source": "Example Data Source",
-  "existenceKind": "namespace:reference-data/ExistenceKind:Prototype:",
+  "existenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
   "data": {
     "Name": "Example Name",
     "NameAlias": [
       {
         "AliasName": "Example AliasName",
-        "AliasNameTypeID": "namespace:reference-data/AliasNameType:Regulatory Identifier:",
-        "DefinitionOrganisationID": "namespace:master-data/Organisation:SomeUniqueOrganisationID:",
+        "AliasNameTypeID": "namespace:reference-data--AliasNameType:Regulatory Identifier:",
+        "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "TerminationDateTime": "2020-02-13T09:13:15.55Z"
       }
@@ -66,7 +66,7 @@
         "Code": 32615
       },
       "Name": "WGS 84 / UTM zone 15N",
-      "HorizontalCRSID": "namespace:reference-data/CoordinateReferenceSystem:ProjectedCRS.EPSG.32615:"
+      "HorizontalCRSID": "namespace:reference-data--CoordinateReferenceSystem:ProjectedCRS.EPSG.32615:"
     },
     "VerticalCRS": {
       "AuthorityCode": {
@@ -74,7 +74,7 @@
         "Code": 5714
       },
       "Name": "Mean Sea Level",
-      "VerticalCRSID": "namespace:reference-data/CoordinateReferenceSystem:VerticalCRS.EPSG.5714:"
+      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS.EPSG.5714:"
     },
     "Transformation": {
       "AuthorityCode": {
@@ -82,7 +82,7 @@
         "Code": 1613
       },
       "Name": "ED50 to WGS 84 (24)",
-      "TransformationID": "namespace:reference-data/CoordinateTransformation:Transformation.EPSG.1613:"
+      "TransformationID": "namespace:reference-data--CoordinateTransformation:Transformation.EPSG.1613:"
     },
     "Datum": {
       "AuthorityCode": {
@@ -111,7 +111,7 @@
         "Code": 4230
       },
       "Name": "ED50",
-      "BaseCRSID": "namespace:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:"
+      "BaseCRSID": "namespace:reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:"
     },
     "SourceCRS": {
       "AuthorityCode": {
@@ -119,7 +119,7 @@
         "Code": 23031
       },
       "Name": "ED50 / UTM zone 31N",
-      "SourceCRSID": "namespace:reference-data/CoordinateReferenceSystem:ProjectedCRS.EPSG.23031:"
+      "SourceCRSID": "namespace:reference-data--CoordinateReferenceSystem:ProjectedCRS.EPSG.23031:"
     },
     "TargetCRS": {
       "AuthorityCode": {
@@ -127,7 +127,7 @@
         "Code": 4326
       },
       "Name": "WGS 84",
-      "TargetCRSID": "namespace:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4326:"
+      "TargetCRSID": "namespace:reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4326:"
     },
     "Usages": [
       {
@@ -162,8 +162,8 @@
         "Code": 4400
       },
       "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m.",
-      "HorizontalAxisUnitID": "namespace:reference-data/UnitOfMeasure:m:",
-      "VerticalAxisUnitID": "namespace:reference-data/UnitOfMeasure:m:"
+      "HorizontalAxisUnitID": "namespace:reference-data--UnitOfMeasure:m:",
+      "VerticalAxisUnitID": "namespace:reference-data--UnitOfMeasure:m:"
     },
     "PreferredUsage": {
       "AuthorityCode": {

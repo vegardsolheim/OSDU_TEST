@@ -19,7 +19,7 @@
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:master-data\\/SeismicAcquisitionProject:.+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-SeismicAcquisitionProject:.+:[0-9]*$"
           }
         }
       }

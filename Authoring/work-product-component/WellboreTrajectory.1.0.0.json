@@ -18,13 +18,13 @@
           "type": "string",
           "title": "Service Company",
           "description": "Name of the Survey Company.",
-          "pattern": "^[\\w\\-\\.]+:master-data\\/Organisation:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:.+:[0-9]*$"
         },
         "WellboreID": {
           "type": "string",
           "title": "Wellbore",
           "description": "A unique name, code or number designated to the Wellbore.",
-          "pattern": "^[\\w\\-\\.]+:master-data\\/Wellbore:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:.+:[0-9]*$"
         },
         "TopDepthMeasuredDepth": {
           "type": "number",
@@ -36,20 +36,20 @@
           "type": "string",
           "title": "Azimuth Reference Type",
           "description": "The North reference of the trajectory used to define the azimuth angular measurement values. For example, True North, Grid North, Magnetic North.",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/AzimuthReferenceType:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AzimuthReferenceType:.+:[0-9]*$"
         },
         "CalculationMethodType": {
           "type": "string",
           "title": "Calculation Method Type",
           "description": "Calculation Method Type used to compute the TVD, X OFFSET, Y OFFSET and DOG LEG SEVERITY values for this Directional Survey. For example, Radius of Curvature, Minimum Curvature, Balanced Tangential, etc.",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/CalculationMethodType:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CalculationMethodType:.+:[0-9]*$"
         },
         "ProjectedCRSID": {
           "type": "string",
           "title": "Projected Coordinate Reference System ID",
           "description": "Coordinate Reference System defining the Projection of the station EASTING and NORTHING values. If  type is \"Grid North\" and EASTING and NORTHING attributes are stored, clearly identifying their projection is required.",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateReferenceSystem:.+:[0-9]*$",
-          "example": "namespace:reference-data/CoordinateReferenceSystem:ProjectedCRS.EPSG.32615:"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:.+:[0-9]*$",
+          "example": "namespace:reference-data--CoordinateReferenceSystem:ProjectedCRS.EPSG.32615:"
         },
         "ActiveIndicator": {
           "type": "boolean",
@@ -71,8 +71,8 @@
           "type": "string",
           "title": "Geographic Coordinate Reference System",
           "description": "Coordinate Reference System defining the Geodetic Datum of the station LATITUDE and LONGITUDE values. If LATITUDE and LONGITUDE attributes are stored, clearly identifying their Datum is required.",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateReferenceSystem:.+:[0-9]*$",
-          "example": "namespace:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4326:"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:.+:[0-9]*$",
+          "example": "namespace:reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4326:"
         },
         "AcquisitionRemark": {
           "type": "string",

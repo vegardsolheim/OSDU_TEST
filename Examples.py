@@ -92,7 +92,7 @@ class MainExampleGenerator(object):
         if arguments.e is not None:
             entity = arguments.e.split('.')[0]
         else:
-            entity = kind.split(':')[2].split('.')[-1].split('/')[-1]
+            entity = kind.split(':')[2].split('.')[-1].split(Constants.SEPARATOR_UNESCAPED)[-1]
         return entity
 
     def __validate_reference_manifests(self, entity, schema):
@@ -103,7 +103,7 @@ class MainExampleGenerator(object):
 
     def __validate_spatial_catalogs(self, entity, schema):
         if Constants.REFERENCE_VALUES_REPO is not None and 'Coordinate' in os.path.basename(entity):
-            els = 'Resources/IOGP/Manifests/reference-data'.split('/')
+            els = 'Resources/IOGP/Manifests/reference-data'.split(Constants.SEPARATOR_UNESCAPED)
             els.append(os.path.basename(entity))
             p = os.path.join(Constants.REFERENCE_VALUES_REPO, *els)
             self.__validate_a_manifest(p, entity, schema)
@@ -422,7 +422,8 @@ class ExampleGenerator(object):
             entity = 'SomeUnique{}ID'.format(ty)
             if 'work-product' in gt or 'file' in gt:
                 entity = ty + '-911bb71f-06ab-4deb-8e68-b8c9229dc76b'
-            reference = '{}:{}/{}:{}:'.format(Constants.SRN_NAMESPACE_PREFIX, gt, ty, entity)
+            reference = '{}:{}{}{}:{}:'.format(Constants.SRN_NAMESPACE_PREFIX,
+                                               gt, Constants.SEPARATOR_UNESCAPED, ty, entity)
         return reference
 
     @staticmethod

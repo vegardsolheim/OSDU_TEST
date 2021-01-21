@@ -93,7 +93,8 @@ class Constants(object):
     ABSTRACT = 'abstract'
     SRN_NAMESPACE_PREFIX = 'namespace'
     SRN_NAMESPACE_PREFIX_P = '^[\\w\\-\\.]+'
-    SLASH_SEPARATOR = '\\/'
+    SLASH_SEPARATOR = '\\-\\-'
+    SEPARATOR_UNESCAPED = '--'
     ANY_PATTERN = '.+'
     ANY_VERSION_OR_NONE = '[0-9]*$'
     ANY_GROUP_PATTERN = '[\\w\\-\\.]+'
@@ -449,7 +450,7 @@ class EntityInfo(object):
         return '{}.{}'.format(self.entity_type, self.version())
 
     def kind_entity_type(self) -> str:
-        return '{}/{}'.format(self.group_type, self.entity_type)
+        return '{}{}{}'.format(self.group_type, Constants.SEPARATOR_UNESCAPED, self.entity_type)
 
     def is_ok(self):
         return self.group_type is not None and \
@@ -649,7 +650,7 @@ class ExcelProposalParser(object):
         if isinstance(schema, dict):
             for key, value in schema.items():
                 if key == Constants.D_REF:
-                    entity = value.split('/')[-1]
+                    entity = value.split(Constants.SEPARATOR_UNESCAPED)[-1]
                     self.__fix_d_ref(entity, key, latest_version, schema, value)
                 else:
                     self.__traverse_and_look_for_d_ref(value, latest_version)
@@ -661,7 +662,7 @@ class ExcelProposalParser(object):
     def __fix_d_ref(entity, key, latest_version, schema, value):
         if entity in latest_version:
             if value.startswith('../'):
-                group_type = value.split('/')[1]
+                group_type = value.split(Constants.SEPARATOR_UNESCAPED)[1]
             else:
                 group_type = Constants.ABSTRACT
             schema[key] = Constants.create_dollar_ref(group_type, latest_version[entity])
@@ -1406,7 +1407,7 @@ class OsduSchemaComposer(object):
         if entity_info.group_type_folder not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
             parts.append(entity_info.group_type)
         parts.append(entity_info.entity_type)
-        entity_type = '/'.join(parts)
+        entity_type = Constants.SEPARATOR_UNESCAPED.join(parts)
 
         schema_kind = '{}:{}:{}:{}.{}.{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
                                                  entity_type, entity_info.major_version, entity_info.minor_version,
@@ -1426,7 +1427,7 @@ class OsduSchemaComposer(object):
         else:
             group_type = 'None'
         entity_type_parts.append(entity)
-        entity_type = '/'.join(entity_type_parts)
+        entity_type = Constants.SEPARATOR_UNESCAPED.join(entity_type_parts)
         schema_kind = '{}:{}:{}:{}.{}.{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
                                                  entity_type, fnp[-4], fnp[-3], fnp[-2])
         return group_type, schema_kind
@@ -1478,7 +1479,8 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __make_manifest(record, record_kind):
-        type_id = '{}:type/Type:{}'.format(Constants.MANIFEST_SRN_NAMESPACE, record['Name'])
+        type_id = '{}:type{}Type:{}'.format(Constants.MANIFEST_SRN_NAMESPACE, Constants.SEPARATOR_UNESCAPED,
+                                            record['Name'])
         manifest = {
             Constants.SYS_ID: type_id,
             Constants.SYS_KIND: record_kind,
@@ -1707,14 +1709,15 @@ class OsduSchemaComposer(object):
             e_name = Constants.ANY_ENTITY_PATTERN
         else:
             e_name = self.entity_info.entity_type
-        return '{}:{}\\/{}:{}$'.format(Constants.SRN_NAMESPACE_PREFIX_P, self.entity_info.group_type,
-                                       e_name, Constants.ANY_PATTERN)
+        return '{}:{}{}{}:{}$'.format(Constants.SRN_NAMESPACE_PREFIX_P, self.entity_info.group_type,
+                                      Constants.SLASH_SEPARATOR, e_name, Constants.ANY_PATTERN)
 
     def __set_id_example(self):
-        guid = uuid.uuid5(uuid.NAMESPACE_URL, 'Unique{}/{}'.format(self.entity_info.group_type,
-                                                                   self.entity_info.entity_type))  # deterministic guid
-        return '{}:{}/{}:{}'.format(Constants.SRN_NAMESPACE_PREFIX, self.entity_info.group_type,
-                                    self.entity_info.entity_type, guid)
+        guid = uuid.uuid5(uuid.NAMESPACE_URL, 'Unique{}{}{}'.format(self.entity_info.group_type,
+                                                                    Constants.SEPARATOR_UNESCAPED,
+                                                                    self.entity_info.entity_type))  # deterministic guid
+        return '{}:{}{}{}:{}'.format(Constants.SRN_NAMESPACE_PREFIX, self.entity_info.group_type,
+                                     Constants.SEPARATOR_UNESCAPED, self.entity_info.entity_type, guid)
 
     def __set_kind_example(self):
         return 'osdu:wks:{}:{}.{}.{}'.format(self.entity_info.kind_entity_type(), self.entity_info.major_version,
@@ -1912,12 +1915,13 @@ class OsduSchemaComposer(object):
     def __get_fixed_example_matches():
         examples = [
             '40dDEB359BF82F91b5d647AdBF4A8CA7',  # MD5 checksum
-            'namespace:workspace/Workspace:UniqueName-7a7584f2-9a23-5109-b9cd-fa6817d00aa7:911338',  # wildcard pattern
-            'namespace:master-data/SomeProject:UniqueName$%&:',
-            'namespace:master-data/SomeSurvey:UniqueName$%&:',
-            'namespace:work-product-component/SomeActivity:UniqueName$%&:',
+            'namespace:workspace' + Constants.SEPARATOR_UNESCAPED + 'Workspace:UniqueName-7a7584f2-9a23-5109-b9cd-fa6817d00aa7:911338',
+            # wildcard pattern
+            'namespace:master-data' + Constants.SEPARATOR_UNESCAPED + 'SomeProject:UniqueName$%&:',
+            'namespace:master-data' + Constants.SEPARATOR_UNESCAPED + 'SomeSurvey:UniqueName$%&:',
+            'namespace:work-product-component' + Constants.SEPARATOR_UNESCAPED + 'SomeActivity:UniqueName$%&:',
             'authority:namespace:SomeEntity:2.7.112',  # Kind
-            'authority:namespace:some-group.SomeEntity:2.7.112',  # Kind
+            'authority:namespace:some-group' + Constants.SEPARATOR_UNESCAPED + 'SomeEntity:2.7.112',  # Kind
             'YES', 'NO', 'PLANNED', 'ACTUAL', 'TOPDOWN', 'BOTTOMUP', 'OPENHOLE', 'CASEDHOLE', 'CEMENTEDHOLE',
             'REGULAR', 'DISCRETE', 'SOURCE',
             'some.body@organisation.net',  # email as in acl
@@ -1937,7 +1941,8 @@ class OsduSchemaComposer(object):
         entity = OsduSchemaComposer.__extract_entity_name_from_path(os.path.basename(file_name))
         group = os.path.basename(os.path.dirname(file_name))
         guid = uuid.uuid5(uuid.NAMESPACE_URL, '{}/{}'.format(group, entity))  # deterministic guid
-        example = '{}:{}/{}:UniqueName-{}'.format(Constants.SRN_NAMESPACE_PREFIX, group, entity, guid)
+        example = '{}:{}{}{}:UniqueName-{}'.format(Constants.SRN_NAMESPACE_PREFIX,
+                                                   group, Constants.SEPARATOR_UNESCAPED, entity, guid)
         return [example, example + ':123456', '_invalid_' + example, '_invalid' + example + ':123456']
 
     @staticmethod

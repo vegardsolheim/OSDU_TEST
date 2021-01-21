@@ -1,6 +1,6 @@
 {
-  "id": "namespace:reference-data/UnitOfMeasure:b4fc5db8-7310-5cdb-8192-5bef4ded8cd3",
-  "kind": "osdu:wks:reference-data/UnitOfMeasure:1.0.0",
+  "id": "namespace:reference-data--UnitOfMeasure:dee4cca6-9f60-5a5d-9690-ff510e3cf175",
+  "kind": "osdu:wks:reference-data--UnitOfMeasure:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -19,30 +19,30 @@
     ],
     "status": "compliant"
   },
-  "resourceHomeRegionID": "namespace:reference-data/OSDURegion:SomeUniqueOSDURegionID:",
+  "resourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
   "resourceHostRegionIDs": [
-    "namespace:reference-data/OSDURegion:SomeUniqueOSDURegionID:"
+    "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
   ],
   "createTime": "2020-12-16T11:46:20.163Z",
   "createUser": "some-user@some-company-cloud.com",
   "modifyTime": "2020-12-16T11:52:24.477Z",
   "modifyUser": "some-user@some-company-cloud.com",
-  "resourceCurationStatus": "namespace:reference-data/ResourceCurationStatus:CREATED:",
-  "resourceLifecycleStatus": "namespace:reference-data/ResourceLifecycleStatus:LOADING:",
-  "resourceSecurityClassification": "namespace:reference-data/ResourceSecurityClassification:SomeUniqueResourceSecurityClassificationID:",
+  "resourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+  "resourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+  "resourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:SomeUniqueResourceSecurityClassificationID:",
   "ancestry": {
     "parents": []
   },
   "meta": [],
   "source": "Example Data Source",
-  "existenceKind": "namespace:reference-data/ExistenceKind:Prototype:",
+  "existenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
   "data": {
     "Name": "Example Name",
     "NameAlias": [
       {
         "AliasName": "Example AliasName",
-        "AliasNameTypeID": "namespace:reference-data/AliasNameType:Regulatory Identifier:",
-        "DefinitionOrganisationID": "namespace:master-data/Organisation:SomeUniqueOrganisationID:",
+        "AliasNameTypeID": "namespace:reference-data--AliasNameType:Regulatory Identifier:",
+        "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "TerminationDateTime": "2020-02-13T09:13:15.55Z"
       }
@@ -54,7 +54,7 @@
     "AttributionAuthority": "Example AttributionAuthority",
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
-    "UnitQuantityID": "namespace:reference-data/UnitQuantity:1:",
+    "UnitQuantityID": "namespace:reference-data--UnitQuantity:1:",
     "UnitDimensionCode": "K",
     "IsBaseUnit": false,
     "UnitDimensionName": "thermodynamic temperature",

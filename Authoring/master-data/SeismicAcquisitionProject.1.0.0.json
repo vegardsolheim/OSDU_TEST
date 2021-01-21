@@ -17,12 +17,12 @@
         "SeismicGeometryTypeID": {
           "description": "Reference to the standard values for the general layout of the acquisition.  This is an hierarchical value.  The top value is like 2D, 3D, 4D, Borehole, Passive.  The second value is like NATS, WATS, Brick, Crosswell.  Nodes are separated by forward slash.",
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/SeismicGeometryType:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SeismicGeometryType:.+:[0-9]*$"
         },
         "OperatingEnvironmentID": {
           "description": "Identifies the setting of acquisition (land, marine, transition zone).",
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/OperatingEnvironment:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-OperatingEnvironment:.+:[0-9]*$"
         },
         "AreaCalculated": {
           "description": "The calculated are covered by the survey. This value is calculated during the loading of the survey.",
@@ -40,7 +40,7 @@
         "EnergySourceTypeID": {
           "type": "string",
           "description": "Seismic Source type. E.g.: Airgun, Vibroseis, Dynamite,Watergun",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/SeismicEnergySourceType:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SeismicEnergySourceType:.+:[0-9]*$"
         },
         "SourceArrayCount": {
           "type": "integer",
