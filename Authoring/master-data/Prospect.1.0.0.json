@@ -1,4 +1,5 @@
 {
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/Prospect.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Prospect",
@@ -12,33 +13,40 @@
       "type": "object",
       "properties": {
         "ProspectID": {
-          "description": "System generated unique identifier for a Prospect.",
-          "type": "string"
+          "type": "string",
+          "title": "Prospect ID",
+          "description": "System generated unique identifier for a Prospect."
         },
         "ProspectName": {
-          "description": "Preferred name for a Prospect, which may or may not coincide with a well or field.",
-          "type": "string"
+          "type": "string",
+          "description": "Preferred name for a Prospect, which may or may not coincide with a well or field."
         },
         "ProspectNameAlias": {
-          "description": "Set of alternative names for a Prospect.",
           "type": "array",
+          "description": "Set of alternative names for a Prospect.",
           "items": {
             "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
           }
         },
         "ProspectDescription": {
-          "description": "Textual description about a Prospect.",
-          "type": "string"
+          "type": "string",
+          "description": "Textual description about a Prospect."
         },
         "EffectiveDate": {
-          "description": "Date when a Prospect goes into effect.",
           "type": "string",
+          "description": "Date when a Prospect goes into effect.",
           "format": "date-time"
         },
         "TerminationDate": {
-          "description": "Date when a Prospect is no longer in effect.",
           "type": "string",
+          "description": "Date when a Prospect is no longer in effect.",
           "format": "date-time"
+        },
+        "ProspectTypeID": {
+          "type": "string",
+          "title": "Prospect Type ID",
+          "description": "The type of prospect as defined in ProspectType.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ProspectType:.+:[0-9]*$"
         }
       }
     }

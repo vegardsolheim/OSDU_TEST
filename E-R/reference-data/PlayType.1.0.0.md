@@ -75,6 +75,7 @@ PlayType further classifies a play.
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | referred to by | [AbstractGeoPlayContext.1.0.0](../abstract/AbstractGeoPlayContext.1.0.0.md) | GeoTypeID | one |
+| referred to by | [Play.1.0.0](../master-data/Play.1.0.0.md) | PlayTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

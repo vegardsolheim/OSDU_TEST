@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# AbstractGeoPlayContext 
+# AbstractGeoPlayContext [Status: Accepted]
 A single, typed Play entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGeoPlayContext:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractGeoPlayContext.1.0.0](../../Authoring/abstract/AbstractGeoPlayContext.1.0.0.json)
@@ -16,7 +16,7 @@ A single, typed Play entity reference, which is 'abstracted' to AbstractGeoConte
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |PlayID &rarr; [Play](../master-data/Play.1.0.0.md)| |string|optional|Play Id|Reference to the play.|<code>^[\w\-\.]+:master-data\-\-Play:.+:[0-9]*$</code> &rarr; [Play](../master-data/Play.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
-|GeoTypeID &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)| |string|optional|Geo Type Id|The PlayType reference of the Play (via PlayID) for application convenience.|<code>^[\w\-\.]+:reference-data\-\-PlayType:.+:[0-9]*$</code> &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|GeoTypeID &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)| |string|optional|Geo Type Id|The PlayType reference of the Play (via PlayID) for application convenience.|<code>^[\w\-\.]+:reference-data\-\-PlayType:.+:[0-9]*$</code> &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|{"RelationshipPropertyName": "PlayID", "TargetPropertyName": "PlayTypeID"}|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

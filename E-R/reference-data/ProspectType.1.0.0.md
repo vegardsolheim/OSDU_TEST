@@ -75,6 +75,7 @@ ProspectType further classifies a prospect.
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | referred to by | [AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md) | GeoTypeID | one |
+| referred to by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | ProspectTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
