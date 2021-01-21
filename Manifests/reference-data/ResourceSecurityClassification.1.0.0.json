@@ -28,7 +28,7 @@
         "AttributionPublication": "SDU",
         "AttributionRevision": "R1",
         "ID": "RESTRICTED",
-        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 52482344."
+        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 990cf0ac."
       }
     },
     {
@@ -58,7 +58,7 @@
         "AttributionPublication": "SDU",
         "AttributionRevision": "R1",
         "ID": "CLASSIFIED",
-        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 52482344."
+        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 990cf0ac."
       }
     },
     {
@@ -88,7 +88,7 @@
         "AttributionPublication": "SDU",
         "AttributionRevision": "R1",
         "ID": "CONFIDENTIAL",
-        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 52482344."
+        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 990cf0ac."
       }
     },
     {
@@ -118,7 +118,7 @@
         "AttributionPublication": "SDU",
         "AttributionRevision": "R1",
         "ID": "MOST-CONFIDENTIAL",
-        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 52482344."
+        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 990cf0ac."
       }
     },
     {
@@ -148,7 +148,7 @@
         "AttributionPublication": "OSDU",
         "AttributionRevision": "R3",
         "ID": "Public",
-        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 52482344."
+        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 990cf0ac."
       }
     },
     {
@@ -178,7 +178,7 @@
         "AttributionPublication": "OSDU",
         "AttributionRevision": "R3",
         "ID": "Private",
-        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 52482344."
+        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 990cf0ac."
       }
     },
     {
@@ -208,7 +208,7 @@
         "AttributionPublication": "OSDU",
         "AttributionRevision": "R3",
         "ID": "Confidential",
-        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 52482344."
+        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 990cf0ac."
       }
     },
     {
@@ -238,7 +238,7 @@
         "AttributionPublication": "OSDU",
         "AttributionRevision": "R3",
         "ID": "Secret",
-        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 52482344."
+        "Source": "Workbook Authoring/ResourceSecurityClassification.1.0.0.xlsx; commit SHA 990cf0ac."
       }
     }
   ]

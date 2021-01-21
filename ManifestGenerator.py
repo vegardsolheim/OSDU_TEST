@@ -4,7 +4,7 @@ import os
 import openpyxl
 import re
 import pathlib
-from git import Repo, Commit
+from git import Repo
 # noinspection PyPackageRequirements
 from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
 
@@ -194,12 +194,12 @@ class TypeCatalog(object):
     def __init__(self):
         root = os.path.abspath(os.path.dirname(__file__))
         path = os.path.join(root, Constants.MANIFESTS, self.TYPE, self.FILE_MANIFEST + Constants.JSON)
-        types = None
         with open(path, "r", encoding=Constants.UTF8) as text_file:
             types = json.load(text_file)
         self.__types = self.__read(types.get('ReferenceData', list()))
 
-    def __read(self, types: list) -> dict:
+    @staticmethod
+    def __read(types: list) -> dict:
         result = dict()
         for t in types:
             data = t.get('data')
@@ -256,9 +256,17 @@ class WorkbookReader(object):
                     if cell.value is not None:
                         col_name = look_up[cell.column].strip()
                         self.header_set.add(col_name)
-                        record[col_name] = cell.value
+                        val = self.__avoid_non_json_types(cell)
+                        record[col_name] = val
                 if len(record) > 0:
                     self.table.append(record)
+
+    @staticmethod
+    def __avoid_non_json_types(cell):
+        val = cell.value
+        if isinstance(val, datetime.datetime):
+            val = str(val)
+        return val
 
     def is_ok(self) -> bool:
         ok = self.table is not None and len(self.table) > 0
@@ -298,7 +306,6 @@ class ManifestGenerator(object):
             if d and Constants.PATH in d:
                 print('Reading {}...'.format(os.path.basename(d[Constants.PATH])))
                 path = d[Constants.PATH]
-                date = d[Constants.DATE]
                 reader = WorkbookReader(file_path=path)
                 if reader.is_ok():
                     self.entity = reader.entity
@@ -306,18 +313,18 @@ class ManifestGenerator(object):
                     Constants.SPELL.context = reader.entity
                     fn = '{}{}'.format(reader.entity, Constants.JSON)
                     m_file = os.path.join(Constants.MANIFESTS, Constants.REF_DATA, fn)
-                    self.__create_manifest_records(reader, m_file, date, d[Constants.SHA])
+                    self.__create_manifest_records(reader, m_file, d[Constants.SHA])
                     print('Generated {}.'.format(os.path.basename(m_file)))
                     d[Constants.MANIFEST] = m_file
                 else:
                     print('No manifest created - empty workbook.')
 
-    def __create_manifest_records(self, reader: WorkbookReader, file_path: str, date: datetime, sha: str):
+    def __create_manifest_records(self, reader: WorkbookReader, file_path: str, sha: str):
         records = list()
         for row in reader.table:
             identity = self.__make_id(reader, row)
             data = self.__create_data_block(row, identity)
-            records.append(self.__create_manifest_record(reader.entity, identity, data, date, reader.path, sha))
+            records.append(self.__create_manifest_record(reader.entity, identity, data, reader.path, sha))
         records = self.__swap_placeholders(records)
         self.__save_json(file_path, {'kind': self.MANIFEST_KIND, 'ReferenceData': records})
 
@@ -384,9 +391,10 @@ class ManifestGenerator(object):
         return result
 
     @staticmethod
-    def __create_manifest_record(entity: str, identity: str, data: dict, date: datetime, path: str, sha: str) -> dict:
+    def __create_manifest_record(entity: str, identity: str, data: dict, path: str, sha: str) -> dict:
         # date is not used - Storage will record the actual record creation/version dates
         kind = entity.replace('.', ':', 1)
+        data['Source'] = 'Workbook {}; commit SHA {}.'.format(path, sha)
         manifest = {
             'id': identity,
             'kind': '{}:reference-data{}{}'.format(Constants.SCHEMA_AUTHORITY_SOURCE, Constants.GROUP_TYPE_SEPARATOR,
@@ -395,7 +403,6 @@ class ManifestGenerator(object):
             'legal': Constants.LEGAL,
             'data': data
         }
-        manifest['data']['Source'] = 'Workbook {}; commit SHA {}.'.format(path, sha)
         return manifest
 
     @staticmethod
