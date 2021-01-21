@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Launcher",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Launcher",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -28,8 +28,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Exit Sub",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Exit Sub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -54,8 +54,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Drop-off Tool",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Drop-off Tool",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -80,8 +80,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Flag Joint",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Flag Joint",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -106,8 +106,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Pup Joint With Centralizer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Pup Joint With Centralizer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -132,8 +132,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Blind Pipe",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Blind Pipe",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -158,8 +158,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Ball catcher Sub",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Ball catcher Sub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -184,8 +184,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Hot Oil Circulating String",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Hot Oil Circulating String",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -210,8 +210,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Holed Casing",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Holed Casing",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -236,8 +236,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Crossover (diameter change) up",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Crossover (diameter change) up",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -262,8 +262,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:External casing Patch",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:External casing Patch",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -288,8 +288,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Milled Window",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Milled Window",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -314,8 +314,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Casing Swivel",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Casing Swivel",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -340,8 +340,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Tieback Seal Assembly",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Tieback Seal Assembly",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -366,8 +366,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Slotted Telltale",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Slotted Telltale",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -392,8 +392,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner WWS Telltale",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner WWS Telltale",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -418,8 +418,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Lateral Window",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Lateral Window",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -444,8 +444,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner (WWS)",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner (WWS)",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -470,8 +470,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner X/O Bushing",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner X/O Bushing",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -496,8 +496,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Mud Line Suspension Cap",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Mud Line Suspension Cap",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -522,8 +522,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Bullnose",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Bullnose",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -548,8 +548,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Landing Collar",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Landing Collar",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -574,8 +574,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Flapper Valve",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Flapper Valve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -600,8 +600,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Casing MLS Hanger",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Casing MLS Hanger",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -626,8 +626,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Funnel",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Funnel",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -652,8 +652,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Hanger",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Hanger",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -678,8 +678,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Hanger/Nipple Sub-Assy",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Hanger/Nipple Sub-Assy",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -704,8 +704,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Collar",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Collar",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -730,8 +730,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Non Return Valve",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Non Return Valve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -756,8 +756,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Overshot",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Overshot",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -782,8 +782,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Plug Bushing Holder",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Plug Bushing Holder",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -808,8 +808,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Reverse Plug Cutter",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Reverse Plug Cutter",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -834,8 +834,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Shear Sub",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Shear Sub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -860,8 +860,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Setting Sleeve",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Setting Sleeve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -886,8 +886,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Swivel",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Swivel",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -912,8 +912,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Casing MLS Running Tool",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Casing MLS Running Tool",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -938,8 +938,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Tie Back Seal",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Tie Back Seal",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -964,8 +964,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Perforated Joint(s)",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Perforated Joint(s)",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -990,8 +990,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Pup Joint",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Pup Joint",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1016,8 +1016,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Slotted Casing",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Slotted Casing",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1042,8 +1042,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Stage Collar",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Stage Collar",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1068,8 +1068,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Tail End (For Pipe w/o shoe)",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Tail End (For Pipe w/o shoe)",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1094,8 +1094,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Tieback Receptacle",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Tieback Receptacle",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1120,8 +1120,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Tieback Sleeve",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Tieback Sleeve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1146,8 +1146,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Tail Joint",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Tail Joint",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1172,8 +1172,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Crossover (diameter change) down",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Crossover (diameter change) down",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1198,8 +1198,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Crossover (thread change)",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Crossover (thread change)",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1224,8 +1224,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Casing",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Casing",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1250,8 +1250,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Casing Collar",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Casing Collar",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1276,8 +1276,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Casing Head Housing",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Casing Head Housing",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1302,8 +1302,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Connector. Collar. Coupling",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Connector. Collar. Coupling",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1328,8 +1328,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Conductor. Stove Pipe",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Conductor. Stove Pipe",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1354,8 +1354,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Casing Patch",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Casing Patch",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1380,8 +1380,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Circulating String",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Circulating String",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1406,8 +1406,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Expandable Solid Casing",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Expandable Solid Casing",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1432,8 +1432,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Float Collar",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Float Collar",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1458,8 +1458,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Dual Pack Off Tubing Hanger",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Dual Pack Off Tubing Hanger",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1484,8 +1484,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Tubing Hanger (tension)",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Tubing Hanger (tension)",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1510,8 +1510,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Tubing Hanger (bowl weevil)",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Tubing Hanger (bowl weevil)",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1536,8 +1536,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Tubing Hanger",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Tubing Hanger",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1562,8 +1562,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Split",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Split",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1588,8 +1588,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Slip and Seal",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Slip and Seal",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1614,8 +1614,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Casing",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Casing",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1640,8 +1640,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Boll Weevil",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Boll Weevil",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1666,8 +1666,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Pack Off Tubing Hanger",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Pack Off Tubing Hanger",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1692,8 +1692,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Dual Tubing",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Dual Tubing",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1718,8 +1718,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Extended neck",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Extended neck",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1744,8 +1744,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Flex Lock Tubing Hanger",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Flex Lock Tubing Hanger",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1770,8 +1770,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Mandrel Insert",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Mandrel Insert",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1796,8 +1796,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Mud-Line Tubing Hanger",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Mud-Line Tubing Hanger",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1822,8 +1822,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Polished Bore Receptacles",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Polished Bore Receptacles",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1848,8 +1848,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:PBR Traveller",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:PBR Traveller",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1874,8 +1874,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:PBR With Seal Stem",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:PBR With Seal Stem",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1900,8 +1900,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:PBR Female",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:PBR Female",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1926,8 +1926,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Extenda",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Extenda",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1952,8 +1952,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Extra Long Tubing Seal Receptacle",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Extra Long Tubing Seal Receptacle",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1978,8 +1978,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Packer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2004,8 +2004,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Annulus Barrier",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Annulus Barrier",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2030,8 +2030,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Annular Safety Valve Packer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Annular Safety Valve Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2056,8 +2056,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Casing External Packer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Casing External Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2082,8 +2082,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Dual Packer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Dual Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2108,8 +2108,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Debra Seal Packer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Debra Seal Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2134,8 +2134,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:ESP Packer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:ESP Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2160,8 +2160,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Gravel Packer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Gravel Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2186,8 +2186,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Hydraulic Packer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Hydraulic Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2212,8 +2212,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Inflatable Packer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Inflatable Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2238,8 +2238,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Inject through Packer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Inject through Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2264,8 +2264,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Hanger Packer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Hanger Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2290,8 +2290,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Packer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2316,8 +2316,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Liner Tie Back Packer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Liner Tie Back Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2342,8 +2342,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Mechanical Packer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Mechanical Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2368,8 +2368,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Open Hole Packer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Open Hole Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2394,8 +2394,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Permanent Packer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Permanent Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2420,8 +2420,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Retrievable Packer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Retrievable Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2446,8 +2446,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Squeeze Packer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Squeeze Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2472,8 +2472,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Straddle Packer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Straddle Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2498,8 +2498,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Swelling Packer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Swelling Packer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2524,8 +2524,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Casing Scraper",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Casing Scraper",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2550,8 +2550,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Unknown",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Unknown",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2576,8 +2576,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Circulating Sleeve",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Circulating Sleeve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2602,8 +2602,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Tubing Drain",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Tubing Drain",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2628,8 +2628,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Wellbore Equipment",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Wellbore Equipment",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2654,8 +2654,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Millout Extension",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Millout Extension",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2680,8 +2680,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Mono Lock Plug",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Mono Lock Plug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2706,8 +2706,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:No Go Nipple",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:No Go Nipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2732,8 +2732,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:On-Off Tool",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:On-Off Tool",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2758,8 +2758,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Orienting Sub",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Orienting Sub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2784,8 +2784,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Permanent Downhole Sensor",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Permanent Downhole Sensor",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2810,8 +2810,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Perforated Nipple (w straddle)",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Perforated Nipple (w straddle)",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2836,8 +2836,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Plug",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Plug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2862,8 +2862,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Bull Plug",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Bull Plug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2888,8 +2888,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Plunger Lift",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Plunger Lift",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2914,8 +2914,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Profile Nipple",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Profile Nipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2940,8 +2940,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Pop-Out Plug",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Pop-Out Plug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2966,8 +2966,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Parallel String Catcher",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Parallel String Catcher",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2992,8 +2992,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:PTS Chamber",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:PTS Chamber",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3018,8 +3018,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Punch Communication Nipple",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Punch Communication Nipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3044,8 +3044,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Re-entry Guide",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Re-entry Guide",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3070,8 +3070,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Ratch Latch",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Ratch Latch",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3096,8 +3096,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Ratcheting Mule Shoe",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Ratcheting Mule Shoe",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3122,8 +3122,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Running Tool",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Running Tool",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3148,8 +3148,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Seal Assembly",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Seal Assembly",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3174,8 +3174,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Sealbore Extension",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Sealbore Extension",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3200,8 +3200,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Seating Nipple",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Seating Nipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3226,8 +3226,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Selection Nipple",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Selection Nipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3252,8 +3252,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Snap Latch",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Snap Latch",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3278,8 +3278,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Shear Out Sub",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Shear Out Sub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3304,8 +3304,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Spacer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Spacer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3330,8 +3330,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Sliding Sleeve",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Sliding Sleeve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3356,8 +3356,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Sliding Side Door",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Sliding Side Door",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3382,8 +3382,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Subsurface Safety Valve Dummy",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Subsurface Safety Valve Dummy",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3408,8 +3408,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:SSSV Nipple",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:SSSV Nipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3434,8 +3434,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:TCP Release Sub / WETEA",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:TCP Release Sub / WETEA",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3460,8 +3460,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Gun Release",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Gun Release",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3486,8 +3486,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Tripping/Packing Nipple",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Tripping/Packing Nipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3512,8 +3512,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Two Way Check Valve",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Two Way Check Valve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3538,8 +3538,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Whipstock",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Whipstock",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3564,8 +3564,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Communication Coupling",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Communication Coupling",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3590,8 +3590,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Wireline Nipple",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Wireline Nipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3616,8 +3616,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Wireline Re-entry",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Wireline Re-entry",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3642,8 +3642,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Wireline SCSSSV Nipple",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Wireline SCSSSV Nipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3668,8 +3668,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Wireline SSSV Nipple",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Wireline SSSV Nipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3694,8 +3694,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Wear Sleeve",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Wear Sleeve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3720,8 +3720,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Y-Tool",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Y-Tool",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3746,8 +3746,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Guide String",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Guide String",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3772,8 +3772,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Indicating Sub",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Indicating Sub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3798,8 +3798,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Mule Shoe",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Mule Shoe",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3824,8 +3824,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Isolation Valve",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Isolation Valve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3850,8 +3850,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Knock Out Isolation Valve",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Knock Out Isolation Valve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3876,8 +3876,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Kill Valve",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Kill Valve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3902,8 +3902,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Loc/Anch seal nipple B x P",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Loc/Anch seal nipple B x P",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3928,8 +3928,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Lock Sub",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Lock Sub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3954,8 +3954,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Locator Seal assy w/wo HMS",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Locator Seal assy w/wo HMS",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -3980,8 +3980,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Lubricating Valve",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Lubricating Valve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4006,8 +4006,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Tubing Conveyed Perforating Gun",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Tubing Conveyed Perforating Gun",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4032,8 +4032,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Anchor/Catcher",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Anchor/Catcher",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4058,8 +4058,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Anchor Seal Assembly",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Anchor Seal Assembly",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4084,8 +4084,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Adjustable Union",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Adjustable Union",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4110,8 +4110,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Back Flow Valve",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Back Flow Valve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4136,8 +4136,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Bottom Hole Spring",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Bottom Hole Spring",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4162,8 +4162,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Blast Joint(s)",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Blast Joint(s)",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4188,8 +4188,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Blanking Sleeve",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Blanking Sleeve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4214,8 +4214,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Bridge Plug",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Bridge Plug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4240,8 +4240,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Ball Shear Sub",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Ball Shear Sub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4266,8 +4266,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Frac Plug",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Frac Plug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4292,8 +4292,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Tubing Swivel",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Tubing Swivel",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4318,8 +4318,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Drillable Bridge Plug",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Drillable Bridge Plug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4344,8 +4344,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Deflector",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Deflector",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4370,8 +4370,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Drag Spring",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Drag Spring",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4396,8 +4396,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Debris Sub",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Debris Sub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4422,8 +4422,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Disappointment Plug",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Disappointment Plug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4448,8 +4448,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Back Pressure Valve",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Back Pressure Valve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4474,8 +4474,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Dual Tubing Hanger",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Dual Tubing Hanger",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4500,8 +4500,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Entry Guide_Half Mule Shoe",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Entry Guide_Half Mule Shoe",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4526,8 +4526,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Expansion Joint",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Expansion Joint",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4552,8 +4552,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Expansion Joint With Nipple",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Expansion Joint With Nipple",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4578,8 +4578,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Equalising Sub",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Equalising Sub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4604,8 +4604,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Flow Coupling",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Flow Coupling",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4630,8 +4630,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Fluted Centralizer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Fluted Centralizer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4656,8 +4656,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Filter Unit",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Filter Unit",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4682,8 +4682,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Gas Anchor",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Gas Anchor",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4708,8 +4708,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Gas Anchor Adapter Sub",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Gas Anchor Adapter Sub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4734,8 +4734,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Gas Anchor Bull Plug",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Gas Anchor Bull Plug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4760,8 +4760,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Gun Bull Nose",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Gun Bull Nose",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4786,8 +4786,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Gauge Carrier",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Gauge Carrier",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4812,8 +4812,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Gravel Pack Extension",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Gravel Pack Extension",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4838,8 +4838,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Gravelpack O-Ring Sub",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Gravelpack O-Ring Sub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4864,8 +4864,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Gravel Pack Sealbore",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Gravel Pack Sealbore",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4890,8 +4890,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Cement Stage Tool",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Cement Stage Tool",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4916,8 +4916,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Burst Disc",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Burst Disc",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4942,8 +4942,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Bull Nose",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Bull Nose",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4968,8 +4968,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Spacer Sub",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Spacer Sub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -4994,8 +4994,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Steam Sub",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Steam Sub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5020,8 +5020,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Mirage Plug",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Mirage Plug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5046,8 +5046,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Annular Isolation Valve",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Annular Isolation Valve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5072,8 +5072,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Cement Retainer",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Cement Retainer",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5098,8 +5098,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Annular Dump Valve",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Annular Dump Valve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5124,8 +5124,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Perforating Gun",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Perforating Gun",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5150,8 +5150,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Ported Sub",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Ported Sub",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5176,8 +5176,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Chemical Injection Valve",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Chemical Injection Valve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5202,8 +5202,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Wireline General Equipment",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Wireline General Equipment",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5228,8 +5228,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Stim Gun",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Stim Gun",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5254,8 +5254,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Wireline Plugs",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Wireline Plugs",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5280,8 +5280,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Collar Latch",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Collar Latch",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5306,8 +5306,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Control Line Anchor",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Control Line Anchor",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5332,8 +5332,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Wireline Retrievable Bridge Plug",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Wireline Retrievable Bridge Plug",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5358,8 +5358,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Choke Sleeve",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Choke Sleeve",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -5384,8 +5384,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/TubularComponentType:Casing Sealbore",
-      "kind": "osdu:wks:reference-data.TubularComponentType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentType:Casing Sealbore",
+      "kind": "osdu:wks:reference-data--TubularComponentType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

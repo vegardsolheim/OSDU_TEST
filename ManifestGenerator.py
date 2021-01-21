@@ -31,6 +31,7 @@ class Constants(object):
     # schema symbols
     ARRAY = '[]'
     NESTED = '.'
+    GROUP_TYPE_SEPARATOR = '--'
     ARRAY_LIST_SEPARATOR = '|'
     # constants to be replaced
     SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
@@ -196,7 +197,7 @@ class TypeCatalog(object):
         types = None
         with open(path, "r", encoding=Constants.UTF8) as text_file:
             types = json.load(text_file)
-        self.__types = self.__read(types)
+        self.__types = self.__read(types.get('ReferenceData', list()))
 
     def __read(self, types: list) -> dict:
         result = dict()
@@ -345,9 +346,11 @@ class ManifestGenerator(object):
                 aliases.append(dict())
             alias = aliases[i]
             if key == 'AliasNameTypeID':
-                alias[key] = '{}:reference-data/AliasNameType:{}:'.format(Constants.SRN_NAMESPACE_PREFIX, v)
+                alias[key] = '{}:reference-data{}AliasNameType:{}:'.format(Constants.SRN_NAMESPACE_PREFIX,
+                                                                           Constants.GROUP_TYPE_SEPARATOR, v)
             elif key == 'DefinitionOrganisationID':
-                alias[key] = '{}:master-data/Organisation:{}:'.format(Constants.SRN_NAMESPACE_PREFIX, v)
+                alias[key] = '{}:master-data{}Organisation:{}:'.format(Constants.SRN_NAMESPACE_PREFIX,
+                                                                       Constants.GROUP_TYPE_SEPARATOR, v)
             else:
                 alias[key] = v
         return aliases
@@ -358,7 +361,7 @@ class ManifestGenerator(object):
         name = data.get(Constants.NAME)
         internal_id = data.get(Constants.ID)
         if internal_id is None:
-            data[Constants.ID] = identity.split('/', 1)[-1].split(':')[1]
+            data[Constants.ID] = identity.split(Constants.GROUP_TYPE_SEPARATOR, 1)[-1].split(':')[1]
         if code is None and name is not None:
             data[Constants.CODE] = name
         if name is None and code is not None:
@@ -386,7 +389,8 @@ class ManifestGenerator(object):
         kind = entity.replace('.', ':', 1)
         manifest = {
             'id': identity,
-            'kind': '{}:reference-data.{}'.format(Constants.SCHEMA_AUTHORITY_SOURCE, kind),
+            'kind': '{}:reference-data{}{}'.format(Constants.SCHEMA_AUTHORITY_SOURCE, Constants.GROUP_TYPE_SEPARATOR,
+                                                   kind),
             'acl': Constants.ACL,
             'legal': Constants.LEGAL,
             'source': 'Workbook {}; commit SHA {}.'.format(path, sha),
@@ -416,8 +420,19 @@ class ManifestGenerator(object):
                 print('Error: Entity: {} invalid id; code: "{}"  generated id: "{}"'.format(reader.entity, proposed,
                                                                                             id_candidate))
                 exit(-1)
-        return '{}:{}/{}:{}'.format(Constants.SRN_NAMESPACE_PREFIX, Constants.REF_DATA,
-                                    reader.entity.split('.')[0], id_candidate)
+        en = ManifestGenerator.__strip_version_from_entity_version(reader.entity)
+        return '{}:{}{}{}:{}'.format(Constants.SRN_NAMESPACE_PREFIX, Constants.REF_DATA, Constants.GROUP_TYPE_SEPARATOR,
+                                     en, id_candidate)
+
+    @staticmethod
+    def __strip_version_from_entity_version(entity_version: str) -> str:
+        versions = entity_version.split('.')
+        try:
+            sem_version = '.' + '.'.join(versions[-3:])
+            result = entity_version.replace(sem_version, '')
+            return result
+        except (ValueError, IndexError):
+            return entity_version
 
     @staticmethod
     def __make_id_make_storage_compliant(candidate: str, is_unit: bool, attr_auth: str) -> str:

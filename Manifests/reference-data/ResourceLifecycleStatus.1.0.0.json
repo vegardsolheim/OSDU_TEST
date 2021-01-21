@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/ResourceLifecycleStatus:LOADING",
-      "kind": "osdu:wks:reference-data.ResourceLifecycleStatus:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:LOADING",
+      "kind": "osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -30,8 +30,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/ResourceLifecycleStatus:RECIEVED",
-      "kind": "osdu:wks:reference-data.ResourceLifecycleStatus:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:RECIEVED",
+      "kind": "osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -58,8 +58,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/ResourceLifecycleStatus:ACCEPTED",
-      "kind": "osdu:wks:reference-data.ResourceLifecycleStatus:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:ACCEPTED",
+      "kind": "osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -86,8 +86,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/ResourceLifecycleStatus:RESCINDED",
-      "kind": "osdu:wks:reference-data.ResourceLifecycleStatus:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:RESCINDED",
+      "kind": "osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

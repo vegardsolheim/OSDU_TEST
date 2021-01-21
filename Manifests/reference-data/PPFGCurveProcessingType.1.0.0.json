@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Filtered",
-      "kind": "osdu:wks:reference-data.PPFGCurveProcessingType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveProcessingType:Filtered",
+      "kind": "osdu:wks:reference-data--PPFGCurveProcessingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -30,8 +30,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Smoothed",
-      "kind": "osdu:wks:reference-data.PPFGCurveProcessingType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveProcessingType:Smoothed",
+      "kind": "osdu:wks:reference-data--PPFGCurveProcessingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -58,8 +58,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Interpolated",
-      "kind": "osdu:wks:reference-data.PPFGCurveProcessingType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveProcessingType:Interpolated",
+      "kind": "osdu:wks:reference-data--PPFGCurveProcessingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -86,8 +86,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Transformed",
-      "kind": "osdu:wks:reference-data.PPFGCurveProcessingType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveProcessingType:Transformed",
+      "kind": "osdu:wks:reference-data--PPFGCurveProcessingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -114,8 +114,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Calibrated",
-      "kind": "osdu:wks:reference-data.PPFGCurveProcessingType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveProcessingType:Calibrated",
+      "kind": "osdu:wks:reference-data--PPFGCurveProcessingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -142,8 +142,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Interpreted",
-      "kind": "osdu:wks:reference-data.PPFGCurveProcessingType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveProcessingType:Interpreted",
+      "kind": "osdu:wks:reference-data--PPFGCurveProcessingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -170,8 +170,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Corrected",
-      "kind": "osdu:wks:reference-data.PPFGCurveProcessingType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveProcessingType:Corrected",
+      "kind": "osdu:wks:reference-data--PPFGCurveProcessingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -198,8 +198,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveProcessingType:Normalized",
-      "kind": "osdu:wks:reference-data.PPFGCurveProcessingType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveProcessingType:Normalized",
+      "kind": "osdu:wks:reference-data--PPFGCurveProcessingType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

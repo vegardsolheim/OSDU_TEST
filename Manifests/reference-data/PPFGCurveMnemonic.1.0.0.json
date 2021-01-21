@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:TVD",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:TVD",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -30,8 +30,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:MD",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:MD",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -58,8 +58,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:TWT",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:TWT",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -86,8 +86,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PNORM",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PNORM",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -114,8 +114,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PP",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PP",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -142,8 +142,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PP LOG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PP LOG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -170,8 +170,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PP DP",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PP DP",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -198,8 +198,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PP CG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PP CG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -226,8 +226,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PP DG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PP DG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -254,8 +254,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PP DT",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PP DT",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -282,8 +282,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PP RES",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PP RES",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -310,8 +310,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PP RHOB",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PP RHOB",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -338,8 +338,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PP PHIT",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PP PHIT",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -366,8 +366,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PP DXC",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PP DXC",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -394,8 +394,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PP MSE",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PP MSE",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -422,8 +422,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PP BM",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PP BM",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -450,8 +450,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PP VSEIS",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PP VSEIS",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -478,8 +478,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PP ZADJ",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PP ZADJ",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -506,8 +506,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PP MEAS",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PP MEAS",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -534,8 +534,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:FP",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:FP",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -562,8 +562,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:FIP",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:FIP",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -590,8 +590,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:FPP",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:FPP",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -618,8 +618,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:FBP",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:FBP",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -646,8 +646,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:FCP",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:FCP",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -674,8 +674,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:LPS",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:LPS",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -702,8 +702,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:IPS",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:IPS",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -730,8 +730,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:MPS",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:MPS",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -758,8 +758,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:SHmax",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:SHmax",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -786,8 +786,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:Shmin",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:Shmin",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -814,8 +814,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:SV",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:SV",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -842,8 +842,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:MS",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:MS",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -870,8 +870,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:OB",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:OB",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -898,8 +898,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:SHAZ",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:SHAZ",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -926,8 +926,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:ES",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:ES",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -954,8 +954,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:ESN",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:ESN",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -982,8 +982,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:VES",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:VES",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1010,8 +1010,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:MES",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:MES",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1038,8 +1038,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:OP",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:OP",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1066,8 +1066,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PSNORM",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PSNORM",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1094,8 +1094,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:BOAngle",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:BOAngle",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1122,8 +1122,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:SFP",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:SFP",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1150,8 +1150,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:SFPG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:SFPG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1178,8 +1178,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:FA",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:FA",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1206,8 +1206,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:UCS",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:UCS",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1234,8 +1234,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PNORMG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PNORMG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1262,8 +1262,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PPG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PPG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1290,8 +1290,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PPG EST",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PPG EST",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1318,8 +1318,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PPG DP",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PPG DP",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1346,8 +1346,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PPG DG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PPG DG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1374,8 +1374,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PPG CG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PPG CG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1402,8 +1402,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PPG DT",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PPG DT",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1430,8 +1430,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PPG RES",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PPG RES",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1458,8 +1458,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PPG RHOB",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PPG RHOB",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1486,8 +1486,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PPG PHIT",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PPG PHIT",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1514,8 +1514,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PPG DxC",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PPG DxC",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1542,8 +1542,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PPG MSE",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PPG MSE",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1570,8 +1570,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PPG VSEIS",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PPG VSEIS",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1598,8 +1598,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PPG BM",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PPG BM",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1626,8 +1626,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PPG ZADJ",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PPG ZADJ",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1654,8 +1654,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PPG MEAS",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PPG MEAS",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1682,8 +1682,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:FG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:FG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1710,8 +1710,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:FIPG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:FIPG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1738,8 +1738,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:FPPG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:FPPG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1766,8 +1766,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:FBPG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:FBPG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1794,8 +1794,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:FCPG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:FCPG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1822,8 +1822,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:FG ACHIV",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:FG ACHIV",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1850,8 +1850,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:FG STREN",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:FG STREN",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1878,8 +1878,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:FG BM",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:FG BM",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1906,8 +1906,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:LPSG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:LPSG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1934,8 +1934,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:IPSG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:IPSG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1962,8 +1962,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:MPSG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:MPSG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1990,8 +1990,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:SHmaxG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:SHmaxG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2018,8 +2018,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:ShminG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:ShminG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2046,8 +2046,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:SVG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:SVG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2074,8 +2074,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:MSG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:MSG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2102,8 +2102,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:OBG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:OBG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2130,8 +2130,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:ESG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:ESG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2158,8 +2158,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:NESG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:NESG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2186,8 +2186,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:VESG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:VESG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2214,8 +2214,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:MESG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:MESG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2242,8 +2242,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:OPG",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:OPG",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2270,8 +2270,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:NCT",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:NCT",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2298,8 +2298,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:NCT DT",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:NCT DT",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2326,8 +2326,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:NCT RES",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:NCT RES",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2354,8 +2354,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:NCT RHOB",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:NCT RHOB",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2382,8 +2382,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:NCT DXC",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:NCT DXC",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2410,8 +2410,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:NCT MSE",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:NCT MSE",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2438,8 +2438,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:NCT PHIT",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:NCT PHIT",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2466,8 +2466,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:PFW",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:PFW",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2494,8 +2494,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:MRGN",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:MRGN",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2522,8 +2522,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:SDM",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:SDM",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2550,8 +2550,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:MPD BP",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:MPD BP",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2578,8 +2578,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:TEMP BHA",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:TEMP BHA",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2606,8 +2606,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:TEMP A",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:TEMP A",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2634,8 +2634,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:FTEMP",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:FTEMP",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2662,8 +2662,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:TEMP C",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:TEMP C",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2690,8 +2690,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveMnemonic:SEDRT",
-      "kind": "osdu:wks:reference-data.PPFGCurveMnemonic:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveMnemonic:SEDRT",
+      "kind": "osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

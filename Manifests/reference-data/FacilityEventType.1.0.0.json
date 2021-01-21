@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Abandon",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Abandon",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -30,8 +30,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Decomissioned",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Decomissioned",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -58,8 +58,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Plugged",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Plugged",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -86,8 +86,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Cancel",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Cancel",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -114,8 +114,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Closeout",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Closeout",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -142,8 +142,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Completion",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Completion",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -170,8 +170,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Completion Report",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Completion Report",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -198,8 +198,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:End of Well Report",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:End of Well Report",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -226,8 +226,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Confidentiality Remove",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Confidentiality Remove",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -254,8 +254,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Contract Date",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Contract Date",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -282,8 +282,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Last Completion",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Last Completion",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -310,8 +310,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:On Injection",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:On Injection",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -338,8 +338,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:On Production",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:On Production",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -366,8 +366,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Permit",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Permit",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -394,8 +394,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Production Finish",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Production Finish",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -422,8 +422,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Production Start",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Production Start",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -450,8 +450,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Public Release",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Public Release",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -478,8 +478,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Reentry",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Reentry",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -506,8 +506,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Report To Government",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Report To Government",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -534,8 +534,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Resume",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Resume",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -562,8 +562,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Rig Release",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Rig Release",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -590,8 +590,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Spud",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Spud",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -618,8 +618,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Suspension",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Suspension",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -646,8 +646,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:TD Reached",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:TD Reached",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -674,8 +674,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Workover Start",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Workover Start",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -702,8 +702,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Workover Finish",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Workover Finish",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -730,8 +730,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacilityEventType:Shut-in",
-      "kind": "osdu:wks:reference-data.FacilityEventType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Shut-in",
+      "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

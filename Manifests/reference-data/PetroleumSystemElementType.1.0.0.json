@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/PetroleumSystemElementType:Reservoir",
-      "kind": "osdu:wks:reference-data.PetroleumSystemElementType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PetroleumSystemElementType:Reservoir",
+      "kind": "osdu:wks:reference-data--PetroleumSystemElementType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -28,8 +28,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PetroleumSystemElementType:Source",
-      "kind": "osdu:wks:reference-data.PetroleumSystemElementType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PetroleumSystemElementType:Source",
+      "kind": "osdu:wks:reference-data--PetroleumSystemElementType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -54,8 +54,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PetroleumSystemElementType:Seal",
-      "kind": "osdu:wks:reference-data.PetroleumSystemElementType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PetroleumSystemElementType:Seal",
+      "kind": "osdu:wks:reference-data--PetroleumSystemElementType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -80,8 +80,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PetroleumSystemElementType:Geometry",
-      "kind": "osdu:wks:reference-data.PetroleumSystemElementType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PetroleumSystemElementType:Geometry",
+      "kind": "osdu:wks:reference-data--PetroleumSystemElementType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

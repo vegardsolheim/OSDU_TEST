@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveLithoType:Sand",
-      "kind": "osdu:wks:reference-data.PPFGCurveLithoType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveLithoType:Sand",
+      "kind": "osdu:wks:reference-data--PPFGCurveLithoType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -30,8 +30,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveLithoType:Shale",
-      "kind": "osdu:wks:reference-data.PPFGCurveLithoType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveLithoType:Shale",
+      "kind": "osdu:wks:reference-data--PPFGCurveLithoType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -58,8 +58,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveLithoType:Carbonate",
-      "kind": "osdu:wks:reference-data.PPFGCurveLithoType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveLithoType:Carbonate",
+      "kind": "osdu:wks:reference-data--PPFGCurveLithoType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -86,8 +86,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveLithoType:Salt",
-      "kind": "osdu:wks:reference-data.PPFGCurveLithoType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveLithoType:Salt",
+      "kind": "osdu:wks:reference-data--PPFGCurveLithoType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -114,8 +114,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveLithoType:Igneous",
-      "kind": "osdu:wks:reference-data.PPFGCurveLithoType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveLithoType:Igneous",
+      "kind": "osdu:wks:reference-data--PPFGCurveLithoType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -142,8 +142,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/PPFGCurveLithoType:Composite",
-      "kind": "osdu:wks:reference-data.PPFGCurveLithoType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveLithoType:Composite",
+      "kind": "osdu:wks:reference-data--PPFGCurveLithoType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

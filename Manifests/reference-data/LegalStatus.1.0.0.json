@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/LegalStatus:compliant",
-      "kind": "osdu:wks:reference-data.LegalStatus:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--LegalStatus:compliant",
+      "kind": "osdu:wks:reference-data--LegalStatus:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -31,8 +31,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/LegalStatus:incompliant",
-      "kind": "osdu:wks:reference-data.LegalStatus:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--LegalStatus:incompliant",
+      "kind": "osdu:wks:reference-data--LegalStatus:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
