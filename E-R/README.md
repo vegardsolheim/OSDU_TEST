@@ -54,7 +54,6 @@
 * [FileCollection.SEGY.1.0.0](dataset/FileCollection.SEGY.1.0.0.md)
 ## "manifest" Schemas
 * [GenericDataset.1.0.0](manifest/GenericDataset.1.0.0.md)
-* [GenericFile.1.0.0](manifest/GenericFile.1.0.0.md)
 * [GenericMasterData.1.0.0](manifest/GenericMasterData.1.0.0.md)
 * [GenericReferenceData.1.0.0](manifest/GenericReferenceData.1.0.0.md)
 * [GenericWorkProduct.1.0.0](manifest/GenericWorkProduct.1.0.0.md)
