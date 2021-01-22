@@ -139,6 +139,56 @@
       }
     ]
   },
+  "AbstractCommonResources.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractCommonResources",
+    "group": "abstract",
+    "inherited_from": [],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "ResourceHomeRegionID",
+        "targetEntity": "OSDURegion",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ResourceHostRegionIDs",
+        "targetEntity": "OSDURegion",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ResourceCurationStatus",
+        "targetEntity": "ResourceCurationStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ResourceLifecycleStatus",
+        "targetEntity": "ResourceLifecycleStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ResourceSecurityClassification",
+        "targetEntity": "ResourceSecurityClassification",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ExistenceKind",
+        "targetEntity": "ExistenceKind",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractCoordinates.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractCoordinates",
@@ -743,6 +793,47 @@
         "targetEntity": "SpatialGeometryType",
         "targetGroup": "reference-data",
         "type": "relation"
+      }
+    ]
+  },
+  "AbstractSystemProperties.1.0.0": {
+    "dependencies": [
+      "AbstractAccessControlList.1.0.0",
+      "AbstractLegalTags.1.0.0",
+      "AbstractLegalParentList.1.0.0",
+      "AbstractMetaItem.1.0.0"
+    ],
+    "entity_name": "AbstractSystemProperties",
+    "group": "abstract",
+    "inherited_from": [],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "acl",
+        "targetEntity": "AbstractAccessControlList.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "legal",
+        "targetEntity": "AbstractLegalTags.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ancestry",
+        "targetEntity": "AbstractLegalParentList.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "meta",
+        "targetEntity": "AbstractMetaItem.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -1971,7 +2062,7 @@
       "AbstractMetaItem.1.0.0"
     ],
     "entity_name": "GenericFile",
-    "group": "file",
+    "group": "manifest",
     "inherited_from": [],
     "relations": [
       {
@@ -1990,41 +2081,6 @@
       },
       {
         "cardinality": "1",
-        "name": "resourceHomeRegionID",
-        "targetEntity": "OSDURegion",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "resourceHostRegionIDs",
-        "targetEntity": "OSDURegion",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "resourceCurationStatus",
-        "targetEntity": "ResourceCurationStatus",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "resourceLifecycleStatus",
-        "targetEntity": "ResourceLifecycleStatus",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "resourceSecurityClassification",
-        "targetEntity": "ResourceSecurityClassification",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
         "name": "ancestry",
         "targetEntity": "AbstractLegalParentList.1.0.0",
         "targetGroup": "abstract",
@@ -2036,13 +2092,6 @@
         "targetEntity": "AbstractMetaItem.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "existenceKind",
-        "targetEntity": "ExistenceKind",
-        "targetGroup": "reference-data",
-        "type": "relation"
       }
     ]
   },
@@ -2054,7 +2103,7 @@
       "AbstractMetaItem.1.0.0"
     ],
     "entity_name": "GenericMasterData",
-    "group": "master-data",
+    "group": "manifest",
     "inherited_from": [],
     "relations": [
       {
@@ -2073,41 +2122,6 @@
       },
       {
         "cardinality": "1",
-        "name": "resourceHomeRegionID",
-        "targetEntity": "OSDURegion",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "resourceHostRegionIDs",
-        "targetEntity": "OSDURegion",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "resourceCurationStatus",
-        "targetEntity": "ResourceCurationStatus",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "resourceLifecycleStatus",
-        "targetEntity": "ResourceLifecycleStatus",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "resourceSecurityClassification",
-        "targetEntity": "ResourceSecurityClassification",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
         "name": "ancestry",
         "targetEntity": "AbstractLegalParentList.1.0.0",
         "targetGroup": "abstract",
@@ -2119,13 +2133,6 @@
         "targetEntity": "AbstractMetaItem.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "existenceKind",
-        "targetEntity": "ExistenceKind",
-        "targetGroup": "reference-data",
-        "type": "relation"
       }
     ]
   },
@@ -2137,7 +2144,7 @@
       "AbstractMetaItem.1.0.0"
     ],
     "entity_name": "GenericReferenceData",
-    "group": "reference-data",
+    "group": "manifest",
     "inherited_from": [],
     "relations": [
       {
@@ -2156,41 +2163,6 @@
       },
       {
         "cardinality": "1",
-        "name": "resourceHomeRegionID",
-        "targetEntity": "OSDURegion",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "resourceHostRegionIDs",
-        "targetEntity": "OSDURegion",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "resourceCurationStatus",
-        "targetEntity": "ResourceCurationStatus",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "resourceLifecycleStatus",
-        "targetEntity": "ResourceLifecycleStatus",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "resourceSecurityClassification",
-        "targetEntity": "ResourceSecurityClassification",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
         "name": "ancestry",
         "targetEntity": "AbstractLegalParentList.1.0.0",
         "targetGroup": "abstract",
@@ -2202,13 +2174,6 @@
         "targetEntity": "AbstractMetaItem.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "existenceKind",
-        "targetEntity": "ExistenceKind",
-        "targetGroup": "reference-data",
-        "type": "relation"
       }
     ]
   },
@@ -2221,7 +2186,7 @@
       "AbstractSpatialLocation.1.0.0"
     ],
     "entity_name": "GenericWorkProduct",
-    "group": "work-product",
+    "group": "manifest",
     "inherited_from": [],
     "relations": [
       {
@@ -2240,41 +2205,6 @@
       },
       {
         "cardinality": "1",
-        "name": "resourceHomeRegionID",
-        "targetEntity": "OSDURegion",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "resourceHostRegionIDs",
-        "targetEntity": "OSDURegion",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "resourceCurationStatus",
-        "targetEntity": "ResourceCurationStatus",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "resourceLifecycleStatus",
-        "targetEntity": "ResourceLifecycleStatus",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "resourceSecurityClassification",
-        "targetEntity": "ResourceSecurityClassification",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
         "name": "ancestry",
         "targetEntity": "AbstractLegalParentList.1.0.0",
         "targetGroup": "abstract",
@@ -2286,13 +2216,6 @@
         "targetEntity": "AbstractMetaItem.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "existenceKind",
-        "targetEntity": "ExistenceKind",
-        "targetGroup": "reference-data",
-        "type": "relation"
       },
       {
         "cardinality": "1",
@@ -2332,7 +2255,7 @@
       "AbstractMetaItem.1.0.0"
     ],
     "entity_name": "GenericWorkProductComponent",
-    "group": "work-product-component",
+    "group": "manifest",
     "inherited_from": [],
     "relations": [
       {
@@ -2351,41 +2274,6 @@
       },
       {
         "cardinality": "1",
-        "name": "resourceHomeRegionID",
-        "targetEntity": "OSDURegion",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "resourceHostRegionIDs",
-        "targetEntity": "OSDURegion",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "resourceCurationStatus",
-        "targetEntity": "ResourceCurationStatus",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "resourceLifecycleStatus",
-        "targetEntity": "ResourceLifecycleStatus",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "resourceSecurityClassification",
-        "targetEntity": "ResourceSecurityClassification",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
         "name": "ancestry",
         "targetEntity": "AbstractLegalParentList.1.0.0",
         "targetGroup": "abstract",
@@ -2397,13 +2285,6 @@
         "targetEntity": "AbstractMetaItem.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "existenceKind",
-        "targetEntity": "ExistenceKind",
-        "targetGroup": "reference-data",
-        "type": "relation"
       },
       {
         "cardinality": "*",
@@ -2755,35 +2636,35 @@
         "cardinality": "*",
         "name": "ReferenceData",
         "targetEntity": "GenericReferenceData.1.0.0",
-        "targetGroup": "reference-data",
+        "targetGroup": "manifest",
         "type": "composition"
       },
       {
         "cardinality": "*",
         "name": "MasterData",
         "targetEntity": "GenericMasterData.1.0.0",
-        "targetGroup": "master-data",
+        "targetGroup": "manifest",
         "type": "composition"
       },
       {
         "cardinality": "1",
         "name": "WorkProduct",
         "targetEntity": "GenericWorkProduct.1.0.0",
-        "targetGroup": "work-product",
+        "targetGroup": "manifest",
         "type": "composition"
       },
       {
         "cardinality": "*",
         "name": "WorkProductComponents",
         "targetEntity": "GenericWorkProductComponent.1.0.0",
-        "targetGroup": "work-product-component",
+        "targetGroup": "manifest",
         "type": "composition"
       },
       {
         "cardinality": "*",
         "name": "Files",
         "targetEntity": "GenericFile.1.0.0",
-        "targetGroup": "file",
+        "targetGroup": "manifest",
         "type": "composition"
       }
     ]

@@ -30,7 +30,7 @@ class Constants(object):
     PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
     ER_FOLDER = ['E-R']
     DIAGRAMS_FOLDER = '_diagrams'
-    RESOURCES = 'SystemProperties.json'
+    RESOURCES = 'AbstractSystemProperties.1.0.0.json'
     LICENSE_TEXT = 'License.txt'
     LICENSE_KEY = 'x-osdu-license'
     SYS_ID = 'id'
@@ -1001,6 +1001,8 @@ class ProposalRecord(object):
         self.type = self.__set_string(ExcelProposalParser.HDR_PRP_TYP, 'none').lower()
         self.description = self.__set_string(ExcelProposalParser.HDR_PRP_DSC)
         self.example = self.__set_string(ExcelProposalParser.HDR_PRP_EXP)
+        self.pattern = None
+        self.__decode_example()
         self.group_type = self.__set_string(ExcelProposalParser.HDR_PRP_GRP)
         if self.group_type:
             self.group_type = self.group_type.lower()
@@ -1025,6 +1027,19 @@ class ProposalRecord(object):
     def is_valid(self):
         end = 'End'
         return self.name != end and self.description != end and self.type != end
+
+    def __decode_example(self):
+        if self.example is not None and isinstance(self.example, str):
+            try:
+                js = json.loads(self.example)
+                if isinstance(js, dict):
+                    self.pattern = js.get(Constants.PATTERN)
+                    if self.pattern is not None:  # only then change example
+                        self.example = js.get(Constants.EXAMPLE)
+            except json.JSONDecodeError:
+                pass
+            except Exception:
+                pass
 
     def __check_spelling(self):
         errors = self.spell.check_text(self.name)
@@ -1116,6 +1131,8 @@ class ProposalRecord(object):
                 prp_dict[Constants.PATTERN] = Constants.ANY_NUMBER_PATTERN
         if self.example is not None:
             self.__example_or_enum(prp_dict)
+        if self.pattern is not None:
+            prp_dict[Constants.PATTERN] = self.pattern
         derived = self.__is_derived_value_for_schema_definition()
         if derived is not None:
             prp_dict[Constants.OSDU_DERIVED_TAG] = derived
@@ -1262,7 +1279,7 @@ class OsduSchemaComposer(object):
         self.type_repo = dict()
         self.type_manifests = list()
         self.template_schema = Utility.load_json(Utility.get_template_path(Constants.TEMPLATE, True))
-        self.resources = Utility.load_json(Utility.get_template_path(Constants.RESOURCES, True))
+        self.resources = Utility.load_json(Utility.get_authoring_path(Constants.RESOURCES, True))
         self.__set_license_text()
         self.__create_authoring_manifest_records()
         self.do_one = arguments.e is not None
@@ -1676,9 +1693,11 @@ class OsduSchemaComposer(object):
 
     def __merge_data(self):
         try:
+            self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF].append(
+                {Constants.D_REF: '../abstract/AbstractCommonResources.1.0.0.json'})
             if Constants.ALL_OF in self.raw_schema:  # simple, just copy
-                self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF] = self.raw_schema[
-                    Constants.ALL_OF]
+                self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF].extend(self.raw_schema[
+                    Constants.ALL_OF])
             else:  # flattened structure - to enable ExtensionProperties, we need to inject an "allOf"
                 individuals = {Constants.TYPE: Constants.OBJECT,
                                Constants.PROPERTIES: self.raw_schema[Constants.PROPERTIES]}
@@ -2170,18 +2189,14 @@ class OsduSchemaComposer(object):
     @staticmethod
     def __create_authoring_manifest_record_path(entity_info: EntityInfo) -> str:
         f_name = '{}{}'.format(entity_info.entity_version(), Constants.JSON_EXTENSION)
-        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, entity_info.group_type, f_name)
+        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, 'manifest', f_name)
         return path
 
     def __customize_manifest_component_headers(self):
-        gt = self.entity_info.group_type
         self.schema[Constants.D_ID] = Constants.DOLLAR_ID.format(self.entity_info.group_type,
                                                                  self.entity_info.entity_type,
                                                                  self.entity_info.version())
-        description = 'Template schema for {} group-type records. ' \
-                      'This schema needs to be understood as a {} abstraction. ' \
-                      'Manifests will refer to concrete {} types.'.format(gt, gt, gt)
-        self.schema[Constants.DESCRIPTION] = description
+        self.schema[Constants.DESCRIPTION] = self.entity_info.description
         self.schema[Constants.TITLE] = self.entity_info.entity_type
         if self.entity_info.group_type in ['master-data', 'reference-data']:
             self.schema[Constants.REQUIRED].insert(0, 'id')  # add mandatory id for master and reference data

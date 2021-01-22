@@ -38,8 +38,8 @@ A geographic object which can be described by a set of points.
 | included by | [AbstractMaster.1.0.0](AbstractMaster.1.0.0.md) | SpatialLocation | one |
 | included by | [AbstractWorkProductComponent.1.0.0](AbstractWorkProductComponent.1.0.0.md) | SpatialPoint | one |
 | included by | [AbstractWorkProductComponent.1.0.0](AbstractWorkProductComponent.1.0.0.md) | SpatialArea | one |
-| included by | [GenericWorkProduct.1.0.0](../work-product/GenericWorkProduct.1.0.0.md) | SpatialPoint | one |
-| included by | [GenericWorkProduct.1.0.0](../work-product/GenericWorkProduct.1.0.0.md) | SpatialArea | one |
+| included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | SpatialPoint | one |
+| included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | SpatialArea | one |
 | included by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | FirstLocation | one |
 | included by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | LastLocation | one |
 | included by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | LiveTraceOutline | one |

@@ -25,11 +25,12 @@ The access control tags associated with this entity. This structure is included 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| included by | [GenericFile.1.0.0](../file/GenericFile.1.0.0.md) | acl | one |
-| included by | [GenericMasterData.1.0.0](../master-data/GenericMasterData.1.0.0.md) | acl | one |
-| included by | [GenericReferenceData.1.0.0](../reference-data/GenericReferenceData.1.0.0.md) | acl | one |
-| included by | [GenericWorkProduct.1.0.0](../work-product/GenericWorkProduct.1.0.0.md) | acl | one |
-| included by | [GenericWorkProductComponent.1.0.0](../work-product-component/GenericWorkProductComponent.1.0.0.md) | acl | one |
+| included by | [AbstractSystemProperties.1.0.0](AbstractSystemProperties.1.0.0.md) | acl | one |
+| included by | [GenericFile.1.0.0](../manifest/GenericFile.1.0.0.md) | acl | one |
+| included by | [GenericMasterData.1.0.0](../manifest/GenericMasterData.1.0.0.md) | acl | one |
+| included by | [GenericReferenceData.1.0.0](../manifest/GenericReferenceData.1.0.0.md) | acl | one |
+| included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | acl | one |
+| included by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | acl | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

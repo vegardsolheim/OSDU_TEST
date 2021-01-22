@@ -38,7 +38,7 @@ class ErAnalyzer(object):
         parser.add_argument('-suppress', type=str,
                             help='suppress property expansion for this comma-separated type list. Default: '
                                  'AbstractFeatureCollection,AbstractAnyCrsFeatureCollection,AbstractMetaItem',
-                            default='AbstractFeatureCollection,AbstractAnyCrsFeatureCollection,AbstractMetaItem')
+                            default='AbstractCommonResources,AbstractFeatureCollection,AbstractAnyCrsFeatureCollection,AbstractMetaItem')
         arguments = parser.parse_args()
         self.entity_dependencies = EntityDependencies().ENTITY_DEPENDENCIES
         self.dependency_file = EntityDependencies().ENTITY_DEPENDENCIES_PATH
