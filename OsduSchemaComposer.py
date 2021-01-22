@@ -14,6 +14,26 @@ from spellchecker import SpellChecker  # this is weird but the package is called
 
 
 class Constants(object):
+    # JSON schema keywords
+    PATTERN = 'pattern'
+    D_REF = '$ref'
+    D_ID = '$id'
+    D_SCHEMA = '$schema'
+    ITEMS = 'items'
+    CONST = 'const'
+    STRING = 'string'
+    ALL_OF = 'allOf'
+    TYPE = 'type'
+    OBJECT = 'object'
+    ARRAY = 'array'
+    FORMAT = 'format'
+    EXAMPLE = 'example'
+    PROPERTIES = 'properties'
+    REQUIRED = 'required'
+    TITLE = 'title'
+    DESCRIPTION = 'description'
+    ENUM = 'enum'
+    #
     JSON_EXTENSION = '.json'
     EXCEL_EXTENSION = '.xlsx'
     UTF8 = 'utf-8'
@@ -31,6 +51,7 @@ class Constants(object):
     ER_FOLDER = ['E-R']
     DIAGRAMS_FOLDER = '_diagrams'
     RESOURCES = 'AbstractSystemProperties.1.0.0.json'
+    COMMON_RESOURCES = {D_REF: '../abstract/AbstractCommonResources.1.0.0.json'}
     LICENSE_TEXT = 'License.txt'
     LICENSE_KEY = 'x-osdu-license'
     SYS_ID = 'id'
@@ -44,7 +65,7 @@ class Constants(object):
         'work-product-component',
         'reference-data',
         'data-collection',
-        'file',
+        'dataset',
         'type',
         'nested',
         'nested-allOf'
@@ -66,25 +87,6 @@ class Constants(object):
     DICTIONARY = 'osdu-spelling' + DICTIONARY_EXT
     DICTIONARY_NEW_WORDS_EXT = '.new' + DICTIONARY_EXT
     SPELLING_ERROR_REPORT = 'osdu-spelling-error-report.txt'
-    # JSON schema keywords
-    PATTERN = 'pattern'
-    D_REF = '$ref'
-    D_ID = '$id'
-    D_SCHEMA = '$schema'
-    ITEMS = 'items'
-    CONST = 'const'
-    STRING = 'string'
-    ALL_OF = 'allOf'
-    TYPE = 'type'
-    OBJECT = 'object'
-    ARRAY = 'array'
-    FORMAT = 'format'
-    EXAMPLE = 'example'
-    PROPERTIES = 'properties'
-    REQUIRED = 'required'
-    TITLE = 'title'
-    DESCRIPTION = 'description'
-    ENUM = 'enum'
     STRING_FORMATS = ['date-time', 'date', 'time', 'email', 'idn-email', 'hostname', 'idn-hostname', 'ipv4', 'ipv6',
                       'uri', 'uri-reference', 'iri', 'iri-reference', 'uri-template', 'json-pointer',
                       'relative-json-pointer', 'regex']
@@ -144,7 +146,10 @@ class Constants(object):
     ABSTRACTIONS = {'AbstractReferenceType': 'ReferenceType',
                     'AbstractWPCGroupType': 'WorkProductComponent',
                     'AbstractProject': 'Project',
-                    'AbstractSurvey': 'Survey'}  # this one does not exist as type
+                    'AbstractSurvey': 'Survey',
+                    'AbstractDataset': 'Dataset',
+                    'AbstractFile': 'File',
+                    'AbstractFileCollection': 'FileCollection'}  # they don't necessarily exist as type
     WORKBOOK_ARRAY_SEPARATOR = '|'
     SKIP_THIS = 'ProposalTest'
     PROPOSAL_SPECULATIVE_PROPERTY_CREATION = False  # this is not a constant, set by OsduSchemaComposer arguments
@@ -821,6 +826,12 @@ class ExcelProposalParser(object):
         elif group_type == 'work-product-component':
             all_of.append({Constants.D_REF: '../abstract/AbstractWPCGroupType.1.0.0.json'})
             all_of.append({Constants.D_REF: '../abstract/AbstractWorkProductComponent.1.0.0.json'})
+        elif group_type == 'dataset':
+            all_of.append({Constants.D_REF: '../abstract/AbstractDataset.1.0.0.json'})
+            if sub_type == 'File':
+                all_of.append({Constants.D_REF: '../abstract/AbstractFile.1.0.0.json'})
+            elif sub_type == 'FileCollection':
+                all_of.append({Constants.D_REF: '../abstract/AbstractFileCollection.1.0.0.json'})
 
         return all_of
 
@@ -1693,8 +1704,7 @@ class OsduSchemaComposer(object):
 
     def __merge_data(self):
         try:
-            self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF].append(
-                {Constants.D_REF: '../abstract/AbstractCommonResources.1.0.0.json'})
+            self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF].append(Constants.COMMON_RESOURCES)
             if Constants.ALL_OF in self.raw_schema:  # simple, just copy
                 self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF].extend(self.raw_schema[
                     Constants.ALL_OF])
@@ -2093,7 +2103,7 @@ class OsduSchemaComposer(object):
         return decoration
 
     def __create_authoring_manifest_records(self):
-        group_type_names = ['master-data', 'reference-data', 'file', 'work-product', 'work-product-component']
+        group_type_names = ['master-data', 'reference-data', 'dataset', 'work-product', 'work-product-component']
         for group_type in group_type_names:
             self.raw_schema = dict()
             self.schema = copy.deepcopy(self.resources)
@@ -2101,10 +2111,13 @@ class OsduSchemaComposer(object):
             self.__customize()
             self.__customize_manifest_component_headers()
             self.__add_resources()
+            self.__add_common_resources()
             if group_type == 'work-product':
                 self.__customize_work_product()
             elif group_type == 'work-product-component':
                 self.__customize_work_product_component()
+            elif group_type == 'dataset':
+                self.__customize_dataset()
             self.__set_alternative_surrogate_key_pattern(self.schema)
             pattern = self.schema[Constants.PROPERTIES][Constants.SYS_ID][Constants.PATTERN]
             pattern = pattern.replace(self.entity_info.entity_type, Constants.ANY_ENTITY_PATTERN)
@@ -2112,6 +2125,19 @@ class OsduSchemaComposer(object):
             target = self.__create_authoring_manifest_record_path(self.entity_info)
             os.makedirs(os.path.dirname(target), exist_ok=True)
             Utility.save_json(self.schema, target)
+
+    def __add_common_resources(self):
+        target = self.schema.get(Constants.PROPERTIES)
+        if target is not None:
+            target[Constants.SYS_DATA] =  {Constants.ALL_OF: [Constants.COMMON_RESOURCES]}
+
+    def __customize_dataset(self):
+        wp_path = copy.deepcopy(Constants.AUTHORING_FOLDER)
+        wp_path.append('abstract')
+        candidate = Utility.find_file('AbstractDataset.1.0.0.json', directory_parts=wp_path)
+        if candidate is not None:
+            wp = Utility.load_json(candidate)
+            self.__copy_properties_block(wp)
 
     def __customize_work_product_component(self):
         wp_path = copy.deepcopy(Constants.AUTHORING_FOLDER)
@@ -2131,7 +2157,7 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __set_alternative_surrogate_key_pattern(schema):
-        candidate_keys = ['id', 'Files', 'ResourceID', 'Components']
+        candidate_keys = ['id', 'Datasets', 'DatasetIDs', 'ResourceID', 'Components']
         if isinstance(schema, dict):
             for k, v in schema.items():
                 if k in candidate_keys:
@@ -2158,11 +2184,15 @@ class OsduSchemaComposer(object):
             target[Constants.PATTERN] = pattern
 
     def __copy_properties_block(self, authoring_schema):
-        data = authoring_schema.get(Constants.PROPERTIES, dict())
-        target_data = self.schema.get(Constants.PROPERTIES, dict()).get('data')
+        target_data = self.schema.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA)
         if isinstance(target_data, dict):
-            target_data[Constants.PROPERTIES] = data
-            target_data[Constants.DESCRIPTION] = authoring_schema.get(Constants.DESCRIPTION)
+            all_of = target_data.get(Constants.ALL_OF)
+            keys = [Constants.TYPE, Constants.TITLE, Constants.DESCRIPTION, Constants.PROPERTIES]
+            item = dict()
+            for key, value in authoring_schema.items():
+                if key in keys:
+                    item[key] = value
+            all_of.append(item)
 
     @staticmethod
     def __get_manifest_entity_info(group_type: str) -> EntityInfo:

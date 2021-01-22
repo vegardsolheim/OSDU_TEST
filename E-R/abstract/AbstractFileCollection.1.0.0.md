@@ -1,0 +1,76 @@
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# AbstractFileCollection [Status: Accepted]
+The schema fragment representing file collections.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFileCollection:1.0.0`
+* Link to &rarr; [Authoring Schema AbstractFileCollection.1.0.0](../../Authoring/abstract/AbstractFileCollection.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractFileCollection.1.0.0](../../Generated/abstract/AbstractFileCollection.1.0.0.json)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+## Table of AbstractFileCollection Properties (Version 1.0.0)
+ 
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_DatasetProperties_|_ _|_object_|_required_|_Dataset Properties_|_The dataset properties for a file collection._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(Not skipped for indexing)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|DatasetProperties.FileCollectionPath| |string|optional|File Collection Path|An optional path to the file collection.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|s3://default_bucket/opendes/data/vds-dataset/|
+|DatasetProperties.IndexFilePath| |string|optional|Index File Path|An optional path to an index file.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|s3://default_bucket/opendes/data/vds-dataset/vds-dataset.index|
+|_DatasetProperties.FileSourceInfos[]_|_[AbstractFileSourceInfo.1.0.0](AbstractFileSourceInfo.1.0.0.md)_|_object_|_optional_|_AbstractFileSourceInfo_|_A schema fragment to describe file source information._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(Not skipped for indexing)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|DatasetProperties.FileSourceInfos[].FileSource|[AbstractFileSourceInfo.1.0.0](AbstractFileSourceInfo.1.0.0.md)|string|required|File Source|The location of the file. It can be a relative path. The actual access is provided via the File Service. This property is required.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|s3://default_bucket/r1/data/provided/documents/1000.witsml|
+|DatasetProperties.FileSourceInfos[].PreloadFilePath|[AbstractFileSourceInfo.1.0.0](AbstractFileSourceInfo.1.0.0.md)|string|optional|Preload File Path|File system path to the data file as it existed before loading to the data platform.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|s3://staging-area/r7/raw-data/provided/documents/1000.witsml|
+|DatasetProperties.FileSourceInfos[].PreloadFileCreateUser|[AbstractFileSourceInfo.1.0.0](AbstractFileSourceInfo.1.0.0.md)|string|optional|Preload File Create User|Optional user name or reference, who created the file prior to up-loading to the platform.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|somebody@acme.org|
+|DatasetProperties.FileSourceInfos[].PreloadFileCreateDate|[AbstractFileSourceInfo.1.0.0](AbstractFileSourceInfo.1.0.0.md)|string|optional|Preload File Create Date|Optional create date and time of the file prior to up-loading to the platform.|(No pattern)|date-time|DateTime|(Not skipped for indexing)|(Not derived)|(No natural key)|2019-12-16T11:46:20.163Z|
+|DatasetProperties.FileSourceInfos[].PreloadFileModifyUser|[AbstractFileSourceInfo.1.0.0](AbstractFileSourceInfo.1.0.0.md)|string|optional|Preload File Modify User|Optional user name or reference, who last modified the file prior to up-loading to the platform.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|somebody.else@acme.org|
+|DatasetProperties.FileSourceInfos[].PreloadFileModifyDate|[AbstractFileSourceInfo.1.0.0](AbstractFileSourceInfo.1.0.0.md)|string|optional|Preload File Modify Date|Optional last modified date and time of the file prior to up-loading to the platform.|(No pattern)|date-time|DateTime|(Not skipped for indexing)|(Not derived)|(No natural key)|2019-12-20T17:20:05.356Z|
+|DatasetProperties.FileSourceInfos[].Name|[AbstractFileSourceInfo.1.0.0](AbstractFileSourceInfo.1.0.0.md)|string|optional|Name|Optional, user-friendly file name.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|1000.witsml|
+|DatasetProperties.FileSourceInfos[].FileSize|[AbstractFileSourceInfo.1.0.0](AbstractFileSourceInfo.1.0.0.md)|string|optional|File Size|Length of file in bytes. Implemented as string. The value must be convertible to a long integer (sizes can become very large).|<code>^[0-9]+$</code>|integer|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|95463|
+|DatasetProperties.FileSourceInfos[].EncodingFormatTypeID &rarr; [EncodingFormatType](../reference-data/EncodingFormatType.1.0.0.md)|[AbstractFileSourceInfo.1.0.0](AbstractFileSourceInfo.1.0.0.md)|string|optional|Encoding Format Type ID|Only used in FileCollection where the EncodingFormatType differs from data DatasetDefault specified in data.EncodingFormatTypeID: the media type specification for this dataset.|<code>^[\w\-\.]+:reference-data\-\-EncodingFormatType:.+:[0-9]*$</code> &rarr; [EncodingFormatType](../reference-data/EncodingFormatType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|namespace:reference-data--EncodingFormatType:application/geo+json:|
+|DatasetProperties.Checksum| |string|optional|MD5 Checksum|MD5 checksum of file bytes - a 32 byte hexadecimal number.|<code>^[0-9a-fA-F]{32}</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|d41d8cd98f00b204e9800998ecf8427e|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# AbstractFileCollection.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| included by | [FileCollection.Generic.1.0.0](../dataset/FileCollection.Generic.1.0.0.md) | allOf | one |
+| included by | [FileCollection.SEGY.1.0.0](../dataset/FileCollection.SEGY.1.0.0.md) | allOf | one |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram AbstractFileCollection
+ 
+![AbstractFileCollection.1.0.0](../_diagrams/abstract/AbstractFileCollection.1.0.0.png)
+ 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# About the Report
+ 
+The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
+```
+{
+  "PropertyBlock": {
+    "NestedProperty": "Value"
+  }
+}
+```
+This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
+The documentation of the `PropertyBlock` object will appear in _italic_.
+ 
+Arrays are indicated in "Cumulative Name" by `[]`.
+ 
+In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
+ 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+# Copyright Notice
+_**Copyright 2021, The Open Group**_ <br/>
+_Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

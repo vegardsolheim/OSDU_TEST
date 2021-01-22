@@ -10,6 +10,9 @@ skinparam class {
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
     BackgroundColor<<Survey>> LightSkyBlue
+    BackgroundColor<<Dataset>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
 package "AbstractBinGrid.1.0.0 Entity" <<rectangle>>

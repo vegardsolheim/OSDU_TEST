@@ -106,7 +106,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [File.1.0.0](../file/File.1.0.0.md) | VectorHeaderMapping.KeyName | many (as array) |
+| referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping.KeyName | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

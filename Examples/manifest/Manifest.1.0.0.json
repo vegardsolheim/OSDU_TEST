@@ -44,7 +44,17 @@
           ]
         }
       ],
-      "data": {}
+      "data": {
+        "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
+        "ResourceHostRegionIDs": [
+          "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
+        ],
+        "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+        "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+        "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+        "Source": "Example Data Source",
+        "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:"
+      }
     }
   ],
   "MasterData": [
@@ -91,7 +101,17 @@
           ]
         }
       ],
-      "data": {}
+      "data": {
+        "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
+        "ResourceHostRegionIDs": [
+          "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
+        ],
+        "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+        "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+        "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+        "Source": "Example Data Source",
+        "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:"
+      }
     }
   ],
   "Data": {
@@ -139,6 +159,15 @@
         }
       ],
       "data": {
+        "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
+        "ResourceHostRegionIDs": [
+          "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
+        ],
+        "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+        "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+        "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+        "Source": "Example Data Source",
+        "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
         "Components": [
           "surrogate-key:wpc-id-1"
         ],
@@ -391,8 +420,17 @@
           }
         ],
         "data": {
-          "Files": [
-            "surrogate-key:file-1"
+          "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
+          "ResourceHostRegionIDs": [
+            "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
+          ],
+          "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+          "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+          "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+          "Source": "Example Data Source",
+          "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+          "Datasets": [
+            "surrogate-key:.+"
           ],
           "Artefacts": [
             {
@@ -402,14 +440,17 @@
             }
           ],
           "IsExtendedLoad": true,
-          "IsDiscoverable": true
+          "IsDiscoverable": true,
+          "DatasetIDs": [
+            "surrogate-key:file-1"
+          ]
         }
       }
     ],
-    "Files": [
+    "Datasets": [
       {
         "id": "surrogate-key:file-1",
-        "kind": "osdu:wks:file--GenericFile:1.0.0",
+        "kind": "osdu:wks:dataset--GenericDataset:1.0.0",
         "version": 1562066009929332,
         "acl": {
           "owners": [
@@ -450,11 +491,28 @@
             ]
           }
         ],
-        "data": {}
+        "data": {
+          "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
+          "ResourceHostRegionIDs": [
+            "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
+          ],
+          "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+          "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+          "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+          "Source": "Example Data Source",
+          "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+          "Name": "Dataset X221/15",
+          "Description": "As originally delivered by ACME.com.",
+          "TotalSize": "13245217273",
+          "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:text/csv:",
+          "SchemaFormatTypeID": "namespace:reference-data--SchemaFormatType:CWLS LAS3:",
+          "Endian": "BIG",
+          "DatasetProperties": {}
+        }
       },
       {
         "id": "surrogate-key:file-2",
-        "kind": "osdu:wks:file--GenericFile:1.0.0",
+        "kind": "osdu:wks:dataset--GenericDataset:1.0.0",
         "version": 1562066009929332,
         "acl": {
           "owners": [
@@ -495,7 +553,24 @@
             ]
           }
         ],
-        "data": {}
+        "data": {
+          "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
+          "ResourceHostRegionIDs": [
+            "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
+          ],
+          "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+          "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+          "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+          "Source": "Example Data Source",
+          "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+          "Name": "Dataset X221/15",
+          "Description": "As originally delivered by ACME.com.",
+          "TotalSize": "13245217273",
+          "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:text/csv:",
+          "SchemaFormatTypeID": "namespace:reference-data--SchemaFormatType:CWLS LAS3:",
+          "Endian": "BIG",
+          "DatasetProperties": {}
+        }
       }
     ]
   }

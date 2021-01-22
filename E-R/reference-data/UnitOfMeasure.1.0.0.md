@@ -199,6 +199,7 @@ Status: Authoring
 | referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalMeasurementUnitOfMeasureID | one |
 | referred to by | [AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) | unitOfMeasureID | one |
 | referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | ProjectSpecification.UnitOfMeasureID | many (as array) |
+| referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping.UoM | many (as array) |
 | referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | HorizontalAxisUnitID | one |
 | referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | VerticalAxisUnitID | one |
 | referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | SeismicDomainUOM | one |
@@ -208,7 +209,6 @@ Status: Authoring
 | referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | Faults.FaultHeaveNumberUOM | many (as array) |
 | referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | Faults.FaultNetSlipNumberUOM | many (as array) |
 | referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | Faults.StratigraphicFaultOffsetUOM | many (as array) |
-| referred to by | [File.1.0.0](../file/File.1.0.0.md) | VectorHeaderMapping.UoM | many (as array) |
 | referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves.CurveUOM | many (as array) |
 | referred to by | [ParameterType.1.0.0](ParameterType.1.0.0.md) | DefaultUnitOfMeasureID | one |
 | referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicDomainUOM | one |

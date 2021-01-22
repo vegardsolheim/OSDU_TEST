@@ -42,7 +42,7 @@ A meta data item, which allows the association of named properties or property v
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | included by | [AbstractSystemProperties.1.0.0](AbstractSystemProperties.1.0.0.md) | meta | many (as array) |
-| included by | [GenericFile.1.0.0](../manifest/GenericFile.1.0.0.md) | meta | many (as array) |
+| included by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | meta | many (as array) |
 | included by | [GenericMasterData.1.0.0](../manifest/GenericMasterData.1.0.0.md) | meta | many (as array) |
 | included by | [GenericReferenceData.1.0.0](../manifest/GenericReferenceData.1.0.0.md) | meta | many (as array) |
 | included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | meta | many (as array) |

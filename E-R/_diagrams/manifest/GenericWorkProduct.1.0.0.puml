@@ -10,6 +10,9 @@ skinparam class {
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
     BackgroundColor<<Survey>> LightSkyBlue
+    BackgroundColor<<Dataset>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
 package "GenericWorkProduct.1.0.0 Entity" <<rectangle>>
@@ -38,6 +41,18 @@ class "GenericWorkProduct" <<manifest>>
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   abstract class "AbstractCommonResources" <<abstract>>
+   class "OSDURegion" <<reference-data>>
+   "AbstractCommonResources" --> "1" "OSDURegion" : "ResourceHomeRegionID"
+   "AbstractCommonResources" --> "*" "OSDURegion" : "ResourceHostRegionIDs"
+   class "ResourceCurationStatus" <<reference-data>>
+   "AbstractCommonResources" --> "1" "ResourceCurationStatus" : "ResourceCurationStatus"
+   class "ResourceLifecycleStatus" <<reference-data>>
+   "AbstractCommonResources" --> "1" "ResourceLifecycleStatus" : "ResourceLifecycleStatus"
+   class "ResourceSecurityClassification" <<reference-data>>
+   "AbstractCommonResources" --> "1" "ResourceSecurityClassification" : "ResourceSecurityClassification"
+   class "ExistenceKind" <<reference-data>>
+   "AbstractCommonResources" --> "1" "ExistenceKind" : "ExistenceKind"
    abstract class "AbstractSpatialLocation" <<abstract>>
    abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
    "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
@@ -51,6 +66,7 @@ class "GenericWorkProduct" <<manifest>>
    "GenericWorkProduct" *-- "1" "AbstractLegalTags" : "legal"
    "GenericWorkProduct" *-- "1" "AbstractLegalParentList" : "ancestry"
    "GenericWorkProduct" *-- "*" "AbstractMetaItem" : "meta"
+   "GenericWorkProduct" *-- "1" "AbstractCommonResources" : "allOf"
    "GenericWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
    "GenericWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
    class "any-group-type/AnyObject" <<any-group-type>>

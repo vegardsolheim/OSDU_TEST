@@ -1,0 +1,38 @@
+@startuml
+'https://plantuml.com/class-diagram
+
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<Survey>> LightSkyBlue
+    BackgroundColor<<Dataset>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    packageStyle rectangle
+}
+abstract AbstractDataset  <<abstract>>
+abstract AbstractFile  <<abstract>>
+abstract AbstractFileCollection  <<abstract>>
+class "File:Generic" <<dataset>>
+class "File:WITSML" <<dataset>>
+class "File:CompressedVectorHeaders" <<dataset>>
+class "FileCollection:Generic" <<dataset>>
+class "FileCollection:SEGY" <<dataset>>
+
+AbstractDataset <|-- AbstractFile : inherits/includes
+AbstractDataset <|-- AbstractFileCollection : inherits/includes
+AbstractFile <|-- "File:Generic" : inherits/includes
+AbstractFile <|-- "File:WITSML" : inherits/includes
+AbstractFile <|-- "File:CompressedVectorHeaders" : inherits/includes
+AbstractFileCollection <|-- "FileCollection:Generic" : inherits/includes
+AbstractFileCollection <|-- "FileCollection:SEGY" : inherits/includes
+
+
+@enduml

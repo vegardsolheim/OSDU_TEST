@@ -49,7 +49,8 @@ class ProposalGenerator(object):
                     'abstract/AbstractWPCGroupType.', 'abstract/AbstractReferenceType.']
     GROUP_TYPES = ['master-data', 'master-data/Facility', 'master-data/Project',
                    'reference-data', 'abstract', 'work-product', 'work-product-component',
-                   'data-collection', 'file', 'type', 'nested', 'nested-allOf', '<Group Type>']
+                   'data-collection', 'dataset', 'dataset/File', 'dataset/FileCollection',
+                   'type', 'nested', 'nested-allOf', '<Group Type>']
 
     def __init__(self):
         parser = argparse.ArgumentParser(

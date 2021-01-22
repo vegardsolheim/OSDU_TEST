@@ -92,9 +92,11 @@ hh24
 horz
 hti
 https
+iana
 iaxis
 incompliant
 increment
+infos
 inline
 inlines
 int32
@@ -121,7 +123,9 @@ lithological
 lithology
 lithostratigraphy
 lossy
+ls
 m
+mappings
 md
 md5
 metadata
@@ -146,6 +150,7 @@ noscale
 optionally
 orthorhombic
 osdu
+ovds
 owsg
 p
 p50
@@ -159,6 +164,7 @@ petrophysical
 phv
 picklist
 pk
+placeholder
 plugback
 pm
 polyline
@@ -168,6 +174,7 @@ ppdm
 ppfg
 preferred2d
 preferred3d
+preload
 prestack
 proj
 projjson
