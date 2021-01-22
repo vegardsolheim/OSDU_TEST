@@ -19,17 +19,13 @@
     ],
     "status": "compliant"
   },
-  "resourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
-  "resourceHostRegionIDs": [
-    "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
-  ],
+  "tags": {
+    "NameOfKey": "String value"
+  },
   "createTime": "2020-12-16T11:46:20.163Z",
   "createUser": "some-user@some-company-cloud.com",
   "modifyTime": "2020-12-16T11:52:24.477Z",
   "modifyUser": "some-user@some-company-cloud.com",
-  "resourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
-  "resourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-  "resourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:SomeUniqueResourceSecurityClassificationID:",
   "ancestry": {
     "parents": []
   },
@@ -68,9 +64,16 @@
       ]
     }
   ],
-  "source": "Example Data Source",
-  "existenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
   "data": {
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
+    "ResourceHostRegionIDs": [
+      "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
+    ],
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "Source": "Example Data Source",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "NameAliases": [
       {
         "AliasName": "Example AliasName",

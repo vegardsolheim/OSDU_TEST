@@ -16,21 +16,21 @@ package "Manifest.1.0.0 Entity" <<rectangle>>
 {
 class "Manifest" <<manifest>>
    note top of "Manifest" : Class evaluated\nin this E-R diagram
-   class "GenericReferenceData" <<reference-data>>
+   class "GenericReferenceData" <<manifest>>
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
    abstract class "AbstractMetaItem" <<abstract>>
    "GenericReferenceData" *-- "1" "AbstractAccessControlList" : "acl"
    "GenericReferenceData" *-- "1" "AbstractLegalTags" : "legal"
-   class "GenericMasterData" <<master-data>>
+   class "GenericMasterData" <<manifest>>
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
    abstract class "AbstractMetaItem" <<abstract>>
    "GenericMasterData" *-- "1" "AbstractAccessControlList" : "acl"
    "GenericMasterData" *-- "1" "AbstractLegalTags" : "legal"
-   class "GenericWorkProduct" <<work-product>>
+   class "GenericWorkProduct" <<manifest>>
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
@@ -66,7 +66,7 @@ class "Manifest" <<manifest>>
    "GenericWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
    class "any-group-type/AnyObject" <<any-group-type>>
    "GenericWorkProduct" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
-   class "GenericWorkProductComponent" <<work-product-component>>
+   class "GenericWorkProductComponent" <<manifest>>
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
@@ -75,7 +75,7 @@ class "Manifest" <<manifest>>
    "GenericWorkProductComponent" *-- "1" "AbstractLegalTags" : "legal"
    class "ArtefactRole" <<reference-data>>
    "GenericWorkProductComponent" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-   class "GenericFile" <<file>>
+   class "GenericFile" <<manifest>>
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
