@@ -10,17 +10,20 @@ skinparam class {
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
     BackgroundColor<<Survey>> LightSkyBlue
+    BackgroundColor<<Dataset>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
 package "AbstractWPCGroupType.1.0.0 Entity" <<rectangle>>
 {
 abstract class "AbstractWPCGroupType" <<abstract>>
    note top of "AbstractWPCGroupType" : Class evaluated\nin this E-R diagram
-   class "file/AnyObject" <<file>>
-   "AbstractWPCGroupType" --> "*" "file/AnyObject" : "Files"
+   class "dataset/AnyObject" <<dataset>>
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets"
    class "ArtefactRole" <<reference-data>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-   "AbstractWPCGroupType" --> "*" "file/AnyObject" : "Artefacts.ResourceID"
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts.ResourceID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

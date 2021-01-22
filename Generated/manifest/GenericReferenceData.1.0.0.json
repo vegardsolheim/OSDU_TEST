@@ -89,8 +89,11 @@
       }
     },
     "data": {
-      "type": "object",
-      "description": "The data block containing the kind-specific payload. The actual schema is defined by the 'kind', resolvable via the Schema Service."
+      "allOf": [
+        {
+          "$ref": "../abstract/AbstractCommonResources.1.0.0.json"
+        }
+      ]
     }
   },
   "required": [

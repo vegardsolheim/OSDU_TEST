@@ -142,10 +142,10 @@
             "TraceRelationFileID": {
               "type": "string",
               "description": "The SRN of a file within the WPC that shows the relationship between trace index and CMP number if the trace data file CMP header is unreliable (for 2D).",
-              "pattern": "^[\\w\\-\\.]+:file\\-\\-[\\w\\-\\.]+:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:.+:[0-9]*$",
               "x-osdu-relationship": [
                 {
-                  "GroupType": "file"
+                  "GroupType": "dataset"
                 }
               ]
             },

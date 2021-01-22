@@ -72,14 +72,14 @@
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-    "Files": [
-      "namespace:file--AnyFile:AnyFile-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
+    "Datasets": [
+      "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
     ],
     "Artefacts": [
       {
         "RoleID": "namespace:reference-data--ArtefactRole:SomeUniqueArtefactRoleID:",
         "ResourceKind": "namespace:source_name:group_type/IndividualType:0.0.0",
-        "ResourceID": "namespace:file--AnyFile:AnyFile-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
+        "ResourceID": "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
       }
     ],
     "IsExtendedLoad": true,

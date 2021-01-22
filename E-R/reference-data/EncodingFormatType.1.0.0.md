@@ -86,7 +86,9 @@ Status: Authoring
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [File.1.0.0](../file/File.1.0.0.md) | EncodingFormatTypeID | one |
+| referred to by | [AbstractDataset.1.0.0](../abstract/AbstractDataset.1.0.0.md) | EncodingFormatTypeID | one |
+| referred to by | [AbstractFileSourceInfo.1.0.0](../abstract/AbstractFileSourceInfo.1.0.0.md) | EncodingFormatTypeID | one |
+| referred to by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | EncodingFormatTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

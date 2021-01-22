@@ -88,50 +88,58 @@
       }
     },
     "data": {
-      "type": "object",
-      "description": "Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects",
-      "properties": {
-        "Files": {
-          "type": "array",
-          "items": {
-            "description": "The SRN which identifies this OSDU File resource.",
-            "type": "string",
-            "pattern": "^(surrogate-key:.+|[\\w\\-\\.]+:file\\-\\-[\\w\\-\\.]+:.+:[0-9]*)$"
-          }
+      "allOf": [
+        {
+          "$ref": "../abstract/AbstractCommonResources.1.0.0.json"
         },
-        "Artefacts": {
-          "type": "array",
-          "description": "An array of Artefacts - each artefact has a Role, Resource tuple. An artefact is distinct from the file, in the sense certain valuable information is generated during loading process (Artefact generation process). Examples include retrieving location data, performing an OCR which may result in the generation of artefacts which need to be preserved distinctly",
-          "items": {
-            "type": "object",
-            "properties": {
-              "RoleID": {
-                "description": "The SRN of this artefact's role.",
+        {
+          "title": "AbstractWPCGroupType",
+          "description": "Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects",
+          "type": "object",
+          "properties": {
+            "Datasets": {
+              "type": "array",
+              "items": {
+                "description": "The SRN which identifies this OSDU File resource.",
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ArtefactRole:.+:[0-9]*$"
-              },
-              "ResourceKind": {
-                "description": "The kind or schema ID of the artefact. Resolvable with the Schema Service.",
-                "type": "string",
-                "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$"
-              },
-              "ResourceID": {
-                "description": "The SRN which identifies this OSDU Artefact resource.",
-                "type": "string",
-                "pattern": "^(surrogate-key:.+|[\\w\\-\\.]+:file\\-\\-[\\w\\-\\.]+:.+:[0-9]*)$"
+                "pattern": "^(surrogate-key:.+|[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:.+:[0-9]*)$"
               }
+            },
+            "Artefacts": {
+              "type": "array",
+              "description": "An array of Artefacts - each artefact has a Role, Resource tuple. An artefact is distinct from the file, in the sense certain valuable information is generated during loading process (Artefact generation process). Examples include retrieving location data, performing an OCR which may result in the generation of artefacts which need to be preserved distinctly",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "RoleID": {
+                    "description": "The SRN of this artefact's role.",
+                    "type": "string",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ArtefactRole:.+:[0-9]*$"
+                  },
+                  "ResourceKind": {
+                    "description": "The kind or schema ID of the artefact. Resolvable with the Schema Service.",
+                    "type": "string",
+                    "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$"
+                  },
+                  "ResourceID": {
+                    "description": "The SRN which identifies this OSDU Artefact resource.",
+                    "type": "string",
+                    "pattern": "^(surrogate-key:.+|[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:.+:[0-9]*)$"
+                  }
+                }
+              }
+            },
+            "IsExtendedLoad": {
+              "type": "boolean",
+              "description": "A flag that indicates if the work product component is undergoing an extended load.  It reflects the fact that the work product component is in an early stage and may be updated before finalization."
+            },
+            "IsDiscoverable": {
+              "type": "boolean",
+              "description": "A flag that indicates if the work product component is searchable, which means covered in the search index."
             }
           }
-        },
-        "IsExtendedLoad": {
-          "type": "boolean",
-          "description": "A flag that indicates if the work product component is undergoing an extended load.  It reflects the fact that the work product component is in an early stage and may be updated before finalization."
-        },
-        "IsDiscoverable": {
-          "type": "boolean",
-          "description": "A flag that indicates if the work product component is searchable, which means covered in the search index."
         }
-      }
+      ]
     }
   },
   "required": [

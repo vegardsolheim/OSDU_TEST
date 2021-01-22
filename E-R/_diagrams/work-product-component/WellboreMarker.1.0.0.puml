@@ -10,6 +10,9 @@ skinparam class {
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
     BackgroundColor<<Survey>> LightSkyBlue
+    BackgroundColor<<Dataset>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
 package "WellboreMarker.1.0.0 Entity" <<rectangle>>
@@ -19,11 +22,11 @@ abstract class "Abstraction of WorkProductComponent" <<WorkProductComponent>>
 class "WellboreMarker" <<work-product-component>>
    note top of "WellboreMarker" : Class evaluated\nin this E-R diagram
    abstract class "AbstractWPCGroupType" <<abstract>>
-   class "file/AnyObject" <<file>>
-   "AbstractWPCGroupType" --> "*" "file/AnyObject" : "Files"
+   class "dataset/AnyObject" <<dataset>>
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets"
    class "ArtefactRole" <<reference-data>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-   "AbstractWPCGroupType" --> "*" "file/AnyObject" : "Artefacts.ResourceID"
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts.ResourceID"
    abstract class "AbstractWorkProductComponent" <<abstract>>
    abstract class "AbstractSpatialLocation" <<abstract>>
    abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>

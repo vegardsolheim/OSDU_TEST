@@ -10,6 +10,9 @@ skinparam class {
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
     BackgroundColor<<Survey>> LightSkyBlue
+    BackgroundColor<<Dataset>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
 package "Seismic3DInterpretationSurvey.1.0.0 Entity" <<rectangle>>
@@ -118,11 +121,11 @@ class "Seismic3DInterpretationSurvey" <<master-data>>
    "Seismic3DInterpretationSurvey" --> "1" "SeismicBinGrid" : "SeismicBinGridID"
    abstract class "AbstractWPCGroupType" <<abstract>>
    "SeismicBinGrid" *-- "1" "AbstractWPCGroupType" : "allOf"
-   class "file/AnyObject" <<file>>
-   "AbstractWPCGroupType" --> "*" "file/AnyObject" : "Files"
+   class "dataset/AnyObject" <<dataset>>
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets"
    class "ArtefactRole" <<reference-data>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-   "AbstractWPCGroupType" --> "*" "file/AnyObject" : "Artefacts.ResourceID"
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts.ResourceID"
    abstract class "AbstractWorkProductComponent" <<abstract>>
    "SeismicBinGrid" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"

@@ -777,11 +777,11 @@ class ExampleGenerator(object):
         example['Data']['WorkProduct'][Constants.SYS_ID] = 'surrogate-key:wp-id-1'
         example['Data']['WorkProduct'][Constants.SYS_DATA]['Components'] = [wpc_key]
         example['Data']['WorkProductComponents'][0][Constants.SYS_ID] = wpc_key
-        example['Data']['WorkProductComponents'][0][Constants.SYS_DATA]['Files'] = [file_key]
+        example['Data']['WorkProductComponents'][0][Constants.SYS_DATA]['DatasetIDs'] = [file_key]
         example['Data']['WorkProductComponents'][0][Constants.SYS_DATA]['Artefacts'][0]['ResourceID'] = artefact_key
-        example['Data']['Files'][0][Constants.SYS_ID] = file_key
-        example['Data']['Files'].append(copy.deepcopy(example['Data']['Files'][0]))
-        example['Data']['Files'][1][Constants.SYS_ID] = artefact_key
+        example['Data']['Datasets'][0][Constants.SYS_ID] = file_key
+        example['Data']['Datasets'].append(copy.deepcopy(example['Data']['Datasets'][0]))
+        example['Data']['Datasets'][1][Constants.SYS_ID] = artefact_key
 
 
 class ExampleValidator(object):

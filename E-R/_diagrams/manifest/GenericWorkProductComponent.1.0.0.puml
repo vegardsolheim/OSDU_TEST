@@ -10,6 +10,9 @@ skinparam class {
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
     BackgroundColor<<Survey>> LightSkyBlue
+    BackgroundColor<<Dataset>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
 package "GenericWorkProductComponent.1.0.0 Entity" <<rectangle>>
@@ -38,10 +41,23 @@ class "GenericWorkProductComponent" <<manifest>>
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   abstract class "AbstractCommonResources" <<abstract>>
+   class "OSDURegion" <<reference-data>>
+   "AbstractCommonResources" --> "1" "OSDURegion" : "ResourceHomeRegionID"
+   "AbstractCommonResources" --> "*" "OSDURegion" : "ResourceHostRegionIDs"
+   class "ResourceCurationStatus" <<reference-data>>
+   "AbstractCommonResources" --> "1" "ResourceCurationStatus" : "ResourceCurationStatus"
+   class "ResourceLifecycleStatus" <<reference-data>>
+   "AbstractCommonResources" --> "1" "ResourceLifecycleStatus" : "ResourceLifecycleStatus"
+   class "ResourceSecurityClassification" <<reference-data>>
+   "AbstractCommonResources" --> "1" "ResourceSecurityClassification" : "ResourceSecurityClassification"
+   class "ExistenceKind" <<reference-data>>
+   "AbstractCommonResources" --> "1" "ExistenceKind" : "ExistenceKind"
    "GenericWorkProductComponent" *-- "1" "AbstractAccessControlList" : "acl"
    "GenericWorkProductComponent" *-- "1" "AbstractLegalTags" : "legal"
    "GenericWorkProductComponent" *-- "1" "AbstractLegalParentList" : "ancestry"
    "GenericWorkProductComponent" *-- "*" "AbstractMetaItem" : "meta"
+   "GenericWorkProductComponent" *-- "1" "AbstractCommonResources" : "allOf"
    class "ArtefactRole" <<reference-data>>
    "GenericWorkProductComponent" --> "*" "ArtefactRole" : "Artefacts.RoleID"
 }

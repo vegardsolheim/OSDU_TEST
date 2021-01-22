@@ -10,6 +10,9 @@ skinparam class {
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
     BackgroundColor<<Survey>> LightSkyBlue
+    BackgroundColor<<Dataset>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
 package "GenericMasterData.1.0.0 Entity" <<rectangle>>
@@ -38,10 +41,23 @@ class "GenericMasterData" <<manifest>>
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   abstract class "AbstractCommonResources" <<abstract>>
+   class "OSDURegion" <<reference-data>>
+   "AbstractCommonResources" --> "1" "OSDURegion" : "ResourceHomeRegionID"
+   "AbstractCommonResources" --> "*" "OSDURegion" : "ResourceHostRegionIDs"
+   class "ResourceCurationStatus" <<reference-data>>
+   "AbstractCommonResources" --> "1" "ResourceCurationStatus" : "ResourceCurationStatus"
+   class "ResourceLifecycleStatus" <<reference-data>>
+   "AbstractCommonResources" --> "1" "ResourceLifecycleStatus" : "ResourceLifecycleStatus"
+   class "ResourceSecurityClassification" <<reference-data>>
+   "AbstractCommonResources" --> "1" "ResourceSecurityClassification" : "ResourceSecurityClassification"
+   class "ExistenceKind" <<reference-data>>
+   "AbstractCommonResources" --> "1" "ExistenceKind" : "ExistenceKind"
    "GenericMasterData" *-- "1" "AbstractAccessControlList" : "acl"
    "GenericMasterData" *-- "1" "AbstractLegalTags" : "legal"
    "GenericMasterData" *-- "1" "AbstractLegalParentList" : "ancestry"
    "GenericMasterData" *-- "*" "AbstractMetaItem" : "meta"
+   "GenericMasterData" *-- "1" "AbstractCommonResources" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

@@ -70,7 +70,7 @@ The reference type for compression method.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [File.1.0.0](../file/File.1.0.0.md) | CompressionMethodTypeID | one |
+| referred to by | [AbstractCompressionInfo.1.0.0](../abstract/AbstractCompressionInfo.1.0.0.md) | CompressionMethodTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -27,7 +27,7 @@ Legal meta data like legal tags, relevant other countries, legal status. This st
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | included by | [AbstractSystemProperties.1.0.0](AbstractSystemProperties.1.0.0.md) | legal | one |
-| included by | [GenericFile.1.0.0](../manifest/GenericFile.1.0.0.md) | legal | one |
+| included by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | legal | one |
 | included by | [GenericMasterData.1.0.0](../manifest/GenericMasterData.1.0.0.md) | legal | one |
 | included by | [GenericReferenceData.1.0.0](../manifest/GenericReferenceData.1.0.0.md) | legal | one |
 | included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | legal | one |

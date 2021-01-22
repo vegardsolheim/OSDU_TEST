@@ -1,4 +1,25 @@
 {
+  "*Dataset": {
+    "dependencies": [],
+    "entity_name": "Dataset",
+    "group": "abstract",
+    "inherited_from": [],
+    "relations": []
+  },
+  "*File": {
+    "dependencies": [],
+    "entity_name": "File",
+    "group": "abstract",
+    "inherited_from": [],
+    "relations": []
+  },
+  "*FileCollection": {
+    "dependencies": [],
+    "entity_name": "FileCollection",
+    "group": "abstract",
+    "inherited_from": [],
+    "relations": []
+  },
   "*Project": {
     "dependencies": [],
     "entity_name": "Project",
@@ -189,12 +210,49 @@
       }
     ]
   },
+  "AbstractCompressionInfo.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractCompressionInfo",
+    "group": "abstract",
+    "inherited_from": [],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "CompressionMethodTypeID",
+        "targetEntity": "CompressionMethodType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractCoordinates.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractCoordinates",
     "group": "abstract",
     "inherited_from": [],
     "relations": []
+  },
+  "AbstractDataset.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractDataset",
+    "group": "abstract",
+    "inherited_from": [],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "EncodingFormatTypeID",
+        "targetEntity": "EncodingFormatType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SchemaFormatTypeID",
+        "targetEntity": "SchemaFormatType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
   },
   "AbstractFacility.1.0.0": {
     "dependencies": [
@@ -403,6 +461,55 @@
     "group": "abstract",
     "inherited_from": [],
     "relations": []
+  },
+  "AbstractFile.1.0.0": {
+    "dependencies": [
+      "AbstractFileSourceInfo.1.0.0"
+    ],
+    "entity_name": "AbstractFile",
+    "group": "abstract",
+    "inherited_from": [],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "FileSourceInfo",
+        "targetEntity": "AbstractFileSourceInfo.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "AbstractFileCollection.1.0.0": {
+    "dependencies": [
+      "AbstractFileSourceInfo.1.0.0"
+    ],
+    "entity_name": "AbstractFileCollection",
+    "group": "abstract",
+    "inherited_from": [],
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "FileSourceInfos",
+        "targetEntity": "AbstractFileSourceInfo.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "AbstractFileSourceInfo.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractFileSourceInfo",
+    "group": "abstract",
+    "inherited_from": [],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "EncodingFormatTypeID",
+        "targetEntity": "EncodingFormatType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
   },
   "AbstractGeoBasinContext.1.0.0": {
     "dependencies": [],
@@ -837,6 +944,35 @@
       }
     ]
   },
+  "AbstractVectorHeaderMapping.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractVectorHeaderMapping",
+    "group": "abstract",
+    "inherited_from": [],
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "VectorHeaderMapping.KeyName",
+        "targetEntity": "HeaderKeyName",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "VectorHeaderMapping.WordFormat",
+        "targetEntity": "WordFormatType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "VectorHeaderMapping.UoM",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractWPCGroupType.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractWPCGroupType",
@@ -845,9 +981,9 @@
     "relations": [
       {
         "cardinality": "*",
-        "name": "Files",
+        "name": "Datasets",
         "targetEntity": "AnyObject",
-        "targetGroup": "file",
+        "targetGroup": "dataset",
         "type": "relation"
       },
       {
@@ -861,7 +997,7 @@
         "cardinality": "*",
         "name": "Artefacts.ResourceID",
         "targetEntity": "AnyObject",
-        "targetGroup": "file",
+        "targetGroup": "dataset",
         "type": "relation"
       }
     ]
@@ -2004,64 +2140,209 @@
       }
     ]
   },
-  "File.1.0.0": {
-    "dependencies": [],
-    "entity_name": "File",
-    "group": "file",
-    "inherited_from": [],
+  "File.CompressedVectorHeaders.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractFile.1.0.0",
+      "AbstractCompressionInfo.1.0.0",
+      "AbstractVectorHeaderMapping.1.0.0"
+    ],
+    "entity_name": "File.CompressedVectorHeaders",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.0",
+        "name": "File"
+      }
+    ],
     "relations": [
       {
         "cardinality": "1",
-        "name": "SchemaFormatTypeID",
-        "targetEntity": "SchemaFormatType",
-        "targetGroup": "reference-data",
-        "type": "relation"
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       },
       {
         "cardinality": "1",
-        "name": "EncodingFormatTypeID",
-        "targetEntity": "EncodingFormatType",
-        "targetGroup": "reference-data",
-        "type": "relation"
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       },
       {
         "cardinality": "1",
-        "name": "CompressionMethodTypeID",
-        "targetEntity": "CompressionMethodType",
-        "targetGroup": "reference-data",
-        "type": "relation"
+        "name": "allOf",
+        "targetEntity": "AbstractCompressionInfo.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       },
       {
-        "cardinality": "*",
-        "name": "VectorHeaderMapping.KeyName",
-        "targetEntity": "HeaderKeyName",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "VectorHeaderMapping.WordFormat",
-        "targetEntity": "WordFormatType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "VectorHeaderMapping.UoM",
-        "targetEntity": "UnitOfMeasure",
-        "targetGroup": "reference-data",
-        "type": "relation"
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractVectorHeaderMapping.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
-  "GenericFile.1.0.0": {
+  "File.Generic.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractFile.1.0.0"
+    ],
+    "entity_name": "File.Generic",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.0",
+        "name": "File"
+      }
+    ],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "File.WITSML.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractFile.1.0.0"
+    ],
+    "entity_name": "File.WITSML",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.0",
+        "name": "File"
+      }
+    ],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "FileCollection.Generic.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractFileCollection.1.0.0"
+    ],
+    "entity_name": "FileCollection.Generic",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.0",
+        "name": "FileCollection"
+      }
+    ],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "FileCollection.SEGY.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractFileCollection.1.0.0",
+      "AbstractVectorHeaderMapping.1.0.0"
+    ],
+    "entity_name": "FileCollection.SEGY",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.0",
+        "name": "FileCollection"
+      }
+    ],
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractVectorHeaderMapping.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "GenericDataset.1.0.0": {
     "dependencies": [
       "AbstractAccessControlList.1.0.0",
       "AbstractLegalTags.1.0.0",
       "AbstractLegalParentList.1.0.0",
-      "AbstractMetaItem.1.0.0"
+      "AbstractMetaItem.1.0.0",
+      "AbstractCommonResources.1.0.0"
     ],
-    "entity_name": "GenericFile",
+    "entity_name": "GenericDataset",
     "group": "manifest",
     "inherited_from": [],
     "relations": [
@@ -2092,6 +2373,27 @@
         "targetEntity": "AbstractMetaItem.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "EncodingFormatTypeID",
+        "targetEntity": "EncodingFormatType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SchemaFormatTypeID",
+        "targetEntity": "SchemaFormatType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },
@@ -2100,7 +2402,8 @@
       "AbstractAccessControlList.1.0.0",
       "AbstractLegalTags.1.0.0",
       "AbstractLegalParentList.1.0.0",
-      "AbstractMetaItem.1.0.0"
+      "AbstractMetaItem.1.0.0",
+      "AbstractCommonResources.1.0.0"
     ],
     "entity_name": "GenericMasterData",
     "group": "manifest",
@@ -2133,6 +2436,13 @@
         "targetEntity": "AbstractMetaItem.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -2141,7 +2451,8 @@
       "AbstractAccessControlList.1.0.0",
       "AbstractLegalTags.1.0.0",
       "AbstractLegalParentList.1.0.0",
-      "AbstractMetaItem.1.0.0"
+      "AbstractMetaItem.1.0.0",
+      "AbstractCommonResources.1.0.0"
     ],
     "entity_name": "GenericReferenceData",
     "group": "manifest",
@@ -2174,6 +2485,13 @@
         "targetEntity": "AbstractMetaItem.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -2183,6 +2501,7 @@
       "AbstractLegalTags.1.0.0",
       "AbstractLegalParentList.1.0.0",
       "AbstractMetaItem.1.0.0",
+      "AbstractCommonResources.1.0.0",
       "AbstractSpatialLocation.1.0.0"
     ],
     "entity_name": "GenericWorkProduct",
@@ -2214,6 +2533,13 @@
         "cardinality": "*",
         "name": "meta",
         "targetEntity": "AbstractMetaItem.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -2252,7 +2578,8 @@
       "AbstractAccessControlList.1.0.0",
       "AbstractLegalTags.1.0.0",
       "AbstractLegalParentList.1.0.0",
-      "AbstractMetaItem.1.0.0"
+      "AbstractMetaItem.1.0.0",
+      "AbstractCommonResources.1.0.0"
     ],
     "entity_name": "GenericWorkProductComponent",
     "group": "manifest",
@@ -2283,6 +2610,13 @@
         "cardinality": "*",
         "name": "meta",
         "targetEntity": "AbstractMetaItem.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -2626,7 +2960,7 @@
       "GenericMasterData.1.0.0",
       "GenericWorkProduct.1.0.0",
       "GenericWorkProductComponent.1.0.0",
-      "GenericFile.1.0.0"
+      "GenericDataset.1.0.0"
     ],
     "entity_name": "Manifest",
     "group": "manifest",
@@ -2662,8 +2996,8 @@
       },
       {
         "cardinality": "*",
-        "name": "Files",
-        "targetEntity": "GenericFile.1.0.0",
+        "name": "Datasets",
+        "targetEntity": "GenericDataset.1.0.0",
         "targetGroup": "manifest",
         "type": "composition"
       }
@@ -4398,7 +4732,7 @@
         "cardinality": "1",
         "name": "TraceRelationFileID",
         "targetEntity": "AnyObject",
-        "targetGroup": "file",
+        "targetGroup": "dataset",
         "type": "relation"
       },
       {
