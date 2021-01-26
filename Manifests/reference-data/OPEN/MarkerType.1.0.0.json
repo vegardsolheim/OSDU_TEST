@@ -1,0 +1,194 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--MarkerType:BIOSTRATIGRAPHY",
+      "kind": "osdu:wks:reference-data--MarkerType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BIOSTRATIGRAPHY",
+        "AttributionAuthority": "OSDU",
+        "ID": "BIOSTRATIGRAPHY",
+        "Code": "BIOSTRATIGRAPHY",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MarkerType:CHRONOSTRATIGRAPHY",
+      "kind": "osdu:wks:reference-data--MarkerType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CHRONOSTRATIGRAPHY",
+        "AttributionAuthority": "OSDU",
+        "ID": "CHRONOSTRATIGRAPHY",
+        "Code": "CHRONOSTRATIGRAPHY",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MarkerType:LITHOSTRATIGRAPHY",
+      "kind": "osdu:wks:reference-data--MarkerType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LITHOSTRATIGRAPHY",
+        "AttributionAuthority": "OSDU",
+        "ID": "LITHOSTRATIGRAPHY",
+        "Code": "LITHOSTRATIGRAPHY",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MarkerType:SEQUENCESTRATIGRAPHY",
+      "kind": "osdu:wks:reference-data--MarkerType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SEQUENCESTRATIGRAPHY",
+        "AttributionAuthority": "OSDU",
+        "ID": "SEQUENCESTRATIGRAPHY",
+        "Code": "SEQUENCESTRATIGRAPHY",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MarkerType:SEISMIC",
+      "kind": "osdu:wks:reference-data--MarkerType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SEISMIC",
+        "AttributionAuthority": "OSDU",
+        "ID": "SEISMIC",
+        "Code": "SEISMIC",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MarkerType:Fluid%20Stratigraphy",
+      "kind": "osdu:wks:reference-data--MarkerType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fluid Stratigraphy",
+        "AttributionAuthority": "OSDU",
+        "ID": "Fluid%20Stratigraphy",
+        "Code": "Fluid Stratigraphy",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MarkerType:Magnetostratigraphic",
+      "kind": "osdu:wks:reference-data--MarkerType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Magnetostratigraphic",
+        "AttributionAuthority": "OSDU",
+        "ID": "Magnetostratigraphic",
+        "Code": "Magnetostratigraphic",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    }
+  ]
+}

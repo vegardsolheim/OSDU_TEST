@@ -1,0 +1,3206 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:True%20Vertical%20Depth",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "True Vertical Depth",
+        "NameAlias": [
+          {
+            "AliasName": "TVD"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : True Vertical Depth",
+        "AttributionAuthority": "OSDU",
+        "ID": "True%20Vertical%20Depth",
+        "Code": "True Vertical Depth",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Measured%20Depth",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Measured Depth",
+        "NameAlias": [
+          {
+            "AliasName": "MD"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Measured Depth",
+        "AttributionAuthority": "OSDU",
+        "ID": "Measured%20Depth",
+        "Code": "Measured Depth",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Two%20Way%20Time",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Two Way Time",
+        "NameAlias": [
+          {
+            "AliasName": "TWT"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Two Way Time",
+        "AttributionAuthority": "OSDU",
+        "ID": "Two%20Way%20Time",
+        "Code": "Two Way Time",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Hydrostatic%20Pressure",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Normal Hydrostatic Pressure",
+        "NameAlias": [
+          {
+            "AliasName": "PNORM"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Hydrostatic Pressure",
+        "AttributionAuthority": "OSDU",
+        "ID": "Normal%20Hydrostatic%20Pressure",
+        "Code": "Normal Hydrostatic Pressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20%20Pressure",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore  Pressure",
+        "NameAlias": [
+          {
+            "AliasName": "PP"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore  Pressure",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20%20Pressure",
+        "Code": "Pore  Pressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Estimated%20from%20Log",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Estimated from Log",
+        "NameAlias": [
+          {
+            "AliasName": "PP LOG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Log",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Estimated%20from%20Log",
+        "Code": "Pore Pressure Estimated from Log",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Estimated%20from%20Drilling%20Parameter",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Estimated from Drilling Parameter",
+        "NameAlias": [
+          {
+            "AliasName": "PP DP"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Drilling Parameter",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Estimated%20from%20Drilling%20Parameter",
+        "Code": "Pore Pressure Estimated from Drilling Parameter",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Estimated%20from%20Connection%20Gas",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Estimated from Connection Gas ",
+        "NameAlias": [
+          {
+            "AliasName": "PP CG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Connection Gas ",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Estimated%20from%20Connection%20Gas",
+        "Code": "Pore Pressure Estimated from Connection Gas ",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Estimated%20from%20Drill%20Gas",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Estimated from Drill Gas ",
+        "NameAlias": [
+          {
+            "AliasName": "PP DG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Drill Gas ",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Estimated%20from%20Drill%20Gas",
+        "Code": "Pore Pressure Estimated from Drill Gas ",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Estimated%20from%20Sonic",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Estimated from Sonic",
+        "NameAlias": [
+          {
+            "AliasName": "PP DT"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Sonic",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Estimated%20from%20Sonic",
+        "Code": "Pore Pressure Estimated from Sonic",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Estimated%20from%20Resistivity",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Estimated from Resistivity",
+        "NameAlias": [
+          {
+            "AliasName": "PP RES"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Resistivity",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Estimated%20from%20Resistivity",
+        "Code": "Pore Pressure Estimated from Resistivity",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Estimated%20from%20Density",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Estimated from Density",
+        "NameAlias": [
+          {
+            "AliasName": "PP RHOB"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Density",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Estimated%20from%20Density",
+        "Code": "Pore Pressure Estimated from Density",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Estimated%20from%20Total%20Porosity",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Estimated from Total Porosity",
+        "NameAlias": [
+          {
+            "AliasName": "PP PHIT"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Total Porosity",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Estimated%20from%20Total%20Porosity",
+        "Code": "Pore Pressure Estimated from Total Porosity",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20from%20Corrected%20Drilling%20Exponent",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure from Corrected Drilling Exponent",
+        "NameAlias": [
+          {
+            "AliasName": "PP DXC"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure from Corrected Drilling Exponent",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20from%20Corrected%20Drilling%20Exponent",
+        "Code": "Pore Pressure from Corrected Drilling Exponent",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20from%20Mechanical%20Specific%20Energy",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure from Mechanical Specific Energy",
+        "NameAlias": [
+          {
+            "AliasName": "PP MSE"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure from Mechanical Specific Energy",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20from%20Mechanical%20Specific%20Energy",
+        "Code": "Pore Pressure from Mechanical Specific Energy",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20from%20Basin%20Model",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure from Basin Model",
+        "NameAlias": [
+          {
+            "AliasName": "PP BM"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure from Basin Model",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20from%20Basin%20Model",
+        "Code": "Pore Pressure from Basin Model",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Estimated%20from%20Seismic%20Velocity",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Estimated from Seismic Velocity ",
+        "NameAlias": [
+          {
+            "AliasName": "PP VSEIS"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Seismic Velocity ",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Estimated%20from%20Seismic%20Velocity",
+        "Code": "Pore Pressure Estimated from Seismic Velocity ",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Structurally%20Adjusted%20Pore%20Pressure",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Structurally Adjusted Pore Pressure",
+        "NameAlias": [
+          {
+            "AliasName": "PP ZADJ"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Structurally Adjusted Pore Pressure",
+        "AttributionAuthority": "OSDU",
+        "ID": "Structurally%20Adjusted%20Pore%20Pressure",
+        "Code": "Structurally Adjusted Pore Pressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Measured%20Formation%20Pressure",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Measured Formation Pressure",
+        "NameAlias": [
+          {
+            "AliasName": "PP MEAS"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Measured Formation Pressure",
+        "AttributionAuthority": "OSDU",
+        "ID": "Measured%20Formation%20Pressure",
+        "Code": "Measured Formation Pressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Fracture%20Pressure",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fracture Pressure",
+        "NameAlias": [
+          {
+            "AliasName": "FP"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Pressure",
+        "AttributionAuthority": "OSDU",
+        "ID": "Fracture%20Pressure",
+        "Code": "Fracture Pressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Fracture%20Initiation%20Pressure",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fracture Initiation Pressure",
+        "NameAlias": [
+          {
+            "AliasName": "FIP"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Initiation Pressure",
+        "AttributionAuthority": "OSDU",
+        "ID": "Fracture%20Initiation%20Pressure",
+        "Code": "Fracture Initiation Pressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Fracture%20Propagation%20Pressure",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fracture Propagation Pressure",
+        "NameAlias": [
+          {
+            "AliasName": "FPP"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Propagation Pressure",
+        "AttributionAuthority": "OSDU",
+        "ID": "Fracture%20Propagation%20Pressure",
+        "Code": "Fracture Propagation Pressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Fracture%20Breakdown%20Pressure",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fracture Breakdown Pressure",
+        "NameAlias": [
+          {
+            "AliasName": "FBP"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Breakdown Pressure",
+        "AttributionAuthority": "OSDU",
+        "ID": "Fracture%20Breakdown%20Pressure",
+        "Code": "Fracture Breakdown Pressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Fracture%20Closure%20Pressure",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fracture Closure Pressure",
+        "NameAlias": [
+          {
+            "AliasName": "FCP"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Closure Pressure",
+        "AttributionAuthority": "OSDU",
+        "ID": "Fracture%20Closure%20Pressure",
+        "Code": "Fracture Closure Pressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Least%20Principle%20Stress",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Least Principle Stress",
+        "NameAlias": [
+          {
+            "AliasName": "LPS"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Least Principle Stress",
+        "AttributionAuthority": "OSDU",
+        "ID": "Least%20Principle%20Stress",
+        "Code": "Least Principle Stress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Intermediate%20Principle%20Stress",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Intermediate Principle Stress",
+        "NameAlias": [
+          {
+            "AliasName": "IPS"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Intermediate Principle Stress",
+        "AttributionAuthority": "OSDU",
+        "ID": "Intermediate%20Principle%20Stress",
+        "Code": "Intermediate Principle Stress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Maximum%20Principle%20Stress",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Maximum Principle Stress",
+        "NameAlias": [
+          {
+            "AliasName": "MPS"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Maximum Principle Stress",
+        "AttributionAuthority": "OSDU",
+        "ID": "Maximum%20Principle%20Stress",
+        "Code": "Maximum Principle Stress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Max%20Horizontal%20Stress",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Max Horizontal Stress",
+        "NameAlias": [
+          {
+            "AliasName": "SHmax"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Max Horizontal Stress",
+        "AttributionAuthority": "OSDU",
+        "ID": "Max%20Horizontal%20Stress",
+        "Code": "Max Horizontal Stress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Minimum%20Horizontal%20Stress",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Minimum Horizontal Stress",
+        "NameAlias": [
+          {
+            "AliasName": "Shmin"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Minimum Horizontal Stress",
+        "AttributionAuthority": "OSDU",
+        "ID": "Minimum%20Horizontal%20Stress",
+        "Code": "Minimum Horizontal Stress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Vertical%20Stress",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Vertical Stress",
+        "NameAlias": [
+          {
+            "AliasName": "SV"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Vertical Stress",
+        "AttributionAuthority": "OSDU",
+        "ID": "Vertical%20Stress",
+        "Code": "Vertical Stress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Mean%20Stress",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mean Stress",
+        "NameAlias": [
+          {
+            "AliasName": "MS"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Mean Stress",
+        "AttributionAuthority": "OSDU",
+        "ID": "Mean%20Stress",
+        "Code": "Mean Stress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Overburden%20Pressure",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Overburden Pressure",
+        "NameAlias": [
+          {
+            "AliasName": "OB"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Overburden Pressure",
+        "AttributionAuthority": "OSDU",
+        "ID": "Overburden%20Pressure",
+        "Code": "Overburden Pressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Maximum%20Horizontal%20Stress%20Azimuth",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Maximum Horizontal Stress Azimuth",
+        "NameAlias": [
+          {
+            "AliasName": "SHAZ"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Maximum Horizontal Stress Azimuth",
+        "AttributionAuthority": "OSDU",
+        "ID": "Maximum%20Horizontal%20Stress%20Azimuth",
+        "Code": "Maximum Horizontal Stress Azimuth",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Effective%20Stress",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Effective Stress",
+        "NameAlias": [
+          {
+            "AliasName": "ES"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Effective Stress",
+        "AttributionAuthority": "OSDU",
+        "ID": "Effective%20Stress",
+        "Code": "Effective Stress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Effective%20Stress",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Normal Effective Stress",
+        "NameAlias": [
+          {
+            "AliasName": "ESN"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Effective Stress",
+        "AttributionAuthority": "OSDU",
+        "ID": "Normal%20Effective%20Stress",
+        "Code": "Normal Effective Stress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Vertical%20Effective%20Stress",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Vertical Effective Stress",
+        "NameAlias": [
+          {
+            "AliasName": "VES"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Vertical Effective Stress",
+        "AttributionAuthority": "OSDU",
+        "ID": "Vertical%20Effective%20Stress",
+        "Code": "Vertical Effective Stress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Mean%20Effective%20Stress",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mean Effective Stress",
+        "NameAlias": [
+          {
+            "AliasName": "MES"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Mean Effective Stress",
+        "AttributionAuthority": "OSDU",
+        "ID": "Mean%20Effective%20Stress",
+        "Code": "Mean Effective Stress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Overpressure",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Overpressure",
+        "NameAlias": [
+          {
+            "AliasName": "OP"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Overpressure",
+        "AttributionAuthority": "OSDU",
+        "ID": "Overpressure",
+        "Code": "Overpressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Subnormal%20Pressure",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Subnormal Pressure",
+        "NameAlias": [
+          {
+            "AliasName": "PSNORM"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Subnormal Pressure",
+        "AttributionAuthority": "OSDU",
+        "ID": "Subnormal%20Pressure",
+        "Code": "Subnormal Pressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Breakout%20width%2C%20in%20degrees%20%28angle%29",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Breakout width, in degrees (angle)",
+        "NameAlias": [
+          {
+            "AliasName": "BOAngle"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Breakout width, in degrees (angle)",
+        "AttributionAuthority": "OSDU",
+        "ID": "Breakout%20width%2C%20in%20degrees%20%28angle%29",
+        "Code": "Breakout width, in degrees (angle)",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Shear%20Failure%20Pressure%20%28Collapse%20Pressure%29",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Shear Failure Pressure (Collapse Pressure)",
+        "NameAlias": [
+          {
+            "AliasName": "SFP"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Shear Failure Pressure (Collapse Pressure)",
+        "AttributionAuthority": "OSDU",
+        "ID": "Shear%20Failure%20Pressure%20%28Collapse%20Pressure%29",
+        "Code": "Shear Failure Pressure (Collapse Pressure)",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Shear%20Failure%20Pressure%20Gradient%20%28Collapse%20Pressure%20Gradient%29",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Shear Failure Pressure Gradient (Collapse Pressure Gradient)",
+        "NameAlias": [
+          {
+            "AliasName": "SFPG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Shear Failure Pressure Gradient (Collapse Pressure Gradient)",
+        "AttributionAuthority": "OSDU",
+        "ID": "Shear%20Failure%20Pressure%20Gradient%20%28Collapse%20Pressure%20Gradient%29",
+        "Code": "Shear Failure Pressure Gradient (Collapse Pressure Gradient)",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Friction%20Angle%20%28Failure%20Criteria%29",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Friction Angle (Failure Criteria)",
+        "NameAlias": [
+          {
+            "AliasName": "FA"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Friction Angle (Failure Criteria)",
+        "AttributionAuthority": "OSDU",
+        "ID": "Friction%20Angle%20%28Failure%20Criteria%29",
+        "Code": "Friction Angle (Failure Criteria)",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Unconfined%20Compressive%20Strength",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unconfined Compressive Strength    ",
+        "NameAlias": [
+          {
+            "AliasName": "UCS"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Unconfined Compressive Strength    ",
+        "AttributionAuthority": "OSDU",
+        "ID": "Unconfined%20Compressive%20Strength",
+        "Code": "Unconfined Compressive Strength    ",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Hydrostatic%20Pressure%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Normal Hydrostatic Pressure Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "PNORMG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Hydrostatic Pressure Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Normal%20Hydrostatic%20Pressure%20Gradient",
+        "Code": "Normal Hydrostatic Pressure Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "PPG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Gradient",
+        "Code": "Pore Pressure Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20Estimated%20from%20Log",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Gradient Estimated from Log",
+        "NameAlias": [
+          {
+            "AliasName": "PPG EST"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Log",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Gradient%20Estimated%20from%20Log",
+        "Code": "Pore Pressure Gradient Estimated from Log",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20Estimated%20from%20Drilling%20Parameter",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Gradient Estimated from Drilling Parameter",
+        "NameAlias": [
+          {
+            "AliasName": "PPG DP"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Drilling Parameter",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Gradient%20Estimated%20from%20Drilling%20Parameter",
+        "Code": "Pore Pressure Gradient Estimated from Drilling Parameter",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20Estimated%20from%20Drill%20Gas",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Gradient Estimated from Drill Gas ",
+        "NameAlias": [
+          {
+            "AliasName": "PPG DG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Drill Gas ",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Gradient%20Estimated%20from%20Drill%20Gas",
+        "Code": "Pore Pressure Gradient Estimated from Drill Gas ",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20Estimated%20from%20Connection%20Gas",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Gradient Estimated from Connection Gas",
+        "NameAlias": [
+          {
+            "AliasName": "PPG CG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Connection Gas",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Gradient%20Estimated%20from%20Connection%20Gas",
+        "Code": "Pore Pressure Gradient Estimated from Connection Gas",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20Estimated%20from%20Sonic",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Gradient Estimated from Sonic",
+        "NameAlias": [
+          {
+            "AliasName": "PPG DT"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Sonic",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Gradient%20Estimated%20from%20Sonic",
+        "Code": "Pore Pressure Gradient Estimated from Sonic",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20Estimated%20from%20Resistivity",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Gradient Estimated from Resistivity",
+        "NameAlias": [
+          {
+            "AliasName": "PPG RES"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Resistivity",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Gradient%20Estimated%20from%20Resistivity",
+        "Code": "Pore Pressure Gradient Estimated from Resistivity",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20Estimated%20from%20Density",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Gradient Estimated from Density",
+        "NameAlias": [
+          {
+            "AliasName": "PPG RHOB"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Density",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Gradient%20Estimated%20from%20Density",
+        "Code": "Pore Pressure Gradient Estimated from Density",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20Estimated%20from%20Total%20Porosity",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Gradient Estimated from Total Porosity",
+        "NameAlias": [
+          {
+            "AliasName": "PPG PHIT"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Total Porosity",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Gradient%20Estimated%20from%20Total%20Porosity",
+        "Code": "Pore Pressure Gradient Estimated from Total Porosity",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20from%20Corrected%20Drilling%20Exponent",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Gradient from Corrected Drilling Exponent",
+        "NameAlias": [
+          {
+            "AliasName": "PPG DxC"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient from Corrected Drilling Exponent",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Gradient%20from%20Corrected%20Drilling%20Exponent",
+        "Code": "Pore Pressure Gradient from Corrected Drilling Exponent",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20from%20Mechanical%20Specific%20Energy",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Gradient from Mechanical Specific Energy",
+        "NameAlias": [
+          {
+            "AliasName": "PPG MSE"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient from Mechanical Specific Energy",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Gradient%20from%20Mechanical%20Specific%20Energy",
+        "Code": "Pore Pressure Gradient from Mechanical Specific Energy",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20Estimated%20from%20Seismic%20Velocity",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Gradient Estimated from Seismic Velocity ",
+        "NameAlias": [
+          {
+            "AliasName": "PPG VSEIS"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Seismic Velocity ",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Gradient%20Estimated%20from%20Seismic%20Velocity",
+        "Code": "Pore Pressure Gradient Estimated from Seismic Velocity ",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20from%20Basin%20Model",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure Gradient from Basin Model",
+        "NameAlias": [
+          {
+            "AliasName": "PPG BM"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient from Basin Model",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore%20Pressure%20Gradient%20from%20Basin%20Model",
+        "Code": "Pore Pressure Gradient from Basin Model",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Structurally%20Adjusted%20Pore%20Pressure%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Structurally Adjusted Pore Pressure Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "PPG ZADJ"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Structurally Adjusted Pore Pressure Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Structurally%20Adjusted%20Pore%20Pressure%20Gradient",
+        "Code": "Structurally Adjusted Pore Pressure Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Measured%20Formation%20Pressure%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Measured Formation Pressure Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "PPG MEAS"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Measured Formation Pressure Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Measured%20Formation%20Pressure%20Gradient",
+        "Code": "Measured Formation Pressure Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Fracture%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fracture Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "FG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Fracture%20Gradient",
+        "Code": "Fracture Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Fracture%20Initiation%20Pressure%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fracture Initiation Pressure Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "FIPG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Initiation Pressure Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Fracture%20Initiation%20Pressure%20Gradient",
+        "Code": "Fracture Initiation Pressure Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Fracture%20Propagation%20Pressure%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fracture Propagation Pressure Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "FPPG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Propagation Pressure Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Fracture%20Propagation%20Pressure%20Gradient",
+        "Code": "Fracture Propagation Pressure Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Fracture%20Breakdown%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fracture Breakdown Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "FBPG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Breakdown Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Fracture%20Breakdown%20Gradient",
+        "Code": "Fracture Breakdown Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Fracture%20Closure%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fracture Closure Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "FCPG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Closure Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Fracture%20Closure%20Gradient",
+        "Code": "Fracture Closure Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Achievable%20Fracture%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Achievable Fracture Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "FG ACHIV"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Achievable Fracture Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Achievable%20Fracture%20Gradient",
+        "Code": "Achievable Fracture Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Strengthened%20Fracture%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Strengthened Fracture Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "FG STREN"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Strengthened Fracture Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Strengthened%20Fracture%20Gradient",
+        "Code": "Strengthened Fracture Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Modeled%20Fracture%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Modeled Fracture Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "FG BM"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Modeled Fracture Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Modeled%20Fracture%20Gradient",
+        "Code": "Modeled Fracture Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Least%20Principle%20Stress%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Least Principle Stress Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "LPSG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Least Principle Stress Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Least%20Principle%20Stress%20Gradient",
+        "Code": "Least Principle Stress Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Intermediate%20Principle%20Stress%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Intermediate Principle Stress Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "IPSG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Intermediate Principle Stress Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Intermediate%20Principle%20Stress%20Gradient",
+        "Code": "Intermediate Principle Stress Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Maximum%20Principle%20Stress%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Maximum Principle Stress Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "MPSG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Maximum Principle Stress Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Maximum%20Principle%20Stress%20Gradient",
+        "Code": "Maximum Principle Stress Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Max%20Horizontal%20Stress%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Max Horizontal Stress Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "SHmaxG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Max Horizontal Stress Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Max%20Horizontal%20Stress%20Gradient",
+        "Code": "Max Horizontal Stress Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Minimum%20Horizontal%20Stress%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Minimum Horizontal Stress Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "ShminG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Minimum Horizontal Stress Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Minimum%20Horizontal%20Stress%20Gradient",
+        "Code": "Minimum Horizontal Stress Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Vertical%20Stress%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Vertical Stress Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "SVG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Vertical Stress Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Vertical%20Stress%20Gradient",
+        "Code": "Vertical Stress Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Mean%20Stress%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mean Stress Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "MSG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Mean Stress Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Mean%20Stress%20Gradient",
+        "Code": "Mean Stress Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Overburden%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Overburden Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "OBG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Overburden Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Overburden%20Gradient",
+        "Code": "Overburden Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Effective%20Stress%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Effective Stress Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "ESG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Effective Stress Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Effective%20Stress%20Gradient",
+        "Code": "Effective Stress Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Effective%20Stress%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Normal Effective Stress Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "NESG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Effective Stress Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Normal%20Effective%20Stress%20Gradient",
+        "Code": "Normal Effective Stress Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Vertical%20Effective%20Stress%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Vertical Effective Stress Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "VESG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Vertical Effective Stress Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Vertical%20Effective%20Stress%20Gradient",
+        "Code": "Vertical Effective Stress Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Mean%20Effective%20Stress%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mean Effective Stress Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "MESG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Mean Effective Stress Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Mean%20Effective%20Stress%20Gradient",
+        "Code": "Mean Effective Stress Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Overpressure%20Gradient",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Overpressure Gradient",
+        "NameAlias": [
+          {
+            "AliasName": "OPG"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Overpressure Gradient",
+        "AttributionAuthority": "OSDU",
+        "ID": "Overpressure%20Gradient",
+        "Code": "Overpressure Gradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Compaction%20Trendline",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Normal Compaction Trendline ",
+        "NameAlias": [
+          {
+            "AliasName": "NCT"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline ",
+        "AttributionAuthority": "OSDU",
+        "ID": "Normal%20Compaction%20Trendline",
+        "Code": "Normal Compaction Trendline ",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Compaction%20Trendline%20-%20Sonic",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Normal Compaction Trendline - Sonic",
+        "NameAlias": [
+          {
+            "AliasName": "NCT DT"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Sonic",
+        "AttributionAuthority": "OSDU",
+        "ID": "Normal%20Compaction%20Trendline%20-%20Sonic",
+        "Code": "Normal Compaction Trendline - Sonic",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Compaction%20Trendline%20-%20Resistivity",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Normal Compaction Trendline - Resistivity",
+        "NameAlias": [
+          {
+            "AliasName": "NCT RES"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Resistivity",
+        "AttributionAuthority": "OSDU",
+        "ID": "Normal%20Compaction%20Trendline%20-%20Resistivity",
+        "Code": "Normal Compaction Trendline - Resistivity",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Compaction%20Trendline%20-%20Density",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Normal Compaction Trendline - Density",
+        "NameAlias": [
+          {
+            "AliasName": "NCT RHOB"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Density",
+        "AttributionAuthority": "OSDU",
+        "ID": "Normal%20Compaction%20Trendline%20-%20Density",
+        "Code": "Normal Compaction Trendline - Density",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Compaction%20Trendline%20-%20Corrected%20Drilling%20Exponent",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Normal Compaction Trendline - Corrected Drilling Exponent",
+        "NameAlias": [
+          {
+            "AliasName": "NCT DXC"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Corrected Drilling Exponent",
+        "AttributionAuthority": "OSDU",
+        "ID": "Normal%20Compaction%20Trendline%20-%20Corrected%20Drilling%20Exponent",
+        "Code": "Normal Compaction Trendline - Corrected Drilling Exponent",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Compaction%20Trendline%20-%20Mechanical%20Specific%20Energy",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Normal Compaction Trendline - Mechanical Specific Energy",
+        "NameAlias": [
+          {
+            "AliasName": "NCT MSE"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Mechanical Specific Energy",
+        "AttributionAuthority": "OSDU",
+        "ID": "Normal%20Compaction%20Trendline%20-%20Mechanical%20Specific%20Energy",
+        "Code": "Normal Compaction Trendline - Mechanical Specific Energy",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Compaction%20Trendline%20-%20Total%20Porosity",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Normal Compaction Trendline - Total Porosity",
+        "NameAlias": [
+          {
+            "AliasName": "NCT PHIT"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Total Porosity",
+        "AttributionAuthority": "OSDU",
+        "ID": "Normal%20Compaction%20Trendline%20-%20Total%20Porosity",
+        "Code": "Normal Compaction Trendline - Total Porosity",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore-Frac%20Window",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore-Frac Window",
+        "NameAlias": [
+          {
+            "AliasName": "PFW"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore-Frac Window",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pore-Frac%20Window",
+        "Code": "Pore-Frac Window",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Margin",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Margin",
+        "NameAlias": [
+          {
+            "AliasName": "MRGN"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Margin",
+        "AttributionAuthority": "OSDU",
+        "ID": "Margin",
+        "Code": "Margin",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Safe%20Drilling%20Margin",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Safe Drilling Margin",
+        "NameAlias": [
+          {
+            "AliasName": "SDM"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Safe Drilling Margin",
+        "AttributionAuthority": "OSDU",
+        "ID": "Safe%20Drilling%20Margin",
+        "Code": "Safe Drilling Margin",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:MPD%20Back%20Pressure",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "MPD Back Pressure",
+        "NameAlias": [
+          {
+            "AliasName": "MPD BP"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : MPD Back Pressure",
+        "AttributionAuthority": "OSDU",
+        "ID": "MPD%20Back%20Pressure",
+        "Code": "MPD Back Pressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Temperature%20BHA",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Temperature BHA ",
+        "NameAlias": [
+          {
+            "AliasName": "TEMP BHA"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Temperature BHA ",
+        "AttributionAuthority": "OSDU",
+        "ID": "Temperature%20BHA",
+        "Code": "Temperature BHA ",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Temperature%20Annular",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Temperature Annular ",
+        "NameAlias": [
+          {
+            "AliasName": "TEMP A"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Temperature Annular ",
+        "AttributionAuthority": "OSDU",
+        "ID": "Temperature%20Annular",
+        "Code": "Temperature Annular ",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Formation%20Temperature",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Formation Temperature",
+        "NameAlias": [
+          {
+            "AliasName": "FTEMP"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Formation Temperature",
+        "AttributionAuthority": "OSDU",
+        "ID": "Formation%20Temperature",
+        "Code": "Formation Temperature",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Corrected%20Temperature",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Corrected Temperature",
+        "NameAlias": [
+          {
+            "AliasName": "TEMP C"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Corrected Temperature",
+        "AttributionAuthority": "OSDU",
+        "ID": "Corrected%20Temperature",
+        "Code": "Corrected Temperature",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Sedimentation%20Rate",
+      "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sedimentation Rate",
+        "NameAlias": [
+          {
+            "AliasName": "SEDRT"
+          }
+        ],
+        "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Sedimentation Rate",
+        "AttributionAuthority": "OSDU",
+        "ID": "Sedimentation%20Rate",
+        "Code": "Sedimentation Rate",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    }
+  ]
+}

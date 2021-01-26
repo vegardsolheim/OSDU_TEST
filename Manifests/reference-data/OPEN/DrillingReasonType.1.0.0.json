@@ -1,0 +1,229 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--DrillingReasonType:Development",
+      "kind": "osdu:wks:reference-data--DrillingReasonType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Development ",
+        "Description": "A wellbore drilled in a zone in an area already proved productive. (POSC definition \u2013 Development)",
+        "AttributionAuthority": "AAPG",
+        "ID": "Development",
+        "Code": "Development ",
+        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DrillingReasonType:Stratigraphic%20Test",
+      "kind": "osdu:wks:reference-data--DrillingReasonType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stratigraphic Test ",
+        "Description": "Wellbore drilled to test geology.",
+        "AttributionAuthority": "AAPG",
+        "ID": "Stratigraphic%20Test",
+        "Code": "Stratigraphic Test ",
+        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DrillingReasonType:New-field%20wildcat",
+      "kind": "osdu:wks:reference-data--DrillingReasonType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "New-field wildcat",
+        "Description": "Exploratory well on untested structure",
+        "AttributionAuthority": "AAPG",
+        "ID": "New-field%20wildcat",
+        "Code": "New-field wildcat",
+        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DrillingReasonType:New-pool%20wildcat",
+      "kind": "osdu:wks:reference-data--DrillingReasonType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "New-pool wildcat",
+        "Description": "Exploratory well on tested structure outside known production",
+        "AttributionAuthority": "AAPG",
+        "ID": "New-pool%20wildcat",
+        "Code": "New-pool wildcat",
+        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DrillingReasonType:Deeper%20pool%20test",
+      "kind": "osdu:wks:reference-data--DrillingReasonType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Deeper pool test",
+        "Description": "Exploratory well within known production but deeper than deepest test",
+        "AttributionAuthority": "AAPG",
+        "ID": "Deeper%20pool%20test",
+        "Code": "Deeper pool test",
+        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DrillingReasonType:Shallower%20pool%20test",
+      "kind": "osdu:wks:reference-data--DrillingReasonType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Shallower pool test",
+        "Description": "Exploratory well within known production but shallower than deepest test",
+        "AttributionAuthority": "AAPG",
+        "ID": "Shallower%20pool%20test",
+        "Code": "Shallower pool test",
+        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DrillingReasonType:Extension",
+      "kind": "osdu:wks:reference-data--DrillingReasonType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Extension",
+        "Description": "Well to significantly extend partly developed pool",
+        "AttributionAuthority": "AAPG",
+        "ID": "Extension",
+        "Code": "Extension",
+        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DrillingReasonType:Service",
+      "kind": "osdu:wks:reference-data--DrillingReasonType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Service",
+        "Description": "Well to support production (injection, disposal, observation)",
+        "AttributionAuthority": "AAPG",
+        "ID": "Service",
+        "Code": "Service",
+        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    }
+  ]
+}
