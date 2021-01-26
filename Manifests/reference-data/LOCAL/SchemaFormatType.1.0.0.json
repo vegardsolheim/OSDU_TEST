@@ -1,0 +1,214 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:UKOOA%20P1%2F84",
+      "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "UKOOA P1/84",
+        "NameAlias": [
+          {
+            "AliasName": "P1/84"
+          }
+        ],
+        "Description": "Seismic line navigation format P1/84.",
+        "Code": "UKOOA P1/84",
+        "AttributionAuthority": "UKOOA",
+        "AttributionPublication": "https://32zn56499nov99m251h4e9t8-wpengine.netdna-ssl.com/wp-content/uploads/2016/12/UKOOA_P184.pdf",
+        "ID": "UKOOA%20P1%2F84",
+        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA 1ddc48f1."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:UKOOA%20P1%2F90",
+      "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "UKOOA P1/90",
+        "NameAlias": [
+          {
+            "AliasName": "P1/90"
+          }
+        ],
+        "Description": "Seismic line navigation format P1/90.",
+        "Code": "UKOOA P1/90",
+        "AttributionAuthority": "UKOOA",
+        "AttributionPublication": "https://www.iogp.org/wp-content/uploads/2016/12/P1.pdf",
+        "AttributionRevision": "1990-06-28 00:00:00",
+        "ID": "UKOOA%20P1%2F90",
+        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA 1ddc48f1."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:IOGP%20P1%2F11",
+      "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "IOGP P1/11",
+        "NameAlias": [
+          {
+            "AliasName": "P1/11"
+          }
+        ],
+        "Description": "Seismic line navigation format P1/11.",
+        "Code": "IOGP P1/11",
+        "AttributionAuthority": "IOGP",
+        "AttributionPublication": "https://www.iogp.org/bookstore/product/ogp-p111-geophysical-position-data-exchange-format/",
+        "AttributionRevision": "2012-11-01 00:00:00",
+        "ID": "IOGP%20P1%2F11",
+        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA 1ddc48f1."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:IOGP%20P6%2F11",
+      "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "IOGP P6/11",
+        "NameAlias": [
+          {
+            "AliasName": "P6/11"
+          }
+        ],
+        "Description": "Seismic bin grid exchange format.",
+        "Code": "IOGP P6/11",
+        "AttributionAuthority": "IOGP",
+        "AttributionPublication": "https://www.iogp.org/bookstore/product/ogp-p611-seismic-bin-grid-data-exchange-format/",
+        "AttributionRevision": "2017-07-01 00:00:00",
+        "ID": "IOGP%20P6%2F11",
+        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA 1ddc48f1."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:CWLS%20LAS2",
+      "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CWLS LAS2",
+        "NameAlias": [
+          {
+            "AliasName": "LAS 2"
+          }
+        ],
+        "Description": "Log ASCII Standard version 2.0",
+        "Code": "CWLS LAS2",
+        "AttributionAuthority": "CWLS",
+        "AttributionPublication": "https://www.cwls.org/wp-content/uploads/2014/09/LAS_20_Update_Jan2014.pdf",
+        "AttributionRevision": "2014-01-01 00:00:00",
+        "ID": "CWLS%20LAS2",
+        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA 1ddc48f1."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:CWLS%20LAS3",
+      "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CWLS LAS3",
+        "NameAlias": [
+          {
+            "AliasName": "LAS 3"
+          }
+        ],
+        "Description": "Log ASCII Standard version 3.0",
+        "Code": "CWLS LAS3",
+        "AttributionAuthority": "CWLS",
+        "AttributionPublication": "https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf",
+        "AttributionRevision": "June-01-01",
+        "ID": "CWLS%20LAS3",
+        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA 1ddc48f1."
+      }
+    }
+  ]
+}
