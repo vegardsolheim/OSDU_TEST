@@ -1,0 +1,135 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:Nondisclosure",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Nondisclosure",
+        "ID": "Nondisclosure",
+        "Code": "Nondisclosure",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA ff488633."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:T%20ermination%20Of%20Use",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "T ermination Of Use",
+        "ID": "T%20ermination%20Of%20Use",
+        "Code": "T ermination Of Use",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA ff488633."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:Non-assignment",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Non-assignment",
+        "ID": "Non-assignment",
+        "Code": "Non-assignment",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA ff488633."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:Export%20Restriction",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Export Restriction",
+        "ID": "Export%20Restriction",
+        "Code": "Export Restriction",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA ff488633."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:Limitation%20On%20Derivatives",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Limitation On Derivatives",
+        "ID": "Limitation%20On%20Derivatives",
+        "Code": "Limitation On Derivatives",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA ff488633."
+      }
+    }
+  ]
+}
