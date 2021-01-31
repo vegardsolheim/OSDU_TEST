@@ -11,14 +11,14 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularComponentConnectionType:.+$",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularComponentConnectionType:[\\w\\-\\.\\:\\%]+$",
       "example": "namespace:reference-data--TubularComponentConnectionType:0d8d084c-15c2-5cb7-8d14-a6c7c2d82721"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:reference-data--TubularComponentConnectionType:1.0.0"
     },
     "version": {

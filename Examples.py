@@ -1,5 +1,6 @@
 import argparse
 import os
+import fnmatch
 import json
 import jsonschema
 import copy
@@ -97,9 +98,12 @@ class MainExampleGenerator(object):
 
     def __validate_reference_manifests(self, entity, schema):
         if Constants.REFERENCE_VALUES_REPO is not None:
-            p = os.path.join(Constants.REFERENCE_VALUES_REPO, 'Manifests', 'reference-data',
-                             os.path.basename(entity))
-            self.__validate_a_manifest(p, entity, schema)
+            p = os.path.join(Constants.REFERENCE_VALUES_REPO, 'Manifests', 'reference-data')
+            search_expression = os.path.basename(entity)
+            for root, dirs, files in os.walk(p):
+                for one_file in fnmatch.filter(files, search_expression):
+                    manifest = os.path.join(root, one_file)
+                    self.__validate_a_manifest(manifest, entity, schema)
 
     def __validate_spatial_catalogs(self, entity, schema):
         if Constants.REFERENCE_VALUES_REPO is not None and 'Coordinate' in os.path.basename(entity):
@@ -163,6 +167,8 @@ class SelfContainedSchema(object):
     TO_BE_CLEANED = ['$id', Constants.LICENSE_KEY]
 
     def __init__(self, schema: dict, fragments: dict):
+        dp = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
+        self.dependencies = Utility.load_json(dp)
         self.fragments = fragments
         self.schema = schema
         self.definitions = dict()
@@ -196,23 +202,25 @@ class SelfContainedSchema(object):
             elif isinstance(item, list):
                 self.__create_self_contained_schema_array(item)
 
-    @staticmethod
-    def __json_to_definition(d_ref: str) -> str:
-        fragment = d_ref.split('/')[-1].replace(Constants.JSON_EXTENSION, '')
+    def __json_to_definition(self, d_ref: str) -> str:
+        fragment = self.__key_to_kind(d_ref)
         return Constants.HASH_DEFINITIONS + fragment
 
     def __get_fragment(self, d_ref):
-        key = d_ref.split('/')[-1]
+        key = self.__key_to_kind(d_ref)
         fragment = self.fragments.get(key)
         if fragment is None:  # not yet cached
-            paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, key)
+            paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, d_ref.split('/')[-1])
             if len(paths) > 0:
                 fragment = Utility.load_json(paths[0])
                 fragment = self.__clean(fragment)
                 self.fragments[key] = fragment
                 self.__create_self_contained_schema_dict(fragment)
-        dk = key.replace(Constants.JSON_EXTENSION, '')
-        self.definitions[dk] = fragment
+            else:
+                fragment = self.schema.get(self.DEF, dict()).get(key)
+                assert(fragment is not None)
+                return
+        self.definitions[key] = fragment
 
     @staticmethod
     def __clean(schema: dict, is_main=False) -> dict:
@@ -222,6 +230,14 @@ class SelfContainedSchema(object):
         if not is_main:
             del scratch['$schema']
         return scratch
+
+    def __key_to_kind(self, d_ref: str) -> str:
+        key = d_ref.split('/')[-1]
+        key = key.replace(Constants.JSON_EXTENSION, '')
+        dep = self.dependencies.get(key)
+        if dep is not None:
+            return dep[Constants.SYS_KIND]
+        return d_ref
 
 
 class ReferenceValueExamples(object):
@@ -415,7 +431,7 @@ class ExampleGenerator(object):
     def __reference_from_relationship_pattern(pattern: str, relationship_hint: Union[list, None]) -> str:
         if pattern == Constants.ANY_KIND_PATTERN:
             return '{}:{}:{}:0.0.0'.format(Constants.SRN_NAMESPACE_PREFIX, 'source_name',
-                                           'group_type/IndividualType')
+                                           'group_type' + Constants.SEPARATOR_UNESCAPED + 'IndividualType')
         gt, ty = ExampleGenerator.__handle_pattern_wildcards(relationship_hint)
         reference = ExampleGenerator.__try_find_a_reference_value(gt, ty)
         if reference is None:
@@ -477,6 +493,8 @@ class ExampleGenerator(object):
                 no = s_fragment.get('minItems', 1)
                 sv = self.__auto_generate_simple_property(s_fragment[Constants.ITEMS], key)
                 simple = [sv] * no
+            elif typ == Constants.OBJECT:
+                simple = { 'Object': 'Object Value'}
             else:  # string
                 simple = self.__auto_generate_simple_string_property(key, s_fragment)
 

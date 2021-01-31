@@ -10,14 +10,14 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^(surrogate-key:.+|[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:.+)$",
+      "pattern": "^(surrogate-key:.+|[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+)$",
       "example": "namespace:dataset--GenericDataset:b792625f-5cb1-56c5-9699-eb35259e1f9f"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:dataset--GenericDataset:1.0.0"
     },
     "version": {
@@ -121,15 +121,15 @@
               "type": "string",
               "title": "Encoding Format Type ID",
               "description": "EncodingFormatType ID reference value relationship. It can me a mime-type or media-type.",
-              "example": "namespace:reference-data--EncodingFormatType:text/csv:",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-EncodingFormatType:.+:[0-9]*$"
+              "example": "namespace:reference-data--EncodingFormatType:text%2Fcsv:",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-EncodingFormatType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
             },
             "SchemaFormatTypeID": {
               "type": "string",
               "title": "Schema Format Type ID",
               "description": "Relationship to the SchemaFormatType reference value.",
-              "example": "namespace:reference-data--SchemaFormatType:CWLS LAS3:",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SchemaFormatType:.+:[0-9]*$"
+              "example": "namespace:reference-data--SchemaFormatType:CWLS%20LAS3:",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SchemaFormatType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
             },
             "Endian": {
               "type": "string",

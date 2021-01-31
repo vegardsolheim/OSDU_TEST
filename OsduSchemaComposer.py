@@ -97,12 +97,13 @@ class Constants(object):
     SRN_NAMESPACE_PREFIX_P = '^[\\w\\-\\.]+'
     SLASH_SEPARATOR = '\\-\\-'
     SEPARATOR_UNESCAPED = '--'
-    ANY_PATTERN = '.+'
+    ANY_PATTERN = '[\\w\\-\\.\\:\\%]+'
     ANY_VERSION_OR_NONE = '[0-9]*$'
+    ANY_VERSION = '[0-9]+$'
     ANY_GROUP_PATTERN = '[\\w\\-\\.]+'
     ANY_ENTITY_PATTERN = ANY_GROUP_PATTERN
     ANY_GROUP_ENTITY_PATTERN_PREFIX = '[\\w\\-\\.]*'
-    ANY_KIND_PATTERN = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$'
+    ANY_KIND_PATTERN = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$'
     WILDCARD = '*'
     CARDINALITY_MANY = WILDCARD
     SURROGATE_KEY = '(surrogate-key:.+|'
@@ -223,6 +224,8 @@ class Constants(object):
     def __handle_wildcards(entity_type: str, part: int) -> str:
         any_values = [Constants.ANY_GROUP, Constants.ANY_OBJECT]
         element = entity_type.split(Constants.SLASH_SEPARATOR)[part]
+        element = element.replace(':' + Constants.ANY_PATTERN + ':' + Constants.ANY_VERSION_OR_NONE, '')
+        element = element.replace(':' + Constants.ANY_PATTERN + ':' + Constants.ANY_VERSION, '')
         element = element.replace(Constants.ANY_GROUP_ENTITY_PATTERN_PREFIX, Constants.WILDCARD)
         element = element.replace(Constants.ANY_GROUP_PATTERN, any_values[part])
         return element
@@ -1328,6 +1331,8 @@ class OsduSchemaComposer(object):
                 self.schema[Constants.X_INHERITING_FROM] = inherited
                 status = 'Generated'
                 Utility.save_json(self.schema, target)
+                self.entity_dependencies[self.entity_info.entity_version()][Constants.SYS_KIND] = self.schema[
+                    Constants.X_SCHEMA_SOURCE]
                 self.__register_type(target)
             else:
                 status = 'Failed:  '
@@ -1552,11 +1557,12 @@ class OsduSchemaComposer(object):
 
     def __add_super_classes(self):
         for value in Constants.ABSTRACTIONS.values():
-            self.entity_dependencies[Constants.WILDCARD + value] = {'dependencies': [],
-                                                                    'inherited_from': [],
-                                                                    'relations': [],
-                                                                    'entity_name': value,
-                                                                    'group': Constants.ABSTRACT}
+            key = Constants.WILDCARD + value + Constants.WILDCARD
+            self.entity_dependencies[key] = {'dependencies': [],
+                                             'inherited_from': [],
+                                             'relations': [],
+                                             'entity_name': value,
+                                             'group': Constants.ABSTRACT}
 
     def __chase_dependencies(self) -> bool:
         if self.entity_info.entity_version().startswith(Constants.SKIP_THIS):
@@ -1632,7 +1638,8 @@ class OsduSchemaComposer(object):
             entity = entities[i]
             group = groups[i]
             path_check = Utility.get_authoring_path(entity, False)
-            if path_check is None and (entity != Constants.ANY_OBJECT and Constants.ANY_ENTITY_PATTERN not in entity):
+            if path_check is None and (entity != Constants.ANY_OBJECT and Constants.ANY_PATTERN not in entity and
+                                       Constants.ANY_ENTITY_PATTERN not in entity):
                 Logger.log_error_or_warning(
                     'Error on entity {}, property {}: target entity {} is not defined as schema.'.format(
                         self.entity_info.entity_type, root, entity))
@@ -1707,7 +1714,7 @@ class OsduSchemaComposer(object):
             self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF].append(Constants.COMMON_RESOURCES)
             if Constants.ALL_OF in self.raw_schema:  # simple, just copy
                 self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF].extend(self.raw_schema[
-                    Constants.ALL_OF])
+                                                                                                   Constants.ALL_OF])
             else:  # flattened structure - to enable ExtensionProperties, we need to inject an "allOf"
                 individuals = {Constants.TYPE: Constants.OBJECT,
                                Constants.PROPERTIES: self.raw_schema[Constants.PROPERTIES]}
@@ -1944,7 +1951,8 @@ class OsduSchemaComposer(object):
     def __get_fixed_example_matches():
         examples = [
             '40dDEB359BF82F91b5d647AdBF4A8CA7',  # MD5 checksum
-            'namespace:workspace' + Constants.SEPARATOR_UNESCAPED + 'Workspace:UniqueName-7a7584f2-9a23-5109-b9cd-fa6817d00aa7:911338',
+            'namespace:workspace' + Constants.SEPARATOR_UNESCAPED +
+            'Workspace:UniqueName-7a7584f2-9a23-5109-b9cd-fa6817d00aa7:911338',
             # wildcard pattern
             'namespace:master-data' + Constants.SEPARATOR_UNESCAPED + 'SomeProject:UniqueName$%&:',
             'namespace:master-data' + Constants.SEPARATOR_UNESCAPED + 'SomeSurvey:UniqueName$%&:',
@@ -2129,7 +2137,7 @@ class OsduSchemaComposer(object):
     def __add_common_resources(self):
         target = self.schema.get(Constants.PROPERTIES)
         if target is not None:
-            target[Constants.SYS_DATA] =  {Constants.ALL_OF: [Constants.COMMON_RESOURCES]}
+            target[Constants.SYS_DATA] = {Constants.ALL_OF: [Constants.COMMON_RESOURCES]}
 
     def __customize_dataset(self):
         wp_path = copy.deepcopy(Constants.AUTHORING_FOLDER)

@@ -30,14 +30,16 @@
     "ProjectBeginDate": {
       "description": "The date and time when the Project was initiated.",
       "type": "string",
-      "format": "date-time"
+      "format": "date-time",
+      "x-osdu-frame-of-reference": "DateTime"
     },
     "ProjectEndDate": {
       "description": "The date and time when the Project was completed.",
       "type": "string",
-      "format": "date-time"
+      "format": "date-time",
+      "x-osdu-frame-of-reference": "DateTime"
     },
-    "FundsAuthorization": {
+    "FundsAuthorizations": {
       "description": "The history of expenditure approvals.",
       "type": "array",
       "items": {
@@ -50,17 +52,17 @@
           "EffectiveDateTime": {
             "description": "The date and time when the funds were approved.",
             "type": "string",
-            "format": "date-time"
+            "format": "date-time",
+            "x-osdu-frame-of-reference": "DateTime"
           },
           "FundsAmount": {
             "description": "The level of expenditure approved.",
-            "type": "string",
-            "format": "date-time"
+            "type": "number"
           },
           "CurrencyID": {
             "description": "Type of currency for the authorized expenditure.",
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-Currency:.+:[0-9]*$",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-Currency:[\\w\\-\\.\\:\\%]+:[0-9]*$",
             "x-osdu-relationship": [
               {
                 "GroupType": "reference-data",
@@ -76,7 +78,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Agreement:.+:[0-9]*$",
+        "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Agreement:[\\w\\-\\.\\:\\%]+:[0-9]*$",
         "x-osdu-relationship": [
           {
             "GroupType": "master-data",
@@ -88,7 +90,7 @@
     "Operator": {
       "description": "The organisation which controlled the conduct of the project.",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:.+:[0-9]*$",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
       "x-osdu-relationship": [
         {
           "GroupType": "master-data",
@@ -105,7 +107,7 @@
           "ContractorOrganisationID": {
             "description": "Reference to a company that provided services.",
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:.+:[0-9]*$",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
             "x-osdu-relationship": [
               {
                 "GroupType": "master-data",
@@ -120,7 +122,7 @@
           "ContractorTypeID": {
             "description": "The identifier of a reference value for the role of a contractor providing services, such as Recording, Line Clearing, Positioning, Data Processing.",
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ContractorType:.+:[0-9]*$",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ContractorType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
             "x-osdu-relationship": [
               {
                 "GroupType": "reference-data",
@@ -144,7 +146,7 @@
           "CompanyOrganisationID": {
             "description": "Reference to the company which employs Personnel.",
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:.+:[0-9]*$",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
             "x-osdu-relationship": [
               {
                 "GroupType": "master-data",
@@ -155,7 +157,7 @@
           "ProjectRoleID": {
             "description": "The identifier of a reference value for the role of an individual supporting a Project, such as Project Manager, Party Chief, Client Representative, Senior Observer.",
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ProjectRole:.+:[0-9]*$",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ProjectRole:[\\w\\-\\.\\:\\%]+:[0-9]*$",
             "x-osdu-relationship": [
               {
                 "GroupType": "reference-data",
@@ -166,7 +168,7 @@
         }
       }
     },
-    "ProjectSpecification": {
+    "ProjectSpecifications": {
       "description": "General parameters defining the configuration of the Project.  In the case of a seismic acquisition project it is like receiver interval, source depth, source type.  In the case of a processing project, it is like replacement velocity, reference datum above mean sea level.",
       "type": "array",
       "items": {
@@ -175,12 +177,14 @@
           "EffectiveDateTime": {
             "description": "The date and time at which a ProjectSpecification becomes effective.",
             "type": "string",
-            "format": "date-time"
+            "format": "date-time",
+            "x-osdu-frame-of-reference": "DateTime"
           },
           "TerminationDateTime": {
             "description": "The date and time at which a ProjectSpecification is no longer in effect.",
             "format": "date-time",
-            "type": "string"
+            "type": "string",
+            "x-osdu-frame-of-reference": "DateTime"
           },
           "ProjectSpecificationQuantity": {
             "description": "The value for the specified parameter type.",
@@ -190,7 +194,8 @@
           "ProjectSpecificationDateTime": {
             "description": "The actual date and time value of the parameter.  ISO format permits specification of time or date only.",
             "type": "string",
-            "format": "date-time"
+            "format": "date-time",
+            "x-osdu-frame-of-reference": "DateTime"
           },
           "ProjectSpecificationIndicator": {
             "description": "The actual indicator value of the parameter.",
@@ -203,7 +208,7 @@
           "UnitOfMeasureID": {
             "description": "The unit for the quantity parameter if overriding the default for this ParameterType, like metre (m in SI units system) for quantity Length.",
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:.+:[0-9]*$",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
             "x-osdu-relationship": [
               {
                 "GroupType": "reference-data",
@@ -214,7 +219,7 @@
           "ParameterTypeID": {
             "description": "Parameter type of property or characteristic.",
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ParameterType:.+:[0-9]*$",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ParameterType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
             "x-osdu-relationship": [
               {
                 "GroupType": "reference-data",
@@ -225,7 +230,7 @@
         }
       }
     },
-    "ProjectState": {
+    "ProjectStates": {
       "description": "The history of life cycle states that the Project has been through..",
       "type": "array",
       "items": {
@@ -234,17 +239,19 @@
           "EffectiveDateTime": {
             "description": "The date and time at which the state becomes effective.",
             "type": "string",
-            "format": "date-time"
+            "format": "date-time",
+            "x-osdu-frame-of-reference": "DateTime"
           },
           "TerminationDateTime": {
             "description": "The date and time at which the state is no longer in effect.",
             "type": "string",
-            "format": "date-time"
+            "format": "date-time",
+            "x-osdu-frame-of-reference": "DateTime"
           },
           "ProjectStateTypeID": {
             "description": "The Project life cycle state from planning to completion.",
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ProjectStateType:.+:[0-9]*$",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ProjectStateType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
             "x-osdu-relationship": [
               {
                 "GroupType": "reference-data",

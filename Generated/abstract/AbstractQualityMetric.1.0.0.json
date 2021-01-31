@@ -10,7 +10,8 @@
     "RunDateTime": {
       "description": "Run timestamp of the Business data quality ruleset.",
       "type": "string",
-      "format": "date-time"
+      "format": "date-time",
+      "x-osdu-frame-of-reference": "DateTime"
     },
     "MetadataCountTotal": {
       "description": "Total number of metadata attributes for object in scope.",
@@ -44,7 +45,7 @@
       "description": "The count of required metadata that are not populated.",
       "type": "number"
     },
-    "MetadataCountAdditionalProperties": {
+    "MetadataCountAdditionalProperty": {
       "description": "Total number of additional properties.",
       "type": "number"
     },

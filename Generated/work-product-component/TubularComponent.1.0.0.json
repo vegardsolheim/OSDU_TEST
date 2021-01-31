@@ -11,14 +11,14 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularComponent:.+$",
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularComponent:[\\w\\-\\.\\:\\%]+$",
       "example": "namespace:work-product-component--TubularComponent:1263509c-3278-5011-8a1c-aefba2849613"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:work-product-component--TubularComponent:1.0.0"
     },
     "version": {
@@ -105,7 +105,7 @@
             "ParentWellboreID": {
               "type": "string",
               "description": "Identifier of the wellbore the Component is standing in.",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
@@ -116,7 +116,7 @@
             "ParentAssemblyID": {
               "type": "string",
               "description": "Identifier of the Assembly the component is taking part on.",
-              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularAssembly:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "work-product-component",
@@ -161,7 +161,7 @@
             "ManufacturerID": {
               "type": "string",
               "description": "Unique identifier for the manufacturer of this equipment.",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
@@ -172,7 +172,7 @@
             "SupplierID": {
               "type": "string",
               "description": "Unique identifier for the supplier of this equipment.",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
@@ -184,14 +184,14 @@
               "type": "string",
               "description": "Name of the component Model as defined per the operating company"
             },
-            "Serial Number": {
+            "SerialNumber": {
               "type": "string",
               "description": "Serial Number of the component as provided by the manufacturer and/or the supplier"
             },
             "SectionTypeID": {
               "description": "Identifier of the Section Type.",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SectionType:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SectionType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",
@@ -202,7 +202,7 @@
             "TubularComponentTypeID": {
               "description": "Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular).",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularComponentType:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularComponentType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",
@@ -213,7 +213,7 @@
             "TubularComponentMaterialTypeID": {
               "description": "Specifies the material type constituting the component.",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-MaterialType:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-MaterialType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",
@@ -224,7 +224,7 @@
             "TubularComponentTubingGradeID": {
               "description": "Id of tubing grade - eg. the tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing.",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularComponentGrade:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularComponentGrade:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",
@@ -250,7 +250,7 @@
             "TubularComponentBoxPinConfigID": {
               "description": "ID of Reference Object for type of collar used to couple the tubular with another tubing string.",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularComponentPinBoxType:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularComponentPinBoxType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",
@@ -261,7 +261,7 @@
             "TubularComponentTopConnectionTypeID": {
               "description": "Id of the Top Connection Type",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularComponentConnectionType:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularComponentConnectionType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",
@@ -272,7 +272,7 @@
             "TubularComponentBottomConnectionTypeID": {
               "description": "Id of the Bottom Connection Type",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularComponentConnectionType:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularComponentConnectionType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",

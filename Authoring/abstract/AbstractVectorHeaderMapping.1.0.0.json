@@ -17,13 +17,13 @@
             "type": "string",
             "title": "Key Name",
             "description": "Relationship to a reference value for a name of a property header such as INLINE, CDPX.",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-HeaderKeyName:.+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-HeaderKeyName:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           },
           "WordFormat": {
             "type": "string",
             "title": "Word Format",
             "description": "Relationship to a reference value for binary data types, such as INT, UINT, FLOAT, IBM_FLOAT, ASCII, EBCDIC.",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WordFormatType:.+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WordFormatType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           },
           "WordWidth": {
             "type": "integer",
@@ -38,7 +38,7 @@
             "type": "string",
             "title": "Unit of Measure",
             "description": "Relationship to units of measure reference if header standard is not followed.",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:.+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           },
           "ScalarIndicator": {
             "type": "string",

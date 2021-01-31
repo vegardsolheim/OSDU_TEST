@@ -30,12 +30,12 @@
         "AgreementParentID": {
           "type": "string",
           "description": "Reference to master agreement or other parental agreement in a hierarchy of related agreements.",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Agreement:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Agreement:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "AgreementTypeID": {
           "type": "string",
           "description": "General purpose of agreement, such as license, purchase, trade, NDA.",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AgreementType:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AgreementType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "EffectiveDate": {
           "description": "The Date when the agreement was put in force.",
@@ -47,7 +47,7 @@
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:.+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         },
         "Terms": {
@@ -59,7 +59,7 @@
               "ObligationTypeID": {
                 "description": "Reference to the general class of obligation, such as nondisclosure, termination of use, non-assignment, export restriction, limitation on derivatives.",
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ObligationType:.+:[0-9]*$"
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ObligationType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "ObligationDescription": {
                 "description": "Lengthy description of a legal restriction imposed on data governed by the agreement.",
@@ -87,7 +87,7 @@
               "ResourceID": {
                 "description": "Reference to an information Resource which is governed by the agreement.",
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+\\-\\-[\\w\\-\\.]+:.+:[0-9]*$"
+                "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               }
             }
           }

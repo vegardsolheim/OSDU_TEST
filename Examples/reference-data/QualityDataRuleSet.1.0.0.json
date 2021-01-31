@@ -44,8 +44,8 @@
     "Description": "Example Description",
     "DataRules": [
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:If the well status indicates production, the on-production date must not be null:",
-        "DataRulePurposeClass": "ERROR"
+        "DataRuleID": "namespace:reference-data--QualityDataRule:If%20the%20well%20status%20indicates%20production%2C%20the%20on-production%20date%20must%20not%20be%20null:",
+        "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Error:"
       }
     ],
     "ExtensionProperties": {}

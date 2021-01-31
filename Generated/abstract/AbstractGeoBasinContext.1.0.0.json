@@ -11,7 +11,7 @@
     "BasinID": {
       "type": "string",
       "description": "Reference to Basin.",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Basin:.+:[0-9]*$",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Basin:[\\w\\-\\.\\:\\%]+:[0-9]*$",
       "x-osdu-relationship": [
         {
           "GroupType": "master-data",
@@ -26,7 +26,7 @@
         "RelationshipPropertyName": "BasinID",
         "TargetPropertyName": "BasinTypeID"
       },
-      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BasinType:.+:[0-9]*$",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BasinType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
       "x-osdu-relationship": [
         {
           "GroupType": "reference-data",

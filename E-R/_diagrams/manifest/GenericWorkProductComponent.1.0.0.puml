@@ -22,6 +22,8 @@ class "GenericWorkProductComponent" <<manifest>>
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
+   class "any-group-type/AnyObject" <<any-group-type>>
+   "AbstractLegalParentList" --> "*" "any-group-type/AnyObject" : "parents"
    abstract class "AbstractMetaItem" <<abstract>>
    class "UnitOfMeasure" <<reference-data>>
    "AbstractMetaItem" --> "1" "UnitOfMeasure" : "unitOfMeasureID"

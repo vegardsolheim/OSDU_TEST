@@ -11,14 +11,14 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PPFGDataset:.+$",
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PPFGDataset:[\\w\\-\\.\\:\\%]+$",
       "example": "namespace:work-product-component--PPFGDataset:bb2f4d26-6446-508a-b137-7239ee1bbea1"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:work-product-component--PPFGDataset:1.0.0"
     },
     "version": {
@@ -104,7 +104,7 @@
           "properties": {
             "WellID": {
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "description": "ID from the Well where the PPFG Work Product Component was recorded",
               "x-osdu-relationship": [
                 {
@@ -115,7 +115,7 @@
             },
             "WellboreID": {
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "description": "ID from the Wellbore where the PPFG Work Product Component was recorded",
               "x-osdu-relationship": [
                 {
@@ -127,11 +127,12 @@
             "RecordDate": {
               "type": "string",
               "description": "The date that the PPFG data set was created by the PPFG practitioner or contractor",
-              "format": "date-time"
+              "format": "date-time",
+              "x-osdu-frame-of-reference": "DateTime"
             },
             "ContextTypeID": {
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PPFGContextType:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PPFGContextType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "description": "ID that reflects the context of the PPFG  data set, for example 'Pre-Drill' or 'Post-Drill'",
               "x-osdu-relationship": [
                 {
@@ -143,7 +144,7 @@
             "ServiceCompanyID": {
               "description": "ID of the service Company that acquired the PPFG",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
@@ -157,7 +158,7 @@
             },
             "ReferenceWellTrajectoryID": {
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellboreTrajectory:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellboreTrajectory:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "description": "Id of the Reference WellTrajectory used for TVD's calculation",
               "x-osdu-relationship": [
                 {
@@ -171,7 +172,7 @@
               "type": "array",
               "items": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:.+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "x-osdu-relationship": [
                   {
                     "GroupType": "master-data",
@@ -194,7 +195,7 @@
             },
             "TectonicSetting": {
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TectonicSettingType:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TectonicSettingType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "description": "Tectonic Scenario Setting for Planning and Pore Pressure Practitioners. Built into interpretive curves. Can be, for example 'Strike Slip'",
               "x-osdu-relationship": [
                 {
@@ -228,7 +229,7 @@
                   "CurveMainFamilyID": {
                     "type": "string",
                     "description": "ID of the Main Family Type of the PPFG quantity measured, for example 'Pore Pressure'. Primarily used for high level curve classification",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PPFGCurveMainFamily:.+:[0-9]*$",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PPFGCurveMainFamily:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
                         "GroupType": "reference-data",
@@ -239,7 +240,7 @@
                   "CurveFamilyID": {
                     "type": "string",
                     "description": "ID of the PPFG Curve Family of the PPFG quantity measured, for example 'Pore Pressure from Corrected Drilling Exponent'. An individual curve that belongs to a Main Family",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PPFGCurveFamily:.+:[0-9]*$",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PPFGCurveFamily:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
                         "GroupType": "reference-data",
@@ -250,7 +251,7 @@
                   "CurveFamilyMnemonicID": {
                     "type": "string",
                     "description": "ID of the mnemonic of the Curve Family which is the value as received either from external providers or from internal processing team, for example 'PP DxC'",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PPFGCurveMnemonic:.+:[0-9]*$",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PPFGCurveMnemonic:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
                         "GroupType": "reference-data",
@@ -261,7 +262,7 @@
                   "CurveProbabilityID": {
                     "type": "string",
                     "description": "ID of the PPFG Curve probability, for example 'Most Likely Case' and 'P50'",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PPFGCurveProbability:.+:[0-9]*$",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PPFGCurveProbability:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
                         "GroupType": "reference-data",
@@ -269,12 +270,12 @@
                       }
                     ]
                   },
-                  "CurveDataProcessingTypeID": {
+                  "CurveDataProcessingTypeIDs": {
                     "description": "IDs of the type and level of processing that has been applied to the curve. An array of curve processing operations that have been applied, for example 'Smoothed', 'Calibrated', etc",
                     "type": "array",
                     "items": {
                       "type": "string",
-                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PPFGCurveProcessingType:.+:[0-9]*$",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PPFGCurveProcessingType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                       "x-osdu-relationship": [
                         {
                           "GroupType": "reference-data",
@@ -285,7 +286,7 @@
                   },
                   "CurveLithologyID": {
                     "type": "string",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PPFGCurveLithoType:.+:[0-9]*$",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PPFGCurveLithoType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "description": "ID of the lithological unit represented by the curve",
                     "x-osdu-relationship": [
                       {
@@ -297,7 +298,7 @@
                   "CurveTransformModelTypeID": {
                     "type": "string",
                     "description": "ID of the empirical calibrated model used for pressure calculations from a petrophysical curve (sonic or resistivity logs), for example 'Eaton' and  'Bowers',... ",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PPFGCurveTransformModelType:.+:[0-9]*$",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PPFGCurveTransformModelType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
                         "GroupType": "reference-data",
@@ -307,7 +308,7 @@
                   },
                   "CurveUOM": {
                     "type": "string",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:.+:[0-9]*$",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "description": "Unit of Measure of the Physical Quantity Measured by the curve. An ID to relevant unit of measure reference",
                     "x-osdu-relationship": [
                       {

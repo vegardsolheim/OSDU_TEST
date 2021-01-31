@@ -11,7 +11,7 @@
     "PlayID": {
       "type": "string",
       "description": "Reference to the play.",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Play:.+:[0-9]*$",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Play:[\\w\\-\\.\\:\\%]+:[0-9]*$",
       "x-osdu-relationship": [
         {
           "GroupType": "master-data",
@@ -26,7 +26,7 @@
         "RelationshipPropertyName": "PlayID",
         "TargetPropertyName": "PlayTypeID"
       },
-      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PlayType:.+:[0-9]*$",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PlayType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
       "x-osdu-relationship": [
         {
           "GroupType": "reference-data",

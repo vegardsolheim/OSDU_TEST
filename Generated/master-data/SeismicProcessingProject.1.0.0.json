@@ -11,14 +11,14 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-SeismicProcessingProject:.+$",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-SeismicProcessingProject:[\\w\\-\\.\\:\\%]+$",
       "example": "namespace:master-data--SeismicProcessingProject:ba156735-48b0-5171-ab61-ed69360eaa2d"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:master-data--SeismicProcessingProject:1.0.0"
     },
     "version": {
@@ -102,16 +102,16 @@
         {
           "type": "object",
           "properties": {
-            "SeismicAcquisitionProjects": {
+            "SeismicAcquisitionSurveys": {
               "description": "List of seismic acquisition projects (surveys) that originated the underlying data used in Processing Project.  Trace data work product components have an explicit child relationship.  Other affiliated objects may use Lineage.",
               "type": "array",
               "items": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-SeismicAcquisitionProject:.+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-SeismicAcquisitionSurvey:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "x-osdu-relationship": [
                   {
                     "GroupType": "master-data",
-                    "EntityType": "SeismicAcquisitionProject"
+                    "EntityType": "SeismicAcquisitionSurvey"
                   }
                 ]
               }

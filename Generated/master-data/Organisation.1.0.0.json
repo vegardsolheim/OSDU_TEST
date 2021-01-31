@@ -11,14 +11,14 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:.+$",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+$",
       "example": "namespace:master-data--Organisation:89137461-c8e6-5e41-8370-96229199da70"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:master-data--Organisation:1.0.0"
     },
     "version": {
@@ -107,7 +107,7 @@
               "description": "Text which identifies an organisation.",
               "type": "string"
             },
-            "OrganisationNameAlias": {
+            "OrganisationNameAliases": {
               "description": "Alternative names, including historical, by which this organisation entity is/has been known.",
               "type": "array",
               "items": {
@@ -139,7 +139,7 @@
             "OrganisationTypeID": {
               "description": "Category the organisational structure fits into. Possible values - Operating Unit, Operating sub Unit, A Business, A Department, Government Agency, etc.",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-OrganisationType:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-OrganisationType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",

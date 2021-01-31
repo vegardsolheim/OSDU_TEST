@@ -17,7 +17,7 @@
         "EvaluatedRecordID": {
           "description": "The reference to the evaluated data record. The record version number is required.",
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:(master-data|work-product|work-product-component)\\-\\-[\\w\\-\\.]+:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:(master-data|work-product|work-product-component)\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "BusinessRules": {
           "description": "The BusinessRules on which this quality evaluation is based on combined with the run status results.",

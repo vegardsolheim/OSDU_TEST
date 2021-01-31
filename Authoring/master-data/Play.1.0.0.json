@@ -21,7 +21,7 @@
           "type": "string",
           "description": "Preferred name for a Play."
         },
-        "PlayNameAlias": {
+        "PlayNameAliases": {
           "type": "array",
           "description": "Set of alternative names for a Play.",
           "items": {
@@ -35,18 +35,20 @@
         "EffectiveDate": {
           "type": "string",
           "description": "Date when a Play goes into effect.",
-          "format": "date-time"
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime"
         },
         "TerminationDate": {
           "type": "string",
           "description": "Date when a Play is no longer in effect.",
-          "format": "date-time"
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime"
         },
         "PlayTypeID": {
           "type": "string",
           "title": "Play Type ID",
           "description": "The type of play as defined in PlayType.",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PlayType:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PlayType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }

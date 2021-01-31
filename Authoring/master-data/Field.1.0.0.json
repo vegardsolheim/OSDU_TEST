@@ -19,7 +19,7 @@
           "description": "The name of the field, which may or may not coincide with a hydrocarbon field.",
           "type": "string"
         },
-        "FieldNameAlias": {
+        "FieldNameAliases": {
           "description": "Alternative names, including historical, by which this field entity is/has been known",
           "type": "array",
           "items": {

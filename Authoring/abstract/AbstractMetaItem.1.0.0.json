@@ -28,7 +28,7 @@
         "unitOfMeasureID": {
           "description": "SRN to unit of measure reference.",
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:.+:[0-9]*$",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
           "example": "namespace:reference-data--UnitOfMeasure:ftUS:"
         },
         "propertyNames": {
@@ -73,7 +73,7 @@
         "coordinateReferenceSystemID": {
           "description": "SRN to CRS reference.",
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:.+:[0-9]*$",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
           "example": "namespace:reference-data--CoordinateReferenceSystem:EPSG.32615:"
         },
         "propertyNames": {

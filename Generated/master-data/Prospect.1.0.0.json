@@ -11,14 +11,14 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Prospect:.+$",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Prospect:[\\w\\-\\.\\:\\%]+$",
       "example": "namespace:master-data--Prospect:9cfad522-43ae-581b-8234-daff564f71c4"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:master-data--Prospect:1.0.0"
     },
     "version": {
@@ -108,7 +108,7 @@
               "type": "string",
               "description": "Preferred name for a Prospect, which may or may not coincide with a well or field."
             },
-            "ProspectNameAlias": {
+            "ProspectNameAliases": {
               "type": "array",
               "description": "Set of alternative names for a Prospect.",
               "items": {
@@ -122,18 +122,20 @@
             "EffectiveDate": {
               "type": "string",
               "description": "Date when a Prospect goes into effect.",
-              "format": "date-time"
+              "format": "date-time",
+              "x-osdu-frame-of-reference": "DateTime"
             },
             "TerminationDate": {
               "type": "string",
               "description": "Date when a Prospect is no longer in effect.",
-              "format": "date-time"
+              "format": "date-time",
+              "x-osdu-frame-of-reference": "DateTime"
             },
             "ProspectTypeID": {
               "type": "string",
               "title": "Prospect Type ID",
               "description": "The type of prospect as defined in ProspectType.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ProspectType:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ProspectType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",

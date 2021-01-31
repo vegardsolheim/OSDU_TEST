@@ -11,14 +11,14 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:.+$",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+$",
       "example": "namespace:reference-data--CoordinateReferenceSystem:8cfcd4e5-9fda-5a85-93cd-4562b92e6172"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0"
     },
     "version": {
@@ -175,7 +175,7 @@
                   "title": "Horizontal CRS Reference",
                   "type": "string",
                   "description": "The relationship to the HorizontalCrs.",
-                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:.+:[0-9]*$",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                   "example": "namespace:reference-data--CoordinateReferenceSystem:ProjectedCRS.EPSG.32615:",
                   "x-osdu-relationship": [
                     {
@@ -221,7 +221,7 @@
                   "title": "Vertical CRS Reference",
                   "type": "string",
                   "description": "The relationship to the VerticalCrs.",
-                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:.+:[0-9]*$",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                   "example": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS.EPSG.5714:",
                   "x-osdu-relationship": [
                     {
@@ -267,7 +267,7 @@
                   "title": "BoundCRS Transformation Reference",
                   "type": "string",
                   "description": "The relationship to the bound transformation.",
-                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateTransformation:.+:[0-9]*$",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateTransformation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                   "example": "namespace:reference-data--CoordinateTransformation:Transformation.EPSG.1613:",
                   "x-osdu-relationship": [
                     {
@@ -411,7 +411,7 @@
                   "title": "BaseCRS Reference",
                   "type": "string",
                   "description": "The relationship to the BaseCRS.",
-                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:.+:[0-9]*$",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                   "example": "namespace:reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:",
                   "x-osdu-relationship": [
                     {
@@ -457,7 +457,7 @@
                   "title": "Source CRS Reference",
                   "type": "string",
                   "description": "The relationship to the source CoordinateRefSystem.",
-                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:.+:[0-9]*$",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                   "example": "namespace:reference-data--CoordinateReferenceSystem:ProjectedCRS.EPSG.23031:",
                   "x-osdu-relationship": [
                     {
@@ -503,7 +503,7 @@
                   "title": "Target CRS Reference",
                   "type": "string",
                   "description": "The relationship to the TargetCRS.",
-                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:.+:[0-9]*$",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                   "example": "namespace:reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4326:",
                   "x-osdu-relationship": [
                     {
@@ -677,7 +677,7 @@
                   "title": "Horizontal Axis Unit",
                   "description": "The horizontal unit for 2-dimensional or 3-dimensional coordinate systems. This property is not populated for 1-dimensional coordinate systems (Vertical CRSs).",
                   "type": "string",
-                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:.+:[0-9]*$",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                   "x-osdu-relationship": [
                     {
                       "GroupType": "reference-data",
@@ -689,7 +689,7 @@
                   "title": "Vertical Axis Unit",
                   "description": "The vertical unit for 1-dimensional or 3-dimensional coordinate systems.",
                   "type": "string",
-                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:.+:[0-9]*$",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                   "x-osdu-relationship": [
                     {
                       "GroupType": "reference-data",

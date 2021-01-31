@@ -11,14 +11,14 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:.+$",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+$",
       "example": "namespace:master-data--Wellbore:c7c421a7-f496-5aef-8093-298c32bfdea9"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:master-data--Wellbore:1.0.0"
     },
     "version": {
@@ -104,7 +104,7 @@
           "properties": {
             "WellID": {
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
@@ -136,7 +136,7 @@
                 ]
               }
             },
-            "DrillingReason": {
+            "DrillingReasons": {
               "description": "The history of drilling reasons of the wellbore.",
               "type": "array",
               "items": {
@@ -146,7 +146,7 @@
             "KickOffWellbore": {
               "description": "This is a pointer to the parent wellbore. The wellbore that starts from top has no parent.",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
@@ -157,7 +157,7 @@
             "TrajectoryTypeID": {
               "description": "Describes the predominant shapes the wellbore path can follow if deviated from vertical. Sample Values: Horizontal, Vertical, Directional.",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellboreTrajectoryType:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellboreTrajectoryType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",
@@ -168,7 +168,7 @@
             "DefinitiveTrajectoryID": {
               "description": "SRN of Wellbore Trajectory which is considered the authoritative or preferred version.",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellboreTrajectory:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellboreTrajectory:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "work-product-component",
@@ -179,7 +179,7 @@
             "TargetFormation": {
               "description": "The Formation of interest for which the Wellbore is drilled to interact with. The Wellbore may terminate in a lower formation if the requirement is to drill through the entirety of the target formation, therefore this is not necessarily the Formation at TD.",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GeologicalFormation:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GeologicalFormation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",
@@ -190,7 +190,7 @@
             "PrimaryMaterialID": {
               "description": "The primary material injected/produced from the wellbore.",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-MaterialType:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-MaterialType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",

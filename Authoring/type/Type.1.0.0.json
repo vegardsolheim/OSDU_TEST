@@ -19,7 +19,7 @@
     },
     "NaturalKeys": {
       "title": "Natural Keys",
-      "description": "Identifies the natural keys if declared. The keys are identified via the dot notation; example: assume the ProjectName is the natural key for a SeismicAcquisitionProject then the natural key reference would be \"[Data.ProjectName]\".",
+      "description": "Identifies the natural keys if declared. The keys are identified via the dot notation; example: assume the ProjectName is the natural key for a SeismicAcquisitionSurvey then the natural key reference would be \"[Data.ProjectName]\".",
       "type": "array",
       "items": {
         "type": "string"

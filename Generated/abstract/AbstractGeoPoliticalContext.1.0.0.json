@@ -11,7 +11,7 @@
     "GeoPoliticalEntityID": {
       "type": "string",
       "description": "Reference to GeoPoliticalEntity.",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-GeoPoliticalEntity:.+:[0-9]*$",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-GeoPoliticalEntity:[\\w\\-\\.\\:\\%]+:[0-9]*$",
       "x-osdu-relationship": [
         {
           "GroupType": "master-data",
@@ -26,7 +26,7 @@
         "RelationshipPropertyName": "GeoPoliticalEntityID",
         "TargetPropertyName": "GeoPoliticalEntityTypeID"
       },
-      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GeoPoliticalEntityType:.+:[0-9]*$",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GeoPoliticalEntityType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
       "x-osdu-relationship": [
         {
           "GroupType": "reference-data",
