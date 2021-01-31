@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--DiscretizationSchemeType:Vertex",
-      "kind": "osdu:wks:reference-data--DiscretizationSchemeType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DiscretisationSchemeType:Vertex",
+      "kind": "osdu:wks:reference-data--DiscretisationSchemeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -24,12 +24,12 @@
         "Name": "Vertex",
         "ID": "Vertex",
         "Code": "Vertex",
-        "Source": "Workbook Published/DiscretizationSchemeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 0a9d434d."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--DiscretizationSchemeType:Center",
-      "kind": "osdu:wks:reference-data--DiscretizationSchemeType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DiscretisationSchemeType:Center",
+      "kind": "osdu:wks:reference-data--DiscretisationSchemeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -50,12 +50,12 @@
         "Name": "Center",
         "ID": "Center",
         "Code": "Center",
-        "Source": "Workbook Published/DiscretizationSchemeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 0a9d434d."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--DiscretizationSchemeType:Average",
-      "kind": "osdu:wks:reference-data--DiscretizationSchemeType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DiscretisationSchemeType:Average",
+      "kind": "osdu:wks:reference-data--DiscretisationSchemeType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -76,7 +76,7 @@
         "Name": "Average",
         "ID": "Average",
         "Code": "Average",
-        "Source": "Workbook Published/DiscretizationSchemeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 0a9d434d."
       }
     }
   ]

@@ -610,7 +610,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:Seismic2DInterpretationSurvey",
+      "id": "{{NAMESPACE}}:type--Type:Seismic2DInterpretationSet",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -629,11 +629,11 @@
         ]
       },
       "data": {
-        "Name": "Seismic2DInterpretationSurvey",
-        "Description": "A seismic 2D interpretation survey is a collection of logical processed lines and associated trace datasets that represent an important and uniform set for interpretation.  It does not comprise all of the datasets with a common processing geometry, nor all of the lines/datasets from a processing project, nor all of the lines/datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include 2D lines and datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity.  Interpretation objects (horizons) are hung from an interpretation project to give context and to derive spatial location based on the processing geometry of the associated 2D lines. Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property.",
+        "Name": "Seismic2DInterpretationSet",
+        "Description": "A seismic 2D interpretation set is a collection of logical processed lines and associated trace datasets that represent an important and uniform set for interpretation.  It does not comprise all of the datasets with a common processing geometry, nor all of the lines/datasets from a processing project, nor all of the lines/datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include 2D lines and datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity.  Interpretation objects (horizons) are hung from an interpretation project to give context and to derive spatial location based on the processing geometry of the associated 2D lines. Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Seismic2DInterpretationSurvey.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--Seismic2DInterpretationSurvey:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Seismic2DInterpretationSet.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -645,7 +645,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:Seismic3DInterpretationSurvey",
+      "id": "{{NAMESPACE}}:type--Type:Seismic3DInterpretationSet",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -664,11 +664,11 @@
         ]
       },
       "data": {
-        "Name": "Seismic3DInterpretationSurvey",
+        "Name": "Seismic3DInterpretationSet",
         "Description": "A seismic 3D interpretation survey is a collection of trace datasets with a common bin grid that are important for interpretation.  It does not comprise all of the datasets with a common bin grid, nor all of the datasets from a processing project, nor all of the datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity. Interpretation objects (horizons) are hung from an interpretation survey to give context and to derive spatial location based on the common bin grid.  Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Seismic3DInterpretationSurvey.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--Seismic3DInterpretationSurvey:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Seismic3DInterpretationSet.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -680,7 +680,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:SeismicAcquisitionProject",
+      "id": "{{NAMESPACE}}:type--Type:SeismicAcquisitionSurvey",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -699,11 +699,11 @@
         ]
       },
       "data": {
-        "Name": "SeismicAcquisitionProject",
+        "Name": "SeismicAcquisitionSurvey",
         "Description": "A seismic acquisition project is a type of business project that deploys resources to the field to record seismic data.  It may be referred to as a field survey, acquisition survey, or field program.  It is not the same as the geometry of the deployed equipment (nav), which is a work product component.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/SeismicAcquisitionProject.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--SeismicAcquisitionProject:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/SeismicAcquisitionSurvey.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1130,7 +1130,7 @@
       },
       "data": {
         "Name": "AzimuthReferenceType",
-        "Description": "Used to describe the type of azimuth references.",
+        "Description": "Used to describe the type of azimuth reference, e.g. 'True North', 'Grid North', 'Magnetic North'.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/AzimuthReferenceType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--AzimuthReferenceType:1.0.0",
@@ -1480,6 +1480,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:DataRulePurposeType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DataRulePurposeType",
+        "Description": "Reference value used by QualityDataRule to indicate the purpose and expected reaction on pass or failure.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DataRulePurposeType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--DataRulePurposeType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:DimensionType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -1517,7 +1554,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:DiscretizationSchemeType",
+      "id": "{{NAMESPACE}}:type--Type:DiscretisationSchemeType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -1536,11 +1573,11 @@
         ]
       },
       "data": {
-        "Name": "DiscretizationSchemeType",
-        "Description": "Describes geometrically where in a discretized cell representation of a velocity number field the value applies, such as vertex, cell center, average across cell.",
+        "Name": "DiscretisationSchemeType",
+        "Description": "Describes geometrically where in a discretised cell representation of a velocity number field the value applies, such as vertex, cell center, average across cell.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DiscretizationSchemeType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--DiscretizationSchemeType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DiscretisationSchemeType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--DiscretisationSchemeType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -2406,6 +2443,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:OSDUJsonExtensions",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "OSDUJsonExtensions",
+        "Description": "These records build the catalog of OSDU JSON extensions tags, which are known to the system.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/OSDUJsonExtensions.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--OSDUJsonExtensions:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:OSDURegion",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -2588,43 +2662,6 @@
           "data.Name"
         ],
         "GovernanceModel": "OPEN"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:OsduJsonExtensions",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "OsduJsonExtensions",
-        "Description": "These records build the catalog of OSDU JSON extensions tags, which are known to the system.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/OsduJsonExtensions.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--OsduJsonExtensions:1.0.0",
-        "GroupType": "reference-data",
-        "IsReferenceValueType": true,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ],
-        "NaturalKeys": [
-          "data.Code",
-          "data.Name"
-        ],
-        "GovernanceModel": "FIXED"
       }
     },
     {
@@ -4177,6 +4214,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:StandardsOrganisation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "StandardsOrganisation",
+        "Description": "The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energistics, etc. The main purpose is to define organisations, which provide alias names to reference-data.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/StandardsOrganisation.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:StringClass",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -4843,43 +4917,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:WellDatumType",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "WellDatumType",
-        "Description": "Used to describe the type of well datums.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellDatumType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--WellDatumType:1.0.0",
-        "GroupType": "reference-data",
-        "IsReferenceValueType": true,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ],
-        "NaturalKeys": [
-          "data.Code",
-          "data.Name"
-        ],
-        "GovernanceModel": "OPEN"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:type--Type:WellInterestType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -5079,7 +5116,7 @@
       },
       "data": {
         "Name": "Document",
-        "Description": "",
+        "Description": "A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/Document.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--Document:1.0.0",
@@ -5475,7 +5512,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:WellboreMarker",
+      "id": "{{NAMESPACE}}:type--Type:WellboreMarkerSet",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -5494,11 +5531,11 @@
         ]
       },
       "data": {
-        "Name": "WellboreMarker",
+        "Name": "WellboreMarkerSet",
         "Description": "Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreMarker.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellboreMarker:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreMarkerSet.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
