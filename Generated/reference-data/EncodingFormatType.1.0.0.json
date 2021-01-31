@@ -11,14 +11,14 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-EncodingFormatType:.+$",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-EncodingFormatType:[\\w\\-\\.\\:\\%]+$",
       "example": "namespace:reference-data--EncodingFormatType:6af48bfc-2d1c-5773-b851-72c001383a3a"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:reference-data--EncodingFormatType:1.0.0"
     },
     "version": {

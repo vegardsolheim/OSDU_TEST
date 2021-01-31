@@ -2,7 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/Document.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Document",
-  "description": "",
+  "description": "A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports.",
   "type": "object",
   "allOf": [
     {
@@ -16,7 +16,7 @@
       "properties": {
         "DocumentTypeID": {
           "description": "The kind of document--from a business standpoint, e.g., seismic processing report, etc.",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DocumentType:.+:[0-9]*$",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DocumentType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
           "type": "string"
         },
         "NumberOfPages": {

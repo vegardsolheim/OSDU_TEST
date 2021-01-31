@@ -28,9 +28,5 @@
       "type": "string",
       "description": "This describes the reason that caused the creation of a new version of this master data."
     }
-  },
-  "required": [
-    "NameAliases",
-    "GeoContexts"
-  ]
+  }
 }

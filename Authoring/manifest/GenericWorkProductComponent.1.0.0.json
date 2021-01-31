@@ -10,14 +10,14 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^(surrogate-key:.+|[\\w\\-\\.]+:work-product-component\\-\\-[\\w\\-\\.]+:.+)$",
+      "pattern": "^(surrogate-key:.+|[\\w\\-\\.]+:work-product-component\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+)$",
       "example": "namespace:work-product-component--GenericWorkProductComponent:80575f9c-fc7b-516b-b44f-996874b9f775"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0"
     },
     "version": {
@@ -102,7 +102,7 @@
               "items": {
                 "description": "The SRN which identifies this OSDU File resource.",
                 "type": "string",
-                "pattern": "^(surrogate-key:.+|[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:.+:[0-9]*)$"
+                "pattern": "^(surrogate-key:.+|[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*)$"
               }
             },
             "Artefacts": {
@@ -114,17 +114,17 @@
                   "RoleID": {
                     "description": "The SRN of this artefact's role.",
                     "type": "string",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ArtefactRole:.+:[0-9]*$"
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ArtefactRole:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                   },
                   "ResourceKind": {
                     "description": "The kind or schema ID of the artefact. Resolvable with the Schema Service.",
                     "type": "string",
-                    "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$"
+                    "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$"
                   },
                   "ResourceID": {
                     "description": "The SRN which identifies this OSDU Artefact resource.",
                     "type": "string",
-                    "pattern": "^(surrogate-key:.+|[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:.+:[0-9]*)$"
+                    "pattern": "^(surrogate-key:.+|[\\w\\-\\.]+:dataset\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*)$"
                   }
                 }
               }

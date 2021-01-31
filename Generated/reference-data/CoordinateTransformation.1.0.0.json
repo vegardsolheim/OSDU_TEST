@@ -11,14 +11,14 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateTransformation:.+$",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateTransformation:[\\w\\-\\.\\:\\%]+$",
       "example": "namespace:reference-data--CoordinateTransformation:88a85be1-ed8f-5069-91df-661128f45708"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:reference-data--CoordinateTransformation:1.0.0"
     },
     "version": {
@@ -192,7 +192,7 @@
                     "title": "Transformation Reference",
                     "description": "The relationship to the single Transformation item in the list of concatenated transformations.",
                     "type": "string",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateTransformation:.+:[0-9]*$",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateTransformation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "example": "namespace:reference-data--CoordinateTransformation:Transformation_EPSG_1613:",
                     "x-osdu-relationship": [
                       {
@@ -274,7 +274,7 @@
                   "title": "Source CRS Reference",
                   "type": "string",
                   "description": "The relationship to the source CoordinateReferenceSystem.",
-                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:.+:[0-9]*$",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                   "example": "namespace:reference-data--CoordinateReferenceSystem:ProjectedCrs_EPSG_4230:",
                   "x-osdu-relationship": [
                     {
@@ -320,7 +320,7 @@
                   "title": "Target CRS Reference",
                   "type": "string",
                   "description": "The relationship to the target CRS.",
-                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:.+:[0-9]*$",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                   "example": "namespace:reference-data--CoordinateReferenceSystem:GeodeticCrs_EPSG_4326:",
                   "x-osdu-relationship": [
                     {

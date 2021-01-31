@@ -9,7 +9,7 @@
     "ProspectID": {
       "type": "string",
       "description": "Reference to the prospect.",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Prospect:.+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Prospect:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
     "GeoTypeID": {
       "type": "string",
@@ -18,7 +18,7 @@
         "RelationshipPropertyName": "ProspectID",
         "TargetPropertyName": "ProspectTypeID"
       },
-      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ProspectType:.+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ProspectType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     }
   }
 }

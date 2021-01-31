@@ -11,14 +11,14 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Play:.+$",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Play:[\\w\\-\\.\\:\\%]+$",
       "example": "namespace:master-data--Play:e39ac112-8182-5814-91f2-5c7a43518897"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:master-data--Play:1.0.0"
     },
     "version": {
@@ -108,7 +108,7 @@
               "type": "string",
               "description": "Preferred name for a Play."
             },
-            "PlayNameAlias": {
+            "PlayNameAliases": {
               "type": "array",
               "description": "Set of alternative names for a Play.",
               "items": {
@@ -122,18 +122,20 @@
             "EffectiveDate": {
               "type": "string",
               "description": "Date when a Play goes into effect.",
-              "format": "date-time"
+              "format": "date-time",
+              "x-osdu-frame-of-reference": "DateTime"
             },
             "TerminationDate": {
               "type": "string",
               "description": "Date when a Play is no longer in effect.",
-              "format": "date-time"
+              "format": "date-time",
+              "x-osdu-frame-of-reference": "DateTime"
             },
             "PlayTypeID": {
               "type": "string",
               "title": "Play Type ID",
               "description": "The type of play as defined in PlayType.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PlayType:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PlayType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",

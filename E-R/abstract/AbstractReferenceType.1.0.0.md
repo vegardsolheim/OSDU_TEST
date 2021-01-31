@@ -18,8 +18,8 @@ Generic reference object containing the universal properties of reference data, 
 |Name| |string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|1|(No example)|
 |_NameAlias[]_|_[AbstractAliasNames.1.0.0](AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(Not skipped for indexing)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |NameAlias[].AliasName|[AbstractAliasNames.1.0.0](AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
-|NameAlias[].AliasNameTypeID &rarr; [AliasNameType](../reference-data/AliasNameType.1.0.0.md)|[AbstractAliasNames.1.0.0](AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:.+:[0-9]*$</code> &rarr; [AliasNameType](../reference-data/AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
-|NameAlias[].DefinitionOrganisationID &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|[AbstractAliasNames.1.0.0](AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|Organisation that provided the name (the source).|<code>^[\w\-\.]+:master-data\-\-Organisation:.+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|NameAlias[].AliasNameTypeID &rarr; [AliasNameType](../reference-data/AliasNameType.1.0.0.md)|[AbstractAliasNames.1.0.0](AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](../reference-data/AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|NameAlias[].DefinitionOrganisationID|[AbstractAliasNames.1.0.0](AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |NameAlias[].EffectiveDateTime|[AbstractAliasNames.1.0.0](AbstractAliasNames.1.0.0.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |NameAlias[].TerminationDateTime|[AbstractAliasNames.1.0.0](AbstractAliasNames.1.0.0.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |ID| |string|optional|Id|Surrogate key to uniquely identify an instance in a domain list.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
@@ -55,8 +55,9 @@ Generic reference object containing the universal properties of reference data, 
 | included by | [CoordinateTransformation.1.0.0](../reference-data/CoordinateTransformation.1.0.0.md) | allOf | one |
 | included by | [Currency.1.0.0](../reference-data/Currency.1.0.0.md) | allOf | one |
 | included by | [CurveIndexDimensionType.1.0.0](../reference-data/CurveIndexDimensionType.1.0.0.md) | allOf | one |
+| included by | [DataRulePurposeType.1.0.0](../reference-data/DataRulePurposeType.1.0.0.md) | allOf | one |
 | included by | [DimensionType.1.0.0](../reference-data/DimensionType.1.0.0.md) | allOf | one |
-| included by | [DiscretizationSchemeType.1.0.0](../reference-data/DiscretizationSchemeType.1.0.0.md) | allOf | one |
+| included by | [DiscretisationSchemeType.1.0.0](../reference-data/DiscretisationSchemeType.1.0.0.md) | allOf | one |
 | included by | [DocumentType.1.0.0](../reference-data/DocumentType.1.0.0.md) | allOf | one |
 | included by | [DrillingReasonType.1.0.0](../reference-data/DrillingReasonType.1.0.0.md) | allOf | one |
 | included by | [EncodingFormatType.1.0.0](../reference-data/EncodingFormatType.1.0.0.md) | allOf | one |
@@ -80,12 +81,12 @@ Generic reference object containing the universal properties of reference data, 
 | included by | [LogType.1.0.0](../reference-data/LogType.1.0.0.md) | allOf | one |
 | included by | [MarkerType.1.0.0](../reference-data/MarkerType.1.0.0.md) | allOf | one |
 | included by | [MaterialType.1.0.0](../reference-data/MaterialType.1.0.0.md) | allOf | one |
+| included by | [OSDUJsonExtensions.1.0.0](../reference-data/OSDUJsonExtensions.1.0.0.md) | allOf | one |
 | included by | [OSDURegion.1.0.0](../reference-data/OSDURegion.1.0.0.md) | allOf | one |
 | included by | [ObjectiveType.1.0.0](../reference-data/ObjectiveType.1.0.0.md) | allOf | one |
 | included by | [ObligationType.1.0.0](../reference-data/ObligationType.1.0.0.md) | allOf | one |
 | included by | [OperatingEnvironment.1.0.0](../reference-data/OperatingEnvironment.1.0.0.md) | allOf | one |
 | included by | [OrganisationType.1.0.0](../reference-data/OrganisationType.1.0.0.md) | allOf | one |
-| included by | [OsduJsonExtensions.1.0.0](../reference-data/OsduJsonExtensions.1.0.0.md) | allOf | one |
 | included by | [PPFGContextType.1.0.0](../reference-data/PPFGContextType.1.0.0.md) | allOf | one |
 | included by | [PPFGCurveFamily.1.0.0](../reference-data/PPFGCurveFamily.1.0.0.md) | allOf | one |
 | included by | [PPFGCurveLithoType.1.0.0](../reference-data/PPFGCurveLithoType.1.0.0.md) | allOf | one |
@@ -127,6 +128,7 @@ Generic reference object containing the universal properties of reference data, 
 | included by | [SeismicWaveType.1.0.0](../reference-data/SeismicWaveType.1.0.0.md) | allOf | one |
 | included by | [SpatialGeometryType.1.0.0](../reference-data/SpatialGeometryType.1.0.0.md) | allOf | one |
 | included by | [SpatialParameterType.1.0.0](../reference-data/SpatialParameterType.1.0.0.md) | allOf | one |
+| included by | [StandardsOrganisation.1.0.0](../reference-data/StandardsOrganisation.1.0.0.md) | allOf | one |
 | included by | [StringClass.1.0.0](../reference-data/StringClass.1.0.0.md) | allOf | one |
 | included by | [TectonicSettingType.1.0.0](../reference-data/TectonicSettingType.1.0.0.md) | allOf | one |
 | included by | [TubularAssemblyStatusType.1.0.0](../reference-data/TubularAssemblyStatusType.1.0.0.md) | allOf | one |
@@ -145,7 +147,6 @@ Generic reference object containing the universal properties of reference data, 
 | included by | [VerticalMeasurementPath.1.0.0](../reference-data/VerticalMeasurementPath.1.0.0.md) | allOf | one |
 | included by | [VerticalMeasurementSource.1.0.0](../reference-data/VerticalMeasurementSource.1.0.0.md) | allOf | one |
 | included by | [VerticalMeasurementType.1.0.0](../reference-data/VerticalMeasurementType.1.0.0.md) | allOf | one |
-| included by | [WellDatumType.1.0.0](../reference-data/WellDatumType.1.0.0.md) | allOf | one |
 | included by | [WellInterestType.1.0.0](../reference-data/WellInterestType.1.0.0.md) | allOf | one |
 | included by | [WellboreTrajectoryType.1.0.0](../reference-data/WellboreTrajectoryType.1.0.0.md) | allOf | one |
 | included by | [WordFormatType.1.0.0](../reference-data/WordFormatType.1.0.0.md) | allOf | one |

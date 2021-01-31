@@ -43,8 +43,8 @@
     "Name": "Dataset X221/15",
     "Description": "As originally delivered by ACME.com.",
     "TotalSize": "13245217273",
-    "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:text/csv:",
-    "SchemaFormatTypeID": "namespace:reference-data--SchemaFormatType:CWLS LAS3:",
+    "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:text%2Fcsv:",
+    "SchemaFormatTypeID": "namespace:reference-data--SchemaFormatType:CWLS%20LAS3:",
     "Endian": "BIG",
     "DatasetProperties": {
       "FileSourceInfo": {
@@ -56,7 +56,7 @@
         "PreloadFileModifyDate": "2019-12-20T17:20:05.356Z",
         "Name": "1000.witsml",
         "FileSize": "95463",
-        "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:application/geo+json:"
+        "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:application%2Fgeo%2Bjson:"
       }
     },
     "Checksum": "d41d8cd98f00b204e9800998ecf8427e",

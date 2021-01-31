@@ -25,16 +25,12 @@
         "properties": {
           "DataRuleID": {
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityDataRule:.+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityDataRule:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           },
           "DataRulePurposeClass": {
             "description": "Indicated if the QualityDataRule is required to pass or for information.",
             "type": "string",
-            "enum": [
-              "ERROR",
-              "WARN",
-              "INFORMATION"
-            ]
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DataRulePurposeType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         }
       }

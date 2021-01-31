@@ -19,7 +19,7 @@
           "description": "Name of the Basin.",
           "type": "string"
         },
-        "BasinNameAlias": {
+        "BasinNameAliases": {
           "description": "Alternative names, including historical, by which this basin is/has been known.",
           "type": "array",
           "items": {
@@ -37,12 +37,12 @@
         "BasinTypeID": {
           "description": "High level classification of the geological characteristics of the Basin; for example, Foothills, Active Margin, Passive Margin, etc.",
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BasinType:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BasinType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ParentBasinID": {
           "description": "Identifier of the parent Basin",
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Basin:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Basin:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }

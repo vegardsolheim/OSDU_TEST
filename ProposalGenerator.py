@@ -46,7 +46,8 @@ class ProposalGenerator(object):
     REC_STS = REC_NAMES[19]
     REC_ACM = REC_NAMES[20]
     ABSTRACTIONS = ['abstract/AbstractFacility.', 'abstract/AbstractProject.', 'abstract/AbstractWorkProductComponent.',
-                    'abstract/AbstractWPCGroupType.', 'abstract/AbstractReferenceType.']
+                    'abstract/AbstractWPCGroupType.', 'abstract/AbstractReferenceType.',
+                    'abstract/AbstractCommonResources']
     GROUP_TYPES = ['master-data', 'master-data/Facility', 'master-data/Project',
                    'reference-data', 'abstract', 'work-product', 'work-product-component',
                    'data-collection', 'dataset', 'dataset/File', 'dataset/FileCollection',
@@ -640,7 +641,9 @@ class OsduTemplate(object):
                                    'uri', 'uri-reference', 'iri', 'iri-reference', 'uri-template', 'json-pointer',
                                    'relative-json-pointer', 'regex'], 'column': 11},
             'ROGroupType': {'options': ['nested', 'abstract', 'master-data', 'reference-data',
-                                        'work-product-component', 'nested-allOf'], 'column': 13},
+                                        'work-product-component', 'nested-allOf', 'reference-data|master-data',
+                                        'master-data|work-product-component', '*'],
+                            'column': 13},
             'FoR': {'options': ['UOM', 'UOM:<UnitQuantity>', 'UOM_via_property:<PropertyName>', 'CRS', 'DateTime',
                                 'AzimuthReference'], 'column': 15},
             'Governance': {'options': ['Fixed', 'Open', 'Local'], 'column': 17}

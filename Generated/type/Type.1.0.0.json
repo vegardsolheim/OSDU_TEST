@@ -11,14 +11,14 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:type\\-\\-Type:.+$",
+      "pattern": "^[\\w\\-\\.]+:type\\-\\-Type:[\\w\\-\\.\\:\\%]+$",
       "example": "namespace:type--Type:852b55c0-3372-59b6-ab97-875329143f9a"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:type--Type:1.0.0"
     },
     "version": {
@@ -109,7 +109,7 @@
             },
             "NaturalKeys": {
               "title": "Natural Keys",
-              "description": "Identifies the natural keys if declared. The keys are identified via the dot notation; example: assume the ProjectName is the natural key for a SeismicAcquisitionProject then the natural key reference would be \"[Data.ProjectName]\".",
+              "description": "Identifies the natural keys if declared. The keys are identified via the dot notation; example: assume the ProjectName is the natural key for a SeismicAcquisitionSurvey then the natural key reference would be \"[Data.ProjectName]\".",
               "type": "array",
               "items": {
                 "type": "string"

@@ -11,14 +11,14 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-DataQuality:.+$",
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-DataQuality:[\\w\\-\\.\\:\\%]+$",
       "example": "namespace:work-product-component--DataQuality:0f6fea0c-3acd-518a-b7bf-31672312a269"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:work-product-component--DataQuality:1.0.0"
     },
     "version": {
@@ -105,7 +105,7 @@
             "EvaluatedRecordID": {
               "description": "The reference to the evaluated data record. The record version number is required.",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:(master-data|work-product|work-product-component)\\-\\-[\\w\\-\\.]+:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:(master-data|work-product|work-product-component)\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data"

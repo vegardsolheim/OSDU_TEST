@@ -64,8 +64,8 @@
       "type": "string",
       "title": "Encoding Format Type ID",
       "description": "Only used in FileCollection where the EncodingFormatType differs from data DatasetDefault specified in data.EncodingFormatTypeID: the media type specification for this dataset.",
-      "example": "namespace:reference-data--EncodingFormatType:application/geo+json:",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-EncodingFormatType:.+:[0-9]*$"
+      "example": "namespace:reference-data--EncodingFormatType:application%2Fgeo%2Bjson:",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-EncodingFormatType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     }
   },
   "required": [

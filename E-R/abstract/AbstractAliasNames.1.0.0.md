@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# AbstractAliasNames 
+# AbstractAliasNames [Status: Pending]
 A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractAliasNames:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractAliasNames.1.0.0](../../Authoring/abstract/AbstractAliasNames.1.0.0.json)
@@ -16,8 +16,8 @@ A list of alternative names for an object.  The preferred name is in a separate,
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |AliasName| |string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
-|AliasNameTypeID &rarr; [AliasNameType](../reference-data/AliasNameType.1.0.0.md)| |string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:.+:[0-9]*$</code> &rarr; [AliasNameType](../reference-data/AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
-|DefinitionOrganisationID &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Definition Organisation Id|Organisation that provided the name (the source).|<code>^[\w\-\.]+:master-data\-\-Organisation:.+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|AliasNameTypeID &rarr; [AliasNameType](../reference-data/AliasNameType.1.0.0.md)| |string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](../reference-data/AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|DefinitionOrganisationID &rarr; [StandardsOrganisation](../reference-data/StandardsOrganisation.1.0.0.md) &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |EffectiveDateTime| |string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |TerminationDateTime| |string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
  
@@ -28,16 +28,16 @@ A list of alternative names for an object.  The preferred name is in a separate,
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityNameAlias | many (as array) |
+| included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityNameAliases | many (as array) |
 | included by | [AbstractMaster.1.0.0](AbstractMaster.1.0.0.md) | NameAliases | many (as array) |
 | included by | [AbstractProject.1.0.0](AbstractProject.1.0.0.md) | ProjectNames | many (as array) |
 | included by | [AbstractReferenceType.1.0.0](AbstractReferenceType.1.0.0.md) | NameAlias | many (as array) |
-| included by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | BasinNameAlias | many (as array) |
-| included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | FieldNameAlias | many (as array) |
-| included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | GeoPoliticalEntityNameAlias | many (as array) |
-| included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | OrganisationNameAlias | many (as array) |
-| included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | PlayNameAlias | many (as array) |
-| included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | ProspectNameAlias | many (as array) |
+| included by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | BasinNameAliases | many (as array) |
+| included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | FieldNameAliases | many (as array) |
+| included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | GeoPoliticalEntityNameAliases | many (as array) |
+| included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | OrganisationNameAliases | many (as array) |
+| included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | PlayNameAliases | many (as array) |
+| included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | ProspectNameAliases | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -15,7 +15,7 @@
     "CompressionMethodTypeID": {
       "type": "string",
       "description": "Name of a compression algorithm applied to the data as stored.",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CompressionMethodType:.+:[0-9]*$",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CompressionMethodType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
       "x-osdu-relationship": [
         {
           "GroupType": "reference-data",

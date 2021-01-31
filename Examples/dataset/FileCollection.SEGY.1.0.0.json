@@ -43,8 +43,8 @@
     "Name": "Dataset X221/15",
     "Description": "As originally delivered by ACME.com.",
     "TotalSize": "13245217273",
-    "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:text/csv:",
-    "SchemaFormatTypeID": "namespace:reference-data--SchemaFormatType:CWLS LAS3:",
+    "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:text%2Fcsv:",
+    "SchemaFormatTypeID": "namespace:reference-data--SchemaFormatType:CWLS%20LAS3:",
     "Endian": "BIG",
     "DatasetProperties": {
       "FileCollectionPath": "s3://default_bucket/opendes/data/vds-dataset/",

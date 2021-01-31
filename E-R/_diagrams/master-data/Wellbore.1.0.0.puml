@@ -21,6 +21,8 @@ class "Wellbore" <<master-data>>
    note top of "Wellbore" : Class evaluated\nin this E-R diagram
    abstract class "AbstractMaster" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
+   class "StandardsOrganisation" <<reference-data>>
+   "AbstractAliasNames" --> "1" "StandardsOrganisation" : "DefinitionOrganisationID"
    class "Organisation" <<master-data>>
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
    "Organisation" *-- "1" "AbstractMaster" : "allOf"
@@ -58,34 +60,34 @@ class "Wellbore" <<master-data>>
    "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
    abstract class "AbstractFeatureCollection" <<abstract>>
    "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
+   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAliases"
    "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
    abstract class "AbstractGeoBasinContext" <<abstract>>
    "AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
    class "Basin" <<master-data>>
    "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
    "Basin" *-- "1" "AbstractMaster" : "allOf"
-   "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAlias"
+   "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAliases"
    "Basin" --> "1" "Basin" : "ParentBasinID"
    abstract class "AbstractGeoFieldContext" <<abstract>>
    "AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
    class "Field" <<master-data>>
    "AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
    "Field" *-- "1" "AbstractMaster" : "allOf"
-   "Field" *-- "*" "AbstractAliasNames" : "FieldNameAlias"
+   "Field" *-- "*" "AbstractAliasNames" : "FieldNameAliases"
    abstract class "AbstractGeoPlayContext" <<abstract>>
    "AbstractGeoContext" *-- "1" "AbstractGeoPlayContext" : "oneOf"
    class "Play" <<master-data>>
    "AbstractGeoPlayContext" --> "1" "Play" : "PlayID"
    "Play" *-- "1" "AbstractMaster" : "allOf"
-   "Play" *-- "*" "AbstractAliasNames" : "PlayNameAlias"
+   "Play" *-- "*" "AbstractAliasNames" : "PlayNameAliases"
    abstract class "AbstractGeoProspectContext" <<abstract>>
    "AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
    class "Prospect" <<master-data>>
    "AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
    "Prospect" *-- "1" "AbstractMaster" : "allOf"
-   "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAlias"
-   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
+   "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases"
+   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases"
    abstract class "AbstractGeoContext" <<abstract>>
    abstract class "AbstractGeoPoliticalContext" <<abstract>>
    abstract class "AbstractGeoBasinContext" <<abstract>>
@@ -103,16 +105,16 @@ class "Wellbore" <<master-data>>
    abstract class "AbstractFacilityEvent" <<abstract>>
    abstract class "AbstractFacilitySpecification" <<abstract>>
    "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
-   "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperator"
+   "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperators"
    "AbstractFacility" --> "1" "Organisation" : "InitialOperatorID"
    "AbstractFacility" --> "1" "Organisation" : "CurrentOperatorID"
    "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
    class "OperatingEnvironment" <<reference-data>>
    "AbstractFacility" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
-   "AbstractFacility" *-- "*" "AbstractAliasNames" : "FacilityNameAlias"
-   "AbstractFacility" *-- "*" "AbstractFacilityState" : "FacilityState"
-   "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvent"
-   "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecification"
+   "AbstractFacility" *-- "*" "AbstractAliasNames" : "FacilityNameAliases"
+   "AbstractFacility" *-- "*" "AbstractFacilityState" : "FacilityStates"
+   "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvents"
+   "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications"
    abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    class "VerticalMeasurementPath" <<reference-data>>
    "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
@@ -149,7 +151,7 @@ class "Wellbore" <<master-data>>
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
    "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
-   "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReason"
+   "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons"
    "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
    "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
    "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"

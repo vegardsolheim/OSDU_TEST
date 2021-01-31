@@ -15,7 +15,7 @@
     "FacilityOperatorOrganisationID": {
       "description": "The company that currently operates, or previously operated the facility",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:.+:[0-9]*$",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
       "x-osdu-relationship": [
         {
           "GroupType": "master-data",
@@ -26,12 +26,14 @@
     "EffectiveDateTime": {
       "description": "The date and time at which the facility operator becomes effective.",
       "type": "string",
-      "format": "date-time"
+      "format": "date-time",
+      "x-osdu-frame-of-reference": "DateTime"
     },
     "TerminationDateTime": {
       "description": "The date and time at which the facility operator is no longer in effect. If the operator is still effective, the 'TerminationDateTime' is left absent.",
       "type": "string",
-      "format": "date-time"
+      "format": "date-time",
+      "x-osdu-frame-of-reference": "DateTime"
     }
   },
   "x-osdu-inheriting-from-kind": []

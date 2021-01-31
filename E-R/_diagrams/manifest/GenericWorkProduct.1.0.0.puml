@@ -22,6 +22,8 @@ class "GenericWorkProduct" <<manifest>>
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
+   class "any-group-type/AnyObject" <<any-group-type>>
+   "AbstractLegalParentList" --> "*" "any-group-type/AnyObject" : "parents"
    abstract class "AbstractMetaItem" <<abstract>>
    class "UnitOfMeasure" <<reference-data>>
    "AbstractMetaItem" --> "1" "UnitOfMeasure" : "unitOfMeasureID"
@@ -69,7 +71,6 @@ class "GenericWorkProduct" <<manifest>>
    "GenericWorkProduct" *-- "1" "AbstractCommonResources" : "allOf"
    "GenericWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
    "GenericWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
-   class "any-group-type/AnyObject" <<any-group-type>>
    "GenericWorkProduct" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

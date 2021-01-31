@@ -9,7 +9,7 @@
     "PlayID": {
       "type": "string",
       "description": "Reference to the play.",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Play:.+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Play:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
     "GeoTypeID": {
       "type": "string",
@@ -18,7 +18,7 @@
         "RelationshipPropertyName": "PlayID",
         "TargetPropertyName": "PlayTypeID"
       },
-      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PlayType:.+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PlayType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     }
   }
 }

@@ -16,7 +16,7 @@
       "properties": {
         "SeismicPickingTypeID": {
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SeismicPickingType:.+:[0-9]*$",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SeismicPickingType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
           "description": "Method used to pick faults. E.g.Autotracked, Grid, Manual Picked, Mixed."
         },
         "Remark": {
@@ -28,27 +28,27 @@
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicTraceData:.+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicTraceData:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         },
         "SeismicDomainTypeID": {
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SeismicDomainType:.+:[0-9]*$",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SeismicDomainType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
           "description": "Vertical domain of faults.  E.g. Time, Depth"
         },
         "SeismicDomainUOM": {
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:.+:[0-9]*$",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
           "description": "Unit of measurement for vertical domain"
         },
         "HorizontalCRSID": {
           "type": "string",
           "description": "The CRS for surface coordinates used in fault locations if not specified in File.",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "BinGridID": {
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicBinGrid:.+:[0-9]*$",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicBinGrid:[\\w\\-\\.\\:\\%]+:[0-9]*$",
           "description": "the Bin Grid of the Fault System when coordinates are specified in seismic bin inline/crossline."
         },
         "VerticalDatumOffset": {
@@ -58,7 +58,7 @@
         },
         "VerticalMeasurementTypeID": {
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-VerticalMeasurementType:.+:[0-9]*$",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-VerticalMeasurementType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
           "description": "Identifies a vertical reference datum type. E.g. mean sea level, ground level, mudline."
         },
         "ReplacementVelocity": {
@@ -78,12 +78,12 @@
               },
               "SeismicFaultTypeID": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SeismicFaultType:.+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SeismicFaultType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "description": "Geological type of fault geometry. E.g. Thrust (thr), Reverse (rev), Normal(norm)"
               },
               "SeismicPickingTypeID": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SeismicPickingType:.+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SeismicPickingType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "description": "Method used to pick faults. E.g.Autotracked, Grid, Manual Picked"
               },
               "SeismicFaultLength": {
@@ -93,7 +93,7 @@
               },
               "SeismicFaultLengthUOM": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:.+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "description": "ID of the Unit of Measure of the Length of the Fault"
               },
               "SeismicFaultSurfaceArea": {
@@ -103,7 +103,7 @@
               },
               "SeismicFaultSurfaceAreaUOM": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:.+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "description": "ID of the Unit of Measure of the Surface Area of the Fault"
               },
               "VerticalFaultDipAngle": {
@@ -113,7 +113,7 @@
               },
               "VerticalFaultDipAngleUOM": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:.+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "description": "ID of the Unit of Measure of the Dip angle of the Fault"
               },
               "FaultHeaveNumber": {
@@ -123,7 +123,7 @@
               },
               "FaultHeaveNumberUOM": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:.+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "description": "ID of the Unit of Measure of the FaultHeaveNumber"
               },
               "FaultNetSlipNumber": {
@@ -133,7 +133,7 @@
               },
               "FaultNetSlipNumberUOM": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:.+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "description": "ID of the Unit of Measure of the FaultNetSlipNumber"
               },
               "StratigraphicFaultOffset": {
@@ -143,7 +143,7 @@
               },
               "StratigraphicFaultOffsetUOM": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:.+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "description": "ID of the Unit of Measure of the StratigraphicFaultOffset"
               },
               "Remark": {

@@ -11,14 +11,14 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicLineGeometry:.+$",
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicLineGeometry:[\\w\\-\\.\\:\\%]+$",
       "example": "namespace:work-product-component--SeismicLineGeometry:e154abb1-106a-5dcc-b7e5-fb09d3c0f459"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:work-product-component--SeismicLineGeometry:1.0.0"
     },
     "version": {
@@ -105,7 +105,7 @@
             "NotionalSeismicLineID": {
               "type": "string",
               "description": "SRN reference to the Line concept that comprises all the 2D geometries belonging to the same seismic transect, of which this one is a part.",
-              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-NotionalSeismicLine:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-NotionalSeismicLine:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "work-product-component",
@@ -116,18 +116,18 @@
             "Preferred2DInterpretationSurveyID": {
               "type": "string",
               "description": "Reference to the 2D Interpretation Survey which collects the favored geometries in an area or survey.",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Seismic2DInterpretationSurvey:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Seismic2DInterpretationSet:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
-                  "EntityType": "Seismic2DInterpretationSurvey"
+                  "EntityType": "Seismic2DInterpretationSet"
                 }
               ]
             },
             "HorizontalCRSID": {
               "description": "Reference to CRS of CMP table File if absent from File or given ambiguously.",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",

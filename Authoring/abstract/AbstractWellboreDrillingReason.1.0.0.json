@@ -8,17 +8,19 @@
     "DrillingReasonTypeID": {
       "description": "Identifier of the drilling reason type for the corresponding time period.",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DrillingReasonType:.+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DrillingReasonType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
     "EffectiveDateTime": {
       "description": "The date and time at which the event becomes effective.",
       "type": "string",
-      "format": "date-time"
+      "format": "date-time",
+      "x-osdu-frame-of-reference": "DateTime"
     },
     "TerminationDateTime": {
       "description": "The date and time at which the event is no longer in effect.",
       "type": "string",
-      "format": "date-time"
+      "format": "date-time",
+      "x-osdu-frame-of-reference": "DateTime"
     }
   }
 }

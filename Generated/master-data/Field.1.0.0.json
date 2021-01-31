@@ -11,14 +11,14 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Field:.+$",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Field:[\\w\\-\\.\\:\\%]+$",
       "example": "namespace:master-data--Field:9e80ac91-fec5-5bfd-810f-7c52548d7e9a"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:master-data--Field:1.0.0"
     },
     "version": {
@@ -107,7 +107,7 @@
               "description": "The name of the field, which may or may not coincide with a hydrocarbon field.",
               "type": "string"
             },
-            "FieldNameAlias": {
+            "FieldNameAliases": {
               "description": "Alternative names, including historical, by which this field entity is/has been known",
               "type": "array",
               "items": {

@@ -31,9 +31,5 @@
       "description": "This describes the reason that caused the creation of a new version of this master data."
     }
   },
-  "required": [
-    "NameAliases",
-    "GeoContexts"
-  ],
   "x-osdu-inheriting-from-kind": []
 }

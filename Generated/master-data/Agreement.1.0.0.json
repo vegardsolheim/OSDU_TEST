@@ -11,14 +11,14 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Agreement:.+$",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Agreement:[\\w\\-\\.\\:\\%]+$",
       "example": "namespace:master-data--Agreement:18b6fbf4-8981-5c9c-a731-855d492222e4"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:master-data--Agreement:1.0.0"
     },
     "version": {
@@ -118,7 +118,7 @@
             "AgreementParentID": {
               "type": "string",
               "description": "Reference to master agreement or other parental agreement in a hierarchy of related agreements.",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Agreement:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Agreement:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
@@ -129,7 +129,7 @@
             "AgreementTypeID": {
               "type": "string",
               "description": "General purpose of agreement, such as license, purchase, trade, NDA.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AgreementType:.+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AgreementType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",
@@ -147,7 +147,7 @@
               "type": "array",
               "items": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:.+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "x-osdu-relationship": [
                   {
                     "GroupType": "master-data",
@@ -165,7 +165,7 @@
                   "ObligationTypeID": {
                     "description": "Reference to the general class of obligation, such as nondisclosure, termination of use, non-assignment, export restriction, limitation on derivatives.",
                     "type": "string",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ObligationType:.+:[0-9]*$",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ObligationType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
                         "GroupType": "reference-data",
@@ -199,7 +199,7 @@
                   "ResourceID": {
                     "description": "Reference to an information Resource which is governed by the agreement.",
                     "type": "string",
-                    "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+\\-\\-[\\w\\-\\.]+:.+:[0-9]*$",
+                    "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": []
                   }
                 }

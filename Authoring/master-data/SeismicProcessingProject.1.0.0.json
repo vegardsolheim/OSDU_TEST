@@ -14,12 +14,12 @@
     {
       "type": "object",
       "properties": {
-        "SeismicAcquisitionProjects": {
+        "SeismicAcquisitionSurveys": {
           "description": "List of seismic acquisition projects (surveys) that originated the underlying data used in Processing Project.  Trace data work product components have an explicit child relationship.  Other affiliated objects may use Lineage.",
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-SeismicAcquisitionProject:.+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-SeismicAcquisitionSurvey:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         }
       }

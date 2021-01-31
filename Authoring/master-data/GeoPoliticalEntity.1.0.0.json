@@ -42,13 +42,13 @@
         "GeoPoliticalEntityTypeID": {
           "description": "Type of geopolitical entity.",
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GeoPoliticalEntityType:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GeoPoliticalEntityType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "GeoPoliticalEntityName": {
           "description": "Name of the geopolitical entity.",
           "type": "string"
         },
-        "GeoPoliticalEntityNameAlias": {
+        "GeoPoliticalEntityNameAliases": {
           "description": "Alternative names, including historical, by which this geopolitical entity is/has been known.",
           "type": "array",
           "items": {
@@ -58,7 +58,7 @@
         "ParentGeoPoliticalEntityID": {
           "description": "The identifier of the parent GeoPoliticalEntity, for example the GeoPoliticalEntity Texas has parent ID representing the GeoPoliticalEntity USA",
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-GeoPoliticalEntity:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-GeoPoliticalEntity:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }

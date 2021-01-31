@@ -11,14 +11,14 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:dataset\\-\\-File.CompressedVectorHeaders:.+$",
+      "pattern": "^[\\w\\-\\.]+:dataset\\-\\-File.CompressedVectorHeaders:[\\w\\-\\.\\:\\%]+$",
       "example": "namespace:dataset--File.CompressedVectorHeaders:01901c5f-d46b-5300-9d7e-d22ef738b7a0"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\/]+:[0-9]+.[0-9]+.[0-9]+$",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
       "example": "osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0"
     },
     "version": {
