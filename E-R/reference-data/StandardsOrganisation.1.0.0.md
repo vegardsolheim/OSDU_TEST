@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# StandardsOrganisation [Status: Pending]
+# StandardsOrganisation [Status: Accepted]
 The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energistics, etc. The main purpose is to define organisations, which provide alias names to reference-data.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--StandardsOrganisation:1.0.0`
 * Governance Authorities: OSDU
