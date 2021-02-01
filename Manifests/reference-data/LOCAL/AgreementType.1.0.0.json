@@ -1,0 +1,109 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:License",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "License",
+        "Code": "License",
+        "ID": "License",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 75ff303f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:Purchase",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Purchase",
+        "Code": "Purchase",
+        "ID": "Purchase",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 75ff303f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:Trade",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Trade",
+        "Code": "Trade",
+        "ID": "Trade",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 75ff303f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:NDA",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Non-disclosure",
+        "Code": "NDA",
+        "ID": "NDA",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 75ff303f."
+      }
+    }
+  ]
+}

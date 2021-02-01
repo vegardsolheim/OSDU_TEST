@@ -1,0 +1,83 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--DiscretisationSchemeType:Vertex",
+      "kind": "osdu:wks:reference-data--DiscretisationSchemeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Vertex",
+        "ID": "Vertex",
+        "Code": "Vertex",
+        "Source": "Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 0a9d434d."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DiscretisationSchemeType:Center",
+      "kind": "osdu:wks:reference-data--DiscretisationSchemeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Center",
+        "ID": "Center",
+        "Code": "Center",
+        "Source": "Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 0a9d434d."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DiscretisationSchemeType:Average",
+      "kind": "osdu:wks:reference-data--DiscretisationSchemeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Average",
+        "ID": "Average",
+        "Code": "Average",
+        "Source": "Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 0a9d434d."
+      }
+    }
+  ]
+}

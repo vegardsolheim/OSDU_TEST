@@ -1,0 +1,213 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:Linear%20In%20Space",
+      "kind": "osdu:wks:reference-data--InterpolationMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Linear In Space",
+        "ID": "Linear%20In%20Space",
+        "Code": "Linear In Space",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:Bicubic%20Spline",
+      "kind": "osdu:wks:reference-data--InterpolationMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Bicubic Spline",
+        "ID": "Bicubic%20Spline",
+        "Code": "Bicubic Spline",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:Linear%20In%20Time",
+      "kind": "osdu:wks:reference-data--InterpolationMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Linear In Time",
+        "ID": "Linear%20In%20Time",
+        "Code": "Linear In Time",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:Trilinear",
+      "kind": "osdu:wks:reference-data--InterpolationMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Trilinear",
+        "ID": "Trilinear",
+        "Code": "Trilinear",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:Horizon%20Based",
+      "kind": "osdu:wks:reference-data--InterpolationMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Horizon Based",
+        "ID": "Horizon%20Based",
+        "Code": "Horizon Based",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:Constant%20Vertically%20Up",
+      "kind": "osdu:wks:reference-data--InterpolationMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Constant Vertically Up",
+        "ID": "Constant%20Vertically%20Up",
+        "Code": "Constant Vertically Up",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:Constant%20Vertically%20Down",
+      "kind": "osdu:wks:reference-data--InterpolationMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Constant Vertically Down",
+        "ID": "Constant%20Vertically%20Down",
+        "Code": "Constant Vertically Down",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:Constant%20Vertically%20Midway",
+      "kind": "osdu:wks:reference-data--InterpolationMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Constant Vertically Midway",
+        "ID": "Constant%20Vertically%20Midway",
+        "Code": "Constant Vertically Midway",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    }
+  ]
+}

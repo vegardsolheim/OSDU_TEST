@@ -1,0 +1,117 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:StandardIdentifier",
+      "kind": "osdu:wks:reference-data--AliasNameTypeClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Standard Identifier",
+        "ID": "StandardIdentifier",
+        "Description": "General purpose type for standard identifier.",
+        "Code": "StandardIdentifier",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/AliasNameTypeClass.1.0.0.xlsx; commit SHA a17e49ae."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier",
+      "kind": "osdu:wks:reference-data--AliasNameTypeClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "System Identifier",
+        "ID": "SystemIdentifier",
+        "Description": "General purpose type for System Identifier.",
+        "Code": "SystemIdentifier",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/AliasNameTypeClass.1.0.0.xlsx; commit SHA a17e49ae."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:Moniker",
+      "kind": "osdu:wks:reference-data--AliasNameTypeClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Moniker",
+        "ID": "Moniker",
+        "Description": "General purpose type for a moniker.",
+        "AttributionAuthority": "OSDU",
+        "Code": "Moniker",
+        "Source": "Workbook Authoring/AliasNameTypeClass.1.0.0.xlsx; commit SHA a17e49ae."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:Acronym",
+      "kind": "osdu:wks:reference-data--AliasNameTypeClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Acronym",
+        "ID": "Acronym",
+        "Description": "General purpose type for an abbreviation.",
+        "AttributionAuthority": "OSDU",
+        "Code": "Acronym",
+        "Source": "Workbook Authoring/AliasNameTypeClass.1.0.0.xlsx; commit SHA a17e49ae."
+      }
+    }
+  ]
+}

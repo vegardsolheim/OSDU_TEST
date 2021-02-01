@@ -4,7 +4,8 @@ import os
 import openpyxl
 import re
 import pathlib
-from git import Repo, Commit
+import urllib
+from git import Repo
 # noinspection PyPackageRequirements
 from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
 
@@ -31,6 +32,7 @@ class Constants(object):
     # schema symbols
     ARRAY = '[]'
     NESTED = '.'
+    GROUP_TYPE_SEPARATOR = '--'
     ARRAY_LIST_SEPARATOR = '|'
     # constants to be replaced
     SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
@@ -64,6 +66,7 @@ class Constants(object):
                "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…']
     RX = '[' + re.escape(''.join(SYMBOLS)) + ']'
     KEEP_ORIGINAL_ID = True
+    FANCY_ID = False
     ADD_ENERGISTICS_PREFIX = False
     # context
     CURRENT_ENTITY = ''
@@ -197,17 +200,18 @@ class TypeCatalog(object):
     def __init__(self):
         root = os.path.abspath(os.path.dirname(__file__))
         path = os.path.join(root, Constants.MANIFESTS, self.TYPE, self.FILE_MANIFEST + Constants.JSON)
-        types = None
         with open(path, "r", encoding=Constants.UTF8) as text_file:
             types = json.load(text_file)
-        self.__types = self.__read(types)
+        self.__types = self.__read(types.get('ReferenceData', list()))
 
-    def __read(self, types: list) -> dict:
+    @staticmethod
+    def __read(types: list) -> dict:
         result = dict()
         for t in types:
             data = t.get('data')
             if data and data.get('IsReferenceValueType', False):
-                kind = '.'.join(data['SchemaKind'].split(':')[2:])
+                kind_parts = data['SchemaKind'].split(':')[2:]  # strip osdu:wks
+                kind = ':'.join(kind_parts)
                 result[kind] = {'kind': kind, 'GovernanceModel': data.get('GovernanceModel', 'Missing')}
         return result
 
@@ -257,9 +261,17 @@ class WorkbookReader(object):
                     if cell.value is not None:
                         col_name = look_up[cell.column].strip()
                         self.header_set.add(col_name)
-                        record[col_name] = cell.value
+                        val = self.__avoid_non_json_types(cell)
+                        record[col_name] = val
                 if len(record) > 0:
                     self.table.append(record)
+
+    @staticmethod
+    def __avoid_non_json_types(cell):
+        val = cell.value
+        if isinstance(val, datetime.datetime):
+            val = str(val)
+        return val
 
     def is_ok(self) -> bool:
         ok = self.table is not None and len(self.table) > 0
@@ -299,26 +311,28 @@ class ManifestGenerator(object):
             if d and Constants.PATH in d:
                 print('Reading {}...'.format(os.path.basename(d[Constants.PATH])))
                 path = d[Constants.PATH]
-                date = d[Constants.DATE]
                 reader = WorkbookReader(file_path=path)
                 if reader.is_ok():
                     self.entity = reader.entity
                     Constants.CURRENT_ENTITY = reader.entity
                     Constants.SPELL.context = reader.entity
                     fn = '{}{}'.format(reader.entity, Constants.JSON)
-                    m_file = os.path.join(Constants.MANIFESTS, Constants.REF_DATA, fn)
-                    self.__create_manifest_records(reader, m_file, date, d[Constants.SHA])
+                    versioned_type = self.__kind_fragment_from_file_name(reader.entity)
+                    full_type = '{}{}{}'.format(Constants.REF_DATA, Constants.GROUP_TYPE_SEPARATOR, versioned_type)
+                    gov = self.type_catalog.governance_model(full_type)
+                    m_file = os.path.join(Constants.MANIFESTS, Constants.REF_DATA, gov, fn)
+                    self.__create_manifest_records(reader, m_file, d[Constants.SHA])
                     print('Generated {}.'.format(os.path.basename(m_file)))
                     d[Constants.MANIFEST] = m_file
                 else:
                     print('No manifest created - empty workbook.')
 
-    def __create_manifest_records(self, reader: WorkbookReader, file_path: str, date: datetime, sha: str):
+    def __create_manifest_records(self, reader: WorkbookReader, file_path: str, sha: str):
         records = list()
         for row in reader.table:
             identity = self.__make_id(reader, row)
             data = self.__create_data_block(row, identity)
-            records.append(self.__create_manifest_record(reader.entity, identity, data, date, reader.path, sha))
+            records.append(self.__create_manifest_record(reader.entity, identity, data, reader.path, sha))
         records = self.__swap_placeholders(records)
         self.__save_json(file_path, {'kind': self.MANIFEST_KIND, 'ReferenceData': records})
 
@@ -347,9 +361,11 @@ class ManifestGenerator(object):
                 aliases.append(dict())
             alias = aliases[i]
             if key == 'AliasNameTypeID':
-                alias[key] = '{}:reference-data/AliasNameType:{}:'.format(Constants.SRN_NAMESPACE_PREFIX, v)
+                alias[key] = '{}:reference-data{}AliasNameType:{}:'.format(Constants.SRN_NAMESPACE_PREFIX,
+                                                                           Constants.GROUP_TYPE_SEPARATOR, v)
             elif key == 'DefinitionOrganisationID':
-                alias[key] = '{}:master-data/Organisation:{}:'.format(Constants.SRN_NAMESPACE_PREFIX, v)
+                alias[key] = '{}:master-data{}Organisation:{}:'.format(Constants.SRN_NAMESPACE_PREFIX,
+                                                                       Constants.GROUP_TYPE_SEPARATOR, v)
             else:
                 alias[key] = v
         return aliases
@@ -360,7 +376,7 @@ class ManifestGenerator(object):
         name = data.get(Constants.NAME)
         internal_id = data.get(Constants.ID)
         if internal_id is None:
-            data[Constants.ID] = identity.split('/', 1)[-1].split(':')[1]
+            data[Constants.ID] = identity.split(Constants.GROUP_TYPE_SEPARATOR, 1)[-1].split(':')[1]
         if code is None and name is not None:
             data[Constants.CODE] = name
         if name is None and code is not None:
@@ -370,10 +386,11 @@ class ManifestGenerator(object):
     def __check_spelling(data: dict):
         errors = set()
         for key, value in data.items():
-            if isinstance(value, str):
+            if isinstance(value, str) and key != Constants.ID:
                 errors.update(Constants.SPELL.check_text(value))
         if len(errors) > 0:
             record_id = data.get(Constants.ID, 'No record ID found')
+            record_id = urllib.parse.unquote(record_id)
             Logger.log_spelling(
                 'Proposal {} Spelling [{}]: {}'.format(Constants.SPELL.context, record_id, ', '.join(errors)))
 
@@ -383,15 +400,18 @@ class ManifestGenerator(object):
         return result
 
     @staticmethod
-    def __create_manifest_record(entity: str, identity: str, data: dict, date: datetime, path: str, sha: str) -> dict:
+    def __create_manifest_record(entity: str, identity: str, data: dict, path: str, sha: str) -> dict:
         # date is not used - Storage will record the actual record creation/version dates
-        kind = entity.replace('.', ':', 1)
+        parts = entity.split('.')
+        version = '.'.join(parts[-3:])
+        kind = entity.replace('.' + version, '') + ':' + version
+        data['Source'] = 'Workbook {}; commit SHA {}.'.format(path, sha)
         manifest = {
             'id': identity,
-            'kind': '{}:reference-data.{}'.format(Constants.SCHEMA_AUTHORITY_SOURCE, kind),
+            'kind': '{}:reference-data{}{}'.format(Constants.SCHEMA_AUTHORITY_SOURCE, Constants.GROUP_TYPE_SEPARATOR,
+                                                   kind),
             'acl': Constants.ACL,
             'legal': Constants.LEGAL,
-            'source': 'Workbook {}; commit SHA {}.'.format(path, sha),
             'data': data
         }
         return manifest
@@ -411,6 +431,7 @@ class ManifestGenerator(object):
             proposed = id_candidate
             id_candidate = ManifestGenerator.__make_id_make_storage_compliant(id_candidate, is_unit,
                                                                               row.get('AttributionAuthority', ''))
+            id_candidate = urllib.parse.quote(id_candidate, safe='', encoding=Constants.UTF8)
             regex = '^.+$'  # This is wide open permissive
             f = re.compile(regex)
             matches = f.search(str(id_candidate)) is not None
@@ -418,24 +439,37 @@ class ManifestGenerator(object):
                 print('Error: Entity: {} invalid id; code: "{}"  generated id: "{}"'.format(reader.entity, proposed,
                                                                                             id_candidate))
                 exit(-1)
-        return '{}:{}/{}:{}'.format(Constants.SRN_NAMESPACE_PREFIX, Constants.REF_DATA,
-                                    reader.entity.split('.')[0], id_candidate)
+        en = ManifestGenerator.__strip_version_from_entity_version(reader.entity)
+        return '{}:{}{}{}:{}'.format(Constants.SRN_NAMESPACE_PREFIX, Constants.REF_DATA, Constants.GROUP_TYPE_SEPARATOR,
+                                     en, id_candidate)
+
+    @staticmethod
+    def __strip_version_from_entity_version(entity_version: str) -> str:
+        versions = entity_version.split('.')
+        try:
+            sem_version = '.' + '.'.join(versions[-3:])
+            result = entity_version.replace(sem_version, '')
+            return result
+        except (ValueError, IndexError):
+            return entity_version
 
     @staticmethod
     def __make_id_make_storage_compliant(candidate: str, is_unit: bool, attr_auth: str) -> str:
-        value = candidate
+        value = str(candidate).strip()
         if is_unit and Constants.ADD_ENERGISTICS_PREFIX:
             value = '{}:{}'.format(attr_auth, value)
-        elif not Constants.KEEP_ORIGINAL_ID:
+        if not Constants.KEEP_ORIGINAL_ID:
+            value = urllib.parse.quote(value, safe='', encoding=Constants.UTF8)
+        elif Constants.FANCY_ID:
             value = re.sub(Constants.RX, ' ', value)  # replace fancy symbols with blanks
             value = value.replace('–', '-')  # pretty dash to simple dash
             parts = value.split(' ')
             for i, part in enumerate(parts):
                 parts[i] = part.title()
             value = ''.join(parts)
-            if value != candidate:
-                print('{} -> {}'.format(candidate, value))
-        return str(value).strip()
+        if value != candidate:
+            print('{} -> {}'.format(candidate, value))
+        return value
 
     def report(self):
         lines = list()
@@ -450,8 +484,9 @@ class ManifestGenerator(object):
         sorted_keys = sorted(self.data.keys())
         for key in sorted_keys:
             data = self.data.get(key)
-            versioned_type = key.replace('.xlsx', '')
-            gov_model = self.type_catalog.governance_model(versioned_type)
+            versioned_type = self.__kind_fragment_from_file_name(key)
+            full_type = '{}{}{}'.format(Constants.REF_DATA, Constants.GROUP_TYPE_SEPARATOR, versioned_type)
+            gov_model = self.type_catalog.governance_model(full_type)
             d, folder = self.__get_folder_and_record(data)
             if d is not None:
                 if Constants.PATH in d:
@@ -472,6 +507,15 @@ class ManifestGenerator(object):
                 lines.append('|'.join(parts))
         path = os.path.join(Constants.MANIFESTS, Constants.README)
         self.__save_md(lines, path)
+
+    @staticmethod
+    def __kind_fragment_from_file_name(file_name: str) -> str:
+        name = file_name.replace('.xlsx', '').replace('.json', '')
+        parts = name.split('.')
+        if len(parts) > 3:
+            version = '.'.join(parts[-3:])
+            name = name.replace('.' + version, '') + ':' + version
+        return name
 
     @staticmethod
     def __get_relative_path(path: str) -> str:

@@ -1,0 +1,91 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore",
+      "kind": "osdu:wks:reference-data--OperatingEnvironment:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Onshore",
+        "Description": "On land",
+        "AttributionAuthority": "OSDU",
+        "ID": "Onshore",
+        "Code": "Onshore",
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 8c7c5f5c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Midshore",
+      "kind": "osdu:wks:reference-data--OperatingEnvironment:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+      "data": {
+        "Name": "Midshore",
+        "Description": "Transitional marine environment",
+        "AttributionAuthority": "OSDU",
+        "ID": "Midshore",
+        "Code": "Midshore",
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 8c7c5f5c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Offshore",
+      "kind": "osdu:wks:reference-data--OperatingEnvironment:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+      "data": {
+        "Name": "Offshore",
+        "Description": "At sea some distance from the shore",
+        "AttributionAuthority": "OSDU",
+        "ID": "Offshore",
+        "Code": "Offshore",
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 8c7c5f5c."
+      }
+    }
+  ]
+}

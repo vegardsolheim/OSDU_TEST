@@ -56,6 +56,7 @@
 3047995m
 3047996m
 32deg
+32zn56499nov99m251h4e9t8
 370113m
 38254954376e
 39deg
@@ -264,6 +265,7 @@ crossline
 crs
 crystallographers
 cs
+csv
 ct
 cuc
 cunha
@@ -272,6 +274,7 @@ curation
 curaçao
 cv
 cve
+cwls
 cwt
 czechia
 czk
@@ -407,6 +410,7 @@ exatesla
 exawatt
 exaweber
 extenda
+extensible
 extensional
 f
 falkland
@@ -569,7 +573,9 @@ hryvnia
 hs
 htg
 hti
+html
 http
+https
 huf
 hyd
 hyperfine
@@ -577,8 +583,10 @@ hz
 i2t2
 i2t3
 i2t4
+iana
 idr
 ieee
+ietf
 il2
 illuminance
 ilt
@@ -596,7 +604,9 @@ inductance
 inline
 inr
 insulance
+interns
 interpolated
+iogp
 ipsg
 iqd
 irem
@@ -610,6 +620,7 @@ iupac
 ivoire
 j
 j55
+jan2014
 jfe
 jmd
 jod
@@ -715,6 +726,8 @@ l4t2
 l80
 lak
 lari
+las2
+las3
 latvia
 lbf
 lbm
@@ -756,6 +769,7 @@ malta
 malvinas
 manat
 mandrel
+markdown
 mauritania
 mauritius
 mayen
@@ -896,6 +910,7 @@ msl
 mt
 mudline
 multicomponent
+murata
 mv
 mvdol
 mvr
@@ -942,6 +957,7 @@ naut
 ncal
 nct
 nesg
+netdna
 nevis
 nfk
 ng
@@ -972,8 +988,11 @@ nzd
 obg
 oblast
 oersted
+officedocument
+ogp
 omani
 omr
+openxmlformats
 opg
 orthorhombic
 osdu
@@ -983,11 +1002,15 @@ overpressure
 ozf
 ozm
 p
+p1
 p10
 p105
 p110
+p111
+p184
 p50
 p6
+p611
 p90
 pa2
 paardenkracht
@@ -998,6 +1021,7 @@ pa’anga
 pbr
 pcal
 pcp
+pdf
 pdl
 permittivity
 pferdestarke
@@ -1076,6 +1100,7 @@ qc
 qt
 quetzal
 r
+r1
 r2
 r3
 r95
@@ -1097,6 +1122,10 @@ regex
 renminbi
 resistivity
 retriangulation
+rfc
+rfc4180
+rfc7303
+rfc7763
 rhob
 riel
 ringgit
@@ -1126,6 +1155,7 @@ scsssv
 sdg
 sdm
 sdr
+sdu
 sealbore
 seca
 sedrt
@@ -1153,6 +1183,7 @@ soberano
 somoni
 sp
 spline
+spreadsheetml
 spscalar
 sr
 srcelev
@@ -1162,6 +1193,7 @@ srcy
 srcz
 srd
 ss
+ssl
 ssp
 sssv
 sst
@@ -1275,6 +1307,7 @@ ug
 ugauss
 ugx
 uint
+ukooa
 um2
 umol
 unconfined
@@ -1282,9 +1315,11 @@ unicode
 unicodes
 unidad
 unidades
+unlabeled
 uo
 uohm
 uphole
+uploads
 upsi
 urad
 urd
@@ -1335,6 +1370,8 @@ wikipedia
 wireline
 wk
 workover
+wp
+wpengine
 ws
 wst
 wws
@@ -1364,6 +1401,8 @@ xbc
 xbd
 xcd
 xdr
+xml
+xml﷼
 xof
 xpd
 xpf

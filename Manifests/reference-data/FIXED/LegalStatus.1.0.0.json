@@ -1,0 +1,63 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--LegalStatus:compliant",
+      "kind": "osdu:wks:reference-data--LegalStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "compliant",
+        "Description": "The Storage record status is compliant.",
+        "Code": "compliant",
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "R3",
+        "ID": "compliant",
+        "Source": "Workbook Authoring/LegalStatus.1.0.0.xlsx; commit SHA 0d28c839."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LegalStatus:incompliant",
+      "kind": "osdu:wks:reference-data--LegalStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "incompliant",
+        "Description": "The record fails to comply with the legal rules associated with the record's legal tag, see Compliance Service.",
+        "Code": "incompliant",
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "R3",
+        "ID": "incompliant",
+        "Source": "Workbook Authoring/LegalStatus.1.0.0.xlsx; commit SHA 0d28c839."
+      }
+    }
+  ]
+}

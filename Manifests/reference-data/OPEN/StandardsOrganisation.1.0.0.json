@@ -1,0 +1,33 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "International Organization for Standardization",
+        "Description": "The International Organization for Standardization is an international standard-setting body composed of representatives from various national standards organizations.",
+        "Code": "ISO",
+        "AttributionAuthority": "OSDU",
+        "ID": "ISO",
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 4be6929b."
+      }
+    }
+  ]
+}

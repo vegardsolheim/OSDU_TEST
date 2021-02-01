@@ -1,0 +1,109 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentPinBoxType:BoxPin",
+      "kind": "osdu:wks:reference-data--TubularComponentPinBoxType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BoxPin",
+        "ID": "BoxPin",
+        "Code": "BoxPin",
+        "Source": "Workbook Authoring/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA 8c7c5f5c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentPinBoxType:PinBox",
+      "kind": "osdu:wks:reference-data--TubularComponentPinBoxType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PinBox",
+        "ID": "PinBox",
+        "Code": "PinBox",
+        "Source": "Workbook Authoring/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA 8c7c5f5c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentPinBoxType:BoxBox",
+      "kind": "osdu:wks:reference-data--TubularComponentPinBoxType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BoxBox",
+        "ID": "BoxBox",
+        "Code": "BoxBox",
+        "Source": "Workbook Authoring/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA 8c7c5f5c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentPinBoxType:PinPin",
+      "kind": "osdu:wks:reference-data--TubularComponentPinBoxType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PinPin",
+        "ID": "PinPin",
+        "Code": "PinPin",
+        "Source": "Workbook Authoring/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA 8c7c5f5c."
+      }
+    }
+  ]
+}
