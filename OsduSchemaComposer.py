@@ -615,6 +615,7 @@ class ExcelProposalParser(object):
             if pps.approval_state == ProposalSheet.REJECTED:
                 continue
             self.pps = pps
+            self.spell.context = self.current_workbook
             self.__create_main_entity()
         wb.close()
 
