@@ -25,7 +25,7 @@
         "Description": "This custom JSON tag holds the license statement for the JSON schema as published by OSDU. Scope: Schema.",
         "Code": "x-osdu-license",
         "ID": "x-osdu-license",
-        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 0a9d434d."
+        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 2ea6d5b7."
       }
     },
     {
@@ -52,7 +52,7 @@
         "Description": "This custom JSON tag indicates that a property is subject to frame of reference conversions. The values contain instructions to consumers about what context the property has. The primary consumer is the normalizer available e.g. via the Storage service. Scope: Property.",
         "Code": "x-osdu-frame-of-reference",
         "ID": "x-osdu-frame-of-reference",
-        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 0a9d434d."
+        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 2ea6d5b7."
       }
     },
     {
@@ -79,7 +79,7 @@
         "Description": "This custom JSON tag indicates that this property is not required to be persisted, i.e. it can be derived e.g. from related records. The primary consumer is the indexer, which can offer a flattened view of properties from different records or computed values. Scope: Property.",
         "Code": "x-osdu-is-derived",
         "ID": "x-osdu-is-derived",
-        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 0a9d434d."
+        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 2ea6d5b7."
       }
     },
     {
@@ -108,7 +108,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "R3",
         "ID": "x-osdu-skip-indexing",
-        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 0a9d434d."
+        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 2ea6d5b7."
       }
     },
     {
@@ -137,7 +137,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "R3",
         "ID": "x-osdu-review-status",
-        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 0a9d434d."
+        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 2ea6d5b7."
       }
     },
     {
@@ -166,7 +166,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "R3",
         "ID": "x-osdu-governance-model",
-        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 0a9d434d."
+        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 2ea6d5b7."
       }
     },
     {
@@ -195,7 +195,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "R3",
         "ID": "x-osdu-governance-authorities",
-        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 0a9d434d."
+        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 2ea6d5b7."
       }
     },
     {
@@ -224,7 +224,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "R3",
         "ID": "x-osdu-natural-key",
-        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 0a9d434d."
+        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 2ea6d5b7."
       }
     },
     {
@@ -253,7 +253,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "R3",
         "ID": "x-osdu-schema-source",
-        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 0a9d434d."
+        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 2ea6d5b7."
       }
     },
     {
@@ -282,7 +282,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "R3",
         "ID": "x-osdu-relationship",
-        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 0a9d434d."
+        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 2ea6d5b7."
       }
     },
     {
@@ -311,7 +311,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "R3",
         "ID": "x-osdu-inheriting-from-kind",
-        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 0a9d434d."
+        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 2ea6d5b7."
       }
     },
     {
@@ -340,7 +340,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "R3",
         "ID": "x-osdu-attribution-authority",
-        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 0a9d434d."
+        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 2ea6d5b7."
       }
     },
     {
@@ -369,7 +369,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "R3",
         "ID": "x-osdu-attribution-publication",
-        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 0a9d434d."
+        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 2ea6d5b7."
       }
     },
     {
@@ -398,7 +398,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "R3",
         "ID": "x-osdu-attribution-revision",
-        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 0a9d434d."
+        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 2ea6d5b7."
       }
     },
     {
@@ -427,7 +427,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "R3",
         "ID": "x-osdu-existing-standard",
-        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 0a9d434d."
+        "Source": "Workbook Authoring/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 2ea6d5b7."
       }
     }
   ]

@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--ObligationType:Nondisclosure",
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:Non-disclosure",
       "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
       "acl": {
         "owners": [
@@ -21,14 +21,14 @@
         ]
       },
       "data": {
-        "Name": "Nondisclosure",
-        "ID": "Nondisclosure",
-        "Code": "Nondisclosure",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA ff488633."
+        "Name": "Non-disclosure",
+        "ID": "Non-disclosure",
+        "Code": "Non-disclosure",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38762bb9."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ObligationType:T%20ermination%20Of%20Use",
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:Termination%20Of%20Use",
       "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
       "acl": {
         "owners": [
@@ -47,10 +47,10 @@
         ]
       },
       "data": {
-        "Name": "T ermination Of Use",
-        "ID": "T%20ermination%20Of%20Use",
-        "Code": "T ermination Of Use",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA ff488633."
+        "Name": "Termination Of Use",
+        "ID": "Termination%20Of%20Use",
+        "Code": "Termination Of Use",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38762bb9."
       }
     },
     {
@@ -76,7 +76,7 @@
         "Name": "Non-assignment",
         "ID": "Non-assignment",
         "Code": "Non-assignment",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA ff488633."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38762bb9."
       }
     },
     {
@@ -102,7 +102,7 @@
         "Name": "Export Restriction",
         "ID": "Export%20Restriction",
         "Code": "Export Restriction",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA ff488633."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38762bb9."
       }
     },
     {
@@ -128,7 +128,7 @@
         "Name": "Limitation On Derivatives",
         "ID": "Limitation%20On%20Derivatives",
         "Code": "Limitation On Derivatives",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA ff488633."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38762bb9."
       }
     }
   ]
