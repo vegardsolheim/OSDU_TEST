@@ -1,0 +1,135 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicPickingType:Primary%20Seed",
+      "kind": "osdu:wks:reference-data--SeismicPickingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Primary Seed",
+        "ID": "Primary%20Seed",
+        "Code": "Primary Seed",
+        "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicPickingType:Interpolated%20Seed",
+      "kind": "osdu:wks:reference-data--SeismicPickingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Interpolated Seed",
+        "ID": "Interpolated%20Seed",
+        "Code": "Interpolated Seed",
+        "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicPickingType:Autotracked",
+      "kind": "osdu:wks:reference-data--SeismicPickingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Autotracked",
+        "ID": "Autotracked",
+        "Code": "Autotracked",
+        "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicPickingType:Mixed",
+      "kind": "osdu:wks:reference-data--SeismicPickingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mixed",
+        "ID": "Mixed",
+        "Code": "Mixed",
+        "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicPickingType:Manual",
+      "kind": "osdu:wks:reference-data--SeismicPickingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Manual",
+        "ID": "Manual",
+        "Code": "Manual",
+        "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:%3C1%20m",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "<1 m",
+        "Description": "Modern onshore wells, positioned with GPS; homogeneous geodetic control network.",
+        "Code": "<1 m",
+        "ID": "%3C1%20m",
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38762bb9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:%3C2%20m",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "<2 m",
+        "Description": "Accurate offshore wells.",
+        "Code": "<2 m",
+        "ID": "%3C2%20m",
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38762bb9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:%3C5%20m",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "<5 m",
+        "Description": "Modern onshore wells, positioned with GPS; traditional, inhomogeneous geodetic control network.Deepwater wells.",
+        "Code": "<5 m",
+        "ID": "%3C5%20m",
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38762bb9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:%3C10%20m",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "<10 m",
+        "Description": "Unambiguous CRS, with inhomogeneous geodetic control network, but uncertainty of applied transformation.Or for example a GPS surface tie of the rig, but wellhead coordinates on seabed have a lower accuracy. Or for example USBL at 2000 m water depth (~ 0.5% of depth).",
+        "Code": "<10 m",
+        "ID": "%3C10%20m",
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38762bb9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:%3C25%20m",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "<25 m",
+        "Description": "Unambiguous CRS, but uncertainty of applied transformation.Well locations digitized from a map scale 1:50,000.",
+        "Code": "<25 m",
+        "ID": "%3C25%20m",
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38762bb9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:%3C50%20m",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "<50 m",
+        "Description": "Well survey e.g. in past with less accurate methods, e.g., offshore radio positioning for an exploration well in 1970.Well locations digitized from a map scale 1:100,000.",
+        "Code": "<50 m",
+        "ID": "%3C50%20m",
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38762bb9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:%3C100%20m",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "<100 m",
+        "Description": "Legacy well surveyed with e.g. offshore radio positioning for an exploration well in 1970. Well locations digitized from a map scale 1:200,000.",
+        "Code": "<100 m",
+        "ID": "%3C100%20m",
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38762bb9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:%3C250%20m",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "<250 m",
+        "Description": "Well survey with less accurate methods, e.g., offshore radio positioning for an exploration well early 1970s (e.g. Decca Main Chain).Ambiguity in CRS.",
+        "Code": "<250 m",
+        "ID": "%3C250%20m",
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38762bb9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:%3C500%20m",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "<500 m",
+        "Description": "Ambiguity in CRSs, e.g. typical assigned to IHS data if not further confirmed.",
+        "Code": "<500 m",
+        "ID": "%3C500%20m",
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38762bb9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantitativeAccuracyBand:%3E500%20m",
+      "kind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": ">500 m",
+        "Description": "Applicable to coordinates of which accuracy and quality cannot be verified.",
+        "Code": ">500 m",
+        "ID": "%3E500%20m",
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38762bb9."
+      }
+    }
+  ]
+}

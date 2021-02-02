@@ -1,0 +1,57 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--VelocityDirectionType:Vertical",
+      "kind": "osdu:wks:reference-data--VelocityDirectionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Vertical",
+        "ID": "Vertical",
+        "Code": "Vertical",
+        "Source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VelocityDirectionType:Dip-Azimuth",
+      "kind": "osdu:wks:reference-data--VelocityDirectionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dip-Azimuth",
+        "ID": "Dip-Azimuth",
+        "Code": "Dip-Azimuth",
+        "Source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    }
+  ]
+}

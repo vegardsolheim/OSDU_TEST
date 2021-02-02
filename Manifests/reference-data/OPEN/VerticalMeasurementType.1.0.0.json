@@ -1,0 +1,453 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:Plug%20Back%20depth",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Plug Back depth",
+        "Description": "The depth of the point the well was plugged back to when setting the casing or completing the well. [Source:PPDM]",
+        "AttributionAuthority": "OSDU",
+        "ID": "Plug%20Back%20depth",
+        "Code": "Plug Back depth",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:Total%20Depth",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Total Depth",
+        "Description": "Total Depth",
+        "AttributionAuthority": "OSDU",
+        "ID": "Total%20Depth",
+        "Code": "Total Depth",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:Kelly%20Bushing",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Kelly Bushing",
+        "Description": "Position on along wellbore corresponding to rig's kelly bushing.",
+        "AttributionAuthority": "OSDU",
+        "ID": "Kelly%20Bushing",
+        "Code": "Kelly Bushing",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:Rotary%20Table",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rotary Table",
+        "Description": "Position on along wellbore corresponding to rig's rotary table.",
+        "AttributionAuthority": "OSDU",
+        "ID": "Rotary%20Table",
+        "Code": "Rotary Table",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:Drill%20Floor",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drill Floor",
+        "Description": "Position on along wellbore corresponding to rig's drill floor.",
+        "AttributionAuthority": "OSDU",
+        "ID": "Drill%20Floor",
+        "Code": "Drill Floor",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:Mudline",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mudline",
+        "Description": "Position on along wellbore corresponding to seabed.",
+        "AttributionAuthority": "OSDU",
+        "ID": "Mudline",
+        "Code": "Mudline",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:Mean%20Sea%20Level",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mean Sea Level",
+        "Description": "Position on along wellbore corresponding to mean local sea level.",
+        "AttributionAuthority": "OSDU",
+        "ID": "Mean%20Sea%20Level",
+        "Code": "Mean Sea Level",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:Lowest%20Astronomical%20Tide",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lowest Astronomical Tide",
+        "Description": "Position on along wellbore corresponding to average low tide sea level.",
+        "AttributionAuthority": "OSDU",
+        "ID": "Lowest%20Astronomical%20Tide",
+        "Code": "Lowest Astronomical Tide",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:Ground%20level",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ground level",
+        "Description": "Position on along wellbore corresponding to onshore surface of ground.",
+        "AttributionAuthority": "OSDU",
+        "ID": "Ground%20level",
+        "Code": "Ground level",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:Casing%20Flange",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Casing Flange",
+        "Description": "Position on along wellbore corresponding to well head's casing flange.",
+        "AttributionAuthority": "OSDU",
+        "ID": "Casing%20Flange",
+        "Code": "Casing Flange",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:Tubing%20Head",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tubing Head",
+        "Description": "Position on along wellbore corresponding to well head's tubing flange.",
+        "AttributionAuthority": "OSDU",
+        "ID": "Tubing%20Head",
+        "Code": "Tubing Head",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:Ellipsoid%20Surface",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ellipsoid Surface",
+        "Description": "Position on along wellbore corresponding to geodetic vertical origin.",
+        "AttributionAuthority": "OSDU",
+        "ID": "Ellipsoid%20Surface",
+        "Code": "Ellipsoid Surface",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:Fluid%20Contact%20Surface",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fluid Contact Surface",
+        "Description": "Position on along wellbore corresponding to top of fluid in wellbore.",
+        "AttributionAuthority": "OSDU",
+        "ID": "Fluid%20Contact%20Surface",
+        "Code": "Fluid Contact Surface",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:Kick%20Off%20Point",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Kick Off Point",
+        "Description": "Position on along wellbore corresponding to intersection with parent wellbore.",
+        "AttributionAuthority": "OSDU",
+        "ID": "Kick%20Off%20Point",
+        "Code": "Kick Off Point",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:Crown%20Valve",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Crown Valve",
+        "Description": "Also known as a swab valve. This is the uppermost valve on the vertical bore of the christmas tree above the flowing outlet, and is sometimes used as a reference point for wellbore measurements.",
+        "AttributionAuthority": "OSDU",
+        "ID": "Crown%20Valve",
+        "Code": "Crown Valve",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:Arbitrary%20Point",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Arbitrary Point",
+        "Description": "Position measured from an arbitrary point ",
+        "AttributionAuthority": "OSDU",
+        "ID": "Arbitrary%20Point",
+        "Code": "Arbitrary Point",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 0b4db59a."
+      }
+    }
+  ]
+}

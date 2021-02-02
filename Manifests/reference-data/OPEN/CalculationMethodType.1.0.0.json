@@ -1,0 +1,161 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--CalculationMethodType:Tangential",
+      "kind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tangential",
+        "ID": "Tangential",
+        "Code": "Tangential",
+        "Source": "Workbook Authoring/CalculationMethodType.1.0.0.xlsx; commit SHA 6faa74e1."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CalculationMethodType:Balanced%20Tangential",
+      "kind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Balanced Tangential",
+        "ID": "Balanced%20Tangential",
+        "Code": "Balanced Tangential",
+        "Source": "Workbook Authoring/CalculationMethodType.1.0.0.xlsx; commit SHA 6faa74e1."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CalculationMethodType:Mercury",
+      "kind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mercury",
+        "ID": "Mercury",
+        "Code": "Mercury",
+        "Source": "Workbook Authoring/CalculationMethodType.1.0.0.xlsx; commit SHA 6faa74e1."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CalculationMethodType:Angle%20-averaging",
+      "kind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Angle -averaging ",
+        "ID": "Angle%20-averaging",
+        "Code": "Angle -averaging ",
+        "Source": "Workbook Authoring/CalculationMethodType.1.0.0.xlsx; commit SHA 6faa74e1."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CalculationMethodType:Radius%20of%20Curvature",
+      "kind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Radius of Curvature",
+        "ID": "Radius%20of%20Curvature",
+        "Code": "Radius of Curvature",
+        "Source": "Workbook Authoring/CalculationMethodType.1.0.0.xlsx; commit SHA 6faa74e1."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CalculationMethodType:Minimum%20Curvature",
+      "kind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Minimum Curvature ",
+        "ID": "Minimum%20Curvature",
+        "Code": "Minimum Curvature ",
+        "Source": "Workbook Authoring/CalculationMethodType.1.0.0.xlsx; commit SHA 6faa74e1."
+      }
+    }
+  ]
+}

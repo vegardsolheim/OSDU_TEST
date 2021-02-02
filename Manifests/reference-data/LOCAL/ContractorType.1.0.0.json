@@ -1,0 +1,113 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ContractorType:Record",
+      "kind": "osdu:wks:reference-data--ContractorType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Recording",
+        "Description": "Performs data acquisition",
+        "Code": "Record",
+        "ID": "Record",
+        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ContractorType:LineClear",
+      "kind": "osdu:wks:reference-data--ContractorType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Line Clearing",
+        "Description": "Prepares onshore swath access",
+        "Code": "LineClear",
+        "ID": "LineClear",
+        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ContractorType:Position",
+      "kind": "osdu:wks:reference-data--ContractorType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Positioning",
+        "Description": "Establishes location of surface equipment",
+        "Code": "Position",
+        "ID": "Position",
+        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ContractorType:DataProc",
+      "kind": "osdu:wks:reference-data--ContractorType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Data Processing",
+        "Description": "Transforms data",
+        "Code": "DataProc",
+        "ID": "DataProc",
+        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65."
+      }
+    }
+  ]
+}

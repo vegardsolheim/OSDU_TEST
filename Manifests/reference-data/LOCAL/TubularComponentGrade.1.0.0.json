@@ -1,0 +1,3333 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%20C-276-125%2015Cr60Ni16Mo%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CRA C-276-125 15Cr60Ni16Mo, ISO 13680",
+        "ID": "CRA%20C-276-125%2015Cr60Ni16Mo%2C%20ISO%2013680",
+        "Code": "CRA C-276-125 15Cr60Ni16Mo, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%20C-276-140%2015Cr60Ni16Mo%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CRA C-276-140 15Cr60Ni16Mo, ISO 13680",
+        "ID": "CRA%20C-276-140%2015Cr60Ni16Mo%2C%20ISO%2013680",
+        "Code": "CRA C-276-140 15Cr60Ni16Mo, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:JFE%20HP1-13Cr-95%20%28Super13Cr4Ni1Mo%29",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "JFE HP1-13Cr-95 (Super13Cr4Ni1Mo)",
+        "ID": "JFE%20HP1-13Cr-95%20%28Super13Cr4Ni1Mo%29",
+        "Code": "JFE HP1-13Cr-95 (Super13Cr4Ni1Mo)",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:JFE%20HP1-13Cr-110%20%28Super13Cr4Ni1Mo%29",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "JFE HP1-13Cr-110 (Super13Cr4Ni1Mo)",
+        "ID": "JFE%20HP1-13Cr-110%20%28Super13Cr4Ni1Mo%29",
+        "Code": "JFE HP1-13Cr-110 (Super13Cr4Ni1Mo)",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM%2013CrM-110%20%28Super13Cr5Ni1Mo%29",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SM 13CrM-110 (Super13Cr5Ni1Mo)",
+        "ID": "SM%2013CrM-110%20%28Super13Cr5Ni1Mo%29",
+        "Code": "SM 13CrM-110 (Super13Cr5Ni1Mo)",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L360%20or%20X52%2C%20ISO%203183%2FAPI%205L",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L360 or X52, ISO 3183/API 5L",
+        "ID": "L360%20or%20X52%2C%20ISO%203183%2FAPI%205L",
+        "Code": "L360 or X52, ISO 3183/API 5L",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Coil%20X56C%2C%20API%205CP",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Coil X56C, API 5CP",
+        "ID": "Coil%20X56C%2C%20API%205CP",
+        "Code": "Coil X56C, API 5CP",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM%2013CrS-110%20%28Super13Cr5Ni2Mo%29",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SM 13CrS-110 (Super13Cr5Ni2Mo)",
+        "ID": "SM%2013CrS-110%20%28Super13Cr5Ni2Mo%29",
+        "Code": "SM 13CrS-110 (Super13Cr5Ni2Mo)",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:JFE%20HP2-13Cr-95%20%28Super13Cr5Ni2Mo%29",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "JFE HP2-13Cr-95 (Super13Cr5Ni2Mo)",
+        "ID": "JFE%20HP2-13Cr-95%20%28Super13Cr5Ni2Mo%29",
+        "Code": "JFE HP2-13Cr-95 (Super13Cr5Ni2Mo)",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:JFE%20HP2-13Cr-110%20%28Super13Cr5Ni2Mo%29",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "JFE HP2-13Cr-110 (Super13Cr5Ni2Mo)",
+        "ID": "JFE%20HP2-13Cr-110%20%28Super13Cr5Ni2Mo%29",
+        "Code": "JFE HP2-13Cr-110 (Super13Cr5Ni2Mo)",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM%2022Cr-125%20%28Dup22Cr5Ni3Mo%29",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SM 22Cr-125 (Dup22Cr5Ni3Mo)",
+        "ID": "SM%2022Cr-125%20%28Dup22Cr5Ni3Mo%29",
+        "Code": "SM 22Cr-125 (Dup22Cr5Ni3Mo)",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM%2025CrW-125%20%28Dup25Cr7Ni4Mo%29",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SM 25CrW-125 (Dup25Cr7Ni4Mo)",
+        "ID": "SM%2025CrW-125%20%28Dup25Cr7Ni4Mo%29",
+        "Code": "SM 25CrW-125 (Dup25Cr7Ni4Mo)",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Coil%20X60C%2C%20API%205CP",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Coil X60C, API 5CP",
+        "ID": "Coil%20X60C%2C%20API%205CP",
+        "Code": "Coil X60C, API 5CP",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Coil%20X65C%2C%20API%205CP",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Coil X65C, API 5CP",
+        "ID": "Coil%20X65C%2C%20API%205CP",
+        "Code": "Coil X65C, API 5CP",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L390%20or%20X56%2C%20ISO%203183%2FAPI%205L",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L390 or X56, ISO 3183/API 5L",
+        "ID": "L390%20or%20X56%2C%20ISO%203183%2FAPI%205L",
+        "Code": "L390 or X56, ISO 3183/API 5L",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:P110%2C%20ISO%2011960%2FAPI%205CT",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "P110, ISO 11960/API 5CT",
+        "ID": "P110%2C%20ISO%2011960%2FAPI%205CT",
+        "Code": "P110, ISO 11960/API 5CT",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L245%20or%20B%2C%20ISO%203183%2FAPI%205L",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L245 or B, ISO 3183/API 5L",
+        "ID": "L245%20or%20B%2C%20ISO%203183%2FAPI%205L",
+        "Code": "L245 or B, ISO 3183/API 5L",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L415%20or%20X60%2C%20ISO%203183%2FAPI%205L",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L415 or X60, ISO 3183/API 5L",
+        "ID": "L415%20or%20X60%2C%20ISO%203183%2FAPI%205L",
+        "Code": "L415 or X60, ISO 3183/API 5L",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L290%20or%20X42%2C%20ISO%203183%2FAPI%205L",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L290 or X42, ISO 3183/API 5L",
+        "ID": "L290%20or%20X42%2C%20ISO%203183%2FAPI%205L",
+        "Code": "L290 or X42, ISO 3183/API 5L",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:N80%20Type%20Q%2C%20ISO%2011960%2FAPI%205CT",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "N80 Type Q, ISO 11960/API 5CT",
+        "ID": "N80%20Type%20Q%2C%20ISO%2011960%2FAPI%205CT",
+        "Code": "N80 Type Q, ISO 11960/API 5CT",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L450%20or%20X65%2C%20ISO%203183%2FAPI%205L",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L450 or X65, ISO 3183/API 5L",
+        "ID": "L450%20or%20X65%2C%20ISO%203183%2FAPI%205L",
+        "Code": "L450 or X65, ISO 3183/API 5L",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L485%20or%20X80%2C%20ISO%203183%2FAPI%205L",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L485 or X80, ISO 3183/API 5L",
+        "ID": "L485%20or%20X80%2C%20ISO%203183%2FAPI%205L",
+        "Code": "L485 or X80, ISO 3183/API 5L",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Coil%20X70C%2C%20API%205CP",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Coil X70C, API 5CP",
+        "ID": "Coil%20X70C%2C%20API%205CP",
+        "Code": "Coil X70C, API 5CP",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%20Alloy%2028-125%2027Cr31Ni4Mo%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CRA Alloy 28-125 27Cr31Ni4Mo, ISO 13680",
+        "ID": "CRA%20Alloy%2028-125%2027Cr31Ni4Mo%2C%20ISO%2013680",
+        "Code": "CRA Alloy 28-125 27Cr31Ni4Mo, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM%202535-110%20%282535-110%2025Cr32Ni3Mo%29",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SM 2535-110 (2535-110 25Cr32Ni3Mo)",
+        "ID": "SM%202535-110%20%282535-110%2025Cr32Ni3Mo%29",
+        "Code": "SM 2535-110 (2535-110 25Cr32Ni3Mo)",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup25Cr7Ni3Mo-125%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dup25Cr7Ni3Mo-125, ISO 13680",
+        "ID": "Dup25Cr7Ni3Mo-125%2C%20ISO%2013680",
+        "Code": "Dup25Cr7Ni3Mo-125, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup25Cr7Ni4Mo-110%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dup25Cr7Ni4Mo-110, ISO 13680",
+        "ID": "Dup25Cr7Ni4Mo-110%2C%20ISO%2013680",
+        "Code": "Dup25Cr7Ni4Mo-110, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup25Cr7Ni4Mo-125%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dup25Cr7Ni4Mo-125, ISO 13680",
+        "ID": "Dup25Cr7Ni4Mo-125%2C%20ISO%2013680",
+        "Code": "Dup25Cr7Ni4Mo-125, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup25Cr7Ni4Mo-140%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dup25Cr7Ni4Mo-140, ISO 13680",
+        "ID": "Dup25Cr7Ni4Mo-140%2C%20ISO%2013680",
+        "Code": "Dup25Cr7Ni4Mo-140, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup26Cr6Ni3Mo-110%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dup26Cr6Ni3Mo-110, ISO 13680",
+        "ID": "Dup26Cr6Ni3Mo-110%2C%20ISO%2013680",
+        "Code": "Dup26Cr6Ni3Mo-110, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:C75%2C%20ISO%2011960%2FAPI%205CT%20Custom",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "C75, ISO 11960/API 5CT Custom",
+        "ID": "C75%2C%20ISO%2011960%2FAPI%205CT%20Custom",
+        "Code": "C75, ISO 11960/API 5CT Custom",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L80%209Cr%2C%20ISO%2011960%2FAPI%205CT",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L80 9Cr, ISO 11960/API 5CT",
+        "ID": "L80%209Cr%2C%20ISO%2011960%2FAPI%205CT",
+        "Code": "L80 9Cr, ISO 11960/API 5CT",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup26Cr6Ni3Mo-125%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dup26Cr6Ni3Mo-125, ISO 13680",
+        "ID": "Dup26Cr6Ni3Mo-125%2C%20ISO%2013680",
+        "Code": "Dup26Cr6Ni3Mo-125, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM%202535-125%20%28CRA%202535-125%2025Cr32Ni3Mo%29",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SM 2535-125 (CRA 2535-125 25Cr32Ni3Mo)",
+        "ID": "SM%202535-125%20%28CRA%202535-125%2025Cr32Ni3Mo%29",
+        "Code": "SM 2535-125 (CRA 2535-125 25Cr32Ni3Mo)",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM%202242-125%20%28CRA%20825-125%2021Cr42Ni3Mo%29",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SM 2242-125 (CRA 825-125 21Cr42Ni3Mo)",
+        "ID": "SM%202242-125%20%28CRA%20825-125%2021Cr42Ni3Mo%29",
+        "Code": "SM 2242-125 (CRA 825-125 21Cr42Ni3Mo)",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:15-15LC%20Gr100%2C%20API%207%20%28Non-Mag%20SS%29%20Custom",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "15-15LC Gr100, API 7 (Non-Mag SS) Custom",
+        "ID": "15-15LC%20Gr100%2C%20API%207%20%28Non-Mag%20SS%29%20Custom",
+        "Code": "15-15LC Gr100, API 7 (Non-Mag SS) Custom",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:X-95%2C%20ISO%2011961%2FAPI%205D%2F7",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "X-95, ISO 11961/API 5D/7",
+        "ID": "X-95%2C%20ISO%2011961%2FAPI%205D%2F7",
+        "Code": "X-95, ISO 11961/API 5D/7",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:R95%2C%20ISO%2011960%2FAPI%205CT",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "R95, ISO 11960/API 5CT",
+        "ID": "R95%2C%20ISO%2011960%2FAPI%205CT",
+        "Code": "R95, ISO 11960/API 5CT",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Tool%20Joint-120%2C%20ISO%2011961%2FAPI%205D%2F7",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tool Joint-120, ISO 11961/API 5D/7",
+        "ID": "Tool%20Joint-120%2C%20ISO%2011961%2FAPI%205D%2F7",
+        "Code": "Tool Joint-120, ISO 11961/API 5D/7",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L485%20or%20X70%2C%20ISO%203183%2FAPI%205L",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L485 or X70, ISO 3183/API 5L",
+        "ID": "L485%20or%20X70%2C%20ISO%203183%2FAPI%205L",
+        "Code": "L485 or X70, ISO 3183/API 5L",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:C90%2C%20ISO%2011960%2FAPI%205CT",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "C90, ISO 11960/API 5CT",
+        "ID": "C90%2C%20ISO%2011960%2FAPI%205CT",
+        "Code": "C90, ISO 11960/API 5CT",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:C95%2C%20ISO%2011960%2FAPI%205CT",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "C95, ISO 11960/API 5CT",
+        "ID": "C95%2C%20ISO%2011960%2FAPI%205CT",
+        "Code": "C95, ISO 11960/API 5CT",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:H40%2C%20ISO%2011960%2FAPI%205CT",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "H40, ISO 11960/API 5CT",
+        "ID": "H40%2C%20ISO%2011960%2FAPI%205CT",
+        "Code": "H40, ISO 11960/API 5CT",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:J55%2C%20ISO%2011960%2FAPI%205CT",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "J55, ISO 11960/API 5CT",
+        "ID": "J55%2C%20ISO%2011960%2FAPI%205CT",
+        "Code": "J55, ISO 11960/API 5CT",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:P105%2C%20ISO%2011960%2FAPI%205CT%20Custom",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "P105, ISO 11960/API 5CT Custom",
+        "ID": "P105%2C%20ISO%2011960%2FAPI%205CT%20Custom",
+        "Code": "P105, ISO 11960/API 5CT Custom",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:C105%2C%20ISO%2011960%2FAPI%205CT%20Custom",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "C105, ISO 11960/API 5CT Custom",
+        "ID": "C105%2C%20ISO%2011960%2FAPI%205CT%20Custom",
+        "Code": "C105, ISO 11960/API 5CT Custom",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:4145%20Gr120%2C%20AISI%2F%20ASTM%20%20A29",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "4145 Gr120, AISI/ ASTM  A29",
+        "ID": "4145%20Gr120%2C%20AISI%2F%20ASTM%20%20A29",
+        "Code": "4145 Gr120, AISI/ ASTM  A29",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:13Cr1Ni-80%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "13Cr1Ni-80, ISO 13680",
+        "ID": "13Cr1Ni-80%2C%20ISO%2013680",
+        "Code": "13Cr1Ni-80, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:13Cr1Ni-95%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "13Cr1Ni-95, ISO 13680",
+        "ID": "13Cr1Ni-95%2C%20ISO%2013680",
+        "Code": "13Cr1Ni-95, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:13Cr1Ni-110%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "13Cr1Ni-110, ISO 13680",
+        "ID": "13Cr1Ni-110%2C%20ISO%2013680",
+        "Code": "13Cr1Ni-110, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr4Ni1Mo-80%2C%20ISO%2013680%20Custom",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Super13Cr4Ni1Mo-80, ISO 13680 Custom",
+        "ID": "Super13Cr4Ni1Mo-80%2C%20ISO%2013680%20Custom",
+        "Code": "Super13Cr4Ni1Mo-80, ISO 13680 Custom",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni2Mo-80%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Super13Cr5Ni2Mo-80, ISO 13680",
+        "ID": "Super13Cr5Ni2Mo-80%2C%20ISO%2013680",
+        "Code": "Super13Cr5Ni2Mo-80, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni2Mo-90%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Super13Cr5Ni2Mo-90, ISO 13680",
+        "ID": "Super13Cr5Ni2Mo-90%2C%20ISO%2013680",
+        "Code": "Super13Cr5Ni2Mo-90, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni2Mo-95%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Super13Cr5Ni2Mo-95, ISO 13680",
+        "ID": "Super13Cr5Ni2Mo-95%2C%20ISO%2013680",
+        "Code": "Super13Cr5Ni2Mo-95, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni2Mo-110%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Super13Cr5Ni2Mo-110, ISO 13680",
+        "ID": "Super13Cr5Ni2Mo-110%2C%20ISO%2013680",
+        "Code": "Super13Cr5Ni2Mo-110, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni3Mo-125%2C%20ISO%2013680%20Custom",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Super13Cr5Ni3Mo-125, ISO 13680 Custom",
+        "ID": "Super13Cr5Ni3Mo-125%2C%20ISO%2013680%20Custom",
+        "Code": "Super13Cr5Ni3Mo-125, ISO 13680 Custom",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup25Cr7Ni3Mo-110%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dup25Cr7Ni3Mo-110, ISO 13680",
+        "ID": "Dup25Cr7Ni3Mo-110%2C%20ISO%2013680",
+        "Code": "Dup25Cr7Ni3Mo-110, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%202535-110%2025Cr32Ni3Mo%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CRA 2535-110 25Cr32Ni3Mo, ISO 13680",
+        "ID": "CRA%202535-110%2025Cr32Ni3Mo%2C%20ISO%2013680",
+        "Code": "CRA 2535-110 25Cr32Ni3Mo, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%202550-125%2025Cr50Ni6Mo%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CRA 2550-125 25Cr50Ni6Mo, ISO 13680",
+        "ID": "CRA%202550-125%2025Cr50Ni6Mo%2C%20ISO%2013680",
+        "Code": "CRA 2550-125 25Cr50Ni6Mo, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%202550-130%2025Cr50Ni6Mo%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CRA 2550-130 25Cr50Ni6Mo, ISO 13680",
+        "ID": "CRA%202550-130%2025Cr50Ni6Mo%2C%20ISO%2013680",
+        "Code": "CRA 2550-130 25Cr50Ni6Mo, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%202550-140%2025Cr50Ni6Mo%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CRA 2550-140 25Cr50Ni6Mo, ISO 13680",
+        "ID": "CRA%202550-140%2025Cr50Ni6Mo%2C%20ISO%2013680",
+        "Code": "CRA 2550-140 25Cr50Ni6Mo, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%20G3-125%2022Cr50Ni7Mo%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CRA G3-125 22Cr50Ni7Mo, ISO 13680",
+        "ID": "CRA%20G3-125%2022Cr50Ni7Mo%2C%20ISO%2013680",
+        "Code": "CRA G3-125 22Cr50Ni7Mo, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%20G3-140%2022Cr50Ni7Mo%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CRA G3-140 22Cr50Ni7Mo, ISO 13680",
+        "ID": "CRA%20G3-140%2022Cr50Ni7Mo%2C%20ISO%2013680",
+        "Code": "CRA G3-140 22Cr50Ni7Mo, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Drill%20Collars-100%2C%20API%207%20%28Steel%29",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drill Collars-100, API 7 (Steel)",
+        "ID": "Drill%20Collars-100%2C%20API%207%20%28Steel%29",
+        "Code": "Drill Collars-100, API 7 (Steel)",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Drill%20Collars-110%2C%20API%207%20%28Steel%29",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drill Collars-110, API 7 (Steel)",
+        "ID": "Drill%20Collars-110%2C%20API%207%20%28Steel%29",
+        "Code": "Drill Collars-110, API 7 (Steel)",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM%202731-110%20%28CRA%20Alloy%2028-110%2027Cr31Ni4Mo%29",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SM 2731-110 (CRA Alloy 28-110 27Cr31Ni4Mo)",
+        "ID": "SM%202731-110%20%28CRA%20Alloy%2028-110%2027Cr31Ni4Mo%29",
+        "Code": "SM 2731-110 (CRA Alloy 28-110 27Cr31Ni4Mo)",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%20Alloy%2028-110%2027Cr31Ni4Mo%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CRA Alloy 28-110 27Cr31Ni4Mo, ISO 13680",
+        "ID": "CRA%20Alloy%2028-110%2027Cr31Ni4Mo%2C%20ISO%2013680",
+        "Code": "CRA Alloy 28-110 27Cr31Ni4Mo, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:C100%2C%20ISO%2011960%2FAPI%205CT%20Custom",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "C100, ISO 11960/API 5CT Custom",
+        "ID": "C100%2C%20ISO%2011960%2FAPI%205CT%20Custom",
+        "Code": "C100, ISO 11960/API 5CT Custom",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Coil%20X80C%2C%20API%205CP",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Coil X80C, API 5CP",
+        "ID": "Coil%20X80C%2C%20API%205CP",
+        "Code": "Coil X80C, API 5CP",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:S-135%2C%20ISO%2011961%2FAPI%205D%2F7",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "S-135, ISO 11961/API 5D/7",
+        "ID": "S-135%2C%20ISO%2011961%2FAPI%205D%2F7",
+        "Code": "S-135, ISO 11961/API 5D/7",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Coil%20X90C%2C%20API%205CP",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Coil X90C, API 5CP",
+        "ID": "Coil%20X90C%2C%20API%205CP",
+        "Code": "Coil X90C, API 5CP",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L80%2013Cr%2C%20ISO%2011960%2FAPI%205CT",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L80 13Cr, ISO 11960/API 5CT",
+        "ID": "L80%2013Cr%2C%20ISO%2011960%2FAPI%205CT",
+        "Code": "L80 13Cr, ISO 11960/API 5CT",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:13Cr%20Gr80%20S42000%2C%20ISO%2013680%20Custom",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "13Cr Gr80 S42000, ISO 13680 Custom",
+        "ID": "13Cr%20Gr80%20S42000%2C%20ISO%2013680%20Custom",
+        "Code": "13Cr Gr80 S42000, ISO 13680 Custom",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:13Cr%20Gr85%20S42000%2C%20ISO%2013680%20Custom",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "13Cr Gr85 S42000, ISO 13680 Custom",
+        "ID": "13Cr%20Gr85%20S42000%2C%20ISO%2013680%20Custom",
+        "Code": "13Cr Gr85 S42000, ISO 13680 Custom",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:13Cr%20Gr95%20S42000%2C%20ISO%2013680%20Custom",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "13Cr Gr95 S42000, ISO 13680 Custom",
+        "ID": "13Cr%20Gr95%20S42000%2C%20ISO%2013680%20Custom",
+        "Code": "13Cr Gr95 S42000, ISO 13680 Custom",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%202535-125%2025Cr32Ni3Mo%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CRA 2535-125 25Cr32Ni3Mo, ISO 13680",
+        "ID": "CRA%202535-125%2025Cr32Ni3Mo%2C%20ISO%2013680",
+        "Code": "CRA 2535-125 25Cr32Ni3Mo, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%20825-125%2021Cr42Ni3Mo%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CRA 825-125 21Cr42Ni3Mo, ISO 13680",
+        "ID": "CRA%20825-125%2021Cr42Ni3Mo%2C%20ISO%2013680",
+        "Code": "CRA 825-125 21Cr42Ni3Mo, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup22Cr5Ni3Mo-110%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dup22Cr5Ni3Mo-110, ISO 13680",
+        "ID": "Dup22Cr5Ni3Mo-110%2C%20ISO%2013680",
+        "Code": "Dup22Cr5Ni3Mo-110, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup22Cr5Ni3Mo-125%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dup22Cr5Ni3Mo-125, ISO 13680",
+        "ID": "Dup22Cr5Ni3Mo-125%2C%20ISO%2013680",
+        "Code": "Dup22Cr5Ni3Mo-125, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup22Cr5Ni3Mo-140%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dup22Cr5Ni3Mo-140, ISO 13680",
+        "ID": "Dup22Cr5Ni3Mo-140%2C%20ISO%2013680",
+        "Code": "Dup22Cr5Ni3Mo-140, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr4Ni1Mo-110%2C%20ISO%2013680%20Custom",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Super13Cr4Ni1Mo-110, ISO 13680 Custom",
+        "ID": "Super13Cr4Ni1Mo-110%2C%20ISO%2013680%20Custom",
+        "Code": "Super13Cr4Ni1Mo-110, ISO 13680 Custom",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr4Ni1Mo-95%2C%20ISO%2013680%20Custom",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Super13Cr4Ni1Mo-95, ISO 13680 Custom",
+        "ID": "Super13Cr4Ni1Mo-95%2C%20ISO%2013680%20Custom",
+        "Code": "Super13Cr4Ni1Mo-95, ISO 13680 Custom",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni1Mo-110%2C%20ISO%2013680%20Custom",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Super13Cr5Ni1Mo-110, ISO 13680 Custom",
+        "ID": "Super13Cr5Ni1Mo-110%2C%20ISO%2013680%20Custom",
+        "Code": "Super13Cr5Ni1Mo-110, ISO 13680 Custom",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni1Mo-80%2C%20ISO%2013680%20Custom",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Super13Cr5Ni1Mo-80, ISO 13680 Custom",
+        "ID": "Super13Cr5Ni1Mo-80%2C%20ISO%2013680%20Custom",
+        "Code": "Super13Cr5Ni1Mo-80, ISO 13680 Custom",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni1Mo-95%2C%20ISO%2013680%20Custom",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Super13Cr5Ni1Mo-95, ISO 13680 Custom",
+        "ID": "Super13Cr5Ni1Mo-95%2C%20ISO%2013680%20Custom",
+        "Code": "Super13Cr5Ni1Mo-95, ISO 13680 Custom",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Alloy%2025%20Gr100%2C%20API%207%20%28Non-Mag%20BeCu%29%20Custom",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Alloy 25 Gr100, API 7 (Non-Mag BeCu) Custom",
+        "ID": "Alloy%2025%20Gr100%2C%20API%207%20%28Non-Mag%20BeCu%29%20Custom",
+        "Code": "Alloy 25 Gr100, API 7 (Non-Mag BeCu) Custom",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Alloy%2025%20Gr110%2C%20API%207%20%28Non-Mag%20BeCu%29%20Custom",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Alloy 25 Gr110, API 7 (Non-Mag BeCu) Custom",
+        "ID": "Alloy%2025%20Gr110%2C%20API%207%20%28Non-Mag%20BeCu%29%20Custom",
+        "Code": "Alloy 25 Gr110, API 7 (Non-Mag BeCu) Custom",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%202035-110%2022Cr35Ni4Mo%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CRA 2035-110 22Cr35Ni4Mo, ISO 13680",
+        "ID": "CRA%202035-110%2022Cr35Ni4Mo%2C%20ISO%2013680",
+        "Code": "CRA 2035-110 22Cr35Ni4Mo, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%202035-125%2022Cr35Ni4Mo%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CRA 2035-125 22Cr35Ni4Mo, ISO 13680",
+        "ID": "CRA%202035-125%2022Cr35Ni4Mo%2C%20ISO%2013680",
+        "Code": "CRA 2035-125 22Cr35Ni4Mo, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%202035-140%2022Cr35Ni4Mo%2C%20ISO%2013680",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CRA 2035-140 22Cr35Ni4Mo, ISO 13680",
+        "ID": "CRA%202035-140%2022Cr35Ni4Mo%2C%20ISO%2013680",
+        "Code": "CRA 2035-140 22Cr35Ni4Mo, ISO 13680",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L80%201Cr%2C%20ISO%2011960%2FAPI%205CT%20Custom",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L80 1Cr, ISO 11960/API 5CT Custom",
+        "ID": "L80%201Cr%2C%20ISO%2011960%2FAPI%205CT%20Custom",
+        "Code": "L80 1Cr, ISO 11960/API 5CT Custom",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:C110%2C%20ISO%2011960%2FAPI%205CT",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "C110, ISO 11960/API 5CT",
+        "ID": "C110%2C%20ISO%2011960%2FAPI%205CT",
+        "Code": "C110, ISO 11960/API 5CT",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:K55%2C%20ISO%2011960%2FAPI%205CT",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "K55, ISO 11960/API 5CT",
+        "ID": "K55%2C%20ISO%2011960%2FAPI%205CT",
+        "Code": "K55, ISO 11960/API 5CT",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L80%2C%20ISO%2011960%2FAPI%205CT",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L80, ISO 11960/API 5CT",
+        "ID": "L80%2C%20ISO%2011960%2FAPI%205CT",
+        "Code": "L80, ISO 11960/API 5CT",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:N80%2C%20ISO%2011960%2FAPI%205CT",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "N80, ISO 11960/API 5CT",
+        "ID": "N80%2C%20ISO%2011960%2FAPI%205CT",
+        "Code": "N80, ISO 11960/API 5CT",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Q125%2C%20ISO%2011960%2FAPI%205CT",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Q125, ISO 11960/API 5CT",
+        "ID": "Q125%2C%20ISO%2011960%2FAPI%205CT",
+        "Code": "Q125, ISO 11960/API 5CT",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:T95%2C%20ISO%2011960%2FAPI%205CT",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "T95, ISO 11960/API 5CT",
+        "ID": "T95%2C%20ISO%2011960%2FAPI%205CT",
+        "Code": "T95, ISO 11960/API 5CT",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:4145%20Gr100%2C%20AISI%2F%20ASTM%20%20A29",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "4145 Gr100, AISI/ ASTM  A29",
+        "ID": "4145%20Gr100%2C%20AISI%2F%20ASTM%20%20A29",
+        "Code": "4145 Gr100, AISI/ ASTM  A29",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:ASTM%20A106%20GrB%2C%20ASTM%20A106",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ASTM A106 GrB, ASTM A106",
+        "ID": "ASTM%20A106%20GrB%2C%20ASTM%20A106",
+        "Code": "ASTM A106 GrB, ASTM A106",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:E-75%2C%20ISO%2011961%2FAPI%205D%2F7",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "E-75, ISO 11961/API 5D/7",
+        "ID": "E-75%2C%20ISO%2011961%2FAPI%205D%2F7",
+        "Code": "E-75, ISO 11961/API 5D/7",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:G-105%2C%20ISO%2011961%2FAPI%205D%2F7",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "G-105, ISO 11961/API 5D/7",
+        "ID": "G-105%2C%20ISO%2011961%2FAPI%205D%2F7",
+        "Code": "G-105, ISO 11961/API 5D/7",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:1340%20Gr55%2C%20AISI%2F%20ASTM%20%20A29",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "1340 Gr55, AISI/ ASTM  A29",
+        "ID": "1340%20Gr55%2C%20AISI%2F%20ASTM%20%20A29",
+        "Code": "1340 Gr55, AISI/ ASTM  A29",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:15-15LC%20Gr110%2C%20API%207%20%28Non-Mag%20SS%29%20Custom",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "15-15LC Gr110, API 7 (Non-Mag SS) Custom",
+        "ID": "15-15LC%20Gr110%2C%20API%207%20%28Non-Mag%20SS%29%20Custom",
+        "Code": "15-15LC Gr110, API 7 (Non-Mag SS) Custom",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:4145%20Gr110%2C%20AISI%2F%20ASTM%20%20A29",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "4145 Gr110, AISI/ ASTM  A29",
+        "ID": "4145%20Gr110%2C%20AISI%2F%20ASTM%20%20A29",
+        "Code": "4145 Gr110, AISI/ ASTM  A29",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:M65%2C%20ISO%2011960%2FAPI%205CT",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "M65, ISO 11960/API 5CT",
+        "ID": "M65%2C%20ISO%2011960%2FAPI%205CT",
+        "Code": "M65, ISO 11960/API 5CT",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Coil%20X52C%2C%20API%205CP",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Coil X52C, API 5CP",
+        "ID": "Coil%20X52C%2C%20API%205CP",
+        "Code": "Coil X52C, API 5CP",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L320%20or%20X46%2C%20ISO%203183%2FAPI%205L",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L320 or X46, ISO 3183/API 5L",
+        "ID": "L320%20or%20X46%2C%20ISO%203183%2FAPI%205L",
+        "Code": "L320 or X46, ISO 3183/API 5L",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS-1%20CS",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WS-1 CS",
+        "ID": "WS-1%20CS",
+        "Code": "WS-1 CS",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS-2%2013Cr",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WS-2 13Cr",
+        "ID": "WS-2%2013Cr",
+        "Code": "WS-2 13Cr",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS-3%209Cr1Mo",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WS-3 9Cr1Mo",
+        "ID": "WS-3%209Cr1Mo",
+        "Code": "WS-3 9Cr1Mo",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS-4%20SST",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WS-4 SST",
+        "ID": "WS-4%20SST",
+        "Code": "WS-4 SST",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS-5%20718",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WS-5 718",
+        "ID": "WS-5%20718",
+        "Code": "WS-5 718",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS-6%20925",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WS-6 925",
+        "ID": "WS-6%20925",
+        "Code": "WS-6 925",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS-7%2017-4%20PH",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WS-7 17-4 PH",
+        "ID": "WS-7%2017-4%20PH",
+        "Code": "WS-7 17-4 PH",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS-8%204140",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WS-8 4140",
+        "ID": "WS-8%204140",
+        "Code": "WS-8 4140",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS-9%2042Cr4Mo",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WS-9 42Cr4Mo",
+        "ID": "WS-9%2042Cr4Mo",
+        "Code": "WS-9 42Cr4Mo",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM%202731-125%20%28CRA%20Alloy%2028-125%2027Cr31Ni4Mo%29",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SM 2731-125 (CRA Alloy 28-125 27Cr31Ni4Mo)",
+        "ID": "SM%202731-125%20%28CRA%20Alloy%2028-125%2027Cr31Ni4Mo%29",
+        "Code": "SM 2731-125 (CRA Alloy 28-125 27Cr31Ni4Mo)",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:V-150",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "V-150",
+        "ID": "V-150",
+        "Code": "V-150",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:UD-165",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "UD-165",
+        "ID": "UD-165",
+        "Code": "UD-165",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM-110XS%2C%20ISO%2013679%3A%20CALIV",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SM-110XS, ISO 13679: CALIV",
+        "ID": "SM-110XS%2C%20ISO%2013679%3A%20CALIV",
+        "Code": "SM-110XS, ISO 13679: CALIV",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM-130CY%2C%20ISO%2013679%3A%20CALIV",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SM-130CY, ISO 13679: CALIV",
+        "ID": "SM-130CY%2C%20ISO%2013679%3A%20CALIV",
+        "Code": "SM-130CY, ISO 13679: CALIV",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:VM110SS",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "VM110SS",
+        "ID": "VM110SS",
+        "Code": "VM110SS",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM%20125-TT",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SM 125-TT",
+        "ID": "SM%20125-TT",
+        "Code": "SM 125-TT",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:VM95SS",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "VM95SS",
+        "ID": "VM95SS",
+        "Code": "VM95SS",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:4140-110",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "4140-110",
+        "ID": "4140-110",
+        "Code": "4140-110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:VM140-CY",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "VM140-CY",
+        "ID": "VM140-CY",
+        "Code": "VM140-CY",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:VM125%20HC",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "VM125 HC",
+        "ID": "VM125%20HC",
+        "Code": "VM125 HC",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:EX-80",
+      "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EX-80",
+        "ID": "EX-80",
+        "Code": "EX-80",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+      }
+    }
+  ]
+}

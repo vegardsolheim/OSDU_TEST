@@ -1,0 +1,86 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:MD",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementPath:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Measured Depth",
+        "Description": "Measurement follows the route taken by the channel being measured and therefore represents the distance travelled",
+        "Code": "MD",
+        "ID": "MD",
+        "Source": "Workbook Authoring/VerticalMeasurementPath.1.0.0.xlsx; commit SHA 38762bb9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:TVD",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementPath:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "True Vertical Depth",
+        "Description": "Measurement is in the negative vertical direction and therefore represents a depth, measured from an equivalent point at the reference data directly in line vertically with the measurement location at depth.",
+        "Code": "TVD",
+        "ID": "TVD",
+        "Source": "Workbook Authoring/VerticalMeasurementPath.1.0.0.xlsx; commit SHA 38762bb9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:ELEV",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementPath:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Elevation",
+        "Description": "Measurement is in the positive vertical direction and therefore represents an elevation",
+        "Code": "ELEV",
+        "ID": "ELEV",
+        "Source": "Workbook Authoring/VerticalMeasurementPath.1.0.0.xlsx; commit SHA 38762bb9."
+      }
+    }
+  ]
+}

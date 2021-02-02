@@ -1,0 +1,173 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtificialLiftType:NoArtificialLift",
+      "kind": "osdu:wks:reference-data--ArtificialLiftType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "No artificial lift",
+        "Code": "NoArtificialLift",
+        "AttributionAuthority": "OSDU",
+        "ID": "NoArtificialLift",
+        "Source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtificialLiftType:OtherLiftType",
+      "kind": "osdu:wks:reference-data--ArtificialLiftType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Other lift type",
+        "Code": "OtherLiftType",
+        "AttributionAuthority": "OSDU",
+        "ID": "OtherLiftType",
+        "Source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtificialLiftType:GasLift",
+      "kind": "osdu:wks:reference-data--ArtificialLiftType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas lift",
+        "Code": "GasLift",
+        "AttributionAuthority": "OSDU",
+        "ID": "GasLift",
+        "Source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtificialLiftType:ElectricalSubmersiblePump",
+      "kind": "osdu:wks:reference-data--ArtificialLiftType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Electrical submersible pump",
+        "NameAlias": [
+          {
+            "AliasName": "ESP",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Acronym:"
+          }
+        ],
+        "Code": "ElectricalSubmersiblePump",
+        "AttributionAuthority": "OSDU",
+        "ID": "ElectricalSubmersiblePump",
+        "Source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtificialLiftType:BeamPump",
+      "kind": "osdu:wks:reference-data--ArtificialLiftType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Beam pump",
+        "Code": "BeamPump",
+        "AttributionAuthority": "OSDU",
+        "ID": "BeamPump",
+        "Source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtificialLiftType:PCP",
+      "kind": "osdu:wks:reference-data--ArtificialLiftType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PCP",
+        "Code": "PCP",
+        "AttributionAuthority": "OSDU",
+        "ID": "PCP",
+        "Source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 119dd653."
+      }
+    }
+  ]
+}
