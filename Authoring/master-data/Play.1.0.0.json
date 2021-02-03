@@ -1,38 +1,56 @@
 {
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/Play.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Play",
   "description": "A named area that likely contains a combination of certain geological factors making it prospective for mineral exploration. It is often considered to be a set of prospects with a common set of characteristics.",
   "type": "object",
-  "properties": {
-    "PlayID": {
-      "description": "System generated unique identifier for a Play.",
-      "type": "string"
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
     },
-    "PlayName": {
-      "description": "Preferred name for a Play.",
-      "type": "string"
-    },
-    "PlayNameAlias": {
-      "description": "Set of alternative names for a Play.",
-      "type": "array",
-      "items": {
-        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
+    {
+      "type": "object",
+      "properties": {
+        "PlayID": {
+          "type": "string",
+          "title": "Play ID",
+          "description": "System generated unique identifier for a Play."
+        },
+        "PlayName": {
+          "type": "string",
+          "description": "Preferred name for a Play."
+        },
+        "PlayNameAliases": {
+          "type": "array",
+          "description": "Set of alternative names for a Play.",
+          "items": {
+            "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
+          }
+        },
+        "PlayDescription": {
+          "type": "string",
+          "description": "Textual description about a Play."
+        },
+        "EffectiveDate": {
+          "type": "string",
+          "description": "Date when a Play goes into effect.",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime"
+        },
+        "TerminationDate": {
+          "type": "string",
+          "description": "Date when a Play is no longer in effect.",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime"
+        },
+        "PlayTypeID": {
+          "type": "string",
+          "title": "Play Type ID",
+          "description": "The type of play as defined in PlayType.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PlayType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
       }
-    },
-    "PlayDescription": {
-      "description": "Textual description about a Play.",
-      "type": "string"
-    },
-    "EffectiveDate": {
-      "description": "Date when a Play goes into effect.",
-      "type": "string",
-      "format": "date-time"
-    },
-    "TerminationDate": {
-      "description": "Date when a Play is no longer in effect.",
-      "type": "string",
-      "format": "date-time"
     }
-  }
+  ]
 }

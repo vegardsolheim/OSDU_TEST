@@ -4,32 +4,45 @@ skinparam class {
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
     BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<Survey>> LightSkyBlue
+    BackgroundColor<<Dataset>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
 package "Manifest.1.0.0 Entity" <<rectangle>>
 {
-   class "Manifest" <<manifest>>
+class "Manifest" <<manifest>>
    note top of "Manifest" : Class evaluated\nin this E-R diagram
-   abstract class "AbstractAnyRecordReferenceData" <<abstract>>
+   class "GenericReferenceData" <<manifest>>
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
    abstract class "AbstractMetaItem" <<abstract>>
-   "AbstractAnyRecordReferenceData" *-- "1" "AbstractAccessControlList" : "acl"
-   "AbstractAnyRecordReferenceData" *-- "1" "AbstractLegalTags" : "legal"
-   abstract class "AbstractAnyRecordMasterData" <<abstract>>
+   abstract class "AbstractCommonResources" <<abstract>>
+   "GenericReferenceData" *-- "1" "AbstractAccessControlList" : "acl"
+   "GenericReferenceData" *-- "1" "AbstractLegalTags" : "legal"
+   "GenericReferenceData" *-- "1" "AbstractCommonResources" : "allOf"
+   class "GenericMasterData" <<manifest>>
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
    abstract class "AbstractMetaItem" <<abstract>>
-   "AbstractAnyRecordMasterData" *-- "1" "AbstractAccessControlList" : "acl"
-   "AbstractAnyRecordMasterData" *-- "1" "AbstractLegalTags" : "legal"
-   abstract class "AbstractAnyRecordWorkProduct" <<abstract>>
+   abstract class "AbstractCommonResources" <<abstract>>
+   "GenericMasterData" *-- "1" "AbstractAccessControlList" : "acl"
+   "GenericMasterData" *-- "1" "AbstractLegalTags" : "legal"
+   "GenericMasterData" *-- "1" "AbstractCommonResources" : "allOf"
+   class "GenericWorkProduct" <<manifest>>
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
    abstract class "AbstractMetaItem" <<abstract>>
+   abstract class "AbstractCommonResources" <<abstract>>
    abstract class "AbstractSpatialLocation" <<abstract>>
    abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
    class "CoordinateReferenceSystem" <<reference-data>>
@@ -55,38 +68,45 @@ package "Manifest.1.0.0 Entity" <<rectangle>>
    "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
    "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "AsIngestedCoordinates"
    "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   "AbstractAnyRecordWorkProduct" *-- "1" "AbstractAccessControlList" : "acl"
-   "AbstractAnyRecordWorkProduct" *-- "1" "AbstractLegalTags" : "legal"
-   "AbstractAnyRecordWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
-   "AbstractAnyRecordWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+   "GenericWorkProduct" *-- "1" "AbstractAccessControlList" : "acl"
+   "GenericWorkProduct" *-- "1" "AbstractLegalTags" : "legal"
+   "GenericWorkProduct" *-- "1" "AbstractCommonResources" : "allOf"
+   "GenericWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+   "GenericWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
    class "any-group-type/AnyObject" <<any-group-type>>
-   "AbstractAnyRecordWorkProduct" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
-   abstract class "AbstractAnyRecordWorkProductComponent" <<abstract>>
+   "GenericWorkProduct" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
+   class "GenericWorkProductComponent" <<manifest>>
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
    abstract class "AbstractMetaItem" <<abstract>>
-   "AbstractAnyRecordWorkProductComponent" *-- "1" "AbstractAccessControlList" : "acl"
-   "AbstractAnyRecordWorkProductComponent" *-- "1" "AbstractLegalTags" : "legal"
+   abstract class "AbstractCommonResources" <<abstract>>
+   "GenericWorkProductComponent" *-- "1" "AbstractAccessControlList" : "acl"
+   "GenericWorkProductComponent" *-- "1" "AbstractLegalTags" : "legal"
+   "GenericWorkProductComponent" *-- "1" "AbstractCommonResources" : "allOf"
    class "ArtefactRole" <<reference-data>>
-   "AbstractAnyRecordWorkProductComponent" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-   abstract class "AbstractAnyRecordFile" <<abstract>>
+   "GenericWorkProductComponent" --> "*" "ArtefactRole" : "Artefacts.RoleID"
+   class "GenericDataset" <<manifest>>
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
    abstract class "AbstractMetaItem" <<abstract>>
-   "AbstractAnyRecordFile" *-- "1" "AbstractAccessControlList" : "acl"
-   "AbstractAnyRecordFile" *-- "1" "AbstractLegalTags" : "legal"
-   "Manifest" *-- "*" "AbstractAnyRecordReferenceData" : "ReferenceData"
-   "Manifest" *-- "*" "AbstractAnyRecordMasterData" : "MasterData"
-   "Manifest" *-- "1" "AbstractAnyRecordWorkProduct" : "WorkProduct"
-   "Manifest" *-- "*" "AbstractAnyRecordWorkProductComponent" : "WorkProductComponents"
-   "Manifest" *-- "*" "AbstractAnyRecordFile" : "Files"
+   abstract class "AbstractCommonResources" <<abstract>>
+   "GenericDataset" *-- "1" "AbstractAccessControlList" : "acl"
+   "GenericDataset" *-- "1" "AbstractLegalTags" : "legal"
+   "GenericDataset" *-- "1" "AbstractCommonResources" : "allOf"
+   "Manifest" *-- "*" "GenericReferenceData" : "ReferenceData"
+   "Manifest" *-- "*" "GenericMasterData" : "MasterData"
+   "Manifest" *-- "1" "GenericWorkProduct" : "WorkProduct"
+   "Manifest" *-- "*" "GenericWorkProductComponent" : "WorkProductComponents"
+   "Manifest" *-- "*" "GenericDataset" : "Datasets"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
+   abstract class "Super Type" <<Abstraction>>
    class MasterDataEntity <<master-data>>
    class WorkProductComponent <<work-product-component>>
    abstract class AbstractEntity <<abstract>>
+   "Super Type" <|-- MasterDataEntity
    MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
    WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
    MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one

@@ -22,4 +22,10 @@ osdu-spelling-error-report.txt
 Proposals/*/ProposalTest.xlsx
 /*/*/ProposalTest*.*
 
+# SelfContainedSchemas folders not to be uploaded
+/SelfContainedSchemas/
+# Schema Service bootstrap loading files not to be uploaded
+/SchemaServiceBootstrap/
+
+
 .DS_Store

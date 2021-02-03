@@ -1,4 +1,5 @@
 {
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractGeoPoliticalContext.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractGeoPoliticalContext",
@@ -8,12 +9,16 @@
     "GeoPoliticalEntityID": {
       "type": "string",
       "description": "Reference to GeoPoliticalEntity.",
-      "pattern": "^[\\w\\-\\.]+:master-data\\/GeoPoliticalEntity:.+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-GeoPoliticalEntity:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
     "GeoTypeID": {
       "type": "string",
       "description": "The GeoPoliticalEntityType reference of the GeoPoliticalEntity (via GeoPoliticalEntityID) for application convenience.",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\/GeoPoliticalEntityType:.+:[0-9]*$"
+      "x-osdu-is-derived": {
+        "RelationshipPropertyName": "GeoPoliticalEntityID",
+        "TargetPropertyName": "GeoPoliticalEntityTypeID"
+      },
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GeoPoliticalEntityType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     }
   }
 }

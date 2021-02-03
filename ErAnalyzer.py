@@ -38,7 +38,7 @@ class ErAnalyzer(object):
         parser.add_argument('-suppress', type=str,
                             help='suppress property expansion for this comma-separated type list. Default: '
                                  'AbstractFeatureCollection,AbstractAnyCrsFeatureCollection,AbstractMetaItem',
-                            default='AbstractFeatureCollection,AbstractAnyCrsFeatureCollection,AbstractMetaItem')
+                            default='AbstractCommonResources,AbstractFeatureCollection,AbstractAnyCrsFeatureCollection,AbstractMetaItem')
         arguments = parser.parse_args()
         self.entity_dependencies = EntityDependencies().ENTITY_DEPENDENCIES
         self.dependency_file = EntityDependencies().ENTITY_DEPENDENCIES_PATH
@@ -150,30 +150,58 @@ class ErAnalyzer(object):
         self.skip_filter = skip_filter
 
     def __puml_prelude(self, entity_version, entity_name):
+        colors = self.__background_colors()
+        generalization = self.__generalization(entity_version, entity_name)
         class_def, class_name = self.__class_definition(entity_name, main_class=True)
         return ['@startuml',
                 'skinparam class {',
-                '    BackgroundColor<<master-data>> LightSalmon',
-                '    BackgroundColor<<work-product-component>> Gold',
-                '    BackgroundColor<<abstract>> LightSteelBlue',
-                '    BackgroundColor<<reference-data>> Turquoise',
-                '    BackgroundColor<<error>> Red',
+                *colors,
                 '    packageStyle rectangle',
                 '}',
                 'package "{} Entity" <<rectangle>>'.format(entity_version),
                 '{',
-                '   {}'.format(class_def),
+                *generalization,
                 '   note top of "{}" : Class evaluated\\nin this E-R diagram'.format(class_name)
                 ]
+
+    @staticmethod
+    def __background_colors() -> list:
+        lines = ['    BackgroundColor<<master-data>> LightSalmon',
+                 '    BackgroundColor<<work-product-component>> Gold',
+                 '    BackgroundColor<<abstract>> LightSteelBlue',
+                 '    BackgroundColor<<reference-data>> Turquoise',
+                 '    BackgroundColor<<Abstraction>> LightSkyBlue',
+                 '    BackgroundColor<<error>> Red']
+        for abstraction in Constants.ABSTRACTIONS.values():
+            lines.append('    BackgroundColor<<{}>> LightSkyBlue'.format(abstraction))
+        return lines
+
+    def __generalization(self, entity_version: str, entity_name: str) -> list:
+        prefix = 'Abstraction of '
+        lines = list()
+        class_def, class_name = self.__class_definition(entity_name, main_class=True)
+        item = self.entity_dependencies.get(entity_version)
+        if item is not None:
+            for abstraction in item.get('inherited_from', list()):
+                name = abstraction.get('name', 'No name')
+                cd = 'abstract class "{}" <<{}>>'.format(prefix + name, name)
+                lines.append('{}'.format(cd))
+                # swap . with : to prevent hiccups in puml
+                cd = '"{}" <|-- "{}"'.format(prefix + name, self.__swap_dots_remove_version_no(entity_name))
+                lines.append('{}'.format(cd))
+        lines.append('{}'.format(class_def))
+        return lines
 
     @staticmethod
     def __puml_postlude():
         return [
             '}',
             'package "Legend"  <<rectangle>> #EEEEEE {',
+            '   abstract class "Super Type" <<Abstraction>>',
             '   class MasterDataEntity <<master-data>>',
             '   class WorkProductComponent <<work-product-component>>',
             '   abstract class AbstractEntity <<abstract>>',
+            '   "Super Type" <|-- MasterDataEntity',
             '   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\\nis composed of one\\nAbstractEntity',
             '   WorkProductComponent *- "*" AbstractEntity : ' +
             'WorkProductComponent\\nis composed of many\\nAbstractEntities',
@@ -258,6 +286,8 @@ class ErAnalyzer(object):
             relation = relation.split('.')[0]
         if cardinality is not None:
             crd = '"{}"'.format(cardinality)
+        entity = ErAnalyzer.__swap_dots_remove_version_no(entity)  # swap . with : to prevent hiccups in puml
+        # relationship name can stay as is
         return '   "{}" {} {} "{}" : "{}"'.format(entity, arrow, crd, relation, name)
 
     @staticmethod
@@ -266,7 +296,7 @@ class ErAnalyzer(object):
             group_type = ErAnalyzer.__get_group_type(name)
         if group_type == Constants.COLLECTION_PATTERN:
             group_type = 'work-product-{component}'
-        entity = name.split('.')[0]
+        entity = ErAnalyzer.__swap_dots_remove_version_no(name)  # swap . with : to prevent hiccups in puml
         prefix = '   '
         if main_class:
             prefix = ''
@@ -276,6 +306,15 @@ class ErAnalyzer(object):
         if entity == Constants.ANY_OBJECT:
             entity = '{}/{}'.format(group_type, entity)
         return '{}class "{}" <<{}>>'.format(prefix, entity, stereotype), entity
+
+    @staticmethod
+    def __swap_dots_remove_version_no(name: str) -> str:
+        parts = name.split('.')
+        if len(parts) >= 4:
+            name = ':'.join(parts[:len(parts)-3])
+        else:
+            name = ':'.join(parts)
+        return name
 
     @staticmethod
     def __get_group_type(entity):
@@ -323,6 +362,7 @@ class EntityTypeToMarkdown(object):
 
 class ReferenceValueWorkbookReader(object):
     """given a filepath to a reference value workbook, read the workbook and prepare a in-memory table."""
+    COL_SEP = '|'
 
     def __init__(self, published_proposed_priority: list):
         self.wb = None
@@ -375,10 +415,10 @@ class ReferenceValueWorkbookReader(object):
                 elements = list()
                 for key in self.headers:
                     value = item.get(key, '-')
-                    if '[]' in key:
-                        value = ', '.join(value.split('|'))
+                    if '[]' in key or self.COL_SEP in value:  # these are encoded array elements
+                        value = ', '.join(value.split(self.COL_SEP))
                     elements.append(value)
-                lines.append('|'.join(elements))
+                lines.append(self.COL_SEP + self.COL_SEP.join(elements) + self.COL_SEP)
                 n += 1
                 if n > 100:
                     lines.append('\n**_This reference value type contains more than 100 entries and is therefore '
@@ -393,11 +433,11 @@ class ReferenceValueWorkbookReader(object):
         for hdr in sorted(self.header_set):
             if hdr not in self.headers:
                 self.headers.append(hdr)
-        lines = ['\n', '|'.join(self.headers)]
+        lines = ['\n', self.COL_SEP + self.COL_SEP.join(self.headers) + self.COL_SEP]
         sep = ['-----']
         for _ in range(1, len(self.headers)):
             sep.append(sep[0])
-        lines.append('|'.join(sep))
+        lines.append(self.COL_SEP + self.COL_SEP.join(sep) + self.COL_SEP)
         return lines
 
     @staticmethod
@@ -439,6 +479,7 @@ class Report(object):
     RV_COLUMNS = ['Name', 'Code', 'Description', 'Authority', 'Publication']
     CONTEXT = ''
     NA = 'n/a'
+    COL_SEP = '|'
 
     def __init__(self, entity: str, dependencies: dict, workbook_reader: ReferenceValueWorkbookReader,
                  generate_review_proposal: str, suppressed_items: list):
@@ -504,7 +545,7 @@ class Report(object):
                 self.__back_to_overview(lines)
                 lines.append('\n## Table of {} Data Properties (Version {})\n'.format(title, version))
                 self.__add_table_header(lines, Report.COLUMN_HS)
-            lines.append('|'.join(parts))
+            lines.append(self.COL_SEP + self.COL_SEP.join(parts) + self.COL_SEP)
             prev = cum_name
 
         self.__reference_values(lines)
@@ -610,11 +651,11 @@ class Report(object):
 
     @staticmethod
     def __add_table_header(lines, headers):
-        lines.append('|'.join(headers))
+        lines.append(Report.COL_SEP + Report.COL_SEP.join(headers) + Report.COL_SEP)
         sep = ['-----']
         for _ in range(1, len(headers)):
             sep.append(sep[0])
-        lines.append('|'.join(sep))
+        lines.append(Report.COL_SEP + Report.COL_SEP.join(sep) + Report.COL_SEP)
 
     def __reference_values(self, lines: list):
         self.workbook_reader.read_by_entity_name(self.entity)
@@ -652,7 +693,7 @@ class Report(object):
                 what = 'many (as array)'
             else:
                 what = 'one'
-            lines.append('{} | [{}]({}) | {} | {}'.format(how, other_entity, rel_path, name, what))
+            lines.append('| {} | [{}]({}) | {} | {} |'.format(how, other_entity, rel_path, name, what))
 
     def __usage_table_header(self, lines: list):
         self.__back_to_overview(lines)
@@ -1025,8 +1066,12 @@ class Report(object):
     def __links_to_json_schemas(entity, path, md_path, lines):
         authoring = Report.__get_authoring_schema(path, md_path)
         generated = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
+        example_p = Report.__get_example_record_path(path, md_path)
         lines.append('* Link to &rarr; [Authoring Schema {}]({})'.format(entity, authoring))
         lines.append('* Link to &rarr; [Generated Schema {}]({})'.format(entity, generated))
+        if example_p is not None:
+            lines.append('* Link to &rarr; [Example Record {}]({}) **Note:** this is auto-generated and '
+                         'not intended to be meaningful from a domain perspective.'.format(entity, example_p))
 
     def __find_relations_by_cumulative(self, cumulative):
         dependencies = list()
@@ -1118,6 +1163,14 @@ class Report(object):
             return rel_path
         else:
             Logger.log_error_or_warning('Error: no schema at {}.'.format(path))
+        return None
+
+    @staticmethod
+    def __get_example_record_path(path, md_path):
+        path = Utility.get_target_path(path, Constants.EXAMPLES_FOLDER[0])
+        if os.path.isfile(path):
+            rel_path = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
+            return rel_path
         return None
 
     @staticmethod
@@ -1398,7 +1451,7 @@ class ReferenceValueRepoScanner(object):
             path = list(reversed(result))[0]
             catalog = dict()
             raw_catalog = Utility.load_json(path)
-            for item in raw_catalog:
+            for item in raw_catalog.get(Constants.MANIFEST_REF_DATA):
                 data = item.get(Constants.SYS_DATA, dict())
                 name = data.get('Name', '')
                 if name.startswith(Constants.SKIP_THIS):

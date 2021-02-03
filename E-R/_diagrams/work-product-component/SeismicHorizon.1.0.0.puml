@@ -4,19 +4,29 @@ skinparam class {
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
     BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<Survey>> LightSkyBlue
+    BackgroundColor<<Dataset>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
 package "SeismicHorizon.1.0.0 Entity" <<rectangle>>
 {
-   class "SeismicHorizon" <<work-product-component>>
+abstract class "Abstraction of WorkProductComponent" <<WorkProductComponent>>
+"Abstraction of WorkProductComponent" <|-- "SeismicHorizon"
+class "SeismicHorizon" <<work-product-component>>
    note top of "SeismicHorizon" : Class evaluated\nin this E-R diagram
    abstract class "AbstractWPCGroupType" <<abstract>>
-   class "file/AnyObject" <<file>>
-   "AbstractWPCGroupType" --> "*" "file/AnyObject" : "Files"
+   class "dataset/AnyObject" <<dataset>>
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets"
    class "ArtefactRole" <<reference-data>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-   "AbstractWPCGroupType" --> "*" "file/AnyObject" : "Artefacts.ResourceID"
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts.ResourceID"
    abstract class "AbstractWorkProductComponent" <<abstract>>
    abstract class "AbstractSpatialLocation" <<abstract>>
    abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
@@ -47,34 +57,50 @@ package "SeismicHorizon.1.0.0 Entity" <<rectangle>>
    abstract class "AbstractGeoPoliticalContext" <<abstract>>
    class "GeoPoliticalEntity" <<master-data>>
    "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+   abstract class "AbstractMaster" <<abstract>>
+   "GeoPoliticalEntity" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractAliasNames" <<abstract>>
-   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAlias"
+   "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases"
+   class "StandardsOrganisation" <<reference-data>>
+   "AbstractAliasNames" --> "1" "StandardsOrganisation" : "DefinitionOrganisationID"
    class "Organisation" <<master-data>>
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
-   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAlias"
-   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+   "Organisation" *-- "1" "AbstractMaster" : "allOf"
+   "AbstractMaster" *-- "*" "AbstractGeoContext" : "GeoContexts"
+   "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
    abstract class "AbstractGeoBasinContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
    class "Basin" <<master-data>>
    "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
-   "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAlias"
+   "Basin" *-- "1" "AbstractMaster" : "allOf"
+   "AbstractMaster" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
+   "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAliases"
    "Basin" --> "1" "Basin" : "ParentBasinID"
    abstract class "AbstractGeoFieldContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
    class "Field" <<master-data>>
    "AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
-   "Field" *-- "*" "AbstractAliasNames" : "FieldNameAlias"
+   "Field" *-- "1" "AbstractMaster" : "allOf"
+   "Field" *-- "*" "AbstractAliasNames" : "FieldNameAliases"
    abstract class "AbstractGeoPlayContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoPlayContext" : "oneOf"
    class "Play" <<master-data>>
    "AbstractGeoPlayContext" --> "1" "Play" : "PlayID"
-   "Play" *-- "*" "AbstractAliasNames" : "PlayNameAlias"
+   "Play" *-- "1" "AbstractMaster" : "allOf"
+   "Play" *-- "*" "AbstractAliasNames" : "PlayNameAliases"
    abstract class "AbstractGeoProspectContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
    class "Prospect" <<master-data>>
    "AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
-   "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAlias"
-   "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
-   "AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
-   "AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
-   "AbstractGeoContext" *-- "1" "AbstractGeoPlayContext" : "oneOf"
-   "AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
+   "Prospect" *-- "1" "AbstractMaster" : "allOf"
+   "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases"
+   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases"
+   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAliases"
+   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+   abstract class "AbstractGeoBasinContext" <<abstract>>
+   abstract class "AbstractGeoFieldContext" <<abstract>>
+   abstract class "AbstractGeoPlayContext" <<abstract>>
+   abstract class "AbstractGeoProspectContext" <<abstract>>
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts"
@@ -82,15 +108,17 @@ package "SeismicHorizon.1.0.0 Entity" <<rectangle>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
    "SeismicHorizon" *-- "1" "AbstractWPCGroupType" : "allOf"
    "SeismicHorizon" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "Seismic3DInterpretationSurvey" <<master-data>>
-   "SeismicHorizon" --> "1" "Seismic3DInterpretationSurvey" : "Seismic3DInterpretationSurveyID"
+   class "Seismic3DInterpretationSet" <<master-data>>
+   "SeismicHorizon" --> "1" "Seismic3DInterpretationSet" : "Seismic3DInterpretationSetID"
+   "Seismic3DInterpretationSet" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractProject" <<abstract>>
-   "Seismic3DInterpretationSurvey" *-- "1" "AbstractProject" : "allOf"
+   "Seismic3DInterpretationSet" *-- "1" "AbstractProject" : "allOf"
    "AbstractProject" *-- "*" "AbstractAliasNames" : "ProjectNames"
    class "Currency" <<reference-data>>
-   "AbstractProject" --> "*" "Currency" : "FundsAuthorization.CurrencyID"
+   "AbstractProject" --> "*" "Currency" : "FundsAuthorizations.CurrencyID"
    class "Agreement" <<master-data>>
    "AbstractProject" --> "*" "Agreement" : "ContractIDs"
+   "Agreement" *-- "1" "AbstractMaster" : "allOf"
    "Agreement" --> "1" "Agreement" : "AgreementParentID"
    "Agreement" --> "*" "Organisation" : "Counterparties"
    "Agreement" --> "*" "any-group-type/AnyObject" : "RestrictedResources.ResourceID"
@@ -99,11 +127,9 @@ package "SeismicHorizon.1.0.0 Entity" <<rectangle>>
    "AbstractProject" --> "*" "Organisation" : "Personnel.CompanyOrganisationID"
    class "ProjectRole" <<reference-data>>
    "AbstractProject" --> "*" "ProjectRole" : "Personnel.ProjectRoleID"
-   "AbstractProject" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
-   "AbstractProject" *-- "*" "AbstractGeoContext" : "GeoContexts"
-   "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecification.UnitOfMeasureID"
+   "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecifications.UnitOfMeasureID"
    class "SeismicBinGrid" <<work-product-component>>
-   "Seismic3DInterpretationSurvey" --> "1" "SeismicBinGrid" : "SeismicBinGridID"
+   "Seismic3DInterpretationSet" --> "1" "SeismicBinGrid" : "SeismicBinGridID"
    "SeismicBinGrid" *-- "1" "AbstractWPCGroupType" : "allOf"
    "SeismicBinGrid" *-- "1" "AbstractWorkProductComponent" : "allOf"
    abstract class "AbstractBinGrid" <<abstract>>
@@ -111,18 +137,19 @@ package "SeismicHorizon.1.0.0 Entity" <<rectangle>>
    abstract class "AbstractCoordinates" <<abstract>>
    "AbstractBinGrid" *-- "*" "AbstractCoordinates" : "ABCDBinGridLocalCoordinates"
    "AbstractBinGrid" *-- "1" "AbstractSpatialLocation" : "ABCDBinGridSpatialLocation"
-   class "Seismic2DInterpretationSurvey" <<master-data>>
-   "SeismicHorizon" --> "1" "Seismic2DInterpretationSurvey" : "Seismic2DInterpretationSurveyID"
-   "Seismic2DInterpretationSurvey" *-- "1" "AbstractProject" : "allOf"
+   class "Seismic2DInterpretationSet" <<master-data>>
+   "SeismicHorizon" --> "1" "Seismic2DInterpretationSet" : "Seismic2DInterpretationSetID"
+   "Seismic2DInterpretationSet" *-- "1" "AbstractMaster" : "allOf"
+   "Seismic2DInterpretationSet" *-- "1" "AbstractProject" : "allOf"
    class "SeismicLineGeometry" <<work-product-component>>
-   "Seismic2DInterpretationSurvey" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries.SeismicLineGeometryID"
+   "Seismic2DInterpretationSet" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries.SeismicLineGeometryID"
    "SeismicLineGeometry" *-- "1" "AbstractWPCGroupType" : "allOf"
    "SeismicLineGeometry" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "NotionalSeismicLine" <<work-product-component>>
    "SeismicLineGeometry" --> "1" "NotionalSeismicLine" : "NotionalSeismicLineID"
    "NotionalSeismicLine" *-- "1" "AbstractWPCGroupType" : "allOf"
    "NotionalSeismicLine" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   "SeismicLineGeometry" --> "1" "Seismic2DInterpretationSurvey" : "Preferred2DInterpretationSurveyID"
+   "SeismicLineGeometry" --> "1" "Seismic2DInterpretationSet" : "Preferred2DInterpretationSurveyID"
    "SeismicLineGeometry" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "FirstLocation"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "LastLocation"
@@ -133,7 +160,7 @@ package "SeismicHorizon.1.0.0 Entity" <<rectangle>>
    "VelocityModeling" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "InterpolationMethod" <<reference-data>>
    "VelocityModeling" --> "1" "InterpolationMethod" : "InterpolationMethodID"
-   "VelocityModeling" --> "*" "UnitOfMeasure" : "PropertyUOMID"
+   "VelocityModeling" --> "*" "UnitOfMeasure" : "PropertyUOMIDs"
    "VelocityModeling" --> "1" "UnitOfMeasure" : "SeismicDomainUOM"
    "VelocityModeling" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    class "VelocityAnalysisMethod" <<reference-data>>
@@ -148,24 +175,30 @@ package "SeismicHorizon.1.0.0 Entity" <<rectangle>>
    "SeismicTraceData" --> "1" "SeismicBinGrid" : "BinGridID"
    "SeismicTraceData" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    "SeismicTraceData" --> "1" "SeismicLineGeometry" : "SeismicLineGeometryID"
-   "SeismicTraceData" --> "1" "file/AnyObject" : "TraceRelationFileID"
-   class "SeismicAcquisitionProject" <<master-data>>
-   "SeismicTraceData" --> "1" "SeismicAcquisitionProject" : "PrincipalAcquisitionProjectID"
-   "SeismicAcquisitionProject" *-- "1" "AbstractProject" : "allOf"
+   "SeismicTraceData" --> "1" "dataset/AnyObject" : "TraceRelationFileID"
+   class "SeismicAcquisitionSurvey" <<master-data>>
+   "SeismicTraceData" --> "1" "SeismicAcquisitionSurvey" : "PrincipalAcquisitionProjectID"
+   "SeismicAcquisitionSurvey" *-- "1" "AbstractMaster" : "allOf"
+   "SeismicAcquisitionSurvey" *-- "1" "AbstractProject" : "allOf"
    class "OperatingEnvironment" <<reference-data>>
-   "SeismicAcquisitionProject" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
+   "SeismicAcquisitionSurvey" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
    class "SeismicProcessingProject" <<master-data>>
    "SeismicTraceData" --> "1" "SeismicProcessingProject" : "ProcessingProjectID"
+   "SeismicProcessingProject" *-- "1" "AbstractMaster" : "allOf"
    "SeismicProcessingProject" *-- "1" "AbstractProject" : "allOf"
-   "SeismicProcessingProject" --> "*" "SeismicAcquisitionProject" : "SeismicAcquisitionProjects"
-   "SeismicTraceData" --> "1" "Seismic3DInterpretationSurvey" : "Preferred3DInterpretationSurveyID"
-   "SeismicTraceData" --> "1" "Seismic2DInterpretationSurvey" : "Preferred2DInterpretationSurveyID"
+   "SeismicProcessingProject" --> "*" "SeismicAcquisitionSurvey" : "SeismicAcquisitionSurveys"
+   "SeismicTraceData" --> "1" "Seismic3DInterpretationSet" : "Preferred3DInterpretationSurveyID"
+   "SeismicTraceData" --> "1" "Seismic2DInterpretationSet" : "Preferred2DInterpretationSurveyID"
    "SeismicTraceData" --> "1" "UnitOfMeasure" : "TraceDomainUOM"
+   "SeismicHorizon" --> "1" "SeismicBinGrid" : "BinGridID"
+   "SeismicHorizon" --> "*" "SeismicLineGeometry" : "SeismicLineGeometryIDs"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
+   abstract class "Super Type" <<Abstraction>>
    class MasterDataEntity <<master-data>>
    class WorkProductComponent <<work-product-component>>
    abstract class AbstractEntity <<abstract>>
+   "Super Type" <|-- MasterDataEntity
    MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
    WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
    MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one

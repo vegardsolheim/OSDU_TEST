@@ -4,39 +4,47 @@
   "title": "Basin",
   "description": "A natural geographic area covering a single depositional system.",
   "type": "object",
-  "properties": {
-    "BasinID": {
-      "description": "A system generated unique identifier.",
-      "type": "string"
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
     },
-    "BasinName": {
-      "description": "Name of the Basin.",
-      "type": "string"
-    },
-    "BasinNameAlias": {
-      "description": "Alternative names, including historical, by which this basin is/has been known.",
-      "type": "array",
-      "items": {
-        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
+    {
+      "type": "object",
+      "properties": {
+        "BasinID": {
+          "description": "A system generated unique identifier.",
+          "type": "string"
+        },
+        "BasinName": {
+          "description": "Name of the Basin.",
+          "type": "string"
+        },
+        "BasinNameAliases": {
+          "description": "Alternative names, including historical, by which this basin is/has been known.",
+          "type": "array",
+          "items": {
+            "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
+          }
+        },
+        "BasinDescription": {
+          "description": "A textual description of the Basin.",
+          "type": "string"
+        },
+        "ProspectFlag": {
+          "description": "Indicator showing whether the basin is considered prospective for hydrocarbons",
+          "type": "boolean"
+        },
+        "BasinTypeID": {
+          "description": "High level classification of the geological characteristics of the Basin; for example, Foothills, Active Margin, Passive Margin, etc.",
+          "type": "string",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BasinType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ParentBasinID": {
+          "description": "Identifier of the parent Basin",
+          "type": "string",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Basin:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
       }
-    },
-    "BasinDescription": {
-      "description": "A textual description of the Basin.",
-      "type": "string"
-    },
-    "ProspectFlag": {
-      "description": "Indicator showing whether the basin is considered prospective for hydrocarbons",
-      "type": "boolean"
-    },
-    "BasinTypeID": {
-      "description": "High level classification of the geological characteristics of the Basin; for example, Foothills, Active Margin, Passive Margin, etc.",
-      "type": "string",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\/BasinType:.+:[0-9]*$"
-    },
-    "ParentBasinID": {
-      "description": "Identifier of the parent Basin",
-      "type": "string",
-      "pattern": "^[\\w\\-\\.]+:master-data\\/Basin:.+:[0-9]*$"
     }
-  }
+  ]
 }

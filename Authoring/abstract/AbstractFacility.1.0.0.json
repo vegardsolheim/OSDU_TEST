@@ -12,9 +12,9 @@
     "FacilityTypeID": {
       "description": "The definition of a kind of capability to perform a business function or a service.",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\/FacilityType:.+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FacilityType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
-    "FacilityOperator": {
+    "FacilityOperators": {
       "description": "The history of operator organizations of the facility.",
       "type": "array",
       "items": {
@@ -25,64 +25,50 @@
       "description": "A initial operator organization ID; the organization ID may also be found in the FacilityOperatorOrganisationID of the FacilityOperator array providing the actual dates.",
       "type": "string",
       "title": "Initial Operator ID",
-      "pattern": "^[\\w\\-\\.]+:master-data\\/Organisation:.+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
     "CurrentOperatorID": {
       "description": "The current operator organization ID; the organization ID may also be found in the FacilityOperatorOrganisationID of the FacilityOperator array providing the actual dates.",
       "type": "string",
       "title": "Current Operator ID",
-      "pattern": "^[\\w\\-\\.]+:master-data\\/Organisation:.+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
     "DataSourceOrganisationID": {
       "description": "The main source of the header information.",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:master-data\\/Organisation:.+:[0-9]*$"
-    },
-    "SpatialLocation": {
-      "description": "The spatial location information such as coordinates,CRS information.",
-      "type": "array",
-      "items": {
-        "$ref": "AbstractSpatialLocation.1.0.0.json"
-      }
-    },
-    "GeoContexts": {
-      "description": "List of geographic entities which provide context to the facility.  This may include multiple types or multiple values of the same type.",
-      "type": "array",
-      "items": {
-        "$ref": "AbstractGeoContext.1.0.0.json"
-      }
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
     "OperatingEnvironmentID": {
       "description": "Identifies the Facility's general location as being onshore vs. offshore.",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\/OperatingEnvironment:.+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-OperatingEnvironment:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
     "FacilityName": {
       "description": "Name of the Facility.",
       "type": "string"
     },
-    "FacilityNameAlias": {
+    "FacilityNameAliases": {
       "description": "Alternative names, including historical, by which this facility is/has been known.",
       "type": "array",
       "items": {
         "$ref": "AbstractAliasNames.1.0.0.json"
       }
     },
-    "FacilityState": {
+    "FacilityStates": {
       "description": "The history of life cycle states the facility has been through.",
       "type": "array",
       "items": {
         "$ref": "AbstractFacilityState.1.0.0.json"
       }
     },
-    "FacilityEvent": {
+    "FacilityEvents": {
       "description": "A list of key facility events.",
       "type": "array",
       "items": {
         "$ref": "AbstractFacilityEvent.1.0.0.json"
       }
     },
-    "FacilitySpecification": {
+    "FacilitySpecifications": {
       "description": "facilitySpecification maintains the specification like slot name, wellbore drilling permit number, rig name etc.",
       "type": "array",
       "items": {
