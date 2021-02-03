@@ -215,7 +215,8 @@ class EpsgManifestGenerator(object):
     CODE_SPACE = 'EPSG'
     CRS_KIND = '{}:reference-data--CoordinateReferenceSystem:1.0.0'.format(Constants.SCHEMA_AUTHORITY_SOURCE)
     TRF_KIND = '{}:reference-data--CoordinateTransformation:1.0.0'.format(Constants.SCHEMA_AUTHORITY_SOURCE)
-    ID_FMT = '{}::{}::{}'
+    SEP = '::'
+    ID_FMT = SEP.join(3 * ['{}'])
     PR_VERSION = 'PE_10_3_1'
     # property names
     NAME = 'Name'
@@ -317,7 +318,7 @@ class EpsgManifestGenerator(object):
     def __look_up_crs(self, code: str) -> Tuple[Union[CoordinateReferenceSystem.CoordinateReferenceSystem, None],
                                                 Union[str, None]]:
         for key in self.crs_catalog.keys():
-            if key.split('.')[-1] == code:
+            if key.split(self.SEP)[-1] == code:
                 record = self.crs_catalog[key]
                 return record.get('data'), record.get('id')
         return None, None
@@ -326,7 +327,7 @@ class EpsgManifestGenerator(object):
                                                       CoordinateTransformation.ConcatenatedTransformation, None],
                                                 Union[str, None]]:
         for key in self.trf_catalog.keys():
-            if key.split('.')[-1] == code:
+            if key.split(self.SEP)[-1] == code:
                 record = self.trf_catalog[key]
                 return record.get('data'), record.get('id')
         return None, None
@@ -344,8 +345,7 @@ class EpsgManifestGenerator(object):
     def __create_manifest_record(kind: str, identity: str, data: CoordinateReferenceSystem) -> dict:
         et = kind.split(':')[2].split('.')[-1]
         manifest = {
-            'id': '{}:{}--{}:{}'.format(Constants.SRN_NAMESPACE_PREFIX, Constants.REF_DATA,
-                                        et, identity),
+            'id': '{}:{}:{}'.format(Constants.SRN_NAMESPACE_PREFIX, et, identity),
             'kind': kind,
             'acl': Constants.ACL,
             'legal': Constants.LEGAL,
