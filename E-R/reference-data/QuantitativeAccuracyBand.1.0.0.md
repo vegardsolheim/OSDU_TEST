@@ -66,28 +66,6 @@ Used to describe the qualitative accuracy bands.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for QuantitativeAccuracyBand.1.0.0
-
-
-Status: Authoring
-
-
-|Name|Description|Code|
-|-----|-----|-----|
-|&lt;1 m|Modern onshore wells, positioned with GPS; homogeneous geodetic control network.|&lt;1 m|
-|&lt;2 m|Accurate offshore wells.|&lt;2 m|
-|&lt;5 m|Modern onshore wells, positioned with GPS; traditional, inhomogeneous geodetic control network.Deepwater wells.|&lt;5 m|
-|&lt;10 m|Unambiguous CRS, with inhomogeneous geodetic control network, but uncertainty of applied transformation.Or for example a GPS surface tie of the rig, but wellhead coordinates on seabed have a lower accuracy. Or for example USBL at 2000 m water depth (~ 0.5% of depth).|&lt;10 m|
-|&lt;25 m|Unambiguous CRS, but uncertainty of applied transformation.Well locations digitized from a map scale 1:50,000.|&lt;25 m|
-|&lt;50 m|Well survey e.g. in past with less accurate methods, e.g., offshore radio positioning for an exploration well in 1970.Well locations digitized from a map scale 1:100,000.|&lt;50 m|
-|&lt;100 m|Legacy well surveyed with e.g. offshore radio positioning for an exploration well in 1970. Well locations digitized from a map scale 1:200,000.|&lt;100 m|
-|&lt;250 m|Well survey with less accurate methods, e.g., offshore radio positioning for an exploration well early 1970s (e.g. Decca Main Chain).Ambiguity in CRS.|&lt;250 m|
-|&lt;500 m|Ambiguity in CRSs, e.g. typical assigned to IHS data if not further confirmed.|&lt;500 m|
-|&gt;500 m|Applicable to coordinates of which accuracy and quality cannot be verified.|&gt;500 m|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # QuantitativeAccuracyBand.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
