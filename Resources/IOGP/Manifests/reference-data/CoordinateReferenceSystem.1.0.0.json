@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:BoundCRS.OSDU.23031002",
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundCRS.OSDU.23031002",
       "kind": "osdu:wks:reference-data.CoordinateReferenceSystem:1.0.0",
       "acl": {
         "owners": [
@@ -26,7 +26,7 @@
             "Authority": "EPSG",
             "Code": 4230
           },
-          "BaseCRSID": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:",
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:",
           "Name": "ED50"
         },
         "Code": "23031002",
@@ -71,7 +71,7 @@
             "Code": 8654
           },
           "Name": "ED50 to ETRS89 (2)",
-          "TransformationID": "{{NAMESPACE}}:reference-data/CoordinateTransformation:ConcatenatedTransformation.EPSG.8654:"
+          "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:ConcatenatedTransformation.EPSG.8654:"
         },
         "Usages": [
           {
@@ -91,7 +91,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:BoundCRS.OSDU.23031024",
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundCRS.OSDU.23031018",
       "kind": "osdu:wks:reference-data.CoordinateReferenceSystem:1.0.0",
       "acl": {
         "owners": [
@@ -115,7 +115,185 @@
             "Authority": "EPSG",
             "Code": 4230
           },
-          "BaseCRSID": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:",
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:",
+          "Name": "ED50"
+        },
+        "Code": "23031018",
+        "CodeAsNumber": 23031018,
+        "CoordinateReferenceSystemType": "BoundCRS",
+        "CoordinateSystem": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4400
+          },
+          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m.",
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
+        },
+        "ID": "BoundCRS.OSDU.23031018",
+        "Kind": "bound CRS",
+        "Name": "ED50 / UTM zone 31N * UKOOA-CO [23031,1311]",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031018\"},\"compoundCT\":null,\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4230\"},\"name\":\"GCS_European_1950\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433],AUTHORITY[\\\"EPSG\\\",4230]]\"},\"name\":\"ED50 / UTM zone 31N * UKOOA-CO [23031,1311]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1311\"},\"name\":\"ED_1950_To_WGS_1984_18\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_18\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-89.5],PARAMETER[\\\"Y_Axis_Translation\\\",-93.8],PARAMETER[\\\"Z_Axis_Translation\\\",-123.1],PARAMETER[\\\"X_Axis_Rotation\\\",0.0],PARAMETER[\\\"Y_Axis_Rotation\\\",0.0],PARAMETER[\\\"Z_Axis_Rotation\\\",-0.156],PARAMETER[\\\"Scale_Difference\\\",1.2],AUTHORITY[\\\"EPSG\\\",1311]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
+        "PreferredUsage": {
+          "Extent": {
+            "BoundingBoxEastBoundLongitude": 6.01,
+            "BoundingBoxNorthBoundLatitude": 63.89,
+            "BoundingBoxSouthBoundLatitude": 47.42,
+            "BoundingBoxWestBoundLongitude": 0.0,
+            "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - common offshore' [1634,2342]"
+          },
+          "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - common offshore' [6394,8232]",
+          "Scope": {
+            "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Oil and gas exploration and production.' [1142,1136]"
+          }
+        },
+        "Projection": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 16031
+          },
+          "Name": "UTM zone 31N"
+        },
+        "RevisionDate": "2021-02-02T00:00:00",
+        "Transformation": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 1311
+          },
+          "Name": "ED50 to WGS 84 (18)",
+          "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation.EPSG.1311:"
+        },
+        "Usages": [
+          {
+            "Extent": {
+              "BoundingBoxEastBoundLongitude": 6.01,
+              "BoundingBoxNorthBoundLatitude": 63.89,
+              "BoundingBoxSouthBoundLatitude": 47.42,
+              "BoundingBoxWestBoundLongitude": 0.0,
+              "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - common offshore' [1634,2342]"
+            },
+            "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - common offshore' [6394,8232]",
+            "Scope": {
+              "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Oil and gas exploration and production.' [1142,1136]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundCRS.OSDU.23031023",
+      "kind": "osdu:wks:reference-data.CoordinateReferenceSystem:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "BaseCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4230
+          },
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:",
+          "Name": "ED50"
+        },
+        "Code": "23031023",
+        "CodeAsNumber": 23031023,
+        "CoordinateReferenceSystemType": "BoundCRS",
+        "CoordinateSystem": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4400
+          },
+          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m.",
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
+        },
+        "ID": "BoundCRS.OSDU.23031023",
+        "Kind": "bound CRS",
+        "Name": "ED50 / UTM zone 31N * EPSG-Nor N62 2001 [23031,1612]",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031023\"},\"compoundCT\":null,\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4230\"},\"name\":\"GCS_European_1950\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433],AUTHORITY[\\\"EPSG\\\",4230]]\"},\"name\":\"ED50 / UTM zone 31N * EPSG-Nor N62 2001 [23031,1612]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1612\"},\"name\":\"ED_1950_To_WGS_1984_23\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_23\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-116.641],PARAMETER[\\\"Y_Axis_Translation\\\",-56.931],PARAMETER[\\\"Z_Axis_Translation\\\",-110.559],PARAMETER[\\\"X_Axis_Rotation\\\",0.893],PARAMETER[\\\"Y_Axis_Rotation\\\",0.921],PARAMETER[\\\"Z_Axis_Rotation\\\",-0.917],PARAMETER[\\\"Scale_Difference\\\",-3.52],AUTHORITY[\\\"EPSG\\\",1612]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
+        "PreferredUsage": {
+          "Extent": {
+            "BoundingBoxEastBoundLongitude": 6.01,
+            "BoundingBoxNorthBoundLatitude": 82.41,
+            "BoundingBoxSouthBoundLatitude": 62.0,
+            "BoundingBoxWestBoundLongitude": 0.0,
+            "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - offshore north of 62\u00b0N; Svalbard' [1634,2601]"
+          },
+          "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - offshore north of 62\u00b0N; Svalbard' [6394,8533]",
+          "Scope": {
+            "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Approximation assuming equality between plate-fixed static and earth-fixed dynamic CRSs.' [1142,1252]"
+          }
+        },
+        "Projection": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 16031
+          },
+          "Name": "UTM zone 31N"
+        },
+        "RevisionDate": "2021-02-02T00:00:00",
+        "Transformation": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 1612
+          },
+          "Name": "ED50 to WGS 84 (23)",
+          "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation.EPSG.1612:"
+        },
+        "Usages": [
+          {
+            "Extent": {
+              "BoundingBoxEastBoundLongitude": 6.01,
+              "BoundingBoxNorthBoundLatitude": 82.41,
+              "BoundingBoxSouthBoundLatitude": 62.0,
+              "BoundingBoxWestBoundLongitude": 0.0,
+              "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - offshore north of 62\u00b0N; Svalbard' [1634,2601]"
+            },
+            "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - offshore north of 62\u00b0N; Svalbard' [6394,8533]",
+            "Scope": {
+              "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Approximation assuming equality between plate-fixed static and earth-fixed dynamic CRSs.' [1142,1252]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundCRS.OSDU.23031024",
+      "kind": "osdu:wks:reference-data.CoordinateReferenceSystem:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "BaseCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4230
+          },
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:",
           "Name": "ED50"
         },
         "Code": "23031024",
@@ -127,7 +305,7 @@
             "Code": 4400
           },
           "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m.",
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data/UnitOfMeasure:m:"
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
         },
         "ID": "BoundCRS.OSDU.23031024",
         "Kind": "bound CRS",
@@ -153,14 +331,14 @@
           },
           "Name": "UTM zone 31N"
         },
-        "RevisionDate": "2021-01-08T00:00:00",
+        "RevisionDate": "2021-02-02T00:00:00",
         "Transformation": {
           "AuthorityCode": {
             "Authority": "EPSG",
             "Code": 1613
           },
           "Name": "ED50 to WGS 84 (24)",
-          "TransformationID": "{{NAMESPACE}}:reference-data/CoordinateTransformation:Transformation.EPSG.1613:"
+          "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation.EPSG.1613:"
         },
         "Usages": [
           {
@@ -180,8 +358,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4230",
-      "kind": "osdu:wks:reference-data.CoordinateReferenceSystem:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4230",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -209,7 +387,7 @@
             "Code": 6422
           },
           "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree",
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data/UnitOfMeasure:dega:"
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:"
         },
         "Datum": {
           "AuthorityCode": {
@@ -278,8 +456,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4231",
-      "kind": "osdu:wks:reference-data.CoordinateReferenceSystem:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4231",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -307,7 +485,7 @@
             "Code": 6422
           },
           "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree",
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data/UnitOfMeasure:dega:"
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:"
         },
         "Datum": {
           "AuthorityCode": {
@@ -330,10 +508,10 @@
               "Authority": "EPSG",
               "Code": 1297
             },
-            "BoundingBoxEastBoundLongitude": 39.65,
-            "BoundingBoxNorthBoundLatitude": 84.17,
-            "BoundingBoxSouthBoundLatitude": 34.88,
-            "BoundingBoxWestBoundLongitude": -10.56,
+            "BoundingBoxEastBoundLongitude": 38.0,
+            "BoundingBoxNorthBoundLatitude": 84.722623821813,
+            "BoundingBoxSouthBoundLatitude": 34.880534471998,
+            "BoundingBoxWestBoundLongitude": -10.555896938101,
             "Name": "Europe - west"
           },
           "Name": "Europe - west",
@@ -357,10 +535,10 @@
                 "Authority": "EPSG",
                 "Code": 1297
               },
-              "BoundingBoxEastBoundLongitude": 39.65,
-              "BoundingBoxNorthBoundLatitude": 84.17,
-              "BoundingBoxSouthBoundLatitude": 34.88,
-              "BoundingBoxWestBoundLongitude": -10.56,
+              "BoundingBoxEastBoundLongitude": 38.0,
+              "BoundingBoxNorthBoundLatitude": 84.722623821813,
+              "BoundingBoxSouthBoundLatitude": 34.880534471998,
+              "BoundingBoxWestBoundLongitude": -10.555896938101,
               "Name": "Europe - west"
             },
             "Name": "Europe - west",
@@ -376,8 +554,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4258",
-      "kind": "osdu:wks:reference-data.CoordinateReferenceSystem:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4258",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -400,7 +578,6 @@
             "Authority": "EPSG",
             "Code": 4937
           },
-          "BaseCRSID": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4937:",
           "Name": "ETRS89"
         },
         "Code": "4258",
@@ -413,7 +590,7 @@
             "Code": 6422
           },
           "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree",
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data/UnitOfMeasure:dega:"
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:"
         },
         "Datum": {
           "AuthorityCode": {
@@ -437,10 +614,10 @@
               "Authority": "EPSG",
               "Code": 1298
             },
-            "BoundingBoxEastBoundLongitude": 40.18,
-            "BoundingBoxNorthBoundLatitude": 84.17,
-            "BoundingBoxSouthBoundLatitude": 32.88,
-            "BoundingBoxWestBoundLongitude": -16.1,
+            "BoundingBoxEastBoundLongitude": 40.178745269776,
+            "BoundingBoxNorthBoundLatitude": 84.722623821813,
+            "BoundingBoxSouthBoundLatitude": 32.884955146013,
+            "BoundingBoxWestBoundLongitude": -16.096100515106,
             "Name": "Europe - ETRF by country"
           },
           "Name": "Europe - ETRF by country",
@@ -464,10 +641,10 @@
                 "Authority": "EPSG",
                 "Code": 1298
               },
-              "BoundingBoxEastBoundLongitude": 40.18,
-              "BoundingBoxNorthBoundLatitude": 84.17,
-              "BoundingBoxSouthBoundLatitude": 32.88,
-              "BoundingBoxWestBoundLongitude": -16.1,
+              "BoundingBoxEastBoundLongitude": 40.178745269776,
+              "BoundingBoxNorthBoundLatitude": 84.722623821813,
+              "BoundingBoxSouthBoundLatitude": 32.884955146013,
+              "BoundingBoxWestBoundLongitude": -16.096100515106,
               "Name": "Europe - ETRF by country"
             },
             "Name": "Europe - ETRF by country",
@@ -483,8 +660,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4326",
-      "kind": "osdu:wks:reference-data.CoordinateReferenceSystem:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4326",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -507,6 +684,7 @@
             "Authority": "EPSG",
             "Code": 4979
           },
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4979:",
           "Name": "WGS 84"
         },
         "Code": "4326",
@@ -519,7 +697,7 @@
             "Code": 6422
           },
           "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree",
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data/UnitOfMeasure:dega:"
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:"
         },
         "Datum": {
           "AuthorityCode": {
@@ -588,7 +766,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4936",
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4936",
       "kind": "osdu:wks:reference-data.CoordinateReferenceSystem:1.0.0",
       "acl": {
         "owners": [
@@ -687,7 +865,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4937",
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4937",
       "kind": "osdu:wks:reference-data.CoordinateReferenceSystem:1.0.0",
       "acl": {
         "owners": [
@@ -711,7 +889,7 @@
             "Authority": "EPSG",
             "Code": 4936
           },
-          "BaseCRSID": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4936:",
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4936:",
           "Name": "ETRS89"
         },
         "Code": "4937",
@@ -794,8 +972,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4978",
-      "kind": "osdu:wks:reference-data.CoordinateReferenceSystem:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4978",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -823,8 +1001,8 @@
             "Code": 6500
           },
           "Name": "Cartesian 3D CS (geocentric). Axes: geocentric X Y Z. Orientations: X and Y in equatorial plane, X positive through intersection with prime meridian, Y through 0\u00b0N 90\u00b0E. Z axis parallel to mean earth rotation axis and positive towards North Pole. UoM: m.",
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data/UnitOfMeasure:m:",
-          "VerticalAxisUnitID": "{{NAMESPACE}}:reference-data/UnitOfMeasure:m:"
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+          "VerticalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
         },
         "Datum": {
           "AuthorityCode": {
@@ -892,8 +1070,8 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4979",
-      "kind": "osdu:wks:reference-data.CoordinateReferenceSystem:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4979",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -916,7 +1094,7 @@
             "Authority": "EPSG",
             "Code": 4978
           },
-          "BaseCRSID": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4978:",
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4978:",
           "Name": "WGS 84"
         },
         "Code": "4979",
@@ -929,8 +1107,8 @@
             "Code": 6423
           },
           "Name": "Ellipsoidal 3D CS. Axes: latitude, longitude, ellipsoidal height. Orientations: north, east, up. UoM: degree, degree, metre.",
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data/UnitOfMeasure:dega:",
-          "VerticalAxisUnitID": "{{NAMESPACE}}:reference-data/UnitOfMeasure:m:"
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+          "VerticalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
         },
         "Datum": {
           "AuthorityCode": {
@@ -998,7 +1176,826 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:ProjectedCRS.EPSG.23031",
+      "id": "{{NAMESPACE}}:reference-data--reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4230",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Code": "4230",
+        "CodeAsNumber": 4230,
+        "CodeSpace": "EPSG",
+        "CoordinateReferenceSystemType": "GeodeticCRS",
+        "CoordinateSystem": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6422
+          },
+          "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree",
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:"
+        },
+        "Datum": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6230
+          },
+          "Name": "European Datum 1950"
+        },
+        "ID": "GeodeticCRS::EPSG::4230",
+        "Kind": "geographic 2D",
+        "Name": "ED50",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4230\"},\"name\":\"GCS_European_1950\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433],AUTHORITY[\\\"EPSG\\\",4230]]\"}",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 3112
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1296
+            },
+            "BoundingBoxEastBoundLongitude": 48.61,
+            "BoundingBoxNorthBoundLatitude": 84.17,
+            "BoundingBoxSouthBoundLatitude": 25.71,
+            "BoundingBoxWestBoundLongitude": -16.1,
+            "Name": "Europe - ED50 by country"
+          },
+          "Name": "Europe - ED50 by country",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1027
+            },
+            "Name": "Geodesy."
+          }
+        },
+        "RevisionDate": "2004-10-23T00:00:00",
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 3112
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1296
+              },
+              "BoundingBoxEastBoundLongitude": 48.61,
+              "BoundingBoxNorthBoundLatitude": 84.17,
+              "BoundingBoxSouthBoundLatitude": 25.71,
+              "BoundingBoxWestBoundLongitude": -16.1,
+              "Name": "Europe - ED50 by country"
+            },
+            "Name": "Europe - ED50 by country",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1027
+              },
+              "Name": "Geodesy."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4231",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Code": "4231",
+        "CodeAsNumber": 4231,
+        "CodeSpace": "EPSG",
+        "CoordinateReferenceSystemType": "GeodeticCRS",
+        "CoordinateSystem": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6422
+          },
+          "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree",
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:"
+        },
+        "Datum": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6231
+          },
+          "Name": "European Datum 1987"
+        },
+        "ID": "GeodeticCRS::EPSG::4231",
+        "Kind": "geographic 2D",
+        "Name": "ED87",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4231\"},\"name\":\"GCS_European_1987\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGCS[\\\"GCS_European_1987\\\",DATUM[\\\"D_European_1987\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433],AUTHORITY[\\\"EPSG\\\",4231]]\"}",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 3113
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1297
+            },
+            "BoundingBoxEastBoundLongitude": 38.0,
+            "BoundingBoxNorthBoundLatitude": 84.722623821813,
+            "BoundingBoxSouthBoundLatitude": 34.880534471998,
+            "BoundingBoxWestBoundLongitude": -10.555896938101,
+            "Name": "Europe - west"
+          },
+          "Name": "Europe - west",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1027
+            },
+            "Name": "Geodesy."
+          }
+        },
+        "RevisionDate": "2004-01-06T00:00:00",
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 3113
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1297
+              },
+              "BoundingBoxEastBoundLongitude": 38.0,
+              "BoundingBoxNorthBoundLatitude": 84.722623821813,
+              "BoundingBoxSouthBoundLatitude": 34.880534471998,
+              "BoundingBoxWestBoundLongitude": -10.555896938101,
+              "Name": "Europe - west"
+            },
+            "Name": "Europe - west",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1027
+              },
+              "Name": "Geodesy."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4258",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "BaseCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4937
+          },
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4937:",
+          "Name": "ETRS89"
+        },
+        "Code": "4258",
+        "CodeAsNumber": 4258,
+        "CodeSpace": "EPSG",
+        "CoordinateReferenceSystemType": "GeodeticCRS",
+        "CoordinateSystem": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6422
+          },
+          "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree",
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:"
+        },
+        "Datum": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6258
+          },
+          "Name": "European Terrestrial Reference System 1989 ensemble"
+        },
+        "Description": "Has been realized through ETRF89, ETRF90, ETRF91, ETRF92, ETRF93, ETRF94, ETRF96, ETRF97, ETRF2000, ETRF2005 and ETRF2014. This 'ensemble' covers any or all of these realizations without distinction.",
+        "ID": "GeodeticCRS::EPSG::4258",
+        "Kind": "geographic 2D",
+        "Name": "ETRS89",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4258\"},\"name\":\"GCS_ETRS_1989\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGCS[\\\"GCS_ETRS_1989\\\",DATUM[\\\"D_ETRS_1989\\\",SPHEROID[\\\"GRS_1980\\\",6378137.0,298.257222101]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433],AUTHORITY[\\\"EPSG\\\",4258]]\"}",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 3140
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1298
+            },
+            "BoundingBoxEastBoundLongitude": 40.178745269776,
+            "BoundingBoxNorthBoundLatitude": 84.722623821813,
+            "BoundingBoxSouthBoundLatitude": 32.884955146013,
+            "BoundingBoxWestBoundLongitude": -16.096100515106,
+            "Name": "Europe - ETRF by country"
+          },
+          "Name": "Europe - ETRF by country",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1026
+            },
+            "Name": "Spatial referencing."
+          }
+        },
+        "RevisionDate": "2020-03-14T00:00:00",
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 3140
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1298
+              },
+              "BoundingBoxEastBoundLongitude": 40.178745269776,
+              "BoundingBoxNorthBoundLatitude": 84.722623821813,
+              "BoundingBoxSouthBoundLatitude": 32.884955146013,
+              "BoundingBoxWestBoundLongitude": -16.096100515106,
+              "Name": "Europe - ETRF by country"
+            },
+            "Name": "Europe - ETRF by country",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1026
+              },
+              "Name": "Spatial referencing."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4326",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "BaseCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4979
+          },
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4979:",
+          "Name": "WGS 84"
+        },
+        "Code": "4326",
+        "CodeAsNumber": 4326,
+        "CodeSpace": "EPSG",
+        "CoordinateReferenceSystemType": "GeodeticCRS",
+        "CoordinateSystem": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6422
+          },
+          "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree",
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:"
+        },
+        "Datum": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6326
+          },
+          "Name": "World Geodetic System 1984 ensemble"
+        },
+        "ID": "GeodeticCRS::EPSG::4326",
+        "Kind": "geographic 2D",
+        "Name": "WGS 84",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4326\"},\"name\":\"GCS_WGS_1984\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433],AUTHORITY[\\\"EPSG\\\",4326]]\"}",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 3202
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1262
+            },
+            "BoundingBoxEastBoundLongitude": 180.0,
+            "BoundingBoxNorthBoundLatitude": 90.0,
+            "BoundingBoxSouthBoundLatitude": -90.0,
+            "BoundingBoxWestBoundLongitude": -180.0,
+            "Name": "World"
+          },
+          "Name": "World",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1183
+            },
+            "Name": "Horizontal component of 3D system."
+          }
+        },
+        "RevisionDate": "2020-03-14T00:00:00",
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 3202
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1262
+              },
+              "BoundingBoxEastBoundLongitude": 180.0,
+              "BoundingBoxNorthBoundLatitude": 90.0,
+              "BoundingBoxSouthBoundLatitude": -90.0,
+              "BoundingBoxWestBoundLongitude": -180.0,
+              "Name": "World"
+            },
+            "Name": "World",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1183
+              },
+              "Name": "Horizontal component of 3D system."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4936",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Code": "4936",
+        "CodeAsNumber": 4936,
+        "CodeSpace": "EPSG",
+        "CoordinateReferenceSystemType": "GeodeticCRS",
+        "CoordinateSystem": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6500
+          },
+          "Name": "Cartesian 3D CS (geocentric). Axes: geocentric X Y Z. Orientations: X and Y in equatorial plane, X positive through intersection with prime meridian, Y through 0\u00b0N 90\u00b0E. Z axis parallel to mean earth rotation axis and positive towards North Pole. UoM: m.",
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+          "VerticalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
+        },
+        "Datum": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6258
+          },
+          "Name": "European Terrestrial Reference System 1989 ensemble"
+        },
+        "Description": "Has been realized through ETRF89, ETRF90, ETRF91, ETRF92, ETRF93, ETRF94, ETRF96, ETRF97, ETRF2000, ETRF2005 and ETRF2014. This 'ensemble' covers any or all of these realizations without distinction.",
+        "ID": "GeodeticCRS::EPSG::4936",
+        "Kind": "geocentric",
+        "Name": "ETRS89",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 3736
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1298
+            },
+            "BoundingBoxEastBoundLongitude": 40.178745269776,
+            "BoundingBoxNorthBoundLatitude": 84.722623821813,
+            "BoundingBoxSouthBoundLatitude": 32.884955146013,
+            "BoundingBoxWestBoundLongitude": -16.096100515106,
+            "Name": "Europe - ETRF by country"
+          },
+          "Name": "Europe - ETRF by country",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1026
+            },
+            "Name": "Spatial referencing."
+          }
+        },
+        "RevisionDate": "2020-03-14T00:00:00",
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 3736
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1298
+              },
+              "BoundingBoxEastBoundLongitude": 40.178745269776,
+              "BoundingBoxNorthBoundLatitude": 84.722623821813,
+              "BoundingBoxSouthBoundLatitude": 32.884955146013,
+              "BoundingBoxWestBoundLongitude": -16.096100515106,
+              "Name": "Europe - ETRF by country"
+            },
+            "Name": "Europe - ETRF by country",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1026
+              },
+              "Name": "Spatial referencing."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4937",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "BaseCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4936
+          },
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4936:",
+          "Name": "ETRS89"
+        },
+        "Code": "4937",
+        "CodeAsNumber": 4937,
+        "CodeSpace": "EPSG",
+        "CoordinateReferenceSystemType": "GeodeticCRS",
+        "CoordinateSystem": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6423
+          },
+          "Name": "Ellipsoidal 3D CS. Axes: latitude, longitude, ellipsoidal height. Orientations: north, east, up. UoM: degree, degree, metre.",
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+          "VerticalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
+        },
+        "Datum": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6258
+          },
+          "Name": "European Terrestrial Reference System 1989 ensemble"
+        },
+        "Description": "Has been realized through ETRF89, ETRF90, ETRF91, ETRF92, ETRF93, ETRF94, ETRF96, ETRF97, ETRF2000, ETRF2005 and ETRF2014. This 'ensemble' covers any or all of these realizations without distinction.",
+        "ID": "GeodeticCRS::EPSG::4937",
+        "Kind": "geographic 3D",
+        "Name": "ETRS89",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 3737
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1298
+            },
+            "BoundingBoxEastBoundLongitude": 40.178745269776,
+            "BoundingBoxNorthBoundLatitude": 84.722623821813,
+            "BoundingBoxSouthBoundLatitude": 32.884955146013,
+            "BoundingBoxWestBoundLongitude": -16.096100515106,
+            "Name": "Europe - ETRF by country"
+          },
+          "Name": "Europe - ETRF by country",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1026
+            },
+            "Name": "Spatial referencing."
+          }
+        },
+        "RevisionDate": "2020-03-14T00:00:00",
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 3737
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1298
+              },
+              "BoundingBoxEastBoundLongitude": 40.178745269776,
+              "BoundingBoxNorthBoundLatitude": 84.722623821813,
+              "BoundingBoxSouthBoundLatitude": 32.884955146013,
+              "BoundingBoxWestBoundLongitude": -16.096100515106,
+              "Name": "Europe - ETRF by country"
+            },
+            "Name": "Europe - ETRF by country",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1026
+              },
+              "Name": "Spatial referencing."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4978",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Code": "4978",
+        "CodeAsNumber": 4978,
+        "CodeSpace": "EPSG",
+        "CoordinateReferenceSystemType": "GeodeticCRS",
+        "CoordinateSystem": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6500
+          },
+          "Name": "Cartesian 3D CS (geocentric). Axes: geocentric X Y Z. Orientations: X and Y in equatorial plane, X positive through intersection with prime meridian, Y through 0\u00b0N 90\u00b0E. Z axis parallel to mean earth rotation axis and positive towards North Pole. UoM: m.",
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+          "VerticalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
+        },
+        "Datum": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6326
+          },
+          "Name": "World Geodetic System 1984 ensemble"
+        },
+        "ID": "GeodeticCRS::EPSG::4978",
+        "Kind": "geocentric",
+        "Name": "WGS 84",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 3778
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1262
+            },
+            "BoundingBoxEastBoundLongitude": 180.0,
+            "BoundingBoxNorthBoundLatitude": 90.0,
+            "BoundingBoxSouthBoundLatitude": -90.0,
+            "BoundingBoxWestBoundLongitude": -180.0,
+            "Name": "World"
+          },
+          "Name": "World",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1176
+            },
+            "Name": "Geodesy. Navigation and positioning using GPS satellite system."
+          }
+        },
+        "RevisionDate": "2020-03-14T00:00:00",
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 3778
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1262
+              },
+              "BoundingBoxEastBoundLongitude": 180.0,
+              "BoundingBoxNorthBoundLatitude": 90.0,
+              "BoundingBoxSouthBoundLatitude": -90.0,
+              "BoundingBoxWestBoundLongitude": -180.0,
+              "Name": "World"
+            },
+            "Name": "World",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1176
+              },
+              "Name": "Geodesy. Navigation and positioning using GPS satellite system."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4979",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "BaseCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4978
+          },
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4978:",
+          "Name": "WGS 84"
+        },
+        "Code": "4979",
+        "CodeAsNumber": 4979,
+        "CodeSpace": "EPSG",
+        "CoordinateReferenceSystemType": "GeodeticCRS",
+        "CoordinateSystem": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6423
+          },
+          "Name": "Ellipsoidal 3D CS. Axes: latitude, longitude, ellipsoidal height. Orientations: north, east, up. UoM: degree, degree, metre.",
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+          "VerticalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
+        },
+        "Datum": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6326
+          },
+          "Name": "World Geodetic System 1984 ensemble"
+        },
+        "ID": "GeodeticCRS::EPSG::4979",
+        "Kind": "geographic 3D",
+        "Name": "WGS 84",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 3779
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 2830
+            },
+            "BoundingBoxEastBoundLongitude": 180.0,
+            "BoundingBoxNorthBoundLatitude": 90.0,
+            "BoundingBoxSouthBoundLatitude": -90.0,
+            "BoundingBoxWestBoundLongitude": -180.0,
+            "Name": "World (by country)"
+          },
+          "Name": "World (by country)",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1176
+            },
+            "Name": "Geodesy. Navigation and positioning using GPS satellite system."
+          }
+        },
+        "RevisionDate": "2020-03-14T00:00:00",
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 3779
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 2830
+              },
+              "BoundingBoxEastBoundLongitude": 180.0,
+              "BoundingBoxNorthBoundLatitude": 90.0,
+              "BoundingBoxSouthBoundLatitude": -90.0,
+              "BoundingBoxWestBoundLongitude": -180.0,
+              "Name": "World (by country)"
+            },
+            "Name": "World (by country)",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1176
+              },
+              "Name": "Geodesy. Navigation and positioning using GPS satellite system."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS.EPSG.23031",
       "kind": "osdu:wks:reference-data.CoordinateReferenceSystem:1.0.0",
       "acl": {
         "owners": [
@@ -1022,7 +2019,7 @@
             "Authority": "EPSG",
             "Code": 4230
           },
-          "BaseCRSID": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:",
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:",
           "Name": "ED50"
         },
         "Code": "23031",
@@ -1035,7 +2032,7 @@
             "Code": 4400
           },
           "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m.",
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data/UnitOfMeasure:m:"
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
         },
         "Datum": {},
         "ID": "ProjectedCRS.EPSG.23031",
@@ -1105,7 +2102,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/CoordinateReferenceSystem:VerticalCRS.EPSG.5714",
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:VerticalCRS.EPSG.5714",
       "kind": "osdu:wks:reference-data.CoordinateReferenceSystem:1.0.0",
       "acl": {
         "owners": [

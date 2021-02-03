@@ -213,8 +213,9 @@ class EpsgManifestGenerator(object):
     CRS_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateReferenceSystem.1.0.0.json']
     TRF_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateTransformation.1.0.0.json']
     CODE_SPACE = 'EPSG'
-    CRS_KIND = '{}:reference-data.CoordinateReferenceSystem:1.0.0'.format(Constants.SCHEMA_AUTHORITY_SOURCE)
-    TRF_KIND = '{}:reference-data.CoordinateTransformation:1.0.0'.format(Constants.SCHEMA_AUTHORITY_SOURCE)
+    CRS_KIND = '{}:reference-data--CoordinateReferenceSystem:1.0.0'.format(Constants.SCHEMA_AUTHORITY_SOURCE)
+    TRF_KIND = '{}:reference-data--CoordinateTransformation:1.0.0'.format(Constants.SCHEMA_AUTHORITY_SOURCE)
+    ID_FMT = '{}::{}::{}'
     PR_VERSION = 'PE_10_3_1'
     # property names
     NAME = 'Name'
@@ -343,8 +344,8 @@ class EpsgManifestGenerator(object):
     def __create_manifest_record(kind: str, identity: str, data: CoordinateReferenceSystem) -> dict:
         et = kind.split(':')[2].split('.')[-1]
         manifest = {
-            'id': '{}:{}/{}:{}'.format(Constants.SRN_NAMESPACE_PREFIX, Constants.REF_DATA,
-                                       et, identity),
+            'id': '{}:{}--{}:{}'.format(Constants.SRN_NAMESPACE_PREFIX, Constants.REF_DATA,
+                                        et, identity),
             'kind': kind,
             'acl': Constants.ACL,
             'legal': Constants.LEGAL,
@@ -363,7 +364,7 @@ class EpsgManifestGenerator(object):
         data.transformation = self.__extract_b_crs_trf(trf, trf_id)
         data.kind = 'bound CRS'
         data.coordinate_reference_system_type = CoordinateReferenceSystem.CRSType.BOUND_CRS
-        data.id = '{}.{}.{}'.format(data.coordinate_reference_system_type.value, self.non_std_code_space, code)
+        data.id = self.ID_FMT.format(data.coordinate_reference_system_type.value, self.non_std_code_space, code)
         data.name = self.__create_eb_name(crs, trf)
         record = self.__create_manifest_record(self.CRS_KIND, data.id, data)
         # borrow from crs:
@@ -446,7 +447,7 @@ class EpsgManifestGenerator(object):
             data.code_space = self.CODE_SPACE
             t = GeoRepository.ENUM_LOOKUP[crs['Kind']]
             data.coordinate_reference_system_type = t
-            data.id = '{}.{}.{}'.format(t.value, self.CODE_SPACE, code)
+            data.id = self.ID_FMT.format(t.value, self.CODE_SPACE, code)
             data.name = crs.get(EpsgManifestGenerator.NAME)
             data.datum = self.__extract_datum(crs.get('Datum'))
             data.kind = crs.get('Kind')
@@ -490,7 +491,7 @@ class EpsgManifestGenerator(object):
             if data.concatenated_transformations is not None:
                 t = 'ConcatenatedTransformation'
             data.coordinate_transformation_type = t
-            data.trf_id = '{}.{}.{}'.format(t, self.CODE_SPACE, code)
+            data.trf_id = self.ID_FMT.format(t, self.CODE_SPACE, code)
             rd = trf.get('RevisionDate')
             data.revision_date = datetime.datetime.fromisoformat(rd)
             data.source_crs = self.__extract_crs_from_dict(trf.get('SourceCrs'), CoordinateTransformation.SourceCRS())
@@ -809,10 +810,10 @@ class EpsgManifestGenerator(object):
             cat_id = cat_id[:-1]  # strip the colon
         if cat_id.startswith(Constants.SRN_NAMESPACE_PREFIX):
             if 'CoordinateReferenceSystem' in cat_id:
-                cat_id = cat_id.split('reference-data/CoordinateReferenceSystem:')[-1]
+                cat_id = cat_id.split('reference-data--CoordinateReferenceSystem:')[-1]
                 manifest = self.crs_catalog.get(cat_id)
             else:
-                cat_id = cat_id.split('reference-data/CoordinateTransformation:')[-1]
+                cat_id = cat_id.split('reference-data--CoordinateTransformation:')[-1]
                 manifest = self.trf_catalog.get(cat_id)
             result = manifest.get('data')
         return result
@@ -820,7 +821,7 @@ class EpsgManifestGenerator(object):
 
 class UnitOfMeasures(object):
     PATH = [os.path.dirname(os.path.dirname(os.path.dirname(__file__))), 'Manifests', 'reference-data',
-            'UnitOfMeasure.1.0.0.json']
+            'OPEN', 'UnitOfMeasure.1.0.0.json']
 
     def __init__(self):
         manifest = os.path.join(*self.PATH)
