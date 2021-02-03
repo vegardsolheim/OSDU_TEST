@@ -784,6 +784,31 @@
     "kind": "osdu:wks:AbstractPersistableReference:1.0.0",
     "relations": []
   },
+  "AbstractPoint.1.0.0": {
+    "dependencies": [
+      "AbstractSpatialLocation.1.0.0"
+    ],
+    "entity_name": "AbstractPoint",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractPoint:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "GeographicPointLocation",
+        "targetEntity": "AbstractSpatialLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ProjectedPointLocation",
+        "targetEntity": "AbstractSpatialLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "AbstractProject.1.0.0": {
     "dependencies": [
       "AbstractAliasNames.1.0.0"
@@ -6194,6 +6219,39 @@
       }
     ]
   },
+  "WellReportingStream.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0",
+      "AbstractFacility.1.0.0"
+    ],
+    "entity_name": "WellReportingStream",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--WellReportingStream:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFacility.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
   "Wellbore.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.0.0",
@@ -6288,6 +6346,175 @@
         "cardinality": "1",
         "name": "GeographicBottomHoleLocation",
         "targetEntity": "AbstractSpatialLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "WellboreCompletion.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0",
+      "AbstractFacility.1.0.0",
+      "AbstractPoint.1.0.0"
+    ],
+    "entity_name": "WellboreCompletion",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--WellboreCompletion:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFacility.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreCompletionID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurementID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreCompletionTopPoint",
+        "targetEntity": "AbstractPoint.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreCompletionBottomPoint",
+        "targetEntity": "AbstractPoint.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "WellboreContactInterval.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0",
+      "AbstractFacility.1.0.0"
+    ],
+    "entity_name": "WellboreContactInterval",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--WellboreContactInterval:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFacility.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellboreCompletionID",
+        "targetEntity": "WellboreCompletion",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurementID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "WellboreIntersectionSet.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractPoint.1.0.0"
+    ],
+    "entity_name": "WellboreIntersectionSet",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--WellboreIntersectionSet:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurementID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellboreIntersections.FeatureEntry.MarkerPoint",
+        "targetEntity": "AbstractPoint.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellboreIntersections.FeatureExit.MarkerPoint",
+        "targetEntity": "AbstractPoint.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -6454,6 +6681,39 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      }
+    ]
+  },
+  "WellheadStream.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0",
+      "AbstractFacility.1.0.0"
+    ],
+    "entity_name": "WellheadStream",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--WellheadStream:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFacility.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
       }
     ]
   },

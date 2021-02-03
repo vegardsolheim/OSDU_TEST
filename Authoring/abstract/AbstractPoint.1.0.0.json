@@ -1,0 +1,32 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractPoint.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractPoint",
+  "description": "A specific marker designating the entry to (top), or exit from (bottom) the feature the wellbore intersects",
+  "type": "object",
+  "properties": {
+    "MeasuredDepth": {
+      "type": "number",
+      "title": "TopMeasuredDepth",
+      "description": "The measured depth along the Wellbore to the marker point.",
+      "x-osdu-frame-of-reference": "UOM:length"
+    },
+    "TrueVerticalDepth": {
+      "type": "number",
+      "title": "TopTrueVerticalDepth",
+      "description": "The difference in elevation between the reference point and the measured depth of the marker point.",
+      "x-osdu-frame-of-reference": "UOM:length"
+    },
+    "GeographicPointLocation": {
+      "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json",
+      "title": "GeographicPointLocation",
+      "description": "The location of the marker denoted by a specified geographic horizontal coordinate reference system (Horizontal CRS), such as WGS84, NAD27, or ED50. 'Projected' in this property does not mean 'planned' or 'projected-to-bit'. If both GeographicMarkerLocation and ProjectedMarkerLocation properties are populated on this marker, they must identify the same point, just in different CRSs."
+    },
+    "ProjectedPointLocation": {
+      "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json",
+      "title": "ProjectedPointLocation",
+      "description": "The location of the marker denoted by a projected horizontal coordinate reference system (Horizontal CRS), such as UTM zone. 'Projected' in this property does not mean 'planned' or 'projected-to-bit'. If both GeographicMarkerLocation and ProjectedMarkerLocation properties are populated on this marker, they must identify the same point, just in different CRSs."
+    }
+  }
+}

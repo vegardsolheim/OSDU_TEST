@@ -1,0 +1,80 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-governance-model": "LOCAL",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/WellboreContactInterval.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WellboreContactInterval",
+  "description": "A measured depth range within a Wellbore that is intended to put the Wellbore in contact with one or more stratigraphic zones for the purpose of injection, production or service.\u00a0WellboreContactIntervals ranges are always stratigraphically aligned, regardless of type.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractFacility.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellboreID": {
+          "type": "string",
+          "title": "Wellbore",
+          "description": "Business natural key or code of the Wellbore to which this record belongs",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-revision": "evergreen",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "WellboreCompletionID": {
+          "type": "array",
+          "title": "WellboreCompletionID",
+          "description": "Business natural key or code of the Wellbore Completion(s) to which this record belongs.",
+          "x-osdu-attribution-authority": "PPDM",
+          "x-osdu-attribution-publication": "PPDM WIAW",
+          "x-osdu-attribution-revision": 2.4,
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreCompletion:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "VerticalMeasurementID": {
+          "type": "string",
+          "title": "VerticalMeasurementID",
+          "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all marker measured depths of the WellboreContactIntervals array.",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-revision": "evergreen",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "FeatureID (Placeholder)": {
+          "type": "number",
+          "title": "FeatureID (Placeholder)",
+          "description": "Business natural key or code of the Feature (i.e. Reservoir) entity to which this record belongs. (Note: This will have to align with the Reservoir sub-group reservoir definitions. May require additional attributes (i.e. Type to designate Reservoir or ReservoirZone)",
+          "x-osdu-attribution-authority": "PPDM",
+          "x-osdu-attribution-publication": "PPDM WIAW",
+          "x-osdu-attribution-revision": 2.4
+        },
+        "WellboreContactIntervalType": {
+          "type": "string",
+          "title": "WellboreContactIntervalType",
+          "description": "Denotes the category or type of the interval. Reference Values: \"Stratigraphic\", \"Open hole\" , \"Perforated\", or \"Completion\"",
+          "x-osdu-attribution-authority": "PPDM",
+          "x-osdu-attribution-publication": "PPDM WIAW",
+          "x-osdu-attribution-revision": 2.4
+        },
+        "TotalLengthOfContact": {
+          "type": "number",
+          "title": "TotalLengthOfContact",
+          "description": "The sum of the length of Wellbore in contact with the subsurface. This is not necessarily equal to the bottom measured depth minus the top measured depth, rather the sum of intervals within that range which are actually in contact, e.g. the sum of the length of included perforations",
+          "x-osdu-frame-of-reference": "UOM:length",
+          "x-osdu-attribution-authority": "PPDM",
+          "x-osdu-attribution-publication": "PPDM WIAW",
+          "x-osdu-attribution-revision": 2.4
+        }
+      },
+      "required": [
+        "WellboreID",
+        "FeatureID (Placeholder)",
+        "WellboreContactIntervalType"
+      ]
+    }
+  ]
+}

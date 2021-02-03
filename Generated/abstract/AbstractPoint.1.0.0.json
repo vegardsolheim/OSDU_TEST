@@ -1,0 +1,35 @@
+{
+  "x-osdu-license": "Copyright 2021, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractPoint.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "x-osdu-schema-source": "osdu:wks:AbstractPoint:1.0.0",
+  "title": "AbstractPoint",
+  "description": "A specific marker designating the entry to (top), or exit from (bottom) the feature the wellbore intersects",
+  "type": "object",
+  "properties": {
+    "MeasuredDepth": {
+      "type": "number",
+      "title": "TopMeasuredDepth",
+      "description": "The measured depth along the Wellbore to the marker point.",
+      "x-osdu-frame-of-reference": "UOM:length"
+    },
+    "TrueVerticalDepth": {
+      "type": "number",
+      "title": "TopTrueVerticalDepth",
+      "description": "The difference in elevation between the reference point and the measured depth of the marker point.",
+      "x-osdu-frame-of-reference": "UOM:length"
+    },
+    "GeographicPointLocation": {
+      "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json",
+      "title": "GeographicPointLocation",
+      "description": "The location of the marker denoted by a specified geographic horizontal coordinate reference system (Horizontal CRS), such as WGS84, NAD27, or ED50. 'Projected' in this property does not mean 'planned' or 'projected-to-bit'. If both GeographicMarkerLocation and ProjectedMarkerLocation properties are populated on this marker, they must identify the same point, just in different CRSs."
+    },
+    "ProjectedPointLocation": {
+      "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json",
+      "title": "ProjectedPointLocation",
+      "description": "The location of the marker denoted by a projected horizontal coordinate reference system (Horizontal CRS), such as UTM zone. 'Projected' in this property does not mean 'planned' or 'projected-to-bit'. If both GeographicMarkerLocation and ProjectedMarkerLocation properties are populated on this marker, they must identify the same point, just in different CRSs."
+    }
+  },
+  "x-osdu-inheriting-from-kind": []
+}

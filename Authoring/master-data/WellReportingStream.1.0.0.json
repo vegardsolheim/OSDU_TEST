@@ -1,0 +1,76 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-governance-model": "LOCAL",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/WellReportingStream.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WellReportingStream",
+  "description": "This represents a segmented  stream of fluids to support the allocation and aggregation of volumes.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractFacility.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellReportingStreamID": {
+          "type": "string",
+          "title": "WellReportingStreamID",
+          "description": "Business natural key or code of the WellReportingStream",
+          "x-osdu-skip-indexing": true,
+          "x-osdu-attribution-authority": "PPDM",
+          "x-osdu-attribution-publication": "PPDM WIAW",
+          "x-osdu-attribution-revision": 2.4
+        },
+        "WellID": {
+          "type": "string",
+          "title": "WellID",
+          "description": "Business natural key or code of the Well to which this record belongs",
+          "x-osdu-skip-indexing": true,
+          "x-osdu-attribution-authority": "OSDU",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "WellEntityType": {
+          "type": "string",
+          "title": "WellEntityType",
+          "description": "The specific Well component level to which the stream volumes are to be reported (e.g. Well Origin, Wellbore, Wellbore Completion, Wellbore Contact Interval, Wellhead Stream)",
+          "x-osdu-attribution-authority": "PPDM",
+          "x-osdu-attribution-publication": "PPDM WIAW",
+          "x-osdu-attribution-revision": 2.4
+        },
+        "WellEntityID": {
+          "type": "string",
+          "title": "WellEntityID",
+          "description": "The alias preferred or favored by a Business Unit or Function to uniquely identify the Well Entity to which the stream volumes are to be reported, for example, Wellbore Completion, Wellbore Contact Interval, etc.",
+          "x-osdu-attribution-authority": "PPDM",
+          "x-osdu-attribution-publication": "PPDM WIAW",
+          "x-osdu-attribution-revision": 2.4
+        },
+        "ParentEntityType": {
+          "type": "string",
+          "title": "ParentEntityType",
+          "description": "The specific type of Component Entity from which stream volumes are being allocated to the Well Entity. Note that this may be a higher order well entity, such as in the case of a Wellhead Stream allocating to the subsurface at a Wellbore Contact Interval level, or a non-well entity, such as in the case of a Facility volume being allocated to a Well.",
+          "x-osdu-attribution-authority": "PPDM",
+          "x-osdu-attribution-publication": "PPDM WIAW",
+          "x-osdu-attribution-revision": 2.4
+        },
+        "ParentEntityID": {
+          "type": "string",
+          "title": "ParentEntityID",
+          "description": "The alias preferred or favored by a Business Unit or Function to uniquely identify the parent entity in the case that stream volumes are being allocated to a well component from a higher order entity. (i.e.: Wellhead Stream)",
+          "x-osdu-attribution-authority": "PPDM",
+          "x-osdu-attribution-publication": "PPDM WIAW",
+          "x-osdu-attribution-revision": 2.4
+        }
+      },
+      "required": [
+        "WellReportingStreamID",
+        "WellID",
+        "WellEntityType"
+      ]
+    }
+  ]
+}
