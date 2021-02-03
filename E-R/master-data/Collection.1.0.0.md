@@ -6,7 +6,6 @@
 # Collection [Status: Pending]
 Collection of objects ingested in the data platform. The collection is persisted and can group objects of different nature, including master data, work-product-components and reference data. A Collection can also contain Collection(s).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Collection:1.0.0`
-* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema Collection.1.0.0](../../Authoring/master-data/Collection.1.0.0.json)
 * Link to &rarr; [Generated Schema Collection.1.0.0](../../Generated/master-data/Collection.1.0.0.json)
 * Link to &rarr; [Example Record Collection.1.0.0](../../Examples/master-data/Collection.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -82,10 +81,18 @@ Collection of objects ingested in the data platform. The collection is persisted
 |data.VersionCreationReason|[AbstractMaster.1.0.0](../abstract/AbstractMaster.1.0.0.md)|string|optional|Version Creation Reason|This describes the reason that caused the creation of a new version of this master data.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.MemberIDs[]| |string|required|MemberIDs|List of objects part of the Collection, defined as an array of the member IDs|<code>^[\w\-\.]+:(master-data\-\-[\w\-\.]+&#124;reference-data\-\-[\w\-\.]+&#124;work-product-component\-\-[\w\-\.]+):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|["namespace:work-product-component--SeismicHorizon:a7a81843-9bea-5ce4-913c-f67e4ea154ff:", "namespace:work-product-component--SeismicHorizon:aff9a086-3da6-53c0-baef-222c2273a040:"]|
 |data.Description| |string|required|Description|Describes the Collection (free string)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
-|data.Purpose| |string|required|Purpose|Purpose of the Collection|<code>^[\w\-\.]+:reference-data\-\-CollectionPurpose:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
-|data.ParentCollectionID| |string|required|ParentCollectionID|If this Collection is nested within another Collection, this property points to the Parent Collection ID. Otherwise, leave empty.|<code>^[\w\-\.]+:master-data\-\-Collection:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|data.Purpose &rarr; [CollectionPurpose](../reference-data/CollectionPurpose.1.0.0.md)| |string|required|Purpose|Purpose of the Collection|<code>^[\w\-\.]+:reference-data\-\-CollectionPurpose:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CollectionPurpose](../reference-data/CollectionPurpose.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|data.ParentCollectionID &rarr; [Collection](Collection.1.0.0.md)| |string|required|ParentCollectionID|If this Collection is nested within another Collection, this property points to the Parent Collection ID. Otherwise, leave empty.|<code>^[\w\-\.]+:master-data\-\-Collection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Collection](Collection.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.HomogeneousMemberKind| |string|optional|HomogeneousMemberKind|If the Collection is homogeneous, this indicates the single data schema Kind within the collection (without the semantic version number). If the collection is heterogeneous (collecting multiple data types) leave this property empty.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|osdu:wks:work-product-component--SeismicHorizon|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram Collection
+ 
+![Collection.1.0.0](../_diagrams/master-data/Collection.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
