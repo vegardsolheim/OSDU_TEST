@@ -256,7 +256,7 @@ class Constants(object):
                     g = lg[-1]
                 else:
                     g = lg[i]
-                if i > len(le):
+                if i >= len(le):
                     e = le[-1]
                 else:
                     e = le[i]
