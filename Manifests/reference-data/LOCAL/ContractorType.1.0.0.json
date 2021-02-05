@@ -22,10 +22,10 @@
       },
       "data": {
         "Name": "Recording",
-        "Description": "Performs data acquisition",
+        "Description": "Performs data acquisition.",
         "Code": "Record",
         "ID": "Record",
-        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 04925f03."
       }
     },
     {
@@ -49,10 +49,10 @@
       },
       "data": {
         "Name": "Line Clearing",
-        "Description": "Prepares onshore swath access",
+        "Description": "Prepares onshore swath access.",
         "Code": "LineClear",
         "ID": "LineClear",
-        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 04925f03."
       }
     },
     {
@@ -76,10 +76,10 @@
       },
       "data": {
         "Name": "Positioning",
-        "Description": "Establishes location of surface equipment",
+        "Description": "Establishes location of surface equipment.",
         "Code": "Position",
         "ID": "Position",
-        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 04925f03."
       }
     },
     {
@@ -103,10 +103,10 @@
       },
       "data": {
         "Name": "Data Processing",
-        "Description": "Transforms data",
+        "Description": "Transforms data.",
         "Code": "DataProc",
         "ID": "DataProc",
-        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 04925f03."
       }
     }
   ]
