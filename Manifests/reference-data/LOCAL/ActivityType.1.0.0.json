@@ -1,0 +1,65 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityType:Run%20Tubular",
+      "kind": "osdu:wks:reference-data--ActivityType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Run Tubular",
+        "Description": "Pick up casing/liner joints, make it up to a string and run in hole. Includes casing, liner, tie back string, centre pillar and production tubing Does not include drillstring or coiled tubing.",
+        "AttributionAuthority": "POSC",
+        "AttributionPublication": "http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html",
+        "AttributionRevision": "2.2.2",
+        "ID": "Run%20Tubular",
+        "Code": "Run Tubular",
+        "Source": "Workbook Authoring/ActivityType.1.0.0.xlsx; commit SHA eeac93f2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityType:Pull%20Tubular",
+      "kind": "osdu:wks:reference-data--ActivityType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pull Tubular",
+        "Description": "Pull tubular (casing, liner, production tubing or tie back string) out of hole and lay down joints. A tubular normally includes drillstring, but drillstring is not included in this activity, nor coiled tubing.",
+        "AttributionAuthority": "POSC",
+        "AttributionPublication": "http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html",
+        "AttributionRevision": "2.2.2",
+        "ID": "Pull%20Tubular",
+        "Code": "Pull Tubular",
+        "Source": "Workbook Authoring/ActivityType.1.0.0.xlsx; commit SHA eeac93f2."
+      }
+    }
+  ]
+}

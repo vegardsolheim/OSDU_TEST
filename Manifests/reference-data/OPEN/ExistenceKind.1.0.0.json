@@ -22,12 +22,12 @@
       },
       "data": {
         "Name": "Prototype",
-        "Description": "The data describes a concrete implementation currently setup on field for TEST purpose",
+        "Description": "The data describes a concrete implementation currently setup on field for TEST purpose.",
         "AttributionAuthority": "OSDU",
         "Comment": "Proposed for Tubular (Well Delivery Schema)",
         "ID": "Prototype",
         "Code": "Prototype",
-        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 5953f7d5."
       }
     },
     {
@@ -51,12 +51,12 @@
       },
       "data": {
         "Name": "Planned",
-        "Description": "The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed",
+        "Description": "The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed.",
         "AttributionAuthority": "OSDU",
         "Comment": "Proposed for Tubular (Well Delivery Schema)",
         "ID": "Planned",
         "Code": "Planned",
-        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 5953f7d5."
       }
     },
     {
@@ -80,12 +80,152 @@
       },
       "data": {
         "Name": "Actual",
-        "Description": "The data describes a concrete, real implementation currently setup on field",
+        "Description": "The data describes a concrete, real implementation currently setup on field.",
         "AttributionAuthority": "OSDU",
         "Comment": "Proposed for Tubular (Well Delivery Schema)",
         "ID": "Actual",
         "Code": "Actual",
-        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 5953f7d5."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExistenceKind:Proposed",
+      "kind": "osdu:wks:reference-data--ExistenceKind:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Proposed",
+        "Description": "The data describes a proposed implementation of object under study and/or analysis, subject to evolve - prior to being planned.",
+        "AttributionAuthority": "OSDU",
+        "ID": "Proposed",
+        "Code": "Proposed",
+        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 5953f7d5."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExistenceKind:Inactive",
+      "kind": "osdu:wks:reference-data--ExistenceKind:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Inactive",
+        "Description": "The data described are no longer active.",
+        "AttributionAuthority": "OSDU",
+        "ID": "Inactive",
+        "Code": "Inactive",
+        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 5953f7d5."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExistenceKind:Marked%20for%20Disposal",
+      "kind": "osdu:wks:reference-data--ExistenceKind:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Marked for Disposal",
+        "Description": "The data are marked for disposal.",
+        "AttributionAuthority": "OSDU",
+        "ID": "Marked%20for%20Disposal",
+        "Code": "Marked for Disposal",
+        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 5953f7d5."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExistenceKind:Predicted",
+      "kind": "osdu:wks:reference-data--ExistenceKind:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Predicted",
+        "Description": "The data describes a prediction or forecast.",
+        "AttributionAuthority": "OSDU",
+        "ID": "Predicted",
+        "Code": "Predicted",
+        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 5953f7d5."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExistenceKind:Simulated",
+      "kind": "osdu:wks:reference-data--ExistenceKind:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Simulated",
+        "Description": "The data is generated as a result of a simulation.",
+        "AttributionAuthority": "OSDU",
+        "ID": "Simulated",
+        "Code": "Simulated",
+        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 5953f7d5."
       }
     }
   ]

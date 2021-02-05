@@ -22,11 +22,12 @@
       },
       "data": {
         "Name": "Well",
-        "Description": "A well is an actual or proposed hole in the ground, designed to exchange fluids between a subsurface reservoir and the surface (or another reservoir) or to enable the detection and measurement of rock properties.  A well may consist of zero, one, or more wellbores. [Source:PPDM]",
+        "Description": "A Well is a permitted or actual drilled hole in the ground designed to exchange (or facilitate the exchange of) fluids between a subsurface reservoir and the surface (or another reservoir), or to enable the detection and measurement of rock properties.",
         "AttributionAuthority": "PPDM",
+        "AttributionPublication": "https://whatisawell.ppdm.org/components",
         "ID": "Well",
         "Code": "Well",
-        "Source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 14b3656e."
       }
     },
     {
@@ -50,11 +51,12 @@
       },
       "data": {
         "Name": "Wellbore",
-        "Description": "A Wellbore is a path of drilled footage, from the Well (top/start) to a\nterminating point (bottom/end). [Source:PPDM]",
+        "Description": "A Wellbore is a path of drilled footage, from the Well (top/start) to a terminating point (bottom/end).",
         "AttributionAuthority": "PPDM",
+        "AttributionPublication": "https://whatisawell.ppdm.org/components",
         "ID": "Wellbore",
         "Code": "Wellbore",
-        "Source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 14b3656e."
       }
     }
   ]

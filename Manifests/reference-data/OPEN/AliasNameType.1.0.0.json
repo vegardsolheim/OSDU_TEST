@@ -26,7 +26,7 @@
         "AttributionAuthority": "OSDU",
         "ID": "Regulatory%20Identifier",
         "Code": "Regulatory Identifier ",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f8f2aece."
       }
     },
     {
@@ -54,7 +54,7 @@
         "AttributionAuthority": "OSDU",
         "ID": "Common%20Name",
         "Code": "Common Name",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f8f2aece."
       }
     },
     {
@@ -82,7 +82,7 @@
         "AttributionAuthority": "OSDU",
         "ID": "Subscription%20Well%20Name",
         "Code": "Subscription Well Name",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f8f2aece."
       }
     },
     {
@@ -110,7 +110,7 @@
         "AttributionAuthority": "OSDU",
         "ID": "Lease%20Identifier",
         "Code": "Lease Identifier",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f8f2aece."
       }
     },
     {
@@ -134,11 +134,11 @@
       },
       "data": {
         "Name": "Local Language Name",
-        "Description": "Local Language Name",
+        "Description": "An alias name in local language.",
         "AttributionAuthority": "OSDU",
         "ID": "Local%20Language%20Name",
         "Code": "Local Language Name",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f8f2aece."
       }
     },
     {
@@ -162,11 +162,11 @@
       },
       "data": {
         "Name": "Preferred Name",
-        "Description": "preferred name assigned by the firm. ",
+        "Description": "Preferred name assigned by the firm. ",
         "AttributionAuthority": "OSDU",
         "ID": "Preferred%20Name",
         "Code": "Preferred Name",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f8f2aece."
       }
     },
     {
@@ -194,7 +194,7 @@
         "AttributionAuthority": "OSDU",
         "ID": "Regulatory%20Name",
         "Code": "Regulatory Name",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f8f2aece."
       }
     },
     {
@@ -218,10 +218,11 @@
       },
       "data": {
         "Name": "Short Name",
+        "Description": "A short name or abbreviated name.",
         "AttributionAuthority": "OSDU",
         "ID": "Short%20Name",
         "Code": "Short Name",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f8f2aece."
       }
     },
     {
@@ -249,7 +250,7 @@
         "AttributionAuthority": "OSDU",
         "ID": "Unique%20Identifier",
         "Code": "Unique Identifier",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f8f2aece."
       }
     },
     {
@@ -277,7 +278,7 @@
         "AttributionAuthority": "OSDU",
         "ID": "Project%20Number",
         "Code": "Project Number",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f8f2aece."
       }
     },
     {
@@ -301,10 +302,11 @@
       },
       "data": {
         "Name": "Wellbore Number",
+        "Description": "A wellbore identifier in context of a regulatory agency, e.g. NPD, OGA.",
         "AttributionAuthority": "OSDU",
         "ID": "Wellbore%20Number",
         "Code": "Wellbore Number",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f8f2aece."
       }
     },
     {
@@ -332,7 +334,7 @@
         "AttributionAuthority": "OSDU",
         "ID": "Industry%20Name",
         "Code": "Industry Name",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f8f2aece."
       }
     },
     {
@@ -360,7 +362,7 @@
         "AttributionAuthority": "OSDU",
         "ID": "Industry%20Code",
         "Code": "Industry Code",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA f8f2aece."
       }
     }
   ]
