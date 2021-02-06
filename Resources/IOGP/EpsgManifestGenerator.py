@@ -234,6 +234,8 @@ class EpsgManifestGenerator(object):
                             default=None)
         parser.add_argument('-code_space', help='The Code space for non-EPSG data',
                             default='OSDU')
+        parser.add_argument('-workbook', help='Transfer definitions to the workbook, default False.',
+                            action='store_true', default=False)
         arguments = parser.parse_args()
         self.esri = EsriWkt.EsriWkt()
         self.units = UnitOfMeasures()
@@ -251,8 +253,11 @@ class EpsgManifestGenerator(object):
         if self.crs is not None and self.trf is not None:
             eb = self.__create_bound_crs()
             print('Created BoundCRS {}'.format(self.__get_catalog_item_name(eb)))
-        self.__save_crs_manifest()
-        self.__save_trf_manifest()
+        if arguments.workbook:
+            print('save to workbook')
+        elif self.crs is not None or self.trf is not None:
+            self.__save_crs_manifest()
+            self.__save_trf_manifest()
 
     def __get_catalog_item_name(self, cat_id: str) -> str:
         result = 'error'
