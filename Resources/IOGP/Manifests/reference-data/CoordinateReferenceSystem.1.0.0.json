@@ -1,23 +1,12 @@
 {
-  "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031018",
-      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
         ],
         "viewers": [
           "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
       "data": {
@@ -37,8 +26,8 @@
             "Authority": "EPSG",
             "Code": 4400
           },
-          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m.",
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m."
         },
         "ID": "BoundCRS::OSDU::23031018",
         "Kind": "bound CRS",
@@ -88,25 +77,25 @@
             }
           }
         ]
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031023",
-      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
       },
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031018",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
       "legal": {
         "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      }
+    },
+    {
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
         ]
       },
       "data": {
@@ -126,8 +115,8 @@
             "Authority": "EPSG",
             "Code": 4400
           },
-          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m.",
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m."
         },
         "ID": "BoundCRS::OSDU::23031023",
         "Kind": "bound CRS",
@@ -177,25 +166,25 @@
             }
           }
         ]
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031024",
-      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
       },
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031023",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
       "legal": {
         "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      }
+    },
+    {
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
         ]
       },
       "data": {
@@ -215,8 +204,8 @@
             "Authority": "EPSG",
             "Code": 4400
           },
-          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m.",
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m."
         },
         "ID": "BoundCRS::OSDU::23031024",
         "Kind": "bound CRS",
@@ -242,7 +231,7 @@
           },
           "Name": "UTM zone 31N"
         },
-        "RevisionDate": "2021-02-03T00:00:00",
+        "RevisionDate": "2021-02-07T00:00:00",
         "Transformation": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -266,25 +255,25 @@
             }
           }
         ]
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4230",
-      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
       },
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031024",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
       "legal": {
         "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      }
+    },
+    {
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
         ]
       },
       "data": {
@@ -297,8 +286,8 @@
             "Authority": "EPSG",
             "Code": 6422
           },
-          "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree",
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:"
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+          "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree"
         },
         "Datum": {
           "AuthorityCode": {
@@ -364,25 +353,25 @@
             }
           }
         ]
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4231",
-      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
       },
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4230",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
       "legal": {
         "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      }
+    },
+    {
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
         ]
       },
       "data": {
@@ -395,8 +384,8 @@
             "Authority": "EPSG",
             "Code": 6422
           },
-          "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree",
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:"
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+          "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree"
         },
         "Datum": {
           "AuthorityCode": {
@@ -462,25 +451,25 @@
             }
           }
         ]
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4258",
-      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
       },
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4231",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
       "legal": {
         "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      }
+    },
+    {
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
         ]
       },
       "data": {
@@ -501,8 +490,8 @@
             "Authority": "EPSG",
             "Code": 6422
           },
-          "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree",
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:"
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+          "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree"
         },
         "Datum": {
           "AuthorityCode": {
@@ -569,25 +558,25 @@
             }
           }
         ]
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4326",
-      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
       },
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4258",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
       "legal": {
         "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      }
+    },
+    {
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
         ]
       },
       "data": {
@@ -608,8 +597,8 @@
             "Authority": "EPSG",
             "Code": 6422
           },
-          "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree",
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:"
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+          "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree"
         },
         "Datum": {
           "AuthorityCode": {
@@ -675,25 +664,25 @@
             }
           }
         ]
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4936",
-      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
       },
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4326",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
       "legal": {
         "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      }
+    },
+    {
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
         ]
       },
       "data": {
@@ -706,8 +695,8 @@
             "Authority": "EPSG",
             "Code": 6500
           },
-          "Name": "Cartesian 3D CS (geocentric). Axes: geocentric X Y Z. Orientations: X and Y in equatorial plane, X positive through intersection with prime meridian, Y through 0\u00b0N 90\u00b0E. Z axis parallel to mean earth rotation axis and positive towards North Pole. UoM: m.",
           "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+          "Name": "Cartesian 3D CS (geocentric). Axes: geocentric X Y Z. Orientations: X and Y in equatorial plane, X positive through intersection with prime meridian, Y through 0\u00b0N 90\u00b0E. Z axis parallel to mean earth rotation axis and positive towards North Pole. UoM: m.",
           "VerticalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
         },
         "Datum": {
@@ -774,25 +763,25 @@
             }
           }
         ]
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4937",
-      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
       },
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4936",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
       "legal": {
         "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      }
+    },
+    {
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
         ]
       },
       "data": {
@@ -813,8 +802,8 @@
             "Authority": "EPSG",
             "Code": 6423
           },
-          "Name": "Ellipsoidal 3D CS. Axes: latitude, longitude, ellipsoidal height. Orientations: north, east, up. UoM: degree, degree, metre.",
           "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+          "Name": "Ellipsoidal 3D CS. Axes: latitude, longitude, ellipsoidal height. Orientations: north, east, up. UoM: degree, degree, metre.",
           "VerticalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
         },
         "Datum": {
@@ -881,25 +870,25 @@
             }
           }
         ]
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4978",
-      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
       },
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4937",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
       "legal": {
         "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      }
+    },
+    {
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
         ]
       },
       "data": {
@@ -912,8 +901,8 @@
             "Authority": "EPSG",
             "Code": 6500
           },
-          "Name": "Cartesian 3D CS (geocentric). Axes: geocentric X Y Z. Orientations: X and Y in equatorial plane, X positive through intersection with prime meridian, Y through 0\u00b0N 90\u00b0E. Z axis parallel to mean earth rotation axis and positive towards North Pole. UoM: m.",
           "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+          "Name": "Cartesian 3D CS (geocentric). Axes: geocentric X Y Z. Orientations: X and Y in equatorial plane, X positive through intersection with prime meridian, Y through 0\u00b0N 90\u00b0E. Z axis parallel to mean earth rotation axis and positive towards North Pole. UoM: m.",
           "VerticalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
         },
         "Datum": {
@@ -979,25 +968,25 @@
             }
           }
         ]
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4979",
-      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
       },
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4978",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
       "legal": {
         "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      }
+    },
+    {
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
         ]
       },
       "data": {
@@ -1018,8 +1007,8 @@
             "Authority": "EPSG",
             "Code": 6423
           },
-          "Name": "Ellipsoidal 3D CS. Axes: latitude, longitude, ellipsoidal height. Orientations: north, east, up. UoM: degree, degree, metre.",
           "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+          "Name": "Ellipsoidal 3D CS. Axes: latitude, longitude, ellipsoidal height. Orientations: north, east, up. UoM: degree, degree, metre.",
           "VerticalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
         },
         "Datum": {
@@ -1085,25 +1074,25 @@
             }
           }
         ]
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031",
-      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
       },
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4979",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
       "legal": {
         "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      }
+    },
+    {
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
         ]
       },
       "data": {
@@ -1124,8 +1113,8 @@
             "Authority": "EPSG",
             "Code": 4400
           },
-          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m.",
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m."
         },
         "Datum": {},
         "ID": "ProjectedCRS::EPSG::23031",
@@ -1192,25 +1181,25 @@
             }
           }
         ]
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714",
-      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
       },
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
       "legal": {
         "legaltags": [
           "{{LEGAL_TAG}}"
         ],
         "otherRelevantDataCountries": [
           "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      }
+    },
+    {
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
         ]
       },
       "data": {
@@ -1291,7 +1280,18 @@
             }
           }
         ]
+      },
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
       }
     }
-  ]
+  ],
+  "kind": "osdu:wks:Manifest:1.0.0"
 }
