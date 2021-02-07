@@ -3,8 +3,10 @@ import json
 import os
 import requests
 import argparse
+import copy
 from typing import Union, Tuple, List
 import sys
+import openpyxl
 from EPSG import CoordinateReferenceSystem
 from EPSG import CoordinateTransformation
 from EPSG import PersistableReference
@@ -65,6 +67,71 @@ class Cleaner(object):
             }
         else:
             return value
+
+
+class WorkbookReaderWriter(object):
+    DEFAULT_HDR = ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1',
+                   'EffectiveDateTime_1', 'TerminationDateTime_1', 'ID',
+                   'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication', 'Revision']
+    DEFAULT_PRP = ['Name', 'AliasName', 'AliasNameTypeID', 'DefinitionOrganisationID',
+                   'EffectiveDateTime', 'TerminationDateTime', 'ID',
+                   'InactiveIndicator', 'Description', 'Code', 'AttributionAuthority', 'AttributionPublication',
+                   'AttributionRevision']
+    CODE = 9
+    ID = 6
+    NAME = 0
+
+    def __init__(self, file_path: str):
+        self.path = file_path
+        self.wb = None
+        self.look_up = dict()
+        self.ws = None
+        self.headers = None
+        self.header_set = None
+        self.table = None
+        self.xls_path = file_path
+        self.read_by_file_path()
+
+    def read_by_file_path(self):
+        self.wb = openpyxl.load_workbook(filename=self.xls_path, data_only=True)
+        self.headers = list()
+        self.header_set = set()
+        self.table = list()
+        self.next_row = 1
+        look_up = dict()
+        self.ws = self.wb.active
+        for i, row in enumerate(self.wb.active):
+            if i == 0:
+                self.__create_columns_look_up(look_up, row)
+            else:
+                return
+
+    def __create_columns_look_up(self, look_up: dict, row: tuple):
+        for cell in row:
+            if cell.value is not None:
+                value = cell.value
+                if value in WorkbookReaderWriter.DEFAULT_HDR:
+                    i = WorkbookReaderWriter.DEFAULT_HDR.index(cell.value)
+                    value = WorkbookReaderWriter.DEFAULT_PRP[i]
+                self.look_up[value] = cell.column
+                self.look_up[cell.column] = value
+
+    def add_record(self, record: dict):
+        row = self.next_row
+        for key, value in record.items():
+            col = self.look_up.get(key)
+            if col is not None:
+                self.ws.cell(row + 1, col, value)
+        self.next_row += 1
+
+    def save_wb(self):
+        if self.wb is not None:
+            try:
+                self.wb.save(self.xls_path)
+                print('Saved to {}'.format(self.xls_path))
+            except PermissionError:
+                Logger.log_error_or_warning(
+                    'Error: no permission to write {} - file opened in Excel?'.format(self.xls_path))
 
 
 class GeoRepository(object):
@@ -209,8 +276,11 @@ class GeoRepository(object):
 class EpsgManifestGenerator(object):
     #  Avoid conflict with the workbook-generated manifests - for the moment
     ROOT = os.path.dirname(__file__)
+    REF_ROOT = os.path.dirname(os.path.dirname(ROOT))
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'
+    CRS_WB = [REF_ROOT, 'Authoring', 'CoordinateReferenceSystem.1.0.0.xlsx']
     CRS_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateReferenceSystem.1.0.0.json']
+    TRF_WB = [REF_ROOT, 'Authoring', 'CoordinateTransformation.1.0.0.xlsx']
     TRF_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateTransformation.1.0.0.json']
     CODE_SPACE = 'EPSG'
     CRS_KIND = '{}:reference-data--CoordinateReferenceSystem:1.0.0'.format(Constants.SCHEMA_AUTHORITY_SOURCE)
@@ -253,11 +323,68 @@ class EpsgManifestGenerator(object):
         if self.crs is not None and self.trf is not None:
             eb = self.__create_bound_crs()
             print('Created BoundCRS {}'.format(self.__get_catalog_item_name(eb)))
-        if arguments.workbook:
-            print('save to workbook')
-        elif self.crs is not None or self.trf is not None:
+
+        if self.crs is not None or self.trf is not None:
             self.__save_crs_manifest()
             self.__save_trf_manifest()
+        if arguments.workbook:
+            self.__transfer_to_crs_workbook()
+            self.__transfer_to_trf_workbook()
+
+    def __transfer_to_crs_workbook(self):
+        path = os.path.join(*self.CRS_WB)
+        wrw = WorkbookReaderWriter(path)
+        for item in self.crs_catalog.values():
+            data = item.get('data')
+            crs = CoordinateReferenceSystem.coordinate_reference_system_to_dict(data)
+            context = list()
+            record = dict()
+            self.__fill_one_record(context, crs, record)
+            wrw.add_record(record)
+        wrw.save_wb()
+
+    def __transfer_to_trf_workbook(self):
+        path = os.path.join(*self.TRF_WB)
+        wrw = WorkbookReaderWriter(path)
+        for item in self.trf_catalog.values():
+            data = item.get('data')
+            trf = CoordinateTransformation.coordinate_transformation_to_dict(data)
+            context = list()
+            record = dict()
+            self.__fill_one_record(context, trf, record)
+            wrw.add_record(record)
+        wrw.save_wb()
+
+    @staticmethod
+    def __fill_one_record(context: list, data: Union[list, dict], record: dict):
+        if isinstance(data, dict):
+            for key, value in data.items():
+                ctx = copy.deepcopy(context)
+                if isinstance(value, list):
+                    ctx.append(key+'[]')
+                else:
+                    ctx.append(key)
+                EpsgManifestGenerator.__fill_one_record(ctx, value, record)
+        elif isinstance(data, list):
+            for one in data:
+                EpsgManifestGenerator.__fill_one_record(context, one, record)
+        elif data is not None:
+            k = '.'.join(context)
+            EpsgManifestGenerator.__set_record_value(record, k, data)
+
+    @staticmethod
+    def __set_record_value(record: dict, key: str, value):
+        if '[]' in key:  # this is an array, add values
+            prv = record.get(key)
+            if prv is None:
+                to_append = list()
+            else:
+                to_append = json.loads(prv)
+            to_append.append(value)
+            record[key] = json.dumps(to_append)
+        else:
+            record[key] = value
+
 
     def __get_catalog_item_name(self, cat_id: str) -> str:
         result = 'error'
@@ -344,7 +471,7 @@ class EpsgManifestGenerator(object):
             os.makedirs(os.path.dirname(path), exist_ok=True)
             with open(path, "w", encoding=GeoRepository.UTF8) as text_file:
                 j_obj = {'kind': EpsgManifestGenerator.MANIFEST_KIND, 'ReferenceData': item_list}
-                json.dump(j_obj, text_file, indent=2)
+                json.dump(j_obj, text_file, indent=2, sort_keys=False)
 
     @staticmethod
     def __create_manifest_record(kind: str, identity: str, data: CoordinateReferenceSystem) -> dict:
