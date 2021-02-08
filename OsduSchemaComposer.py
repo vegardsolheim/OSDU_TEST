@@ -1050,6 +1050,8 @@ class ProposalRecord(object):
                     self.pattern = js.get(Constants.PATTERN)
                     if self.pattern is not None:  # only then change example
                         self.example = js.get(Constants.EXAMPLE)
+                    else:
+                        self.example = js
             except json.JSONDecodeError:
                 pass
             except Exception:

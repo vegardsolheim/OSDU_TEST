@@ -103,6 +103,7 @@ A contract or other covenant between Company and counterparties which is relevan
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | ContractIDs | many (as array) |
+| referred to by | [ConnectedSourceRegistryEntry.1.0.0](ConnectedSourceRegistryEntry.1.0.0.md) | AgreementIDs | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

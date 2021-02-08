@@ -31,7 +31,7 @@
       "x-osdu-attribution-authority": "The Open Group",
       "x-osdu-attribution-publication": "The OSDU Data Platform",
       "x-osdu-attribution-revision": "Evergreen",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\/ContactRoleType:.+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ContactRoleType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
     "Comment": {
       "type": "string",
@@ -48,7 +48,7 @@
       "x-osdu-attribution-authority": "The Open Group",
       "x-osdu-attribution-publication": "The OSDU Data Platform",
       "x-osdu-attribution-revision": "Evergreen",
-      "pattern": "^[\\w\\-\\.]+:master-data\\/Organisation:.+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
     "Name": {
       "type": "string",

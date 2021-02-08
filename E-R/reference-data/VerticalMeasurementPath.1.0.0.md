@@ -75,8 +75,8 @@ Status: Authoring
 |Name|Description|Code|
 |-----|-----|-----|
 |Measured Depth|Measurement follows the route taken by the channel being measured and therefore represents the distance travelled|MD|
-|True Vertical Depth|Measurement is in the negative vertical direction and therefore represents a depth, measured from an equivalent point at the reference data diretly in line vertically with the meaurement location at depth.|TVD|
-|Elevation|Measurment is in the positive vertical direction and therefore represents an elevation|ELEV|
+|True Vertical Depth|Measurement is in the negative vertical direction and therefore represents a depth, measured from an equivalent point at the reference data directly in line vertically with the measurement location at depth.|TVD|
+|Elevation|Measurement is in the positive vertical direction and therefore represents an elevation|ELEV|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
