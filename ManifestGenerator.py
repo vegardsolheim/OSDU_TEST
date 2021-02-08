@@ -338,15 +338,60 @@ class ManifestGenerator(object):
         for key, value in row.items():
             if key not in Constants.EXCLUDED_COLUMNS:
                 if Constants.ARRAY in key:
-                    result[key.replace(Constants.ARRAY, '')] = ManifestGenerator.__extract_array_elements(value)
+                    elements = ManifestGenerator.__extract_array_elements(value)
+                    ManifestGenerator.__add_array_structure(result, key, elements)
                 elif key in ManifestGenerator.ALIAS_PRP:
                     aliases = ManifestGenerator.__build_name_alias(key, value, result)
                     result[ManifestGenerator.NAME_ALIAS] = aliases
                 else:
-                    result[key] = value
+                    ManifestGenerator.__add_nested_value(result, key, value)
         ManifestGenerator.__consolidate(result, identity)
         ManifestGenerator.__check_spelling(result)
         return result
+
+    @staticmethod
+    def __add_nested_value(result: dict, key: str, value):
+        r = result
+        k = key
+        if '.' in key:
+            for ky in key.split('.')[0:-1]:
+                if ky not in r:
+                    r[ky] = dict()
+                r = r[ky]
+            k = key.split('.')[-1]
+        r[k] = value
+
+    @staticmethod
+    def __add_array_structure(result: dict, key: str, values: list):
+        parts = key.split(Constants.ARRAY + '.')
+        part = parts[0]
+        if len(parts) > 1:
+            part1 = parts[1]
+        else:
+            result[key.replace(Constants.ARRAY, '')] = values  # simple case
+            return
+        if '.' in part:
+            part, result = ManifestGenerator.__create_nested_structure(part, result)
+        else:
+            if part not in result:
+                result[part] = list()
+        if len(result[part]) != len(values):
+            for val in values:
+                result[part].append(dict())
+        for i, val in enumerate(values):
+            ManifestGenerator.__add_nested_value(result[part][i], part1, val)
+
+    @staticmethod
+    def __create_nested_structure(part, result):
+        d_parts = part.split('.')
+        for d_part in d_parts[0:-1]:
+            if d_part not in result:
+                result[d_part] = dict()
+            result = result[d_part]
+        if d_parts[-1] not in result:
+            result[d_parts[-1]] = list()
+        part = d_parts[-1]
+        return part, result
 
     @staticmethod
     def __build_name_alias(key, value, result):
@@ -392,7 +437,10 @@ class ManifestGenerator(object):
 
     @staticmethod
     def __extract_array_elements(value: str) -> list:
-        result = value.split(Constants.ARRAY_LIST_SEPARATOR)
+        if value.startswith('[') and value.endswith(']'):  # typed json serialized array
+            result = json.loads(value)
+        else:
+            result = value.split(Constants.ARRAY_LIST_SEPARATOR)
         return result
 
     @staticmethod
@@ -428,6 +476,7 @@ class ManifestGenerator(object):
             id_candidate = ManifestGenerator.__make_id_make_storage_compliant(id_candidate, is_unit,
                                                                               row.get('AttributionAuthority', ''))
             id_candidate = urllib.parse.quote(id_candidate, safe='', encoding=Constants.UTF8)
+            id_candidate = id_candidate.replace('%3A', ':')
             regex = '^.+$'  # This is wide open permissive
             f = re.compile(regex)
             matches = f.search(str(id_candidate)) is not None
@@ -456,6 +505,7 @@ class ManifestGenerator(object):
             value = '{}:{}'.format(attr_auth, value)
         if not Constants.KEEP_ORIGINAL_ID:
             value = urllib.parse.quote(value, safe='', encoding=Constants.UTF8)
+            value = value.replace('%3A', ':')
         elif Constants.FANCY_ID:
             value = re.sub(Constants.RX, ' ', value)  # replace fancy symbols with blanks
             value = value.replace('–', '-')  # pretty dash to simple dash
