@@ -3096,7 +3096,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM-110XS%2C%20ISO%2013679%3A%20CALIV",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM-110XS%2C%20ISO%2013679:%20CALIV",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -3116,13 +3116,13 @@
       },
       "data": {
         "Name": "SM-110XS, ISO 13679: CALIV",
-        "ID": "SM-110XS%2C%20ISO%2013679%3A%20CALIV",
+        "ID": "SM-110XS%2C%20ISO%2013679",
         "Code": "SM-110XS, ISO 13679: CALIV",
         "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM-130CY%2C%20ISO%2013679%3A%20CALIV",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM-130CY%2C%20ISO%2013679:%20CALIV",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -3142,7 +3142,7 @@
       },
       "data": {
         "Name": "SM-130CY, ISO 13679: CALIV",
-        "ID": "SM-130CY%2C%20ISO%2013679%3A%20CALIV",
+        "ID": "SM-130CY%2C%20ISO%2013679",
         "Code": "SM-130CY, ISO 13679: CALIV",
         "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
       }
