@@ -10,7 +10,7 @@
       "items": {
         "description": "The SRN which identifies this OSDU Work Product Component resource.",
         "type": "string",
-        "pattern": "^[\\w\\-\\.]+:work-product-component\\/[\\w\\-\\.]+:.+:[0-9]*$"
+        "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
       }
     },
     "IsExtendedLoad": {
@@ -78,12 +78,12 @@
           "ID": {
             "type": "string",
             "description": "The object reference identifying the DIRECT, INDIRECT, REFERENCE dependency.",
-            "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+\\/[\\w\\-\\.]+:.+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           },
           "LineageRelationshipType": {
             "type": "string",
             "description": "Used by LineageAssertion to describe the nature of the line of descent of a work product from a prior Resource, such as DIRECT, INDIRECT, REFERENCE.  It is not for proximity (number of nodes away), it is not to cover all the relationships in a full ontology or graph, and it is not to describe the type of activity that created the asserting WP.  LineageAssertion does not encompass a full provenance, process history, or activity model.",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\/LineageRelationshipType:.+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LineageRelationshipType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         }
       }

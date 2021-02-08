@@ -13,18 +13,18 @@ Transient collection of object references used e.g. to exchange context between 
  
 ## Table of DataCollection Properties (Version 1.0.0)
  
-Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
-Resources[]| |string|required|Resources|List of Resources|<code>^[\w\-\.]+:(work-product&#124;work-product-component)\/[\w\-\.]+:.+:[0-9]*$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-Name| |string|required|Name|Name|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-Description| |string|optional|Description|Description|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-CreationDateTime| |string|optional|Creation Date Time|Creation DateTime|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-Tags[]| |string|optional|Tags|Array of Tag Names|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-SubmitterName| |string|optional|Submitter Name|Submitter Name|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-AuthorIDs[]| |string|optional|Author I Ds|Array of Author IDs|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-OwnerID| |string|required|Owner Id|ID of the User who owns the Collection|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-WorkSpaceID| |string|optional|Work Space Id|Collection Workspace|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)
-_FilterSpecification_|_ _|_object_|_optional_|_Filter Specification_|_Collection Filter Specification_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(Not skipped for indexing)_|_(Not derived)_|_(No natural key)_|_(No example)_
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Resources[]| |string|required|Resources|List of Resources|<code>^[\w\-\.]+:(work-product&#124;work-product-component)\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|Name| |string|required|Name|Name|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|Description| |string|optional|Description|Description|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|CreationDateTime| |string|optional|Creation Date Time|Creation DateTime|(No pattern)|date-time|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|Tags[]| |string|optional|Tags|Array of Tag Names|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|SubmitterName| |string|optional|Submitter Name|Submitter Name|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|AuthorIDs[]| |string|optional|Author I Ds|Array of Author IDs|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|OwnerID| |string|required|Owner Id|ID of the User who owns the Collection|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|WorkSpaceID| |string|optional|Work Space Id|Collection Workspace|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|_FilterSpecification_|_ _|_object_|_optional_|_Filter Specification_|_Collection Filter Specification_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(Not skipped for indexing)_|_(Not derived)_|_(No natural key)_|_(No example)_|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -58,5 +58,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2020, The Open Group**_ <br/>
+_**Copyright 2021, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

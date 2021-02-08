@@ -17,12 +17,13 @@
       "properties": {
         "QuantityTypeID": {
           "description": "The quantity types examples are volumetric thermal expansion,linear thermal expansion, length",
-          "type": "string"
+          "type": "string",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitQuantity:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "DefaultUnitOfMeasureID": {
           "description": "The unit of measure for quantity.",
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitOfMeasure:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ParameterTypeDefaultValueQuantity": {
           "description": "This generic data element represents a parameterized numeric value.",

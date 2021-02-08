@@ -1,5 +1,6 @@
 {
-  "x-osdu-license": "Copyright 2020, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "x-osdu-license": "Copyright 2021, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractAliasNames.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:AbstractAliasNames:1.0.0",
@@ -8,13 +9,13 @@
   "type": "object",
   "properties": {
     "AliasName": {
-      "description": "Alternative Name value of defined name type for an object.",
-      "type": "string"
+      "type": "string",
+      "description": "Alternative Name value of defined name type for an object."
     },
     "AliasNameTypeID": {
-      "description": "A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\/AliasNameType:.+:[0-9]*$",
+      "description": "A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AliasNameType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
       "x-osdu-relationship": [
         {
           "GroupType": "reference-data",
@@ -23,10 +24,14 @@
       ]
     },
     "DefinitionOrganisationID": {
-      "description": "Organisation that provided the name (the source).",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:master-data\\/Organisation:.+:[0-9]*$",
+      "description": "The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).",
+      "pattern": "^[\\w\\-\\.]+:(reference-data\\-\\-StandardsOrganisation|master-data\\-\\-Organisation):[\\w\\-\\.\\:\\%]+:[0-9]*$",
       "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "StandardsOrganisation"
+        },
         {
           "GroupType": "master-data",
           "EntityType": "Organisation"
@@ -34,13 +39,13 @@
       ]
     },
     "EffectiveDateTime": {
-      "description": "The date and time when an alias name becomes effective.",
       "type": "string",
+      "description": "The date and time when an alias name becomes effective.",
       "format": "date-time"
     },
     "TerminationDateTime": {
-      "description": "The data and time when an alias name is no longer in effect.",
       "type": "string",
+      "description": "The data and time when an alias name is no longer in effect.",
       "format": "date-time"
     }
   },

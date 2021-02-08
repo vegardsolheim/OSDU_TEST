@@ -4,7 +4,7 @@ import json
 import xlsxwriter
 import xlsxwriter.worksheet as WS
 import xlsxwriter.utility as xls_utility
-from OsduSchemaComposer import Utility, Constants, Logger
+from OsduSchemaComposer import Utility, Constants, Logger, DerivedPropertiesAndRelationships
 
 
 class ProposalGenerator(object):
@@ -46,10 +46,12 @@ class ProposalGenerator(object):
     REC_STS = REC_NAMES[19]
     REC_ACM = REC_NAMES[20]
     ABSTRACTIONS = ['abstract/AbstractFacility.', 'abstract/AbstractProject.', 'abstract/AbstractWorkProductComponent.',
-                    'abstract/AbstractWPCGroupType.', 'abstract/AbstractReferenceType.']
+                    'abstract/AbstractWPCGroupType.', 'abstract/AbstractReferenceType.',
+                    'abstract/AbstractCommonResources']
     GROUP_TYPES = ['master-data', 'master-data/Facility', 'master-data/Project',
                    'reference-data', 'abstract', 'work-product', 'work-product-component',
-                   'data-collection', 'file', 'type', 'nested', 'nested-allOf', '<Group Type>']
+                   'data-collection', 'dataset', 'dataset/File', 'dataset/FileCollection',
+                   'type', 'nested', 'nested-allOf', '<Group Type>']
 
     def __init__(self):
         parser = argparse.ArgumentParser(
@@ -219,10 +221,8 @@ class ProposalGenerator(object):
             result[self.REC_IDX] = 'Y'
         else:
             result[self.REC_IDX] = 'N'
-        if prp.get(Constants.OSDU_DERIVED_TAG, False):
-            result[self.REC_IDR] = 'Y'
-        else:
-            result[self.REC_IDR] = 'N'
+        derived = prp.get(Constants.OSDU_DERIVED_TAG)
+        result[self.REC_IDR] = DerivedPropertiesAndRelationships.json_schema_to_proposal_cell(derived)
 
     def __make_array(self, prp: dict, result: dict, parent_name: str):
         item = prp.get(Constants.ITEMS, dict())
@@ -230,6 +230,7 @@ class ProposalGenerator(object):
         self.__make_relationship(item, result)
         sheet_name = self.__create_sheet_name(result)
         if Constants.PROPERTIES in item:
+            self.__duplicate_decorations_in_item(prp, item)
             self.__set_up_nested_sheet(result, item, sheet_name, parent_name, Constants.NESTED)
         elif Constants.ALL_OF in item:
             self.__set_up_nested_sheet(result, item, sheet_name, parent_name, Constants.NESTED_ALL_OF)
@@ -245,6 +246,15 @@ class ProposalGenerator(object):
             ws = self.workbook.add_nested_sheet(info)
             self.__scan_properties(ws, item)
             self.sheets[name] = {'sheet': ws, 'schema': item}
+
+    @staticmethod
+    def __duplicate_decorations_in_item(prp: dict, item: dict):
+        title = prp.get(Constants.TITLE)
+        description = prp.get(Constants.DESCRIPTION)
+        if title is not None and Constants.TITLE not in item:
+            item[Constants.TITLE] = title
+        if description is not None and Constants.DESCRIPTION not in item:
+            item[Constants.DESCRIPTION] = description
 
     @staticmethod
     def __singularise(name: str) -> str:
@@ -324,13 +334,13 @@ class ProposalGenerator(object):
         return wb_path
 
     def __create_entity_properties(self, group_type: str) -> dict:
-        fn = os.path.basename(self.workbook_path)
+        fn = os.path.basename(self.workbook_path).replace(Constants.EXCEL_EXTENSION, '')
         parts = fn.split('.')
-        if len(parts) != 5:
+        if len(parts) < 4:
             Logger.error_abort('Incorrect entity.version structure {} - it should be SomeEntity.2.3.4'.format(
                 fn.replace(Constants.EXCEL_EXTENSION, '')))
-        en = parts[0]
-        version = '.'.join(parts[1:4])
+        version = '.'.join(parts[-3:])  # with xlsx extension
+        en = fn.replace('.' + version, '')  # strip version
         result = dict()
         result[self.HDR_VER] = version
         result[self.HDR_NAM] = en
@@ -347,12 +357,12 @@ class ProposalGenerator(object):
 
     def __extract_entity_properties(self) -> dict:
         result = dict()
-        kind = self.generated.get(Constants.X_SCHEMA_SOURCE, 'ns:wks:<Group Type>.NoObjectName:NoVersion')
+        kind = self.generated.get(Constants.X_SCHEMA_SOURCE, 'ns:wks:<Group Type>/NoObjectName:NoVersion')
         result[self.HDR_VER] = kind.split(':')[-1]
-        result[self.HDR_NAM] = kind.split(':')[-2].split('.')[-1]
+        result[self.HDR_NAM] = kind.split(':')[-2].split('/')[-1]
         result[self.HDR_TIT] = self.generated.get(Constants.TITLE, 'No Title')
         result[self.HDR_DSC] = self.generated.get(Constants.DESCRIPTION, 'No Description')
-        result[self.HDR_GTY] = kind.split(':')[-2].split('.')[0]
+        result[self.HDR_GTY] = kind.split(':')[-2].split('/')[0]
         result[self.HDR_GOV] = self.generated.get(Constants.X_GOVERNANCE_MODEL, '')
         result[self.HDR_AUT] = self.generated.get(Constants.X_GOVERNANCE_AUTHORITIES, '')
         if result[self.HDR_GTY] == result[self.HDR_NAM]:  # this is not a real group-type
@@ -396,6 +406,7 @@ class OsduTemplate(object):
     LAST_ROW = 'last_row'
     SHEET = 'sheet'
     RECORDS = 'records'
+    DERIVED_C_NO = 25  # this is column Z, where the formula should be in the cell instead of the value
 
     def __init__(self, path: str):
         self.start_row = 4
@@ -505,11 +516,15 @@ class OsduTemplate(object):
                                                    'input_title': 'Select a FoR Style:',
                                                    'source': '=FoR',
                                                    'error_type': 'warning',
-                                                   'error_title': 'Invalid FoR Style!',
-                                                   'error_message': 'Frame of Reference style is not in list.',
+                                                   'error_title': 'Special FoR Style!',
+                                                   'error_message': 'Frame of Reference style is not in list. Check '
+                                                                    'that the referenced UnitQuantity or PropertyName '
+                                                                    'exist. The workbook does not validate this.',
                                                    'input_message': 'Allowed are additional instructions with colon : '
-                                                                    'separator after the following keywords:\nUOM\nCRS'
-                                                                    '\rDateTime\rAzimuthReference\r<empty>'})
+                                                                    'separator after the following keywords: UOM'
+                                                                    'or UOM:<UnitQuantity>'
+                                                                    'or UOM_via_property:<PropertyName> or CRS'
+                                                                    'or DateTime or AzimuthReference or <empty>'})
         col = self.__look_up_record_column_no('RO Group Type')
         ws.data_validation(sr, col, sr + nr, col, {'validate': 'list',
                                                    'input_title': 'Select a group-type:',
@@ -525,9 +540,14 @@ class OsduTemplate(object):
         col = self.__look_up_record_column_no('Is Derived?')
         ws.data_validation(sr, col, sr + nr, col, {'validate': 'list',
                                                    'input_title': 'Is property derived?',
-                                                   'source': ['Y', 'N'],
-                                                   'error_title': self.INVALID_CHOICE,
-                                                   'error_message': self.SELECT_Y_N})
+                                                   'error_type': 'warning',
+                                                   'source': ['N', 'Y:which-relationID:which-property'],
+                                                   'error_title': 'Check your choice',
+                                                   'input_message': 'Default N - or Y:which-relationID:which-property '
+                                                                    'indicating the source property holding the '
+                                                                    'which-relationID to the target object to extract '
+                                                                    'the which-property name.',
+                                                   'error_message': 'N or Y:which-entity:which-property to derive from'})
         col = self.__look_up_record_column_no('Is Indexed?')
         ws.data_validation(sr, col, sr + nr, col, {'validate': 'list',
                                                    'input_title': 'Is property indexed?',
@@ -590,7 +610,10 @@ class OsduTemplate(object):
         for key, item in self.headers.items():
             c_no = item['no']
             ws.write(0, c_no, item[self.T_HDR_NAM], item[self.T_HDR_FMT])
-            v = entity_prp.get(item[self.T_HDR_NAM])
+            if c_no >= self.DERIVED_C_NO:  # insert formula
+                v = None
+            else:
+                v = entity_prp.get(item[self.T_HDR_NAM])
             if v is None:
                 v = item.get(self.T_XPR, '')
             elif isinstance(v, list):
@@ -618,8 +641,11 @@ class OsduTemplate(object):
                                    'uri', 'uri-reference', 'iri', 'iri-reference', 'uri-template', 'json-pointer',
                                    'relative-json-pointer', 'regex'], 'column': 11},
             'ROGroupType': {'options': ['nested', 'abstract', 'master-data', 'reference-data',
-                                        'work-product-component', 'nested-allOf'], 'column': 13},
-            'FoR': {'options': ['AzimuthReference', 'CRS', 'DateTime', 'Unit'], 'column': 15},
+                                        'work-product-component', 'nested-allOf', 'reference-data|master-data',
+                                        'master-data|work-product-component', '*'],
+                            'column': 13},
+            'FoR': {'options': ['UOM', 'UOM:<UnitQuantity>', 'UOM_via_property:<PropertyName>', 'CRS', 'DateTime',
+                                'AzimuthReference'], 'column': 15},
             'Governance': {'options': ['Fixed', 'Open', 'Local'], 'column': 17}
         }
         for name, definition in named_ranges.items():
@@ -638,7 +664,7 @@ class OsduTemplate(object):
             last_row = item.get(self.LAST_ROW, 100)
             sheet = item.get(self.SHEET)
             if sheet:
-                last_row = self.add_empty_records_to_sheet(sheet, last_row-3)
+                last_row = self.add_empty_records_to_sheet(sheet, last_row - 3)
                 sheet.autofilter(self.start_row - 1, self.min_col, last_row, self.max_col)
 
     def __header_names_and_formats(self) -> dict:
@@ -752,7 +778,7 @@ class OsduTemplate(object):
         for key, item in self.headers.items():
             col = item['no']
             v = record.get(item[self.R_HDR_NAM])
-            if v is None or col >= 25:
+            if v is None or col >= self.DERIVED_C_NO:  # insert formula
                 v = item.get(self.R_XPR)
                 if v is not None:
                     v = v.format(row + 1, row + 1)
@@ -782,7 +808,7 @@ class OsduTemplate(object):
                 col = item['no']
                 row = self.start_row + idx + i
                 v = ''
-                if col >= 25:
+                if col >= self.DERIVED_C_NO:  # insert formula
                     v = item.get(self.R_XPR)
                     if v is not None:
                         v = v.format(row + 1, row + 1)

@@ -19,19 +19,19 @@
           "type": "string",
           "title": "Parent Wellbore Identifier",
           "description": "Identifier of the Parent Wellbore",
-          "pattern": "^[\\w\\-\\.]+:master-data\\/Wellbore:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ParentAssemblyID": {
           "type": "string",
           "title": "Parent Tubular Assembly Identifier",
           "description": "Identifier of the Parent Tubular Assembly",
-          "pattern": "^[\\w\\-\\.]+:work-product-component\\/TubularAssembly:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ConnectedTubularComponentID": {
           "type": "string",
           "title": "Parent Tubular Component",
           "description": "Identifier of the Wellhead Outlet the Umbilical is connected to",
-          "pattern": "^[\\w\\-\\.]+:work-product-component\\/TubularComponent:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularComponent:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "WellheadOutletKeyID": {
           "type": "string",
@@ -42,7 +42,7 @@
           "type": "string",
           "title": "Umbilical Type Identifier",
           "description": "Identifier of the Umbilical Type",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/TubularUmbilicalType:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularUmbilicalType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "Cut": {
           "type": "boolean",
@@ -60,13 +60,13 @@
           "type": "number",
           "title": "Cut Measured Depth",
           "description": "Measured Depth at which the cut has happened",
-          "x-osdu-frame-of-reference": "UOM"
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "ServiceTypeID": {
           "type": "string",
           "title": "Service Type Identifier",
           "description": "Identifier of the Type of Service the umbilical is facilitating",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/TubularUmbilicalServiceType:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularUmbilicalServiceType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       },
       "required": [

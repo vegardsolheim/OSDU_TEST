@@ -45,7 +45,7 @@ Supported keywords:
 * `allOf` is used to achieve something similar to inheritance.
 * custom extension tags starting with `x-osdu-`.
   The tags are explained in the 
-  [OsduJsonExtensions](../E-R/reference-data/OsduJsonExtensions.1.0.0.md)
+  [OsduJsonExtensions](../E-R/reference-data/OSDUJsonExtensions.1.0.0.md)
   reference-data.
   
 # Error Messages

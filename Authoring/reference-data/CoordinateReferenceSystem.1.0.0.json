@@ -91,8 +91,8 @@
               "title": "Horizontal CRS Reference",
               "type": "string",
               "description": "The relationship to the HorizontalCrs.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateReferenceSystem:.+:[0-9]*$",
-              "example": "namespace:reference-data/CoordinateReferenceSystem:ProjectedCRS.EPSG.32615:"
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "example": "namespace:reference-data--CoordinateReferenceSystem:ProjectedCRS.EPSG.32615:"
             }
           }
         },
@@ -131,8 +131,8 @@
               "title": "Vertical CRS Reference",
               "type": "string",
               "description": "The relationship to the VerticalCrs.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateReferenceSystem:.+:[0-9]*$",
-              "example": "namespace:reference-data/CoordinateReferenceSystem:VerticalCRS.EPSG.5714:"
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "example": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS.EPSG.5714:"
             }
           }
         },
@@ -171,8 +171,8 @@
               "title": "BoundCRS Transformation Reference",
               "type": "string",
               "description": "The relationship to the bound transformation.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateTransformation:.+:[0-9]*$",
-              "example": "namespace:reference-data/CoordinateTransformation:Transformation.EPSG.1613:"
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateTransformation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "example": "namespace:reference-data--CoordinateTransformation:Transformation.EPSG.1613:"
             }
           }
         },
@@ -309,8 +309,8 @@
               "title": "BaseCRS Reference",
               "type": "string",
               "description": "The relationship to the BaseCRS.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateReferenceSystem:.+:[0-9]*$",
-              "example": "namespace:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:"
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "example": "namespace:reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:"
             }
           }
         },
@@ -349,8 +349,8 @@
               "title": "Source CRS Reference",
               "type": "string",
               "description": "The relationship to the source CoordinateRefSystem.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateReferenceSystem:.+:[0-9]*$",
-              "example": "namespace:reference-data/CoordinateReferenceSystem:ProjectedCRS.EPSG.23031:"
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "example": "namespace:reference-data--CoordinateReferenceSystem:ProjectedCRS.EPSG.23031:"
             }
           }
         },
@@ -389,8 +389,8 @@
               "title": "Target CRS Reference",
               "type": "string",
               "description": "The relationship to the TargetCRS.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateReferenceSystem:.+:[0-9]*$",
-              "example": "namespace:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4326:"
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "example": "namespace:reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4326:"
             }
           }
         },
@@ -557,13 +557,13 @@
               "title": "Horizontal Axis Unit",
               "description": "The horizontal unit for 2-dimensional or 3-dimensional coordinate systems. This property is not populated for 1-dimensional coordinate systems (Vertical CRSs).",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitOfMeasure:.+:[0-9]*$"
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
             },
             "VerticalAxisUnitID": {
               "title": "Vertical Axis Unit",
               "description": "The vertical unit for 1-dimensional or 3-dimensional coordinate systems.",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitOfMeasure:.+:[0-9]*$"
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
             }
           }
         },

@@ -5,7 +5,7 @@
 # Object Identities
 ## Storage Fundamentals
 OSDU records in the core Storage service are identified by the system property `id`,
-[see _TemplatesUsedByScripts.json](../../Templates/_TemplatesUsedByScripts/SystemProperties.json#L8).
+[see AbstractSystemProperties.1.0.0.json](../../Authoring/abstract/AbstractSystemProperties.1.0.0.json#L8).
 `id` was previously known as `ResourceID`.
 The Storage service requires the `id` to match a particular pattern. 
 At the time of documentation the implementation did not yet match the 
@@ -15,7 +15,7 @@ The actual implementation is found here:
 [link to source code](https://community.opengroup.org/osdu/platform/system/lib/core/os-core-common/-/blob/master/src/main/java/org/opengroup/osdu/core/common/model/storage/validation/ValidationDoc.java#L25)
 and may not yet reflect the expression required by issue 26.
 ```regexp
-^[\w\-\.]+:[\w\-\.\/]+:.+$
+^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+$
 ```
 ``` 
 with the following structure
@@ -23,12 +23,12 @@ with the following structure
 where 
 - namespace:  alphanumeric partition identifier or namespace; may include _.- 
               This is intended to be globally unique identifier for a OSDU platform instance. 
-- EntityType: alphanumeric entity type identifier; may include _.-/
-- unique-id:  unique object identifier; no character restrictions
+- EntityType: alphanumeric entity type identifier; may include _.-
+- unique-id:  unique object identifier; alphanumeric identifier may include _.-:%
 ```
 
 The structure of a record is defined by the system property `kind`,
-[see _TemplatesUsedByScripts.json](../../Templates/_TemplatesUsedByScripts/SystemProperties.json#L15).
+[see AbstractSystemProperties.1.0.0.json](../../Authoring/abstract/AbstractSystemProperties.1.0.0.json#L15).
 `kind` acts as schema identifier (previously known as `ResourceTypeID`). 
 The schema for the `kind` can be resolved by the Core Schema Service. 
 
@@ -38,22 +38,22 @@ EntityType schemas defined by OSDU use a `group-type`. the following `group-type
 * `master-data`, see [glossary](#master-data)
   * The unique-id part of the `id` is considered "defined by the business" and generally supplied to the platform.<br>
     Example assuming the UWI/API number is used as business id:<br>
-    `namespace:master-data/Wellbore:42245-32103-0200` 
+    `namespace:master-data--Wellbore:42245-32103-0200` 
 * `reference-data`, see [glossary](#reference-data)
   * The unique-id part of the `id` is considered the reference value code.<br>
     Example of the US Dollar Currency reference data record:<br>
-    `namespace:reference-data/Currency:USD`
+    `namespace:reference-data--Currency:USD`
 * `work-product` , see [glossary](#work-product)
   * The unique-id part of the `id` is generally system assigned. Example:<br>
-    `namespace:work-product/WorkProduct:a0855f68-f8ff-485e-a307-318a20a3deed--1a29d1eb-391a-4da8-8c3a-58bd9f88fab6`
+    `namespace:work-product--WorkProduct:a0855f68-f8ff-485e-a307-318a20a3deed--1a29d1eb-391a-4da8-8c3a-58bd9f88fab6`
 * `work-product-component`, see [glossary](#work-product-component)
   * The unique-id part of the `id` is generally system assigned. However, there are many cases where an ensemble
    of interrelated records already come with unique identifiers, e.g. Energistics WITSML, RESQ; in such cases 
    the unique-id can be provided programmatically. Example:<br>
-   `namespace:work-product-component/SeismicTraceData:GOM-WG2015-XX-1ada150c-74c5-41e7-8dde-c2796b238276`
-* `file`, see [glossary](#file)
+   `namespace:work-product-component--SeismicTraceData:GOM-WG2015-XX-1ada150c-74c5-41e7-8dde-c2796b238276`
+* `datset`, see [glossary](#dataset)
   * The unique-id part of the `id` is generally system assigned. Example:<br>
-    `namespace:file/SEG-SEGY-Rev0:82264865-1447-4817-8464-a6b03ce2617a`
+    `namespace:dataset--FileCollection.SEG-SEGY-Rev0:82264865-1447-4817-8464-a6b03ce2617a`
 
 # Object Relationships
 
@@ -65,7 +65,7 @@ authors.
 ## Relationships in the OSDU Schema
 
 Relationships are expressed via string properties or arrays where the items are declared
-as string type. The value contains the `id` of the referenced record, followed by a colon 
+as string type. The value contains the `id` of the referenced record, followed by a colon, 
 and an optional record version number.
 
 OSDU well-known schemas (canonical schemas) only refer to canonical schemas. The 
@@ -81,7 +81,7 @@ there are two ways to specify a target record:
   `"namespace:file/File-SEG-SEGY-Rev0:eba9adc4-f274-4cea-9df8-abc9916bb4fd:1605860768554777"`
 
 **Note:** _At the moment the Storage Service does not offer an endpoint, which
-resolves the relationship value directly. Currently the value has to be decomposed
+resolves the relationship value directly. Currently, the value has to be decomposed
 into `id` and `version`. This can be achieved by splitting the relationship value 
 by the colon separator:_ 
 * _If the last string section is a long integer number, this is the version. 
@@ -105,7 +105,7 @@ the target `id`. Example from the
 {
   "WellboreID": {
     "type": "string",
-    "pattern": "^[\\w\\-\\.]+:master-data\\/Wellbore:.+:[0-9]*$",
+    "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
     "description": "ID from the Wellbore where the PPFG Work Product Component was recorded"
   }
 }
@@ -131,7 +131,7 @@ specified to identify a particular kind relationship target type.
 {
   "WellboreID": {
     "type": "string",
-    "pattern": "^[\\w\\-\\.]+:master-data\\/Wellbore:.+:[0-9]*$",
+    "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
     "description": "ID from the Wellbore where the PPFG Work Product Component was recorded",
     "x-osdu-relationship": [
       {
@@ -157,7 +157,7 @@ a number of group-types, see below.
     "type": "array",
     "items": {
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:(?:work-product(?:-component)?|data-collection)\\/[\\w\\-\\.]+:.+:[0-9]*$",
+      "pattern": "^[\\w\\-\\.]+:(?:work-product(?:-component)?|data-collection)\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$",
       "x-osdu-relationship": [
         {"GroupType":  "work-product"},
         {"GroupType":  "work-product-component"},
@@ -177,7 +177,7 @@ In future schemas it is possible to require a minimum schema version (=`kind`), 
 {
   "WellboreID": {
     "type": "string",
-    "pattern": "^[\\w\\-\\.]+:master-data\\/Wellbore:.+:[0-9]*$",
+    "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
     "description": "ID from the Wellbore where the PPFG Work Product Component was recorded",
     "x-osdu-relationship": [
       {
@@ -215,11 +215,12 @@ Reference data are objects which are similar to master data, but their existence
 * They are often “type” concepts
 * Their names and identities are often dictated by entities outside the company, such as standards organizations
 
-##	File
+##	Dataset
 
-The file group type has only one entity defined as schema [File](../../E-R/file/File.1.0.0.md). It is expected that
+The dataset group type has a few example types defined as e.g. [File.Generic](../../E-R/dataset/File.Generic.1.0.0.md).
+It is expected that
  there are many specialized schemas for specific file types, e.g. a file schema for seismic files like 
- `operator:SEG:File-SEG-Y-R2-ProducerX:1.0.0`.
+ `operator:SEG:FileCollection.SEG-Y-R2-ProducerX:1.0.0`.
   It is metadata about digital files.  It does not describe the
  business content of the file, only the computer science aspects of the string of bytes that get stored on a computer system.  A key characteristic about files is
 * They are immutable.  The underlying binary file is not updated or replaced.  Only new file objects are created.

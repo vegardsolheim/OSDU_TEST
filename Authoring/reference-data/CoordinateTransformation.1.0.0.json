@@ -108,8 +108,8 @@
                 "title": "Transformation Reference",
                 "description": "The relationship to the single Transformation item in the list of concatenated transformations.",
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateTransformation:.+:[0-9]*$",
-                "example": "namespace:reference-data/CoordinateTransformation:Transformation_EPSG_1613:"
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateTransformation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "example": "namespace:reference-data--CoordinateTransformation:Transformation_EPSG_1613:"
               }
             }
           }
@@ -184,8 +184,8 @@
               "title": "Source CRS Reference",
               "type": "string",
               "description": "The relationship to the source CoordinateReferenceSystem.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateReferenceSystem:.+:[0-9]*$",
-              "example": "namespace:reference-data/CoordinateReferenceSystem:ProjectedCrs_EPSG_4230:"
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "example": "namespace:reference-data--CoordinateReferenceSystem:ProjectedCrs_EPSG_4230:"
             }
           }
         },
@@ -224,8 +224,8 @@
               "title": "Target CRS Reference",
               "type": "string",
               "description": "The relationship to the target CRS.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateReferenceSystem:.+:[0-9]*$",
-              "example": "namespace:reference-data/CoordinateReferenceSystem:GeodeticCrs_EPSG_4326:"
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "example": "namespace:reference-data--CoordinateReferenceSystem:GeodeticCrs_EPSG_4326:"
             }
           }
         },
