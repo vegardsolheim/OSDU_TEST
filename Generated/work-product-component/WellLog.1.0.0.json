@@ -208,7 +208,11 @@
             },
             "VerticalMeasurementID": {
               "type": "string",
-              "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all curve measured depths."
+              "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all curve measured depths. Either VerticalMeasurementID or VerticalMeasurement are populated."
+            },
+            "VerticalMeasurement": {
+              "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+              "description": "The vertical measurement reference for the log curves, which defines the vertical reference datum for the logged depths. Either VerticalMeasurement or VerticalMeasurementID are populated."
             },
             "Curves": {
               "type": "array",
@@ -333,10 +337,6 @@
                         "EntityType": "LogCurveFamily"
                       }
                     ]
-                  },
-                  "VerticalMeasurement": {
-                    "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
-                    "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for the logged depths."
                   }
                 }
               }

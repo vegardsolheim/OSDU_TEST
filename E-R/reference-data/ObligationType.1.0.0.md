@@ -74,8 +74,8 @@ Status: Authoring
 
 |Name|
 |-----|
-|Nondisclosure|
-|T ermination Of Use|
+|Non-disclosure|
+|Termination Of Use|
 |Non-assignment|
 |Export Restriction|
 |Limitation On Derivatives|
