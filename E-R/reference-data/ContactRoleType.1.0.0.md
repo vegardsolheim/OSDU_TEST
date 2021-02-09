@@ -6,8 +6,6 @@
 # ContactRoleType [Status: Accepted]
 Reference value for personnel, user or account roles.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ContactRoleType:1.0.0`
-* Governance Authorities: OSDU
-* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ContactRoleType.1.0.0](../../Authoring/reference-data/ContactRoleType.1.0.0.json)
 * Link to &rarr; [Generated Schema ContactRoleType.1.0.0](../../Generated/reference-data/ContactRoleType.1.0.0.json)
 * Link to &rarr; [Example Record ContactRoleType.1.0.0](../../Examples/reference-data/ContactRoleType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
