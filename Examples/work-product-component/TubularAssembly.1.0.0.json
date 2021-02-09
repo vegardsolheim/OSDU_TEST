@@ -80,7 +80,7 @@
     ],
     "SpatialPoint": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:SomeUniqueQuantitativeAccuracyBandID:",
+      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:%3C1%20m:",
       "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:SomeUniqueQualitativeSpatialAccuracyTypeID:",
       "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
       "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
@@ -169,7 +169,7 @@
     },
     "SpatialArea": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:SomeUniqueQuantitativeAccuracyBandID:",
+      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:%3C1%20m:",
       "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:SomeUniqueQualitativeSpatialAccuracyTypeID:",
       "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
       "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
@@ -286,7 +286,7 @@
     "TubularAssemblyNumber": 2,
     "TubularAssemblyTypeID": "namespace:reference-data--TubularAssemblyType:CRA%20C-276-125%2015Cr60Ni16Mo%2C%20ISO%2013680:",
     "StringClassID": "namespace:reference-data--StringClass:Drilling:",
-    "ActivityTypeID": "namespace:reference-data--ActivityType:SomeUniqueActivityTypeID:",
+    "ActivityTypeID": "namespace:reference-data--ActivityType:Run%20Tubular:",
     "ActivityTypeReasonDescription": "Example ActivityTypeReasonDescription",
     "ArtificialLiftTypeID": "namespace:reference-data--ArtificialLiftType:NoArtificialLift:",
     "LinerTypeID": "namespace:reference-data--LinerType:slotted:",

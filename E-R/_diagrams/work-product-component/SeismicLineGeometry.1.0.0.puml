@@ -116,7 +116,7 @@ class "SeismicLineGeometry" <<work-product-component>>
    "NotionalSeismicLine" *-- "1" "AbstractWPCGroupType" : "allOf"
    "NotionalSeismicLine" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "Seismic2DInterpretationSet" <<master-data>>
-   "SeismicLineGeometry" --> "1" "Seismic2DInterpretationSet" : "Preferred2DInterpretationSurveyID"
+   "SeismicLineGeometry" --> "1" "Seismic2DInterpretationSet" : "Preferred2DInterpretationSetID"
    "Seismic2DInterpretationSet" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractProject" <<abstract>>
    "Seismic2DInterpretationSet" *-- "1" "AbstractProject" : "allOf"
