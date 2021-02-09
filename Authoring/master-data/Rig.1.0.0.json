@@ -1,0 +1,17 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/Rig.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Rig",
+  "description": "Definition of a drilling rig.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {}
+    }
+  ]
+}

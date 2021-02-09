@@ -1,0 +1,44 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/FluidsProgram.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Fluids Program",
+  "description": "Description of the fluids program design",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellboreID": {
+          "type": "string",
+          "title": "Wellbore ID",
+          "description": "Identifier of the planned Wellbore",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "FluidIntervals": {
+          "type": "array",
+          "title": "Fluid Intervals",
+          "description": "An array of fluid intervals that in turn describe the target fluid properties that should be implemented",
+          "items": {
+            "type": "object"
+          }
+        },
+        "FluidsSupplierID": {
+          "type": "string",
+          "title": "Fluids Supplier ID",
+          "description": "Identifier of the fluids supplier company"
+        }
+      },
+      "required": [
+        "WellboreID",
+        "FluidIntervals"
+      ]
+    }
+  ]
+}

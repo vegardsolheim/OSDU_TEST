@@ -1,0 +1,21 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-governance-model": "OPEN",
+  "x-osdu-governance-authorities": [
+    "Energistics"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/WellPurpose.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Well Purpose",
+  "description": "The Purpose of the Well. Proposed reference values: appraisal, appraisal -- confirmation appraisal, appraisal -- exploratory appraisal, exploration, exploration -- deeper-pool wildcat, exploration -- new-field wildcat, exploration -- new-pool wildcat, exploration -- outpost wildcat, exploration -- shallower-pool wildcat, development, development -- infill development, development -- injector, development -- producer, fluid storage, fluid storage -- gas storage, general srvc, general srvc -- borehole re-acquisition, general srvc -- observation, general srvc -- relief, general srvc -- research, general srvc -- research -- drill test, general srvc -- research -- strat test, general srvc -- waste disposal, mineral",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {}
+    }
+  ]
+}

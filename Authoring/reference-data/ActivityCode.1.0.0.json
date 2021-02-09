@@ -1,0 +1,21 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-governance-model": "FIXED",
+  "x-osdu-governance-authorities": [
+    "osdu"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/ActivityCode.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Activity Code",
+  "description": "Proposed reference values: Well Construction and Intevention (for L1), Construct well (for L2), Intervene well (for L2), \u2026",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {}
+    }
+  ]
+}

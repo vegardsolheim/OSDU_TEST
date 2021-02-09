@@ -1,0 +1,21 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-governance-model": "OPEN",
+  "x-osdu-governance-authorities": [
+    "osdu"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/MudLogParameterType.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Mud Log Parameter Type",
+  "description": "The type of the mud log parameter. Possible Values: bit parameters, bit type comment, casing point comment, chromatograph comment, circulation system comment, core interval comment, cuttings gas, direct fracture pressure, direct pore pressure measurements, drilling data comment, fracture PG estimate most likely",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {}
+    }
+  ]
+}

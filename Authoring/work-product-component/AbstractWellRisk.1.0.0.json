@@ -1,0 +1,44 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/AbstractWellRisk.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractWellRisk",
+  "description": "TODO: A decent description.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "RiskID": {
+          "type": "string",
+          "title": "RiskID",
+          "description": "an individual risk",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Risk:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "RiskStartDepth": {
+          "type": "string",
+          "title": "Risk Start Depth",
+          "description": "start depth of the risk interval",
+          "x-osdu-frame-of-reference": "UOM:Length"
+        },
+        "RiskEndDepth": {
+          "type": "string",
+          "title": "Risk End Depth",
+          "description": "end depth of the risk interval",
+          "x-osdu-frame-of-reference": "UOM:Length"
+        }
+      },
+      "required": [
+        "RiskID",
+        "RiskStartDepth",
+        "RiskEndDepth"
+      ]
+    }
+  ]
+}

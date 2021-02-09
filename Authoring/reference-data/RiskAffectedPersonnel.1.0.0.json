@@ -1,0 +1,21 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-governance-model": "FIXED",
+  "x-osdu-governance-authorities": [
+    "osdu"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/RiskAffectedPersonnel.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Risk Affected Personnel",
+  "description": "Proposed reference values: cementer, company man, contractor, directional driller, driller, drilling engineer, drilling superintendent, drilling team, facility engineer, field service manager, foreman, general service supervisor, geologist, member, mud engineer, mud logger, MWD or LWD engineer, perform engineer, petrophysicist, production engineer, remotely operated vehicle engineer, safety manger, sales engineer, service supervisor, technical support, tool pusher, wireline engineer",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {}
+    }
+  ]
+}
