@@ -97,6 +97,7 @@ a106
 a29
 aapg
 abcd
+accel
 achiv
 acq
 adb
@@ -110,6 +111,7 @@ andorra
 angstrom
 angstroms
 anguilla
+anisotropy
 annulus
 antillean
 aoa
@@ -122,6 +124,7 @@ attojoule
 aud
 auth
 autotracked
+avg
 avo
 avoirdupois
 awg
@@ -334,6 +337,7 @@ deconvolution
 dega
 dekametre
 dekanewton
+demultiple
 denar
 dg
 dgauss
@@ -392,6 +396,7 @@ elev
 ellipsoid
 energistics
 enum
+env
 eohm
 epsg
 equalising
@@ -485,6 +490,7 @@ fgauss
 fip
 fipg
 fjd
+fk
 fkp
 flowrate
 floz
@@ -492,6 +498,7 @@ fm
 fohm
 fomento
 footcandle
+footwall
 fp
 fpp
 fppg
@@ -655,6 +662,7 @@ irr
 isbn
 isk
 isothermal
+isotropy
 it2
 it3
 iupac
@@ -674,6 +682,7 @@ jst3
 k
 k0
 k55
+karhunen
 kb
 kcal
 kcd
@@ -714,6 +723,7 @@ kirch
 kirchhoff
 kiribati
 kitts
+kl
 klbf
 klbm
 klx
@@ -779,6 +789,7 @@ lempira
 lesotho
 leste
 leu
+levinson
 liason
 liberia
 liechtenstein
@@ -789,6 +800,7 @@ lithostratigraphy
 lkr
 lm
 loti
+loève
 lps
 lpsg
 lrd
@@ -934,6 +946,7 @@ moldovan
 monel
 montenegro
 montserrat
+moveout
 mozambique
 mp
 mpd
@@ -1235,6 +1248,7 @@ snr
 soberano
 somoni
 sp
+spikiness
 spline
 spreadsheetml
 spscalar
@@ -1259,6 +1273,7 @@ stn
 stratigraphic
 stratigraphy
 stren
+strikeslip
 subchapter
 subsea
 subtended
@@ -1397,9 +1412,11 @@ vapore
 vatu
 vdatum
 vel
+veloc
 vertcs
 ves
 vesg
+vib
 vibroseis
 vm110ss
 vm125
@@ -1419,6 +1436,7 @@ w3
 wangen
 waterbreak
 watergun
+wavenumber
 wb
 wellbore
 wellbores
