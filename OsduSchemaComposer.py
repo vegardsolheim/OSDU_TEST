@@ -256,7 +256,7 @@ class Constants(object):
                     g = lg[-1]
                 else:
                     g = lg[i]
-                if i > len(le):
+                if i >= len(le):
                     e = le[-1]
                 else:
                     e = le[i]
@@ -615,6 +615,7 @@ class ExcelProposalParser(object):
             if pps.approval_state == ProposalSheet.REJECTED:
                 continue
             self.pps = pps
+            self.spell.context = self.current_workbook
             self.__create_main_entity()
         wb.close()
 
@@ -1050,6 +1051,8 @@ class ProposalRecord(object):
                     self.pattern = js.get(Constants.PATTERN)
                     if self.pattern is not None:  # only then change example
                         self.example = js.get(Constants.EXAMPLE)
+                    else:
+                        self.example = js
             except json.JSONDecodeError:
                 pass
             except Exception:
