@@ -1,0 +1,24 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/CoreInterval.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CoreInterval",
+  "description": "The CoreInterval collects a number of CoreSegments and CoreSamples in a depth interval.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellboreID": {
+          "type": "string",
+          "title": "Wellbore ID",
+          "description": "The relationship to the wellbore.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      }
+    }
+  ]
+}

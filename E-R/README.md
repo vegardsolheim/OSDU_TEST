@@ -62,6 +62,9 @@
 ## "master-data" Schemas
 * [Agreement.1.0.0](master-data/Agreement.1.0.0.md)
 * [Basin.1.0.0](master-data/Basin.1.0.0.md)
+* [CoreInterval.1.0.0](master-data/CoreInterval.1.0.0.md)
+* [CoreSample.1.0.0](master-data/CoreSample.1.0.0.md)
+* [CoreSegment.1.0.0](master-data/CoreSegment.1.0.0.md)
 * [Field.1.0.0](master-data/Field.1.0.0.md)
 * [GeoPoliticalEntity.1.0.0](master-data/GeoPoliticalEntity.1.0.0.md)
 * [Organisation.1.0.0](master-data/Organisation.1.0.0.md)
@@ -90,6 +93,7 @@
 * [ContractorType.1.0.0](reference-data/ContractorType.1.0.0.md)
 * [CoordinateReferenceSystem.1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md)
 * [CoordinateTransformation.1.0.0](reference-data/CoordinateTransformation.1.0.0.md)
+* [CoreSampleType.1.0.0](reference-data/CoreSampleType.1.0.0.md)
 * [Currency.1.0.0](reference-data/Currency.1.0.0.md)
 * [CurveIndexDimensionType.1.0.0](reference-data/CurveIndexDimensionType.1.0.0.md)
 * [DataRulePurposeType.1.0.0](reference-data/DataRulePurposeType.1.0.0.md)
@@ -191,6 +195,7 @@
 ## "type" Schemas
 * [Type.1.0.0](type/Type.1.0.0.md)
 ## "work-product-component" Schemas
+* [CoreAnalysis.1.0.0](work-product-component/CoreAnalysis.1.0.0.md)
 * [DataQuality.1.0.0](work-product-component/DataQuality.1.0.0.md)
 * [Document.1.0.0](work-product-component/Document.1.0.0.md)
 * [FaultSystem.1.0.0](work-product-component/FaultSystem.1.0.0.md)
