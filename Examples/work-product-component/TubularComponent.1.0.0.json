@@ -63,9 +63,9 @@
     }
   ],
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
+      "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
@@ -308,8 +308,8 @@
     "TubularComponentTubingStrength": 12345.6,
     "PilotHoleSize": 12345.6,
     "TubularComponentBoxPinConfigID": "namespace:reference-data--TubularComponentPinBoxType:BoxPin:",
-    "TubularComponentTopConnectionTypeID": "namespace:reference-data--TubularComponentConnectionType:SomeUniqueTubularComponentConnectionTypeID:",
-    "TubularComponentBottomConnectionTypeID": "namespace:reference-data--TubularComponentConnectionType:SomeUniqueTubularComponentConnectionTypeID:",
+    "TubularComponentTopConnectionTypeID": "namespace:reference-data--TubularComponentConnectionType:CasingLanded:",
+    "TubularComponentBottomConnectionTypeID": "namespace:reference-data--TubularComponentConnectionType:CasingLanded:",
     "TubularComponentTopMD": 12345.6,
     "TubularComponentBaseMD": 12345.6,
     "TubularComponentTopReportedTVD": 12345.6,

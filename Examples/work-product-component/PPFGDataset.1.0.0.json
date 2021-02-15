@@ -31,9 +31,9 @@
   },
   "meta": [],
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
+      "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
@@ -258,7 +258,7 @@
     "WellID": "namespace:master-data--Well:SomeUniqueWellID:",
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "RecordDate": "2020-02-13T09:13:15.55Z",
-    "ContextTypeID": "namespace:reference-data--PPFGContextType:Interpretation-%20PreDrill:",
+    "ContextTypeID": "namespace:reference-data--PPFGContextType:InterpretationPreDrill:",
     "ServiceCompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "Comment": "Example Comment",
     "ReferenceWellTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
@@ -287,8 +287,8 @@
       {
         "CurveID": "Example CurveID",
         "CurveName": "Example CurveName",
-        "CurveMainFamilyID": "namespace:reference-data--PPFGCurveMainFamily:Pore%20Pressure:",
-        "CurveFamilyID": "namespace:reference-data--PPFGCurveFamily:True%20Vertical%20Depth:",
+        "CurveMainFamilyID": "namespace:reference-data--PPFGCurveMainFamily:PorePressure:",
+        "CurveFamilyID": "namespace:reference-data--PPFGCurveFamily:TrueVerticalDepth:",
         "CurveFamilyMnemonicID": "namespace:reference-data--PPFGCurveMnemonic:TVD:",
         "CurveProbabilityID": "namespace:reference-data--PPFGCurveProbability:Most%20Likely:",
         "CurveDataProcessingTypeIDs": [

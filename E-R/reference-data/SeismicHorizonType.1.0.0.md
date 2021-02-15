@@ -72,13 +72,13 @@ Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plu
 Status: Published
 
 
-|Name|
-|-----|
-|Peak|
-|Trough|
-|Plus to Minus Zero Crossing|
-|Minus to Plus Zero Crossing|
-|Envelope|
+|Name|Description|Code|
+|-----|-----|-----|
+|Peak|Picked on local maximum.|Peak|
+|Trough|Picked on local minimum.|Trough|
+|Plus to Minus Zero Crossing|Picked on zero crossing, high to low.|ZeroDown|
+|Minus to Plus Zero Crossing|Picked on zero crossing, low to high.|ZeroUp|
+|Envelope|Picked on peak of energy envelope.|Env|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -66,6 +66,76 @@ Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for TubularAssemblyStatusType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|AliasName|Code|
+|-----|-----|-----|
+|Capillary String|-|CapillaryString|
+|Casing Patch|casing|CasingPatch|
+|Cemented Monobore|-|CementedMonobore|
+|Cementing String|cementing|CementingString|
+|Cleanout String|clean out|CleanoutString|
+|Coal Protective Casing|-|CoalProtectiveCasing|
+|Coiled Tubing|-|CoiledTubing|
+|Coiled Tubing with Tractor|-|CoiledTubingWithTractor|
+|Completion String - Long|completion or testing|CompletionStringLong|
+|Completion String - Short|completion or testing|CompletionStringShort|
+|Completion String - Single|completion or testing|CompletionStringSingle|
+|Composite Casing|-|CompositeCasing|
+|Condition Mud|-|ConditionMud|
+|Conductor - driven|tubing conveyed logging|ConductorDriven|
+|Conductor - jet|-|ConductorJet|
+|Conductor - run|-|ConductorRun|
+|Coring|-|Coring|
+|Drillstring|drilling|Drillstring|
+|Directional Drillstring|directional drilling|DirectionalDrillstring|
+|Dual Concentric|-|DualConcentric|
+|Dual Packer with Tail|-|DualPackerWithTail|
+|Expandable Casing|-|ExpandableCasing|
+|Expandable Zonal Inflow Profiler Liner|-|ExpandableZonalInflowProfilerLiner|
+|Fish|-|Fish|
+|Fishing String|fishing|FishingString|
+|Hole Opening |underreaming|HoleOpening|
+|Hot Water Circulating String|-|HotWaterCirculatingString|
+|Instrument String|-|InstrumentString|
+|Intermediate Casing|-|IntermediateCasing|
+|Intermediate Liner|-|IntermediateLiner|
+|Jetting|-|Jetting|
+|Kill String|-|KillString|
+|Lockdown Assembly|-|LockdownAssembly|
+|Mechanical Item|-|MechanicalItem|
+|Mill String|-|MillString|
+|Milling String|milling ; dressing ; cutting|MillingString|
+|Packer with Tail|-|PackerWithTail|
+|Packerless - Liner top PBR|-|PackerlessLinerTopPBR|
+|Production Casing|-|ProductionCasing|
+|Production Liner|-|ProductionLiner|
+|Production Packer Assembly|-|ProductionPackerAssembly|
+|Riser|-|Riser|
+|Sand Screens|-|SandScreens|
+|Scab Liner|-|ScabLiner|
+|Shared Conductor - Driven|-|SharedConductorDriven|
+|Shared Conductor - Run|-|SharedConductorRun|
+|Slotted Liner|-|SlottedLiner|
+|Stove Pipe|-|StovePipe|
+|Sucker Rods|-|SuckerRods|
+|Surface Casing|-|SurfaceCasing|
+|Swaged Casing|-|SwagedCasing|
+|Tapered String|-|TaperedString|
+|TCP String|-|TCPString|
+|Tieback String|-|TiebackString|
+|Velocity String|-|VelocityString|
+|Whipstock|-|Whipstock|
+|Wiper |check ; reaming|Wiper|
+|Wireline Item|-|WirelineItem|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # TubularAssemblyStatusType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

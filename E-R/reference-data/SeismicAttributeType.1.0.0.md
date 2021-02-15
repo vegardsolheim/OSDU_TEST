@@ -72,61 +72,61 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
 Status: Published
 
 
-|Name|AttributionAuthority|AttributionPublication|AttributionRevision|
-|-----|-----|-----|-----|
-|Amplitude|OSDU|-|-|
-|Phase|OSDU|-|-|
-|Dip|OSDU|-|-|
-|Azimuth|OSDU|-|-|
-|Coherence|OSDU|-|-|
-|Curvature|OSDU|-|-|
-|Amplitude - Peak|OSDU|-|-|
-|Amplitude - Average|OSDU|-|-|
-|Amplitude - Envelope|OSDU|-|-|
-|Amplitude - RMS|OSDU|-|-|
-|Amplitude - Instantaneous|OSDU|-|-|
-|Frequency - Instantaneous|OSDU|-|-|
-|Phase - Instantaneous|OSDU|-|-|
-|AVO - Intercept|OSDU|-|-|
-|AVO - Gradient|OSDU|-|-|
-|Time domain seismic data|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Uphole|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Sweep|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Timing|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Waterbreak|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Near-field gun signature|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Far-field gun signature|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Seismic pressure sensor|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Multicomponent seismic sensor – Vertical component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Multicomponent seismic sensor – Cross-line component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Multicomponent seismic sensor – In-line component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotated multicomponent seismic sensor – Vertical component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotated multicomponent seismic sensor – Transverse component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotated multicomponent seismic sensor – Radial component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Vibrator reaction mass|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Vibrator baseplate|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Vibrator estimated ground force|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Vibrator reference|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Time-velocity pairs|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Time-depth pairs|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Depth-velocity pairs|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Depth domain seismic data|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Gravity potential|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Electric field – Vertical component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Electric field – Cross-line component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Electric field – In-line component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotated electric field – Vertical component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotated electric field – Transverse component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotated electric field – Radial component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Magnetic field – Vertical component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Magnetic field – Cross-line component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Magnetic field – In-line component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotated magnetic field – Vertical component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotated magnetic field – Transverse component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotated magnetic field – Radial component|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotational sensor – Pitch|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotational sensor – Roll|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotational sensor – Yaw|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
+|-----|-----|-----|-----|-----|-----|
+|Amplitude|Undifferentiated seismic data.|Amplitude|OSDU|-|-|
+|Phase|Undifferentiated phase vector data.|Phase|OSDU|-|-|
+|Dip|Slope of inferred event.|Dip|OSDU|-|-|
+|Azimuth|Compass direction of dipping inferred event.|Azimuth|OSDU|-|-|
+|Coherence|Measure of similarity.|Coherence|OSDU|-|-|
+|Curvature|Rate of direction change of inferred surface.|Curvature|OSDU|-|-|
+|Amplitude - Peak|Nearest maximum amplitude.|AmpPeak|OSDU|-|-|
+|Amplitude - Average|Mean amplitude over some window.|AmpAvg|OSDU|-|-|
+|Amplitude - Envelope|Magnitude of a smoothed representation of the signal.|AmpEnv|OSDU|-|-|
+|Amplitude - RMS|Root-mean-square over some window.|AmpRMS|OSDU|-|-|
+|Amplitude - Instantaneous|Magnitude of analytic signal.|AmpInst|OSDU|-|-|
+|Frequency - Instantaneous|Rate of change of phase of analytic signal.|FreqInst|OSDU|-|-|
+|Phase - Instantaneous|Polar position of analytic signal.|PhaseInst|OSDU|-|-|
+|AVO - Intercept|Zero offset amplitude projection of amplitude-versus-offset trend.|AVOIntercept|OSDU|-|-|
+|AVO - Gradient|Slope of amplitude-versus-offset trend.|AVOGradient|OSDU|-|-|
+|Time domain seismic data|Undifferentiated seismic data in time.|Seismic|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Uphole|Signal measured on dynamite uphole geophone.|Uphole|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Sweep|Ideal pilot signal for vibrator.|Sweep|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Timing|Clock signal.|Timing|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Waterbreak|Signal from waterbreak detector.|Waterbreak|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Near-field gun signature|Signal from near water-column gun phone.|GunSigNear|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Far-field gun signature|Signal from distant water-column gun phone.|GunSigFar|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Seismic pressure sensor|Signal from hydrophone.|Pressure|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Multicomponent seismic sensor – Vertical component|Signal from velocity phone, vertical particle motion.|VerticalComp|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Multicomponent seismic sensor – Cross-line component|Signal from velocity phone, horizontal particle motion, crossline orientation.|CrosslineComp|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Multicomponent seismic sensor – In-line component|Signal from velocity phone, horizontal particle motion, inline orientation.|InlineComp|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Rotated multicomponent seismic sensor – Vertical component|Computed multicomponent signal, vertical motion.|VerticalRotated|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Rotated multicomponent seismic sensor – Transverse component|Computed multicomponent signal, motion perpendicular to shot-receiver.|TransverseRotated|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Rotated multicomponent seismic sensor – Radial component|Computed multicomponent signal, motion inline to shot-receiver.|RadialRotated|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Vibrator reaction mass|Accelerometer signal on vibrator mass.|AccelReactionMass|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Vibrator baseplate|Accelerometer signal on vibrator baseplate.|AccelBaseplate|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Vibrator estimated ground force|Computed net ground force from vibrator.|GroundForce|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Vibrator reference|Filtered vibrator pilot.|VibRef|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Time-velocity pairs|Velocities in time.|TimeVeloc|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Time-depth pairs|Time-to-depth correspondence.|TimeDepth|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Depth-velocity pairs|Velocities in depth.|DepthVeloc|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Depth domain seismic data|Undifferentiated seismic data in depth.|DepthDomain|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Gravity potential|Undifferentiated measurement of gravity field.|Gravity|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Electric field – Vertical component|Measurement of electric field, vertical dimension.|ElecVerticalComp|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Electric field – Cross-line component|Measurement of electric field, horizontal dimension, oriented crossline.|ElecCrosslineComp|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Electric field – In-line component|Measurement of electric field, horizontal dimension, oriented inline.|ElecInlineComp|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Rotated electric field – Vertical component|Computed electric signal, vertical dimension.|ElecVerticalRotated|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Rotated electric field – Transverse component|Computed electric signal, oriented perpendicular to transducers.|ElecTransverseRotated|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Rotated electric field – Radial component|Computed electric signal, oriented inline to transducers.|ElecRadialRotated|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Magnetic field – Vertical component|Measurement of electric field, vertical dimension.|MagVerticalComp|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Magnetic field – Cross-line component|Measurement of magnetic field, horizontal dimension, oriented crossline.|MagCrosslineComp|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Magnetic field – In-line component|Measurement of magnetic field, horizontal dimension, oriented inline.|MagInlineComp|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Rotated magnetic field – Vertical component|Computed magnetic signal, vertical dimension.|MagVerticalRotated|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Rotated magnetic field – Transverse component|Computed magnetic signal, oriented perpendicular to transducers.|MagTransverseRotated|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Rotated magnetic field – Radial component|Computed magnetic signal, oriented inline to transducers.|MagRadialRotated|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Rotational sensor – Pitch|Vessel motion signal, pitch orientation.|Pitch|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Rotational sensor – Roll|Vessel motion signal, roll orientation.|Roll|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Rotational sensor – Yaw|Vessel motion signal, yaw orientation.|Yaw|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

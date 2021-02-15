@@ -1585,6 +1585,43 @@
       }
     ]
   },
+  "ConnectedSource.Generic.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0"
+    ],
+    "entity_name": "ConnectedSource.Generic",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      }
+    ],
+    "kind": "osdu:wks:dataset--ConnectedSource.Generic:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConnectedSourceRegistryEntityID",
+        "targetEntity": "ConnectedSourceRegistryEntry",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConnectedSourceDataJobID",
+        "targetEntity": "ConnectedSourceDataJob",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
   "ConnectedSourceDataJob.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.0.0",
