@@ -407,6 +407,7 @@ class OsduTemplate(object):
     SHEET = 'sheet'
     RECORDS = 'records'
     DERIVED_C_NO = 25  # this is column Z, where the formula should be in the cell instead of the value
+    ADDITIONAL_EMPTY_ROWS = 100
 
     def __init__(self, path: str):
         self.start_row = 4
@@ -606,7 +607,9 @@ class OsduTemplate(object):
         return ws
 
     def __set_up_sheet(self, entity_prp, ws: WS, sheet_name: str):
-        self.sheets[sheet_name] = {self.SHEET: ws, self.RECORDS: list(), self.LAST_ROW: 100}
+        self.sheets[sheet_name] = {self.SHEET: ws,
+                                   self.RECORDS: list(),
+                                   self.LAST_ROW: self.ADDITIONAL_EMPTY_ROWS}
         for key, item in self.headers.items():
             c_no = item['no']
             ws.write(0, c_no, item[self.T_HDR_NAM], item[self.T_HDR_FMT])
@@ -661,7 +664,7 @@ class OsduTemplate(object):
 
     def set_auto_filters_and_add_empty_records(self):
         for item in self.sheets.values():
-            last_row = item.get(self.LAST_ROW, 100)
+            last_row = item.get(self.LAST_ROW, self.ADDITIONAL_EMPTY_ROWS)
             sheet = item.get(self.SHEET)
             if sheet:
                 last_row = self.add_empty_records_to_sheet(sheet, last_row - 3)
@@ -803,7 +806,7 @@ class OsduTemplate(object):
     def add_empty_records_to_sheet(self, ws: WS, idx: int) -> int:
         sheet_item = self.__find_item_in_sheets(ws)
         row = self.start_row + idx
-        for i in range(0, 5):
+        for i in range(0, self.ADDITIONAL_EMPTY_ROWS):
             for key, item in self.headers.items():
                 col = item['no']
                 row = self.start_row + idx + i
