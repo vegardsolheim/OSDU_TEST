@@ -477,7 +477,7 @@ class ManifestGenerator(object):
                                                                               row.get('AttributionAuthority', ''))
             id_candidate = urllib.parse.quote(id_candidate, safe='', encoding=Constants.UTF8)
             id_candidate = id_candidate.replace('%3A', ':')
-            regex = '^.+$'  # This is wide open permissive
+            regex = '^[\\w\\-\\.\\:\\%]+$'  # This is the pattern used in the schemas
             f = re.compile(regex)
             matches = f.search(str(id_candidate)) is not None
             if not matches:
