@@ -492,7 +492,7 @@ class EpsgManifestGenerator(object):
         code = crs.code_as_number * 1000 + trf.variant
         data.code = str(code)
         data.code_as_number = code
-        data.base_crs = self.__extract_crs(crs, CoordinateReferenceSystem.BaseCRS(), crs_id)
+        data.source_crs = self.__extract_crs(crs, CoordinateReferenceSystem.SourceCRS(), crs_id)
         data.transformation = self.__extract_b_crs_trf(trf, trf_id)
         data.kind = 'bound CRS'
         data.coordinate_reference_system_type = CoordinateReferenceSystem.CRSType.BOUND_CRS
@@ -668,6 +668,10 @@ class EpsgManifestGenerator(object):
                 family = CoordinateReferenceSystem
                 ac_constructor = family.BaseCRSAuthorityCode
                 crs.base_crsid = crs_id
+            elif isinstance(target_type, CoordinateReferenceSystem.SourceCRS):
+                family = CoordinateReferenceSystem
+                ac_constructor = family.SourceCRSAuthorityCode
+                crs.source_crsid = crs_id
             elif isinstance(target_type, CoordinateTransformation.SourceCRS):
                 family = CoordinateTransformation
                 ac_constructor = family.SourceCRSAuthorityCode
@@ -677,7 +681,7 @@ class EpsgManifestGenerator(object):
                 ac_constructor = family.TargetCRSAuthorityCode
                 crs.target_crsid = crs_id
             crs.authority_code = ac_constructor()
-            crs.authority_code.code = code
+            crs.authority_code.code = int(code)
             crs.authority_code.authority = EpsgManifestGenerator.CODE_SPACE
             crs.name = crs_in.name
         return crs
@@ -903,7 +907,7 @@ class EpsgManifestGenerator(object):
     def __create_eb_pr(self, crs: CoordinateReferenceSystem.CoordinateReferenceSystem) -> Union[str, None]:
         pr = None
         try:
-            c_r = self.__catalog_look_up(crs.base_crs.base_crsid)
+            c_r = self.__catalog_look_up(crs.source_crs.source_crsid)
             crs_pr = PersistableReference.LateBoundCRS.from_dict(json.loads(c_r.persistable_reference))
             t_r = self.__catalog_look_up(crs.transformation.transformation_id)
             d_t = json.loads(t_r.persistable_reference)
@@ -920,7 +924,7 @@ class EpsgManifestGenerator(object):
             auth_code = PersistableReference.AuthorityCode(self.non_std_code_space, crs.code)
             eb_pr.auth_code = auth_code
             eb_pr.ver = self.PR_VERSION
-            d = eb_pr.to_dict()
+            d = Cleaner.clean_nones(eb_pr.to_dict())
             pr = json.dumps(d, sort_keys=True, separators=(',', ':'))
         except Exception as e:  # any failure returns None
             print('Warning: No persistableReference string created: {}'.format(str(e)))
