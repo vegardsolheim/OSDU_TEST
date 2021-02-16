@@ -229,26 +229,12 @@
                   "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-AbstractWellRisk:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                 }
               },
-              "Template": {
-                "type": "none"
-              },
-              "PlanParameters": {
-                "type": "array",
-                "title": "Plan Parameters",
-                "description": "General parameter value used in one instance of planned well activity",
-                "items": {
-                  "$ref": "../abstract/ActivityParameter.1.0.0.json"
-                }
-              },
               "IsOptional": {
                 "type": "boolean",
                 "title": "Is Optional",
                 "description": "Flag used to indicates this particular activity is optional in the plan."
               }
-            },
-            "required": [
-              "PlanParameters"
-            ]
+            }
           }
         }
       },

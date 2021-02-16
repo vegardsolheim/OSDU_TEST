@@ -104,6 +104,11 @@
           "properties": {
             "WellID": {
               "type": "string",
+              "title": "Well ID",
+              "description": "Identifier of the parent well.",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -113,39 +118,42 @@
               ]
             },
             "SequenceNumber": {
+              "type": "integer",
+              "title": "Sequence Number",
               "description": "A number that indicates the order in which wellbores were drilled.",
-              "type": "integer"
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
             },
             "VerticalMeasurements": {
-              "description": "List of all depths and elevations pertaining to the wellbore, like, plug back measured depth, total measured depth, KB elevation",
               "type": "array",
+              "title": "Vertical Measurements",
+              "description": "List of all depths and elevations pertaining to the well, like, water depth, mud line elevation, etc.",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen",
               "items": {
-                "allOf": [
-                  {
-                    "type": "object",
-                    "properties": {
-                      "VerticalMeasurementID": {
-                        "description": "The ID for a distinct vertical measurement within the Wellbore VerticalMeasurements array so that it may be referenced by other vertical measurements if necessary.",
-                        "type": "string"
-                      }
-                    }
-                  },
-                  {
-                    "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json"
-                  }
-                ]
+                "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json"
               }
             },
             "DrillingReasons": {
-              "description": "The history of drilling reasons of the wellbore.",
               "type": "array",
+              "title": "Drilling Reason",
+              "description": "The history of drilling reasons of the wellbore",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen",
               "items": {
                 "$ref": "../abstract/AbstractWellboreDrillingReason.1.0.0.json"
               }
             },
             "KickOffWellbore": {
-              "description": "This is a pointer to the parent wellbore. The wellbore that starts from top has no parent.",
               "type": "string",
+              "title": "KickOff Wellbore",
+              "description": "This is a pointer to the parent wellbore. The wellbore that starts from top has no parent.",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -155,19 +163,27 @@
               ]
             },
             "TrajectoryTypeID": {
-              "description": "Describes the predominant shapes the wellbore path can follow if deviated from vertical. Sample Values: Horizontal, Vertical, Directional.",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellboreTrajectoryType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "title": "Trajectory Type ID",
+              "description": "Describes the predominant shapes the wellbore path can follow if deviated from vertical. Sample Values: Horizontal, Vertical, Directional",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TrajectoryType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",
-                  "EntityType": "WellboreTrajectoryType"
+                  "EntityType": "TrajectoryType"
                 }
               ]
             },
             "DefinitiveTrajectoryID": {
-              "description": "SRN of Wellbore Trajectory which is considered the authoritative or preferred version.",
               "type": "string",
+              "title": "Definitive Trajectory ID",
+              "description": "Identifier of Wellbore Trajectory which is considered the authoritative or preferred version.",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen",
               "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellboreTrajectory:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -177,8 +193,12 @@
               ]
             },
             "TargetFormation": {
-              "description": "The Formation of interest for which the Wellbore is drilled to interact with. The Wellbore may terminate in a lower formation if the requirement is to drill through the entirety of the target formation, therefore this is not necessarily the Formation at TD.",
               "type": "string",
+              "title": "Target Formation",
+              "description": "The Formation of interest for which the Wellbore is drilled to interact with. The Wellbore may terminate in a lower formation if the requirement is to drill through the entirety of the target formation, therefore this is not necessarily the Formation at TD.",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GeologicalFormation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -188,8 +208,12 @@
               ]
             },
             "PrimaryMaterialID": {
-              "description": "The primary material injected/produced from the wellbore.",
               "type": "string",
+              "title": "Primary Material ID",
+              "description": "The primary material injected/produced from the wellbore",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-MaterialType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -199,16 +223,103 @@
               ]
             },
             "DefaultVerticalMeasurementID": {
-              "description": "The default datum reference point, or zero depth point, used to determine other points vertically in a wellbore.  References an entry in the Vertical Measurements array of this wellbore.",
-              "type": "string"
+              "type": "string",
+              "title": "Default Vertical Measurement ID",
+              "description": "\"The default datum reference point, or zero depth point, used to determine other points vertically in a wellbore. References an entry in the Vertical Measurements array of this wellbore.",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
             },
             "ProjectedBottomHoleLocation": {
-              "description": "The bottom hole location of the wellbore denoted by a projected horizontal coordinate reference system (Horizontal CRS), such a UTM zone. 'Projected' in this property does not mean 'planned' or 'projected-to-bit'. If both GeographicBottomHoleLocation and ProjectedBottomHoleLocation properties are populated on this wellbore, they must identify the same point, just in different CRSs.",
-              "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json"
+              "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json",
+              "title": "ProjectedBottomHoleLocation",
+              "description": "Projected location at total depth.",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
             },
             "GeographicBottomHoleLocation": {
-              "description": "The bottom hole location of the wellbore denoted by a specified geographic horizontal coordinate reference system (Horizontal CRS), such as WGS84, NAD27, or ED50. If both GeographicBottomHoleLocation and ProjectedBottomHoleLocation properties are populated on this wellbore, they must identify the same point, just in different CRSs.",
-              "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json"
+              "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json",
+              "title": "Geographic BottomHole Location",
+              "description": "Geographic location at total depth",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
+            "SurveyProgramIDs": {
+              "type": "array",
+              "title": "Survey Program Ids",
+              "description": "A reference to the objects that holds the information about the definitive version of the different survey programs associated with the wellbore",
+              "items": {
+                "type": "string",
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-SurveyProgram:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "x-osdu-relationship": [
+                  {
+                    "GroupType": "master-data",
+                    "EntityType": "SurveyProgram"
+                  }
+                ]
+              }
+            },
+            "TargetID": {
+              "type": "string",
+              "title": "Target ID",
+              "description": "The drill targets associated with this definitive Drilling Program",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-GeometricTargetSet:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "GeometricTargetSet"
+                }
+              ]
+            },
+            "WellboreMarkerSetID": {
+              "type": "string",
+              "title": "Wellbore MarkerSet ID",
+              "description": "The formation markers associated with the definitive Drilling Program",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellboreMarkerSet:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "work-product-component",
+                  "EntityType": "WellboreMarkerSet"
+                }
+              ]
+            },
+            "PlannedLithologyID": {
+              "type": "string",
+              "title": "Planned Lithology ID",
+              "description": "A reference to the descriptive object that holds the information about the planned lithology associated with the wellbore",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PlannedLithology:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "work-product-component",
+                  "EntityType": "PlannedLithology"
+                }
+              ]
+            },
+            "WellboreArchitectureID": {
+              "type": "string",
+              "title": "Wellbore Architecture ID",
+              "description": "The definitive description of the sections associated with this wellbore",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreArchitecture:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "WellboreArchitecture"
+                }
+              ]
+            },
+            "PPFGDatasetID": {
+              "type": "string",
+              "title": "PPFG Dataset ID",
+              "description": "A reference to the PPFGDataset that holds the information about the pore pressure associated with the definitive drilling program",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PPFGDataset:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "work-product-component",
+                  "EntityType": "PPFGDataset"
+                }
+              ]
             }
           }
         },
@@ -229,5 +340,6 @@
     "legal"
   ],
   "additionalProperties": false,
+  "x-osdu-review-status": "Pending",
   "x-osdu-inheriting-from-kind": []
 }

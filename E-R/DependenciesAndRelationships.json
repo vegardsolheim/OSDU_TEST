@@ -1790,6 +1790,47 @@
       }
     ]
   },
+  "Collection.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0"
+    ],
+    "entity_name": "Collection",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--Collection:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "CollectionPurpose.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "CollectionPurpose",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--CollectionPurpose:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "CompressionMethodType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -3444,6 +3485,24 @@
       }
     ]
   },
+  "LicenseAgreement.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0"
+    ],
+    "entity_name": "LicenseAgreement",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--LicenseAgreement:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "LicenseState.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -4033,8 +4092,7 @@
   },
   "Organisation.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0",
-      "AbstractAliasNames.1.0.0"
+      "AbstractMaster.1.0.0"
     ],
     "entity_name": "Organisation",
     "group": "master-data",
@@ -4047,20 +4105,6 @@
         "targetEntity": "AbstractMaster.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "OrganisationNameAliases",
-        "targetEntity": "AbstractAliasNames.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "OrganisationTypeID",
-        "targetEntity": "OrganisationType",
-        "targetGroup": "reference-data",
-        "type": "relation"
       }
     ]
   },
@@ -5179,7 +5223,7 @@
       },
       {
         "cardinality": "1",
-        "name": "RiskDiscplineID",
+        "name": "RiskDisciplineID",
         "targetEntity": "RiskDiscipline",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -5218,6 +5262,13 @@
         "targetEntity": "AbstractContact.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "RelatedRiskSetID",
+        "targetEntity": "Collection",
+        "targetGroup": "master-data",
+        "type": "relation"
       }
     ]
   },
@@ -6580,6 +6631,29 @@
       }
     ]
   },
+  "TrajectoryType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TrajectoryType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--TrajectoryType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "TubularAssembly.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
@@ -7400,8 +7474,8 @@
         "type": "relation"
       },
       {
-        "cardinality": "1",
-        "name": "VerticalMeasurements.allOf",
+        "cardinality": "*",
+        "name": "VerticalMeasurements",
         "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
@@ -7411,6 +7485,13 @@
         "name": "InterestTypeID",
         "targetEntity": "WellInterestType",
         "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "LicenseID",
+        "targetEntity": "LicenseAgreement",
+        "targetGroup": "master-data",
         "type": "relation"
       }
     ]
@@ -7822,8 +7903,8 @@
         "type": "relation"
       },
       {
-        "cardinality": "1",
-        "name": "VerticalMeasurements.allOf",
+        "cardinality": "*",
+        "name": "VerticalMeasurements",
         "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
@@ -7845,7 +7926,7 @@
       {
         "cardinality": "1",
         "name": "TrajectoryTypeID",
-        "targetEntity": "WellboreTrajectoryType",
+        "targetEntity": "TrajectoryType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -7883,6 +7964,48 @@
         "targetEntity": "AbstractSpatialLocation.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "SurveyProgramIDs",
+        "targetEntity": "SurveyProgram",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TargetID",
+        "targetEntity": "GeometricTargetSet",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreMarkerSetID",
+        "targetEntity": "WellboreMarkerSet",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PlannedLithologyID",
+        "targetEntity": "PlannedLithology",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreArchitectureID",
+        "targetEntity": "WellboreArchitecture",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PPFGDatasetID",
+        "targetEntity": "PPFGDataset",
+        "targetGroup": "work-product-component",
+        "type": "relation"
       }
     ]
   },

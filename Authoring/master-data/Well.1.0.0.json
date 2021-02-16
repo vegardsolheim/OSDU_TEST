@@ -1,8 +1,9 @@
 {
+  "x-osdu-review-status": "Pending",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/Well.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Well",
-  "description": "The origin of a set of wellbores.",
+  "description": "Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources.",
   "type": "object",
   "allOf": [
     {
@@ -15,38 +16,57 @@
       "type": "object",
       "properties": {
         "DefaultVerticalMeasurementID": {
-          "description": "The default datum reference point, or zero depth point, used to determine other points vertically in a well.  References an entry in the VerticalMeasurements array.",
-          "type": "string"
+          "type": "string",
+          "title": "Name",
+          "description": "The default datum reference point, or zero depth point, used to determine other points vertically in a well. References an entry in the VerticalMeasurements array.\",",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen"
         },
         "DefaultVerticalCRSID": {
-          "description": "The default vertical coordinate reference system used in the vertical measurements for a well or wellbore if absent from input vertical measurements and there is no other recourse for obtaining a valid CRS.",
           "type": "string",
+          "title": "Owner",
+          "description": "The default vertical coordinate reference system used in the vertical measurements for a well or wellbore if absent from input vertical measurements and there is no other recourse for obtaining a valid CRS.\",",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "VerticalMeasurements": {
-          "description": "List of all depths and elevations pertaining to the well, like, water depth, mud line elevation, etc.",
           "type": "array",
+          "title": "Type Rig",
+          "description": "List of all depths and elevations pertaining to the well, like, water depth, mud line elevation, etc.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen",
           "items": {
-            "allOf": [
-              {
-                "type": "object",
-                "properties": {
-                  "VerticalMeasurementID": {
-                    "description": "The ID for a distinct vertical measurement within the Wellbore VerticalMeasurements array so that it may be referenced by other vertical measurements if necessary.",
-                    "type": "string"
-                  }
-                }
-              },
-              {
-                "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json"
-              }
-            ]
+            "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json"
           }
         },
         "InterestTypeID": {
-          "description": "Pre-defined reasons for interest in the well or information about the well.",
           "type": "string",
+          "title": "Class Rig",
+          "description": "Pre-defined reasons for interest in the well or information about the well.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellInterestType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "TimeZone": {
+          "type": "string",
+          "title": "Time Zone",
+          "description": "The UTC time zone in which  well is located - expressed as ISO 8601."
+        },
+        "TypeWell": {
+          "type": "string",
+          "title": "Type Well",
+          "description": "Proposed values : Mining, Petroleum, Scientific, Geothermal, Storage, Surface Coring, Water well"
+        },
+        "LicenseID": {
+          "type": "string",
+          "title": "License ID",
+          "description": "Identifier of the license/permit that describes the overall governance of the activities from this well",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-LicenseAgreement:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }

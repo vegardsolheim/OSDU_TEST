@@ -11,46 +11,7 @@
     },
     {
       "type": "object",
-      "properties": {
-        "Name": {
-          "type": "string",
-          "title": "Name",
-          "description": "The name of the drilling rig",
-          "x-osdu-skip-indexing": true,
-          "x-osdu-attribution-authority": "The Open Group",
-          "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "x-osdu-attribution-revision": "evergreen"
-        },
-        "Owner": {
-          "type": "string",
-          "title": "Owner",
-          "description": "The name of the company that owns the rig.",
-          "x-osdu-skip-indexing": true,
-          "x-osdu-attribution-authority": "The Open Group",
-          "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "x-osdu-attribution-revision": "evergreen"
-        },
-        "TypeRig": {
-          "type": "string",
-          "title": "Type Rig",
-          "description": "The type of rig (e.g., semi-submersible, jack-up, etc.)",
-          "x-osdu-skip-indexing": true,
-          "x-osdu-attribution-authority": "The Open Group",
-          "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "x-osdu-attribution-revision": "evergreen",
-          "x-osdu-existing-standard": "Proposed reference values: Barge, Coiled Tubing, Floater, Jackup, Land, Platform, Semi_Submersible, Unknown",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RigType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
-        "ClassRig": {
-          "type": "string",
-          "title": "Class Rig",
-          "description": "Classification of the rig.",
-          "x-osdu-skip-indexing": true,
-          "x-osdu-attribution-authority": "The Open Group",
-          "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "x-osdu-attribution-revision": "evergreen"
-        }
-      }
+      "properties": {}
     }
   ]
 }

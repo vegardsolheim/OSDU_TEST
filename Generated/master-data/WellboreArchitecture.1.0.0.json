@@ -214,11 +214,6 @@
                         "EntityType": "TubularAssembly"
                       }
                     ]
-                  },
-                  "TubularDesignID": {
-                    "type": "string",
-                    "title": "Tubular Design Identifier",
-                    "description": "Identifier of the tubular design"
                   }
                 },
                 "required": [
