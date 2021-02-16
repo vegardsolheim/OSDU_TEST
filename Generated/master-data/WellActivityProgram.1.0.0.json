@@ -274,6 +274,10 @@
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
                   },
+                  "MAASP": {
+                    "type": "none",
+                    "description": "TO BE DETAILED FROM BP"
+                  },
                   "WellboreArchitectureID": {
                     "type": "string",
                     "title": "Wellbore Architecture ID",

@@ -228,6 +228,11 @@
                           "title": "Geometry Section",
                           "description": "The geometric sections that combine to define the shape of a complex target",
                           "properties": {
+                            "SectionNumber": {
+                              "type": "number",
+                              "title": "Section Number",
+                              "description": "Sequence number of the section (1,2,3\u2026)"
+                            },
                             "TypeTargetSectionScope": {
                               "type": "string",
                               "title": "Type Target Section Scope",
@@ -256,6 +261,11 @@
                               "title": "Thickness Below",
                               "description": "Depth of target below center point at the start of the section. In the case of an arc, the thickness below should vary linearly with the arc length.",
                               "x-osdu-frame-of-reference": "UOM:length"
+                            },
+                            "Location": {
+                              "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json",
+                              "title": "Location",
+                              "description": "2D coordinates that defines the start of the section."
                             }
                           }
                         }

@@ -129,6 +129,7 @@ mappings
 md
 md5
 metadata
+mitigations
 mm
 modeler
 modeling
@@ -176,6 +177,7 @@ preferred2d
 preferred3d
 preload
 prestack
+preventions
 proj
 projjson
 prototyped
@@ -184,6 +186,7 @@ reprojected
 resistivity
 resolvable
 rev2
+riserless
 rms
 rop
 rs
@@ -268,6 +271,7 @@ wp
 wpc
 www
 x
+x000d
 xline
 z
 z0

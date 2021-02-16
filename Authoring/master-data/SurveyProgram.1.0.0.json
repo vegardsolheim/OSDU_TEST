@@ -108,6 +108,12 @@
                 "title": "Comments",
                 "description": "Comments and remarks.",
                 "x-osdu-skip-indexing": true
+              },
+              "SurveyCalculationTypeID": {
+                "type": "string",
+                "title": "Survey Calculation Type",
+                "description": "The type of Survey - refers to a reference list",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SurveyCalculationType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               }
             },
             "required": [
