@@ -62,6 +62,7 @@
 ## "master-data" Schemas
 * [Agreement.1.0.0](master-data/Agreement.1.0.0.md)
 * [Basin.1.0.0](master-data/Basin.1.0.0.md)
+* [Collection.1.0.0](master-data/Collection.1.0.0.md)
 * [Field.1.0.0](master-data/Field.1.0.0.md)
 * [GeoPoliticalEntity.1.0.0](master-data/GeoPoliticalEntity.1.0.0.md)
 * [Organisation.1.0.0](master-data/Organisation.1.0.0.md)
@@ -86,6 +87,7 @@
 * [BasinType.1.0.0](reference-data/BasinType.1.0.0.md)
 * [BinGridDefinitionMethodType.1.0.0](reference-data/BinGridDefinitionMethodType.1.0.0.md)
 * [CalculationMethodType.1.0.0](reference-data/CalculationMethodType.1.0.0.md)
+* [CollectionPurpose.1.0.0](reference-data/CollectionPurpose.1.0.0.md)
 * [CompressionMethodType.1.0.0](reference-data/CompressionMethodType.1.0.0.md)
 * [ContractorType.1.0.0](reference-data/ContractorType.1.0.0.md)
 * [CoordinateReferenceSystem.1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md)

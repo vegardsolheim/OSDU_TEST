@@ -66,24 +66,6 @@ Used to describe the type of calculation methods.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for CalculationMethodType.1.0.0
-
-
-Status: Authoring
-
-
-|Name|
-|-----|
-|Tangential|
-|Balanced Tangential|
-|Mercury|
-|Angle -averaging |
-|Radius of Curvature|
-|Minimum Curvature |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # CalculationMethodType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

@@ -66,23 +66,6 @@ Used to describe the type of obligations.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for ObligationType.1.0.0
-
-
-Status: Authoring
-
-
-|Name|
-|-----|
-|Nondisclosure|
-|T ermination Of Use|
-|Non-assignment|
-|Export Restriction|
-|Limitation On Derivatives|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # ObligationType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
