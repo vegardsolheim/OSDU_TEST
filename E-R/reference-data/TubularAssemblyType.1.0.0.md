@@ -72,112 +72,66 @@ Used to describe the type of tubular assemblies.
 Status: Authoring
 
 
-|Name|
-|-----|
-|CRA C-276-125 15Cr60Ni16Mo, ISO 13680|
-|CRA C-276-140 15Cr60Ni16Mo, ISO 13680|
-|JFE HP1-13Cr-95 (Super13Cr4Ni1Mo)|
-|JFE HP1-13Cr-110 (Super13Cr4Ni1Mo)|
-|SM 13CrM-110 (Super13Cr5Ni1Mo)|
-|L360 or X52, ISO 3183/API 5L|
-|Coil X56C, API 5CP|
-|SM 13CrS-110 (Super13Cr5Ni2Mo)|
-|JFE HP2-13Cr-95 (Super13Cr5Ni2Mo)|
-|JFE HP2-13Cr-110 (Super13Cr5Ni2Mo)|
-|SM 22Cr-125 (Dup22Cr5Ni3Mo)|
-|SM 25CrW-125 (Dup25Cr7Ni4Mo)|
-|Coil X60C, API 5CP|
-|Coil X65C, API 5CP|
-|L390 or X56, ISO 3183/API 5L|
-|P110, ISO 11960/API 5CT|
-|L245 or B, ISO 3183/API 5L|
-|L415 or X60, ISO 3183/API 5L|
-|L290 or X42, ISO 3183/API 5L|
-|N80 Type Q, ISO 11960/API 5CT|
-|L450 or X65, ISO 3183/API 5L|
-|L485 or X80, ISO 3183/API 5L|
-|Coil X70C, API 5CP|
-|CRA Alloy 28-125 27Cr31Ni4Mo, ISO 13680|
-|SM 2535-110 (2535-110 25Cr32Ni3Mo)|
-|Dup25Cr7Ni3Mo-125, ISO 13680|
-|Dup25Cr7Ni4Mo-110, ISO 13680|
-|Dup25Cr7Ni4Mo-125, ISO 13680|
-|Dup25Cr7Ni4Mo-140, ISO 13680|
-|Dup26Cr6Ni3Mo-110, ISO 13680|
-|C75, ISO 11960/API 5CT Custom|
-|L80 9Cr, ISO 11960/API 5CT|
-|Dup26Cr6Ni3Mo-125, ISO 13680|
-|SM 2535-125 (CRA 2535-125 25Cr32Ni3Mo)|
-|SM 2242-125 (CRA 825-125 21Cr42Ni3Mo)|
-|15-15LC Gr100, API 7 (Non-Mag SS) Custom|
-|X-95, ISO 11961/API 5D/7|
-|R95, ISO 11960/API 5CT|
-|Tool Joint-120, ISO 11961/API 5D/7|
-|L485 or X70, ISO 3183/API 5L|
-|C90, ISO 11960/API 5CT|
-|C95, ISO 11960/API 5CT|
-|H40, ISO 11960/API 5CT|
-|J55, ISO 11960/API 5CT|
-|P105, ISO 11960/API 5CT Custom|
-|C105, ISO 11960/API 5CT Custom|
-|4145 Gr120, AISI/ ASTM  A29|
-|13Cr1Ni-80, ISO 13680|
-|13Cr1Ni-95, ISO 13680|
-|13Cr1Ni-110, ISO 13680|
-|Super13Cr4Ni1Mo-80, ISO 13680 Custom|
-|Super13Cr5Ni2Mo-80, ISO 13680|
-|Super13Cr5Ni2Mo-90, ISO 13680|
-|Super13Cr5Ni2Mo-95, ISO 13680|
-|Super13Cr5Ni2Mo-110, ISO 13680|
-|Super13Cr5Ni3Mo-125, ISO 13680 Custom|
-|Dup25Cr7Ni3Mo-110, ISO 13680|
-|CRA 2535-110 25Cr32Ni3Mo, ISO 13680|
-|CRA 2550-125 25Cr50Ni6Mo, ISO 13680|
-|CRA 2550-130 25Cr50Ni6Mo, ISO 13680|
-|CRA 2550-140 25Cr50Ni6Mo, ISO 13680|
-|CRA G3-125 22Cr50Ni7Mo, ISO 13680|
-|CRA G3-140 22Cr50Ni7Mo, ISO 13680|
-|Drill Collars-100, API 7 (Steel)|
-|Drill Collars-110, API 7 (Steel)|
-|SM 2731-110 (CRA Alloy 28-110 27Cr31Ni4Mo)|
-|CRA Alloy 28-110 27Cr31Ni4Mo, ISO 13680|
-|C100, ISO 11960/API 5CT Custom|
-|Coil X80C, API 5CP|
-|S-135, ISO 11961/API 5D/7|
-|Coil X90C, API 5CP|
-|L80 13Cr, ISO 11960/API 5CT|
-|13Cr Gr80 S42000, ISO 13680 Custom|
-|13Cr Gr85 S42000, ISO 13680 Custom|
-|13Cr Gr95 S42000, ISO 13680 Custom|
-|CRA 2535-125 25Cr32Ni3Mo, ISO 13680|
-|CRA 825-125 21Cr42Ni3Mo, ISO 13680|
-|Dup22Cr5Ni3Mo-110, ISO 13680|
-|Dup22Cr5Ni3Mo-125, ISO 13680|
-|Dup22Cr5Ni3Mo-140, ISO 13680|
-|Super13Cr4Ni1Mo-110, ISO 13680 Custom|
-|Super13Cr4Ni1Mo-95, ISO 13680 Custom|
-|Super13Cr5Ni1Mo-110, ISO 13680 Custom|
-|Super13Cr5Ni1Mo-80, ISO 13680 Custom|
-|Super13Cr5Ni1Mo-95, ISO 13680 Custom|
-|Alloy 25 Gr100, API 7 (Non-Mag BeCu) Custom|
-|Alloy 25 Gr110, API 7 (Non-Mag BeCu) Custom|
-|CRA 2035-110 22Cr35Ni4Mo, ISO 13680|
-|CRA 2035-125 22Cr35Ni4Mo, ISO 13680|
-|CRA 2035-140 22Cr35Ni4Mo, ISO 13680|
-|L80 1Cr, ISO 11960/API 5CT Custom|
-|C110, ISO 11960/API 5CT|
-|K55, ISO 11960/API 5CT|
-|L80, ISO 11960/API 5CT|
-|N80, ISO 11960/API 5CT|
-|Q125, ISO 11960/API 5CT|
-|T95, ISO 11960/API 5CT|
-|4145 Gr100, AISI/ ASTM  A29|
-|ASTM A106 GrB, ASTM A106|
-|E-75, ISO 11961/API 5D/7|
-|G-105, ISO 11961/API 5D/7|
-
-**_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
-
+|Name|AliasName|Description|Code|
+|-----|-----|-----|-----|
+|Capillary String|-|&#x27;Capillary String&#x27; typed Assembly|CapillaryString|
+|Casing Patch|casing|&#x27;Casing Patch&#x27; typed Assembly|CasingPatch|
+|Cemented Monobore|-|&#x27;Cemented Monobore&#x27; typed Assembly|CementedMonobore|
+|Cementing String|cementing|&#x27;Cementing String&#x27; typed Assembly|CementingString|
+|Cleanout String|clean out|&#x27;Cleanout String&#x27; typed Assembly|CleanoutString|
+|Coal Protective Casing|-|&#x27;Coal Protective Casing&#x27; typed Assembly|CoalProtectiveCasing|
+|Coiled Tubing|-|&#x27;Coiled Tubing&#x27; typed Assembly|CoiledTubing|
+|Coiled Tubing with Tractor|-|&#x27;Coiled Tubing w/Tractor&#x27; typed Assembly|CoiledTubingWithTractor|
+|Completion String - Long|completion or testing|&#x27;Completion String - Long&#x27; typed Assembly|CompletionStringLong|
+|Completion String - Short|completion or testing|&#x27;Completion String - Short&#x27; typed Assembly|CompletionStringShort|
+|Completion String - Single|completion or testing|&#x27;Completion String - Single&#x27; typed Assembly|CompletionStringSingle|
+|Composite Casing|-|&#x27;Composite Casing&#x27; typed Assembly|CompositeCasing|
+|Condition Mud|-|&#x27;Condition Mud&#x27; typed Assembly|ConditionMud|
+|Conductor - driven|tubing conveyed logging|&#x27;Conductor - driven&#x27; typed Assembly|ConductorDriven|
+|Conductor - jet|-|&#x27;Conductor - jet&#x27; typed Assembly|ConductorJet|
+|Conductor - run|-|&#x27;Conductor - run&#x27; typed Assembly|ConductorRun|
+|Coring|-|&#x27;Coring&#x27; typed Assembly|Coring|
+|Drillstring|drilling|&#x27;Drillstring&#x27; typed Assembly|Drillstring|
+|Directional Drillstring|directional drilling|&#x27;Directional Drillstring&#x27; typed Assembly|DirectionalDrillstring|
+|Dual Concentric|-|&#x27;Dual Concentric&#x27; typed Assembly|DualConcentric|
+|Dual Packer with Tail|-|&#x27;Dual Packer with Tail&#x27; typed Assembly|DualPackerWithTail|
+|Expandable Casing|-|&#x27;Expandable Casing&#x27; typed Assembly|ExpandableCasing|
+|Expandable Zonal Inflow Profiler Liner|-|&#x27;Expandable Zonal Inflow Profiler Liner&#x27; typed Assembly|ExpandableZonalInflowProfilerLiner|
+|Fish|-|&#x27;Fish&#x27; typed Assembly|Fish|
+|Fishing String|fishing|&#x27;Fishing String&#x27; typed Assembly|FishingString|
+|Hole Opening |underreaming|&#x27;Hole Opening &#x27; typed Assembly|HoleOpening|
+|Hot Water Circulating String|-|&#x27;Hot Water Circulating String&#x27; typed Assembly|HotWaterCirculatingString|
+|Instrument String|-|&#x27;Instrument String&#x27; typed Assembly|InstrumentString|
+|Intermediate Casing|-|&#x27;Intermediate Casing&#x27; typed Assembly|IntermediateCasing|
+|Intermediate Liner|-|&#x27;Intermediate Liner&#x27; typed Assembly|IntermediateLiner|
+|Jetting|-|&#x27;Jetting&#x27; typed Assembly|Jetting|
+|Kill String|-|&#x27;Kill String&#x27; typed Assembly|KillString|
+|Lockdown Assembly|-|&#x27;Lockdown Assembly&#x27; typed Assembly|LockdownAssembly|
+|Mechanical Item|-|&#x27;Mechanical Item&#x27; typed Assembly|MechanicalItem|
+|Mill String|-|&#x27;Mill String&#x27; typed Assembly|MillString|
+|Milling String|milling ; dressing ; cutting|&#x27;Milling String&#x27; typed Assembly|MillingString|
+|Packer with Tail|-|&#x27;Packer with Tail&#x27; typed Assembly|PackerWithTail|
+|Packerless - Liner top PBR|-|&#x27;Packerless - Liner top PBR&#x27; typed Assembly|PackerlessLinerTopPBR|
+|Production Casing|-|&#x27;Production Casing&#x27; typed Assembly|ProductionCasing|
+|Production Liner|-|&#x27;Production Liner&#x27; typed Assembly|ProductionLiner|
+|Production Packer Assembly|-|&#x27;Production Packer Assembly&#x27; typed Assembly|ProductionPackerAssembly|
+|Riser|-|&#x27;Riser&#x27; typed Assembly|Riser|
+|Sand Screens|-|&#x27;Sand Screens&#x27; typed Assembly|SandScreens|
+|Scab Liner|-|&#x27;Scab Liner&#x27; typed Assembly|ScabLiner|
+|Shared Conductor - Driven|-|&#x27;Shared Conductor - Driven&#x27; typed Assembly|SharedConductorDriven|
+|Shared Conductor - Run|-|&#x27;Shared Conductor - Run&#x27; typed Assembly|SharedConductorRun|
+|Slotted Liner|-|&#x27;Slotted Liner&#x27; typed Assembly|SlottedLiner|
+|Stove Pipe|-|&#x27;Stove Pipe&#x27; typed Assembly|StovePipe|
+|Sucker Rods|-|&#x27;Sucker Rods&#x27; typed Assembly|SuckerRods|
+|Surface Casing|-|&#x27;Surface Casing&#x27; typed Assembly|SurfaceCasing|
+|Swaged Casing|-|&#x27;Swaged Casing&#x27; typed Assembly|SwagedCasing|
+|Tapered String|-|&#x27;Tapered String&#x27; typed Assembly|TaperedString|
+|TCP String|-|&#x27;TCP String&#x27; typed Assembly|TCPString|
+|Tieback String|-|&#x27;Tieback String&#x27; typed Assembly|TiebackString|
+|Velocity String|-|&#x27;Velocity String&#x27; typed Assembly|VelocityString|
+|Whipstock|-|&#x27;Whipstock&#x27; typed Assembly|Whipstock|
+|Wiper |check ; reaming|&#x27;Wiper &#x27; typed Assembly|Wiper|
+|Wireline Item|-|&#x27;Wireline Item&#x27; typed Assembly|WirelineItem|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

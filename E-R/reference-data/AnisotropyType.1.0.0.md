@@ -72,13 +72,13 @@ Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HT
 Status: Published
 
 
-|Name|
-|-----|
-|Isotropic|
-|VTI|
-|HTI|
-|TTI|
-|Orthorhombic|
+|Name|Description|Code|
+|-----|-----|-----|
+|Isotropic|Media does not exhibit anisotropy.|Isotropic|
+|VTI|Vertical transverse isotropy.|VTI|
+|HTI|Horizontal transverse isotropy.|HTI|
+|TTI|Tilted transverse isotropy.|TTI|
+|Orthorhombic|Three orthogonal planes of symmetry.|Orthorhombic|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

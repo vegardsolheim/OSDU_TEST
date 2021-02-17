@@ -72,14 +72,14 @@ Reflects the lithological unit a PPFG curve is representing
 Status: Authoring
 
 
-|Name|Description|AttributionAuthority|
-|-----|-----|-----|
-|Sand|Curve associated to a sand dominant lithology|OSDU|
-|Shale|Curve associated to a shale dominant lithology|OSDU|
-|Carbonate|Curve associated to a carbonate dominant lithology|OSDU|
-|Salt|Curve associated to a salt dominant lithology|OSDU|
-|Igneous|Curve associated to a igneous rock dominant lithology|OSDU|
-|Composite|Curve associated to a composite lithology|OSDU|
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|Sand|Curve associated to a sand dominant lithology|Sand|OSDU|
+|Shale|Curve associated to a shale dominant lithology|Shale|OSDU|
+|Carbonate|Curve associated to a carbonate dominant lithology|Carbonate|OSDU|
+|Salt|Curve associated to a salt dominant lithology|Salt|OSDU|
+|Igneous|Curve associated to a igneous rock dominant lithology|Igneous|OSDU|
+|Composite|Curve associated to a composite lithology|Composite|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

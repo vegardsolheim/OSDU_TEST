@@ -72,50 +72,50 @@ Used to describe the type of materials.
 Status: Authoring
 
 
-|Name|AttributionAuthority|Comment|
-|-----|-----|-----|
-|STEEL|OSDU|TubularComponent Value|
-|BRASS|OSDU|TubularComponent Value|
-|MONEL|OSDU|TubularComponent Value|
-|STAINLESS STEEL|OSDU|TubularComponent Value|
-|2535 25Cr32Ni3Mo|OSDU|TubularComponent Value|
-|Super 13Cr5Ni1Mo|OSDU|TubularComponent Value|
-|9Cr L80, Casing &amp; Tubing|OSDU|TubularComponent Value|
-|Steel, Drill Collar|OSDU|TubularComponent Value|
-|Super 13Cr4Ni1Mo|OSDU|TubularComponent Value|
-|Alloy 25, Drill Collar|OSDU|TubularComponent Value|
-|Alloy 28 27Cr31Ni4Mo|OSDU|TubularComponent Value|
-|13Cr1Ni|OSDU|TubularComponent Value|
-|Super Duplex 26Cr6Ni3Mo|OSDU|TubularComponent Value|
-|Super Duplex 25Cr7Ni4Mo|OSDU|TubularComponent Value|
-|Steel, Line Pipe ASTM|OSDU|TubularComponent Value|
-|Steel, Casing &amp; Tubing|OSDU|TubularComponent Value|
-|Steel, Drill Pipe|OSDU|TubularComponent Value|
-|Steel, Line Pipe|OSDU|TubularComponent Value|
-|Steel, Coiled Tubing|OSDU|TubularComponent Value|
-|15-15LC, Drill Collar|OSDU|TubularComponent Value|
-|15-15LC,|OSDU|TubularComponent Value|
-|CRA C-276 15Cr60Ni16Mo|OSDU|TubularComponent Value|
-|13Cr L80, Casing &amp; Tubing|OSDU|TubularComponent Value|
-|Steel, Low Alloy Steel|OSDU|TubularComponent Value|
-|13Cr|OSDU|TubularComponent Value|
-|Duplex 25Cr7Ni3Mo|OSDU|TubularComponent Value|
-|Super 13Cr5Ni2Mo|OSDU|TubularComponent Value|
-|Super 13Cr5Ni3Mo|OSDU|TubularComponent Value|
-|Duplex 22Cr5Ni3Mo|OSDU|TubularComponent Value|
-|2035 22Cr35Ni4Mo|OSDU|TubularComponent Value|
-|2550 25Cr50Ni6Mo|OSDU|TubularComponent Value|
-|825 21Cr42Ni3Mo|OSDU|TubularComponent Value|
-|G3 22Cr50Ni7Mo|OSDU|TubularComponent Value|
-|9Cr1Mo|OSDU|TubularComponent Value|
-|CS|OSDU|TubularComponent Value|
-|SST|OSDU|TubularComponent Value|
-|718|OSDU|TubularComponent Value|
-|925|OSDU|TubularComponent Value|
-|17-4 PH|OSDU|TubularComponent Value|
-|4140|OSDU|TubularComponent Value|
-|42Cr4Mo|OSDU|TubularComponent Value|
-|4140-110|OSDU|TubularComponent Value|
+|Name|Description|Code|AttributionAuthority|Comment|
+|-----|-----|-----|-----|-----|
+|Steel|Tubular Component made from &#x27;Steel&#x27; based material|Steel|OSDU|TubularComponentValue|
+|Brass|Tubular Component made from &#x27;Brass&#x27; based material|Brass|OSDU|TubularComponentValue|
+|Monel|Tubular Component made from &#x27;Monel&#x27; based material|Monel|OSDU|TubularComponentValue|
+|StainlessSteel|Tubular Component made from &#x27;StainlessSteel&#x27; based material|StainlessSteel|OSDU|TubularComponentValue|
+|253525Cr32Ni3Mo|Tubular Component made from &#x27;253525Cr32Ni3Mo&#x27; based material|253525Cr32Ni3Mo|OSDU|TubularComponentValue|
+|Super13Cr5Ni1Mo|Tubular Component made from &#x27;Super13Cr5Ni1Mo&#x27; based material|Super13Cr5Ni1Mo|OSDU|TubularComponentValue|
+|9CrL80Casing&amp;Tubing|Tubular Component made from &#x27;9CrL80Casing&amp;Tubing&#x27; based material|9CrL80Casing&amp;Tubing|OSDU|TubularComponentValue|
+|SteelDrillCollar|Tubular Component made from &#x27;SteelDrillCollar&#x27; based material|SteelDrillCollar|OSDU|TubularComponentValue|
+|Super13Cr4Ni1Mo|Tubular Component made from &#x27;Super13Cr4Ni1Mo&#x27; based material|Super13Cr4Ni1Mo|OSDU|TubularComponentValue|
+|Alloy25DrillCollar|Tubular Component made from &#x27;Alloy25DrillCollar&#x27; based material|Alloy25DrillCollar|OSDU|TubularComponentValue|
+|Alloy2827Cr31Ni4Mo|Tubular Component made from &#x27;Alloy2827Cr31Ni4Mo&#x27; based material|Alloy2827Cr31Ni4Mo|OSDU|TubularComponentValue|
+|13Cr1Ni|Tubular Component made from &#x27;13Cr1Ni&#x27; based material|13Cr1Ni|OSDU|TubularComponentValue|
+|SuperDuplex26Cr6Ni3Mo|Tubular Component made from &#x27;SuperDuplex26Cr6Ni3Mo&#x27; based material|SuperDuplex26Cr6Ni3Mo|OSDU|TubularComponentValue|
+|SuperDuplex25Cr7Ni4Mo|Tubular Component made from &#x27;SuperDuplex25Cr7Ni4Mo&#x27; based material|SuperDuplex25Cr7Ni4Mo|OSDU|TubularComponentValue|
+|SteelLinePipeASTM|Tubular Component made from &#x27;SteelLinePipeASTM&#x27; based material|SteelLinePipeASTM|OSDU|TubularComponentValue|
+|SteelCasing&amp;Tubing|Tubular Component made from &#x27;SteelCasing&amp;Tubing&#x27; based material|SteelCasing&amp;Tubing|OSDU|TubularComponentValue|
+|SteelDrillPipe|Tubular Component made from &#x27;SteelDrillPipe&#x27; based material|SteelDrillPipe|OSDU|TubularComponentValue|
+|SteelLinePipe|Tubular Component made from &#x27;SteelLinePipe&#x27; based material|SteelLinePipe|OSDU|TubularComponentValue|
+|SteelCoiledTubing|Tubular Component made from &#x27;SteelCoiledTubing&#x27; based material|SteelCoiledTubing|OSDU|TubularComponentValue|
+|1515LCDrillCollar|Tubular Component made from &#x27;1515LCDrillCollar&#x27; based material|1515LCDrillCollar|OSDU|TubularComponentValue|
+|1515LC|Tubular Component made from &#x27;1515LC&#x27; based material|1515LC|OSDU|TubularComponentValue|
+|CRAC27615Cr60Ni16Mo|Tubular Component made from &#x27;CRAC27615Cr60Ni16Mo&#x27; based material|CRAC27615Cr60Ni16Mo|OSDU|TubularComponentValue|
+|13CrL80Casing&amp;Tubing|Tubular Component made from &#x27;13CrL80Casing&amp;Tubing&#x27; based material|13CrL80Casing&amp;Tubing|OSDU|TubularComponentValue|
+|SteelLowAlloySteel|Tubular Component made from &#x27;SteelLowAlloySteel&#x27; based material|SteelLowAlloySteel|OSDU|TubularComponentValue|
+|13Cr|Tubular Component made from &#x27;13Cr&#x27; based material|13Cr|OSDU|TubularComponentValue|
+|Duplex25Cr7Ni3Mo|Tubular Component made from &#x27;Duplex25Cr7Ni3Mo&#x27; based material|Duplex25Cr7Ni3Mo|OSDU|TubularComponentValue|
+|Super13Cr5Ni2Mo|Tubular Component made from &#x27;Super13Cr5Ni2Mo&#x27; based material|Super13Cr5Ni2Mo|OSDU|TubularComponentValue|
+|Super13Cr5Ni3Mo|Tubular Component made from &#x27;Super13Cr5Ni3Mo&#x27; based material|Super13Cr5Ni3Mo|OSDU|TubularComponentValue|
+|Duplex22Cr5Ni3Mo|Tubular Component made from &#x27;Duplex22Cr5Ni3Mo&#x27; based material|Duplex22Cr5Ni3Mo|OSDU|TubularComponentValue|
+|203522Cr35Ni4Mo|Tubular Component made from &#x27;203522Cr35Ni4Mo&#x27; based material|203522Cr35Ni4Mo|OSDU|TubularComponentValue|
+|255025Cr50Ni6Mo|Tubular Component made from &#x27;255025Cr50Ni6Mo&#x27; based material|255025Cr50Ni6Mo|OSDU|TubularComponentValue|
+|82521Cr42Ni3Mo|Tubular Component made from &#x27;82521Cr42Ni3Mo&#x27; based material|82521Cr42Ni3Mo|OSDU|TubularComponentValue|
+|G322Cr50Ni7Mo|Tubular Component made from &#x27;G322Cr50Ni7Mo&#x27; based material|G322Cr50Ni7Mo|OSDU|TubularComponentValue|
+|9Cr1Mo|Tubular Component made from &#x27;9Cr1Mo&#x27; based material|9Cr1Mo|OSDU|TubularComponentValue|
+|CS|Tubular Component made from &#x27;CS&#x27; based material|CS|OSDU|TubularComponentValue|
+|SST|Tubular Component made from &#x27;SST&#x27; based material|SST|OSDU|TubularComponentValue|
+|718|Tubular Component made from &#x27;718&#x27; based material|718|OSDU|TubularComponentValue|
+|925|Tubular Component made from &#x27;925&#x27; based material|925|OSDU|TubularComponentValue|
+|174PH|Tubular Component made from &#x27;174PH&#x27; based material|174PH|OSDU|TubularComponentValue|
+|4140|Tubular Component made from &#x27;4140&#x27; based material|4140|OSDU|TubularComponentValue|
+|42Cr4Mo|Tubular Component made from &#x27;42Cr4Mo&#x27; based material|42Cr4Mo|OSDU|TubularComponentValue|
+|4140110|Tubular Component made from &#x27;4140110&#x27; based material|4140110|OSDU|TubularComponentValue|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

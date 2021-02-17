@@ -72,11 +72,11 @@ This reference table describes the type of liner used in the borehole. For examp
 Status: Authoring
 
 
-|Name|
-|-----|
-|slotted|
-|gravel packed|
-|pre-perforated|
+|Name|Description|Code|
+|-----|-----|-----|
+|Slotted|Slotted Liner|Slotted|
+|Gravel Packed|Gravel Packed Liner|GravelPacked|
+|Pre-Perforated|Pre-Perforated Liner|PrePerforated|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

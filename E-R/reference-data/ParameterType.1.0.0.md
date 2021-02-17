@@ -85,10 +85,10 @@ Used to describe the type of parameters.
 Status: Published
 
 
-|Name|Description|AttributionAuthority|
-|-----|-----|-----|
-|Slot Name|Slot Name|OSDU|
-|Permit Number|Permit Number|OSDU|
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|Slot Name|Slot Name|SlotName|OSDU|
+|Permit Number|Permit Number|PermitNumber|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -72,14 +72,14 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
 Status: Authoring
 
 
-|Name|AliasName|AliasNameTypeID|Code|AttributionAuthority|
-|-----|-----|-----|-----|-----|
-|No artificial lift|-|-|NoArtificialLift|OSDU|
-|Other lift type|-|-|OtherLiftType|OSDU|
-|Gas lift|-|-|GasLift|OSDU|
-|Electrical submersible pump|ESP|Acronym|ElectricalSubmersiblePump|OSDU|
-|Beam pump|-|-|BeamPump|OSDU|
-|PCP|-|-|PCP|OSDU|
+|Name|AliasName|AliasNameTypeID|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|-----|-----|
+|No Artificial Lift|-|-|No artificial lift used|NoArtificialLift|OSDU|
+|Other Lift Type|-|-|Artificial lift applied with an unreferenced method|OtherLiftType|OSDU|
+|Gas Lift|-|-|Artificial lift applied with gas.|GasLift|OSDU|
+|Electrical Submersible Pump|ESP|Acronym|Artificial lift applied with an electrical, submersible, pump.|ElectricalSubmersiblePump|OSDU|
+|Beam Pump|Sucker-Rod Pump|-|Artificial lift applied with beam (or sucker-rod) pump.|BeamPump|OSDU|
+|Progressive Cavity Pump|PCP|Acronym|Artificial lift applied with a progressive cavity pump|ProgressiveCavityPump|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
