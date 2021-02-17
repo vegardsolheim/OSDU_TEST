@@ -22,9 +22,10 @@
       },
       "data": {
         "Name": "NMO",
-        "ID": "NMO",
+        "Description": "Indicates that the velocity analysis method uses NMO (Normal Moveout)",
         "Code": "NMO",
-        "Source": "Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "NMO",
+        "Source": "Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 507e489e."
       }
     },
     {
@@ -48,9 +49,10 @@
       },
       "data": {
         "Name": "Tomography",
-        "ID": "Tomography",
+        "Description": "Indicates that the velocity analysis method uses Tomography",
         "Code": "Tomography",
-        "Source": "Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Tomography",
+        "Source": "Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 507e489e."
       }
     }
   ]
