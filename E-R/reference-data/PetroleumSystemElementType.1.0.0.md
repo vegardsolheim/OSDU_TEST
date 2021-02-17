@@ -74,10 +74,10 @@ Status: Published
 
 |Name|Description|Code|
 |-----|-----|-----|
-|Reservoir|&#x27;Reservoir&#x27;  type element of the petroleum system descritpion|Reservoir|
-|Source|&#x27;Source&#x27;  type element of the petroleum system descritpion|Source|
-|Seal|&#x27;Seal&#x27;  type element of the petroleum system descritpion|Seal|
-|Geometry|&#x27;Geometry&#x27;  type element of the petroleum system descritpion|Geometry|
+|Reservoir|&#x27;Reservoir&#x27;  type element of the petroleum system description|Reservoir|
+|Source|Source&#x27;  type element of the petroleum system description|Source|
+|Seal|Seal&#x27;  type element of the petroleum system description|Seal|
+|Geometry|Geometry&#x27;  type element of the petroleum system description|Geometry|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
