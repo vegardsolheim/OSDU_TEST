@@ -294,8 +294,6 @@ class ErAnalyzer(object):
     def __class_definition(name: str, group_type=None, main_class=False) -> Tuple[str, str]:
         if group_type is None:
             group_type = ErAnalyzer.__get_group_type(name)
-        if group_type == Constants.COLLECTION_PATTERN:
-            group_type = 'work-product-{component}'
         entity = ErAnalyzer.__swap_dots_remove_version_no(name)  # swap . with : to prevent hiccups in puml
         prefix = '   '
         if main_class:

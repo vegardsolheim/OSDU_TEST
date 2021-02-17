@@ -309,6 +309,10 @@ class ProposalGenerator(object):
                     grp.append(rel[Constants.GROUP_TYPE_LABEL])
                 if Constants.ENTITY_TYPE_LABEL in rel:
                     ent.append(rel[Constants.ENTITY_TYPE_LABEL])
+            if len(ent) == 0:  # for totally open relationships
+                ent.append('*')
+            if len(grp) == 0:  # for totally open relationships
+                grp.append('*')
             result[self.REC_RFO] = '|'.join(ent)
             result[self.REC_RGT] = '|'.join(grp)
 
@@ -812,7 +816,10 @@ class OsduTemplate(object):
         return result
 
     def save(self):
-        self.wb.close()
+        try:
+            self.wb.close()
+        except xlsxwriter.exceptions.FileCreateError:
+            exit('Error: File is in use.')
 
     def add_record_to_sheet(self, ws: WS, record: dict, idx: int):
         row = self.start_row + idx

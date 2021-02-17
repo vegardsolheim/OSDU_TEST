@@ -107,8 +107,8 @@ class Constants(object):
     WILDCARD = '*'
     CARDINALITY_MANY = WILDCARD
     SURROGATE_KEY = '(surrogate-key:.+|'
-    COLLECTION_PATTERN = '(work-product|work-product-component)'
     ANY_NUMBER_PATTERN = '^[0-9]+$'
+    ANY_RECORD_ID_PATTERN = ':'.join([SRN_NAMESPACE_PREFIX_P, ANY_ENTITY_PATTERN, ANY_PATTERN, ANY_VERSION_OR_NONE])
     GROUP_TYPE_LABEL = 'GroupType'
     ENTITY_TYPE_LABEL = 'EntityType'
     DOLLAR_ID = 'https://schema.osdu.opengroup.org/json/{}/{}.{}.json'
@@ -159,16 +159,19 @@ class Constants(object):
 
     @staticmethod
     def create_pattern(group_type: str, entity_type: str) -> str:
-        if group_type == Constants.WILDCARD:
-            group_type = Constants.ANY_GROUP_PATTERN
-        else:  # incoming *
-            group_type = group_type.replace(Constants.WILDCARD, Constants.ANY_GROUP_ENTITY_PATTERN_PREFIX)
-        if entity_type == Constants.WILDCARD:
-            entity_type = Constants.ANY_ENTITY_PATTERN
-        else:  # incoming *
-            entity_type = entity_type.replace(Constants.WILDCARD, Constants.ANY_GROUP_ENTITY_PATTERN_PREFIX)
+        if group_type == Constants.WILDCARD and entity_type == Constants.WILDCARD:
+            type_expression = Constants.ANY_GROUP_PATTERN
+        else:
+            if group_type == Constants.WILDCARD:
+                group_type = Constants.ANY_GROUP_PATTERN
+            else:  # incoming *
+                group_type = group_type.replace(Constants.WILDCARD, Constants.ANY_GROUP_ENTITY_PATTERN_PREFIX)
+            if entity_type == Constants.WILDCARD:
+                entity_type = Constants.ANY_ENTITY_PATTERN
+            else:  # incoming *
+                entity_type = entity_type.replace(Constants.WILDCARD, Constants.ANY_GROUP_ENTITY_PATTERN_PREFIX)
 
-        type_expression = Constants.de_multiplex(group_type, entity_type)
+            type_expression = Constants.de_multiplex(group_type, entity_type)
 
         fmt = Constants.SRN_NAMESPACE_PREFIX_P + ':{}:' + Constants.ANY_PATTERN + ':' + Constants.ANY_VERSION_OR_NONE
         return fmt.format(type_expression)
@@ -178,6 +181,10 @@ class Constants(object):
         group_types = list()
         entity_types = list()
         if in_pattern is None or in_pattern == Constants.ANY_KIND_PATTERN:
+            return group_types, entity_types
+        elif in_pattern == Constants.ANY_RECORD_ID_PATTERN:
+            group_types.append(Constants.ANY_GROUP)
+            entity_types.append(Constants.ANY_OBJECT)
             return group_types, entity_types
         pattern = Constants.__remove_standard_elements(in_pattern)
         if pattern != in_pattern and pattern != Constants.ANY_KIND_PATTERN:
@@ -639,8 +646,11 @@ class ExcelProposalParser(object):
         self.major = versions[0]
         self.minor = versions[1]
         self.patch = versions[2]
-        self.__create_schema()
-        Utility.save_json(self.schema, self.pps.authoring)
+        if self.__create_schema():
+            Utility.save_json(self.schema, self.pps.authoring)
+        else:
+            Logger.log_error_or_warning(
+                'Error: workbook {} has not been saved with computed cells.'.format(self.current_workbook))
 
     def __fix_un_versioned_references(self):
         latest_version = dict()
@@ -678,13 +688,18 @@ class ExcelProposalParser(object):
                 group_type = Constants.ABSTRACT
             schema[key] = Constants.create_dollar_ref(group_type, latest_version[entity])
 
-    def __create_schema(self):
+    def __create_schema(self) -> bool:
         self.__create_entity_schema_header()
         sheet_group_type = self.pps.header_obj_values.get(self.HDR_OBJ[self.HDR_GROUP_TYPE], 'None')
-        container, obj_prp = self.__create_group_type_common_schema(sheet_group_type)
-        required = self.__add_properties(obj_prp)
-        if len(required) > 0:
-            container[Constants.REQUIRED] = required
+        if isinstance(sheet_group_type, str):
+            container, obj_prp = self.__create_group_type_common_schema(sheet_group_type)
+            required = self.__add_properties(obj_prp)
+            if len(required) > 0:
+                container[Constants.REQUIRED] = required
+            ok = True
+        else:
+            ok = False
+        return ok
 
     def __add_properties(self, prp):
         required = list()
@@ -787,7 +802,7 @@ class ExcelProposalParser(object):
     def __set_governance(self, gov_model, gov_authorities, supported_formats):
         if gov_model is None:
             self.schema = self.__delete_schema_key(self.schema, Constants.X_GOVERNANCE_MODEL)
-        else:
+        elif isinstance(gov_model, str):
             self.schema[Constants.X_GOVERNANCE_MODEL] = gov_model.upper()
         if gov_authorities is None or not isinstance(gov_authorities, str):
             self.schema = self.__delete_schema_key(self.schema, Constants.X_GOVERNANCE_AUTHORITIES)
@@ -996,6 +1011,11 @@ class ProposalSheet(object):
         if self.entity_type is None:
             et = 'Missing EntityName'
             message.append(et)
+        elif not isinstance(self.entity_type, str):
+            sheet = self.sheet.title
+            message.append('Error extracting fundamental entity properties from sheet "{}" -'
+                           ' please open the workbook and save it to make computed values available.'.format(sheet))
+            return message
         else:
             et = self.entity_type
             self.authoring = os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, self.group_type,
@@ -1013,8 +1033,7 @@ class ProposalSheet(object):
                                         'None') not in Constants.NESTED_OPTIONS:
             message.append(
                 'Unexpected group-type "{}", expected "nested" '
-                'because the sheet name does not contain a semantic version number.'.format(
-                    et))
+                'because the sheet name does not contain a semantic version number.'.format(et))
         return message
 
 
@@ -1652,7 +1671,7 @@ class OsduSchemaComposer(object):
                 self.entity_info.entity_type, root))
         groups, entities = Constants.unpack_pattern(raw[Constants.PATTERN])
         if len(groups) == 0 and len(entities) == 0:
-            Logger.error_abort(
+            Logger.log_error_or_warning(
                 'Error: relationship pattern for {} does not resolve: {}'.format(root, raw[Constants.PATTERN]))
         for i in range(0, len(entities)):
             entity = entities[i]
