@@ -144,6 +144,7 @@ class Constants(object):
     X_NATURAL_KEY = 'x-osdu-natural-key'
     X_SCHEMA_SOURCE = 'x-osdu-schema-source'
     X_INHERITING_FROM = 'x-osdu-inheriting-from-kind'
+    X_SUPPORTED_FORMATS = 'x-osdu-supported-file-formats'
     ABSTRACTIONS = {'AbstractReferenceType': 'ReferenceType',
                     'AbstractWPCGroupType': 'WorkProductComponent',
                     'AbstractProject': 'Project',
@@ -256,7 +257,7 @@ class Constants(object):
                     g = lg[-1]
                 else:
                     g = lg[i]
-                if i > len(le):
+                if i >= len(le):
                     e = le[-1]
                 else:
                     e = le[i]
@@ -526,7 +527,7 @@ class ExcelProposalParser(object):
     HDR_OBJ_ROW = 1
     HDR_PRP_ROW = 4
     HDR_OBJ = ['Version', 'Object Name', 'Title', 'Description', 'Group Type',
-               'Governance Model', 'Governance Authorities']
+               'Governance Model', 'Governance Authorities', 'Supported File Formats']
     HDR_VERSION = 0
     HDR_ENTITY_TYPE = 1
     HDR_TITLE = 2
@@ -534,6 +535,7 @@ class ExcelProposalParser(object):
     HDR_GROUP_TYPE = 4
     HDR_GOV_MODEL = 5
     HDR_GOV_AUTHORITIES = 6
+    HDR_SUPPORTED_FORMATS = 7
     HDR_PRP = ['Name', 'Title', 'Description', 'Type', 'Format', 'Constant', 'Example', 'Referenced Object',
                'RO Version', 'RO Group Type', 'Is Required?', 'Is Derived?', 'Is Indexed?', 'State', 'Action',
                'Frame of Reference', 'Authority', 'Publication', 'Revision', 'Existing Standard']
@@ -615,6 +617,7 @@ class ExcelProposalParser(object):
             if pps.approval_state == ProposalSheet.REJECTED:
                 continue
             self.pps = pps
+            self.spell.context = self.current_workbook
             self.__create_main_entity()
         wb.close()
 
@@ -764,7 +767,9 @@ class ExcelProposalParser(object):
     def __create_entity_schema_header(self):
         gov_model = self.pps.header_obj_values.get(self.HDR_OBJ[self.HDR_GOV_MODEL])
         gov_authorities = self.pps.header_obj_values.get(self.HDR_OBJ[self.HDR_GOV_AUTHORITIES])
+        supported_formats = self.pps.header_obj_values.get(self.HDR_OBJ[self.HDR_SUPPORTED_FORMATS])
         self.schema = {Constants.OSDU_REVIEW_STATUS: self.pps.approval_state,
+                       Constants.X_SUPPORTED_FORMATS: [],
                        Constants.X_GOVERNANCE_MODEL: gov_model,
                        Constants.X_GOVERNANCE_AUTHORITIES: gov_model,
                        Constants.D_ID: Constants.DOLLAR_ID.format(self.group_type, self.pps.entity_type,
@@ -777,9 +782,9 @@ class ExcelProposalParser(object):
                                                                                  self.pps.entity_type)),
                        Constants.TYPE: Constants.OBJECT
                        }
-        self.__set_governance(gov_model, gov_authorities)
+        self.__set_governance(gov_model, gov_authorities, supported_formats)
 
-    def __set_governance(self, gov_model, gov_authorities):
+    def __set_governance(self, gov_model, gov_authorities, supported_formats):
         if gov_model is None:
             self.schema = self.__delete_schema_key(self.schema, Constants.X_GOVERNANCE_MODEL)
         else:
@@ -789,6 +794,11 @@ class ExcelProposalParser(object):
         else:
             org_codes = gov_authorities.split(Constants.WORKBOOK_ARRAY_SEPARATOR)
             self.schema[Constants.X_GOVERNANCE_AUTHORITIES] = org_codes
+        if supported_formats is None or not isinstance(supported_formats, str):
+            self.schema = self.__delete_schema_key(self.schema, Constants.X_SUPPORTED_FORMATS)
+        else:
+            formats = supported_formats.split(Constants.WORKBOOK_ARRAY_SEPARATOR)
+            self.schema[Constants.X_SUPPORTED_FORMATS] = formats
 
     @staticmethod
     def __delete_schema_key(schema: dict, key: str) -> dict:
@@ -955,7 +965,7 @@ class ProposalSheet(object):
     def __assert_headers(self):
         message = list()
         group_type = self.header_obj_values.get(ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_GROUP_TYPE], 'None')
-        if group_type != Constants.NESTED and len(ExcelProposalParser.HDR_OBJ) != len(self.headers_obj):
+        if group_type != Constants.NESTED and not self.__all_required_headers_present():
             message.append(
                 'Not all entity type headers found. Expected: {}'.format(', '.join(ExcelProposalParser.HDR_OBJ)))
         if len(ExcelProposalParser.HDR_PRP) != len(self.headers_prp):
@@ -971,6 +981,14 @@ class ProposalSheet(object):
                 Logger.error_abort('\n'.join(message))
             else:
                 Logger.log_error_or_warning('\n'.join(message))
+
+    def __all_required_headers_present(self) -> bool:
+        ok = True
+        required = ExcelProposalParser.HDR_OBJ[:-1]
+        headers = self.headers_obj.keys()
+        for r in required:
+            ok = ok and r in headers
+        return ok
 
     def __assert_header_consistency(self, message):
         self.entity_type = self.header_obj_values.get(ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_ENTITY_TYPE],
@@ -1050,6 +1068,8 @@ class ProposalRecord(object):
                     self.pattern = js.get(Constants.PATTERN)
                     if self.pattern is not None:  # only then change example
                         self.example = js.get(Constants.EXAMPLE)
+                    else:
+                        self.example = js
             except json.JSONDecodeError:
                 pass
             except Exception:
