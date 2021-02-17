@@ -10,7 +10,7 @@ from OsduSchemaComposer import Utility, Constants, Logger, DerivedPropertiesAndR
 class ProposalGenerator(object):
     DEFAULT_SHEET = '1.0.0'
     HDR_NAMES = ['Version', 'Object Name', 'Title', 'Description', 'Group Type',
-                 'Governance Model', 'Governance Authorities']
+                 'Governance Model', 'Governance Authorities', 'Supported File Formats']
     HDR_ROW = 1
     HDR_VER = HDR_NAMES[0]
     HDR_NAM = HDR_NAMES[1]
@@ -19,6 +19,7 @@ class ProposalGenerator(object):
     HDR_GTY = HDR_NAMES[4]
     HDR_GOV = HDR_NAMES[5]
     HDR_AUT = HDR_NAMES[6]
+    HDR_SFT = HDR_NAMES[7]
     REC_NAMES = ['Name', 'Title', 'Description', 'Type', 'Format', 'Frame of Reference', 'Constant', 'Example',
                  'Authority', 'Publication', 'Revision', 'Referenced Object', 'RO Version', 'RO Group Type',
                  'Existing Standard', 'Is Required?', 'Is Derived?', 'Is Indexed?', 'Action', 'State',
@@ -182,9 +183,7 @@ class ProposalGenerator(object):
         else:
             result[self.REC_TIT] = prp.get(Constants.TITLE, '')
             result[self.REC_DSC] = prp.get(Constants.DESCRIPTION, '')
-            example = prp.get(Constants.EXAMPLE, '')
-            if isinstance(example, dict) or isinstance(example, list):
-                example = json.dumps(example)
+            example = self.__prepare_example(prp)
             result[self.REC_EXA] = example
             if 'enum' in prp:
                 result[self.REC_EXA] = '{}:{}'.format(Constants.ENUM, '|'.join(prp.get(Constants.ENUM, list())))
@@ -201,6 +200,22 @@ class ProposalGenerator(object):
                 else:
                     self.__make_simple_property(prp, result)
         return result
+
+    @staticmethod
+    def __prepare_example(prp: dict) -> str:
+        example = prp.get(Constants.EXAMPLE, '')
+        relations = prp.get(Constants.OSDU_RELATIONSHIP)
+        if relations is None:  # this is not a relationship, pattern needs to be merged with example
+            pattern = prp.get(Constants.PATTERN)
+            if pattern is not None and example != '':
+                example = {Constants.PATTERN: pattern,
+                           Constants.EXAMPLE: example}
+            elif pattern is not None:
+                example = {Constants.PATTERN: pattern}
+
+        if isinstance(example, dict) or isinstance(example, list):
+            example = json.dumps(example)
+        return example
 
     def __set_attribution_and_standard(self, prp: dict, result: dict):
         if Constants.OSDU_ATTRIBUTION_AUTHORITY in prp:
@@ -359,12 +374,13 @@ class ProposalGenerator(object):
         result = dict()
         kind = self.generated.get(Constants.X_SCHEMA_SOURCE, 'ns:wks:<Group Type>/NoObjectName:NoVersion')
         result[self.HDR_VER] = kind.split(':')[-1]
-        result[self.HDR_NAM] = kind.split(':')[-2].split('/')[-1]
+        result[self.HDR_NAM] = kind.split(':')[-2].split(Constants.SEPARATOR_UNESCAPED)[-1]
         result[self.HDR_TIT] = self.generated.get(Constants.TITLE, 'No Title')
         result[self.HDR_DSC] = self.generated.get(Constants.DESCRIPTION, 'No Description')
-        result[self.HDR_GTY] = kind.split(':')[-2].split('/')[0]
+        result[self.HDR_GTY] = kind.split(':')[-2].split(Constants.SEPARATOR_UNESCAPED)[0]
         result[self.HDR_GOV] = self.generated.get(Constants.X_GOVERNANCE_MODEL, '')
         result[self.HDR_AUT] = self.generated.get(Constants.X_GOVERNANCE_AUTHORITIES, '')
+        result[self.HDR_SFT] = '|'.join(self.generated.get(Constants.X_SUPPORTED_FORMATS, []))
         if result[self.HDR_GTY] == result[self.HDR_NAM]:  # this is not a real group-type
             gty = os.path.basename(os.path.dirname(self.workbook_path))  # derive pseudo group-type from path
             result[self.HDR_GTY] = gty
@@ -468,6 +484,16 @@ class OsduTemplate(object):
                                   'error_type': 'information',
                                   'input_message': 'Add valid, registered Organisation IDs, '
                                                    'separated by a vertical line |.'})
+        col = self.__look_up_header_column_no('Supported File Formats')
+        cell = xls_utility.xl_rowcol_to_cell(row, col)
+        ws.data_validation(cell, {'validate': 'custom',
+                                  'input_title': 'Supported File Formats:',
+                                  'source': 'TRUE',
+                                  'error_type': 'information',
+                                  'input_message': 'Add valid, registered file formats (e.g. LAS-2|LAS-3) '
+                                                   'separated by a vertical line |. Only relevant '
+                                                   'for work-product-component group-types.'})
+
         col = self.__look_up_record_column_no('Action')
         cell = xls_utility.xl_rowcol_to_cell(row, col)
         ws.data_validation(cell, {'validate': 'list',
@@ -495,13 +521,13 @@ class OsduTemplate(object):
         ws.set_column('A:A', 10)
         ws.set_column('B:C', 30)
         ws.set_column('D:D', 40)
-        ws.set_column('E:P', 20)
+        ws.set_column('E:P', 25)
         ws.set_column('Q:U', 10)
         ws.set_column('V:V', 30)
         ws.set_column('W:W', 10)
         ws.set_column('X:X', 30)
         ws.set_column('Y:Y', 10)
-        ws.set_column('Z:AM', 20)
+        ws.set_column('Z:AM', 25)
 
     def __set_property_validations(self, ws: WS.Worksheet):
         col = self.__look_up_record_column_no('Type')
@@ -526,6 +552,18 @@ class OsduTemplate(object):
                                                                     'or UOM:<UnitQuantity>'
                                                                     'or UOM_via_property:<PropertyName> or CRS'
                                                                     'or DateTime or AzimuthReference or <empty>'})
+        col = self.__look_up_record_column_no('Example')
+        ws.data_validation(sr, col, sr + nr, col, {'validate': 'custom',
+                                                   'input_title': 'Example Hints:',
+                                                   'source': 'TRUE',
+                                                   'error_type': 'warning',
+                                                   'error_title': 'Example variants',
+                                                   'input_message': 'Allowed are simple example values, '
+                                                                    'JSON structures containing schema-matching '
+                                                                    'examples, and regular expression matching '
+                                                                    'patterns enclosed as JSON; e.g.'
+                                                                    '{"pattern": "^regex-pattern$",'
+                                                                    '"example": "example value"}'})
         col = self.__look_up_record_column_no('RO Group Type')
         ws.data_validation(sr, col, sr + nr, col, {'validate': 'list',
                                                    'input_title': 'Select a group-type:',
@@ -688,8 +726,8 @@ class OsduTemplate(object):
             "G": {"no": 6, self.T_HDR_NAM: "Governance Authorities", self.T_HDR_FMT: self.ty_hdr_fmt,
                   self.R_HDR_NAM: "Frame of Reference", self.R_HDR_FMT: self.r_hdr_blu, self.T_XPR: None,
                   self.R_REC_FMT: self.r_row_gry},
-            "H": {"no": 7, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Constant",
-                  self.R_HDR_FMT: self.r_hdr_blu, self.T_XPR: None},
+            "H": {"no": 7, self.T_HDR_NAM: "Supported File Formats", self.T_HDR_FMT: self.ty_hdr_fmt,
+                  self.R_HDR_NAM: "Constant", self.R_HDR_FMT: self.r_hdr_blu, self.T_XPR: None},
             "I": {"no": 8, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Example",
                   self.R_HDR_FMT: self.r_hdr_blu, self.T_XPR: None},
             "J": {"no": 9, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_TIT: "Attribution",
@@ -746,8 +784,9 @@ class OsduTemplate(object):
                    self.R_HDR_NAM: "Frame of Reference", self.R_HDR_FMT: self.ty_hdr_fmt,
                    self.T_XPR: '=IF(ISBLANK(G2),"",G2)', self.R_XPR: '=IF(ISBLANK(G{}),"",G{})',
                    self.R_REC_FMT: self.r_row_gry},
-            "AF": {"no": 31, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Constant",
-                   self.R_HDR_FMT: self.ty_hdr_fmt, self.T_XPR: None, self.R_XPR: '=IF(ISBLANK(H{}),"",H{})',
+            "AF": {"no": 31, self.T_HDR_NAM: "Supported File Formats", self.T_HDR_FMT: self.ty_hdr_fmt,
+                   self.R_HDR_NAM: "Constant", self.R_HDR_FMT: self.ty_hdr_fmt, self.T_XPR: '=IF(ISBLANK(H2),"",H2)',
+                   self.R_XPR: '=IF(ISBLANK(H{}),"",H{})',
                    self.R_REC_FMT: self.r_row_gry},
             "AG": {"no": 32, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Example",
                    self.R_HDR_FMT: self.ty_hdr_fmt, self.T_XPR: None, self.R_XPR: '=IF(ISBLANK(I{}),"",I{})',
