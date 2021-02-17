@@ -72,13 +72,13 @@ The observed wave mode type in this trace data set (P, Sv, etc).
 Status: Published
 
 
-|Name|
-|-----|
-|P|
-|Sh|
-|Sv|
-|P-Sv|
-|P-Sh|
+|Name|Description|Code|
+|-----|-----|-----|
+|P|Indicates that the seismic waves correspond to Pressure or Primary waves|P|
+|Sh|Indicates that the seismic waves correspond to Horizontal Shear waves|Sh|
+|Sv|Indicates that the seismic waves correspond to Vertical Shear waves|Sv|
+|P-Sv|Indicates that the seismic waves correspond to a mix of Pressure and Vertical Shear waves|PSv|
+|P-Sh|Indicates that the seismic waves correspond to a mix of Pressure and Horizontal Shear waves|PSh|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

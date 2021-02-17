@@ -65,6 +65,21 @@ Describes the physical dimension a curve index is defined from - can be Depth, T
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# Reference Values for CurveIndexDimensionType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|
+|-----|-----|-----|
+|Time |Curve describing time series|Time |
+|Depth|Curve describing depth series|Depth|
+|Unitless|Curve describing series which sequence being not associated to any physical growth|Unitless|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram CurveIndexDimensionType
  

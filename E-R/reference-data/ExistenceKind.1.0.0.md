@@ -72,16 +72,16 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 Status: Authoring
 
 
-|Name|Description|AttributionAuthority|Comment|
-|-----|-----|-----|-----|
-|Prototype|The data describes a concrete implementation currently setup on field for TEST purpose.|OSDU|Proposed for Tubular (Well Delivery Schema)|
-|Planned|The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed.|OSDU|Proposed for Tubular (Well Delivery Schema)|
-|Actual|The data describes a concrete, real implementation currently setup on field.|OSDU|Proposed for Tubular (Well Delivery Schema)|
-|Proposed|The data describes a proposed implementation of object under study and/or analysis, subject to evolve - prior to being planned.|OSDU|-|
-|Inactive|The data described are no longer active.|OSDU|-|
-|Marked for Disposal|The data are marked for disposal.|OSDU|-|
-|Predicted|The data describes a prediction or forecast.|OSDU|-|
-|Simulated|The data is generated as a result of a simulation.|OSDU|-|
+|Name|Description|Code|AttributionAuthority|Comment|
+|-----|-----|-----|-----|-----|
+|Prototype|The data describes a concrete implementation currently setup on field for TEST purpose.|Prototype|OSDU|Proposed for Tubular (Well Delivery Schema)|
+|Planned|The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed.|Planned|OSDU|Proposed for Tubular (Well Delivery Schema)|
+|Actual|The data describes a concrete, real implementation currently setup on field.|Actual|OSDU|Proposed for Tubular (Well Delivery Schema)|
+|Proposed|The data describes a proposed implementation of object under study and/or analysis, subject to evolve - prior to being planned.|Proposed|OSDU|-|
+|Inactive|The data described are no longer active.|Inactive|OSDU|-|
+|Marked for Disposal|The data are marked for disposal.|MarkedForDisposal|OSDU|-|
+|Predicted|The data describes a prediction or forecast.|Predicted|OSDU|-|
+|Simulated|The data is generated as a result of a simulation.|Simulated|OSDU|-|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

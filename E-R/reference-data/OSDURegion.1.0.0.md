@@ -66,6 +66,22 @@ Used to describe the OSDU regions.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for OSDURegion.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|
+|-----|-----|-----|
+|AWSEastUSA|Amazon Web Services - Region for East USA (Ohio)|AWSEastUSA|
+|AWSEuropeMilano|Amazon Web Services - European Region for Milano area|AWSEuropeMilano|
+|AzureNorthEurope|Microsoft Azure region for Northern Europe|AzureNorthEurope|
+|AzureAustralia|Microsoft Azure region for Australia|AzureAustralia|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # OSDURegion.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

@@ -72,12 +72,12 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
 Status: Published
 
 
-|Name|
-|-----|
-|Reservoir|
-|Source|
-|Seal|
-|Geometry|
+|Name|Description|Code|
+|-----|-----|-----|
+|Reservoir|&#x27;Reservoir&#x27;  type element of the petroleum system descritpion|Reservoir|
+|Source|&#x27;Source&#x27;  type element of the petroleum system descritpion|Source|
+|Seal|&#x27;Seal&#x27;  type element of the petroleum system descritpion|Seal|
+|Geometry|&#x27;Geometry&#x27;  type element of the petroleum system descritpion|Geometry|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

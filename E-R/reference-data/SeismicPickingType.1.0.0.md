@@ -72,13 +72,13 @@ Picking method used for horizons, faults, and other feature types, such as Prima
 Status: Published
 
 
-|Name|
-|-----|
-|Primary Seed|
-|Interpolated Seed|
-|Autotracked|
-|Mixed|
-|Manual|
+|Name|Description|Code|
+|-----|-----|-----|
+|Primary Seed|Primary Seed used as Seismic picking method |PrimarySeed|
+|Interpolated Seed|Interpolated Seed used as Seismic picking method |InterpolatedSeed|
+|Autotracked|Seismic picking performed using autotracking method |Autotracked|
+|Mixed|Seismic picking method used mixed methods (Primary seed, Interpolated seed, Autotracking or Manual)|Mixed|
+|Manual|Manual picking performed for Seismic Picking|Manual|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

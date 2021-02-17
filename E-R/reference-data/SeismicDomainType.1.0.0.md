@@ -74,7 +74,7 @@ Status: Published
 
 |Name|Description|Code|
 |-----|-----|-----|
-|Time|Vertical dimension is in seismic time (ambiguous in one-way or two-way)|Time|
+|Time|Vertical dimension is in seismic time (ambiguous in one-way or two-way).|Time|
 |Depth|Vertical dimension is in converted or imaged depth below datum.|Depth|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
