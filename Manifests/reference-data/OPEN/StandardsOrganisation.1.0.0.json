@@ -26,7 +26,147 @@
         "Code": "ISO",
         "AttributionAuthority": "OSDU",
         "ID": "ISO",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 2ea6d5b7."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 2830463b."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PPDM",
+        "Description": "The Professional Petroleum Data Management  is an interprofessional standard-setting body composed of representatives from various Oil & Gas Producers and Services companies aiming to provide a unified data model, reference value lists, and standardized data management practices for Oil & Gas activities",
+        "Code": "PPDM",
+        "AttributionAuthority": "OSDU",
+        "ID": "PPDM",
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 2830463b."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ENERGISTICS",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Energistics",
+        "Description": "Energistics an interprofessional standard-setting body composed of representatives from various Oil & Gas Producers and Services companies aiming to provide standardized format and protocols for Data Exchanges ",
+        "Code": "ENERGISTICS",
+        "AttributionAuthority": "OSDU",
+        "ID": "ENERGISTICS",
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 2830463b."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:EPSG",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "European Petroleum Survey Group",
+        "Description": "EPSG was a scientific organization with ties to the European petroleum industry consisting of specialists working in applied geodesy, surveying, and cartography related to oil exploration.",
+        "Code": "EPSG",
+        "AttributionAuthority": "OSDU",
+        "ID": "EPSG",
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 2830463b."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:IOGP",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "The International Association of Oil & Gas Producers",
+        "Description": "The International Association of Oil & Gas Producers (IOGP) is the petroleum industry's global forum in which members identify and share best practices to achieve improvements in health, safety, the environment, security, social responsibility, engineering and operations",
+        "Code": "IOGP",
+        "AttributionAuthority": "OSDU",
+        "ID": "IOGP",
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 2830463b."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "The American Petroleum Institute ",
+        "Description": "The American Petroleum Institute (API) is the largest U.S. trade association for the oil and natural gas industry. Its mission is to promote safety across the industry globally and influence public policy in support of a strong, viable U.S. oil and natural gas industry.",
+        "Code": "API",
+        "AttributionAuthority": "OSDU",
+        "ID": "API",
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 2830463b."
       }
     }
   ]
