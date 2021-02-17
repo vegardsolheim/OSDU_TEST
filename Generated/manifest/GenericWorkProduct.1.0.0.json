@@ -176,7 +176,7 @@
                   "ID": {
                     "type": "string",
                     "description": "The object reference identifying the DIRECT, INDIRECT, REFERENCE dependency.",
-                    "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": []
                   },
                   "LineageRelationshipType": {
