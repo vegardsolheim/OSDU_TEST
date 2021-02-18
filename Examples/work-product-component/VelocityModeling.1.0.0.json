@@ -42,9 +42,9 @@
     }
   ],
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
+      "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
@@ -292,7 +292,7 @@
       2
     ],
     "DataSourceSystem": "Example DataSourceSystem",
-    "InterpolationMethodID": "namespace:reference-data--InterpolationMethod:Linear%20In%20Space:",
+    "InterpolationMethodID": "namespace:reference-data--InterpolationMethod:LinearInSpace:",
     "PropertyUOMIDs": [
       "namespace:reference-data--UnitOfMeasure:m:"
     ],

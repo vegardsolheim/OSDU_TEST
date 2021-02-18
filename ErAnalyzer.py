@@ -294,8 +294,6 @@ class ErAnalyzer(object):
     def __class_definition(name: str, group_type=None, main_class=False) -> Tuple[str, str]:
         if group_type is None:
             group_type = ErAnalyzer.__get_group_type(name)
-        if group_type == Constants.COLLECTION_PATTERN:
-            group_type = 'work-product-{component}'
         entity = ErAnalyzer.__swap_dots_remove_version_no(name)  # swap . with : to prevent hiccups in puml
         prefix = '   '
         if main_class:
@@ -727,7 +725,9 @@ class Report(object):
                                  parent_schema, required):
         typ = schema.get(Constants.TYPE, 'None')
         description = schema.get(Constants.DESCRIPTION)
-        if cumulative_name != ' ' and typ == Constants.OBJECT and description is not None:
+        title = schema.get(Constants.TITLE)
+        worth_it = description is not None or title is not None
+        if cumulative_name != ' ' and typ == Constants.OBJECT and worth_it: # and description is not None:
             self.__add_property_info(all_properties, cumulative_name, parent_schema, parent_type, required, schema,
                                      is_italic=True)
 

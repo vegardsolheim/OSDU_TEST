@@ -1911,14 +1911,7 @@
         "cardinality": "*",
         "name": "Resources",
         "targetEntity": "AnyObject",
-        "targetGroup": "work-product",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "Resources",
-        "targetEntity": "AnyObject",
-        "targetGroup": "work-product-component",
+        "targetGroup": "any-group-type",
         "type": "relation"
       }
     ]

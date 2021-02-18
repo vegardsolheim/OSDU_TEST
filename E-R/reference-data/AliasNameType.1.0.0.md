@@ -74,21 +74,21 @@ Used to describe the type of name aliases.
 Status: Published
 
 
-|Name|Description|AttributionAuthority|
-|-----|-----|-----|
-|Regulatory Identifier |The identifier assigned and used by the regulatory agency that permitted the facility (e.g. well, wellbore, completion).|OSDU|
-|Common Name|A common name by which a person, company, or other entity is known.|OSDU|
-|Subscription Well Name|Well name supplied by subscription organisation. |OSDU|
-|Lease Identifier|A name usually associated with the lease or block, the leaseholder, or other entity associated with the lease.|OSDU|
-|Local Language Name|An alias name in local language.|OSDU|
-|Preferred Name|Preferred name assigned by the firm. |OSDU|
-|Regulatory Name|The name assigned and used by the regulatory agency that permitted the facility (e.g. well).|OSDU|
-|Short Name|A short name or abbreviated name.|OSDU|
-|Unique Identifier|Unique company identifier tagged to an object throughout it&#x27;s lifecycle. (e.g. well, wellbore) |OSDU|
-|Project Number|This is the number by which a project is known.|OSDU|
-|Wellbore Number|A wellbore identifier in context of a regulatory agency, e.g. NPD, OGA.|OSDU|
-|Industry Name|Name from industry standard register. |OSDU|
-|Industry Code|Short identifier from industry standard register|OSDU|
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|Regulatory Identifier |The identifier assigned and used by the regulatory agency that permitted the facility (e.g. well, wellbore, completion).|RegulatoryIdentifier |OSDU|
+|Common Name|A common name by which a person, company, or other entity is known.|CommonName|OSDU|
+|Subscription Well Name|Well name supplied by subscription organisation. |SubscriptionWellName|OSDU|
+|Lease Identifier|A name usually associated with the lease or block, the leaseholder, or other entity associated with the lease.|LeaseIdentifier|OSDU|
+|Local Language Name|An alias name in local language.|LocalLanguageName|OSDU|
+|Preferred Name|Preferred name assigned by the firm. |PreferredName|OSDU|
+|Regulatory Name|The name assigned and used by the regulatory agency that permitted the facility (e.g. well).|RegulatoryName|OSDU|
+|Short Name|A short name or abbreviated name.|ShortName|OSDU|
+|Unique Identifier|Unique company identifier tagged to an object throughout it&#x27;s lifecycle. (e.g. well, wellbore) |UniqueIdentifier|OSDU|
+|Project Number|This is the number by which a project is known.|ProjectNumber|OSDU|
+|Wellbore Number|A wellbore identifier in context of a regulatory agency, e.g. NPD, OGA.|WellboreNumber|OSDU|
+|Industry Name|Name from industry standard register. |IndustryName|OSDU|
+|Industry Code|Short identifier from industry standard register|IndustryCode|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

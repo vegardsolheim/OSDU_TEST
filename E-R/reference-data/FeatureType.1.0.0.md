@@ -72,15 +72,15 @@ Used to describe the type of features.
 Status: Published
 
 
-|Name|Description|AttributionAuthority|
-|-----|-----|-----|
-|Base|An intersection with the base or bottom of a layer or an interval.|OSDU|
-|Top|An intersection the top or bottom of a layer or an interval.|OSDU|
-|Fault|An intersection with a fault, fracture or discontinuity. |OSDU|
-|Seafloor|Also known as seabed, is the bottom of the ocean.|OSDU|
-|Oil-Water Contact|The location where the pore fluid changes from oil to water.|OSDU|
-|Gas-Water Contact|The location where the pore fluid changes from gas to water.|OSDU|
-|Gas-Oil Contact|The location where the pore fluid changes from gas to oil.|OSDU|
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|Base|An intersection with the base or bottom of a layer or an interval.|Base|OSDU|
+|Top|An intersection the top or bottom of a layer or an interval.|Top|OSDU|
+|Fault|An intersection with a fault, fracture or discontinuity. |Fault|OSDU|
+|Seafloor|Also known as seabed, is the bottom of the ocean.|Seafloor|OSDU|
+|Oil-Water Contact|The location where the pore fluid changes from oil to water.|OilWaterContact|OSDU|
+|Gas-Water Contact|The location where the pore fluid changes from gas to water.|GasWaterContact|OSDU|
+|Gas-Oil Contact|The location where the pore fluid changes from gas to oil.|GasOilContact|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
