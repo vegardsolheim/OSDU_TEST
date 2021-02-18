@@ -89,6 +89,7 @@ Status: Authoring
 |x-osdu-attribution-publication|This custom JSON tag indicates that a property is derived from a standard and declares the refers to the standard publication.|x-osdu-attribution-publication|OSDU|R3|
 |x-osdu-attribution-revision|This custom JSON tag indicates that a property is derived from a standard and refers to the standard revision.|x-osdu-attribution-revision|OSDU|R3|
 |x-osdu-existing-standard|This custom JSON tag declares the property as derived from an existing standard. More details are provided via the x-osdu-attribution tags.|x-osdu-existing-standard|OSDU|R3|
+|x-osdu-supported-file-formats|This custom JSON tag identifies supported/intended file formats for associated datasets.|x-osdu-supported-file-formats|OSDU|R3|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

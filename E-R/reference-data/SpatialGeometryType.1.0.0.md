@@ -69,19 +69,21 @@ Used to describe the type of spatial geometries.
 # Reference Values for SpatialGeometryType.1.0.0
 
 
-Status: Published
+Status: Authoring
 
 
-|Name|Description|
-|-----|-----|
-|Point|Point|
-|MultiPoint|MultiPoint|
-|Line|Line|
-|MultiLine|MultiLine|
-|MultiLine Segment|Geometry PolylineSegment defines a homogeneous segment of a Geometry Polyline. Each Geometry PolylineSegment shall be in, at most, one Geometry Polyline (adapted from ISO/TC 211).|
-|Ring|A Geometry Ring is a closed curve made of one or several Geometry Polylines connected in a cycle. The EndPoint of each Geometry Polyline in the sequence is the StartPoint of the next Geometry Polyline in the sequence (adapted from ISO/TC 211). Geometry Polylines in a Geometry Ring do not intersect each other.|
-|Polygon|Polygon|
-|MultiPolygon|MultiPolygon|
+|Name|InactiveIndicator|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Action|Comment (COMPANY: insert comment)|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Point|False|Point, representing a single position in 2D or 3D.|Point|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|-|-|
+|MultiPoint|False|MultiPoint, representing a point set with 2D or 3D coordinates.|MultiPoint|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|-|-|
+|Line|True|Line, superseded by LineString.|Line|OSDU|-|-|Deprecate|Geomatics: use GeoJSON types|
+|MultiLine|True|MultiLine, superseded by MultiLineString.|MultiLine|OSDU|-|-|Deprecate|Geomatics: use GeoJSON types|
+|MultiLine Segment|True|Geometry PolylineSegment defines a homogeneous segment of a Geometry Polyline. Each Geometry PolylineSegment shall be in, at most, one Geometry Polyline (adapted from ISO/TC 211). Superseded by LineString.|MultiLine Segment|OSDU|-|-|Deprecate|Geomatics: use GeoJSON types|
+|Ring|True|A Geometry Ring is a closed curve made of one or several Geometry Polylines connected in a cycle. The EndPoint of each Geometry Polyline in the sequence is the StartPoint of the next Geometry Polyline in the sequence (adapted from ISO/TC 211). Geometry Polylines in a Geometry Ring do not intersect each other. Superseded by Polygon and MultiPolygon.|Ring|OSDU|-|-|Deprecate|Geomatics: use GeoJSON types|
+|Polygon|False|A Polygon is a closed LineString, also known as linear ring with four or more positions. The first and last positions are equivalent, and they MUST contain identical values; their representation SHOULD also be identical.  A linear ring MUST follow the right-hand rule with respect to the area it bounds, i.e., exterior rings are clockwise, and holes are counterclockwise. For Polygons with more than one of these rings, the first MUST be the exterior ring, and any others MUST be interior rings.  The exterior ring bounds the surface, and the interior rings (if present) bound holes within the surface.|Polygon|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946, https://www.rfc-editor.org/errata/rfc7946|-|-|
+|MultiPolygon|False|A MultiPolygon is an array of Polygon instances. A single Polygon is a closed LineString, also known as linear ring with four or more positions. The first and last positions are equivalent, and they MUST contain identical values; their representation SHOULD also be identical.  A linear ring MUST follow the right-hand rule with respect to the area it bounds, i.e., exterior rings are clockwise, and holes are counterclockwise. For Polygons with more than one of these rings, the first MUST be the exterior ring, and any others MUST be interior rings.  The exterior ring bounds the surface, and the interior rings (if present) bound holes within the surface.|MultiPolygon|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946, https://www.rfc-editor.org/errata/rfc7946|-|-|
+|LineString|False|A LineString contains an array of two or  more 2D or 3D positions.|LineString|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|Add|-|
+|MultiLineString|False|A MultiLineString is an array of LineString, each containing an array of two or  more 2D or 3D positions.|MultiLineString|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|Add|-|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -72,105 +72,105 @@ The mnemonic of the PPFG Curve is the value as received either from Raw Provider
 Status: Authoring
 
 
-|Name|Description|AttributionAuthority|
-|-----|-----|-----|
-|TVD|True Vertical Depth|OSDU|
-|MD|Measured Depth|OSDU|
-|TWT|Two Way Time|OSDU|
-|PNORM|Normal Hydrostatic Pressure|OSDU|
-|PP|Pore  Pressure|OSDU|
-|PP LOG|Pore Pressure Estimated from Log|OSDU|
-|PP DP|Pore Pressure Estimated from Drilling Parameter|OSDU|
-|PP CG|Pore Pressure Estimated from Connection Gas |OSDU|
-|PP DG|Pore Pressure Estimated from Drill Gas |OSDU|
-|PP DT|Pore Pressure Estimated from Sonic|OSDU|
-|PP RES|Pore Pressure Estimated from Resistivity|OSDU|
-|PP RHOB|Pore Pressure Estimated from Density|OSDU|
-|PP PHIT|Pore Pressure Estimated from Total Porosity|OSDU|
-|PP DXC|Pore Pressure from Corrected Drilling Exponent|OSDU|
-|PP MSE|Pore Pressure from Mechanical Specific Energy|OSDU|
-|PP BM|Pore Pressure from Basin Model|OSDU|
-|PP VSEIS|Pore Pressure Estimated from Seismic Velocity |OSDU|
-|PP ZADJ|Structurally Adjusted Pore Pressure|OSDU|
-|PP MEAS|Measured Formation Pressure|OSDU|
-|FP|Fracture Pressure|OSDU|
-|FIP|Fracture Initiation Pressure|OSDU|
-|FPP|Fracture Propagation Pressure|OSDU|
-|FBP|Fracture Breakdown Pressure|OSDU|
-|FCP|Fracture Closure Pressure|OSDU|
-|LPS|Least Principle Stress|OSDU|
-|IPS|Intermediate Principle Stress|OSDU|
-|MPS|Maximum Principle Stress|OSDU|
-|SHmax|Max Horizontal Stress|OSDU|
-|Shmin|Minimum Horizontal Stress|OSDU|
-|SV|Vertical Stress|OSDU|
-|MS|Mean Stress|OSDU|
-|OB|Overburden Pressure|OSDU|
-|SHAZ|Maximum Horizontal Stress Azimuth|OSDU|
-|ES|Effective Stress|OSDU|
-|ESN|Normal Effective Stress|OSDU|
-|VES|Vertical Effective Stress|OSDU|
-|MES|Mean Effective Stress|OSDU|
-|OP|Overpressure|OSDU|
-|PSNORM|Subnormal Pressure|OSDU|
-|BOAngle|Breakout width, in degrees (angle)|OSDU|
-|SFP|Shear Failure Pressure (Collapse Pressure)|OSDU|
-|SFPG|Shear Failure Pressure Gradient (Collapse Pressure Gradient)|OSDU|
-|FA|Friction Angle (Failure Criteria)|OSDU|
-|UCS|Unconfined Compressive Strength    |OSDU|
-|PNORMG|Normal Hydrostatic Pressure Gradient|OSDU|
-|PPG|Pore Pressure Gradient|OSDU|
-|PPG EST|Pore Pressure Gradient Estimated from Log|OSDU|
-|PPG DP|Pore Pressure Gradient Estimated from Drilling Parameter|OSDU|
-|PPG DG|Pore Pressure Gradient Estimated from Drill Gas |OSDU|
-|PPG CG|Pore Pressure Gradient Estimated from Connection Gas|OSDU|
-|PPG DT|Pore Pressure Gradient Estimated from Sonic|OSDU|
-|PPG RES|Pore Pressure Gradient Estimated from Resistivity|OSDU|
-|PPG RHOB|Pore Pressure Gradient Estimated from Density|OSDU|
-|PPG PHIT|Pore Pressure Gradient Estimated from Total Porosity|OSDU|
-|PPG DxC|Pore Pressure Gradient from Corrected Drilling Exponent|OSDU|
-|PPG MSE|Pore Pressure Gradient from Mechanical Specific Energy|OSDU|
-|PPG VSEIS|Pore Pressure Gradient Estimated from Seismic Velocity |OSDU|
-|PPG BM|Pore Pressure Gradient from Basin Model|OSDU|
-|PPG ZADJ|Structurally Adjusted Pore Pressure Gradient|OSDU|
-|PPG MEAS|Measured Formation Pressure Gradient|OSDU|
-|FG|Fracture Gradient|OSDU|
-|FIPG|Fracture Initiation Pressure Gradient|OSDU|
-|FPPG|Fracture Propagation Pressure Gradient|OSDU|
-|FBPG|Fracture Breakdown Gradient|OSDU|
-|FCPG|Fracture Closure Gradient|OSDU|
-|FG ACHIV|Achievable Fracture Gradient|OSDU|
-|FG STREN|Strengthened Fracture Gradient|OSDU|
-|FG BM|Modelled Fracture Gradient|OSDU|
-|LPSG|Least Principle Stress Gradient|OSDU|
-|IPSG|Intermediate Principle Stress Gradient|OSDU|
-|MPSG|Maximum Principle Stress Gradient|OSDU|
-|SHmaxG|Max Horizontal Stress Gradient|OSDU|
-|ShminG|Minimum Horizontal Stress Gradient|OSDU|
-|SVG|Vertical Stress Gradient|OSDU|
-|MSG|Mean Stress Gradient|OSDU|
-|OBG|Overburden Gradient|OSDU|
-|ESG|Effective Stress Gradient|OSDU|
-|NESG|Normal Effective Stress Gradient|OSDU|
-|VESG|Vertical Effective Stress Gradient|OSDU|
-|MESG|Mean Effective Stress Gradient|OSDU|
-|OPG|Overpressure Gradient|OSDU|
-|NCT|Normal Compaction Trendline |OSDU|
-|NCT DT|Normal Compaction Trendline - Sonic|OSDU|
-|NCT RES|Normal Compaction Trendline - Resistivity|OSDU|
-|NCT RHOB|Normal Compaction Trendline - Density|OSDU|
-|NCT DXC|Normal Compaction Trendline - Corrected Drilling Exponent|OSDU|
-|NCT MSE|Normal Compaction Trendline - Mechanical Specific Energy|OSDU|
-|NCT PHIT|Normal Compaction Trendline - Total Porosity|OSDU|
-|PFW|Pore-Frac Window|OSDU|
-|MRGN|Margin|OSDU|
-|SDM|Safe Drilling Margin|OSDU|
-|MPD BP|MPD Back Pressure|OSDU|
-|TEMP BHA|Temperature BHA |OSDU|
-|TEMP A|Temperature Annular |OSDU|
-|FTEMP|Formation Temperature|OSDU|
-|TEMP C|Corrected Temperature|OSDU|
-|SEDRT|Sedimentation Rate|OSDU|
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|TVD|True Vertical Depth|TVD|OSDU|
+|MD|Measured Depth|MD|OSDU|
+|TWT|Two Way Time|TWT|OSDU|
+|PNORM|Normal Hydrostatic Pressure|PNORM|OSDU|
+|PP|Pore  Pressure|PP|OSDU|
+|PP LOG|Pore Pressure Estimated from Log|PPLOG|OSDU|
+|PP DP|Pore Pressure Estimated from Drilling Parameter|PPDP|OSDU|
+|PP CG|Pore Pressure Estimated from Connection Gas |PPCG|OSDU|
+|PP DG|Pore Pressure Estimated from Drill Gas |PPDG|OSDU|
+|PP DT|Pore Pressure Estimated from Sonic|PPDT|OSDU|
+|PP RES|Pore Pressure Estimated from Resistivity|PPRES|OSDU|
+|PP RHOB|Pore Pressure Estimated from Density|PPRHOB|OSDU|
+|PP PHIT|Pore Pressure Estimated from Total Porosity|PPPHIT|OSDU|
+|PP DXC|Pore Pressure from Corrected Drilling Exponent|PPDXC|OSDU|
+|PP MSE|Pore Pressure from Mechanical Specific Energy|PPMSE|OSDU|
+|PP BM|Pore Pressure from Basin Model|PPBM|OSDU|
+|PP VSEIS|Pore Pressure Estimated from Seismic Velocity |PPVSEIS|OSDU|
+|PP ZADJ|Structurally Adjusted Pore Pressure|PPZADJ|OSDU|
+|PP MEAS|Measured Formation Pressure|PPMEAS|OSDU|
+|FP|Fracture Pressure|FP|OSDU|
+|FIP|Fracture Initiation Pressure|FIP|OSDU|
+|FPP|Fracture Propagation Pressure|FPP|OSDU|
+|FBP|Fracture Breakdown Pressure|FBP|OSDU|
+|FCP|Fracture Closure Pressure|FCP|OSDU|
+|LPS|Least Principle Stress|LPS|OSDU|
+|IPS|Intermediate Principle Stress|IPS|OSDU|
+|MPS|Maximum Principle Stress|MPS|OSDU|
+|SHmax|Max Horizontal Stress|SHmax|OSDU|
+|Shmin|Minimum Horizontal Stress|Shmin|OSDU|
+|SV|Vertical Stress|SV|OSDU|
+|MS|Mean Stress|MS|OSDU|
+|OB|Overburden Pressure|OB|OSDU|
+|SHAZ|Maximum Horizontal Stress Azimuth|SHAZ|OSDU|
+|ES|Effective Stress|ES|OSDU|
+|ESN|Normal Effective Stress|ESN|OSDU|
+|VES|Vertical Effective Stress|VES|OSDU|
+|MES|Mean Effective Stress|MES|OSDU|
+|OP|Overpressure|OP|OSDU|
+|PSNORM|Subnormal Pressure|PSNORM|OSDU|
+|BOAngle|Breakout width, in degrees (angle)|BOAngle|OSDU|
+|SFP|Shear Failure Pressure (Collapse Pressure)|SFP|OSDU|
+|SFPG|Shear Failure Pressure Gradient (Collapse Pressure Gradient)|SFPG|OSDU|
+|FA|Friction Angle (Failure Criteria)|FA|OSDU|
+|UCS|Unconfined Compressive Strength    |UCS|OSDU|
+|PNORMG|Normal Hydrostatic Pressure Gradient|PNORMG|OSDU|
+|PPG|Pore Pressure Gradient|PPG|OSDU|
+|PPG EST|Pore Pressure Gradient Estimated from Log|PPGEST|OSDU|
+|PPG DP|Pore Pressure Gradient Estimated from Drilling Parameter|PPGDP|OSDU|
+|PPG DG|Pore Pressure Gradient Estimated from Drill Gas |PPGDG|OSDU|
+|PPG CG|Pore Pressure Gradient Estimated from Connection Gas|PPGCG|OSDU|
+|PPG DT|Pore Pressure Gradient Estimated from Sonic|PPGDT|OSDU|
+|PPG RES|Pore Pressure Gradient Estimated from Resistivity|PPGRES|OSDU|
+|PPG RHOB|Pore Pressure Gradient Estimated from Density|PPGRHOB|OSDU|
+|PPG PHIT|Pore Pressure Gradient Estimated from Total Porosity|PPGPHIT|OSDU|
+|PPG DxC|Pore Pressure Gradient from Corrected Drilling Exponent|PPGDxC|OSDU|
+|PPG MSE|Pore Pressure Gradient from Mechanical Specific Energy|PPGMSE|OSDU|
+|PPG VSEIS|Pore Pressure Gradient Estimated from Seismic Velocity |PPGVSEIS|OSDU|
+|PPG BM|Pore Pressure Gradient from Basin Model|PPGBM|OSDU|
+|PPG ZADJ|Structurally Adjusted Pore Pressure Gradient|PPGZADJ|OSDU|
+|PPG MEAS|Measured Formation Pressure Gradient|PPGMEAS|OSDU|
+|FG|Fracture Gradient|FG|OSDU|
+|FIPG|Fracture Initiation Pressure Gradient|FIPG|OSDU|
+|FPPG|Fracture Propagation Pressure Gradient|FPPG|OSDU|
+|FBPG|Fracture Breakdown Gradient|FBPG|OSDU|
+|FCPG|Fracture Closure Gradient|FCPG|OSDU|
+|FG ACHIV|Achievable Fracture Gradient|FGACHIV|OSDU|
+|FG STREN|Strengthened Fracture Gradient|FGSTREN|OSDU|
+|FG BM|Modelled Fracture Gradient|FGBM|OSDU|
+|LPSG|Least Principle Stress Gradient|LPSG|OSDU|
+|IPSG|Intermediate Principle Stress Gradient|IPSG|OSDU|
+|MPSG|Maximum Principle Stress Gradient|MPSG|OSDU|
+|SHmaxG|Max Horizontal Stress Gradient|SHmaxG|OSDU|
+|ShminG|Minimum Horizontal Stress Gradient|ShminG|OSDU|
+|SVG|Vertical Stress Gradient|SVG|OSDU|
+|MSG|Mean Stress Gradient|MSG|OSDU|
+|OBG|Overburden Gradient|OBG|OSDU|
+|ESG|Effective Stress Gradient|ESG|OSDU|
+|NESG|Normal Effective Stress Gradient|NESG|OSDU|
+|VESG|Vertical Effective Stress Gradient|VESG|OSDU|
+|MESG|Mean Effective Stress Gradient|MESG|OSDU|
+|OPG|Overpressure Gradient|OPG|OSDU|
+|NCT|Normal Compaction Trendline |NCT|OSDU|
+|NCT DT|Normal Compaction Trendline - Sonic|NCTDT|OSDU|
+|NCT RES|Normal Compaction Trendline - Resistivity|NCTRES|OSDU|
+|NCT RHOB|Normal Compaction Trendline - Density|NCTRHOB|OSDU|
+|NCT DXC|Normal Compaction Trendline - Corrected Drilling Exponent|NCTDXC|OSDU|
+|NCT MSE|Normal Compaction Trendline - Mechanical Specific Energy|NCTMSE|OSDU|
+|NCT PHIT|Normal Compaction Trendline - Total Porosity|NCTPHIT|OSDU|
+|PFW|Pore-Frac Window|PFW|OSDU|
+|MRGN|Margin|MRGN|OSDU|
+|SDM|Safe Drilling Margin|SDM|OSDU|
+|MPD BP|MPD Back Pressure|MPDBP|OSDU|
+|TEMP BHA|Temperature BHA |TEMPBHA|OSDU|
+|TEMP A|Temperature Annular |TEMPA|OSDU|
+|FTEMP|Formation Temperature|FTEMP|OSDU|
+|TEMP C|Corrected Temperature|TEMPC|OSDU|
+|SEDRT|Sedimentation Rate|SEDRT|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

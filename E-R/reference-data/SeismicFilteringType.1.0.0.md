@@ -72,21 +72,21 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 Status: Published
 
 
-|Name|
-|-----|
-|Low Cut|
-|High Cut|
-|Spiking Deconvolution|
-|Multiple Elimination|
-|Notch|
-|Predictive Deconvolution|
-|Wiener|
-|Maximum Entropy|
-|Minimum Entropy|
-|F-K|
-|Tau-P|
-|K-L|
-|Bandpass|
+|Name|Description|Code|
+|-----|-----|-----|
+|Low Cut|Lower frequencies filtered out (aka High pass)|LowCut|
+|High Cut|Upper frequencies filtered out (aka Low pass)|HighCut|
+|Spiking Deconvolution|Time-domain, least squares prediction of flat spectrum..|Decon|
+|Multiple Elimination|General class of multiple removal.|Demultiple|
+|Notch|Specific, narrow band of frequencies filtered out.|Notch|
+|Predictive Deconvolution|Time domain, least squares prediction and removal of time shifted signal.|PredDecon|
+|Wiener|General class least-squares filtering using wiener-levinson method.|Wiener|
+|Maximum Entropy|Signal prediction with maximum uncertainty using burg method.|MaxEntropy|
+|Minimum Entropy|Signal prediction maximizing spikiness.|MinEntropy|
+|F-K|Signal removal in frequency-wavenumber space.|FK|
+|Tau-P|Signal removal in ray parameter-intercept time space.|TauP|
+|K-L|Karhunen–Loève filter.|KL|
+|Bandpass|Lower and upper frequencies filtered out.|Bandpass|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
