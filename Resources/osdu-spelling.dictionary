@@ -142,6 +142,7 @@ assignor
 assy
 astm
 astma106
+asud
 attogram
 attojoule
 aud
@@ -157,6 +158,7 @@ azm
 azn
 b
 bahraini
+bakken
 bandpass
 bar2
 barbuda
@@ -419,6 +421,7 @@ dlt3
 dm
 dm3
 dm4
+dmr
 dnt2
 dobra
 dohm
@@ -465,6 +468,7 @@ edu
 egauss
 egp
 ej
+ekofisk
 elec
 electromotive
 electronvolt
@@ -971,6 +975,7 @@ megasiemens
 megavolt
 megaweber
 megohm
+melke
 mercator
 merriam
 mesg
@@ -1146,7 +1151,9 @@ nctmse
 nctphit
 nctres
 nctrhob
+nd
 nda
+ndgs
 nesg
 netdna
 nevis
@@ -1155,6 +1162,7 @@ ng
 ngauss
 ngn
 ngultrum
+nhm2
 ni1
 ni110
 ni16
@@ -1173,6 +1181,7 @@ nm
 nmo
 nohm
 nok
+norges
 normalizer
 northing
 novates
@@ -1385,6 +1394,7 @@ ringgit
 riyal
 rm
 rms
+rogn
 rowlett
 rp
 rpm
@@ -1457,6 +1467,7 @@ soberano
 somoni
 sp
 sparsity
+spekk
 spikiness
 spline
 spreadsheetml
@@ -1597,6 +1608,7 @@ ug
 ugauss
 ugx
 uint
+uio
 ukooa
 um2
 umol
@@ -1622,6 +1634,7 @@ urd
 uruguayo
 usbl
 usd
+usgs
 usn
 utf
 utf16
