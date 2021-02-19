@@ -19,6 +19,7 @@
 15lc
 15t00
 162314256e
+16bit
 174ph
 1786361425484662e
 184e
@@ -71,6 +72,7 @@
 3047995m
 3047996m
 31n
+32bit
 32deg
 32zn56499nov99m251h4e9t8
 34n
@@ -98,6 +100,8 @@
 60deg
 6387064e
 785411784e
+7z
+8bit
 9144025m
 94lbm
 99373252864e
@@ -208,6 +212,7 @@ burkina
 burundi
 bushing
 bwp
+bwt
 byn
 bzd
 c
@@ -349,6 +354,7 @@ czechia
 czk
 côte
 d
+d043s112r004
 d2
 daines
 dalasi
@@ -360,6 +366,7 @@ datumelevrec
 datumelevsrc
 db
 dcal
+dct
 debri
 decca
 deciampere
@@ -399,6 +406,7 @@ df
 dg
 dgauss
 diagenetic
+differencing
 diffusivity
 dimensionless
 discretisation
@@ -428,12 +436,14 @@ dsu
 dt
 dt2
 dt3
+dugeo
 dup22
 dup25
 dup26
 duplex22
 duplex25
 duplex26
+dwt
 dx
 dxc
 dyne
@@ -444,6 +454,7 @@ e3
 e4
 e5
 e75
+earthdoc
 easting
 ebc
 ebcdic
@@ -520,6 +531,7 @@ extensible
 extensional
 f
 falkland
+faq
 farad
 farmin
 farmout
@@ -883,6 +895,7 @@ lbf
 lbm
 lbmol
 lbp
+lempel
 lempira
 lesotho
 leste
@@ -898,8 +911,10 @@ lithostratigraphy
 lkr
 lm
 lng
+lossy
 loti
 loève
+lpc
 lps
 lpsg
 lrd
@@ -910,6 +925,8 @@ lt3
 luminance
 lx
 lyd
+lz77
+lz78
 m
 m110
 m2
@@ -1117,9 +1134,11 @@ nanotesla
 nanovolt
 nanowatt
 nanoweber
+nasir
 nauru
 naut
 ncal
+ncbi
 nct
 nctdt
 nctdxc
@@ -1149,6 +1168,7 @@ ni95
 nio
 nist
 niue
+nlm
 nm
 nmo
 nohm
@@ -1174,6 +1194,7 @@ oga
 ogp
 omani
 omr
+onepetro
 openxmlformats
 opg
 orthorhombic
@@ -1206,6 +1227,7 @@ pa’anga
 pbd
 pbr
 pcal
+pcm
 pcp
 pdf
 pdl
@@ -1253,6 +1275,7 @@ planified
 pln
 plurinational
 pm
+pmc
 pnorm
 pnormg
 pohm
@@ -1315,6 +1338,7 @@ psnorm
 pstm
 pt
 pts
+pubmed
 pullapart
 pyg
 q
@@ -1381,6 +1405,7 @@ s62
 saba
 salesandpurchase
 sampint
+sbc
 sbd
 schemas
 schlumberger
@@ -1395,6 +1420,8 @@ seafloor
 sealbore
 seca
 sedrt
+seg19
+segam
 seismogram
 sequencestratigraphy
 seychelles
@@ -1429,6 +1456,7 @@ snr
 soberano
 somoni
 sp
+sparsity
 spikiness
 spline
 spreadsheetml
@@ -1457,6 +1485,7 @@ stratigraphic
 stratigraphy
 stren
 strikeslip
+subband
 subchapter
 subducting
 subsea
@@ -1713,6 +1742,7 @@ z
 zadj
 zar
 zgy
+ziv
 zk
 zmw
 zscalar
