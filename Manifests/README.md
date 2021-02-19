@@ -5,7 +5,7 @@ Reference Value Type (Schema Version)|Governance Model|Source Folder|Commit SHA|
 -----|-----|-----|-----|-----|-----|-----
 ActivityType:1.0.0|LOCAL|Authoring|`08187e7d`|Committed|&rarr; [ActivityType.1.0.0.xlsx](../Authoring/ActivityType.1.0.0.xlsx)|&rarr; [ActivityType.1.0.0.json](../Manifests/reference-data/LOCAL/ActivityType.1.0.0.json)
 ActualIndicatorType:1.0.0|LOCAL|Authoring|`6e0f5715`|Committed|&rarr; [ActualIndicatorType.1.0.0.xlsx](../Authoring/ActualIndicatorType.1.0.0.xlsx)|&rarr; [ActualIndicatorType.1.0.0.json](../Manifests/reference-data/LOCAL/ActualIndicatorType.1.0.0.json)
-AgreementType:1.0.0|LOCAL|Authoring|`75ff303f`|Committed|&rarr; [AgreementType.1.0.0.xlsx](../Authoring/AgreementType.1.0.0.xlsx)|&rarr; [AgreementType.1.0.0.json](../Manifests/reference-data/LOCAL/AgreementType.1.0.0.json)
+AgreementType:1.0.0|LOCAL|Authoring|`fe2b7b74`|Committed|&rarr; [AgreementType.1.0.0.xlsx](../Authoring/AgreementType.1.0.0.xlsx)|&rarr; [AgreementType.1.0.0.json](../Manifests/reference-data/LOCAL/AgreementType.1.0.0.json)
 AliasNameType:1.0.0|OPEN|Published|`08187e7d`|Committed|&rarr; [AliasNameType.1.0.0.xlsx](../Published/AliasNameType.1.0.0.xlsx)|&rarr; [AliasNameType.1.0.0.json](../Manifests/reference-data/OPEN/AliasNameType.1.0.0.json)
 AliasNameTypeClass:1.0.0|LOCAL|Authoring|`f5403bf0`|Committed|&rarr; [AliasNameTypeClass.1.0.0.xlsx](../Authoring/AliasNameTypeClass.1.0.0.xlsx)|&rarr; [AliasNameTypeClass.1.0.0.json](../Manifests/reference-data/LOCAL/AliasNameTypeClass.1.0.0.json)
 AnisotropyType:1.0.0|OPEN|Published|`592f48a5`|Committed|&rarr; [AnisotropyType.1.0.0.xlsx](../Published/AnisotropyType.1.0.0.xlsx)|&rarr; [AnisotropyType.1.0.0.json](../Manifests/reference-data/OPEN/AnisotropyType.1.0.0.json)
