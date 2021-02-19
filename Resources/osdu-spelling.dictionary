@@ -25,12 +25,14 @@
 1970s
 1a
 1d
+1dtl
 1e
 23t00
 26796185e
 27t00
 290304e
 2d
+2dtl
 2fa
 2fd
 2fdlt3
@@ -76,6 +78,7 @@
 38254954376e
 39deg
 3d
+3dtl
 3rd
 4482216152605e
 4516e
@@ -166,6 +169,7 @@ bhd
 bhutan
 bibliography
 bicubic
+bidimensional
 bif
 biostratigraphy
 birr
@@ -381,6 +385,7 @@ dgauss
 diagenetic
 diffusivity
 dimensionless
+discretisation
 djf
 djibouti
 dkk
@@ -536,6 +541,8 @@ fgbm
 fgstren
 fip
 fipg
+fixedpoint
+fixedpointgain
 fjd
 fk
 fkp
@@ -682,8 +689,10 @@ i2t2
 i2t3
 i2t4
 iana
+ibmfloat
 idr
 ieee
+ieeefloat
 ietf
 ihs
 il2
@@ -1137,6 +1146,7 @@ orthorhombic
 osdu
 osgb
 ouguiya
+ovds
 overpressure
 ozf
 ozm
@@ -1378,6 +1388,7 @@ spline
 spreadsheetml
 spscalar
 sr
+src
 srcelev
 srcwaterz
 srcx
@@ -1479,6 +1490,7 @@ transpressional
 transtensional
 trd
 trendline
+tridimensional
 trilinear
 ts
 tt
@@ -1498,6 +1510,7 @@ uae
 uah
 ubar
 ucal
+ucs2
 ud165
 udi
 ue
@@ -1514,6 +1527,7 @@ unicode
 unicodes
 unidad
 unidades
+unidimensional
 unitless
 unlabeled
 unreferenced
@@ -1529,6 +1543,9 @@ usbl
 usd
 usn
 utf
+utf16
+utf32
+utf8
 utm
 uyi
 uyu
@@ -1644,6 +1661,7 @@ yd3
 z
 zadj
 zar
+zgy
 zk
 zmw
 zscalar
