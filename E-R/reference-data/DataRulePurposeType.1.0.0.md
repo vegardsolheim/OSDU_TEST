@@ -72,11 +72,11 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 Status: Authoring
 
 
-|Name|AliasName|ID|Description|
-|-----|-----|-----|-----|
-|Error|ERROR|Error|Failing to pass the QualityDataRule causes an error.|
-|Warning|WARN|Warning|Failing to pass the QualityDataRule causes a warning.|
-|Information|INFORMATION|Information|Failing to pass the QualityDataRule is informational only.|
+|Name|AliasName|ID|Description|Code|
+|-----|-----|-----|-----|-----|
+|Error|ERROR|Error|Failing to pass the QualityDataRule causes an error.|Error|
+|Warning|WARN|Warning|Failing to pass the QualityDataRule causes a warning.|Warning|
+|Information|INFORMATION|Information|Failing to pass the QualityDataRule is informational only.|Information|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

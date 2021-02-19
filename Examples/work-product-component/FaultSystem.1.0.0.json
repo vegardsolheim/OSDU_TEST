@@ -266,7 +266,7 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "SeismicPickingTypeID": "namespace:reference-data--SeismicPickingType:Primary%20Seed:",
+    "SeismicPickingTypeID": "namespace:reference-data--SeismicPickingType:PrimarySeed:",
     "Remark": "Example Remark",
     "SeismicTraceDataIDs": [
       "namespace:work-product-component--SeismicTraceData:SeismicTraceData-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
@@ -282,7 +282,7 @@
       {
         "SeismicFaultName": "Example SeismicFaultName",
         "SeismicFaultTypeID": "namespace:reference-data--SeismicFaultType:Thrust:",
-        "SeismicPickingTypeID": "namespace:reference-data--SeismicPickingType:Primary%20Seed:",
+        "SeismicPickingTypeID": "namespace:reference-data--SeismicPickingType:PrimarySeed:",
         "SeismicFaultLength": 12345.6,
         "SeismicFaultLengthUOM": "namespace:reference-data--UnitOfMeasure:m:",
         "SeismicFaultSurfaceArea": 12345.6,

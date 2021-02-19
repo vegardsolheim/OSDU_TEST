@@ -1936,14 +1936,7 @@
         "cardinality": "*",
         "name": "Resources",
         "targetEntity": "AnyObject",
-        "targetGroup": "work-product",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "Resources",
-        "targetEntity": "AnyObject",
-        "targetGroup": "work-product-component",
+        "targetGroup": "any-group-type",
         "type": "relation"
       }
     ]
@@ -4953,7 +4946,7 @@
       },
       {
         "cardinality": "1",
-        "name": "Preferred2DInterpretationSurveyID",
+        "name": "Preferred2DInterpretationSetID",
         "targetEntity": "Seismic2DInterpretationSet",
         "targetGroup": "master-data",
         "type": "relation"
@@ -5192,14 +5185,14 @@
       },
       {
         "cardinality": "1",
-        "name": "Preferred3DInterpretationSurveyID",
+        "name": "Preferred3DInterpretationSetID",
         "targetEntity": "Seismic3DInterpretationSet",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
-        "name": "Preferred2DInterpretationSurveyID",
+        "name": "Preferred2DInterpretationSetID",
         "targetEntity": "Seismic2DInterpretationSet",
         "targetGroup": "master-data",
         "type": "relation"
@@ -6361,6 +6354,13 @@
         "type": "relation"
       },
       {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
         "cardinality": "*",
         "name": "Curves.DepthUnit",
         "targetEntity": "UnitOfMeasure",
@@ -6401,13 +6401,6 @@
         "targetEntity": "LogCurveFamily",
         "targetGroup": "reference-data",
         "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "Curves.VerticalMeasurement",
-        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
       }
     ]
   },

@@ -256,7 +256,7 @@
       }
     ],
     "NotionalSeismicLineID": "namespace:work-product-component--NotionalSeismicLine:NotionalSeismicLine-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "Preferred2DInterpretationSurveyID": "namespace:master-data--Seismic2DInterpretationSet:SomeUniqueSeismic2DInterpretationSetID:",
+    "Preferred2DInterpretationSetID": "namespace:master-data--Seismic2DInterpretationSet:SomeUniqueSeismic2DInterpretationSetID:",
     "HorizontalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031018:",
     "FirstCMP": 12345.6,
     "LastCMP": 12345.6,

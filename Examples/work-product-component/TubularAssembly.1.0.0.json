@@ -286,7 +286,7 @@
     "TubularAssemblyNumber": 2,
     "TubularAssemblyTypeID": "namespace:reference-data--TubularAssemblyType:CapillaryString:",
     "StringClassID": "namespace:reference-data--StringClass:Drilling:",
-    "ActivityTypeID": "namespace:reference-data--ActivityType:Run%20Tubular:",
+    "ActivityTypeID": "namespace:reference-data--ActivityType:RunTubular:",
     "ActivityTypeReasonDescription": "Example ActivityTypeReasonDescription",
     "ArtificialLiftTypeID": "namespace:reference-data--ArtificialLiftType:NoArtificialLift:",
     "LinerTypeID": "namespace:reference-data--LinerType:Slotted:",

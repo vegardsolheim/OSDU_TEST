@@ -80,7 +80,7 @@
         },
         "VerticalMeasurement": {
           "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
-          "description": "References an entry in the Vertical Measurement array for the Wellbore identified which defines the vertical reference pressure datum for the related PPFG curves in this data set. The pressure datum is used to calculate the average pressure gradient in"
+          "description": "The Vertical Measurement for the Wellbore identified which defines the vertical reference pressure datum for the related PPFG curves in this data set. The pressure datum is used to calculate the average pressure gradient in"
         },
         "Curves": {
           "description": "Array of curve that constitutes the whole PPFG Dataset",
