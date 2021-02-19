@@ -75,7 +75,7 @@ Status: Published
 |Name|Description|AttributionAuthority|
 |-----|-----|-----|
 |Operated|Operated|OSDU|
-|Non Operated Joint Venture|Non Operated Joint Venture|OSDU|
+|Non Operated Joint Venture|NonOperatedJointVenture|OSDU|
 |Competitor|Competitor|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -72,11 +72,11 @@ Used to describe the operating environments, e.g. for well facilities or seismic
 Status: Published
 
 
-|Name|Description|AttributionAuthority|
-|-----|-----|-----|
-|Onshore|On land|OSDU|
-|Midshore|Transitional marine environment|OSDU|
-|Offshore|At sea some distance from the shore|OSDU|
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|Onshore|On land|Onshore|OSDU|
+|Midshore|Transitional marine environment|Midshore|OSDU|
+|Offshore|At sea with some distance from the shore|Offshore|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

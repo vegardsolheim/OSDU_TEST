@@ -72,14 +72,14 @@ Geometry along which a velocity model is defined, such as line (could be checksh
 Status: Published
 
 
-|Name|
-|-----|
-|1D|
-|2D|
-|3D|
-|1D_TL|
-|2D_TL|
-|3D_TL|
+|Name|Description|Code|
+|-----|-----|-----|
+|1D|Unidimensional Dataset|1D|
+|2D|Bidimensional Dataset|2D|
+|3D|Tridimensional Dataset|3D|
+|1D_TL|Unidimensional TimeLogged Dataset|1DTL|
+|2D_TL|Bidimensional TimeLogged Dataset|2DTL|
+|3D_TL|Tridimensional TimeLogged Dataset|3DTL|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

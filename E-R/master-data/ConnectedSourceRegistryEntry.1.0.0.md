@@ -106,6 +106,7 @@ System-level object containing business and technical metadata for an external O
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| referred to by | [ConnectedSource.Generic.1.0.0](../dataset/ConnectedSource.Generic.1.0.0.md) | ConnectedSourceRegistryEntityID | one |
 | referred to by | [ConnectedSourceDataJob.1.0.0](ConnectedSourceDataJob.1.0.0.md) | ConnectedSourceRegistryEntryID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

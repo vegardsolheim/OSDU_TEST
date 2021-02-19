@@ -72,32 +72,32 @@ Reference data for header names of standard fields used in storage file formats,
 Status: Published
 
 
-|Name|Description|
-|-----|-----|
-|CMPX|X coordinate of bin center|
-|CMPY|Y coordinate of bin center|
-|SRCX|X coordinate of energy source|
-|SRCY|Y coordinate of energy source|
-|RECX|X coordinate of receiver|
-|RECY|Y coordinate of receiver|
-|CMP|Bin number for 2D|
-|SP|Shotpoint number|
-|INLINE|Inline coordinate of bin center|
-|CROSSLINE|Crossline coordinate of bin center|
-|XYSCALAR|Scalar for position coordinates|
-|ZSCALAR|Scalar for elevations|
-|SPSCALAR|Scalar for Shotpoint number|
-|NSAMP|Number of samples|
-|SAMPINT|Sample interval|
-|STARTTIME|The time associated with the first sample, often the delay recording time.|
-|TIMEDATUM|Elevation at zero time, usually referenced to MSL.|
-|RECELEV|Receiver elevation|
-|SRCELEV|Source ground elevation|
-|SRCZ|Source depth|
-|RECWATERZ|Receiver water depth|
-|SRCWATERZ|Source water depth|
-|DATUMELEVSRC|Elevation of vertical datum at source, referenced to geodetic datum of CRS|
-|DATUMELEVREC|Elevation of vertical datum at receiver, referenced to geodetic datum of CRS|
+|Name|Description|Code|
+|-----|-----|-----|
+|CMPX|X coordinate of bin center|CMPX|
+|CMPY|Y coordinate of bin center|CMPY|
+|SRCX|X coordinate of energy source|SRCX|
+|SRCY|Y coordinate of energy source|SRCY|
+|RECX|X coordinate of receiver|RECX|
+|RECY|Y coordinate of receiver|RECY|
+|CMP|Bin number for 2D|CMP|
+|SP|Shotpoint number|SP|
+|Inline|Inline coordinate of bin center|Inline|
+|Crossline|Crossline coordinate of bin center|Crossline|
+|XY-Scalar|Scalar for position coordinates|XYSCALAR|
+|Z-Scalar|Scalar for elevations|ZSCALAR|
+|SP-Scalar|Scalar for Shotpoint number|SPSCALAR|
+|NSAMP|Number of samples|NSAMP|
+|SAMPINT|Sample interval|SAMPINT|
+|Start Time|The time associated with the first sample, often the delay recording time.|STARTTIME|
+|Time Datum|Elevation at zero time, usually referenced to MSL.|TIMEDATUM|
+|REC-Elev|Receiver elevation|RECELEV|
+|SRC-Elev|Source ground elevation|SRCELEV|
+|SRCZ|Source depth|SRCZ|
+|REC-Water-Z|Receiver water depth|RECWATERZ|
+|SRC-Water-Z|Source water depth|SRCWATERZ|
+|Datum Elevation SRC|Elevation of vertical datum at source, referenced to geodetic datum of CRS|DATUMELEVSRC|
+|Datum Elevation REC|Elevation of vertical datum at receiver, referenced to geodetic datum of CRS|DATUMELEVREC|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

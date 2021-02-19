@@ -72,11 +72,11 @@ Describes geometrically where in a discretised cell representation of a velocity
 Status: Published
 
 
-|Name|
-|-----|
-|Vertex|
-|Center|
-|Average|
+|Name|Description|Code|
+|-----|-----|-----|
+|Vertex|Vertex-Centered Discretisation Schema|Vertex|
+|Center|Center Discretisation Scheme|Center|
+|Average|Average Based Discretisation Scheme|Average|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

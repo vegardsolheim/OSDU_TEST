@@ -66,6 +66,23 @@ Used to describe the type of logs.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for LogType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|(COMPANY: insert comment)|
+|-----|-----|-----|-----|
+|Raw|As acquired from Field.|Raw|-|
+|Edited|Logs, which have undergone depth shift, merge and other operations.|Edited|-|
+|Composite|A single log created by splicing together two logs of the same type run at different times in the well; or by splicing two different types of log run at the same time.|Composite|-|
+|Interpreted|An interpreted log.|Interpreted|Removed the synonymous &quot;Evaluated&quot;.|
+|Corrected|A log, which has been environmentally corrected.|Corrected|-|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # LogType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

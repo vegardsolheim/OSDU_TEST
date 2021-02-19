@@ -72,24 +72,24 @@ Used to describe the type of vertical measurements.
 Status: Published
 
 
-|Name|Description|AttributionAuthority|
-|-----|-----|-----|
-|Plug Back depth|The depth of the point the well was plugged back to when setting the casing or completing the well. [Source:PPDM]|OSDU|
-|Total Depth|Total Depth|OSDU|
-|Kelly Bushing|Position on along wellbore corresponding to rig&#x27;s kelly bushing.|OSDU|
-|Rotary Table|Position on along wellbore corresponding to rig&#x27;s rotary table.|OSDU|
-|Drill Floor|Position on along wellbore corresponding to rig&#x27;s drill floor.|OSDU|
-|Mudline|Position on along wellbore corresponding to seabed.|OSDU|
-|Mean Sea Level|Position on along wellbore corresponding to mean local sea level.|OSDU|
-|Lowest Astronomical Tide|Position on along wellbore corresponding to average low tide sea level.|OSDU|
-|Ground level|Position on along wellbore corresponding to onshore surface of ground.|OSDU|
-|Casing Flange|Position on along wellbore corresponding to well head&#x27;s casing flange.|OSDU|
-|Tubing Head|Position on along wellbore corresponding to well head&#x27;s tubing flange.|OSDU|
-|Ellipsoid Surface|Position on along wellbore corresponding to geodetic vertical origin.|OSDU|
-|Fluid Contact Surface|Position on along wellbore corresponding to top of fluid in wellbore.|OSDU|
-|Kick Off Point|Position on along wellbore corresponding to intersection with parent wellbore.|OSDU|
-|Crown Valve|Also known as a swab valve. This is the uppermost valve on the vertical bore of the christmas tree above the flowing outlet, and is sometimes used as a reference point for wellbore measurements.|OSDU|
-|Arbitrary Point|Position measured from an arbitrary point |OSDU|
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|Plug Back Depth|The depth of the point the well was plugged back to when setting the casing or completing the well. [Source:PPDM]|PBD|OSDU|
+|Total Depth|Total Depth|TD|OSDU|
+|Kelly Bushing|Position on along wellbore corresponding to rig&#x27;s kelly bushing.|KB|OSDU|
+|Rotary Table|Position on along wellbore corresponding to rig&#x27;s rotary table.|RT|OSDU|
+|Drill Floor|Position on along wellbore corresponding to rig&#x27;s drill floor.|DF|OSDU|
+|Mudline|Position on along wellbore corresponding to seabed.|MLS|OSDU|
+|Mean Sea Level|Position on along wellbore corresponding to mean local sea level.|MSL|OSDU|
+|Lowest Astronomical Tide|Position on along wellbore corresponding to average low tide sea level.|LAT|OSDU|
+|Ground Level|Position on along wellbore corresponding to onshore surface of ground.|GR|OSDU|
+|Casing Flange|Position on along wellbore corresponding to well head&#x27;s casing flange.|CF|OSDU|
+|Tubing Head|Position on along wellbore corresponding to well head&#x27;s tubing flange.|TH|OSDU|
+|Ellipsoid Surface|Position on along wellbore corresponding to geodetic vertical origin.|ES|OSDU|
+|Fluid Contact Surface|Position on along wellbore corresponding to top of fluid in wellbore.|FCS|OSDU|
+|Kick Off Point|Position on along wellbore corresponding to intersection with parent wellbore.|KOP|OSDU|
+|Crown Valve|Also known as a swab valve. This is the uppermost valve on the vertical bore of the christmas tree above the flowing outlet, and is sometimes used as a reference point for wellbore measurements.|CV|OSDU|
+|Arbitrary Point|Position measured from an arbitrary point |AP|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

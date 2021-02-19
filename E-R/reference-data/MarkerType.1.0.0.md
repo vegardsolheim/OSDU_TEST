@@ -72,15 +72,15 @@ Used to describe the type of markers.
 Status: Published
 
 
-|Name|AttributionAuthority|
-|-----|-----|
-|BIOSTRATIGRAPHY|OSDU|
-|CHRONOSTRATIGRAPHY|OSDU|
-|LITHOSTRATIGRAPHY|OSDU|
-|SEQUENCESTRATIGRAPHY|OSDU|
-|SEISMIC|OSDU|
-|Fluid Stratigraphy|OSDU|
-|Magnetostratigraphic|OSDU|
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|Bio Stratigraphy|A bio-stratigraphic marker. Bio-stratigraphy is the branch of stratigraphy which focuses on correlating and assigning relative ages of rock strata by using the fossil assemblages contained within them.|BioStratigraphy|OSDU|
+|Chrono Stratigraphy|A chrono-stratigraphic marker. Chrono-stratigraphy is the branch of stratigraphy that studies the ages of rock strata in relation to time.|ChronoStratigraphy|OSDU|
+|Litho Stratigraphy|A litho-stratigraphic marker. Litho-stratigraphy is a sub-discipline of stratigraphy, the geological science associated with the study of strata or rock layers.|LithoStratigraphy|OSDU|
+|Sequence Stratigraphy|A sequence stratigraphic marker. Sequence stratigraphy is a branch of geology that attempts to subdivide and link sedimentary deposits into unconformity bound units on a variety of scales and explain these stratigraphic units in terms of variations in sediment supply and variations in the rate of change in accommodation space.|SequenceStratigraphy|OSDU|
+|Seismic|A seismic marker, typically based on an interpretation of seismic reflection data.|Seismic|OSDU|
+|Fluid Stratigraphy|A fluid stratigraphic marker. Typically identifying a change of pore fluid type.|FluidStratigraphy|OSDU|
+|Magneto Stratigraphy|A magneto stratigraphic marker. Magneto-stratigraphy is a geophysical correlation technique used to date sedimentary and volcanic sequences.|MagnetoStratigraphy|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

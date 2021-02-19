@@ -72,11 +72,11 @@ Used to describe the resource curation statuses.
 Status: Published
 
 
-|Name|Description|AttributionAuthority|
-|-----|-----|-----|
-|CREATED|The resource instance has been created, but ingestion has not yet started.|OSDU|
-|CURATING|The curation process is in progress. E.g. A Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.|OSDU|
-|CURATED|The curation process has completed.  |OSDU|
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|CREATED|The resource instance has been created, but ingestion has not yet started.|CREATED|OSDU|
+|CURATING|The curation process is in progress. E.g. A Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.|CURATING|OSDU|
+|CURATED|The curation process has completed.  |CURATED|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

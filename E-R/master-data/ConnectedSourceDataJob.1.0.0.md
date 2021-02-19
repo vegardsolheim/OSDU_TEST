@@ -108,6 +108,15 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# ConnectedSourceDataJob.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| referred to by | [ConnectedSource.Generic.1.0.0](../dataset/ConnectedSource.Generic.1.0.0.md) | ConnectedSourceDataJobID | one |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram ConnectedSourceDataJob
  

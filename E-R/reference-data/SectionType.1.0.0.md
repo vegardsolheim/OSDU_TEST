@@ -72,16 +72,16 @@ Used to describe the type of sections.
 Status: Authoring
 
 
-|Name|
-|-----|
-|Casing|
-|Float Collar|
-|Hangers|
-|Polished Bore Receptacles|
-|Packer|
-|Casing Scraper|
-|Wellbore Equipment|
-|Unknown|
+|Name|Code|
+|-----|-----|
+|Casing|Casing|
+|Float Collar|FloatCollar|
+|Hangers|Hangers|
+|Polished Bore Receptacles|PolishedBoreReceptacles|
+|Packer|Packer|
+|Casing Scraper|CasingScraper|
+|Wellbore Equipment|WellboreEquipment|
+|Unknown|Unknown|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

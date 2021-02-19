@@ -72,15 +72,15 @@ Used to describe the string classes.
 Status: Authoring
 
 
-|Name|
-|-----|
-|Drilling|
-|Protective|
-|Production|
-|Tubing|
-|Conductor|
-|Surface|
-|Intermediate|
+|Name|Code|
+|-----|-----|
+|Drilling|Drilling|
+|Protective|Protective|
+|Production|Production|
+|Tubing|Tubing|
+|Conductor|Conductor|
+|Surface|Surface|
+|Intermediate|Intermediate|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

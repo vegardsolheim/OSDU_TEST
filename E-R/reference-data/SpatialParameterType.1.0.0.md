@@ -72,12 +72,12 @@ Used to describe the type of spatial parameters.
 Status: Published
 
 
-|Name|Description|
-|-----|-----|
-|Outline|Outline|
-|Onshore Outline|Onshore Outline|
-|State Offshore Outline|State Offshore Outline|
-|Federal Offshore Outline|Federal Offshore Outline|
+|Name|Description|Code|
+|-----|-----|-----|
+|Outline|Outline|Outline|
+|Onshore Outline|Onshore Outline|OnshoreOutline|
+|State Offshore Outline|State Offshore Outline|StateOffshoreOutline|
+|Federal Offshore Outline|Federal Offshore Outline|FederalOffshoreOutline|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

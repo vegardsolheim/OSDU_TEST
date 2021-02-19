@@ -72,13 +72,13 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
 Status: Authoring
 
 
-|Name|Description|AttributionAuthority|
-|-----|-----|-----|
-|Compressional|Dataset computed within a compressional tectonic context|OSDU|
-|Strike Slip|Dataset computed within a StrikeSlip tectonic context|OSDU|
-|Extensional|Dataset computed within an extensional tectonic context|OSDU|
-|Transpressional|Dataset computed within a transpressional tectonic context|OSDU|
-|Transtensional|Dataset computed within a transtensional tectonic context|OSDU|
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|Compressional|Dataset computed within a compressional tectonic context|Compressional|OSDU|
+|Strike Slip|Dataset computed within a StrikeSlip tectonic context|StrikeSlip|OSDU|
+|Extensional|Dataset computed within an extensional tectonic context|Extensional|OSDU|
+|Transpressional|Dataset computed within a transpressional tectonic context|Transpressional|OSDU|
+|Transtensional|Dataset computed within a transtensional tectonic context|Transtensional|OSDU|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

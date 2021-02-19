@@ -72,16 +72,16 @@ Used to describe the type of drilling reasons.
 Status: Published
 
 
-|Name|Description|AttributionAuthority|
-|-----|-----|-----|
-|Development |A wellbore drilled in a zone in an area already proved productive. (POSC definition – Development)|AAPG|
-|Stratigraphic Test |Wellbore drilled to test geology.|AAPG|
-|New-field wildcat|Exploratory well on untested structure|AAPG|
-|New-pool wildcat|Exploratory well on tested structure outside known production|AAPG|
-|Deeper pool test|Exploratory well within known production but deeper than deepest test|AAPG|
-|Shallower pool test|Exploratory well within known production but shallower than deepest test|AAPG|
-|Extension|Well to significantly extend partly developed pool|AAPG|
-|Service|Well to support production (injection, disposal, observation)|AAPG|
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|Development |A wellbore drilled in a zone in an area already proved productive. (POSC definition – Development)|Development|AAPG|
+|Stratigraphic Test |Wellbore drilled to test geology.|StratigraphicTest|AAPG|
+|New-field Wildcat|Exploratory well on untested structure|NewFieldWildcat|AAPG|
+|New-pool Wildcat|Exploratory well on tested structure outside known production|NewPoolWildcat|AAPG|
+|Deeper Pool Test|Exploratory well within known production but deeper than deepest test|DeeperPoolTest|AAPG|
+|Shallower Pool Test|Exploratory well within known production but shallower than deepest test|ShallowerPoolTest|AAPG|
+|Extension|Well to significantly extend partly developed pool|Extension|AAPG|
+|Service|Well to support production (injection, disposal, observation)|Service|AAPG|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
