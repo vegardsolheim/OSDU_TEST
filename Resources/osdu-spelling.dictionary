@@ -107,6 +107,7 @@ a29
 aapg
 abcd
 accel
+accretionary
 achiv
 acq
 adb
@@ -260,6 +261,7 @@ cfa
 cfp
 cg
 cgauss
+cgg
 cgr
 cgs
 chf
@@ -351,6 +353,7 @@ d2
 daines
 dalasi
 darussalam
+datapages
 datasets
 datasource
 datumelevrec
@@ -389,6 +392,7 @@ deconvolution
 dega
 dekametre
 dekanewton
+delamination
 demultiple
 denar
 df
@@ -568,6 +572,8 @@ fohm
 fomento
 footcandle
 footwall
+forearc
+foreland
 fp
 fpp
 fppg
@@ -733,6 +739,8 @@ insulance
 interns
 interpolated
 interprofessional
+intracratonic
+intramontane
 investopedia
 iogp
 ipsg
@@ -1156,6 +1164,8 @@ nt2
 nzd
 obg
 oblast
+obliqely
+occuring
 oersted
 officedocument
 oga
@@ -1246,8 +1256,12 @@ pohm
 polyline
 polylines
 posc
+postextensional
 postmort
+postorogenic
+postrift
 poststack
+postwrench
 poundal
 pp
 ppbm
@@ -1298,6 +1312,7 @@ psnorm
 pstm
 pt
 pts
+pullapart
 pyg
 q
 q125
@@ -1324,12 +1339,14 @@ recieved
 recwaterz
 recx
 recy
+redeposition
 reentry
 refrig
 regex
 renminbi
 resistivity
 retriangulation
+retroarc
 rfc
 rfc4180
 rfc7303
@@ -1437,6 +1454,7 @@ stratigraphy
 stren
 strikeslip
 subchapter
+subducting
 subsea
 subtended
 subtends
@@ -1448,6 +1466,7 @@ svalbard
 svc
 svg
 swaged
+synorogenic
 syp
 szl
 t
