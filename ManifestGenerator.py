@@ -143,6 +143,8 @@ class OsduSpellChecker(object):
                "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '–']
 
     def __init__(self):
+        for i in range(0,10):
+            self.SYMBOLS.append(str(i))
         self.context = ''
         self.spell = SpellChecker(language='en', case_sensitive=False)
         self.word_list = set()
