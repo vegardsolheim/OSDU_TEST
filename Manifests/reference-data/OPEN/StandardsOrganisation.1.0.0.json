@@ -26,7 +26,7 @@
         "Code": "ISO",
         "AttributionAuthority": "OSDU",
         "ID": "ISO",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 2830463b."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA a1b27fb9."
       }
     },
     {
@@ -54,7 +54,7 @@
         "Code": "PPDM",
         "AttributionAuthority": "OSDU",
         "ID": "PPDM",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 2830463b."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA a1b27fb9."
       }
     },
     {
@@ -82,7 +82,7 @@
         "Code": "ENERGISTICS",
         "AttributionAuthority": "OSDU",
         "ID": "ENERGISTICS",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 2830463b."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA a1b27fb9."
       }
     },
     {
@@ -110,7 +110,7 @@
         "Code": "EPSG",
         "AttributionAuthority": "OSDU",
         "ID": "EPSG",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 2830463b."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA a1b27fb9."
       }
     },
     {
@@ -138,7 +138,7 @@
         "Code": "IOGP",
         "AttributionAuthority": "OSDU",
         "ID": "IOGP",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 2830463b."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA a1b27fb9."
       }
     },
     {
@@ -166,7 +166,68 @@
         "Code": "API",
         "AttributionAuthority": "OSDU",
         "ID": "API",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 2830463b."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA a1b27fb9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Industry",
+        "Description": "Used for so-called industry standard aliases.",
+        "Code": "Industry",
+        "AttributionAuthority": "OSDU",
+        "ID": "Industry",
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA a1b27fb9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ASTM",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ASTM International",
+        "NameAlias": [
+          {
+            "AliasName": "American Society for Testing and Materials"
+          }
+        ],
+        "Description": "ASTM International, formerly known as American Society for Testing and Materials, is an international standards organization that develops and publishes voluntary consensus technical standards for a wide range of materials, products, systems, and services. ",
+        "Code": "ASTM",
+        "AttributionAuthority": "OSDU",
+        "ID": "ASTM",
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA a1b27fb9."
       }
     }
   ]
