@@ -143,7 +143,7 @@ class OsduSpellChecker(object):
                "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '–']
 
     def __init__(self):
-        for i in range(0,10):
+        for i in range(0, 10):
             self.SYMBOLS.append(str(i))
         self.context = ''
         self.spell = SpellChecker(language='en', case_sensitive=False)
@@ -407,8 +407,8 @@ class ManifestGenerator(object):
                 alias[key] = '{}:reference-data{}AliasNameType:{}:'.format(Constants.SRN_NAMESPACE_PREFIX,
                                                                            Constants.GROUP_TYPE_SEPARATOR, v)
             elif key == 'DefinitionOrganisationID':
-                alias[key] = '{}:master-data{}Organisation:{}:'.format(Constants.SRN_NAMESPACE_PREFIX,
-                                                                       Constants.GROUP_TYPE_SEPARATOR, v)
+                alias[key] = '{}:reference-data{}StandardsOrganisation:{}:'.format(Constants.SRN_NAMESPACE_PREFIX,
+                                                                                   Constants.GROUP_TYPE_SEPARATOR, v)
             else:
                 alias[key] = v
         return aliases
