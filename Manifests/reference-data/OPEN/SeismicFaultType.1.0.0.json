@@ -22,9 +22,10 @@
       },
       "data": {
         "Name": "Thrust",
-        "ID": "Thrust",
+        "Description": "Low angle dip-slip fault with hanging wall moving up relative to footwall.",
         "Code": "Thrust",
-        "Source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Thrust",
+        "Source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32."
       }
     },
     {
@@ -48,9 +49,10 @@
       },
       "data": {
         "Name": "Reverse",
-        "ID": "Reverse",
+        "Description": "High angle dip-slip fault with hanging wall moving up relative to footwall.",
         "Code": "Reverse",
-        "Source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Reverse",
+        "Source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32."
       }
     },
     {
@@ -74,13 +76,14 @@
       },
       "data": {
         "Name": "Normal",
-        "ID": "Normal",
+        "Description": "Dip-slip fault with hanging wall moving down relative to foot wall.",
         "Code": "Normal",
-        "Source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Normal",
+        "Source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicFaultType:Strike-slip",
+      "id": "{{NAMESPACE}}:reference-data--SeismicFaultType:Strikeslip",
       "kind": "osdu:wks:reference-data--SeismicFaultType:1.0.0",
       "acl": {
         "owners": [
@@ -100,9 +103,10 @@
       },
       "data": {
         "Name": "Strike-slip",
-        "ID": "Strike-slip",
-        "Code": "Strike-slip",
-        "Source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "Fault with lateral slip.",
+        "Code": "Strikeslip",
+        "ID": "Strikeslip",
+        "Source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32."
       }
     }
   ]

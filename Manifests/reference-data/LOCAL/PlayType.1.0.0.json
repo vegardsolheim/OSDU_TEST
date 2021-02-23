@@ -1,0 +1,320 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PlayType:Conventional",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Conventional",
+        "NameAlias": [
+          {
+            "AliasName": "Conventional"
+          }
+        ],
+        "Description": "An intention or development to produce hydrocarbons from a typical, porous and permeable reservoir.",
+        "Code": "Conventional",
+        "AttributionAuthority": "PPDM Well Status and Classification",
+        "AttributionPublication": "www.ppdm.org",
+        "ID": "Conventional",
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA e97f0f66."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PlayType:Shale",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Shale",
+        "NameAlias": [
+          {
+            "AliasName": "Shale"
+          }
+        ],
+        "Description": "An intention or development to produce hydrocarbons from shale, using special methods to release the hydrocarbons from the very low permeability mudrock.",
+        "Code": "Shale",
+        "AttributionAuthority": "PPDM Well Status and Classification",
+        "AttributionPublication": "www.ppdm.org",
+        "ID": "Shale",
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA e97f0f66."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PlayType:OilSands",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Oil Sands",
+        "NameAlias": [
+          {
+            "AliasName": "Oil Sands"
+          }
+        ],
+        "Description": "An intention or development to produce bitumen or very heavy oil from a sand reservoir.",
+        "Code": "OilSands",
+        "AttributionAuthority": "PPDM Well Status and Classification",
+        "AttributionPublication": "www.ppdm.org",
+        "ID": "OilSands",
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA e97f0f66."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PlayType:TightSand",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tight Sand",
+        "NameAlias": [
+          {
+            "AliasName": "Tight Sand"
+          }
+        ],
+        "Description": "An intention or development to produce hydrocarbons from a low-permeability reservoir using special completion techniques.",
+        "Code": "TightSand",
+        "AttributionAuthority": "PPDM Well Status and Classification",
+        "AttributionPublication": "www.ppdm.org",
+        "ID": "TightSand",
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA e97f0f66."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PlayType:CoalbedMethane",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Coalbed Methane",
+        "NameAlias": [
+          {
+            "AliasName": "Coalbed Methane"
+          },
+          {
+            "AliasName": "CBM"
+          }
+        ],
+        "Description": "An intention or development to produce hydrocarbons from an impermeable matrix of coal beds.",
+        "Code": "CoalbedMethane",
+        "AttributionAuthority": "PPDM Well Status and Classification",
+        "AttributionPublication": "www.ppdm.org",
+        "ID": "CoalbedMethane",
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA e97f0f66."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PlayType:GasHydrate",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Hydrate",
+        "NameAlias": [
+          {
+            "AliasName": "Gas Hydrate"
+          }
+        ],
+        "Description": "An intention or development to produce methane trapped within the molecular structure of solid water (ice.) Gas hydrates occur on some continental margins and polar regions.",
+        "Code": "GasHydrate",
+        "AttributionAuthority": "PPDM Well Status and Classification",
+        "AttributionPublication": "www.ppdm.org",
+        "ID": "GasHydrate",
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA e97f0f66."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PlayType:SubSalt",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sub-salt",
+        "NameAlias": [
+          {
+            "AliasName": "Sub-Salt"
+          }
+        ],
+        "Description": "An intention or development to produce hydrocarbons from beneath a salt layer.",
+        "Code": "SubSalt",
+        "AttributionAuthority": "PPDM Well Status and Classification",
+        "AttributionPublication": "www.ppdm.org",
+        "ID": "SubSalt",
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA e97f0f66."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PlayType:CarbonCaptureStorage",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Carbon Capture Storage",
+        "NameAlias": [
+          {
+            "AliasName": "Carbon Capture and Storage"
+          },
+          {
+            "AliasName": "CCS"
+          },
+          {
+            "AliasName": "CCUS"
+          }
+        ],
+        "Description": "An intention or development to sequester and/or store CO2 in the subsurface.",
+        "Code": "CarbonCaptureStorage",
+        "AttributionAuthority": "PPDM Well Status and Classification",
+        "AttributionPublication": "www.ppdm.org",
+        "ID": "CarbonCaptureStorage",
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA e97f0f66."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PlayType:NonHydrocarbon",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Non-hydrocarbon",
+        "NameAlias": [
+          {
+            "AliasName": "Non-hydrocarbon"
+          }
+        ],
+        "Description": "This Play Type does not have hydrocarbons as the main objective. Examples are geothermal, potash, uranium and sulphur.",
+        "Code": "NonHydrocarbon",
+        "AttributionAuthority": "PPDM Well Status and Classification",
+        "AttributionPublication": "www.ppdm.org",
+        "ID": "NonHydrocarbon",
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA e97f0f66."
+      }
+    }
+  ]
+}

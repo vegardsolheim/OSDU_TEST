@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--OrganisationType:Organisation%20Unit",
+      "id": "{{NAMESPACE}}:reference-data--OrganisationType:OrganisationUnit",
       "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
       "acl": {
         "owners": [
@@ -23,14 +23,14 @@
       "data": {
         "Name": "Organisation Unit",
         "Description": "Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit). ",
+        "Code": "OrganisationUnit",
         "AttributionAuthority": "OSDU",
-        "ID": "Organisation%20Unit",
-        "Code": "Organisation Unit",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "OrganisationUnit",
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 625f33bc."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--OrganisationType:Government%20Agency",
+      "id": "{{NAMESPACE}}:reference-data--OrganisationType:GovernmentAgency",
       "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
       "acl": {
         "owners": [
@@ -51,14 +51,14 @@
       "data": {
         "Name": "Government Agency",
         "Description": "An organization performing an official governmental function. \u00a0",
+        "Code": "GovernmentAgency",
         "AttributionAuthority": "OSDU",
-        "ID": "Government%20Agency",
-        "Code": "Government Agency",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "GovernmentAgency",
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 625f33bc."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--OrganisationType:Academic%20Institution",
+      "id": "{{NAMESPACE}}:reference-data--OrganisationType:AcademicInstitution",
       "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
       "acl": {
         "owners": [
@@ -79,14 +79,14 @@
       "data": {
         "Name": "Academic Institution",
         "Description": "Institution of higher learning.",
+        "Code": "AcademicInstitution",
         "AttributionAuthority": "OSDU",
-        "ID": "Academic%20Institution",
-        "Code": "Academic Institution",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "AcademicInstitution",
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 625f33bc."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--OrganisationType:Industry%20Organization",
+      "id": "{{NAMESPACE}}:reference-data--OrganisationType:IndustryOrganization",
       "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
       "acl": {
         "owners": [
@@ -107,14 +107,14 @@
       "data": {
         "Name": "Industry Organization",
         "Description": "Association of industry companies for benefit of common good.",
+        "Code": "IndustryOrganization",
         "AttributionAuthority": "OSDU",
-        "ID": "Industry%20Organization",
-        "Code": "Industry Organization",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "IndustryOrganization",
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 625f33bc."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--OrganisationType:Non-governmental%20Organization",
+      "id": "{{NAMESPACE}}:reference-data--OrganisationType:NonGovernmentalOrganization",
       "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
       "acl": {
         "owners": [
@@ -133,12 +133,12 @@
         ]
       },
       "data": {
-        "Name": "Non-governmental Organization",
+        "Name": "Non-Governmental Organization",
         "Description": "Not-for-profit private agency.",
+        "Code": "NonGovernmentalOrganization",
         "AttributionAuthority": "OSDU",
-        "ID": "Non-governmental%20Organization",
-        "Code": "Non-governmental Organization",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "NonGovernmentalOrganization",
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 625f33bc."
       }
     }
   ]

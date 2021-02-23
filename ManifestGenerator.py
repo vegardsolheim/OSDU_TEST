@@ -143,6 +143,8 @@ class OsduSpellChecker(object):
                "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '–']
 
     def __init__(self):
+        for i in range(0, 10):
+            self.SYMBOLS.append(str(i))
         self.context = ''
         self.spell = SpellChecker(language='en', case_sensitive=False)
         self.word_list = set()
@@ -405,8 +407,8 @@ class ManifestGenerator(object):
                 alias[key] = '{}:reference-data{}AliasNameType:{}:'.format(Constants.SRN_NAMESPACE_PREFIX,
                                                                            Constants.GROUP_TYPE_SEPARATOR, v)
             elif key == 'DefinitionOrganisationID':
-                alias[key] = '{}:master-data{}Organisation:{}:'.format(Constants.SRN_NAMESPACE_PREFIX,
-                                                                       Constants.GROUP_TYPE_SEPARATOR, v)
+                alias[key] = '{}:reference-data{}StandardsOrganisation:{}:'.format(Constants.SRN_NAMESPACE_PREFIX,
+                                                                                   Constants.GROUP_TYPE_SEPARATOR, v)
             else:
                 alias[key] = v
         return aliases
@@ -477,7 +479,7 @@ class ManifestGenerator(object):
                                                                               row.get('AttributionAuthority', ''))
             id_candidate = urllib.parse.quote(id_candidate, safe='', encoding=Constants.UTF8)
             id_candidate = id_candidate.replace('%3A', ':')
-            regex = '^.+$'  # This is wide open permissive
+            regex = '^[\\w\\-\\.\\:\\%]+$'  # This is the pattern used in the schemas
             f = re.compile(regex)
             matches = f.search(str(id_candidate)) is not None
             if not matches:

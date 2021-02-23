@@ -22,9 +22,10 @@
       },
       "data": {
         "Name": "V0",
-        "ID": "V0",
+        "Description": "Velocity parameter - zero offset",
         "Code": "V0",
-        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "V0",
+        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85."
       }
     },
     {
@@ -48,9 +49,10 @@
       },
       "data": {
         "Name": "Vnmo",
-        "ID": "Vnmo",
+        "Description": "Velocity parameter - hyperbolic moveout",
         "Code": "Vnmo",
-        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Vnmo",
+        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85."
       }
     },
     {
@@ -74,9 +76,10 @@
       },
       "data": {
         "Name": "Vp",
-        "ID": "Vp",
+        "Description": "Velocity parameter - primary wave group velocity",
         "Code": "Vp",
-        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Vp",
+        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85."
       }
     },
     {
@@ -100,9 +103,10 @@
       },
       "data": {
         "Name": "Vs",
-        "ID": "Vs",
+        "Description": "Velocity parameter - shear wave group velocity",
         "Code": "Vs",
-        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Vs",
+        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85."
       }
     },
     {
@@ -126,9 +130,10 @@
       },
       "data": {
         "Name": "Delta",
-        "ID": "Delta",
+        "Description": "Anisotropy parameter - near offset ",
         "Code": "Delta",
-        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Delta",
+        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85."
       }
     },
     {
@@ -152,9 +157,10 @@
       },
       "data": {
         "Name": "Eta",
-        "ID": "Eta",
+        "Description": "Anisotropy parameter - long offset deviation from nmo",
         "Code": "Eta",
-        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Eta",
+        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85."
       }
     },
     {
@@ -178,9 +184,10 @@
       },
       "data": {
         "Name": "Epsilon",
-        "ID": "Epsilon",
+        "Description": "Anisotropy parameter - horizontal versus vertical difference",
         "Code": "Epsilon",
-        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Epsilon",
+        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85."
       }
     }
   ]

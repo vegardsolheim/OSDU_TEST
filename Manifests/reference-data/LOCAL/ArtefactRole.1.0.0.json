@@ -1,0 +1,458 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtefactRole:ConvertedContent",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Converted Content",
+        "Description": "A different presentation of the original content, e.g. OVDS or OpenZGY for SEG Y data",
+        "Code": "ConvertedContent",
+        "AttributionAuthority": "OSDU Data Definitions subcommittee",
+        "ID": "ConvertedContent",
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtefactRole:DigitizedContent",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Digitized Content",
+        "Description": "Original analog record converted to a digital record, e.g. well log",
+        "Code": "DigitizedContent",
+        "AttributionAuthority": "OSDU Data Definitions subcommittee",
+        "ID": "DigitizedContent",
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtefactRole:EmbeddedCaption",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Embedded Caption",
+        "Description": "A description added to a document to explain some content, e.g. chart or photograph.",
+        "Code": "EmbeddedCaption",
+        "AttributionAuthority": "OSDU Data Definitions subcommittee",
+        "ID": "EmbeddedCaption",
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtefactRole:ExtractedContent",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Extracted Content",
+        "Description": "A portion of the original content, e.g. trace header from a large SEG Y file",
+        "Code": "ExtractedContent",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "ExtractedContent",
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtefactRole:AdaptedContent",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Adapted Content",
+        "Description": "Original content modified for a new purpose.",
+        "Code": "AdaptedContent",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "AdaptedContent",
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtefactRole:ContentSummary",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Content Summary",
+        "Description": "Original content reduced to its essentials.",
+        "Code": "ContentSummary",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "ContentSummary",
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtefactRole:ContentMetadata",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Content Metadata",
+        "Description": "Information about the content, e.g. format, date, storage location.",
+        "Code": "ContentMetadata",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "ContentMetadata",
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtefactRole:ContentOverview",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Content Overview",
+        "NameAlias": [
+          {
+            "AliasName": "Thumbnail"
+          }
+        ],
+        "Description": "Used for preview of a map, core photograph, satellite image, etc.",
+        "Code": "ContentOverview",
+        "AttributionAuthority": "OSDU Data Definitions subcommittee",
+        "ID": "ContentOverview",
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtefactRole:AlternateFormat",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Alternate Format",
+        "Description": "A full representation of the orginal content",
+        "Code": "AlternateFormat",
+        "AttributionAuthority": "OSDU Data Definitions subcommittee",
+        "ID": "AlternateFormat",
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtefactRole:ProjectedMap",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Projected Map",
+        "Description": "Original map content displayed in a different projection.",
+        "Code": "ProjectedMap",
+        "AttributionAuthority": "OSDU Data Definitions subcommittee",
+        "ID": "ProjectedMap",
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtefactRole:ScaledMap",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Scaled Map",
+        "Description": "Original map content displayed at a different scale.",
+        "Code": "ScaledMap",
+        "AttributionAuthority": "OSDU Data Definitions subcommittee",
+        "ID": "ScaledMap",
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtefactRole:ProjectedImage",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Projected Image",
+        "Description": "Original image displayed in a different projection.",
+        "Code": "ProjectedImage",
+        "AttributionAuthority": "OSDU Data Definitions subcommittee",
+        "ID": "ProjectedImage",
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtefactRole:ScaledImage",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Scaled Image",
+        "Description": "Original image displayed at a different scale.",
+        "Code": "ScaledImage",
+        "AttributionAuthority": "OSDU Data Definitions subcommittee",
+        "ID": "ScaledImage",
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtefactRole:FullIndex",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Full Index",
+        "Description": "Index created for or extracted from a document",
+        "Code": "FullIndex",
+        "AttributionAuthority": "OSDU Data Definitions subcommittee",
+        "ID": "FullIndex",
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtefactRole:EmbeddedImage",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Embedded Image",
+        "Description": "Image from another source placed in a document",
+        "Code": "EmbeddedImage",
+        "AttributionAuthority": "OSDU Data Definitions subcommittee",
+        "ID": "EmbeddedImage",
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ArtefactRole:EmbeddedText",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Embedded Text",
+        "Description": "Text content from another source placed in a document",
+        "Code": "EmbeddedText",
+        "AttributionAuthority": "OSDU Data Definitions subcommittee",
+        "ID": "EmbeddedText",
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+      }
+    }
+  ]
+}

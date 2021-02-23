@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicFilteringType:Low%20Cut",
+      "id": "{{NAMESPACE}}:reference-data--SeismicFilteringType:LowCut",
       "kind": "osdu:wks:reference-data--SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
@@ -22,13 +22,14 @@
       },
       "data": {
         "Name": "Low Cut",
-        "ID": "Low%20Cut",
-        "Code": "Low Cut",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "Lower frequencies filtered out (aka High pass)",
+        "Code": "LowCut",
+        "ID": "LowCut",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicFilteringType:High%20Cut",
+      "id": "{{NAMESPACE}}:reference-data--SeismicFilteringType:HighCut",
       "kind": "osdu:wks:reference-data--SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
@@ -48,13 +49,14 @@
       },
       "data": {
         "Name": "High Cut",
-        "ID": "High%20Cut",
-        "Code": "High Cut",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "Upper frequencies filtered out (aka Low pass)",
+        "Code": "HighCut",
+        "ID": "HighCut",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicFilteringType:Spiking%20Deconvolution",
+      "id": "{{NAMESPACE}}:reference-data--SeismicFilteringType:Decon",
       "kind": "osdu:wks:reference-data--SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
@@ -74,13 +76,14 @@
       },
       "data": {
         "Name": "Spiking Deconvolution",
-        "ID": "Spiking%20Deconvolution",
-        "Code": "Spiking Deconvolution",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "Time-domain, least squares prediction of flat spectrum..",
+        "Code": "Decon",
+        "ID": "Decon",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicFilteringType:Multiple%20Elimination",
+      "id": "{{NAMESPACE}}:reference-data--SeismicFilteringType:Demultiple",
       "kind": "osdu:wks:reference-data--SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
@@ -100,9 +103,10 @@
       },
       "data": {
         "Name": "Multiple Elimination",
-        "ID": "Multiple%20Elimination",
-        "Code": "Multiple Elimination",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "General class of multiple removal.",
+        "Code": "Demultiple",
+        "ID": "Demultiple",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
@@ -126,13 +130,14 @@
       },
       "data": {
         "Name": "Notch",
-        "ID": "Notch",
+        "Description": "Specific, narrow band of frequencies filtered out.",
         "Code": "Notch",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Notch",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicFilteringType:Predictive%20Deconvolution",
+      "id": "{{NAMESPACE}}:reference-data--SeismicFilteringType:PredDecon",
       "kind": "osdu:wks:reference-data--SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
@@ -152,9 +157,10 @@
       },
       "data": {
         "Name": "Predictive Deconvolution",
-        "ID": "Predictive%20Deconvolution",
-        "Code": "Predictive Deconvolution",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "Time domain, least squares prediction and removal of time shifted signal.",
+        "Code": "PredDecon",
+        "ID": "PredDecon",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
@@ -178,13 +184,14 @@
       },
       "data": {
         "Name": "Wiener",
-        "ID": "Wiener",
+        "Description": "General class least-squares filtering using wiener-levinson method.",
         "Code": "Wiener",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Wiener",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicFilteringType:Maximum%20Entropy",
+      "id": "{{NAMESPACE}}:reference-data--SeismicFilteringType:MaxEntropy",
       "kind": "osdu:wks:reference-data--SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
@@ -204,13 +211,14 @@
       },
       "data": {
         "Name": "Maximum Entropy",
-        "ID": "Maximum%20Entropy",
-        "Code": "Maximum Entropy",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "Signal prediction with maximum uncertainty using burg method.",
+        "Code": "MaxEntropy",
+        "ID": "MaxEntropy",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicFilteringType:Minimum%20Entropy",
+      "id": "{{NAMESPACE}}:reference-data--SeismicFilteringType:MinEntropy",
       "kind": "osdu:wks:reference-data--SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
@@ -230,13 +238,14 @@
       },
       "data": {
         "Name": "Minimum Entropy",
-        "ID": "Minimum%20Entropy",
-        "Code": "Minimum Entropy",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "Signal prediction maximizing spikiness.",
+        "Code": "MinEntropy",
+        "ID": "MinEntropy",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicFilteringType:F-K",
+      "id": "{{NAMESPACE}}:reference-data--SeismicFilteringType:FK",
       "kind": "osdu:wks:reference-data--SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
@@ -256,13 +265,14 @@
       },
       "data": {
         "Name": "F-K",
-        "ID": "F-K",
-        "Code": "F-K",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "Signal removal in frequency-wavenumber space.",
+        "Code": "FK",
+        "ID": "FK",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicFilteringType:Tau-P",
+      "id": "{{NAMESPACE}}:reference-data--SeismicFilteringType:TauP",
       "kind": "osdu:wks:reference-data--SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
@@ -282,13 +292,14 @@
       },
       "data": {
         "Name": "Tau-P",
-        "ID": "Tau-P",
-        "Code": "Tau-P",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "Signal removal in ray parameter-intercept time space.",
+        "Code": "TauP",
+        "ID": "TauP",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicFilteringType:K-L",
+      "id": "{{NAMESPACE}}:reference-data--SeismicFilteringType:KL",
       "kind": "osdu:wks:reference-data--SeismicFilteringType:1.0.0",
       "acl": {
         "owners": [
@@ -308,9 +319,10 @@
       },
       "data": {
         "Name": "K-L",
-        "ID": "K-L",
-        "Code": "K-L",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "Karhunen\u2013Lo\u00e8ve filter.",
+        "Code": "KL",
+        "ID": "KL",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
@@ -334,9 +346,10 @@
       },
       "data": {
         "Name": "Bandpass",
-        "ID": "Bandpass",
+        "Description": "Lower and upper frequencies filtered out.",
         "Code": "Bandpass",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Bandpass",
+        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436."
       }
     }
   ]

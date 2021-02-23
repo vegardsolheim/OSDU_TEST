@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%20C-276-125%2015Cr60Ni16Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRAC27612515Cr60Ni16Mo",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -21,14 +21,21 @@
         ]
       },
       "data": {
-        "Name": "CRA C-276-125 15Cr60Ni16Mo, ISO 13680",
-        "ID": "CRA%20C-276-125%2015Cr60Ni16Mo%2C%20ISO%2013680",
-        "Code": "CRA C-276-125 15Cr60Ni16Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "CRA C-276-125 15Cr60Ni16Mo",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'CRA C-276-125 15Cr60Ni16Mo' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CRAC27612515Cr60Ni16Mo",
+        "ID": "CRAC27612515Cr60Ni16Mo",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%20C-276-140%2015Cr60Ni16Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRAC27614015Cr60Ni16Mo",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -47,14 +54,21 @@
         ]
       },
       "data": {
-        "Name": "CRA C-276-140 15Cr60Ni16Mo, ISO 13680",
-        "ID": "CRA%20C-276-140%2015Cr60Ni16Mo%2C%20ISO%2013680",
-        "Code": "CRA C-276-140 15Cr60Ni16Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "CRA C-276-140 15Cr60Ni16Mo",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'CRA C-276-140 15Cr60Ni16Mo' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CRAC27614015Cr60Ni16Mo",
+        "ID": "CRAC27614015Cr60Ni16Mo",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:JFE%20HP1-13Cr-95%20%28Super13Cr4Ni1Mo%29",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:JFEHP113Cr95",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -73,14 +87,21 @@
         ]
       },
       "data": {
-        "Name": "JFE HP1-13Cr-95 (Super13Cr4Ni1Mo)",
-        "ID": "JFE%20HP1-13Cr-95%20%28Super13Cr4Ni1Mo%29",
-        "Code": "JFE HP1-13Cr-95 (Super13Cr4Ni1Mo)",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "JFE HP1-13Cr-95",
+        "NameAlias": [
+          {
+            "AliasName": "Super13Cr4Ni1Mo",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          }
+        ],
+        "Description": "'JFE HP1-13Cr-95' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "JFEHP113Cr95",
+        "ID": "JFEHP113Cr95",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:JFE%20HP1-13Cr-110%20%28Super13Cr4Ni1Mo%29",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:JFEHP113Cr110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -99,14 +120,21 @@
         ]
       },
       "data": {
-        "Name": "JFE HP1-13Cr-110 (Super13Cr4Ni1Mo)",
-        "ID": "JFE%20HP1-13Cr-110%20%28Super13Cr4Ni1Mo%29",
-        "Code": "JFE HP1-13Cr-110 (Super13Cr4Ni1Mo)",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "JFE HP1-13Cr-110",
+        "NameAlias": [
+          {
+            "AliasName": "Super13Cr4Ni1Mo",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          }
+        ],
+        "Description": "'JFE HP1-13Cr-110' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "JFEHP113Cr110",
+        "ID": "JFEHP113Cr110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM%2013CrM-110%20%28Super13Cr5Ni1Mo%29",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM13CrM110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -125,14 +153,21 @@
         ]
       },
       "data": {
-        "Name": "SM 13CrM-110 (Super13Cr5Ni1Mo)",
-        "ID": "SM%2013CrM-110%20%28Super13Cr5Ni1Mo%29",
-        "Code": "SM 13CrM-110 (Super13Cr5Ni1Mo)",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "SM 13CrM-110 ",
+        "NameAlias": [
+          {
+            "AliasName": "Super13Cr5Ni1Mo",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          }
+        ],
+        "Description": "'SM 13CrM-110 ' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "SM13CrM110",
+        "ID": "SM13CrM110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L360%20or%20X52%2C%20ISO%203183%2FAPI%205L",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L360",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -151,14 +186,28 @@
         ]
       },
       "data": {
-        "Name": "L360 or X52, ISO 3183/API 5L",
-        "ID": "L360%20or%20X52%2C%20ISO%203183%2FAPI%205L",
-        "Code": "L360 or X52, ISO 3183/API 5L",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "L360",
+        "NameAlias": [
+          {
+            "AliasName": "X52 : ISO 3183",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          },
+          {
+            "AliasName": "API 5L",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'L360' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "L360",
+        "ID": "L360",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Coil%20X56C%2C%20API%205CP",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CoilX56C",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -177,14 +226,21 @@
         ]
       },
       "data": {
-        "Name": "Coil X56C, API 5CP",
-        "ID": "Coil%20X56C%2C%20API%205CP",
-        "Code": "Coil X56C, API 5CP",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Coil X56C",
+        "NameAlias": [
+          {
+            "AliasName": "API 5CP",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'Coil X56C' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CoilX56C",
+        "ID": "CoilX56C",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM%2013CrS-110%20%28Super13Cr5Ni2Mo%29",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM13CrS110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -203,14 +259,21 @@
         ]
       },
       "data": {
-        "Name": "SM 13CrS-110 (Super13Cr5Ni2Mo)",
-        "ID": "SM%2013CrS-110%20%28Super13Cr5Ni2Mo%29",
-        "Code": "SM 13CrS-110 (Super13Cr5Ni2Mo)",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "SM 13CrS-110 ",
+        "NameAlias": [
+          {
+            "AliasName": "Super13Cr5Ni2Mo",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          }
+        ],
+        "Description": "'SM 13CrS-110 ' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "SM13CrS110",
+        "ID": "SM13CrS110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:JFE%20HP2-13Cr-95%20%28Super13Cr5Ni2Mo%29",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:JFEHP213Cr95",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -229,14 +292,21 @@
         ]
       },
       "data": {
-        "Name": "JFE HP2-13Cr-95 (Super13Cr5Ni2Mo)",
-        "ID": "JFE%20HP2-13Cr-95%20%28Super13Cr5Ni2Mo%29",
-        "Code": "JFE HP2-13Cr-95 (Super13Cr5Ni2Mo)",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "JFE HP2-13Cr-95 ",
+        "NameAlias": [
+          {
+            "AliasName": "Super13Cr5Ni2Mo",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          }
+        ],
+        "Description": "'JFE HP2-13Cr-95 ' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "JFEHP213Cr95",
+        "ID": "JFEHP213Cr95",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:JFE%20HP2-13Cr-110%20%28Super13Cr5Ni2Mo%29",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:JFEHP213Cr110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -255,14 +325,21 @@
         ]
       },
       "data": {
-        "Name": "JFE HP2-13Cr-110 (Super13Cr5Ni2Mo)",
-        "ID": "JFE%20HP2-13Cr-110%20%28Super13Cr5Ni2Mo%29",
-        "Code": "JFE HP2-13Cr-110 (Super13Cr5Ni2Mo)",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "JFE HP2-13Cr-110",
+        "NameAlias": [
+          {
+            "AliasName": "Super13Cr5Ni2Mo",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          }
+        ],
+        "Description": "'JFE HP2-13Cr-110' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "JFEHP213Cr110",
+        "ID": "JFEHP213Cr110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM%2022Cr-125%20%28Dup22Cr5Ni3Mo%29",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM22Cr125",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -281,14 +358,21 @@
         ]
       },
       "data": {
-        "Name": "SM 22Cr-125 (Dup22Cr5Ni3Mo)",
-        "ID": "SM%2022Cr-125%20%28Dup22Cr5Ni3Mo%29",
-        "Code": "SM 22Cr-125 (Dup22Cr5Ni3Mo)",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "SM 22Cr-125 ",
+        "NameAlias": [
+          {
+            "AliasName": "Dup22Cr5Ni3Mo",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          }
+        ],
+        "Description": "'SM 22Cr-125 ' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "SM22Cr125",
+        "ID": "SM22Cr125",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM%2025CrW-125%20%28Dup25Cr7Ni4Mo%29",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM25CrW125",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -307,14 +391,21 @@
         ]
       },
       "data": {
-        "Name": "SM 25CrW-125 (Dup25Cr7Ni4Mo)",
-        "ID": "SM%2025CrW-125%20%28Dup25Cr7Ni4Mo%29",
-        "Code": "SM 25CrW-125 (Dup25Cr7Ni4Mo)",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "SM 25CrW-125 ",
+        "NameAlias": [
+          {
+            "AliasName": "Dup25Cr7Ni4Mo",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          }
+        ],
+        "Description": "'SM 25CrW-125 ' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "SM25CrW125",
+        "ID": "SM25CrW125",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Coil%20X60C%2C%20API%205CP",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CoilX60C",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -333,14 +424,21 @@
         ]
       },
       "data": {
-        "Name": "Coil X60C, API 5CP",
-        "ID": "Coil%20X60C%2C%20API%205CP",
-        "Code": "Coil X60C, API 5CP",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Coil X60C",
+        "NameAlias": [
+          {
+            "AliasName": "API 5CP",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'Coil X60C' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CoilX60C",
+        "ID": "CoilX60C",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Coil%20X65C%2C%20API%205CP",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CoilX65C",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -359,14 +457,21 @@
         ]
       },
       "data": {
-        "Name": "Coil X65C, API 5CP",
-        "ID": "Coil%20X65C%2C%20API%205CP",
-        "Code": "Coil X65C, API 5CP",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Coil X65C",
+        "NameAlias": [
+          {
+            "AliasName": "API 5CP",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'Coil X65C' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CoilX65C",
+        "ID": "CoilX65C",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L390%20or%20X56%2C%20ISO%203183%2FAPI%205L",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L390",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -385,14 +490,29 @@
         ]
       },
       "data": {
-        "Name": "L390 or X56, ISO 3183/API 5L",
-        "ID": "L390%20or%20X56%2C%20ISO%203183%2FAPI%205L",
-        "Code": "L390 or X56, ISO 3183/API 5L",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "L390",
+        "NameAlias": [
+          {
+            "AliasName": "X56",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          },
+          {
+            "AliasName": "ISO 3183",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5L",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'L390' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "L390",
+        "ID": "L390",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:P110%2C%20ISO%2011960%2FAPI%205CT",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:P110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -411,14 +531,25 @@
         ]
       },
       "data": {
-        "Name": "P110, ISO 11960/API 5CT",
-        "ID": "P110%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "P110, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "P110",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'P110' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "P110",
+        "ID": "P110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L245%20or%20B%2C%20ISO%203183%2FAPI%205L",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L245",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -437,14 +568,29 @@
         ]
       },
       "data": {
-        "Name": "L245 or B, ISO 3183/API 5L",
-        "ID": "L245%20or%20B%2C%20ISO%203183%2FAPI%205L",
-        "Code": "L245 or B, ISO 3183/API 5L",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "L245",
+        "NameAlias": [
+          {
+            "AliasName": "B",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          },
+          {
+            "AliasName": "ISO 3183",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5L",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'L245' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "L245",
+        "ID": "L245",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L415%20or%20X60%2C%20ISO%203183%2FAPI%205L",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L415",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -463,14 +609,29 @@
         ]
       },
       "data": {
-        "Name": "L415 or X60, ISO 3183/API 5L",
-        "ID": "L415%20or%20X60%2C%20ISO%203183%2FAPI%205L",
-        "Code": "L415 or X60, ISO 3183/API 5L",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "L415",
+        "NameAlias": [
+          {
+            "AliasName": "X60",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          },
+          {
+            "AliasName": "ISO 3183",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5L",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'L415' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "L415",
+        "ID": "L415",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L290%20or%20X42%2C%20ISO%203183%2FAPI%205L",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L290",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -489,14 +650,29 @@
         ]
       },
       "data": {
-        "Name": "L290 or X42, ISO 3183/API 5L",
-        "ID": "L290%20or%20X42%2C%20ISO%203183%2FAPI%205L",
-        "Code": "L290 or X42, ISO 3183/API 5L",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "L290",
+        "NameAlias": [
+          {
+            "AliasName": "X42",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          },
+          {
+            "AliasName": "ISO 3183",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5L",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'L290' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "L290",
+        "ID": "L290",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:N80%20Type%20Q%2C%20ISO%2011960%2FAPI%205CT",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:N80TypeQ",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -515,14 +691,24 @@
         ]
       },
       "data": {
-        "Name": "N80 Type Q, ISO 11960/API 5CT",
-        "ID": "N80%20Type%20Q%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "N80 Type Q, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "N80 Type Q",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT"
+          }
+        ],
+        "Description": "'N80 Type Q' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "N80TypeQ",
+        "ID": "N80TypeQ",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L450%20or%20X65%2C%20ISO%203183%2FAPI%205L",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L450",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -541,14 +727,29 @@
         ]
       },
       "data": {
-        "Name": "L450 or X65, ISO 3183/API 5L",
-        "ID": "L450%20or%20X65%2C%20ISO%203183%2FAPI%205L",
-        "Code": "L450 or X65, ISO 3183/API 5L",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "L450",
+        "NameAlias": [
+          {
+            "AliasName": "X65",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          },
+          {
+            "AliasName": "ISO 3183",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5L",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'L450' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "L450",
+        "ID": "L450",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L485%20or%20X80%2C%20ISO%203183%2FAPI%205L",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L485",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -567,14 +768,29 @@
         ]
       },
       "data": {
-        "Name": "L485 or X80, ISO 3183/API 5L",
-        "ID": "L485%20or%20X80%2C%20ISO%203183%2FAPI%205L",
-        "Code": "L485 or X80, ISO 3183/API 5L",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "L485",
+        "NameAlias": [
+          {
+            "AliasName": "X80",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          },
+          {
+            "AliasName": "ISO 3183",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5L",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'L485' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "L485",
+        "ID": "L485",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Coil%20X70C%2C%20API%205CP",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CoilX70C",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -593,14 +809,21 @@
         ]
       },
       "data": {
-        "Name": "Coil X70C, API 5CP",
-        "ID": "Coil%20X70C%2C%20API%205CP",
-        "Code": "Coil X70C, API 5CP",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Coil X70C",
+        "NameAlias": [
+          {
+            "AliasName": "API 5CP",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'Coil X70C' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CoilX70C",
+        "ID": "CoilX70C",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%20Alloy%2028-125%2027Cr31Ni4Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRAAlloy2812527Cr31Ni4Mo",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -619,14 +842,21 @@
         ]
       },
       "data": {
-        "Name": "CRA Alloy 28-125 27Cr31Ni4Mo, ISO 13680",
-        "ID": "CRA%20Alloy%2028-125%2027Cr31Ni4Mo%2C%20ISO%2013680",
-        "Code": "CRA Alloy 28-125 27Cr31Ni4Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "CRA Alloy 28-125 27Cr31Ni4Mo",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'CRA Alloy 28-125 27Cr31Ni4Mo' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CRAAlloy2812527Cr31Ni4Mo",
+        "ID": "CRAAlloy2812527Cr31Ni4Mo",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM%202535-110%20%282535-110%2025Cr32Ni3Mo%29",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM2535110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -645,14 +875,21 @@
         ]
       },
       "data": {
-        "Name": "SM 2535-110 (2535-110 25Cr32Ni3Mo)",
-        "ID": "SM%202535-110%20%282535-110%2025Cr32Ni3Mo%29",
-        "Code": "SM 2535-110 (2535-110 25Cr32Ni3Mo)",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "SM 2535-110",
+        "NameAlias": [
+          {
+            "AliasName": "2535-110 25Cr32Ni3Mo",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          }
+        ],
+        "Description": "'SM 2535-110' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "SM2535110",
+        "ID": "SM2535110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup25Cr7Ni3Mo-125%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup25Cr7Ni3Mo125",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -671,14 +908,21 @@
         ]
       },
       "data": {
-        "Name": "Dup25Cr7Ni3Mo-125, ISO 13680",
-        "ID": "Dup25Cr7Ni3Mo-125%2C%20ISO%2013680",
-        "Code": "Dup25Cr7Ni3Mo-125, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Dup25Cr7Ni3Mo-125",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Dup25Cr7Ni3Mo-125' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Dup25Cr7Ni3Mo125",
+        "ID": "Dup25Cr7Ni3Mo125",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup25Cr7Ni4Mo-110%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup25Cr7Ni4Mo110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -697,14 +941,21 @@
         ]
       },
       "data": {
-        "Name": "Dup25Cr7Ni4Mo-110, ISO 13680",
-        "ID": "Dup25Cr7Ni4Mo-110%2C%20ISO%2013680",
-        "Code": "Dup25Cr7Ni4Mo-110, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Dup25Cr7Ni4Mo-110",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Dup25Cr7Ni4Mo-110' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Dup25Cr7Ni4Mo110",
+        "ID": "Dup25Cr7Ni4Mo110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup25Cr7Ni4Mo-125%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup25Cr7Ni4Mo125",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -723,14 +974,21 @@
         ]
       },
       "data": {
-        "Name": "Dup25Cr7Ni4Mo-125, ISO 13680",
-        "ID": "Dup25Cr7Ni4Mo-125%2C%20ISO%2013680",
-        "Code": "Dup25Cr7Ni4Mo-125, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Dup25Cr7Ni4Mo-125",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Dup25Cr7Ni4Mo-125' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Dup25Cr7Ni4Mo125",
+        "ID": "Dup25Cr7Ni4Mo125",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup25Cr7Ni4Mo-140%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup25Cr7Ni4Mo140",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -749,14 +1007,21 @@
         ]
       },
       "data": {
-        "Name": "Dup25Cr7Ni4Mo-140, ISO 13680",
-        "ID": "Dup25Cr7Ni4Mo-140%2C%20ISO%2013680",
-        "Code": "Dup25Cr7Ni4Mo-140, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Dup25Cr7Ni4Mo-140",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Dup25Cr7Ni4Mo-140' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Dup25Cr7Ni4Mo140",
+        "ID": "Dup25Cr7Ni4Mo140",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup26Cr6Ni3Mo-110%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup26Cr6Ni3Mo110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -775,14 +1040,21 @@
         ]
       },
       "data": {
-        "Name": "Dup26Cr6Ni3Mo-110, ISO 13680",
-        "ID": "Dup26Cr6Ni3Mo-110%2C%20ISO%2013680",
-        "Code": "Dup26Cr6Ni3Mo-110, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Dup26Cr6Ni3Mo-110",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Dup26Cr6Ni3Mo-110' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Dup26Cr6Ni3Mo110",
+        "ID": "Dup26Cr6Ni3Mo110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:C75%2C%20ISO%2011960%2FAPI%205CT%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:C75",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -801,14 +1073,25 @@
         ]
       },
       "data": {
-        "Name": "C75, ISO 11960/API 5CT Custom",
-        "ID": "C75%2C%20ISO%2011960%2FAPI%205CT%20Custom",
-        "Code": "C75, ISO 11960/API 5CT Custom",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "C75",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT Custom",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'C75' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "C75",
+        "ID": "C75",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L80%209Cr%2C%20ISO%2011960%2FAPI%205CT",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L809Cr",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -827,14 +1110,25 @@
         ]
       },
       "data": {
-        "Name": "L80 9Cr, ISO 11960/API 5CT",
-        "ID": "L80%209Cr%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "L80 9Cr, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "L80 9Cr",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'L80 9Cr' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "L809Cr",
+        "ID": "L809Cr",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup26Cr6Ni3Mo-125%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup26Cr6Ni3Mo125",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -853,14 +1147,21 @@
         ]
       },
       "data": {
-        "Name": "Dup26Cr6Ni3Mo-125, ISO 13680",
-        "ID": "Dup26Cr6Ni3Mo-125%2C%20ISO%2013680",
-        "Code": "Dup26Cr6Ni3Mo-125, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Dup26Cr6Ni3Mo-125",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Dup26Cr6Ni3Mo-125' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Dup26Cr6Ni3Mo125",
+        "ID": "Dup26Cr6Ni3Mo125",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM%202535-125%20%28CRA%202535-125%2025Cr32Ni3Mo%29",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM2535125",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -879,14 +1180,21 @@
         ]
       },
       "data": {
-        "Name": "SM 2535-125 (CRA 2535-125 25Cr32Ni3Mo)",
-        "ID": "SM%202535-125%20%28CRA%202535-125%2025Cr32Ni3Mo%29",
-        "Code": "SM 2535-125 (CRA 2535-125 25Cr32Ni3Mo)",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "SM 2535-125",
+        "NameAlias": [
+          {
+            "AliasName": "CRA 2535-125 25Cr32Ni3Mo",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          }
+        ],
+        "Description": "'SM 2535-125' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "SM2535125",
+        "ID": "SM2535125",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM%202242-125%20%28CRA%20825-125%2021Cr42Ni3Mo%29",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM2242125",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -905,14 +1213,21 @@
         ]
       },
       "data": {
-        "Name": "SM 2242-125 (CRA 825-125 21Cr42Ni3Mo)",
-        "ID": "SM%202242-125%20%28CRA%20825-125%2021Cr42Ni3Mo%29",
-        "Code": "SM 2242-125 (CRA 825-125 21Cr42Ni3Mo)",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "SM 2242-125 ",
+        "NameAlias": [
+          {
+            "AliasName": "CRA 825-125 21Cr42Ni3Mo",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          }
+        ],
+        "Description": "'SM 2242-125 ' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "SM2242125",
+        "ID": "SM2242125",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:15-15LC%20Gr100%2C%20API%207%20%28Non-Mag%20SS%29%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:1515LCGr100",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -931,14 +1246,21 @@
         ]
       },
       "data": {
-        "Name": "15-15LC Gr100, API 7 (Non-Mag SS) Custom",
-        "ID": "15-15LC%20Gr100%2C%20API%207%20%28Non-Mag%20SS%29%20Custom",
-        "Code": "15-15LC Gr100, API 7 (Non-Mag SS) Custom",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "15-15LC Gr100",
+        "NameAlias": [
+          {
+            "AliasName": "API 7 (Non-Mag SS) Custom",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'15-15LC Gr100' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "1515LCGr100",
+        "ID": "1515LCGr100",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:X-95%2C%20ISO%2011961%2FAPI%205D%2F7",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:X95",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -957,14 +1279,25 @@
         ]
       },
       "data": {
-        "Name": "X-95, ISO 11961/API 5D/7",
-        "ID": "X-95%2C%20ISO%2011961%2FAPI%205D%2F7",
-        "Code": "X-95, ISO 11961/API 5D/7",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "X-95",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11961",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5D/7",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'X-95' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "X95",
+        "ID": "X95",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:R95%2C%20ISO%2011960%2FAPI%205CT",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:R95",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -983,14 +1316,25 @@
         ]
       },
       "data": {
-        "Name": "R95, ISO 11960/API 5CT",
-        "ID": "R95%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "R95, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "R95",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'R95' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "R95",
+        "ID": "R95",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Tool%20Joint-120%2C%20ISO%2011961%2FAPI%205D%2F7",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:ToolJoint120",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1009,14 +1353,25 @@
         ]
       },
       "data": {
-        "Name": "Tool Joint-120, ISO 11961/API 5D/7",
-        "ID": "Tool%20Joint-120%2C%20ISO%2011961%2FAPI%205D%2F7",
-        "Code": "Tool Joint-120, ISO 11961/API 5D/7",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Tool Joint-120",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11961",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5D/7",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'Tool Joint-120' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "ToolJoint120",
+        "ID": "ToolJoint120",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L485%20or%20X70%2C%20ISO%203183%2FAPI%205L",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L485",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1035,14 +1390,29 @@
         ]
       },
       "data": {
-        "Name": "L485 or X70, ISO 3183/API 5L",
-        "ID": "L485%20or%20X70%2C%20ISO%203183%2FAPI%205L",
-        "Code": "L485 or X70, ISO 3183/API 5L",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "L485",
+        "NameAlias": [
+          {
+            "AliasName": "X70",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          },
+          {
+            "AliasName": "ISO 3183",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5L",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'L485' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "L485",
+        "ID": "L485",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:C90%2C%20ISO%2011960%2FAPI%205CT",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:C90",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1061,14 +1431,25 @@
         ]
       },
       "data": {
-        "Name": "C90, ISO 11960/API 5CT",
-        "ID": "C90%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "C90, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "C90",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'C90' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "C90",
+        "ID": "C90",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:C95%2C%20ISO%2011960%2FAPI%205CT",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:C95",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1087,14 +1468,25 @@
         ]
       },
       "data": {
-        "Name": "C95, ISO 11960/API 5CT",
-        "ID": "C95%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "C95, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "C95",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'C95' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "C95",
+        "ID": "C95",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:H40%2C%20ISO%2011960%2FAPI%205CT",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:H40",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1113,14 +1505,25 @@
         ]
       },
       "data": {
-        "Name": "H40, ISO 11960/API 5CT",
-        "ID": "H40%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "H40, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "H40",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'H40' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "H40",
+        "ID": "H40",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:J55%2C%20ISO%2011960%2FAPI%205CT",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:J55",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1139,14 +1542,25 @@
         ]
       },
       "data": {
-        "Name": "J55, ISO 11960/API 5CT",
-        "ID": "J55%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "J55, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "J55",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'J55' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "J55",
+        "ID": "J55",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:P105%2C%20ISO%2011960%2FAPI%205CT%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:P105",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1165,14 +1579,25 @@
         ]
       },
       "data": {
-        "Name": "P105, ISO 11960/API 5CT Custom",
-        "ID": "P105%2C%20ISO%2011960%2FAPI%205CT%20Custom",
-        "Code": "P105, ISO 11960/API 5CT Custom",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "P105",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT Custom",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'P105' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "P105",
+        "ID": "P105",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:C105%2C%20ISO%2011960%2FAPI%205CT%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:C105",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1191,14 +1616,25 @@
         ]
       },
       "data": {
-        "Name": "C105, ISO 11960/API 5CT Custom",
-        "ID": "C105%2C%20ISO%2011960%2FAPI%205CT%20Custom",
-        "Code": "C105, ISO 11960/API 5CT Custom",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "C105",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT Custom",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'C105' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "C105",
+        "ID": "C105",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:4145%20Gr120%2C%20AISI%2F%20ASTM%20%20A29",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:4145Gr120",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1217,14 +1653,21 @@
         ]
       },
       "data": {
-        "Name": "4145 Gr120, AISI/ ASTM  A29",
-        "ID": "4145%20Gr120%2C%20AISI%2F%20ASTM%20%20A29",
-        "Code": "4145 Gr120, AISI/ ASTM  A29",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "4145 Gr120",
+        "NameAlias": [
+          {
+            "AliasName": "AISI/ ASTM  A29",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ASTM:"
+          }
+        ],
+        "Description": "'4145 Gr120' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "4145Gr120",
+        "ID": "4145Gr120",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:13Cr1Ni-80%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:13Cr1Ni80",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1243,14 +1686,21 @@
         ]
       },
       "data": {
-        "Name": "13Cr1Ni-80, ISO 13680",
-        "ID": "13Cr1Ni-80%2C%20ISO%2013680",
-        "Code": "13Cr1Ni-80, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "13Cr1Ni-80",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'13Cr1Ni-80' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "13Cr1Ni80",
+        "ID": "13Cr1Ni80",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:13Cr1Ni-95%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:13Cr1Ni95",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1269,14 +1719,21 @@
         ]
       },
       "data": {
-        "Name": "13Cr1Ni-95, ISO 13680",
-        "ID": "13Cr1Ni-95%2C%20ISO%2013680",
-        "Code": "13Cr1Ni-95, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "13Cr1Ni-95",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'13Cr1Ni-95' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "13Cr1Ni95",
+        "ID": "13Cr1Ni95",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:13Cr1Ni-110%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:13Cr1Ni110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1295,14 +1752,21 @@
         ]
       },
       "data": {
-        "Name": "13Cr1Ni-110, ISO 13680",
-        "ID": "13Cr1Ni-110%2C%20ISO%2013680",
-        "Code": "13Cr1Ni-110, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "13Cr1Ni-110",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'13Cr1Ni-110' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "13Cr1Ni110",
+        "ID": "13Cr1Ni110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr4Ni1Mo-80%2C%20ISO%2013680%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr4Ni1Mo80",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1321,14 +1785,21 @@
         ]
       },
       "data": {
-        "Name": "Super13Cr4Ni1Mo-80, ISO 13680 Custom",
-        "ID": "Super13Cr4Ni1Mo-80%2C%20ISO%2013680%20Custom",
-        "Code": "Super13Cr4Ni1Mo-80, ISO 13680 Custom",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Super13Cr4Ni1Mo-80",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680 Custom",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Super13Cr4Ni1Mo-80' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Super13Cr4Ni1Mo80",
+        "ID": "Super13Cr4Ni1Mo80",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni2Mo-80%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni2Mo80",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1347,14 +1818,21 @@
         ]
       },
       "data": {
-        "Name": "Super13Cr5Ni2Mo-80, ISO 13680",
-        "ID": "Super13Cr5Ni2Mo-80%2C%20ISO%2013680",
-        "Code": "Super13Cr5Ni2Mo-80, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Super13Cr5Ni2Mo-80",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Super13Cr5Ni2Mo-80' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Super13Cr5Ni2Mo80",
+        "ID": "Super13Cr5Ni2Mo80",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni2Mo-90%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni2Mo90",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1373,14 +1851,21 @@
         ]
       },
       "data": {
-        "Name": "Super13Cr5Ni2Mo-90, ISO 13680",
-        "ID": "Super13Cr5Ni2Mo-90%2C%20ISO%2013680",
-        "Code": "Super13Cr5Ni2Mo-90, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Super13Cr5Ni2Mo-90",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Super13Cr5Ni2Mo-90' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Super13Cr5Ni2Mo90",
+        "ID": "Super13Cr5Ni2Mo90",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni2Mo-95%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni2Mo95",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1399,14 +1884,21 @@
         ]
       },
       "data": {
-        "Name": "Super13Cr5Ni2Mo-95, ISO 13680",
-        "ID": "Super13Cr5Ni2Mo-95%2C%20ISO%2013680",
-        "Code": "Super13Cr5Ni2Mo-95, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Super13Cr5Ni2Mo-95",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Super13Cr5Ni2Mo-95' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Super13Cr5Ni2Mo95",
+        "ID": "Super13Cr5Ni2Mo95",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni2Mo-110%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni2Mo110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1425,14 +1917,21 @@
         ]
       },
       "data": {
-        "Name": "Super13Cr5Ni2Mo-110, ISO 13680",
-        "ID": "Super13Cr5Ni2Mo-110%2C%20ISO%2013680",
-        "Code": "Super13Cr5Ni2Mo-110, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Super13Cr5Ni2Mo-110",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Super13Cr5Ni2Mo-110' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Super13Cr5Ni2Mo110",
+        "ID": "Super13Cr5Ni2Mo110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni3Mo-125%2C%20ISO%2013680%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni3Mo125",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1451,14 +1950,21 @@
         ]
       },
       "data": {
-        "Name": "Super13Cr5Ni3Mo-125, ISO 13680 Custom",
-        "ID": "Super13Cr5Ni3Mo-125%2C%20ISO%2013680%20Custom",
-        "Code": "Super13Cr5Ni3Mo-125, ISO 13680 Custom",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Super13Cr5Ni3Mo-125",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680 Custom",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Super13Cr5Ni3Mo-125' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Super13Cr5Ni3Mo125",
+        "ID": "Super13Cr5Ni3Mo125",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup25Cr7Ni3Mo-110%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup25Cr7Ni3Mo110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1477,14 +1983,21 @@
         ]
       },
       "data": {
-        "Name": "Dup25Cr7Ni3Mo-110, ISO 13680",
-        "ID": "Dup25Cr7Ni3Mo-110%2C%20ISO%2013680",
-        "Code": "Dup25Cr7Ni3Mo-110, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Dup25Cr7Ni3Mo-110",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Dup25Cr7Ni3Mo-110' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Dup25Cr7Ni3Mo110",
+        "ID": "Dup25Cr7Ni3Mo110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%202535-110%2025Cr32Ni3Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA253511025Cr32Ni3Mo",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1503,14 +2016,21 @@
         ]
       },
       "data": {
-        "Name": "CRA 2535-110 25Cr32Ni3Mo, ISO 13680",
-        "ID": "CRA%202535-110%2025Cr32Ni3Mo%2C%20ISO%2013680",
-        "Code": "CRA 2535-110 25Cr32Ni3Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "CRA 2535-110 25Cr32Ni3Mo",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'CRA 2535-110 25Cr32Ni3Mo' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CRA253511025Cr32Ni3Mo",
+        "ID": "CRA253511025Cr32Ni3Mo",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%202550-125%2025Cr50Ni6Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA255012525Cr50Ni6Mo",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1529,14 +2049,21 @@
         ]
       },
       "data": {
-        "Name": "CRA 2550-125 25Cr50Ni6Mo, ISO 13680",
-        "ID": "CRA%202550-125%2025Cr50Ni6Mo%2C%20ISO%2013680",
-        "Code": "CRA 2550-125 25Cr50Ni6Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "CRA 2550-125 25Cr50Ni6Mo",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'CRA 2550-125 25Cr50Ni6Mo' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CRA255012525Cr50Ni6Mo",
+        "ID": "CRA255012525Cr50Ni6Mo",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%202550-130%2025Cr50Ni6Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA255013025Cr50Ni6Mo",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1555,14 +2082,21 @@
         ]
       },
       "data": {
-        "Name": "CRA 2550-130 25Cr50Ni6Mo, ISO 13680",
-        "ID": "CRA%202550-130%2025Cr50Ni6Mo%2C%20ISO%2013680",
-        "Code": "CRA 2550-130 25Cr50Ni6Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "CRA 2550-130 25Cr50Ni6Mo",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'CRA 2550-130 25Cr50Ni6Mo' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CRA255013025Cr50Ni6Mo",
+        "ID": "CRA255013025Cr50Ni6Mo",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%202550-140%2025Cr50Ni6Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA255014025Cr50Ni6Mo",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1581,14 +2115,21 @@
         ]
       },
       "data": {
-        "Name": "CRA 2550-140 25Cr50Ni6Mo, ISO 13680",
-        "ID": "CRA%202550-140%2025Cr50Ni6Mo%2C%20ISO%2013680",
-        "Code": "CRA 2550-140 25Cr50Ni6Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "CRA 2550-140 25Cr50Ni6Mo",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'CRA 2550-140 25Cr50Ni6Mo' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CRA255014025Cr50Ni6Mo",
+        "ID": "CRA255014025Cr50Ni6Mo",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%20G3-125%2022Cr50Ni7Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRAG312522Cr50Ni7Mo",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1607,14 +2148,21 @@
         ]
       },
       "data": {
-        "Name": "CRA G3-125 22Cr50Ni7Mo, ISO 13680",
-        "ID": "CRA%20G3-125%2022Cr50Ni7Mo%2C%20ISO%2013680",
-        "Code": "CRA G3-125 22Cr50Ni7Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "CRA G3-125 22Cr50Ni7Mo",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'CRA G3-125 22Cr50Ni7Mo' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CRAG312522Cr50Ni7Mo",
+        "ID": "CRAG312522Cr50Ni7Mo",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%20G3-140%2022Cr50Ni7Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRAG314022Cr50Ni7Mo",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1633,14 +2181,21 @@
         ]
       },
       "data": {
-        "Name": "CRA G3-140 22Cr50Ni7Mo, ISO 13680",
-        "ID": "CRA%20G3-140%2022Cr50Ni7Mo%2C%20ISO%2013680",
-        "Code": "CRA G3-140 22Cr50Ni7Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "CRA G3-140 22Cr50Ni7Mo",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'CRA G3-140 22Cr50Ni7Mo' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CRAG314022Cr50Ni7Mo",
+        "ID": "CRAG314022Cr50Ni7Mo",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Drill%20Collars-100%2C%20API%207%20%28Steel%29",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:DrillCollars100",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1659,14 +2214,21 @@
         ]
       },
       "data": {
-        "Name": "Drill Collars-100, API 7 (Steel)",
-        "ID": "Drill%20Collars-100%2C%20API%207%20%28Steel%29",
-        "Code": "Drill Collars-100, API 7 (Steel)",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Drill Collars-100",
+        "NameAlias": [
+          {
+            "AliasName": "API 7 (Steel)",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'Drill Collars-100' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "DrillCollars100",
+        "ID": "DrillCollars100",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Drill%20Collars-110%2C%20API%207%20%28Steel%29",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:DrillCollars110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1685,14 +2247,21 @@
         ]
       },
       "data": {
-        "Name": "Drill Collars-110, API 7 (Steel)",
-        "ID": "Drill%20Collars-110%2C%20API%207%20%28Steel%29",
-        "Code": "Drill Collars-110, API 7 (Steel)",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Drill Collars-110",
+        "NameAlias": [
+          {
+            "AliasName": "API 7 (Steel)",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'Drill Collars-110' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "DrillCollars110",
+        "ID": "DrillCollars110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM%202731-110%20%28CRA%20Alloy%2028-110%2027Cr31Ni4Mo%29",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM2731110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1711,14 +2280,21 @@
         ]
       },
       "data": {
-        "Name": "SM 2731-110 (CRA Alloy 28-110 27Cr31Ni4Mo)",
-        "ID": "SM%202731-110%20%28CRA%20Alloy%2028-110%2027Cr31Ni4Mo%29",
-        "Code": "SM 2731-110 (CRA Alloy 28-110 27Cr31Ni4Mo)",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "SM 2731-110",
+        "NameAlias": [
+          {
+            "AliasName": "CRA Alloy 28-110 27Cr31Ni4Mo",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          }
+        ],
+        "Description": "'SM 2731-110' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "SM2731110",
+        "ID": "SM2731110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%20Alloy%2028-110%2027Cr31Ni4Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRAAlloy2811027Cr31Ni4Mo",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1737,14 +2313,21 @@
         ]
       },
       "data": {
-        "Name": "CRA Alloy 28-110 27Cr31Ni4Mo, ISO 13680",
-        "ID": "CRA%20Alloy%2028-110%2027Cr31Ni4Mo%2C%20ISO%2013680",
-        "Code": "CRA Alloy 28-110 27Cr31Ni4Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "CRA Alloy 28-110 27Cr31Ni4Mo",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'CRA Alloy 28-110 27Cr31Ni4Mo' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CRAAlloy2811027Cr31Ni4Mo",
+        "ID": "CRAAlloy2811027Cr31Ni4Mo",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:C100%2C%20ISO%2011960%2FAPI%205CT%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:C100",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1763,14 +2346,25 @@
         ]
       },
       "data": {
-        "Name": "C100, ISO 11960/API 5CT Custom",
-        "ID": "C100%2C%20ISO%2011960%2FAPI%205CT%20Custom",
-        "Code": "C100, ISO 11960/API 5CT Custom",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "C100",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT Custom",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'C100' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "C100",
+        "ID": "C100",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Coil%20X80C%2C%20API%205CP",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CoilX80C",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1789,14 +2383,21 @@
         ]
       },
       "data": {
-        "Name": "Coil X80C, API 5CP",
-        "ID": "Coil%20X80C%2C%20API%205CP",
-        "Code": "Coil X80C, API 5CP",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Coil X80C",
+        "NameAlias": [
+          {
+            "AliasName": "API 5CP",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'Coil X80C' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CoilX80C",
+        "ID": "CoilX80C",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:S-135%2C%20ISO%2011961%2FAPI%205D%2F7",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:S135",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1815,14 +2416,25 @@
         ]
       },
       "data": {
-        "Name": "S-135, ISO 11961/API 5D/7",
-        "ID": "S-135%2C%20ISO%2011961%2FAPI%205D%2F7",
-        "Code": "S-135, ISO 11961/API 5D/7",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "S-135",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11961",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5D/7",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'S-135' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "S135",
+        "ID": "S135",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Coil%20X90C%2C%20API%205CP",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CoilX90C",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1841,14 +2453,21 @@
         ]
       },
       "data": {
-        "Name": "Coil X90C, API 5CP",
-        "ID": "Coil%20X90C%2C%20API%205CP",
-        "Code": "Coil X90C, API 5CP",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Coil X90C",
+        "NameAlias": [
+          {
+            "AliasName": "API 5CP",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'Coil X90C' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CoilX90C",
+        "ID": "CoilX90C",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L80%2013Cr%2C%20ISO%2011960%2FAPI%205CT",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L8013Cr",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1867,14 +2486,25 @@
         ]
       },
       "data": {
-        "Name": "L80 13Cr, ISO 11960/API 5CT",
-        "ID": "L80%2013Cr%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "L80 13Cr, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "L80 13Cr",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'L80 13Cr' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "L8013Cr",
+        "ID": "L8013Cr",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:13Cr%20Gr80%20S42000%2C%20ISO%2013680%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:13CrGr80S42000",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1893,14 +2523,21 @@
         ]
       },
       "data": {
-        "Name": "13Cr Gr80 S42000, ISO 13680 Custom",
-        "ID": "13Cr%20Gr80%20S42000%2C%20ISO%2013680%20Custom",
-        "Code": "13Cr Gr80 S42000, ISO 13680 Custom",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "13Cr Gr80 S42000",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680 Custom",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'13Cr Gr80 S42000' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "13CrGr80S42000",
+        "ID": "13CrGr80S42000",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:13Cr%20Gr85%20S42000%2C%20ISO%2013680%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:13CrGr85S42000",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1919,14 +2556,21 @@
         ]
       },
       "data": {
-        "Name": "13Cr Gr85 S42000, ISO 13680 Custom",
-        "ID": "13Cr%20Gr85%20S42000%2C%20ISO%2013680%20Custom",
-        "Code": "13Cr Gr85 S42000, ISO 13680 Custom",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "13Cr Gr85 S42000",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680 Custom",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'13Cr Gr85 S42000' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "13CrGr85S42000",
+        "ID": "13CrGr85S42000",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:13Cr%20Gr95%20S42000%2C%20ISO%2013680%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:13CrGr95S42000",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1945,14 +2589,21 @@
         ]
       },
       "data": {
-        "Name": "13Cr Gr95 S42000, ISO 13680 Custom",
-        "ID": "13Cr%20Gr95%20S42000%2C%20ISO%2013680%20Custom",
-        "Code": "13Cr Gr95 S42000, ISO 13680 Custom",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "13Cr Gr95 S42000",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680 Custom",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'13Cr Gr95 S42000' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "13CrGr95S42000",
+        "ID": "13CrGr95S42000",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%202535-125%2025Cr32Ni3Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA253512525Cr32Ni3Mo",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1971,14 +2622,21 @@
         ]
       },
       "data": {
-        "Name": "CRA 2535-125 25Cr32Ni3Mo, ISO 13680",
-        "ID": "CRA%202535-125%2025Cr32Ni3Mo%2C%20ISO%2013680",
-        "Code": "CRA 2535-125 25Cr32Ni3Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "CRA 2535-125 25Cr32Ni3Mo",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'CRA 2535-125 25Cr32Ni3Mo' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CRA253512525Cr32Ni3Mo",
+        "ID": "CRA253512525Cr32Ni3Mo",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%20825-125%2021Cr42Ni3Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA82512521Cr42Ni3Mo",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -1997,14 +2655,21 @@
         ]
       },
       "data": {
-        "Name": "CRA 825-125 21Cr42Ni3Mo, ISO 13680",
-        "ID": "CRA%20825-125%2021Cr42Ni3Mo%2C%20ISO%2013680",
-        "Code": "CRA 825-125 21Cr42Ni3Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "CRA 825-125 21Cr42Ni3Mo",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'CRA 825-125 21Cr42Ni3Mo' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CRA82512521Cr42Ni3Mo",
+        "ID": "CRA82512521Cr42Ni3Mo",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup22Cr5Ni3Mo-110%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup22Cr5Ni3Mo110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2023,14 +2688,21 @@
         ]
       },
       "data": {
-        "Name": "Dup22Cr5Ni3Mo-110, ISO 13680",
-        "ID": "Dup22Cr5Ni3Mo-110%2C%20ISO%2013680",
-        "Code": "Dup22Cr5Ni3Mo-110, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Dup22Cr5Ni3Mo-110",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Dup22Cr5Ni3Mo-110' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Dup22Cr5Ni3Mo110",
+        "ID": "Dup22Cr5Ni3Mo110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup22Cr5Ni3Mo-125%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup22Cr5Ni3Mo125",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2049,14 +2721,21 @@
         ]
       },
       "data": {
-        "Name": "Dup22Cr5Ni3Mo-125, ISO 13680",
-        "ID": "Dup22Cr5Ni3Mo-125%2C%20ISO%2013680",
-        "Code": "Dup22Cr5Ni3Mo-125, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Dup22Cr5Ni3Mo-125",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Dup22Cr5Ni3Mo-125' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Dup22Cr5Ni3Mo125",
+        "ID": "Dup22Cr5Ni3Mo125",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup22Cr5Ni3Mo-140%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Dup22Cr5Ni3Mo140",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2075,14 +2754,21 @@
         ]
       },
       "data": {
-        "Name": "Dup22Cr5Ni3Mo-140, ISO 13680",
-        "ID": "Dup22Cr5Ni3Mo-140%2C%20ISO%2013680",
-        "Code": "Dup22Cr5Ni3Mo-140, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Dup22Cr5Ni3Mo-140",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Dup22Cr5Ni3Mo-140' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Dup22Cr5Ni3Mo140",
+        "ID": "Dup22Cr5Ni3Mo140",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr4Ni1Mo-110%2C%20ISO%2013680%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr4Ni1Mo110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2101,14 +2787,21 @@
         ]
       },
       "data": {
-        "Name": "Super13Cr4Ni1Mo-110, ISO 13680 Custom",
-        "ID": "Super13Cr4Ni1Mo-110%2C%20ISO%2013680%20Custom",
-        "Code": "Super13Cr4Ni1Mo-110, ISO 13680 Custom",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Super13Cr4Ni1Mo-110",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680 Custom",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Super13Cr4Ni1Mo-110' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Super13Cr4Ni1Mo110",
+        "ID": "Super13Cr4Ni1Mo110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr4Ni1Mo-95%2C%20ISO%2013680%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr4Ni1Mo95",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2127,14 +2820,21 @@
         ]
       },
       "data": {
-        "Name": "Super13Cr4Ni1Mo-95, ISO 13680 Custom",
-        "ID": "Super13Cr4Ni1Mo-95%2C%20ISO%2013680%20Custom",
-        "Code": "Super13Cr4Ni1Mo-95, ISO 13680 Custom",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Super13Cr4Ni1Mo-95",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680 Custom",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Super13Cr4Ni1Mo-95' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Super13Cr4Ni1Mo95",
+        "ID": "Super13Cr4Ni1Mo95",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni1Mo-110%2C%20ISO%2013680%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni1Mo110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2153,14 +2853,21 @@
         ]
       },
       "data": {
-        "Name": "Super13Cr5Ni1Mo-110, ISO 13680 Custom",
-        "ID": "Super13Cr5Ni1Mo-110%2C%20ISO%2013680%20Custom",
-        "Code": "Super13Cr5Ni1Mo-110, ISO 13680 Custom",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Super13Cr5Ni1Mo-110",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680 Custom",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Super13Cr5Ni1Mo-110' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Super13Cr5Ni1Mo110",
+        "ID": "Super13Cr5Ni1Mo110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni1Mo-80%2C%20ISO%2013680%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni1Mo80",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2179,14 +2886,21 @@
         ]
       },
       "data": {
-        "Name": "Super13Cr5Ni1Mo-80, ISO 13680 Custom",
-        "ID": "Super13Cr5Ni1Mo-80%2C%20ISO%2013680%20Custom",
-        "Code": "Super13Cr5Ni1Mo-80, ISO 13680 Custom",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Super13Cr5Ni1Mo-80",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680 Custom",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Super13Cr5Ni1Mo-80' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Super13Cr5Ni1Mo80",
+        "ID": "Super13Cr5Ni1Mo80",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni1Mo-95%2C%20ISO%2013680%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Super13Cr5Ni1Mo95",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2205,14 +2919,21 @@
         ]
       },
       "data": {
-        "Name": "Super13Cr5Ni1Mo-95, ISO 13680 Custom",
-        "ID": "Super13Cr5Ni1Mo-95%2C%20ISO%2013680%20Custom",
-        "Code": "Super13Cr5Ni1Mo-95, ISO 13680 Custom",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Super13Cr5Ni1Mo-95",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680 Custom",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'Super13Cr5Ni1Mo-95' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Super13Cr5Ni1Mo95",
+        "ID": "Super13Cr5Ni1Mo95",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Alloy%2025%20Gr100%2C%20API%207%20%28Non-Mag%20BeCu%29%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Alloy25Gr100",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2231,14 +2952,21 @@
         ]
       },
       "data": {
-        "Name": "Alloy 25 Gr100, API 7 (Non-Mag BeCu) Custom",
-        "ID": "Alloy%2025%20Gr100%2C%20API%207%20%28Non-Mag%20BeCu%29%20Custom",
-        "Code": "Alloy 25 Gr100, API 7 (Non-Mag BeCu) Custom",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Alloy 25 Gr100",
+        "NameAlias": [
+          {
+            "AliasName": "API 7 (Non-Mag BeCu) Custom",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'Alloy 25 Gr100' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Alloy25Gr100",
+        "ID": "Alloy25Gr100",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Alloy%2025%20Gr110%2C%20API%207%20%28Non-Mag%20BeCu%29%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Alloy25Gr110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2257,14 +2985,21 @@
         ]
       },
       "data": {
-        "Name": "Alloy 25 Gr110, API 7 (Non-Mag BeCu) Custom",
-        "ID": "Alloy%2025%20Gr110%2C%20API%207%20%28Non-Mag%20BeCu%29%20Custom",
-        "Code": "Alloy 25 Gr110, API 7 (Non-Mag BeCu) Custom",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Alloy 25 Gr110",
+        "NameAlias": [
+          {
+            "AliasName": "API 7 (Non-Mag BeCu) Custom",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'Alloy 25 Gr110' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Alloy25Gr110",
+        "ID": "Alloy25Gr110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%202035-110%2022Cr35Ni4Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA203511022Cr35Ni4Mo",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2283,14 +3018,21 @@
         ]
       },
       "data": {
-        "Name": "CRA 2035-110 22Cr35Ni4Mo, ISO 13680",
-        "ID": "CRA%202035-110%2022Cr35Ni4Mo%2C%20ISO%2013680",
-        "Code": "CRA 2035-110 22Cr35Ni4Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "CRA 2035-110 22Cr35Ni4Mo",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'CRA 2035-110 22Cr35Ni4Mo' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CRA203511022Cr35Ni4Mo",
+        "ID": "CRA203511022Cr35Ni4Mo",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%202035-125%2022Cr35Ni4Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA203512522Cr35Ni4Mo",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2309,14 +3051,21 @@
         ]
       },
       "data": {
-        "Name": "CRA 2035-125 22Cr35Ni4Mo, ISO 13680",
-        "ID": "CRA%202035-125%2022Cr35Ni4Mo%2C%20ISO%2013680",
-        "Code": "CRA 2035-125 22Cr35Ni4Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "CRA 2035-125 22Cr35Ni4Mo",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'CRA 2035-125 22Cr35Ni4Mo' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CRA203512522Cr35Ni4Mo",
+        "ID": "CRA203512522Cr35Ni4Mo",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA%202035-140%2022Cr35Ni4Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CRA203514022Cr35Ni4Mo",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2335,14 +3084,21 @@
         ]
       },
       "data": {
-        "Name": "CRA 2035-140 22Cr35Ni4Mo, ISO 13680",
-        "ID": "CRA%202035-140%2022Cr35Ni4Mo%2C%20ISO%2013680",
-        "Code": "CRA 2035-140 22Cr35Ni4Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "CRA 2035-140 22Cr35Ni4Mo",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13680",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'CRA 2035-140 22Cr35Ni4Mo' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CRA203514022Cr35Ni4Mo",
+        "ID": "CRA203514022Cr35Ni4Mo",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L80%201Cr%2C%20ISO%2011960%2FAPI%205CT%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L801Cr",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2361,14 +3117,25 @@
         ]
       },
       "data": {
-        "Name": "L80 1Cr, ISO 11960/API 5CT Custom",
-        "ID": "L80%201Cr%2C%20ISO%2011960%2FAPI%205CT%20Custom",
-        "Code": "L80 1Cr, ISO 11960/API 5CT Custom",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "L80 1Cr",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT Custom",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'L80 1Cr' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "L801Cr",
+        "ID": "L801Cr",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:C110%2C%20ISO%2011960%2FAPI%205CT",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:C110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2387,14 +3154,25 @@
         ]
       },
       "data": {
-        "Name": "C110, ISO 11960/API 5CT",
-        "ID": "C110%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "C110, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "C110",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'C110' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "C110",
+        "ID": "C110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:K55%2C%20ISO%2011960%2FAPI%205CT",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:K55",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2413,14 +3191,25 @@
         ]
       },
       "data": {
-        "Name": "K55, ISO 11960/API 5CT",
-        "ID": "K55%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "K55, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "K55",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'K55' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "K55",
+        "ID": "K55",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L80%2C%20ISO%2011960%2FAPI%205CT",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L80",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2439,14 +3228,25 @@
         ]
       },
       "data": {
-        "Name": "L80, ISO 11960/API 5CT",
-        "ID": "L80%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "L80, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "L80",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'L80' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "L80",
+        "ID": "L80",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:N80%2C%20ISO%2011960%2FAPI%205CT",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:N80",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2465,14 +3265,25 @@
         ]
       },
       "data": {
-        "Name": "N80, ISO 11960/API 5CT",
-        "ID": "N80%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "N80, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "N80",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'N80' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "N80",
+        "ID": "N80",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Q125%2C%20ISO%2011960%2FAPI%205CT",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Q125",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2491,14 +3302,25 @@
         ]
       },
       "data": {
-        "Name": "Q125, ISO 11960/API 5CT",
-        "ID": "Q125%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "Q125, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Q125",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'Q125' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "Q125",
+        "ID": "Q125",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:T95%2C%20ISO%2011960%2FAPI%205CT",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:T95",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2517,14 +3339,25 @@
         ]
       },
       "data": {
-        "Name": "T95, ISO 11960/API 5CT",
-        "ID": "T95%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "T95, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "T95",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'T95' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "T95",
+        "ID": "T95",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:4145%20Gr100%2C%20AISI%2F%20ASTM%20%20A29",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:4145Gr100",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2543,14 +3376,21 @@
         ]
       },
       "data": {
-        "Name": "4145 Gr100, AISI/ ASTM  A29",
-        "ID": "4145%20Gr100%2C%20AISI%2F%20ASTM%20%20A29",
-        "Code": "4145 Gr100, AISI/ ASTM  A29",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "4145 Gr100",
+        "NameAlias": [
+          {
+            "AliasName": "AISI/ ASTM  A29",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ASTM:"
+          }
+        ],
+        "Description": "'4145 Gr100' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "4145Gr100",
+        "ID": "4145Gr100",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:ASTM%20A106%20GrB%2C%20ASTM%20A106",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:ASTMA106GrB",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2569,14 +3409,21 @@
         ]
       },
       "data": {
-        "Name": "ASTM A106 GrB, ASTM A106",
-        "ID": "ASTM%20A106%20GrB%2C%20ASTM%20A106",
-        "Code": "ASTM A106 GrB, ASTM A106",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "ASTM A106 GrB",
+        "NameAlias": [
+          {
+            "AliasName": "ASTM A106",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ASTM:"
+          }
+        ],
+        "Description": "'ASTM A106 GrB' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "ASTMA106GrB",
+        "ID": "ASTMA106GrB",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:E-75%2C%20ISO%2011961%2FAPI%205D%2F7",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:E75",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2595,14 +3442,25 @@
         ]
       },
       "data": {
-        "Name": "E-75, ISO 11961/API 5D/7",
-        "ID": "E-75%2C%20ISO%2011961%2FAPI%205D%2F7",
-        "Code": "E-75, ISO 11961/API 5D/7",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "E-75",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11961",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5D/7",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'E-75' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "E75",
+        "ID": "E75",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:G-105%2C%20ISO%2011961%2FAPI%205D%2F7",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:G105",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2621,14 +3479,25 @@
         ]
       },
       "data": {
-        "Name": "G-105, ISO 11961/API 5D/7",
-        "ID": "G-105%2C%20ISO%2011961%2FAPI%205D%2F7",
-        "Code": "G-105, ISO 11961/API 5D/7",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "G-105",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11961",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5D/7",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'G-105' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "G105",
+        "ID": "G105",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:1340%20Gr55%2C%20AISI%2F%20ASTM%20%20A29",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:1340Gr55",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2647,14 +3516,21 @@
         ]
       },
       "data": {
-        "Name": "1340 Gr55, AISI/ ASTM  A29",
-        "ID": "1340%20Gr55%2C%20AISI%2F%20ASTM%20%20A29",
-        "Code": "1340 Gr55, AISI/ ASTM  A29",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "1340 Gr55",
+        "NameAlias": [
+          {
+            "AliasName": "AISI/ ASTM  A29",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ASTM:"
+          }
+        ],
+        "Description": "'1340 Gr55' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "1340Gr55",
+        "ID": "1340Gr55",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:15-15LC%20Gr110%2C%20API%207%20%28Non-Mag%20SS%29%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:1515LCGr110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2673,14 +3549,21 @@
         ]
       },
       "data": {
-        "Name": "15-15LC Gr110, API 7 (Non-Mag SS) Custom",
-        "ID": "15-15LC%20Gr110%2C%20API%207%20%28Non-Mag%20SS%29%20Custom",
-        "Code": "15-15LC Gr110, API 7 (Non-Mag SS) Custom",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "15-15LC Gr110",
+        "NameAlias": [
+          {
+            "AliasName": "API 7 (Non-Mag SS) Custom",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'15-15LC Gr110' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "1515LCGr110",
+        "ID": "1515LCGr110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:4145%20Gr110%2C%20AISI%2F%20ASTM%20%20A29",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:4145Gr110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2699,14 +3582,21 @@
         ]
       },
       "data": {
-        "Name": "4145 Gr110, AISI/ ASTM  A29",
-        "ID": "4145%20Gr110%2C%20AISI%2F%20ASTM%20%20A29",
-        "Code": "4145 Gr110, AISI/ ASTM  A29",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "4145 Gr110",
+        "NameAlias": [
+          {
+            "AliasName": "AISI/ ASTM  A29",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ASTM:"
+          }
+        ],
+        "Description": "'4145 Gr110' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "4145Gr110",
+        "ID": "4145Gr110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:M65%2C%20ISO%2011960%2FAPI%205CT",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:M65",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2725,14 +3615,25 @@
         ]
       },
       "data": {
-        "Name": "M65, ISO 11960/API 5CT",
-        "ID": "M65%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "M65, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "M65",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 11960",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5CT",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'M65' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "M65",
+        "ID": "M65",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:Coil%20X52C%2C%20API%205CP",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:CoilX52C",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2751,14 +3652,21 @@
         ]
       },
       "data": {
-        "Name": "Coil X52C, API 5CP",
-        "ID": "Coil%20X52C%2C%20API%205CP",
-        "Code": "Coil X52C, API 5CP",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Coil X52C",
+        "NameAlias": [
+          {
+            "AliasName": "API 5CP",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'Coil X52C' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "CoilX52C",
+        "ID": "CoilX52C",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L320%20or%20X46%2C%20ISO%203183%2FAPI%205L",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:L320",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2777,14 +3685,29 @@
         ]
       },
       "data": {
-        "Name": "L320 or X46, ISO 3183/API 5L",
-        "ID": "L320%20or%20X46%2C%20ISO%203183%2FAPI%205L",
-        "Code": "L320 or X46, ISO 3183/API 5L",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "L320",
+        "NameAlias": [
+          {
+            "AliasName": "X46",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          },
+          {
+            "AliasName": "ISO 3183",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          },
+          {
+            "AliasName": "API 5L",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:API:"
+          }
+        ],
+        "Description": "'L320' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "L320",
+        "ID": "L320",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS-1%20CS",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS1CS",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2804,13 +3727,14 @@
       },
       "data": {
         "Name": "WS-1 CS",
-        "ID": "WS-1%20CS",
-        "Code": "WS-1 CS",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'WS-1 CS' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "WS1CS",
+        "ID": "WS1CS",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS-2%2013Cr",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS213Cr",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2830,13 +3754,14 @@
       },
       "data": {
         "Name": "WS-2 13Cr",
-        "ID": "WS-2%2013Cr",
-        "Code": "WS-2 13Cr",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'WS-2 13Cr' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "WS213Cr",
+        "ID": "WS213Cr",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS-3%209Cr1Mo",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS39Cr1Mo",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2856,13 +3781,14 @@
       },
       "data": {
         "Name": "WS-3 9Cr1Mo",
-        "ID": "WS-3%209Cr1Mo",
-        "Code": "WS-3 9Cr1Mo",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'WS-3 9Cr1Mo' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "WS39Cr1Mo",
+        "ID": "WS39Cr1Mo",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS-4%20SST",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS4SST",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2882,13 +3808,14 @@
       },
       "data": {
         "Name": "WS-4 SST",
-        "ID": "WS-4%20SST",
-        "Code": "WS-4 SST",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'WS-4 SST' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "WS4SST",
+        "ID": "WS4SST",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS-5%20718",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS5718",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2908,13 +3835,14 @@
       },
       "data": {
         "Name": "WS-5 718",
-        "ID": "WS-5%20718",
-        "Code": "WS-5 718",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'WS-5 718' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "WS5718",
+        "ID": "WS5718",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS-6%20925",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS6925",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2934,13 +3862,14 @@
       },
       "data": {
         "Name": "WS-6 925",
-        "ID": "WS-6%20925",
-        "Code": "WS-6 925",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'WS-6 925' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "WS6925",
+        "ID": "WS6925",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS-7%2017-4%20PH",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS7174PH",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2960,13 +3889,14 @@
       },
       "data": {
         "Name": "WS-7 17-4 PH",
-        "ID": "WS-7%2017-4%20PH",
-        "Code": "WS-7 17-4 PH",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'WS-7 17-4 PH' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "WS7174PH",
+        "ID": "WS7174PH",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS-8%204140",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS84140",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -2986,13 +3916,14 @@
       },
       "data": {
         "Name": "WS-8 4140",
-        "ID": "WS-8%204140",
-        "Code": "WS-8 4140",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'WS-8 4140' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "WS84140",
+        "ID": "WS84140",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS-9%2042Cr4Mo",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:WS942Cr4Mo",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -3012,13 +3943,14 @@
       },
       "data": {
         "Name": "WS-9 42Cr4Mo",
-        "ID": "WS-9%2042Cr4Mo",
-        "Code": "WS-9 42Cr4Mo",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'WS-9 42Cr4Mo' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "WS942Cr4Mo",
+        "ID": "WS942Cr4Mo",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM%202731-125%20%28CRA%20Alloy%2028-125%2027Cr31Ni4Mo%29",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM2731125",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -3037,14 +3969,21 @@
         ]
       },
       "data": {
-        "Name": "SM 2731-125 (CRA Alloy 28-125 27Cr31Ni4Mo)",
-        "ID": "SM%202731-125%20%28CRA%20Alloy%2028-125%2027Cr31Ni4Mo%29",
-        "Code": "SM 2731-125 (CRA Alloy 28-125 27Cr31Ni4Mo)",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "SM 2731-125",
+        "NameAlias": [
+          {
+            "AliasName": "CRA Alloy 28-125 27Cr31Ni4Mo",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
+          }
+        ],
+        "Description": "'SM 2731-125' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "SM2731125",
+        "ID": "SM2731125",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:V-150",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:V150",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -3064,13 +4003,14 @@
       },
       "data": {
         "Name": "V-150",
-        "ID": "V-150",
-        "Code": "V-150",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'V-150' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "V150",
+        "ID": "V150",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:UD-165",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:UD165",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -3090,13 +4030,14 @@
       },
       "data": {
         "Name": "UD-165",
-        "ID": "UD-165",
-        "Code": "UD-165",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'UD-165' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "UD165",
+        "ID": "UD165",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM-110XS%2C%20ISO%2013679:%20CALIV",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM110XS",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -3115,14 +4056,21 @@
         ]
       },
       "data": {
-        "Name": "SM-110XS, ISO 13679: CALIV",
-        "ID": "SM-110XS%2C%20ISO%2013679",
-        "Code": "SM-110XS, ISO 13679: CALIV",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "SM-110XS",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13679: CALIV",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'SM-110XS' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "SM110XS",
+        "ID": "SM110XS",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM-130CY%2C%20ISO%2013679:%20CALIV",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM130CY",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -3141,10 +4089,17 @@
         ]
       },
       "data": {
-        "Name": "SM-130CY, ISO 13679: CALIV",
-        "ID": "SM-130CY%2C%20ISO%2013679",
-        "Code": "SM-130CY, ISO 13679: CALIV",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "SM-130CY",
+        "NameAlias": [
+          {
+            "AliasName": "ISO 13679: CALIV",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO:"
+          }
+        ],
+        "Description": "'SM-130CY' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "SM130CY",
+        "ID": "SM130CY",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
@@ -3168,13 +4123,14 @@
       },
       "data": {
         "Name": "VM110SS",
-        "ID": "VM110SS",
+        "Description": "'VM110SS' Required Grade for tubing Component - as defined from international industry members",
         "Code": "VM110SS",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "VM110SS",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM%20125-TT",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:SM125TT",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -3194,9 +4150,10 @@
       },
       "data": {
         "Name": "SM 125-TT",
-        "ID": "SM%20125-TT",
-        "Code": "SM 125-TT",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'SM 125-TT' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "SM125TT",
+        "ID": "SM125TT",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
@@ -3220,13 +4177,14 @@
       },
       "data": {
         "Name": "VM95SS",
-        "ID": "VM95SS",
+        "Description": "'VM95SS' Required Grade for tubing Component - as defined from international industry members",
         "Code": "VM95SS",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "VM95SS",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:4140-110",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:4140110",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -3246,13 +4204,14 @@
       },
       "data": {
         "Name": "4140-110",
-        "ID": "4140-110",
-        "Code": "4140-110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'4140-110' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "4140110",
+        "ID": "4140110",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:VM140-CY",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:VM140CY",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -3272,13 +4231,14 @@
       },
       "data": {
         "Name": "VM140-CY",
-        "ID": "VM140-CY",
-        "Code": "VM140-CY",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'VM140-CY' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "VM140CY",
+        "ID": "VM140CY",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:VM125%20HC",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:VM125HC",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -3298,13 +4258,14 @@
       },
       "data": {
         "Name": "VM125 HC",
-        "ID": "VM125%20HC",
-        "Code": "VM125 HC",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'VM125 HC' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "VM125HC",
+        "ID": "VM125HC",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:EX-80",
+      "id": "{{NAMESPACE}}:reference-data--TubularComponentGrade:EX80",
       "kind": "osdu:wks:reference-data--TubularComponentGrade:1.0.0",
       "acl": {
         "owners": [
@@ -3324,9 +4285,10 @@
       },
       "data": {
         "Name": "EX-80",
-        "ID": "EX-80",
-        "Code": "EX-80",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'EX-80' Required Grade for tubing Component - as defined from international industry members",
+        "Code": "EX80",
+        "ID": "EX80",
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
       }
     }
   ]
