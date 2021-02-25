@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--AgreementType:License",
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:AgencyTrust",
       "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
       "acl": {
         "owners": [
@@ -21,14 +21,21 @@
         ]
       },
       "data": {
-        "Name": "License",
-        "Code": "License",
-        "ID": "License",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 75ff303f."
+        "Name": "Agency Trust",
+        "NameAlias": [
+          {
+            "AliasName": "Agency & Trust Agreement"
+          }
+        ],
+        "Description": "Broker company holds beneficial interest in an agreement acquired for Beneficiary until transfer occurs to Beneficiary.",
+        "Code": "AgencyTrust",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "AgencyTrust",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--AgreementType:Purchase",
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:AmendingWorkingInterestClarification",
       "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
       "acl": {
         "owners": [
@@ -47,14 +54,21 @@
         ]
       },
       "data": {
-        "Name": "Purchase",
-        "Code": "Purchase",
-        "ID": "Purchase",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 75ff303f."
+        "Name": "Amending Working Interest Clarification",
+        "NameAlias": [
+          {
+            "AliasName": "Amending Working Interest Clarification Agreement"
+          }
+        ],
+        "Description": "Used to clarify working interests when the chain of title interests in an agreement (e.g. JOA) cannot be accurately determined.",
+        "Code": "AmendingWorkingInterestClarification",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "AmendingWorkingInterestClarification",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--AgreementType:Trade",
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:AssetSalePurchase",
       "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
       "acl": {
         "owners": [
@@ -73,14 +87,25 @@
         ]
       },
       "data": {
-        "Name": "Trade",
-        "Code": "Trade",
-        "ID": "Trade",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 75ff303f."
+        "Name": "Asset Sale and Purchase",
+        "NameAlias": [
+          {
+            "AliasName": "Asset Sale and Purchase Agreement"
+          },
+          {
+            "AliasName": "APSA"
+          }
+        ],
+        "Description": "An assignment of all or part of a person's interest in a granting instrument relating to an oil or gas concession or part thereof. It is typically used with respect to projects that are in the development and production stage.",
+        "Code": "AssetSalePurchase",
+        "AttributionAuthority": "AIPN",
+        "AttributionPublication": "https://www.aipn.org/model-contracts/",
+        "ID": "AssetSalePurchase",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--AgreementType:NDA",
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:PurchaseAndSale",
       "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
       "acl": {
         "owners": [
@@ -99,10 +124,2414 @@
         ]
       },
       "data": {
-        "Name": "Non-disclosure",
-        "Code": "NDA",
-        "ID": "NDA",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 75ff303f."
+        "Name": "Purchase and Sale",
+        "NameAlias": [
+          {
+            "AliasName": "Purchase and Sale Agreement"
+          },
+          {
+            "AliasName": "PSA"
+          }
+        ],
+        "Description": "The primary legal contract by which companies exchange oil and gas assets (including stock in an oil and gas business entity) for cash, debt, stock, or other assets.",
+        "Code": "PurchaseAndSale",
+        "AttributionAuthority": "Wikipedia",
+        "AttributionPublication": "https://en.wikipedia.org/wiki/Purchase_and_sale_agreement",
+        "ID": "PurchaseAndSale",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:AssignmentNovation",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Assignment Novation",
+        "NameAlias": [
+          {
+            "AliasName": "Assignment and Novation Agreement"
+          },
+          {
+            "AliasName": "A&N"
+          }
+        ],
+        "Description": "A party (assignor) assigns all or a portion of its interest, rights and obligations under an agreement to another party (assignee). The remaining parties (commonly referred to as 'third parties') agree to recognize the assignee in place of the assignor and are required to execute the A&N Agreement.",
+        "Code": "AssignmentNovation",
+        "AttributionAuthority": "CAPLA",
+        "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
+        "ID": "AssignmentNovation",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:AssignmentNovationAmending",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Assignment Novation Amending",
+        "NameAlias": [
+          {
+            "AliasName": "Assignment and Novation and Amending Agreement"
+          }
+        ],
+        "Description": "Assigns and novates the interest of the Assignor to the Assignee with all other partners (Third Parties) consenting to the disposition of Assignor's interest to Assignee. Third Party(s) are signatories to this agreement.",
+        "Code": "AssignmentNovationAmending",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "AssignmentNovationAmending",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:CommonStreamOperating",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Common Stream Operating",
+        "NameAlias": [
+          {
+            "AliasName": "Common Stream Operating Agreement"
+          }
+        ],
+        "Description": "An agreement to support the role of a Common Stream Operator in managing the Product Owner's interest in the streams feeding into and through a production facility like a gas plant.",
+        "Code": "CommonStreamOperating",
+        "AttributionAuthority": "PJVA",
+        "AttributionPublication": "https://pjva.ca/agreements/summaries/commonstream.php",
+        "ID": "CommonStreamOperating",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:Concession",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Concession",
+        "NameAlias": [
+          {
+            "AliasName": "Concession Agreement"
+          }
+        ],
+        "Description": "A contract that gives a company the right to operate a specific business within a government's jurisdiction or on another firm's property, subject to particular terms.",
+        "Code": "Concession",
+        "AttributionAuthority": "Investopedia",
+        "AttributionPublication": "https://www.investopedia.com/terms/c/concessionagreement.asp",
+        "ID": "Concession",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:ConfidentialDisclosure",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Confidential Disclosure",
+        "NameAlias": [
+          {
+            "AliasName": "Confidential Disclosure Agreement",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:CDA:"
+          }
+        ],
+        "Description": "A legal contract or part of a contract between at least two parties that outlines confidential material, knowledge, or information that the parties wish to share with one another for certain purposes, but wish to restrict access to.",
+        "Code": "ConfidentialDisclosure",
+        "AttributionAuthority": "Wikipedia",
+        "AttributionPublication": "https://en.wikipedia.org/wiki/Non-disclosure_agreement",
+        "ID": "ConfidentialDisclosure",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:Confidentiality",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Confidentiality",
+        "NameAlias": [
+          {
+            "AliasName": "Confidentiality Agreement"
+          }
+        ],
+        "Description": "A contract through which the parties agree not to disclose information covered by the agreement.",
+        "Code": "Confidentiality",
+        "AttributionAuthority": "AIPN",
+        "AttributionPublication": "https://www.aipn.org/model-contracts/",
+        "ID": "Confidentiality",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:ConstructionOwnershipOperating",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Construction, Ownership Operating",
+        "NameAlias": [
+          {
+            "AliasName": "Construction, Ownership & Operating Agreement",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:COO:"
+          }
+        ],
+        "Description": "An agreement that provides for the construction, ownership, and operation of a broad range of facilities.",
+        "Code": "ConstructionOwnershipOperating",
+        "AttributionAuthority": "PJVA",
+        "AttributionPublication": "https://pjva.ca/agreements/summaries/coo.php",
+        "ID": "ConstructionOwnershipOperating",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:ConsultantBusinessDevelopment",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Consultant Business Development",
+        "NameAlias": [
+          {
+            "AliasName": "Consultant Agreement for Business Development"
+          }
+        ],
+        "Description": "An agreement covering advisory services for business development, often in a region where the operator is not familiar with the local legislation and business practices.",
+        "Code": "ConsultantBusinessDevelopment",
+        "AttributionAuthority": "AIPN",
+        "AttributionPublication": "https://www.aipn.org/model-contracts/",
+        "ID": "ConsultantBusinessDevelopment",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:ContractWellOperating",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Contract Well Operating",
+        "NameAlias": [
+          {
+            "AliasName": "Contract Well Operating Agreement"
+          }
+        ],
+        "Description": "A contract between a party who has a few producing wells in an area with an operator who is very active in the same area.",
+        "Code": "ContractWellOperating",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "ContractWellOperating",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:CrossconveyedPooling",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cross-conveyed Pooling",
+        "NameAlias": [
+          {
+            "AliasName": "Cross-conveyed Pooling Agreement"
+          }
+        ],
+        "Description": "An agreement to combine land to complete a spacing unit for drilling and production whereby each party assigns an interest in its portion of the DSU to the other party.",
+        "Code": "CrossconveyedPooling",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "CrossconveyedPooling",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:DataExchange",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Data Exchange",
+        "NameAlias": [
+          {
+            "AliasName": "Data Exchange Agreement"
+          }
+        ],
+        "Description": "An agreement for the exchanges of seismic and well data, including provisions for use and protection of cores/samples. [It may]...provide for partner and NOC rights, and transfer provisions for data following farm-in/outs.",
+        "Code": "DataExchange",
+        "AttributionAuthority": "AIPN",
+        "AttributionPublication": "https://www.aipn.org/model-contracts/",
+        "ID": "DataExchange",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:DataLicence",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Master Data License",
+        "NameAlias": [
+          {
+            "AliasName": "Master Data License Agreement"
+          },
+          {
+            "AliasName": "MLA"
+          },
+          {
+            "AliasName": "Data License"
+          }
+        ],
+        "Description": "A non-exclusive License to use the Data solely for the purposes of the Licensee's own business operations and not for any other purpose and not for or on behalf of any third party.",
+        "Code": "DataLicence",
+        "AttributionAuthority": "CSEG",
+        "AttributionPublication": "https://cseg.ca/resources/mla",
+        "ID": "DataLicence",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:DataPurchase",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Data Purchase",
+        "NameAlias": [
+          {
+            "AliasName": "Data Purchase Agreement"
+          }
+        ],
+        "Description": "A type of purchase and sale agreement for data (such as related to wells) in which the buyer is granted non-exclusive use of data delivered by the seller.",
+        "Code": "DataPurchase",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "DataPurchase",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:DataRoom",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Data Room",
+        "NameAlias": [
+          {
+            "AliasName": "Data Room Agreement"
+          }
+        ],
+        "Description": "A company offering an asset for sale grants to potential buyers access to the relevant data subject to terms including confidentiality and time. The data may not be copied or removed from the premises of the offering company.",
+        "Code": "DataRoom",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "DataRoom",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:DataSubscription",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Data Subscription",
+        "NameAlias": [
+          {
+            "AliasName": "Data Subscription"
+          }
+        ],
+        "Description": "A type of purchase and sale agreement for data (such as related to wells) in which the buyer is granted non-exclusive use of data delivered periodically by subscription.",
+        "Code": "DataSubscription",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "DataSubscription",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:DataTrade",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Data Trade",
+        "NameAlias": [
+          {
+            "AliasName": "Data Trade"
+          },
+          {
+            "AliasName": "Data Swap"
+          }
+        ],
+        "Description": "A type of confidentiality agreement governing the mutual sharing of confidential data between parties.",
+        "Code": "DataTrade",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "DataTrade",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:DataTransfer",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Data Transfer",
+        "NameAlias": [
+          {
+            "AliasName": "Data Transfer Agreement"
+          },
+          {
+            "AliasName": "DTA"
+          }
+        ],
+        "Description": "A type of confidentiality agreement governing the sharing of confidential data.",
+        "Code": "DataTransfer",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "DataTransfer",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:DataUse",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Data Use",
+        "NameAlias": [
+          {
+            "AliasName": "Data Use Agreement"
+          },
+          {
+            "AliasName": "DUA"
+          }
+        ],
+        "Description": "A type of confidentiality agreement governing the sharing of confidential data.",
+        "Code": "DataUse",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "DataUse",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:EmulsionWaterHandling",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Emulsion Water Handling",
+        "NameAlias": [
+          {
+            "AliasName": "Emulsion and Water Handling Agreement"
+          }
+        ],
+        "Description": "An arrangement with a Provider to handle/dispose of emulsions and water from the production of oil/gas from well(s) for a fee.",
+        "Code": "EmulsionWaterHandling",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "EmulsionWaterHandling",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:ExplorationLicense",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Exploration License",
+        "NameAlias": [
+          {
+            "AliasName": "Exploration License"
+          },
+          {
+            "AliasName": "Exploratory tenure agreement"
+          }
+        ],
+        "Description": "A type of tenure agreement whereby a government give private developers certain rights to petroleum and natural gas resources for a period of time and subject to conditions.",
+        "Code": "ExplorationLicense",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "ExplorationLicense",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:ExplorationPermit",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Exploration Permit",
+        "NameAlias": [
+          {
+            "AliasName": "Exploration Permit"
+          },
+          {
+            "AliasName": "Exploratory tenure agreement"
+          }
+        ],
+        "Description": "A type of  tenure agreement whereby a government give private developers certain rights to petroleum and natural gas resources for a period of time and subject to conditions.",
+        "Code": "ExplorationPermit",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "ExplorationPermit",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:Farmin",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Farmin",
+        "NameAlias": [
+          {
+            "AliasName": "Farmin Agreement"
+          },
+          {
+            "AliasName": "FI"
+          }
+        ],
+        "Description": "An arrangement whereby an Operator acquires an interest in a lease owned by another Operator.",
+        "Code": "Farmin",
+        "AttributionAuthority": "CAPLA",
+        "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
+        "ID": "Farmin",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:Farmout",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Farmout",
+        "NameAlias": [
+          {
+            "AliasName": "Farmout Agreement"
+          },
+          {
+            "AliasName": "FO"
+          }
+        ],
+        "Description": "A contract where one party agrees to perform work, usually on the other party's land holdings, in exchange for an interest in those land holdings.",
+        "Code": "Farmout",
+        "AttributionAuthority": "CAPLA",
+        "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
+        "ID": "Farmout",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:GasHandling",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Handling",
+        "NameAlias": [
+          {
+            "AliasName": "Gas Handling Agreement"
+          }
+        ],
+        "Description": "The operator of facility agrees to accept Substances at the Facility Inlet, handle them and deliver Producer Outlet Substances to the Facility Outlet acording to conditions and fees.",
+        "Code": "GasHandling",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "GasHandling",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:GasProcessing",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Processing",
+        "NameAlias": [
+          {
+            "AliasName": "Gas Processing Agreement"
+          }
+        ],
+        "Description": "A contract for processing raw gas at a facility. The facility operator is paid for it services by the owners of the gas. ",
+        "Code": "GasProcessing",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "GasProcessing",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:GasSales",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Sales",
+        "NameAlias": [
+          {
+            "AliasName": "Gas Sales Agreement"
+          },
+          {
+            "AliasName": "GSA"
+          }
+        ],
+        "Description": "An exchange of natural gas at a delivery point for a sum of money. GSAs can also occur along multiple points in the value stream.",
+        "Code": "GasSales",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "GasSales",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:GasStorage",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Storage",
+        "NameAlias": [
+          {
+            "AliasName": "Gas Storage Agreement"
+          }
+        ],
+        "Description": "A gas storage agreement is an exchange of money for the right to store natural gas in a storage facility (typically a depleted salt dome reservoir or water aquifer) over a period of time. It includes payments to the gas storage operator for gas storage services.",
+        "Code": "GasStorage",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "GasStorage",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:GasTransportation",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Transportation",
+        "NameAlias": [
+          {
+            "AliasName": "Gas Transportation Agreement"
+          },
+          {
+            "AliasName": "GTA"
+          }
+        ],
+        "Description": "An exchange of pipeline capacity or pipeline transporting services for money. The transporter will typically charge a tariff.",
+        "Code": "GasTransportation",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "GasTransportation",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:HorizontalWellPooling",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Horizontal Well Pooling",
+        "NameAlias": [
+          {
+            "AliasName": "Horizontal Well Pooling Agreement"
+          }
+        ],
+        "Description": "An an arrangement for common working interests in a drill spacing unit for a single well with no conveyance. A Production Allocation Unit Agreement (PAUA) or Royalty Allocation Agreement (RAA) may be needed.",
+        "Code": "HorizontalWellPooling",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "HorizontalWellPooling",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:InternationalDisputeResolution",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "International Dispute Resolution",
+        "NameAlias": [
+          {
+            "AliasName": "International Dispute Resolution Agreement"
+          }
+        ],
+        "Description": "An enforceable agreement to arbitrate...and a multi-step dispute resolution process that would culminate with arbitration for a binding decision.",
+        "Code": "InternationalDisputeResolution",
+        "AttributionAuthority": "AIPN",
+        "AttributionPublication": "https://www.aipn.org/model-contracts/",
+        "ID": "InternationalDisputeResolution",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:JointOperating",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Joint Operating",
+        "NameAlias": [
+          {
+            "AliasName": "Joint Operating Agreement"
+          },
+          {
+            "AliasName": "JOA"
+          }
+        ],
+        "Description": "A contract between two or more parties which identifies each party's interest percentage, appoints an Operator and states how maintenance and future operations will be conducted on the jointly-held lands.",
+        "Code": "JointOperating",
+        "AttributionAuthority": "CAPLA",
+        "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
+        "ID": "JointOperating",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:JointVentureBusiness",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Joint Venture Business",
+        "NameAlias": [
+          {
+            "AliasName": "Joint Venture Business Agreement"
+          }
+        ],
+        "Description": "A business arrangement among parties to maximize and enhance the value of jointly-owned assets.",
+        "Code": "JointVentureBusiness",
+        "AttributionAuthority": "PJVA",
+        "AttributionPublication": "www.pjva.ca",
+        "ID": "JointVentureBusiness",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:LandLease",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Land Lease",
+        "NameAlias": [
+          {
+            "AliasName": "Land Lease"
+          }
+        ],
+        "Description": "A lease agreement concerned rights to access and use of surface lands.",
+        "Code": "LandLease",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "LandLease",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:LeaseSharing",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lease Sharing",
+        "NameAlias": [
+          {
+            "AliasName": "Lease Sharing Agreement"
+          }
+        ],
+        "Description": "Sharing use of an existing surface lease area to conduct drill, completion, abandonment operations",
+        "Code": "LeaseSharing",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "LeaseSharing",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:Lifting",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lifting",
+        "NameAlias": [
+          {
+            "AliasName": "Lifting Agreement"
+          }
+        ],
+        "Description": "A supplement to the JOA that sets out rights, obligations and procedures frequently used by companies in the international petroleum industry for discrete lifting of liquid petroleum produced under a granting instrument.",
+        "Code": "Lifting",
+        "AttributionAuthority": "AIPN",
+        "AttributionPublication": "https://www.aipn.org/model-contracts/",
+        "ID": "Lifting",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:LNGMasterSales",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LNG Master Sales",
+        "NameAlias": [
+          {
+            "AliasName": "LNG Master Sales Agreement"
+          },
+          {
+            "AliasName": "LNG MSA"
+          }
+        ],
+        "Description": "Used for spot sales of LNG and will accommodate transportation by the Buyer or by the Seller.",
+        "Code": "LNGMasterSales",
+        "AttributionAuthority": "AIPN",
+        "AttributionPublication": "https://www.aipn.org/model-contracts/",
+        "ID": "LNGMasterSales",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:MasterRoadUse",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Master Road Use",
+        "NameAlias": [
+          {
+            "AliasName": "Master Road Use Agreement"
+          }
+        ],
+        "Description": "Grants right to Grantee to use roads owned by the Grantor. ",
+        "Code": "MasterRoadUse",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "MasterRoadUse",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:MasterService",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Master Service",
+        "NameAlias": [
+          {
+            "AliasName": "Master Service Agreement"
+          },
+          {
+            "AliasName": "MSA"
+          },
+          {
+            "AliasName": "Framework Agreement"
+          }
+        ],
+        "Description": "A contract... in which the parties agree to most of the terms that will govern future transactions or future agreements. A master agreement permits the parties to quickly enact future transactions or agreements, negotiating only the points specific to the new transactions. ",
+        "Code": "MasterService",
+        "AttributionAuthority": "Wikipedia",
+        "AttributionPublication": "https://en.wikipedia.org/wiki/Master_service_agreement",
+        "ID": "MasterService",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:MemorandumOfUnderstanding",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Memorandum of Understanding",
+        "NameAlias": [
+          {
+            "AliasName": "Memorandum of Understanding"
+          },
+          {
+            "AliasName": "MOU"
+          }
+        ],
+        "Description": "A type of agreement between two or more parties, indicating an intended common line of action.",
+        "Code": "MemorandumOfUnderstanding",
+        "AttributionAuthority": "PPDM Members",
+        "AttributionPublication": "https://en.wikipedia.org/wiki/Memorandum_of_understanding",
+        "ID": "MemorandumOfUnderstanding",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:MineralLease",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mineral Lease",
+        "NameAlias": [
+          {
+            "AliasName": "Mineral Lease"
+          }
+        ],
+        "Description": "An instrument which sets out the terms by which one party leases the right to explore and produce certain minerals within a specific tract or tracts of land.",
+        "Code": "MineralLease",
+        "AttributionAuthority": "CAPLA",
+        "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
+        "ID": "MineralLease",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:NaturalGasLease",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Natural Lease",
+        "NameAlias": [
+          {
+            "AliasName": "Natural Gas Lease"
+          }
+        ],
+        "Description": "Tenure agreements with a governnment or private mineral right owners (Lessor) give private developers (Lessee) rights to natural gas resources. The agreement is for a period of time (term, usually renewable) and requires exploration or development, and payment of rents and royalties.",
+        "Code": "NaturalGasLease",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "NaturalGasLease",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:NonCrossconveyedPoolingAgreement",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Non Cross-conveyed Pooling",
+        "NameAlias": [
+          {
+            "AliasName": "Non Cross-conveyed Pooling Agreement"
+          }
+        ],
+        "Description": "An agreement to combine land to complete a spacing unit for the drilling and production of petroleum without the ownership of those rights changing in any way. ",
+        "Code": "NonCrossconveyedPoolingAgreement",
+        "AttributionAuthority": "CAPLA",
+        "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
+        "ID": "NonCrossconveyedPoolingAgreement",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:NonDisclosure",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Non-Disclosure",
+        "NameAlias": [
+          {
+            "AliasName": "Non-Disclosure Agreement"
+          },
+          {
+            "AliasName": "NDA"
+          }
+        ],
+        "Description": "A legal contract or part of a contract between at least two parties that outlines confidential material, knowledge, or information that the parties wish to share with one another for certain purposes, but wish to restrict access to.",
+        "Code": "NonDisclosure",
+        "AttributionAuthority": "PPDM Members",
+        "AttributionPublication": "https://en.wikipedia.org/wiki/Non-disclosure_agreement",
+        "ID": "NonDisclosure",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:NoticeOfAssignment",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Notice of Assignment",
+        "NameAlias": [
+          {
+            "AliasName": "Notice of Assignment"
+          },
+          {
+            "AliasName": "NOA"
+          }
+        ],
+        "Description": "A notice issued by two or more parties where a party assigns all or a portion of its interest, rights and obligations to another party (assignee). The third parties are required to accept such assignment and do not execute the agreement.",
+        "Code": "NoticeOfAssignment",
+        "AttributionAuthority": "CAPLA",
+        "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
+        "ID": "NoticeOfAssignment",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:Option",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Option",
+        "NameAlias": [
+          {
+            "AliasName": "Option Agreement"
+          }
+        ],
+        "Description": "A legal contract between two parties whereby, in exchange for a fee, one of the parties has the right but not the obligation to buy or sell a specified item at a specified price, at a specified date. ",
+        "Code": "Option",
+        "AttributionAuthority": "CAPLA",
+        "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
+        "ID": "Option",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:PadSiteSharing",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pad Site Sharing",
+        "NameAlias": [
+          {
+            "AliasName": "Pad Site Sharing Agreement"
+          }
+        ],
+        "Description": "An arrangement to share well pads where wells and facilities are not held in common interests, usually to mitigate the environmental footprint and to optimize operating efficiencies.",
+        "Code": "PadSiteSharing",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "PadSiteSharing",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:PetroleumNaturalGasLease",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Petroleum Natural Gas Lease",
+        "NameAlias": [
+          {
+            "AliasName": "Petroleum & Natural Gas Lease"
+          }
+        ],
+        "Description": "Tenure agreements with a governnment or private mineral right owners (Lessor) give private developers (Lessee) rights to natural gas resources. The agreement is for a period of time (term, usually renewable) and requires exploration or development, and payment of rents and royalties.",
+        "Code": "PetroleumNaturalGasLease",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "PetroleumNaturalGasLease",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:Pooling",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pooling",
+        "NameAlias": [
+          {
+            "AliasName": "Pooling Agreement"
+          }
+        ],
+        "Description": "Brings together two or more oil and gas leases covering separately-owned land. ",
+        "Code": "Pooling",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Pooling",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:ProductionAdministration",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Production Administration",
+        "NameAlias": [
+          {
+            "AliasName": "Production Administration Agreement"
+          }
+        ],
+        "Description": "An agreement to allow one company to do the Production Accounting for another company.",
+        "Code": "ProductionAdministration",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "ProductionAdministration",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:ProductionSharing",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Production Sharing",
+        "NameAlias": [
+          {
+            "AliasName": "Production Sharing Contract"
+          },
+          {
+            "AliasName": "PSC"
+          }
+        ],
+        "Description": "An agreement between an operator and a government or government agency on how to allocate production.",
+        "Code": "ProductionSharing",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "ProductionSharing",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:ProprietaryInformation",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Proprietary Information",
+        "NameAlias": [
+          {
+            "AliasName": "Proprietary Information Agreement"
+          },
+          {
+            "AliasName": "PIA"
+          }
+        ],
+        "Description": "A legal contract or part of a contract between at least two parties that outlines confidential material, knowledge, or information that the parties wish to share with one another for certain purposes, but wish to restrict access to.",
+        "Code": "ProprietaryInformation",
+        "AttributionAuthority": "Wikipedia",
+        "AttributionPublication": "https://en.wikipedia.org/wiki/Non-disclosure_agreement",
+        "ID": "ProprietaryInformation",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:RoyaltyAllocationLeaseAmending",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Royalty Allocation Lease Amending",
+        "NameAlias": [
+          {
+            "AliasName": "Royalty Allocation Lease Amending Agreement"
+          }
+        ],
+        "Description": "An agreement to divide the production from a particular well among the mineral leases in which it resides. ",
+        "Code": "RoyaltyAllocationLeaseAmending",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "RoyaltyAllocationLeaseAmending",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:SalesPurchase",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sales Purchase",
+        "NameAlias": [
+          {
+            "AliasName": "Sales and Purchase Agreement"
+          },
+          {
+            "AliasName": "SPA"
+          }
+        ],
+        "Description": "A legal contract between two parties that obligates a transaction between a buyer and a seller... The agreement finalizes the terms and conditions of the sale.",
+        "Code": "SalesPurchase",
+        "AttributionAuthority": "Investopedia",
+        "AttributionPublication": "https://www.investopedia.com/terms/s/salesandpurchase.asp",
+        "ID": "SalesPurchase",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:Secondment",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Secondment",
+        "NameAlias": [
+          {
+            "AliasName": "Secondment Agreement"
+          }
+        ],
+        "Description": "An attachment to the JOA that sets out rights, obligations and procedures frequently used by companies in the international petroleum industry for non-operating parties to second persons with special expertise to the operator, and to charge the joint account for such secondment.",
+        "Code": "Secondment",
+        "AttributionAuthority": "AIPN",
+        "AttributionPublication": "https://www.aipn.org/model-contracts/",
+        "ID": "Secondment",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:SeismicOption",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Seismic Option",
+        "NameAlias": [
+          {
+            "AliasName": "Seismic Option Agreement"
+          }
+        ],
+        "Description": "Seismic option agreements result from a party obtaining the right to purchase oil and gas interests, conditioned upon the results of a new seismic survey and/or evaluation of existing seismic. Sometimes a cash consideration must be paid for the option.",
+        "Code": "SeismicOption",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "SeismicOption",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:Service",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Service",
+        "NameAlias": [
+          {
+            "AliasName": "Service Agreement"
+          }
+        ],
+        "Description": "An agreement covering the provision of services such as advice, information, analysis, maintenance or specialized capability.",
+        "Code": "Service",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Service",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:SharedRightWay",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Shared Right Way",
+        "NameAlias": [
+          {
+            "AliasName": "Shared Right of Way Agreement"
+          }
+        ],
+        "Description": "Provides shared access to a pipeline right of way to conduct operations",
+        "Code": "SharedRightWay",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "SharedRightWay",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:SiteSurfaceLease",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Site Surface Lease",
+        "NameAlias": [
+          {
+            "AliasName": "Site (Surface) Lease Agreement"
+          }
+        ],
+        "Description": "Surface owner (Lessor) grants Lessee access to lands required (outlined in red on an attached survey plan) for the purpose of operations",
+        "Code": "SiteSurfaceLease",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "SiteSurfaceLease",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:StandAloneRoadUse",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stand Alone Road Use",
+        "NameAlias": [
+          {
+            "AliasName": "Stand Alone Road Use Agreement"
+          }
+        ],
+        "Description": "Grants the exclusive right to use all or a portion of Grantor's road as specified.",
+        "Code": "StandAloneRoadUse",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "StandAloneRoadUse",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:StudyBidGroup",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Study and Bid Group",
+        "NameAlias": [
+          {
+            "AliasName": "Study and Bid Group Agreement"
+          }
+        ],
+        "Description": "Used by parties that wish to agree to do a study and form a bidding group for the purpose of jointly making a bid for a license or contract in response to the opening of a bidding round.",
+        "Code": "StudyBidGroup",
+        "AttributionAuthority": "AIPN",
+        "AttributionPublication": "https://www.aipn.org/model-contracts/",
+        "ID": "StudyBidGroup",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:MasterRoadUse",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Master Road Use",
+        "NameAlias": [
+          {
+            "AliasName": "Master Road Use Agreement"
+          },
+          {
+            "AliasName": "MRUA"
+          }
+        ],
+        "Description": "The consent given by one company to allow another company access to drive on its roads for the purpose of drilling a well, constructing a pipeline, etc. ",
+        "Code": "MasterRoadUse",
+        "AttributionAuthority": "CAPLA",
+        "AttributionPublication": "https://caplacanada.org/",
+        "ID": "MasterRoadUse",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:TieIn",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tie-In",
+        "NameAlias": [
+          {
+            "AliasName": "Tie-In Agreement"
+          }
+        ],
+        "Description": "Addresses the activities associated with the connection of a production source, such as a well, to a third party facility. ",
+        "Code": "TieIn",
+        "AttributionAuthority": "CAPLA",
+        "AttributionPublication": "https://caplacanada.org/resources/resource-materials/contract",
+        "ID": "TieIn",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:TrustAgreement",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Trust Agreement",
+        "NameAlias": [
+          {
+            "AliasName": "Trust Agreement"
+          }
+        ],
+        "Description": "A trust is a right to hold the interest by one party for the benefit of another party. ",
+        "Code": "TrustAgreement",
+        "AttributionAuthority": "CAPLA",
+        "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
+        "ID": "TrustAgreement",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:UnconventionalResourcesOperating",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unconventional Resources Operating",
+        "NameAlias": [
+          {
+            "AliasName": "Unconventional Resources Operating Agreement"
+          }
+        ],
+        "Description": "An operating agreement covering joint operations in shale oil and gas, tight oil and gas, coalbed methane, and any other unconventional production methodologies involving wellbore operations.",
+        "Code": "UnconventionalResourcesOperating",
+        "AttributionAuthority": "AIPN",
+        "AttributionPublication": "https://www.aipn.org/model-contracts/",
+        "ID": "UnconventionalResourcesOperating",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:UnitAccountingProcedure",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unit Accounting Procedure",
+        "NameAlias": [
+          {
+            "AliasName": "Unit Accounting Procedure"
+          }
+        ],
+        "Description": "An agreement, usually part of an overall joint operating agreement, on the rights of a Non-Operator to obtain Joint Account information from the Operator [including]...the audit procedures [and]...the direct charges the Operator may make to the Joint Account.",
+        "Code": "UnitAccountingProcedure",
+        "AttributionAuthority": "AIPN",
+        "AttributionPublication": "https://www.aipn.org/model-contracts/",
+        "ID": "UnitAccountingProcedure",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:UnitOperating",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unit Operating",
+        "NameAlias": [
+          {
+            "AliasName": "Unit Operating Agreement"
+          },
+          {
+            "AliasName": "UOA"
+          }
+        ],
+        "Description": "An agreement made between the working-interest owners and the Unit Operator providing for the apportionment of costs and liabilities incurred in conducting operations and...such other rights and obligations as they deem appropriate. ",
+        "Code": "UnitOperating",
+        "AttributionAuthority": "BSEE",
+        "AttributionPublication": "https://www.bsee.gov/sites/bsee.gov/files/research-guidance-manuals-or-best-practices/safety/model-unit-agreement-for-exploration.pdf",
+        "ID": "UnitOperating",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:UnitizationUnitOperating",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unitization and Operating",
+        "NameAlias": [
+          {
+            "AliasName": "Unitization and Unit Operating Agreement"
+          },
+          {
+            "AliasName": "UUOA"
+          }
+        ],
+        "Description": "Unitization conditions and unit operating conditions addressed in one agreement.",
+        "Code": "UnitizationUnitOperating",
+        "AttributionAuthority": "AIPN",
+        "AttributionPublication": "https://www.aipn.org/model-contracts/",
+        "ID": "UnitizationUnitOperating",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:WellboreLiability",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wellbore Liability",
+        "NameAlias": [
+          {
+            "AliasName": "Wellbore Liability Agreement"
+          }
+        ],
+        "Description": "Each Party, proportionate to its Working Interest in the Well, acknowledges and agrees that it is liable and responsible for the Well in accordance with the provisions of the Operating Procedure.",
+        "Code": "WellboreLiability",
+        "AttributionAuthority": "CAPLA",
+        "AttributionPublication": "https://caplacanada.org/",
+        "ID": "WellboreLiability",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AgreementType:InternationalUnitizationUnitOperating",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "International Unitization and Unit Operating",
+        "NameAlias": [
+          {
+            "AliasName": "International Unitization and Unit Operating Agreement"
+          },
+          {
+            "AliasName": "IUUOA"
+          }
+        ],
+        "Description": "An agreement for unitizing two blocks under two separate contracts from the same host government. ",
+        "Code": "InternationalUnitizationUnitOperating",
+        "AttributionAuthority": "AIPN",
+        "AttributionPublication": "https://www.aipn.org/forms/store/ProductFormPublic/unitization-and-unit-operating-agreement-2006",
+        "ID": "InternationalUnitizationUnitOperating",
+        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA fe2b7b74."
       }
     }
   ]

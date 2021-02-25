@@ -1,0 +1,86 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActualIndicatorType:Planned",
+      "kind": "osdu:wks:reference-data--ActualIndicatorType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Planned",
+        "Description": "The described object is in a planning phase",
+        "Code": "Planned",
+        "ID": "Planned",
+        "Source": "Workbook Authoring/ActualIndicatorType.1.0.0.xlsx; commit SHA 6e0f5715."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActualIndicatorType:Concrete",
+      "kind": "osdu:wks:reference-data--ActualIndicatorType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Concrete",
+        "Description": "The described object is in place, delivered and finalized",
+        "Code": "Concrete",
+        "ID": "Concrete",
+        "Source": "Workbook Authoring/ActualIndicatorType.1.0.0.xlsx; commit SHA 6e0f5715."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActualIndicatorType:Prototyped",
+      "kind": "osdu:wks:reference-data--ActualIndicatorType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Prototyped",
+        "Description": "The described object is in delivered but on a testing/prototype version",
+        "Code": "Prototyped",
+        "ID": "Prototyped",
+        "Source": "Workbook Authoring/ActualIndicatorType.1.0.0.xlsx; commit SHA 6e0f5715."
+      }
+    }
+  ]
+}

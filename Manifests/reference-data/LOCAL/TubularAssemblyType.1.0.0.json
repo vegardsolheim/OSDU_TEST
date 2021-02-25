@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA%20C-276-125%2015Cr60Ni16Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CapillaryString",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -21,14 +21,15 @@
         ]
       },
       "data": {
-        "Name": "CRA C-276-125 15Cr60Ni16Mo, ISO 13680",
-        "ID": "CRA%20C-276-125%2015Cr60Ni16Mo%2C%20ISO%2013680",
-        "Code": "CRA C-276-125 15Cr60Ni16Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Capillary String",
+        "Description": "'Capillary String' typed Assembly",
+        "Code": "CapillaryString",
+        "ID": "CapillaryString",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA%20C-276-140%2015Cr60Ni16Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CasingPatch",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -47,1522 +48,20 @@
         ]
       },
       "data": {
-        "Name": "CRA C-276-140 15Cr60Ni16Mo, ISO 13680",
-        "ID": "CRA%20C-276-140%2015Cr60Ni16Mo%2C%20ISO%2013680",
-        "Code": "CRA C-276-140 15Cr60Ni16Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:JFE%20HP1-13Cr-95%20%28Super13Cr4Ni1Mo%29",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "JFE HP1-13Cr-95 (Super13Cr4Ni1Mo)",
-        "ID": "JFE%20HP1-13Cr-95%20%28Super13Cr4Ni1Mo%29",
-        "Code": "JFE HP1-13Cr-95 (Super13Cr4Ni1Mo)",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:JFE%20HP1-13Cr-110%20%28Super13Cr4Ni1Mo%29",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "JFE HP1-13Cr-110 (Super13Cr4Ni1Mo)",
-        "ID": "JFE%20HP1-13Cr-110%20%28Super13Cr4Ni1Mo%29",
-        "Code": "JFE HP1-13Cr-110 (Super13Cr4Ni1Mo)",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM%2013CrM-110%20%28Super13Cr5Ni1Mo%29",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "SM 13CrM-110 (Super13Cr5Ni1Mo)",
-        "ID": "SM%2013CrM-110%20%28Super13Cr5Ni1Mo%29",
-        "Code": "SM 13CrM-110 (Super13Cr5Ni1Mo)",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L360%20or%20X52%2C%20ISO%203183%2FAPI%205L",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "L360 or X52, ISO 3183/API 5L",
-        "ID": "L360%20or%20X52%2C%20ISO%203183%2FAPI%205L",
-        "Code": "L360 or X52, ISO 3183/API 5L",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Coil%20X56C%2C%20API%205CP",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Coil X56C, API 5CP",
-        "ID": "Coil%20X56C%2C%20API%205CP",
-        "Code": "Coil X56C, API 5CP",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM%2013CrS-110%20%28Super13Cr5Ni2Mo%29",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "SM 13CrS-110 (Super13Cr5Ni2Mo)",
-        "ID": "SM%2013CrS-110%20%28Super13Cr5Ni2Mo%29",
-        "Code": "SM 13CrS-110 (Super13Cr5Ni2Mo)",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:JFE%20HP2-13Cr-95%20%28Super13Cr5Ni2Mo%29",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "JFE HP2-13Cr-95 (Super13Cr5Ni2Mo)",
-        "ID": "JFE%20HP2-13Cr-95%20%28Super13Cr5Ni2Mo%29",
-        "Code": "JFE HP2-13Cr-95 (Super13Cr5Ni2Mo)",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:JFE%20HP2-13Cr-110%20%28Super13Cr5Ni2Mo%29",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "JFE HP2-13Cr-110 (Super13Cr5Ni2Mo)",
-        "ID": "JFE%20HP2-13Cr-110%20%28Super13Cr5Ni2Mo%29",
-        "Code": "JFE HP2-13Cr-110 (Super13Cr5Ni2Mo)",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM%2022Cr-125%20%28Dup22Cr5Ni3Mo%29",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "SM 22Cr-125 (Dup22Cr5Ni3Mo)",
-        "ID": "SM%2022Cr-125%20%28Dup22Cr5Ni3Mo%29",
-        "Code": "SM 22Cr-125 (Dup22Cr5Ni3Mo)",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM%2025CrW-125%20%28Dup25Cr7Ni4Mo%29",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "SM 25CrW-125 (Dup25Cr7Ni4Mo)",
-        "ID": "SM%2025CrW-125%20%28Dup25Cr7Ni4Mo%29",
-        "Code": "SM 25CrW-125 (Dup25Cr7Ni4Mo)",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Coil%20X60C%2C%20API%205CP",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Coil X60C, API 5CP",
-        "ID": "Coil%20X60C%2C%20API%205CP",
-        "Code": "Coil X60C, API 5CP",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Coil%20X65C%2C%20API%205CP",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Coil X65C, API 5CP",
-        "ID": "Coil%20X65C%2C%20API%205CP",
-        "Code": "Coil X65C, API 5CP",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L390%20or%20X56%2C%20ISO%203183%2FAPI%205L",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "L390 or X56, ISO 3183/API 5L",
-        "ID": "L390%20or%20X56%2C%20ISO%203183%2FAPI%205L",
-        "Code": "L390 or X56, ISO 3183/API 5L",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:P110%2C%20ISO%2011960%2FAPI%205CT",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "P110, ISO 11960/API 5CT",
-        "ID": "P110%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "P110, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L245%20or%20B%2C%20ISO%203183%2FAPI%205L",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "L245 or B, ISO 3183/API 5L",
-        "ID": "L245%20or%20B%2C%20ISO%203183%2FAPI%205L",
-        "Code": "L245 or B, ISO 3183/API 5L",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L415%20or%20X60%2C%20ISO%203183%2FAPI%205L",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "L415 or X60, ISO 3183/API 5L",
-        "ID": "L415%20or%20X60%2C%20ISO%203183%2FAPI%205L",
-        "Code": "L415 or X60, ISO 3183/API 5L",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L290%20or%20X42%2C%20ISO%203183%2FAPI%205L",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "L290 or X42, ISO 3183/API 5L",
-        "ID": "L290%20or%20X42%2C%20ISO%203183%2FAPI%205L",
-        "Code": "L290 or X42, ISO 3183/API 5L",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:N80%20Type%20Q%2C%20ISO%2011960%2FAPI%205CT",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "N80 Type Q, ISO 11960/API 5CT",
-        "ID": "N80%20Type%20Q%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "N80 Type Q, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L450%20or%20X65%2C%20ISO%203183%2FAPI%205L",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "L450 or X65, ISO 3183/API 5L",
-        "ID": "L450%20or%20X65%2C%20ISO%203183%2FAPI%205L",
-        "Code": "L450 or X65, ISO 3183/API 5L",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L485%20or%20X80%2C%20ISO%203183%2FAPI%205L",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "L485 or X80, ISO 3183/API 5L",
-        "ID": "L485%20or%20X80%2C%20ISO%203183%2FAPI%205L",
-        "Code": "L485 or X80, ISO 3183/API 5L",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Coil%20X70C%2C%20API%205CP",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Coil X70C, API 5CP",
-        "ID": "Coil%20X70C%2C%20API%205CP",
-        "Code": "Coil X70C, API 5CP",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA%20Alloy%2028-125%2027Cr31Ni4Mo%2C%20ISO%2013680",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CRA Alloy 28-125 27Cr31Ni4Mo, ISO 13680",
-        "ID": "CRA%20Alloy%2028-125%2027Cr31Ni4Mo%2C%20ISO%2013680",
-        "Code": "CRA Alloy 28-125 27Cr31Ni4Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM%202535-110%20%282535-110%2025Cr32Ni3Mo%29",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "SM 2535-110 (2535-110 25Cr32Ni3Mo)",
-        "ID": "SM%202535-110%20%282535-110%2025Cr32Ni3Mo%29",
-        "Code": "SM 2535-110 (2535-110 25Cr32Ni3Mo)",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Dup25Cr7Ni3Mo-125%2C%20ISO%2013680",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Dup25Cr7Ni3Mo-125, ISO 13680",
-        "ID": "Dup25Cr7Ni3Mo-125%2C%20ISO%2013680",
-        "Code": "Dup25Cr7Ni3Mo-125, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Dup25Cr7Ni4Mo-110%2C%20ISO%2013680",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Dup25Cr7Ni4Mo-110, ISO 13680",
-        "ID": "Dup25Cr7Ni4Mo-110%2C%20ISO%2013680",
-        "Code": "Dup25Cr7Ni4Mo-110, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Dup25Cr7Ni4Mo-125%2C%20ISO%2013680",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Dup25Cr7Ni4Mo-125, ISO 13680",
-        "ID": "Dup25Cr7Ni4Mo-125%2C%20ISO%2013680",
-        "Code": "Dup25Cr7Ni4Mo-125, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Dup25Cr7Ni4Mo-140%2C%20ISO%2013680",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Dup25Cr7Ni4Mo-140, ISO 13680",
-        "ID": "Dup25Cr7Ni4Mo-140%2C%20ISO%2013680",
-        "Code": "Dup25Cr7Ni4Mo-140, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Dup26Cr6Ni3Mo-110%2C%20ISO%2013680",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Dup26Cr6Ni3Mo-110, ISO 13680",
-        "ID": "Dup26Cr6Ni3Mo-110%2C%20ISO%2013680",
-        "Code": "Dup26Cr6Ni3Mo-110, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:C75%2C%20ISO%2011960%2FAPI%205CT%20Custom",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "C75, ISO 11960/API 5CT Custom",
-        "ID": "C75%2C%20ISO%2011960%2FAPI%205CT%20Custom",
-        "Code": "C75, ISO 11960/API 5CT Custom",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L80%209Cr%2C%20ISO%2011960%2FAPI%205CT",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "L80 9Cr, ISO 11960/API 5CT",
-        "ID": "L80%209Cr%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "L80 9Cr, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Dup26Cr6Ni3Mo-125%2C%20ISO%2013680",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Dup26Cr6Ni3Mo-125, ISO 13680",
-        "ID": "Dup26Cr6Ni3Mo-125%2C%20ISO%2013680",
-        "Code": "Dup26Cr6Ni3Mo-125, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM%202535-125%20%28CRA%202535-125%2025Cr32Ni3Mo%29",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "SM 2535-125 (CRA 2535-125 25Cr32Ni3Mo)",
-        "ID": "SM%202535-125%20%28CRA%202535-125%2025Cr32Ni3Mo%29",
-        "Code": "SM 2535-125 (CRA 2535-125 25Cr32Ni3Mo)",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM%202242-125%20%28CRA%20825-125%2021Cr42Ni3Mo%29",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "SM 2242-125 (CRA 825-125 21Cr42Ni3Mo)",
-        "ID": "SM%202242-125%20%28CRA%20825-125%2021Cr42Ni3Mo%29",
-        "Code": "SM 2242-125 (CRA 825-125 21Cr42Ni3Mo)",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:15-15LC%20Gr100%2C%20API%207%20%28Non-Mag%20SS%29%20Custom",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "15-15LC Gr100, API 7 (Non-Mag SS) Custom",
-        "ID": "15-15LC%20Gr100%2C%20API%207%20%28Non-Mag%20SS%29%20Custom",
-        "Code": "15-15LC Gr100, API 7 (Non-Mag SS) Custom",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:X-95%2C%20ISO%2011961%2FAPI%205D%2F7",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "X-95, ISO 11961/API 5D/7",
-        "ID": "X-95%2C%20ISO%2011961%2FAPI%205D%2F7",
-        "Code": "X-95, ISO 11961/API 5D/7",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:R95%2C%20ISO%2011960%2FAPI%205CT",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "R95, ISO 11960/API 5CT",
-        "ID": "R95%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "R95, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Tool%20Joint-120%2C%20ISO%2011961%2FAPI%205D%2F7",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Tool Joint-120, ISO 11961/API 5D/7",
-        "ID": "Tool%20Joint-120%2C%20ISO%2011961%2FAPI%205D%2F7",
-        "Code": "Tool Joint-120, ISO 11961/API 5D/7",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L485%20or%20X70%2C%20ISO%203183%2FAPI%205L",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "L485 or X70, ISO 3183/API 5L",
-        "ID": "L485%20or%20X70%2C%20ISO%203183%2FAPI%205L",
-        "Code": "L485 or X70, ISO 3183/API 5L",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:C90%2C%20ISO%2011960%2FAPI%205CT",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "C90, ISO 11960/API 5CT",
-        "ID": "C90%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "C90, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:C95%2C%20ISO%2011960%2FAPI%205CT",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "C95, ISO 11960/API 5CT",
-        "ID": "C95%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "C95, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:H40%2C%20ISO%2011960%2FAPI%205CT",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "H40, ISO 11960/API 5CT",
-        "ID": "H40%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "H40, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:J55%2C%20ISO%2011960%2FAPI%205CT",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "J55, ISO 11960/API 5CT",
-        "ID": "J55%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "J55, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:P105%2C%20ISO%2011960%2FAPI%205CT%20Custom",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "P105, ISO 11960/API 5CT Custom",
-        "ID": "P105%2C%20ISO%2011960%2FAPI%205CT%20Custom",
-        "Code": "P105, ISO 11960/API 5CT Custom",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:C105%2C%20ISO%2011960%2FAPI%205CT%20Custom",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "C105, ISO 11960/API 5CT Custom",
-        "ID": "C105%2C%20ISO%2011960%2FAPI%205CT%20Custom",
-        "Code": "C105, ISO 11960/API 5CT Custom",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:4145%20Gr120%2C%20AISI%2F%20ASTM%20%20A29",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "4145 Gr120, AISI/ ASTM  A29",
-        "ID": "4145%20Gr120%2C%20AISI%2F%20ASTM%20%20A29",
-        "Code": "4145 Gr120, AISI/ ASTM  A29",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:13Cr1Ni-80%2C%20ISO%2013680",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "13Cr1Ni-80, ISO 13680",
-        "ID": "13Cr1Ni-80%2C%20ISO%2013680",
-        "Code": "13Cr1Ni-80, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:13Cr1Ni-95%2C%20ISO%2013680",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "13Cr1Ni-95, ISO 13680",
-        "ID": "13Cr1Ni-95%2C%20ISO%2013680",
-        "Code": "13Cr1Ni-95, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:13Cr1Ni-110%2C%20ISO%2013680",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "13Cr1Ni-110, ISO 13680",
-        "ID": "13Cr1Ni-110%2C%20ISO%2013680",
-        "Code": "13Cr1Ni-110, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr4Ni1Mo-80%2C%20ISO%2013680%20Custom",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Super13Cr4Ni1Mo-80, ISO 13680 Custom",
-        "ID": "Super13Cr4Ni1Mo-80%2C%20ISO%2013680%20Custom",
-        "Code": "Super13Cr4Ni1Mo-80, ISO 13680 Custom",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr5Ni2Mo-80%2C%20ISO%2013680",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Super13Cr5Ni2Mo-80, ISO 13680",
-        "ID": "Super13Cr5Ni2Mo-80%2C%20ISO%2013680",
-        "Code": "Super13Cr5Ni2Mo-80, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr5Ni2Mo-90%2C%20ISO%2013680",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Super13Cr5Ni2Mo-90, ISO 13680",
-        "ID": "Super13Cr5Ni2Mo-90%2C%20ISO%2013680",
-        "Code": "Super13Cr5Ni2Mo-90, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr5Ni2Mo-95%2C%20ISO%2013680",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Super13Cr5Ni2Mo-95, ISO 13680",
-        "ID": "Super13Cr5Ni2Mo-95%2C%20ISO%2013680",
-        "Code": "Super13Cr5Ni2Mo-95, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr5Ni2Mo-110%2C%20ISO%2013680",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Super13Cr5Ni2Mo-110, ISO 13680",
-        "ID": "Super13Cr5Ni2Mo-110%2C%20ISO%2013680",
-        "Code": "Super13Cr5Ni2Mo-110, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr5Ni3Mo-125%2C%20ISO%2013680%20Custom",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Super13Cr5Ni3Mo-125, ISO 13680 Custom",
-        "ID": "Super13Cr5Ni3Mo-125%2C%20ISO%2013680%20Custom",
-        "Code": "Super13Cr5Ni3Mo-125, ISO 13680 Custom",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Dup25Cr7Ni3Mo-110%2C%20ISO%2013680",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Dup25Cr7Ni3Mo-110, ISO 13680",
-        "ID": "Dup25Cr7Ni3Mo-110%2C%20ISO%2013680",
-        "Code": "Dup25Cr7Ni3Mo-110, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA%202535-110%2025Cr32Ni3Mo%2C%20ISO%2013680",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CRA 2535-110 25Cr32Ni3Mo, ISO 13680",
-        "ID": "CRA%202535-110%2025Cr32Ni3Mo%2C%20ISO%2013680",
-        "Code": "CRA 2535-110 25Cr32Ni3Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA%202550-125%2025Cr50Ni6Mo%2C%20ISO%2013680",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CRA 2550-125 25Cr50Ni6Mo, ISO 13680",
-        "ID": "CRA%202550-125%2025Cr50Ni6Mo%2C%20ISO%2013680",
-        "Code": "CRA 2550-125 25Cr50Ni6Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA%202550-130%2025Cr50Ni6Mo%2C%20ISO%2013680",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
+        "Name": "Casing Patch",
+        "NameAlias": [
+          {
+            "AliasName": "casing"
+          }
         ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CRA 2550-130 25Cr50Ni6Mo, ISO 13680",
-        "ID": "CRA%202550-130%2025Cr50Ni6Mo%2C%20ISO%2013680",
-        "Code": "CRA 2550-130 25Cr50Ni6Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'Casing Patch' typed Assembly",
+        "Code": "CasingPatch",
+        "ID": "CasingPatch",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA%202550-140%2025Cr50Ni6Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CementedMonobore",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -1581,14 +80,15 @@
         ]
       },
       "data": {
-        "Name": "CRA 2550-140 25Cr50Ni6Mo, ISO 13680",
-        "ID": "CRA%202550-140%2025Cr50Ni6Mo%2C%20ISO%2013680",
-        "Code": "CRA 2550-140 25Cr50Ni6Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Cemented Monobore",
+        "Description": "'Cemented Monobore' typed Assembly",
+        "Code": "CementedMonobore",
+        "ID": "CementedMonobore",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA%20G3-125%2022Cr50Ni7Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CementingString",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -1607,40 +107,20 @@
         ]
       },
       "data": {
-        "Name": "CRA G3-125 22Cr50Ni7Mo, ISO 13680",
-        "ID": "CRA%20G3-125%2022Cr50Ni7Mo%2C%20ISO%2013680",
-        "Code": "CRA G3-125 22Cr50Ni7Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA%20G3-140%2022Cr50Ni7Mo%2C%20ISO%2013680",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
+        "Name": "Cementing String",
+        "NameAlias": [
+          {
+            "AliasName": "cementing"
+          }
         ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CRA G3-140 22Cr50Ni7Mo, ISO 13680",
-        "ID": "CRA%20G3-140%2022Cr50Ni7Mo%2C%20ISO%2013680",
-        "Code": "CRA G3-140 22Cr50Ni7Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'Cementing String' typed Assembly",
+        "Code": "CementingString",
+        "ID": "CementingString",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Drill%20Collars-100%2C%20API%207%20%28Steel%29",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CleanoutString",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -1659,40 +139,20 @@
         ]
       },
       "data": {
-        "Name": "Drill Collars-100, API 7 (Steel)",
-        "ID": "Drill%20Collars-100%2C%20API%207%20%28Steel%29",
-        "Code": "Drill Collars-100, API 7 (Steel)",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Drill%20Collars-110%2C%20API%207%20%28Steel%29",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
+        "Name": "Cleanout String",
+        "NameAlias": [
+          {
+            "AliasName": "clean out"
+          }
         ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Drill Collars-110, API 7 (Steel)",
-        "ID": "Drill%20Collars-110%2C%20API%207%20%28Steel%29",
-        "Code": "Drill Collars-110, API 7 (Steel)",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'Cleanout String' typed Assembly",
+        "Code": "CleanoutString",
+        "ID": "CleanoutString",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM%202731-110%20%28CRA%20Alloy%2028-110%2027Cr31Ni4Mo%29",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CoalProtectiveCasing",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -1711,14 +171,15 @@
         ]
       },
       "data": {
-        "Name": "SM 2731-110 (CRA Alloy 28-110 27Cr31Ni4Mo)",
-        "ID": "SM%202731-110%20%28CRA%20Alloy%2028-110%2027Cr31Ni4Mo%29",
-        "Code": "SM 2731-110 (CRA Alloy 28-110 27Cr31Ni4Mo)",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Coal Protective Casing",
+        "Description": "'Coal Protective Casing' typed Assembly",
+        "Code": "CoalProtectiveCasing",
+        "ID": "CoalProtectiveCasing",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA%20Alloy%2028-110%2027Cr31Ni4Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CoiledTubing",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -1737,14 +198,15 @@
         ]
       },
       "data": {
-        "Name": "CRA Alloy 28-110 27Cr31Ni4Mo, ISO 13680",
-        "ID": "CRA%20Alloy%2028-110%2027Cr31Ni4Mo%2C%20ISO%2013680",
-        "Code": "CRA Alloy 28-110 27Cr31Ni4Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Coiled Tubing",
+        "Description": "'Coiled Tubing' typed Assembly",
+        "Code": "CoiledTubing",
+        "ID": "CoiledTubing",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:C100%2C%20ISO%2011960%2FAPI%205CT%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CoiledTubingWithTractor",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -1763,14 +225,15 @@
         ]
       },
       "data": {
-        "Name": "C100, ISO 11960/API 5CT Custom",
-        "ID": "C100%2C%20ISO%2011960%2FAPI%205CT%20Custom",
-        "Code": "C100, ISO 11960/API 5CT Custom",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Coiled Tubing with Tractor",
+        "Description": "'Coiled Tubing w/Tractor' typed Assembly",
+        "Code": "CoiledTubingWithTractor",
+        "ID": "CoiledTubingWithTractor",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Coil%20X80C%2C%20API%205CP",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CompletionStringLong",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -1789,40 +252,20 @@
         ]
       },
       "data": {
-        "Name": "Coil X80C, API 5CP",
-        "ID": "Coil%20X80C%2C%20API%205CP",
-        "Code": "Coil X80C, API 5CP",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:S-135%2C%20ISO%2011961%2FAPI%205D%2F7",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
+        "Name": "Completion String - Long",
+        "NameAlias": [
+          {
+            "AliasName": "completion or testing"
+          }
         ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "S-135, ISO 11961/API 5D/7",
-        "ID": "S-135%2C%20ISO%2011961%2FAPI%205D%2F7",
-        "Code": "S-135, ISO 11961/API 5D/7",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'Completion String - Long' typed Assembly",
+        "Code": "CompletionStringLong",
+        "ID": "CompletionStringLong",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Coil%20X90C%2C%20API%205CP",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CompletionStringShort",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -1841,40 +284,20 @@
         ]
       },
       "data": {
-        "Name": "Coil X90C, API 5CP",
-        "ID": "Coil%20X90C%2C%20API%205CP",
-        "Code": "Coil X90C, API 5CP",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L80%2013Cr%2C%20ISO%2011960%2FAPI%205CT",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
+        "Name": "Completion String - Short",
+        "NameAlias": [
+          {
+            "AliasName": "completion or testing"
+          }
         ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "L80 13Cr, ISO 11960/API 5CT",
-        "ID": "L80%2013Cr%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "L80 13Cr, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'Completion String - Short' typed Assembly",
+        "Code": "CompletionStringShort",
+        "ID": "CompletionStringShort",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:13Cr%20Gr80%20S42000%2C%20ISO%2013680%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CompletionStringSingle",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -1893,40 +316,20 @@
         ]
       },
       "data": {
-        "Name": "13Cr Gr80 S42000, ISO 13680 Custom",
-        "ID": "13Cr%20Gr80%20S42000%2C%20ISO%2013680%20Custom",
-        "Code": "13Cr Gr80 S42000, ISO 13680 Custom",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:13Cr%20Gr85%20S42000%2C%20ISO%2013680%20Custom",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
+        "Name": "Completion String - Single",
+        "NameAlias": [
+          {
+            "AliasName": "completion or testing"
+          }
         ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "13Cr Gr85 S42000, ISO 13680 Custom",
-        "ID": "13Cr%20Gr85%20S42000%2C%20ISO%2013680%20Custom",
-        "Code": "13Cr Gr85 S42000, ISO 13680 Custom",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'Completion String - Single' typed Assembly",
+        "Code": "CompletionStringSingle",
+        "ID": "CompletionStringSingle",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:13Cr%20Gr95%20S42000%2C%20ISO%2013680%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CompositeCasing",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -1945,14 +348,15 @@
         ]
       },
       "data": {
-        "Name": "13Cr Gr95 S42000, ISO 13680 Custom",
-        "ID": "13Cr%20Gr95%20S42000%2C%20ISO%2013680%20Custom",
-        "Code": "13Cr Gr95 S42000, ISO 13680 Custom",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Composite Casing",
+        "Description": "'Composite Casing' typed Assembly",
+        "Code": "CompositeCasing",
+        "ID": "CompositeCasing",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA%202535-125%2025Cr32Ni3Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:ConditionMud",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -1971,14 +375,15 @@
         ]
       },
       "data": {
-        "Name": "CRA 2535-125 25Cr32Ni3Mo, ISO 13680",
-        "ID": "CRA%202535-125%2025Cr32Ni3Mo%2C%20ISO%2013680",
-        "Code": "CRA 2535-125 25Cr32Ni3Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Condition Mud",
+        "Description": "'Condition Mud' typed Assembly",
+        "Code": "ConditionMud",
+        "ID": "ConditionMud",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA%20825-125%2021Cr42Ni3Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:ConductorDriven",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -1997,40 +402,20 @@
         ]
       },
       "data": {
-        "Name": "CRA 825-125 21Cr42Ni3Mo, ISO 13680",
-        "ID": "CRA%20825-125%2021Cr42Ni3Mo%2C%20ISO%2013680",
-        "Code": "CRA 825-125 21Cr42Ni3Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Dup22Cr5Ni3Mo-110%2C%20ISO%2013680",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
+        "Name": "Conductor - driven",
+        "NameAlias": [
+          {
+            "AliasName": "tubing conveyed logging"
+          }
         ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Dup22Cr5Ni3Mo-110, ISO 13680",
-        "ID": "Dup22Cr5Ni3Mo-110%2C%20ISO%2013680",
-        "Code": "Dup22Cr5Ni3Mo-110, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'Conductor - driven' typed Assembly",
+        "Code": "ConductorDriven",
+        "ID": "ConductorDriven",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Dup22Cr5Ni3Mo-125%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:ConductorJet",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2049,14 +434,15 @@
         ]
       },
       "data": {
-        "Name": "Dup22Cr5Ni3Mo-125, ISO 13680",
-        "ID": "Dup22Cr5Ni3Mo-125%2C%20ISO%2013680",
-        "Code": "Dup22Cr5Ni3Mo-125, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Conductor - jet",
+        "Description": "'Conductor - jet' typed Assembly",
+        "Code": "ConductorJet",
+        "ID": "ConductorJet",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Dup22Cr5Ni3Mo-140%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:ConductorRun",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2075,14 +461,15 @@
         ]
       },
       "data": {
-        "Name": "Dup22Cr5Ni3Mo-140, ISO 13680",
-        "ID": "Dup22Cr5Ni3Mo-140%2C%20ISO%2013680",
-        "Code": "Dup22Cr5Ni3Mo-140, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Conductor - run",
+        "Description": "'Conductor - run' typed Assembly",
+        "Code": "ConductorRun",
+        "ID": "ConductorRun",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr4Ni1Mo-110%2C%20ISO%2013680%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Coring",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2101,14 +488,15 @@
         ]
       },
       "data": {
-        "Name": "Super13Cr4Ni1Mo-110, ISO 13680 Custom",
-        "ID": "Super13Cr4Ni1Mo-110%2C%20ISO%2013680%20Custom",
-        "Code": "Super13Cr4Ni1Mo-110, ISO 13680 Custom",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Coring",
+        "Description": "'Coring' typed Assembly",
+        "Code": "Coring",
+        "ID": "Coring",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr4Ni1Mo-95%2C%20ISO%2013680%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Drillstring",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2127,40 +515,20 @@
         ]
       },
       "data": {
-        "Name": "Super13Cr4Ni1Mo-95, ISO 13680 Custom",
-        "ID": "Super13Cr4Ni1Mo-95%2C%20ISO%2013680%20Custom",
-        "Code": "Super13Cr4Ni1Mo-95, ISO 13680 Custom",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr5Ni1Mo-110%2C%20ISO%2013680%20Custom",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
+        "Name": "Drillstring",
+        "NameAlias": [
+          {
+            "AliasName": "drilling"
+          }
         ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Super13Cr5Ni1Mo-110, ISO 13680 Custom",
-        "ID": "Super13Cr5Ni1Mo-110%2C%20ISO%2013680%20Custom",
-        "Code": "Super13Cr5Ni1Mo-110, ISO 13680 Custom",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'Drillstring' typed Assembly",
+        "Code": "Drillstring",
+        "ID": "Drillstring",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr5Ni1Mo-80%2C%20ISO%2013680%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:DirectionalDrillstring",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2179,40 +547,20 @@
         ]
       },
       "data": {
-        "Name": "Super13Cr5Ni1Mo-80, ISO 13680 Custom",
-        "ID": "Super13Cr5Ni1Mo-80%2C%20ISO%2013680%20Custom",
-        "Code": "Super13Cr5Ni1Mo-80, ISO 13680 Custom",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Super13Cr5Ni1Mo-95%2C%20ISO%2013680%20Custom",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
+        "Name": "Directional Drillstring",
+        "NameAlias": [
+          {
+            "AliasName": "directional drilling"
+          }
         ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Super13Cr5Ni1Mo-95, ISO 13680 Custom",
-        "ID": "Super13Cr5Ni1Mo-95%2C%20ISO%2013680%20Custom",
-        "Code": "Super13Cr5Ni1Mo-95, ISO 13680 Custom",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'Directional Drillstring' typed Assembly",
+        "Code": "DirectionalDrillstring",
+        "ID": "DirectionalDrillstring",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Alloy%2025%20Gr100%2C%20API%207%20%28Non-Mag%20BeCu%29%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:DualConcentric",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2231,14 +579,15 @@
         ]
       },
       "data": {
-        "Name": "Alloy 25 Gr100, API 7 (Non-Mag BeCu) Custom",
-        "ID": "Alloy%2025%20Gr100%2C%20API%207%20%28Non-Mag%20BeCu%29%20Custom",
-        "Code": "Alloy 25 Gr100, API 7 (Non-Mag BeCu) Custom",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Dual Concentric",
+        "Description": "'Dual Concentric' typed Assembly",
+        "Code": "DualConcentric",
+        "ID": "DualConcentric",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Alloy%2025%20Gr110%2C%20API%207%20%28Non-Mag%20BeCu%29%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:DualPackerWithTail",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2257,14 +606,15 @@
         ]
       },
       "data": {
-        "Name": "Alloy 25 Gr110, API 7 (Non-Mag BeCu) Custom",
-        "ID": "Alloy%2025%20Gr110%2C%20API%207%20%28Non-Mag%20BeCu%29%20Custom",
-        "Code": "Alloy 25 Gr110, API 7 (Non-Mag BeCu) Custom",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Dual Packer with Tail",
+        "Description": "'Dual Packer with Tail' typed Assembly",
+        "Code": "DualPackerWithTail",
+        "ID": "DualPackerWithTail",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA%202035-110%2022Cr35Ni4Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:ExpandableCasing",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2283,14 +633,15 @@
         ]
       },
       "data": {
-        "Name": "CRA 2035-110 22Cr35Ni4Mo, ISO 13680",
-        "ID": "CRA%202035-110%2022Cr35Ni4Mo%2C%20ISO%2013680",
-        "Code": "CRA 2035-110 22Cr35Ni4Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Expandable Casing",
+        "Description": "'Expandable Casing' typed Assembly",
+        "Code": "ExpandableCasing",
+        "ID": "ExpandableCasing",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA%202035-125%2022Cr35Ni4Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:ExpandableZonalInflowProfilerLiner",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2309,14 +660,15 @@
         ]
       },
       "data": {
-        "Name": "CRA 2035-125 22Cr35Ni4Mo, ISO 13680",
-        "ID": "CRA%202035-125%2022Cr35Ni4Mo%2C%20ISO%2013680",
-        "Code": "CRA 2035-125 22Cr35Ni4Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Expandable Zonal Inflow Profiler Liner",
+        "Description": "'Expandable Zonal Inflow Profiler Liner' typed Assembly",
+        "Code": "ExpandableZonalInflowProfilerLiner",
+        "ID": "ExpandableZonalInflowProfilerLiner",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:CRA%202035-140%2022Cr35Ni4Mo%2C%20ISO%2013680",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Fish",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2335,14 +687,15 @@
         ]
       },
       "data": {
-        "Name": "CRA 2035-140 22Cr35Ni4Mo, ISO 13680",
-        "ID": "CRA%202035-140%2022Cr35Ni4Mo%2C%20ISO%2013680",
-        "Code": "CRA 2035-140 22Cr35Ni4Mo, ISO 13680",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Fish",
+        "Description": "'Fish' typed Assembly",
+        "Code": "Fish",
+        "ID": "Fish",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L80%201Cr%2C%20ISO%2011960%2FAPI%205CT%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:FishingString",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2361,40 +714,20 @@
         ]
       },
       "data": {
-        "Name": "L80 1Cr, ISO 11960/API 5CT Custom",
-        "ID": "L80%201Cr%2C%20ISO%2011960%2FAPI%205CT%20Custom",
-        "Code": "L80 1Cr, ISO 11960/API 5CT Custom",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:C110%2C%20ISO%2011960%2FAPI%205CT",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
+        "Name": "Fishing String",
+        "NameAlias": [
+          {
+            "AliasName": "fishing"
+          }
         ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "C110, ISO 11960/API 5CT",
-        "ID": "C110%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "C110, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'Fishing String' typed Assembly",
+        "Code": "FishingString",
+        "ID": "FishingString",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:K55%2C%20ISO%2011960%2FAPI%205CT",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:HoleOpening",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2413,40 +746,20 @@
         ]
       },
       "data": {
-        "Name": "K55, ISO 11960/API 5CT",
-        "ID": "K55%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "K55, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L80%2C%20ISO%2011960%2FAPI%205CT",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
+        "Name": "Hole Opening ",
+        "NameAlias": [
+          {
+            "AliasName": "underreaming"
+          }
         ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "L80, ISO 11960/API 5CT",
-        "ID": "L80%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "L80, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'Hole Opening ' typed Assembly",
+        "Code": "HoleOpening",
+        "ID": "HoleOpening",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:N80%2C%20ISO%2011960%2FAPI%205CT",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:HotWaterCirculatingString",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2465,14 +778,15 @@
         ]
       },
       "data": {
-        "Name": "N80, ISO 11960/API 5CT",
-        "ID": "N80%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "N80, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Hot Water Circulating String",
+        "Description": "'Hot Water Circulating String' typed Assembly",
+        "Code": "HotWaterCirculatingString",
+        "ID": "HotWaterCirculatingString",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Q125%2C%20ISO%2011960%2FAPI%205CT",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:InstrumentString",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2491,14 +805,15 @@
         ]
       },
       "data": {
-        "Name": "Q125, ISO 11960/API 5CT",
-        "ID": "Q125%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "Q125, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Instrument String",
+        "Description": "'Instrument String' typed Assembly",
+        "Code": "InstrumentString",
+        "ID": "InstrumentString",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:T95%2C%20ISO%2011960%2FAPI%205CT",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:IntermediateCasing",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2517,14 +832,15 @@
         ]
       },
       "data": {
-        "Name": "T95, ISO 11960/API 5CT",
-        "ID": "T95%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "T95, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Intermediate Casing",
+        "Description": "'Intermediate Casing' typed Assembly",
+        "Code": "IntermediateCasing",
+        "ID": "IntermediateCasing",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:4145%20Gr100%2C%20AISI%2F%20ASTM%20%20A29",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:IntermediateLiner",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2543,14 +859,15 @@
         ]
       },
       "data": {
-        "Name": "4145 Gr100, AISI/ ASTM  A29",
-        "ID": "4145%20Gr100%2C%20AISI%2F%20ASTM%20%20A29",
-        "Code": "4145 Gr100, AISI/ ASTM  A29",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Intermediate Liner",
+        "Description": "'Intermediate Liner' typed Assembly",
+        "Code": "IntermediateLiner",
+        "ID": "IntermediateLiner",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:ASTM%20A106%20GrB%2C%20ASTM%20A106",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Jetting",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2569,14 +886,15 @@
         ]
       },
       "data": {
-        "Name": "ASTM A106 GrB, ASTM A106",
-        "ID": "ASTM%20A106%20GrB%2C%20ASTM%20A106",
-        "Code": "ASTM A106 GrB, ASTM A106",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Jetting",
+        "Description": "'Jetting' typed Assembly",
+        "Code": "Jetting",
+        "ID": "Jetting",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:E-75%2C%20ISO%2011961%2FAPI%205D%2F7",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:KillString",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2595,14 +913,15 @@
         ]
       },
       "data": {
-        "Name": "E-75, ISO 11961/API 5D/7",
-        "ID": "E-75%2C%20ISO%2011961%2FAPI%205D%2F7",
-        "Code": "E-75, ISO 11961/API 5D/7",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Kill String",
+        "Description": "'Kill String' typed Assembly",
+        "Code": "KillString",
+        "ID": "KillString",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:G-105%2C%20ISO%2011961%2FAPI%205D%2F7",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:LockdownAssembly",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2621,14 +940,15 @@
         ]
       },
       "data": {
-        "Name": "G-105, ISO 11961/API 5D/7",
-        "ID": "G-105%2C%20ISO%2011961%2FAPI%205D%2F7",
-        "Code": "G-105, ISO 11961/API 5D/7",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Lockdown Assembly",
+        "Description": "'Lockdown Assembly' typed Assembly",
+        "Code": "LockdownAssembly",
+        "ID": "LockdownAssembly",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:1340%20Gr55%2C%20AISI%2F%20ASTM%20%20A29",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:MechanicalItem",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2647,14 +967,15 @@
         ]
       },
       "data": {
-        "Name": "1340 Gr55, AISI/ ASTM  A29",
-        "ID": "1340%20Gr55%2C%20AISI%2F%20ASTM%20%20A29",
-        "Code": "1340 Gr55, AISI/ ASTM  A29",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Mechanical Item",
+        "Description": "'Mechanical Item' typed Assembly",
+        "Code": "MechanicalItem",
+        "ID": "MechanicalItem",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:15-15LC%20Gr110%2C%20API%207%20%28Non-Mag%20SS%29%20Custom",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:MillString",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2673,14 +994,15 @@
         ]
       },
       "data": {
-        "Name": "15-15LC Gr110, API 7 (Non-Mag SS) Custom",
-        "ID": "15-15LC%20Gr110%2C%20API%207%20%28Non-Mag%20SS%29%20Custom",
-        "Code": "15-15LC Gr110, API 7 (Non-Mag SS) Custom",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Mill String",
+        "Description": "'Mill String' typed Assembly",
+        "Code": "MillString",
+        "ID": "MillString",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:4145%20Gr110%2C%20AISI%2F%20ASTM%20%20A29",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:MillingString",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2699,40 +1021,20 @@
         ]
       },
       "data": {
-        "Name": "4145 Gr110, AISI/ ASTM  A29",
-        "ID": "4145%20Gr110%2C%20AISI%2F%20ASTM%20%20A29",
-        "Code": "4145 Gr110, AISI/ ASTM  A29",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:M65%2C%20ISO%2011960%2FAPI%205CT",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
+        "Name": "Milling String",
+        "NameAlias": [
+          {
+            "AliasName": "milling ; dressing ; cutting"
+          }
         ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "M65, ISO 11960/API 5CT",
-        "ID": "M65%2C%20ISO%2011960%2FAPI%205CT",
-        "Code": "M65, ISO 11960/API 5CT",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'Milling String' typed Assembly",
+        "Code": "MillingString",
+        "ID": "MillingString",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Coil%20X52C%2C%20API%205CP",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:PackerWithTail",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2751,14 +1053,15 @@
         ]
       },
       "data": {
-        "Name": "Coil X52C, API 5CP",
-        "ID": "Coil%20X52C%2C%20API%205CP",
-        "Code": "Coil X52C, API 5CP",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Packer with Tail",
+        "Description": "'Packer with Tail' typed Assembly",
+        "Code": "PackerWithTail",
+        "ID": "PackerWithTail",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:L320%20or%20X46%2C%20ISO%203183%2FAPI%205L",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:PackerlessLinerTopPBR",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2777,14 +1080,15 @@
         ]
       },
       "data": {
-        "Name": "L320 or X46, ISO 3183/API 5L",
-        "ID": "L320%20or%20X46%2C%20ISO%203183%2FAPI%205L",
-        "Code": "L320 or X46, ISO 3183/API 5L",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Packerless - Liner top PBR",
+        "Description": "'Packerless - Liner top PBR' typed Assembly",
+        "Code": "PackerlessLinerTopPBR",
+        "ID": "PackerlessLinerTopPBR",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:WS-1%20CS",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:ProductionCasing",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2803,14 +1107,15 @@
         ]
       },
       "data": {
-        "Name": "WS-1 CS",
-        "ID": "WS-1%20CS",
-        "Code": "WS-1 CS",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Production Casing",
+        "Description": "'Production Casing' typed Assembly",
+        "Code": "ProductionCasing",
+        "ID": "ProductionCasing",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:WS-2%2013Cr",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:ProductionLiner",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2829,14 +1134,15 @@
         ]
       },
       "data": {
-        "Name": "WS-2 13Cr",
-        "ID": "WS-2%2013Cr",
-        "Code": "WS-2 13Cr",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Production Liner",
+        "Description": "'Production Liner' typed Assembly",
+        "Code": "ProductionLiner",
+        "ID": "ProductionLiner",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:WS-3%209Cr1Mo",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:ProductionPackerAssembly",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2855,14 +1161,15 @@
         ]
       },
       "data": {
-        "Name": "WS-3 9Cr1Mo",
-        "ID": "WS-3%209Cr1Mo",
-        "Code": "WS-3 9Cr1Mo",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Production Packer Assembly",
+        "Description": "'Production Packer Assembly' typed Assembly",
+        "Code": "ProductionPackerAssembly",
+        "ID": "ProductionPackerAssembly",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:WS-4%20SST",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Riser",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2881,14 +1188,15 @@
         ]
       },
       "data": {
-        "Name": "WS-4 SST",
-        "ID": "WS-4%20SST",
-        "Code": "WS-4 SST",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Riser",
+        "Description": "'Riser' typed Assembly",
+        "Code": "Riser",
+        "ID": "Riser",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:WS-5%20718",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SandScreens",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2907,14 +1215,15 @@
         ]
       },
       "data": {
-        "Name": "WS-5 718",
-        "ID": "WS-5%20718",
-        "Code": "WS-5 718",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Sand Screens",
+        "Description": "'Sand Screens' typed Assembly",
+        "Code": "SandScreens",
+        "ID": "SandScreens",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:WS-6%20925",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:ScabLiner",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2933,14 +1242,15 @@
         ]
       },
       "data": {
-        "Name": "WS-6 925",
-        "ID": "WS-6%20925",
-        "Code": "WS-6 925",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Scab Liner",
+        "Description": "'Scab Liner' typed Assembly",
+        "Code": "ScabLiner",
+        "ID": "ScabLiner",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:WS-7%2017-4%20PH",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SharedConductorDriven",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2959,14 +1269,15 @@
         ]
       },
       "data": {
-        "Name": "WS-7 17-4 PH",
-        "ID": "WS-7%2017-4%20PH",
-        "Code": "WS-7 17-4 PH",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Shared Conductor - Driven",
+        "Description": "'Shared Conductor - Driven' typed Assembly",
+        "Code": "SharedConductorDriven",
+        "ID": "SharedConductorDriven",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:WS-8%204140",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SharedConductorRun",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -2985,14 +1296,15 @@
         ]
       },
       "data": {
-        "Name": "WS-8 4140",
-        "ID": "WS-8%204140",
-        "Code": "WS-8 4140",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Shared Conductor - Run",
+        "Description": "'Shared Conductor - Run' typed Assembly",
+        "Code": "SharedConductorRun",
+        "ID": "SharedConductorRun",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:WS-9%2042Cr4Mo",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SlottedLiner",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -3011,14 +1323,15 @@
         ]
       },
       "data": {
-        "Name": "WS-9 42Cr4Mo",
-        "ID": "WS-9%2042Cr4Mo",
-        "Code": "WS-9 42Cr4Mo",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Slotted Liner",
+        "Description": "'Slotted Liner' typed Assembly",
+        "Code": "SlottedLiner",
+        "ID": "SlottedLiner",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM%202731-125%20%28CRA%20Alloy%2028-125%2027Cr31Ni4Mo%29",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:StovePipe",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -3037,14 +1350,15 @@
         ]
       },
       "data": {
-        "Name": "SM 2731-125 (CRA Alloy 28-125 27Cr31Ni4Mo)",
-        "ID": "SM%202731-125%20%28CRA%20Alloy%2028-125%2027Cr31Ni4Mo%29",
-        "Code": "SM 2731-125 (CRA Alloy 28-125 27Cr31Ni4Mo)",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Stove Pipe",
+        "Description": "'Stove Pipe' typed Assembly",
+        "Code": "StovePipe",
+        "ID": "StovePipe",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:V-150",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SuckerRods",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -3063,14 +1377,15 @@
         ]
       },
       "data": {
-        "Name": "V-150",
-        "ID": "V-150",
-        "Code": "V-150",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Sucker Rods",
+        "Description": "'Sucker Rods' typed Assembly",
+        "Code": "SuckerRods",
+        "ID": "SuckerRods",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:UD-165",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SurfaceCasing",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -3089,14 +1404,15 @@
         ]
       },
       "data": {
-        "Name": "UD-165",
-        "ID": "UD-165",
-        "Code": "UD-165",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Surface Casing",
+        "Description": "'Surface Casing' typed Assembly",
+        "Code": "SurfaceCasing",
+        "ID": "SurfaceCasing",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM-110XS%2C%20ISO%2013679:%20CALIV",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SwagedCasing",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -3115,14 +1431,15 @@
         ]
       },
       "data": {
-        "Name": "SM-110XS, ISO 13679: CALIV",
-        "ID": "SM-110XS%2C%20ISO%2013679",
-        "Code": "SM-110XS, ISO 13679: CALIV",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Swaged Casing",
+        "Description": "'Swaged Casing' typed Assembly",
+        "Code": "SwagedCasing",
+        "ID": "SwagedCasing",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM-130CY%2C%20ISO%2013679:%20CALIV",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:TaperedString",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -3141,14 +1458,15 @@
         ]
       },
       "data": {
-        "Name": "SM-130CY, ISO 13679: CALIV",
-        "ID": "SM-130CY%2C%20ISO%2013679",
-        "Code": "SM-130CY, ISO 13679: CALIV",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Tapered String",
+        "Description": "'Tapered String' typed Assembly",
+        "Code": "TaperedString",
+        "ID": "TaperedString",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:VM110SS",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:TCPString",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -3167,14 +1485,15 @@
         ]
       },
       "data": {
-        "Name": "VM110SS",
-        "ID": "VM110SS",
-        "Code": "VM110SS",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "TCP String",
+        "Description": "'TCP String' typed Assembly",
+        "Code": "TCPString",
+        "ID": "TCPString",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:SM%20125-TT",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:TiebackString",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -3193,14 +1512,15 @@
         ]
       },
       "data": {
-        "Name": "SM 125-TT",
-        "ID": "SM%20125-TT",
-        "Code": "SM 125-TT",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Tieback String",
+        "Description": "'Tieback String' typed Assembly",
+        "Code": "TiebackString",
+        "ID": "TiebackString",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:VM95SS",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:VelocityString",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -3219,14 +1539,15 @@
         ]
       },
       "data": {
-        "Name": "VM95SS",
-        "ID": "VM95SS",
-        "Code": "VM95SS",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Velocity String",
+        "Description": "'Velocity String' typed Assembly",
+        "Code": "VelocityString",
+        "ID": "VelocityString",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:4140-110",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Whipstock",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -3245,14 +1566,15 @@
         ]
       },
       "data": {
-        "Name": "4140-110",
-        "ID": "4140-110",
-        "Code": "4140-110",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Whipstock",
+        "Description": "'Whipstock' typed Assembly",
+        "Code": "Whipstock",
+        "ID": "Whipstock",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:VM140-CY",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:Wiper",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -3271,40 +1593,20 @@
         ]
       },
       "data": {
-        "Name": "VM140-CY",
-        "ID": "VM140-CY",
-        "Code": "VM140-CY",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:VM125%20HC",
-      "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
+        "Name": "Wiper ",
+        "NameAlias": [
+          {
+            "AliasName": "check ; reaming"
+          }
         ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "VM125 HC",
-        "ID": "VM125%20HC",
-        "Code": "VM125 HC",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Description": "'Wiper ' typed Assembly",
+        "Code": "Wiper",
+        "ID": "Wiper",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:EX-80",
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyType:WirelineItem",
       "kind": "osdu:wks:reference-data--TubularAssemblyType:1.0.0",
       "acl": {
         "owners": [
@@ -3323,10 +1625,11 @@
         ]
       },
       "data": {
-        "Name": "EX-80",
-        "ID": "EX-80",
-        "Code": "EX-80",
-        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Wireline Item",
+        "Description": "'Wireline Item' typed Assembly",
+        "Code": "WirelineItem",
+        "ID": "WirelineItem",
+        "Source": "Workbook Authoring/TubularAssemblyType.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     }
   ]

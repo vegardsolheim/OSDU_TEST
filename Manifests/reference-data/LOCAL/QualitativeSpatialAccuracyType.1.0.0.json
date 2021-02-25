@@ -1,0 +1,145 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--QualitativeSpatialAccuracyType:Confirmed",
+      "kind": "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Confirmed",
+        "Description": "The location is validated directly by a trusted survey.",
+        "Code": "Confirmed",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Confirmed",
+        "Source": "Workbook Authoring/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA ccd54f04."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QualitativeSpatialAccuracyType:Assumed",
+      "kind": "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Assumed",
+        "Description": "The location is probably correct but has not been validated by independent data.",
+        "Code": "Assumed",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Assumed",
+        "Source": "Workbook Authoring/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA ccd54f04."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QualitativeSpatialAccuracyType:Questioned",
+      "kind": "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Questioned",
+        "Description": "The location is challenged by other information or interpretation.",
+        "Code": "Questioned",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Questioned",
+        "Source": "Workbook Authoring/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA ccd54f04."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QualitativeSpatialAccuracyType:Doubtful",
+      "kind": "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Doubtful",
+        "Description": "The location is probably incorrect but the evidence is incomplete.",
+        "Code": "Doubtful",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Doubtful",
+        "Source": "Workbook Authoring/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA ccd54f04."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QualitativeSpatialAccuracyType:Wrong",
+      "kind": "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wrong",
+        "Description": "The location is known to be incorrect but the record has not been updated.",
+        "Code": "Wrong",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Wrong",
+        "Source": "Workbook Authoring/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA ccd54f04."
+      }
+    }
+  ]
+}

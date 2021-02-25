@@ -23,10 +23,10 @@
       "data": {
         "Name": "Sand",
         "Description": "Curve associated to a sand dominant lithology",
+        "Code": "Sand",
         "AttributionAuthority": "OSDU",
         "ID": "Sand",
-        "Code": "Sand",
-        "Source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA 02fb7821."
       }
     },
     {
@@ -51,10 +51,10 @@
       "data": {
         "Name": "Shale",
         "Description": "Curve associated to a shale dominant lithology",
+        "Code": "Shale",
         "AttributionAuthority": "OSDU",
         "ID": "Shale",
-        "Code": "Shale",
-        "Source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA 02fb7821."
       }
     },
     {
@@ -79,10 +79,10 @@
       "data": {
         "Name": "Carbonate",
         "Description": "Curve associated to a carbonate dominant lithology",
+        "Code": "Carbonate",
         "AttributionAuthority": "OSDU",
         "ID": "Carbonate",
-        "Code": "Carbonate",
-        "Source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA 02fb7821."
       }
     },
     {
@@ -107,10 +107,10 @@
       "data": {
         "Name": "Salt",
         "Description": "Curve associated to a salt dominant lithology",
+        "Code": "Salt",
         "AttributionAuthority": "OSDU",
         "ID": "Salt",
-        "Code": "Salt",
-        "Source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA 02fb7821."
       }
     },
     {
@@ -135,10 +135,10 @@
       "data": {
         "Name": "Igneous",
         "Description": "Curve associated to a igneous rock dominant lithology",
+        "Code": "Igneous",
         "AttributionAuthority": "OSDU",
         "ID": "Igneous",
-        "Code": "Igneous",
-        "Source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA 02fb7821."
       }
     },
     {
@@ -163,10 +163,10 @@
       "data": {
         "Name": "Composite",
         "Description": "Curve associated to a composite lithology",
+        "Code": "Composite",
         "AttributionAuthority": "OSDU",
         "ID": "Composite",
-        "Code": "Composite",
-        "Source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Authoring/PPFGCurveLithoType.1.0.0.xlsx; commit SHA 02fb7821."
       }
     }
   ]

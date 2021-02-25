@@ -22,13 +22,13 @@
       },
       "data": {
         "Name": "Stacking",
-        "ID": "Stacking",
         "Code": "Stacking",
-        "Source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Stacking",
+        "Source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 4ae299b9."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ObjectiveType:Depth%20Migration",
+      "id": "{{NAMESPACE}}:reference-data--ObjectiveType:DepthMigration",
       "kind": "osdu:wks:reference-data--ObjectiveType:1.0.0",
       "acl": {
         "owners": [
@@ -48,13 +48,13 @@
       },
       "data": {
         "Name": "Depth Migration",
-        "ID": "Depth%20Migration",
-        "Code": "Depth Migration",
-        "Source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Code": "DepthMigration",
+        "ID": "DepthMigration",
+        "Source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 4ae299b9."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ObjectiveType:Time%20Migration",
+      "id": "{{NAMESPACE}}:reference-data--ObjectiveType:TimeMigration",
       "kind": "osdu:wks:reference-data--ObjectiveType:1.0.0",
       "acl": {
         "owners": [
@@ -74,13 +74,13 @@
       },
       "data": {
         "Name": "Time Migration",
-        "ID": "Time%20Migration",
-        "Code": "Time Migration",
-        "Source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Code": "TimeMigration",
+        "ID": "TimeMigration",
+        "Source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 4ae299b9."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ObjectiveType:Time%20Depth%20Conversion",
+      "id": "{{NAMESPACE}}:reference-data--ObjectiveType:TimeDepthConversion",
       "kind": "osdu:wks:reference-data--ObjectiveType:1.0.0",
       "acl": {
         "owners": [
@@ -100,9 +100,9 @@
       },
       "data": {
         "Name": "Time Depth Conversion",
-        "ID": "Time%20Depth%20Conversion",
-        "Code": "Time Depth Conversion",
-        "Source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Code": "TimeDepthConversion",
+        "ID": "TimeDepthConversion",
+        "Source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 4ae299b9."
       }
     }
   ]

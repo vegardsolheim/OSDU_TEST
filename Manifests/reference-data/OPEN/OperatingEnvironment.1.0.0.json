@@ -23,10 +23,10 @@
       "data": {
         "Name": "Onshore",
         "Description": "On land",
+        "Code": "Onshore",
         "AttributionAuthority": "OSDU",
         "ID": "Onshore",
-        "Code": "Onshore",
-        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 8c7c5f5c."
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 4ae299b9."
       }
     },
     {
@@ -51,10 +51,10 @@
       "data": {
         "Name": "Midshore",
         "Description": "Transitional marine environment",
+        "Code": "Midshore",
         "AttributionAuthority": "OSDU",
         "ID": "Midshore",
-        "Code": "Midshore",
-        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 8c7c5f5c."
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 4ae299b9."
       }
     },
     {
@@ -78,11 +78,11 @@
       },
       "data": {
         "Name": "Offshore",
-        "Description": "At sea some distance from the shore",
+        "Description": "At sea with some distance from the shore",
+        "Code": "Offshore",
         "AttributionAuthority": "OSDU",
         "ID": "Offshore",
-        "Code": "Offshore",
-        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 8c7c5f5c."
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 4ae299b9."
       }
     }
   ]
