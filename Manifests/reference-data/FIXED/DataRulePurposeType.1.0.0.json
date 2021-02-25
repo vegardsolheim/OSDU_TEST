@@ -30,7 +30,7 @@
         "ID": "Error",
         "Description": "Failing to pass the QualityDataRule causes an error.",
         "Code": "Error",
-        "Source": "Workbook Authoring/DataRulePurposeType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Authoring/DataRulePurposeType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -62,7 +62,7 @@
         "ID": "Warning",
         "Description": "Failing to pass the QualityDataRule causes a warning.",
         "Code": "Warning",
-        "Source": "Workbook Authoring/DataRulePurposeType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Authoring/DataRulePurposeType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -94,7 +94,7 @@
         "ID": "Information",
         "Description": "Failing to pass the QualityDataRule is informational only.",
         "Code": "Information",
-        "Source": "Workbook Authoring/DataRulePurposeType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Authoring/DataRulePurposeType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

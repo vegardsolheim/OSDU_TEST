@@ -27,7 +27,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "V3.0",
         "ID": "High",
-        "Source": "Workbook Authoring/LogCurveBusinessValue.1.0.0.xlsx; commit SHA cf49b829."
+        "Source": "Workbook Authoring/LogCurveBusinessValue.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -56,7 +56,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "V3.0",
         "ID": "Med",
-        "Source": "Workbook Authoring/LogCurveBusinessValue.1.0.0.xlsx; commit SHA cf49b829."
+        "Source": "Workbook Authoring/LogCurveBusinessValue.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -85,7 +85,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "V3.0",
         "ID": "Low",
-        "Source": "Workbook Authoring/LogCurveBusinessValue.1.0.0.xlsx; commit SHA cf49b829."
+        "Source": "Workbook Authoring/LogCurveBusinessValue.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -114,7 +114,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "V3.0",
         "ID": "Undefined",
-        "Source": "Workbook Authoring/LogCurveBusinessValue.1.0.0.xlsx; commit SHA cf49b829."
+        "Source": "Workbook Authoring/LogCurveBusinessValue.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

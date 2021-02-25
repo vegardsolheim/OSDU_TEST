@@ -32,7 +32,7 @@
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/",
         "ID": "CMPInterval",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -66,7 +66,7 @@
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/",
         "ID": "Fold",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -100,7 +100,7 @@
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/",
         "ID": "SamplingInterval",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -134,7 +134,7 @@
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/",
         "ID": "NMOVelocity",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -167,7 +167,7 @@
         "Code": "MinOffset",
         "AttributionAuthority": "PPDM Members",
         "ID": "MinOffset",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -200,7 +200,7 @@
         "Code": "MaxOffset",
         "AttributionAuthority": "PPDM Members",
         "ID": "MaxOffset",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -234,7 +234,7 @@
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/",
         "ID": "NumCMP",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -267,7 +267,7 @@
         "Code": "MaxTime",
         "AttributionAuthority": "PPDM Members",
         "ID": "MaxTime",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -300,7 +300,7 @@
         "Code": "BinSize",
         "AttributionAuthority": "PPDM Members",
         "ID": "BinSize",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -334,7 +334,7 @@
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/",
         "ID": "GroupInterval",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -362,7 +362,7 @@
         "Code": "GainCorrection",
         "AttributionAuthority": "PPDM Members",
         "ID": "GainCorrection",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -390,7 +390,7 @@
         "Code": "GainDerivationGateLength",
         "AttributionAuthority": "PPDM Members",
         "ID": "GainDerivationGateLength",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -418,7 +418,7 @@
         "Code": "GainAppliedPoint",
         "AttributionAuthority": "PPDM Members",
         "ID": "GainAppliedPoint",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -446,7 +446,7 @@
         "Code": "StaticMethod",
         "AttributionAuthority": "PPDM Members",
         "ID": "StaticMethod",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -474,7 +474,7 @@
         "Code": "StaticBulkTraceCorrection",
         "AttributionAuthority": "PPDM Members",
         "ID": "StaticBulkTraceCorrection",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -502,7 +502,7 @@
         "Code": "StaticTimeVariantTraceCorrection",
         "AttributionAuthority": "PPDM Members",
         "ID": "StaticTimeVariantTraceCorrection",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -530,7 +530,7 @@
         "Code": "DatumTime",
         "AttributionAuthority": "PPDM Members",
         "ID": "DatumTime",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -558,7 +558,7 @@
         "Code": "WeatheringVelocity",
         "AttributionAuthority": "PPDM Members",
         "ID": "WeatheringVelocity",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -591,7 +591,7 @@
         "Code": "SubWeatheringVelocity",
         "AttributionAuthority": "PPDM Members",
         "ID": "SubWeatheringVelocity",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

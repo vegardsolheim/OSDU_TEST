@@ -26,7 +26,7 @@
         "Code": "ConvertedContent",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
         "ID": "ConvertedContent",
-        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -54,7 +54,7 @@
         "Code": "DigitizedContent",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
         "ID": "DigitizedContent",
-        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -82,7 +82,7 @@
         "Code": "EmbeddedCaption",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
         "ID": "EmbeddedCaption",
-        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -110,7 +110,7 @@
         "Code": "ExtractedContent",
         "AttributionAuthority": "PPDM Members",
         "ID": "ExtractedContent",
-        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -138,7 +138,7 @@
         "Code": "AdaptedContent",
         "AttributionAuthority": "PPDM Members",
         "ID": "AdaptedContent",
-        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -166,7 +166,7 @@
         "Code": "ContentSummary",
         "AttributionAuthority": "PPDM Members",
         "ID": "ContentSummary",
-        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -194,7 +194,7 @@
         "Code": "ContentMetadata",
         "AttributionAuthority": "PPDM Members",
         "ID": "ContentMetadata",
-        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -227,7 +227,7 @@
         "Code": "ContentOverview",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
         "ID": "ContentOverview",
-        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -255,7 +255,7 @@
         "Code": "AlternateFormat",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
         "ID": "AlternateFormat",
-        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -283,7 +283,7 @@
         "Code": "ProjectedMap",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
         "ID": "ProjectedMap",
-        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -311,7 +311,7 @@
         "Code": "ScaledMap",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
         "ID": "ScaledMap",
-        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -339,7 +339,7 @@
         "Code": "ProjectedImage",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
         "ID": "ProjectedImage",
-        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -367,7 +367,7 @@
         "Code": "ScaledImage",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
         "ID": "ScaledImage",
-        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -395,7 +395,7 @@
         "Code": "FullIndex",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
         "ID": "FullIndex",
-        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -423,7 +423,7 @@
         "Code": "EmbeddedImage",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
         "ID": "EmbeddedImage",
-        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -451,7 +451,7 @@
         "Code": "EmbeddedText",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
         "ID": "EmbeddedText",
-        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA d2af8bbb."
+        "Source": "Workbook Authoring/ArtefactRole.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

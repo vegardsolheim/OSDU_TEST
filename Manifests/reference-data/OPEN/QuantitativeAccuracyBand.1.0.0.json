@@ -30,7 +30,7 @@
         "Description": "Modern onshore wells, positioned with GPS; homogeneous geodetic control network.",
         "Code": "Length.LessThan1m",
         "ID": "Length.LessThan1m",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -62,7 +62,7 @@
         "Description": "Accurate offshore wells.",
         "Code": "Length.LessThan2m",
         "ID": "Length.LessThan2m",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -94,7 +94,7 @@
         "Description": "Modern onshore wells, positioned with GPS; traditional, inhomogeneous geodetic control network. Deepwater wells.",
         "Code": "Length.LessThan5m",
         "ID": "Length.LessThan5m",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -126,7 +126,7 @@
         "Description": "Unambiguous CRS, with inhomogeneous geodetic control network, but uncertainty of applied transformation. Or for example a GPS surface tie of the rig, but wellhead coordinates on seabed have a lower accuracy. Or for example USBL (ultra-short baseline) at 2000 m water depth (~ 0.5% of depth).",
         "Code": "Length.LessThan10m",
         "ID": "Length.LessThan10m",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -158,7 +158,7 @@
         "Description": "Unambiguous CRS, but uncertainty of applied transformation. Well locations digitized from a map scale 1:50,000.",
         "Code": "Length.LessThan25m",
         "ID": "Length.LessThan25m",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -190,7 +190,7 @@
         "Description": "Well survey e.g. in past with less accurate methods, e.g., offshore radio positioning for an exploration well in 1970.Well locations digitized from a map scale 1:100,000.",
         "Code": "Length.LessThan50m",
         "ID": "Length.LessThan50m",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -222,7 +222,7 @@
         "Description": "Legacy well surveyed with e.g. offshore radio positioning for an exploration well in 1970. Well locations digitized from a map scale 1:200,000.",
         "Code": "Length.LessThan100m",
         "ID": "Length.LessThan100m",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -254,7 +254,7 @@
         "Description": "Well survey with less accurate methods, e.g., offshore radio positioning for an exploration well early 1970s (e.g. Decca Main Chain). Ambiguity in CRS.",
         "Code": "Length.LessThan250m",
         "ID": "Length.LessThan250m",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -286,7 +286,7 @@
         "Description": "Ambiguity in CRSs, e.g. typical assigned to IHS data if not further confirmed.",
         "Code": "Length.LessThan500m",
         "ID": "Length.LessThan500m",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -318,7 +318,7 @@
         "Description": "Applicable to coordinates of which accuracy and quality cannot be verified.",
         "Code": "Length.GreaterThan500m",
         "ID": "Length.GreaterThan500m",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -351,7 +351,7 @@
         "Code": "Time.1ms",
         "AttributionAuthority": "PPDM Members",
         "ID": "Time.1ms",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -384,7 +384,7 @@
         "Code": "Time.2ms",
         "AttributionAuthority": "PPDM Members",
         "ID": "Time.2ms",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -417,7 +417,7 @@
         "Code": "Time.10ms",
         "AttributionAuthority": "PPDM Members",
         "ID": "Time.10ms",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -450,7 +450,7 @@
         "Code": "Time.LessThan1s",
         "AttributionAuthority": "PPDM Members",
         "ID": "Time.LessThan1s",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -483,7 +483,7 @@
         "Code": "Time.1s",
         "AttributionAuthority": "PPDM Members",
         "ID": "Time.1s",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -516,7 +516,7 @@
         "Code": "Time.2s",
         "AttributionAuthority": "PPDM Members",
         "ID": "Time.2s",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -549,7 +549,7 @@
         "Code": "Time.10s",
         "AttributionAuthority": "PPDM Members",
         "ID": "Time.10s",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -582,7 +582,7 @@
         "Code": "Time.LessThan1min",
         "AttributionAuthority": "PPDM Members",
         "ID": "Time.LessThan1min",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -615,7 +615,7 @@
         "Code": "Time.1min",
         "AttributionAuthority": "PPDM Members",
         "ID": "Time.1min",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -648,7 +648,7 @@
         "Code": "Mass.1g",
         "AttributionAuthority": "PPDM Members",
         "ID": "Mass.1g",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -681,7 +681,7 @@
         "Code": "Mass.10gr",
         "AttributionAuthority": "PPDM Members",
         "ID": "Mass.10gr",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -714,7 +714,7 @@
         "Code": "Mass.1kg",
         "AttributionAuthority": "PPDM Members",
         "ID": "Mass.1kg",
-        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA b44a2ceb."
+        "Source": "Workbook Authoring/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

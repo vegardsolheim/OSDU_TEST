@@ -25,7 +25,7 @@
         "Description": "Component to component connection from 'BoxPin' type",
         "Code": "BoxPin",
         "ID": "BoxPin",
-        "Source": "Workbook Authoring/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA e35eba99."
+        "Source": "Workbook Authoring/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -52,7 +52,7 @@
         "Description": "Component to component connection from 'PinBox' type",
         "Code": "PinBox",
         "ID": "PinBox",
-        "Source": "Workbook Authoring/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA e35eba99."
+        "Source": "Workbook Authoring/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -79,7 +79,7 @@
         "Description": "Component to component connection from 'BoxBox' type",
         "Code": "BoxBox",
         "ID": "BoxBox",
-        "Source": "Workbook Authoring/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA e35eba99."
+        "Source": "Workbook Authoring/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -106,7 +106,7 @@
         "Description": "Component to component connection from 'PinPin' type",
         "Code": "PinPin",
         "ID": "PinPin",
-        "Source": "Workbook Authoring/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA e35eba99."
+        "Source": "Workbook Authoring/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

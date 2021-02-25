@@ -26,7 +26,7 @@
         "Code": "BioStratigraphy",
         "AttributionAuthority": "OSDU",
         "ID": "BioStratigraphy",
-        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA c9dc6c89."
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -54,7 +54,7 @@
         "Code": "ChronoStratigraphy",
         "AttributionAuthority": "OSDU",
         "ID": "ChronoStratigraphy",
-        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA c9dc6c89."
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -82,7 +82,7 @@
         "Code": "LithoStratigraphy",
         "AttributionAuthority": "OSDU",
         "ID": "LithoStratigraphy",
-        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA c9dc6c89."
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -110,7 +110,7 @@
         "Code": "SequenceStratigraphy",
         "AttributionAuthority": "OSDU",
         "ID": "SequenceStratigraphy",
-        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA c9dc6c89."
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -138,7 +138,7 @@
         "Code": "Seismic",
         "AttributionAuthority": "OSDU",
         "ID": "Seismic",
-        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA c9dc6c89."
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -166,7 +166,7 @@
         "Code": "FluidStratigraphy",
         "AttributionAuthority": "OSDU",
         "ID": "FluidStratigraphy",
-        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA c9dc6c89."
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -194,7 +194,7 @@
         "Code": "MagnetoStratigraphy",
         "AttributionAuthority": "OSDU",
         "ID": "MagnetoStratigraphy",
-        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA c9dc6c89."
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

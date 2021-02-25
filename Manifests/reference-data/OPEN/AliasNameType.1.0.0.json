@@ -26,7 +26,7 @@
         "Code": "RegulatoryIdentifier ",
         "AttributionAuthority": "OSDU",
         "ID": "RegulatoryIdentifier",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -54,7 +54,7 @@
         "Code": "CommonName",
         "AttributionAuthority": "OSDU",
         "ID": "CommonName",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -82,7 +82,7 @@
         "Code": "SubscriptionWellName",
         "AttributionAuthority": "OSDU",
         "ID": "SubscriptionWellName",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -110,7 +110,7 @@
         "Code": "LeaseIdentifier",
         "AttributionAuthority": "OSDU",
         "ID": "LeaseIdentifier",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -138,7 +138,7 @@
         "Code": "LocalLanguageName",
         "AttributionAuthority": "OSDU",
         "ID": "LocalLanguageName",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -166,7 +166,7 @@
         "Code": "PreferredName",
         "AttributionAuthority": "OSDU",
         "ID": "PreferredName",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -194,7 +194,7 @@
         "Code": "RegulatoryName",
         "AttributionAuthority": "OSDU",
         "ID": "RegulatoryName",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -222,7 +222,7 @@
         "Code": "ShortName",
         "AttributionAuthority": "OSDU",
         "ID": "ShortName",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -250,7 +250,7 @@
         "Code": "UniqueIdentifier",
         "AttributionAuthority": "OSDU",
         "ID": "UniqueIdentifier",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -278,7 +278,7 @@
         "Code": "ProjectNumber",
         "AttributionAuthority": "OSDU",
         "ID": "ProjectNumber",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -306,7 +306,7 @@
         "Code": "WellboreNumber",
         "AttributionAuthority": "OSDU",
         "ID": "WellboreNumber",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -334,7 +334,7 @@
         "Code": "IndustryName",
         "AttributionAuthority": "OSDU",
         "ID": "IndustryName",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -362,7 +362,7 @@
         "Code": "IndustryCode",
         "AttributionAuthority": "OSDU",
         "ID": "IndustryCode",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

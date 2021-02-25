@@ -24,7 +24,7 @@
         "Name": "Casing",
         "Code": "Casing",
         "ID": "Casing",
-        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA 4ae299b9."
+        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -50,7 +50,7 @@
         "Name": "Float Collar",
         "Code": "FloatCollar",
         "ID": "FloatCollar",
-        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA 4ae299b9."
+        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -76,7 +76,7 @@
         "Name": "Hangers",
         "Code": "Hangers",
         "ID": "Hangers",
-        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA 4ae299b9."
+        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -102,7 +102,7 @@
         "Name": "Polished Bore Receptacles",
         "Code": "PolishedBoreReceptacles",
         "ID": "PolishedBoreReceptacles",
-        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA 4ae299b9."
+        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -128,7 +128,7 @@
         "Name": "Packer",
         "Code": "Packer",
         "ID": "Packer",
-        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA 4ae299b9."
+        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -154,7 +154,7 @@
         "Name": "Casing Scraper",
         "Code": "CasingScraper",
         "ID": "CasingScraper",
-        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA 4ae299b9."
+        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -180,7 +180,7 @@
         "Name": "Wellbore Equipment",
         "Code": "WellboreEquipment",
         "ID": "WellboreEquipment",
-        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA 4ae299b9."
+        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -206,7 +206,7 @@
         "Name": "Unknown",
         "Code": "Unknown",
         "ID": "Unknown",
-        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA 4ae299b9."
+        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

@@ -26,7 +26,7 @@
         "Code": "WorkCommitment",
         "AttributionAuthority": "PPDM Members",
         "ID": "WorkCommitment",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 3734901a."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -55,7 +55,7 @@
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "ID": "Offset",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 3734901a."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -84,7 +84,7 @@
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "ID": "Rental",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 3734901a."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -112,7 +112,7 @@
         "Code": "SurrenderNotice",
         "AttributionAuthority": "PPDM Members",
         "ID": "SurrenderNotice",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 3734901a."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -140,7 +140,7 @@
         "Code": "SuspensionNotice",
         "AttributionAuthority": "PPDM Members",
         "ID": "SuspensionNotice",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 3734901a."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -168,7 +168,7 @@
         "Code": "Reporting",
         "AttributionAuthority": "PPDM Members",
         "ID": "Reporting",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 3734901a."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -196,7 +196,7 @@
         "Code": "Drilling",
         "AttributionAuthority": "PPDM Members",
         "ID": "Drilling",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 3734901a."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -224,7 +224,7 @@
         "Code": "ReportingData",
         "AttributionAuthority": "PPDM Members",
         "ID": "ReportingData",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 3734901a."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -252,7 +252,7 @@
         "Code": "ReturningData",
         "AttributionAuthority": "PPDM Members",
         "ID": "ReturningData",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 3734901a."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -280,7 +280,7 @@
         "Code": "IntendedUseOfData",
         "AttributionAuthority": "PPDM Members",
         "ID": "IntendedUseOfData",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 3734901a."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -308,7 +308,7 @@
         "Code": "DeleteData",
         "AttributionAuthority": "PPDM Members",
         "ID": "DeleteData",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 3734901a."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -336,7 +336,7 @@
         "Code": "LimitationOnDerivatives",
         "AttributionAuthority": "PPDM Members",
         "ID": "LimitationOnDerivatives",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 3734901a."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -364,7 +364,7 @@
         "Code": "DataConfidentiality",
         "AttributionAuthority": "PPDM Members",
         "ID": "DataConfidentiality",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 3734901a."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -393,7 +393,7 @@
         "AttributionAuthority": "Wikipedia",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Export_restriction",
         "ID": "ExportRestriction",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 3734901a."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -421,7 +421,7 @@
         "Code": "LeaseTermination",
         "AttributionAuthority": "PPDM Members",
         "ID": "LeaseTermination",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 3734901a."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -449,7 +449,7 @@
         "Code": "DataSecurity",
         "AttributionAuthority": "PPDM Members",
         "ID": "DataSecurity",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 3734901a."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -477,7 +477,7 @@
         "Code": "DataSharing",
         "AttributionAuthority": "PPDM Members",
         "ID": "DataSharing",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 3734901a."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -505,7 +505,7 @@
         "Code": "Financial",
         "AttributionAuthority": "PPDM Members",
         "ID": "Financial",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 3734901a."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -533,7 +533,7 @@
         "Code": "Royalty",
         "AttributionAuthority": "PPDM Members",
         "ID": "Royalty",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 3734901a."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -562,7 +562,7 @@
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "ID": "OperationsNotice",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 3734901a."
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

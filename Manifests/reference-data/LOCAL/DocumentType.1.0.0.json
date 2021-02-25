@@ -31,7 +31,7 @@
         "Code": "ObserverLog",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
         "ID": "ObserverLog",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -64,7 +64,7 @@
         "Code": "CompletionReport",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
         "ID": "CompletionReport",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -100,7 +100,7 @@
         "Code": "DrillingReport",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
         "ID": "DrillingReport",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -128,7 +128,7 @@
         "Code": "SampleAnalysisReport",
         "AttributionAuthority": "PPDM Members",
         "ID": "SampleAnalysisReport",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -156,7 +156,7 @@
         "Code": "CorePhotograph",
         "AttributionAuthority": "PPDM Members",
         "ID": "CorePhotograph",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -184,7 +184,7 @@
         "Code": "FieldNotes",
         "AttributionAuthority": "PPDM Members",
         "ID": "FieldNotes",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -212,7 +212,7 @@
         "Code": "RegulatoryGuide",
         "AttributionAuthority": "PPDM Members",
         "ID": "RegulatoryGuide",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -240,7 +240,7 @@
         "Code": "ProductCatalog",
         "AttributionAuthority": "PPDM Members",
         "ID": "ProductCatalog",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -268,7 +268,7 @@
         "Code": "ServiceCatalog",
         "AttributionAuthority": "PPDM Members",
         "ID": "ServiceCatalog",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -296,7 +296,7 @@
         "Code": "EquipmentSpecifications",
         "AttributionAuthority": "PPDM Members",
         "ID": "EquipmentSpecifications",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -324,7 +324,7 @@
         "Code": "Regulations",
         "AttributionAuthority": "PPDM Members",
         "ID": "Regulations",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -352,7 +352,7 @@
         "Code": "SafetyMeetingReport",
         "AttributionAuthority": "PPDM Members",
         "ID": "SafetyMeetingReport",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -385,7 +385,7 @@
         "Code": "EmergencyResponsePlan",
         "AttributionAuthority": "PPDM Members",
         "ID": "EmergencyResponsePlan",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -413,7 +413,7 @@
         "Code": "Legislation",
         "AttributionAuthority": "PPDM Members",
         "ID": "Legislation",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -441,7 +441,7 @@
         "Code": "Correspondence",
         "AttributionAuthority": "PPDM Members",
         "ID": "Correspondence",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -469,7 +469,7 @@
         "Code": "ShippingRecord",
         "AttributionAuthority": "PPDM Members",
         "ID": "ShippingRecord",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -497,7 +497,7 @@
         "Code": "DataDump",
         "AttributionAuthority": "PPDM Members",
         "ID": "DataDump",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -525,7 +525,7 @@
         "Code": "Contract",
         "AttributionAuthority": "PPDM Members",
         "ID": "Contract",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -553,7 +553,7 @@
         "Code": "Report",
         "AttributionAuthority": "PPDM Members",
         "ID": "Report",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -581,7 +581,7 @@
         "Code": "Workflow",
         "AttributionAuthority": "PPDM Members",
         "ID": "Workflow",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -609,7 +609,7 @@
         "Code": "FinancialReport",
         "AttributionAuthority": "PPDM Members",
         "ID": "FinancialReport",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -637,7 +637,7 @@
         "Code": "Invoice",
         "AttributionAuthority": "PPDM Members",
         "ID": "Invoice",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -666,7 +666,7 @@
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "ID": "QuitClaim",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -695,7 +695,7 @@
         "AttributionAuthority": "Wikipedia",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Legal_instrument",
         "ID": "Instrument",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -724,7 +724,7 @@
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "ID": "Affidavit",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -753,7 +753,7 @@
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "ID": "Assignment",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -787,7 +787,7 @@
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "ID": "AuthorityForExpenditure",
-        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 3fac6b6b."
+        "Source": "Workbook Authoring/DocumentType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

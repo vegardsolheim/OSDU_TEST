@@ -25,7 +25,7 @@
         "Description": "Indicates that the Velocity type is a Root Mean Square velocity",
         "Code": "RMS",
         "ID": "RMS",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 47a43448."
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -52,7 +52,7 @@
         "Description": "Indicates that the Velocity type is an Average velocity",
         "Code": "Average",
         "ID": "Average",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 47a43448."
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -79,7 +79,7 @@
         "Description": "Indicates that the Velocity type is an Interval velocity",
         "Code": "Interval",
         "ID": "Interval",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 47a43448."
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -106,7 +106,7 @@
         "Description": "Indicates that the Velocity type is an Instantaneous  velocity",
         "Code": "Instantaneous",
         "ID": "Instantaneous",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 47a43448."
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -133,7 +133,7 @@
         "Description": "Indicates that the Velocity type is a Stacking velocity",
         "Code": "Stacking",
         "ID": "Stacking",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 47a43448."
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -160,7 +160,7 @@
         "Description": "Indicates that the Velocity type is a Migration velocity",
         "Code": "Migration",
         "ID": "Migration",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 47a43448."
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -187,7 +187,7 @@
         "Description": "Indicates that the Velocity type is an Apparent velocity",
         "Code": "Apparent",
         "ID": "Apparent",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 47a43448."
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -214,7 +214,7 @@
         "Description": "Indicates that the Velocity type is a Normal Moveout velocity",
         "Code": "NMO",
         "ID": "NMO",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 47a43448."
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -241,7 +241,7 @@
         "Description": "Indicates that the Velocity has been computed using Dix formula",
         "Code": "Dix",
         "ID": "Dix",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 47a43448."
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

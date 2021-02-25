@@ -25,7 +25,7 @@
         "Description": "As acquired from Field.",
         "Code": "Raw",
         "ID": "Raw",
-        "Source": "Workbook Authoring/LogType.1.0.0.xlsx; commit SHA cf49b829."
+        "Source": "Workbook Authoring/LogType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -52,7 +52,7 @@
         "Description": "Logs, which have undergone depth shift, merge and other operations.",
         "Code": "Edited",
         "ID": "Edited",
-        "Source": "Workbook Authoring/LogType.1.0.0.xlsx; commit SHA cf49b829."
+        "Source": "Workbook Authoring/LogType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -79,7 +79,7 @@
         "Description": "A single log created by splicing together two logs of the same type run at different times in the well; or by splicing two different types of log run at the same time.",
         "Code": "Composite",
         "ID": "Composite",
-        "Source": "Workbook Authoring/LogType.1.0.0.xlsx; commit SHA cf49b829."
+        "Source": "Workbook Authoring/LogType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -107,7 +107,7 @@
         "Code": "Interpreted",
         "(COMPANY: insert comment)": "Removed the synonymous \"Evaluated\".",
         "ID": "Interpreted",
-        "Source": "Workbook Authoring/LogType.1.0.0.xlsx; commit SHA cf49b829."
+        "Source": "Workbook Authoring/LogType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -134,7 +134,7 @@
         "Description": "A log, which has been environmentally corrected.",
         "Code": "Corrected",
         "ID": "Corrected",
-        "Source": "Workbook Authoring/LogType.1.0.0.xlsx; commit SHA cf49b829."
+        "Source": "Workbook Authoring/LogType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

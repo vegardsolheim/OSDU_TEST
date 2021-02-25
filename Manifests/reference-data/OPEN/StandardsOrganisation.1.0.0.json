@@ -26,7 +26,7 @@
         "Code": "ISO",
         "AttributionAuthority": "OSDU",
         "ID": "ISO",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA a1b27fb9."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -54,7 +54,7 @@
         "Code": "PPDM",
         "AttributionAuthority": "OSDU",
         "ID": "PPDM",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA a1b27fb9."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -82,7 +82,7 @@
         "Code": "ENERGISTICS",
         "AttributionAuthority": "OSDU",
         "ID": "ENERGISTICS",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA a1b27fb9."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -110,7 +110,7 @@
         "Code": "EPSG",
         "AttributionAuthority": "OSDU",
         "ID": "EPSG",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA a1b27fb9."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -138,7 +138,7 @@
         "Code": "IOGP",
         "AttributionAuthority": "OSDU",
         "ID": "IOGP",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA a1b27fb9."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -166,7 +166,7 @@
         "Code": "API",
         "AttributionAuthority": "OSDU",
         "ID": "API",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA a1b27fb9."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -194,7 +194,7 @@
         "Code": "Industry",
         "AttributionAuthority": "OSDU",
         "ID": "Industry",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA a1b27fb9."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -227,7 +227,7 @@
         "Code": "ASTM",
         "AttributionAuthority": "OSDU",
         "ID": "ASTM",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA a1b27fb9."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

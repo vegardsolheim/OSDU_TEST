@@ -26,7 +26,7 @@
         "Code": "CREATED",
         "AttributionAuthority": "OSDU",
         "ID": "CREATED",
-        "Source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 28d92b49."
+        "Source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -54,7 +54,7 @@
         "Code": "CURATING",
         "AttributionAuthority": "OSDU",
         "ID": "CURATING",
-        "Source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 28d92b49."
+        "Source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -82,7 +82,7 @@
         "Code": "CURATED",
         "AttributionAuthority": "OSDU",
         "ID": "CURATED",
-        "Source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 28d92b49."
+        "Source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

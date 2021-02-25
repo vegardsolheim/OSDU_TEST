@@ -31,7 +31,7 @@
         "Description": "'CRA C-276-125 15Cr60Ni16Mo' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CRAC27612515Cr60Ni16Mo",
         "ID": "CRAC27612515Cr60Ni16Mo",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -64,7 +64,7 @@
         "Description": "'CRA C-276-140 15Cr60Ni16Mo' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CRAC27614015Cr60Ni16Mo",
         "ID": "CRAC27614015Cr60Ni16Mo",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -97,7 +97,7 @@
         "Description": "'JFE HP1-13Cr-95' Required Grade for tubing Component - as defined from international industry members",
         "Code": "JFEHP113Cr95",
         "ID": "JFEHP113Cr95",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -130,7 +130,7 @@
         "Description": "'JFE HP1-13Cr-110' Required Grade for tubing Component - as defined from international industry members",
         "Code": "JFEHP113Cr110",
         "ID": "JFEHP113Cr110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -163,7 +163,7 @@
         "Description": "'SM 13CrM-110 ' Required Grade for tubing Component - as defined from international industry members",
         "Code": "SM13CrM110",
         "ID": "SM13CrM110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -203,7 +203,7 @@
         "Description": "'L360' Required Grade for tubing Component - as defined from international industry members",
         "Code": "L360",
         "ID": "L360",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -236,7 +236,7 @@
         "Description": "'Coil X56C' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CoilX56C",
         "ID": "CoilX56C",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -269,7 +269,7 @@
         "Description": "'SM 13CrS-110 ' Required Grade for tubing Component - as defined from international industry members",
         "Code": "SM13CrS110",
         "ID": "SM13CrS110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -302,7 +302,7 @@
         "Description": "'JFE HP2-13Cr-95 ' Required Grade for tubing Component - as defined from international industry members",
         "Code": "JFEHP213Cr95",
         "ID": "JFEHP213Cr95",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -335,7 +335,7 @@
         "Description": "'JFE HP2-13Cr-110' Required Grade for tubing Component - as defined from international industry members",
         "Code": "JFEHP213Cr110",
         "ID": "JFEHP213Cr110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -368,7 +368,7 @@
         "Description": "'SM 22Cr-125 ' Required Grade for tubing Component - as defined from international industry members",
         "Code": "SM22Cr125",
         "ID": "SM22Cr125",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -401,7 +401,7 @@
         "Description": "'SM 25CrW-125 ' Required Grade for tubing Component - as defined from international industry members",
         "Code": "SM25CrW125",
         "ID": "SM25CrW125",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -434,7 +434,7 @@
         "Description": "'Coil X60C' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CoilX60C",
         "ID": "CoilX60C",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -467,7 +467,7 @@
         "Description": "'Coil X65C' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CoilX65C",
         "ID": "CoilX65C",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -508,7 +508,7 @@
         "Description": "'L390' Required Grade for tubing Component - as defined from international industry members",
         "Code": "L390",
         "ID": "L390",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -545,7 +545,7 @@
         "Description": "'P110' Required Grade for tubing Component - as defined from international industry members",
         "Code": "P110",
         "ID": "P110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -586,7 +586,7 @@
         "Description": "'L245' Required Grade for tubing Component - as defined from international industry members",
         "Code": "L245",
         "ID": "L245",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -627,7 +627,7 @@
         "Description": "'L415' Required Grade for tubing Component - as defined from international industry members",
         "Code": "L415",
         "ID": "L415",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -668,7 +668,7 @@
         "Description": "'L290' Required Grade for tubing Component - as defined from international industry members",
         "Code": "L290",
         "ID": "L290",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -704,7 +704,7 @@
         "Description": "'N80 Type Q' Required Grade for tubing Component - as defined from international industry members",
         "Code": "N80TypeQ",
         "ID": "N80TypeQ",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -745,7 +745,7 @@
         "Description": "'L450' Required Grade for tubing Component - as defined from international industry members",
         "Code": "L450",
         "ID": "L450",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -786,7 +786,7 @@
         "Description": "'L485' Required Grade for tubing Component - as defined from international industry members",
         "Code": "L485",
         "ID": "L485",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -819,7 +819,7 @@
         "Description": "'Coil X70C' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CoilX70C",
         "ID": "CoilX70C",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -852,7 +852,7 @@
         "Description": "'CRA Alloy 28-125 27Cr31Ni4Mo' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CRAAlloy2812527Cr31Ni4Mo",
         "ID": "CRAAlloy2812527Cr31Ni4Mo",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -885,7 +885,7 @@
         "Description": "'SM 2535-110' Required Grade for tubing Component - as defined from international industry members",
         "Code": "SM2535110",
         "ID": "SM2535110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -918,7 +918,7 @@
         "Description": "'Dup25Cr7Ni3Mo-125' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Dup25Cr7Ni3Mo125",
         "ID": "Dup25Cr7Ni3Mo125",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -951,7 +951,7 @@
         "Description": "'Dup25Cr7Ni4Mo-110' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Dup25Cr7Ni4Mo110",
         "ID": "Dup25Cr7Ni4Mo110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -984,7 +984,7 @@
         "Description": "'Dup25Cr7Ni4Mo-125' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Dup25Cr7Ni4Mo125",
         "ID": "Dup25Cr7Ni4Mo125",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1017,7 +1017,7 @@
         "Description": "'Dup25Cr7Ni4Mo-140' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Dup25Cr7Ni4Mo140",
         "ID": "Dup25Cr7Ni4Mo140",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1050,7 +1050,7 @@
         "Description": "'Dup26Cr6Ni3Mo-110' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Dup26Cr6Ni3Mo110",
         "ID": "Dup26Cr6Ni3Mo110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1087,7 +1087,7 @@
         "Description": "'C75' Required Grade for tubing Component - as defined from international industry members",
         "Code": "C75",
         "ID": "C75",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1124,7 +1124,7 @@
         "Description": "'L80 9Cr' Required Grade for tubing Component - as defined from international industry members",
         "Code": "L809Cr",
         "ID": "L809Cr",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1157,7 +1157,7 @@
         "Description": "'Dup26Cr6Ni3Mo-125' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Dup26Cr6Ni3Mo125",
         "ID": "Dup26Cr6Ni3Mo125",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1190,7 +1190,7 @@
         "Description": "'SM 2535-125' Required Grade for tubing Component - as defined from international industry members",
         "Code": "SM2535125",
         "ID": "SM2535125",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1223,7 +1223,7 @@
         "Description": "'SM 2242-125 ' Required Grade for tubing Component - as defined from international industry members",
         "Code": "SM2242125",
         "ID": "SM2242125",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1256,7 +1256,7 @@
         "Description": "'15-15LC Gr100' Required Grade for tubing Component - as defined from international industry members",
         "Code": "1515LCGr100",
         "ID": "1515LCGr100",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1293,7 +1293,7 @@
         "Description": "'X-95' Required Grade for tubing Component - as defined from international industry members",
         "Code": "X95",
         "ID": "X95",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1330,7 +1330,7 @@
         "Description": "'R95' Required Grade for tubing Component - as defined from international industry members",
         "Code": "R95",
         "ID": "R95",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1367,7 +1367,7 @@
         "Description": "'Tool Joint-120' Required Grade for tubing Component - as defined from international industry members",
         "Code": "ToolJoint120",
         "ID": "ToolJoint120",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1408,7 +1408,7 @@
         "Description": "'L485' Required Grade for tubing Component - as defined from international industry members",
         "Code": "L485",
         "ID": "L485",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1445,7 +1445,7 @@
         "Description": "'C90' Required Grade for tubing Component - as defined from international industry members",
         "Code": "C90",
         "ID": "C90",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1482,7 +1482,7 @@
         "Description": "'C95' Required Grade for tubing Component - as defined from international industry members",
         "Code": "C95",
         "ID": "C95",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1519,7 +1519,7 @@
         "Description": "'H40' Required Grade for tubing Component - as defined from international industry members",
         "Code": "H40",
         "ID": "H40",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1556,7 +1556,7 @@
         "Description": "'J55' Required Grade for tubing Component - as defined from international industry members",
         "Code": "J55",
         "ID": "J55",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1593,7 +1593,7 @@
         "Description": "'P105' Required Grade for tubing Component - as defined from international industry members",
         "Code": "P105",
         "ID": "P105",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1630,7 +1630,7 @@
         "Description": "'C105' Required Grade for tubing Component - as defined from international industry members",
         "Code": "C105",
         "ID": "C105",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1663,7 +1663,7 @@
         "Description": "'4145 Gr120' Required Grade for tubing Component - as defined from international industry members",
         "Code": "4145Gr120",
         "ID": "4145Gr120",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1696,7 +1696,7 @@
         "Description": "'13Cr1Ni-80' Required Grade for tubing Component - as defined from international industry members",
         "Code": "13Cr1Ni80",
         "ID": "13Cr1Ni80",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1729,7 +1729,7 @@
         "Description": "'13Cr1Ni-95' Required Grade for tubing Component - as defined from international industry members",
         "Code": "13Cr1Ni95",
         "ID": "13Cr1Ni95",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1762,7 +1762,7 @@
         "Description": "'13Cr1Ni-110' Required Grade for tubing Component - as defined from international industry members",
         "Code": "13Cr1Ni110",
         "ID": "13Cr1Ni110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1795,7 +1795,7 @@
         "Description": "'Super13Cr4Ni1Mo-80' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Super13Cr4Ni1Mo80",
         "ID": "Super13Cr4Ni1Mo80",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1828,7 +1828,7 @@
         "Description": "'Super13Cr5Ni2Mo-80' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Super13Cr5Ni2Mo80",
         "ID": "Super13Cr5Ni2Mo80",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1861,7 +1861,7 @@
         "Description": "'Super13Cr5Ni2Mo-90' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Super13Cr5Ni2Mo90",
         "ID": "Super13Cr5Ni2Mo90",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1894,7 +1894,7 @@
         "Description": "'Super13Cr5Ni2Mo-95' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Super13Cr5Ni2Mo95",
         "ID": "Super13Cr5Ni2Mo95",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1927,7 +1927,7 @@
         "Description": "'Super13Cr5Ni2Mo-110' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Super13Cr5Ni2Mo110",
         "ID": "Super13Cr5Ni2Mo110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1960,7 +1960,7 @@
         "Description": "'Super13Cr5Ni3Mo-125' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Super13Cr5Ni3Mo125",
         "ID": "Super13Cr5Ni3Mo125",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1993,7 +1993,7 @@
         "Description": "'Dup25Cr7Ni3Mo-110' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Dup25Cr7Ni3Mo110",
         "ID": "Dup25Cr7Ni3Mo110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2026,7 +2026,7 @@
         "Description": "'CRA 2535-110 25Cr32Ni3Mo' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CRA253511025Cr32Ni3Mo",
         "ID": "CRA253511025Cr32Ni3Mo",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2059,7 +2059,7 @@
         "Description": "'CRA 2550-125 25Cr50Ni6Mo' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CRA255012525Cr50Ni6Mo",
         "ID": "CRA255012525Cr50Ni6Mo",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2092,7 +2092,7 @@
         "Description": "'CRA 2550-130 25Cr50Ni6Mo' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CRA255013025Cr50Ni6Mo",
         "ID": "CRA255013025Cr50Ni6Mo",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2125,7 +2125,7 @@
         "Description": "'CRA 2550-140 25Cr50Ni6Mo' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CRA255014025Cr50Ni6Mo",
         "ID": "CRA255014025Cr50Ni6Mo",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2158,7 +2158,7 @@
         "Description": "'CRA G3-125 22Cr50Ni7Mo' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CRAG312522Cr50Ni7Mo",
         "ID": "CRAG312522Cr50Ni7Mo",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2191,7 +2191,7 @@
         "Description": "'CRA G3-140 22Cr50Ni7Mo' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CRAG314022Cr50Ni7Mo",
         "ID": "CRAG314022Cr50Ni7Mo",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2224,7 +2224,7 @@
         "Description": "'Drill Collars-100' Required Grade for tubing Component - as defined from international industry members",
         "Code": "DrillCollars100",
         "ID": "DrillCollars100",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2257,7 +2257,7 @@
         "Description": "'Drill Collars-110' Required Grade for tubing Component - as defined from international industry members",
         "Code": "DrillCollars110",
         "ID": "DrillCollars110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2290,7 +2290,7 @@
         "Description": "'SM 2731-110' Required Grade for tubing Component - as defined from international industry members",
         "Code": "SM2731110",
         "ID": "SM2731110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2323,7 +2323,7 @@
         "Description": "'CRA Alloy 28-110 27Cr31Ni4Mo' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CRAAlloy2811027Cr31Ni4Mo",
         "ID": "CRAAlloy2811027Cr31Ni4Mo",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2360,7 +2360,7 @@
         "Description": "'C100' Required Grade for tubing Component - as defined from international industry members",
         "Code": "C100",
         "ID": "C100",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2393,7 +2393,7 @@
         "Description": "'Coil X80C' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CoilX80C",
         "ID": "CoilX80C",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2430,7 +2430,7 @@
         "Description": "'S-135' Required Grade for tubing Component - as defined from international industry members",
         "Code": "S135",
         "ID": "S135",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2463,7 +2463,7 @@
         "Description": "'Coil X90C' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CoilX90C",
         "ID": "CoilX90C",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2500,7 +2500,7 @@
         "Description": "'L80 13Cr' Required Grade for tubing Component - as defined from international industry members",
         "Code": "L8013Cr",
         "ID": "L8013Cr",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2533,7 +2533,7 @@
         "Description": "'13Cr Gr80 S42000' Required Grade for tubing Component - as defined from international industry members",
         "Code": "13CrGr80S42000",
         "ID": "13CrGr80S42000",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2566,7 +2566,7 @@
         "Description": "'13Cr Gr85 S42000' Required Grade for tubing Component - as defined from international industry members",
         "Code": "13CrGr85S42000",
         "ID": "13CrGr85S42000",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2599,7 +2599,7 @@
         "Description": "'13Cr Gr95 S42000' Required Grade for tubing Component - as defined from international industry members",
         "Code": "13CrGr95S42000",
         "ID": "13CrGr95S42000",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2632,7 +2632,7 @@
         "Description": "'CRA 2535-125 25Cr32Ni3Mo' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CRA253512525Cr32Ni3Mo",
         "ID": "CRA253512525Cr32Ni3Mo",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2665,7 +2665,7 @@
         "Description": "'CRA 825-125 21Cr42Ni3Mo' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CRA82512521Cr42Ni3Mo",
         "ID": "CRA82512521Cr42Ni3Mo",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2698,7 +2698,7 @@
         "Description": "'Dup22Cr5Ni3Mo-110' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Dup22Cr5Ni3Mo110",
         "ID": "Dup22Cr5Ni3Mo110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2731,7 +2731,7 @@
         "Description": "'Dup22Cr5Ni3Mo-125' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Dup22Cr5Ni3Mo125",
         "ID": "Dup22Cr5Ni3Mo125",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2764,7 +2764,7 @@
         "Description": "'Dup22Cr5Ni3Mo-140' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Dup22Cr5Ni3Mo140",
         "ID": "Dup22Cr5Ni3Mo140",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2797,7 +2797,7 @@
         "Description": "'Super13Cr4Ni1Mo-110' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Super13Cr4Ni1Mo110",
         "ID": "Super13Cr4Ni1Mo110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2830,7 +2830,7 @@
         "Description": "'Super13Cr4Ni1Mo-95' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Super13Cr4Ni1Mo95",
         "ID": "Super13Cr4Ni1Mo95",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2863,7 +2863,7 @@
         "Description": "'Super13Cr5Ni1Mo-110' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Super13Cr5Ni1Mo110",
         "ID": "Super13Cr5Ni1Mo110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2896,7 +2896,7 @@
         "Description": "'Super13Cr5Ni1Mo-80' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Super13Cr5Ni1Mo80",
         "ID": "Super13Cr5Ni1Mo80",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2929,7 +2929,7 @@
         "Description": "'Super13Cr5Ni1Mo-95' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Super13Cr5Ni1Mo95",
         "ID": "Super13Cr5Ni1Mo95",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2962,7 +2962,7 @@
         "Description": "'Alloy 25 Gr100' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Alloy25Gr100",
         "ID": "Alloy25Gr100",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2995,7 +2995,7 @@
         "Description": "'Alloy 25 Gr110' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Alloy25Gr110",
         "ID": "Alloy25Gr110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3028,7 +3028,7 @@
         "Description": "'CRA 2035-110 22Cr35Ni4Mo' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CRA203511022Cr35Ni4Mo",
         "ID": "CRA203511022Cr35Ni4Mo",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3061,7 +3061,7 @@
         "Description": "'CRA 2035-125 22Cr35Ni4Mo' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CRA203512522Cr35Ni4Mo",
         "ID": "CRA203512522Cr35Ni4Mo",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3094,7 +3094,7 @@
         "Description": "'CRA 2035-140 22Cr35Ni4Mo' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CRA203514022Cr35Ni4Mo",
         "ID": "CRA203514022Cr35Ni4Mo",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3131,7 +3131,7 @@
         "Description": "'L80 1Cr' Required Grade for tubing Component - as defined from international industry members",
         "Code": "L801Cr",
         "ID": "L801Cr",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3168,7 +3168,7 @@
         "Description": "'C110' Required Grade for tubing Component - as defined from international industry members",
         "Code": "C110",
         "ID": "C110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3205,7 +3205,7 @@
         "Description": "'K55' Required Grade for tubing Component - as defined from international industry members",
         "Code": "K55",
         "ID": "K55",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3242,7 +3242,7 @@
         "Description": "'L80' Required Grade for tubing Component - as defined from international industry members",
         "Code": "L80",
         "ID": "L80",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3279,7 +3279,7 @@
         "Description": "'N80' Required Grade for tubing Component - as defined from international industry members",
         "Code": "N80",
         "ID": "N80",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3316,7 +3316,7 @@
         "Description": "'Q125' Required Grade for tubing Component - as defined from international industry members",
         "Code": "Q125",
         "ID": "Q125",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3353,7 +3353,7 @@
         "Description": "'T95' Required Grade for tubing Component - as defined from international industry members",
         "Code": "T95",
         "ID": "T95",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3386,7 +3386,7 @@
         "Description": "'4145 Gr100' Required Grade for tubing Component - as defined from international industry members",
         "Code": "4145Gr100",
         "ID": "4145Gr100",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3419,7 +3419,7 @@
         "Description": "'ASTM A106 GrB' Required Grade for tubing Component - as defined from international industry members",
         "Code": "ASTMA106GrB",
         "ID": "ASTMA106GrB",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3456,7 +3456,7 @@
         "Description": "'E-75' Required Grade for tubing Component - as defined from international industry members",
         "Code": "E75",
         "ID": "E75",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3493,7 +3493,7 @@
         "Description": "'G-105' Required Grade for tubing Component - as defined from international industry members",
         "Code": "G105",
         "ID": "G105",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3526,7 +3526,7 @@
         "Description": "'1340 Gr55' Required Grade for tubing Component - as defined from international industry members",
         "Code": "1340Gr55",
         "ID": "1340Gr55",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3559,7 +3559,7 @@
         "Description": "'15-15LC Gr110' Required Grade for tubing Component - as defined from international industry members",
         "Code": "1515LCGr110",
         "ID": "1515LCGr110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3592,7 +3592,7 @@
         "Description": "'4145 Gr110' Required Grade for tubing Component - as defined from international industry members",
         "Code": "4145Gr110",
         "ID": "4145Gr110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3629,7 +3629,7 @@
         "Description": "'M65' Required Grade for tubing Component - as defined from international industry members",
         "Code": "M65",
         "ID": "M65",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3662,7 +3662,7 @@
         "Description": "'Coil X52C' Required Grade for tubing Component - as defined from international industry members",
         "Code": "CoilX52C",
         "ID": "CoilX52C",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3703,7 +3703,7 @@
         "Description": "'L320' Required Grade for tubing Component - as defined from international industry members",
         "Code": "L320",
         "ID": "L320",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3730,7 +3730,7 @@
         "Description": "'WS-1 CS' Required Grade for tubing Component - as defined from international industry members",
         "Code": "WS1CS",
         "ID": "WS1CS",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3757,7 +3757,7 @@
         "Description": "'WS-2 13Cr' Required Grade for tubing Component - as defined from international industry members",
         "Code": "WS213Cr",
         "ID": "WS213Cr",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3784,7 +3784,7 @@
         "Description": "'WS-3 9Cr1Mo' Required Grade for tubing Component - as defined from international industry members",
         "Code": "WS39Cr1Mo",
         "ID": "WS39Cr1Mo",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3811,7 +3811,7 @@
         "Description": "'WS-4 SST' Required Grade for tubing Component - as defined from international industry members",
         "Code": "WS4SST",
         "ID": "WS4SST",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3838,7 +3838,7 @@
         "Description": "'WS-5 718' Required Grade for tubing Component - as defined from international industry members",
         "Code": "WS5718",
         "ID": "WS5718",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3865,7 +3865,7 @@
         "Description": "'WS-6 925' Required Grade for tubing Component - as defined from international industry members",
         "Code": "WS6925",
         "ID": "WS6925",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3892,7 +3892,7 @@
         "Description": "'WS-7 17-4 PH' Required Grade for tubing Component - as defined from international industry members",
         "Code": "WS7174PH",
         "ID": "WS7174PH",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3919,7 +3919,7 @@
         "Description": "'WS-8 4140' Required Grade for tubing Component - as defined from international industry members",
         "Code": "WS84140",
         "ID": "WS84140",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3946,7 +3946,7 @@
         "Description": "'WS-9 42Cr4Mo' Required Grade for tubing Component - as defined from international industry members",
         "Code": "WS942Cr4Mo",
         "ID": "WS942Cr4Mo",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -3979,7 +3979,7 @@
         "Description": "'SM 2731-125' Required Grade for tubing Component - as defined from international industry members",
         "Code": "SM2731125",
         "ID": "SM2731125",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -4006,7 +4006,7 @@
         "Description": "'V-150' Required Grade for tubing Component - as defined from international industry members",
         "Code": "V150",
         "ID": "V150",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -4033,7 +4033,7 @@
         "Description": "'UD-165' Required Grade for tubing Component - as defined from international industry members",
         "Code": "UD165",
         "ID": "UD165",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -4066,7 +4066,7 @@
         "Description": "'SM-110XS' Required Grade for tubing Component - as defined from international industry members",
         "Code": "SM110XS",
         "ID": "SM110XS",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -4099,7 +4099,7 @@
         "Description": "'SM-130CY' Required Grade for tubing Component - as defined from international industry members",
         "Code": "SM130CY",
         "ID": "SM130CY",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -4126,7 +4126,7 @@
         "Description": "'VM110SS' Required Grade for tubing Component - as defined from international industry members",
         "Code": "VM110SS",
         "ID": "VM110SS",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -4153,7 +4153,7 @@
         "Description": "'SM 125-TT' Required Grade for tubing Component - as defined from international industry members",
         "Code": "SM125TT",
         "ID": "SM125TT",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -4180,7 +4180,7 @@
         "Description": "'VM95SS' Required Grade for tubing Component - as defined from international industry members",
         "Code": "VM95SS",
         "ID": "VM95SS",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -4207,7 +4207,7 @@
         "Description": "'4140-110' Required Grade for tubing Component - as defined from international industry members",
         "Code": "4140110",
         "ID": "4140110",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -4234,7 +4234,7 @@
         "Description": "'VM140-CY' Required Grade for tubing Component - as defined from international industry members",
         "Code": "VM140CY",
         "ID": "VM140CY",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -4261,7 +4261,7 @@
         "Description": "'VM125 HC' Required Grade for tubing Component - as defined from international industry members",
         "Code": "VM125HC",
         "ID": "VM125HC",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -4288,7 +4288,7 @@
         "Description": "'EX-80' Required Grade for tubing Component - as defined from international industry members",
         "Code": "EX80",
         "ID": "EX80",
-        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA bbdda457."
+        "Source": "Workbook Authoring/TubularComponentGrade.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]
