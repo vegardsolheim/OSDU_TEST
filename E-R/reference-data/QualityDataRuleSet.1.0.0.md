@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # QualityDataRuleSet 
-Generic reference object QualityDataRuleSet.
+A set of data quality rules to assess a specific aspect in the trustworthiness of data.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QualityDataRuleSet:1.0.0`
 * Governance Authorities: None
 * Link to &rarr; [Authoring Schema QualityDataRuleSet.1.0.0](../../Authoring/reference-data/QualityDataRuleSet.1.0.0.json)

@@ -74,11 +74,13 @@ Status: Published
 
 |Name|Description|Code|
 |-----|-----|-----|
-|Primary Seed|Primary Seed used as Seismic picking method |PrimarySeed|
-|Interpolated Seed|Interpolated Seed used as Seismic picking method |InterpolatedSeed|
 |Autotracked|Seismic picking performed using autotracking method |Autotracked|
-|Mixed|Seismic picking method used mixed methods (Primary seed, Interpolated seed, Autotracking or Manual)|Mixed|
+|Interpolated Seed|Interpolated Seed used as Seismic picking method |InterpolatedSeed|
 |Manual|Manual picking performed for Seismic Picking|Manual|
+|Mixed|Seismic picking method used mixed methods (Primary seed, Interpolated seed, Autotracking or Manual)|Mixed|
+|Primary Seed|Primary Seed used as Seismic picking method |PrimarySeed|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

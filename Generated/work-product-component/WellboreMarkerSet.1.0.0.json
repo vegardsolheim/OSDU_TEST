@@ -222,6 +222,11 @@
   ],
   "additionalProperties": false,
   "x-osdu-review-status": "Accepted",
+  "x-osdu-supported-file-formats": [
+    "WITSML",
+    "RESQML",
+    "csv"
+  ],
   "x-osdu-inheriting-from-kind": [
     {
       "name": "WorkProductComponent",

@@ -4,6 +4,11 @@
   "title": "SeismicTraceData",
   "description": "A single logical dataset containing seismic samples.",
   "type": "object",
+  "x-osdu-supported-file-formats": [
+    "SEGY",
+    "OpenVDS",
+    "OpenZGY"
+  ],
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"

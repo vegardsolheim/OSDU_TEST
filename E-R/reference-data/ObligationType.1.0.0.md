@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # ObligationType 
-Used to describe the type of obligations.
+A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ObligationType:1.0.0`
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
@@ -72,13 +72,30 @@ Used to describe the type of obligations.
 Status: Authoring
 
 
-|Name|
-|-----|
-|Non-disclosure|
-|Termination Of Use|
-|Non-assignment|
-|Export Restriction|
-|Limitation On Derivatives|
+|Name|Description|Code|AttributionAuthority|AttributionPublication|
+|-----|-----|-----|-----|-----|
+|Data Confidentiality|A requirement, specified in a data sale or data sharing agreement, or a joint venture agreement, to hold confidential all data obtained pursuant to the agreement.|DataConfidentiality|PPDM Members|-|
+|Data Security|A specified duty to secure the data against unauthorized or unlawful access.|DataSecurity|PPDM Members|-|
+|Data Sharing|A duty, specified in a JOA or other agreement, to share with all parties the data obtained during the life the agreement.|DataSharing|PPDM Members|-|
+|Delete Data|A requirement to destroy all data, obtained through an agreement for data sharing or data subscription, after a specified period of time or other conditions.|DeleteData|PPDM Members|-|
+|Drilling|As set out in an agreement, a requirement to spud or complete a well or wells before a specified date, in specified locations or according to other conditions in the agreement.|Drilling|PPDM Members|-|
+|Export Restriction|A limitation on the quantity of product exported to a specific country or countries by a Government.|ExportRestriction|Wikipedia|https://en.wikipedia.org/wiki/Export_restriction|
+|Financial|Obligations for financial payments and accounting are specified in a Joint Operating Agreement, Lease, Purchase and Sale Agreement or other contract.|Financial|PPDM Members|-|
+|Intended Use of Data|A requirement that data shared or delivered according to the agreement is used only for specified purposes.|IntendedUseOfData|PPDM Members|-|
+|Lease Termination|A requirement to give advance notice to the lessor (permittor) or partners whereby the lessee (permittee) indicates the intention to terminate all or part of the lease.|LeaseTermination|PPDM Members|-|
+|Limitation On Derivatives|A restriction on the use of certain products derived from data obtained through purchase or subscription from a third party.|LimitationOnDerivatives|PPDM Members|-|
+|Offset|An obligation in some leases that requires the holder of the mineral rights, by virtue of the terms of lease, to drill or take some other action on lands that offset [are adjacent to] acreage found to be productive. The lessor usually issues this obligation.|Offset|CAPLA|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
+|Operations Notice|[A requirement to issue advance notice] of a proposed operation by a party in writing (usually the Operator) pursuant to an operating agreement to participate or not in the joint operation. The notice has a date in which responses must be received.|OperationsNotice|CAPLA|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
+|Rental|[Period payments, usually] including royalties, dues, fees, rates or charges other than money... but does not include money payable as the whole or part of a purchase price.|Rental|CAPLA|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
+|Reporting Data|A requirement to submit data to another party to the agreement. The agreement may define the data types, formats, quality, timing of delivery, etc.|ReportingData|PPDM Members|-|
+|Reporting|A requirement to submit interim, periodic or final reports to other parties in an agreement. |Reporting|PPDM Members|-|
+|Returning Data|A requirement to return all data, obtained through an agreement for data sharing or data subscription, after a specified period of time or other conditions.|ReturningData|PPDM Members|-|
+|Royalty|A requirement to pay money to a lessor (government or private) or the holder of a non-working interest. The royalty is based on the value of the produced resource. The rate and payment schedule are set out in an agreement (e.g. lease.)|Royalty|PPDM Members|-|
+|Surrender Notice|An application to the lessor (permittor) whereby the lessee (permittee) indicates the intention to terminate all or part of the lease.|SurrenderNotice|PPDM Members|-|
+|Suspension Notice|Notice given to the lessor that a previously completed well is no longer being produced.|SuspensionNotice|PPDM Members|-|
+|Work Commitment|Activities and/or expenditures specified in an agreement. These are usually associated with start and/or end dates.|WorkCommitment|PPDM Members|-|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

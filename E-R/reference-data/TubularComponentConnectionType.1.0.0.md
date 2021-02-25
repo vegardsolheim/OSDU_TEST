@@ -74,16 +74,18 @@ Status: Authoring
 
 |Name|Description|Code|
 |-----|-----|-----|
+|Any.Cemented-in-Place|Cemented in Place typed connection for any type of Tubular Component|AnyCementedInPlace|
 |Casing.Landed|Landed typed connection of a Casing Component|CasingLanded|
 |Casing.Self-Sealing-Threaded|Self-Sealing-Threaded  typed connection of a Casing Component|CasingSelfSealingThreaded|
-|Tubing.DogsCompressionFit-NotSealed|Dogs Compression Fit NotSealed  typed connection of a Tubing Component|TubingDogsCompressionFitNotSealed|
 |Rod.Eating Nipple-Cup|Eating Nipple-Cup  typed connection of a Rod Component|RodEatingNippleCup|
-|Any.Cemented-in-Place|Cemented in Place typed connection for any type of Tubular Component|AnyCementedInPlace|
+|Tubing.DogsCompressionFit-NotSealed|Dogs Compression Fit NotSealed  typed connection of a Tubing Component|TubingDogsCompressionFitNotSealed|
 |box|Component connection from &#x27;box&#x27; type|box|
 |flange|Component connection from &#x27;flange&#x27; type|flange|
 |mandrel|Component connection from &#x27;mandrel&#x27; type|mandrel|
 |pin|Component connection from &#x27;pin&#x27; type|pin|
 |welded|Component connection from &#x27;welded&#x27; type|welded|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

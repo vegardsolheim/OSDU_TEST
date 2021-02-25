@@ -7,6 +7,7 @@
 An umbilical is any control, power or sensor cable or tube run through an outlet on the wellhead down to a particular receptacle on a downhole component (power or hydraulic line) or simply to a specific depth (sensors). Examples include Gas lift injection tube, Subsea valve control line, ESP power cable, iWire for external gauges, external Fiber Optic Sensor cable. Umbilicals are run outside of the casing or completion assembly and are typically attached by clamps. Umbilicals are run in hole same time as the host assembly. Casing Umbilicals may be cemented in place e.g. Fiber Optic.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--TubularUmbilical:1.0.0`
 * Governance Authorities: OSDU
+* Supported formats: `WITSML`, `csv`
 * Link to &rarr; [Authoring Schema TubularUmbilical.1.0.0](../../Authoring/work-product-component/TubularUmbilical.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularUmbilical.1.0.0](../../Generated/work-product-component/TubularUmbilical.1.0.0.json)
 * Link to &rarr; [Example Record TubularUmbilical.1.0.0](../../Examples/work-product-component/TubularUmbilical.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

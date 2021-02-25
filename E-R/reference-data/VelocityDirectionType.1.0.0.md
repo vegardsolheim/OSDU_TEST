@@ -74,8 +74,10 @@ Status: Published
 
 |Name|Description|Code|
 |-----|-----|-----|
-|Vertical|The velocity follows the vertical direction|Vertical|
 |Dip-Azimuth|The velocity follows the Dip-Azimuth direction|DipAzimuth|
+|Vertical|The velocity follows the vertical direction|Vertical|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # DocumentType 
-Used to describe the type of documents.
+A piece of printed or electronic material containing communication or evidence that is intended for persistent or permanent record.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DocumentType:1.0.0`
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
@@ -62,6 +62,47 @@ Used to describe the type of documents.
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for DocumentType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|
+|-----|-----|-----|-----|-----|-----|
+|Affidavit|-|A statement reduced to writing and sworn or affirmed before someone who is authorized to administer an oath.|Affidavit|CAPLA|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
+|Assignment|-|A document outlining the transfer of interest between various parties.|Assignment|CAPLA|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
+|Authority For Expenditure|AFE|Proposed expenses for a particular project.|AuthorityForExpenditure|CAPLA|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
+|Completion Report|End of Drilling Report|A completion report is written at the conclusion of specified operations in constructing a well. Regulatory and regional differences impact the details included, but often describe the lithology of the well, the steps taken to construct a wellbore, the results of various analysis and the outcome of the operation. |CompletionReport|OSDU Data Definitions subcommittee|-|
+|Contract|-|Documentation agreement between parties|Contract|PPDM Members|-|
+|Core Photograph|-|High resolution photographs are used as pictorial evidence of the rock structure in a core section. |CorePhotograph|PPDM Members|-|
+|Correspondence|-|Communications between two parties, emails, written documents|Correspondence|PPDM Members|-|
+|Data Dump|-|Typically logs from tapes, job runs, and other necessary printouts|DataDump|PPDM Members|-|
+|Drilling Report|Daily Drilling Report, DDR|Drilling reports are created by field operatives while a well is being drilled. They usually contain details about the equipment in use, the crew on duty, the lithology encountered, and materials used.|DrillingReport|OSDU Data Definitions subcommittee|-|
+|Emergency Response Plan|ERP|A document that lays out the plans for emergency response to an physical or environmental incident.  Usually lays out communications, activities, notifications and lines of authority. |EmergencyResponsePlan|PPDM Members|-|
+|Equipment Specifications|-|Equipment specifications are written documents or manuals that describe of production capacity, mechanical tolerances, sizes, power requirement, fabrication methods and other details of the equipment.  |EquipmentSpecifications|PPDM Members|-|
+|Field Notes|-|Field notes are usually organized by time and may be taken during any field operations, and often provide informal descriptions about activities, materials and events. |FieldNotes|PPDM Members|-|
+|Financial Report|-|Report of financial activities of particular projects, entities, or businesses|FinancialReport|PPDM Members|-|
+|Instrument|-|A legal term for any formally executed written document that...expresses a legally enforceable act, process, or contractual duty, obligation, or right...Examples include deed, lease, contract, legislative act.|Instrument|Wikipedia|https://en.wikipedia.org/wiki/Legal_instrument|
+|Invoice|-|A request for payment for a product or service.|Invoice|PPDM Members|-|
+|Legislation|-|Legislation, often called Acts, are passed by governments to describe what must or must not be done.  |Legislation|PPDM Members|-|
+|Observer Log|Observers log|The observers log is a document completed during seismic field work.  It records conditions for each energy source (shot point), the recording(s) made and other pertinent information. |ObserverLog|OSDU Data Definitions subcommittee|-|
+|Product Catalog|-|A list and description of products, usually from a specific vendor. |ProductCatalog|PPDM Members|-|
+|Quit Claim|-|Document or notice under an agreement that relinquishes to other parties any rights or interests that a party may have in a property. No monetary compensation is involved.|QuitClaim|CAPLA|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
+|Regulations|-|Regulations are laws that control the way that a business can operate, or a group of laws considered together. Regulations specify how legislation or Acts are enacted. |Regulations|PPDM Members|-|
+|Regulatory Guide|-|Regulatory guides are developed by regulators to assist in consistent fulfillment of regulations using structured or organized methods.  Regulatory guides usually provide the most detailed descriptions of regulatory requirements.  These are based on current legislation and are subject to change.  |RegulatoryGuide|PPDM Members|-|
+|Report|-|Processing, interpretation, geological reports|Report|PPDM Members|-|
+|Safety Meeting Report|-|A report about a daily or weekly safety meeting that covers attendance, schedules, current events or incidents, and action items. |SafetyMeetingReport|PPDM Members|-|
+|Sample Analysis Report|-|Laboratory analysis of solid, liquid or gaseous materials are provided in a report describing methods and results. The data may be presented as lists or charts and may be in proprietary format or PDF.  |SampleAnalysisReport|PPDM Members|-|
+|Service Catalog|-|A list and description of services, usually from a specific vendor. |ServiceCatalog|PPDM Members|-|
+|Shipping Record|-|Shipping transmittal, courier documents|ShippingRecord|PPDM Members|-|
+|Workflow|-|Processing workflow|Workflow|PPDM Members|-|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

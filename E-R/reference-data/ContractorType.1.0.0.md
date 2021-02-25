@@ -74,10 +74,12 @@ Status: Published
 
 |Name|Description|Code|
 |-----|-----|-----|
-|Recording|Performs data acquisition.|Record|
+|Data Processing|Transforms data.|DataProcessing|
 |Line Clearing|Prepares onshore swath access.|LineClearing|
 |Positioning|Establishes location of surface equipment.|Position|
-|Data Processing|Transforms data.|DataProcessing|
+|Recording|Performs data acquisition.|Record|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

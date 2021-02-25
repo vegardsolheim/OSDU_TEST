@@ -74,12 +74,14 @@ Status: Authoring
 
 |Name|AliasName|AliasNameTypeID|Description|Code|AttributionAuthority|
 |-----|-----|-----|-----|-----|-----|
+|Beam Pump|Sucker-Rod Pump|-|Artificial lift applied with beam (or sucker-rod) pump.|BeamPump|OSDU|
+|Electrical Submersible Pump|ESP|Acronym|Artificial lift applied with an electrical, submersible, pump.|ElectricalSubmersiblePump|OSDU|
+|Gas Lift|-|-|Artificial lift applied with gas.|GasLift|OSDU|
 |No Artificial Lift|-|-|No artificial lift used|NoArtificialLift|OSDU|
 |Other Lift Type|-|-|Artificial lift applied with an unreferenced method|OtherLiftType|OSDU|
-|Gas Lift|-|-|Artificial lift applied with gas.|GasLift|OSDU|
-|Electrical Submersible Pump|ESP|Acronym|Artificial lift applied with an electrical, submersible, pump.|ElectricalSubmersiblePump|OSDU|
-|Beam Pump|Sucker-Rod Pump|-|Artificial lift applied with beam (or sucker-rod) pump.|BeamPump|OSDU|
 |Progressive Cavity Pump|PCP|Acronym|Artificial lift applied with a progressive cavity pump|ProgressiveCavityPump|OSDU|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

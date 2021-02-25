@@ -74,9 +74,11 @@ Status: Authoring
 
 |Name|Description|Code|
 |-----|-----|-----|
-|Planned|The described object is in a planning phase|Planned|
 |Concrete|The described object is in place, delivered and finalized|Concrete|
+|Planned|The described object is in a planning phase|Planned|
 |Prototyped|The described object is in delivered but on a testing/prototype version|Prototyped|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

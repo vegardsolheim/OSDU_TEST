@@ -74,10 +74,12 @@ Status: Authoring
 
 |Name|ID|Description|Code|AttributionAuthority|
 |-----|-----|-----|-----|-----|
+|Acronym|Acronym|An abbreviation formed from the initial letters of the full name and pronounced as a word.|-|OSDU|
+|Moniker|Moniker|A nickname or an informal label, often drawing attention to a particular attribute.|-|OSDU|
 |Standard Identifier|StandardIdentifier|General purpose type for standard identifier.|StandardIdentifier|OSDU|
 |System Identifier|SystemIdentifier|General purpose type for System Identifier.|SystemIdentifier|OSDU|
-|Moniker|Moniker|A nickname or an informal label, often drawing attention to a particular attribute.|-|OSDU|
-|Acronym|Acronym|An abbreviation formed from the initial letters of the full name and pronounced as a word.|-|OSDU|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

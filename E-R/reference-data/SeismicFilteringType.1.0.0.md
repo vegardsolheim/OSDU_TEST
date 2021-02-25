@@ -74,19 +74,21 @@ Status: Published
 
 |Name|Description|Code|
 |-----|-----|-----|
-|Low Cut|Lower frequencies filtered out (aka High pass)|LowCut|
+|Bandpass|Lower and upper frequencies filtered out.|Bandpass|
+|F-K|Signal removal in frequency-wavenumber space.|FK|
 |High Cut|Upper frequencies filtered out (aka Low pass)|HighCut|
-|Spiking Deconvolution|Time-domain, least squares prediction of flat spectrum..|Decon|
+|K-L|Karhunen–Loève filter.|KL|
+|Low Cut|Lower frequencies filtered out (aka High pass)|LowCut|
+|Maximum Entropy|Signal prediction with maximum uncertainty using burg method.|MaxEntropy|
+|Minimum Entropy|Signal prediction maximizing spikiness.|MinEntropy|
 |Multiple Elimination|General class of multiple removal.|Demultiple|
 |Notch|Specific, narrow band of frequencies filtered out.|Notch|
 |Predictive Deconvolution|Time domain, least squares prediction and removal of time shifted signal.|PredDecon|
-|Wiener|General class least-squares filtering using wiener-levinson method.|Wiener|
-|Maximum Entropy|Signal prediction with maximum uncertainty using burg method.|MaxEntropy|
-|Minimum Entropy|Signal prediction maximizing spikiness.|MinEntropy|
-|F-K|Signal removal in frequency-wavenumber space.|FK|
+|Spiking Deconvolution|Time-domain, least squares prediction of flat spectrum..|Decon|
 |Tau-P|Signal removal in ray parameter-intercept time space.|TauP|
-|K-L|Karhunen–Loève filter.|KL|
-|Bandpass|Lower and upper frequencies filtered out.|Bandpass|
+|Wiener|General class least-squares filtering using wiener-levinson method.|Wiener|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

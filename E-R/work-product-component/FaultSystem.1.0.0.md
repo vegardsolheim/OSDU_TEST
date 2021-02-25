@@ -7,6 +7,7 @@
 A set of picked faults.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--FaultSystem:1.0.0`
 * Governance Authorities: OSDU
+* Supported formats: `RESQML`, `csv`
 * Link to &rarr; [Authoring Schema FaultSystem.1.0.0](../../Authoring/work-product-component/FaultSystem.1.0.0.json)
 * Link to &rarr; [Generated Schema FaultSystem.1.0.0](../../Generated/work-product-component/FaultSystem.1.0.0.json)
 * Link to &rarr; [Example Record FaultSystem.1.0.0](../../Examples/work-product-component/FaultSystem.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

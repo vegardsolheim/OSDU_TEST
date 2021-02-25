@@ -74,13 +74,15 @@ Status: Published
 
 |Name|Description|Code|
 |-----|-----|-----|
+|Delta|Anisotropy parameter - near offset |Delta|
+|Epsilon|Anisotropy parameter - horizontal versus vertical difference|Epsilon|
+|Eta|Anisotropy parameter - long offset deviation from nmo|Eta|
 |V0|Velocity parameter - zero offset|V0|
 |Vnmo|Velocity parameter - hyperbolic moveout|Vnmo|
 |Vp|Velocity parameter - primary wave group velocity|Vp|
 |Vs|Velocity parameter - shear wave group velocity|Vs|
-|Delta|Anisotropy parameter - near offset |Delta|
-|Eta|Anisotropy parameter - long offset deviation from nmo|Eta|
-|Epsilon|Anisotropy parameter - horizontal versus vertical difference|Epsilon|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

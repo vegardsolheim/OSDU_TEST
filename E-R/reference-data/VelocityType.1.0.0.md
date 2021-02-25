@@ -74,15 +74,17 @@ Status: Published
 
 |Name|Description|Code|
 |-----|-----|-----|
-|RMS|Indicates that the Velocity type is a Root Mean Square velocity|RMS|
-|Average|Indicates that the Velocity type is an Average velocity|Average|
-|Interval|Indicates that the Velocity type is an Interval velocity|Interval|
-|Instantaneous|Indicates that the Velocity type is an Instantaneous  velocity|Instantaneous|
-|Stacking|Indicates that the Velocity type is a Stacking velocity|Stacking|
-|Migration|Indicates that the Velocity type is a Migration velocity|Migration|
 |Apparent|Indicates that the Velocity type is an Apparent velocity|Apparent|
-|NMO|Indicates that the Velocity type is a Normal Moveout velocity|NMO|
+|Average|Indicates that the Velocity type is an Average velocity|Average|
 |Dix|Indicates that the Velocity has been computed using Dix formula|Dix|
+|Instantaneous|Indicates that the Velocity type is an Instantaneous  velocity|Instantaneous|
+|Interval|Indicates that the Velocity type is an Interval velocity|Interval|
+|Migration|Indicates that the Velocity type is a Migration velocity|Migration|
+|NMO|Indicates that the Velocity type is a Normal Moveout velocity|NMO|
+|RMS|Indicates that the Velocity type is a Root Mean Square velocity|RMS|
+|Stacking|Indicates that the Velocity type is a Stacking velocity|Stacking|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

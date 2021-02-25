@@ -74,8 +74,10 @@ Status: Published
 
 |Name|Description|Code|AttributionAuthority|AttributionPublication|
 |-----|-----|-----|-----|-----|
-|Well|A Well is a permitted or actual drilled hole in the ground designed to exchange (or facilitate the exchange of) fluids between a subsurface reservoir and the surface (or another reservoir), or to enable the detection and measurement of rock properties.|Well|PPDM|https://whatisawell.ppdm.org/components|
 |Wellbore|A Wellbore is a path of drilled footage, from the Well (top/start) to a terminating point (bottom/end).|Wellbore|PPDM|https://whatisawell.ppdm.org/components|
+|Well|A Well is a permitted or actual drilled hole in the ground designed to exchange (or facilitate the exchange of) fluids between a subsurface reservoir and the surface (or another reservoir), or to enable the detection and measurement of rock properties.|Well|PPDM|https://whatisawell.ppdm.org/components|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

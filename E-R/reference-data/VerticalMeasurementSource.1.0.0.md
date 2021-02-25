@@ -76,6 +76,8 @@ Status: Authoring
 |-----|-----|-----|
 |Driller|Measurement was taken by the Drilling company|DRL|
 |Logger|Measurement was taken by the Logging company|LOG|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

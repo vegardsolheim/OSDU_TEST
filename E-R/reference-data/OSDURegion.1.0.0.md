@@ -76,8 +76,10 @@ Status: Authoring
 |-----|-----|-----|
 |AWSEastUSA|Amazon Web Services - Region for East USA (Ohio)|AWSEastUSA|
 |AWSEuropeMilano|Amazon Web Services - European Region for Milano area|AWSEuropeMilano|
-|AzureNorthEurope|Microsoft Azure region for Northern Europe|AzureNorthEurope|
 |AzureAustralia|Microsoft Azure region for Australia|AzureAustralia|
+|AzureNorthEurope|Microsoft Azure region for Northern Europe|AzureNorthEurope|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

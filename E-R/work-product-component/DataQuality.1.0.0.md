@@ -7,6 +7,7 @@
 This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--DataQuality:1.0.0`
 * Governance Authorities: OSDU
+* Supported formats: `csv`
 * Link to &rarr; [Authoring Schema DataQuality.1.0.0](../../Authoring/work-product-component/DataQuality.1.0.0.json)
 * Link to &rarr; [Generated Schema DataQuality.1.0.0](../../Generated/work-product-component/DataQuality.1.0.0.json)
 * Link to &rarr; [Example Record DataQuality.1.0.0](../../Examples/work-product-component/DataQuality.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

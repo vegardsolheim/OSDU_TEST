@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--FacilityStateType:1.0.0",
   "title": "FacilityStateType",
-  "description": "Used to describe the type of facility states.",
+  "description": "A general classification of the functional capability of a constructed object at a point in time.",
   "type": "object",
   "properties": {
     "id": {

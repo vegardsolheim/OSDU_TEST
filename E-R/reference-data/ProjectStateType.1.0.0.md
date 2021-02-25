@@ -74,14 +74,16 @@ Status: Published
 
 |Name|Description|Code|
 |-----|-----|-----|
-|Proposal|Under consideration for action.|Prop|
-|Planning|Provisionally accepted while details are fleshed out.|Plan|
-|Procurement|Funding approved and materiel and personnel getting acquired.|Proc|
-|Regulatory|Government approvals in progress.|Reg|
-|Mobilization|Execution approved and getting staged.|Mob|
-|Execution|Project underway.|Exec|
 |Demobilization|Project goals completed or terminated and execution components getting removed.|Demob|
+|Execution|Project underway.|Exec|
+|Mobilization|Execution approved and getting staged.|Mob|
+|Planning|Provisionally accepted while details are fleshed out.|Plan|
 |Postmortem|Execution completed and under review.|Postmort|
+|Procurement|Funding approved and materiel and personnel getting acquired.|Proc|
+|Proposal|Under consideration for action.|Prop|
+|Regulatory|Government approvals in progress.|Reg|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
