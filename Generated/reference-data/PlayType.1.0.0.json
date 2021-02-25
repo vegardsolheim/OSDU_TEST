@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--PlayType:1.0.0",
   "title": "PlayType",
-  "description": "PlayType further classifies a play.",
+  "description": "The focus or area conducive to hydrocarbon discovery and includes the related activities for the development and production of the reservoir.",
   "type": "object",
   "properties": {
     "id": {

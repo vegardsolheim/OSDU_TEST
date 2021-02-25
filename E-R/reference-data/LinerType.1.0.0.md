@@ -74,9 +74,11 @@ Status: Authoring
 
 |Name|Description|Code|
 |-----|-----|-----|
-|Slotted|Slotted Liner|Slotted|
 |Gravel Packed|Gravel Packed Liner|GravelPacked|
 |Pre-Perforated|Pre-Perforated Liner|PrePerforated|
+|Slotted|Slotted Liner|Slotted|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

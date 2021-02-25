@@ -74,10 +74,12 @@ Status: Authoring
 
 |Name|Description|Code|
 |-----|-----|-----|
-|Proprietary|The data is owned by the company|Proprietary|
 |Licensed|The data usage is under control of a license agreement (owned by other)|Licensed|
-|Unlicensed|The data is public - without any license usage right that apply|Unlicensed|
 |Open|The data is under control of an open licensing|Open|
+|Proprietary|The data is owned by the company|Proprietary|
+|Unlicensed|The data is public - without any license usage right that apply|Unlicensed|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

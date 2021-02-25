@@ -74,11 +74,13 @@ Status: Published
 
 |Name|Description|Code|
 |-----|-----|-----|
-|Isotropic|Media does not exhibit anisotropy.|Isotropic|
-|VTI|Vertical transverse isotropy.|VTI|
 |HTI|Horizontal transverse isotropy.|HTI|
-|TTI|Tilted transverse isotropy.|TTI|
+|Isotropic|Media does not exhibit anisotropy.|Isotropic|
 |Orthorhombic|Three orthogonal planes of symmetry.|Orthorhombic|
+|TTI|Tilted transverse isotropy.|TTI|
+|VTI|Vertical transverse isotropy.|VTI|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

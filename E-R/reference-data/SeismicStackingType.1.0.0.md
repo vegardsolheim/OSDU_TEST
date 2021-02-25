@@ -74,13 +74,15 @@ Status: Published
 
 |Name|Description|Code|
 |-----|-----|-----|
+|Diversity Stack|Traces are summed using diversity algorithm (weighting by inverse energy level)|DivStk|
 |Full Stack|All traces in depth point gather are summed|Stk|
-|Partial Stack|A limited range of traces in depth point gather are summed|PartStk|
-|Partial Stack - Offset|A limited range of traces in depth point gather - defined by shot-receiver offset - are summed|OffStk|
+|Median Stack|Trace average of gather based on median rather than mean|MedStk|
 |Partial Stack - Angle|A limited range of traces in depth point gather - defined by incident angle - are summed|AngStk|
 |Partial Stack - Azimuth|A limited range of traces in depth point gather - defined by shot-receiver azimuth - are summed|AzmStk|
-|Diversity Stack|Traces are summed using diversity algorithm (weighting by inverse energy level)|DivStk|
-|Median Stack|Trace average of gather based on median rather than mean|MedStk|
+|Partial Stack - Offset|A limited range of traces in depth point gather - defined by shot-receiver offset - are summed|OffStk|
+|Partial Stack|A limited range of traces in depth point gather are summed|PartStk|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

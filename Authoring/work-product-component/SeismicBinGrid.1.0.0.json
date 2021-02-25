@@ -4,6 +4,10 @@
   "title": "SeismicBinGrid",
   "description": "A representation of the surface positions for each subsurface node in a set of processed trace data work product components with common positions.  Different sampling (spacing) and extents (ranges) in the trace data may be handled by the same bin grid.",
   "type": "object",
+  "x-osdu-supported-file-formats": [
+    "P6/11",
+    "csv"
+  ],
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"

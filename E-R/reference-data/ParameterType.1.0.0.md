@@ -87,8 +87,10 @@ Status: Published
 
 |Name|Description|Code|AttributionAuthority|
 |-----|-----|-----|-----|
-|Slot Name|Slot Name|SlotName|OSDU|
 |Permit Number|Permit Number|PermitNumber|OSDU|
+|Slot Name|Slot Name|SlotName|OSDU|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -74,27 +74,29 @@ Status: Authoring
 
 |Name|Description|Code|AttributionAuthority|
 |-----|-----|-----|-----|
-|Pore Pressure|Curve describing the values from a Pore Pressure Analysis|PorePressure|OSDU|
-|Formation Pressure|Curve describing the values from a Formation Pressure Analysis|FormationPressure|OSDU|
-|Fracture Pressure|Curve describing the values from a Fracture Pressure Analysis|FracturePressure|OSDU|
-|Stress|Curve describing a Stress test|Stress|OSDU|
+|Compaction Trendline|Curve describing The Normal Compaction Trend Line eg the sonic and resistivity values if the pore pressure were normal |CompactionTrendline|OSDU|
+|Effective Stress Gradient|Curve describing an Effective Stress test Gradient|EffectiveStressGradient|OSDU|
 |Effective Stress|Curve describing an Effective Stress test|EffectiveStress|OSDU|
+|Formation Pressure Gradient|Curve describing the values from a Formation Pressure Gradient|FormationPressureGradient|OSDU|
+|Formation Pressure|Curve describing the values from a Formation Pressure Analysis|FormationPressure|OSDU|
+|Fracture Pressure Gradient|Curve describing the values from a Fracture Pressure Gradient|FracturePressureGradient|OSDU|
+|Fracture Pressure|Curve describing the values from a Fracture Pressure Analysis|FracturePressure|OSDU|
+|Geomechnanics|Curve describing the value from a Geomechanical answer analysis|Geomechnanics|OSDU|
+|MPD |Curve displaying the Managed Pressure Drilling|MPD|OSDU|
+|Margin|Curve describing the margin used for the PPFG Study|Margin|OSDU|
+|Overpressure Gradient|Curve from an Overpressure Gradient|OverpressureGradient|OSDU|
 |Overpressure|Curve from an Overpressure analysis|Overpressure|OSDU|
 |Pore Pressure Gradient|Curve describing the values from a Pore Pressure Gradient|PorePressureGradient|OSDU|
-|Formation Pressure Gradient|Curve describing the values from a Formation Pressure Gradient|FormationPressureGradient|OSDU|
-|Fracture Pressure Gradient|Curve describing the values from a Fracture Pressure Gradient|FracturePressureGradient|OSDU|
+|Pore Pressure|Curve describing the values from a Pore Pressure Analysis|PorePressure|OSDU|
+|Reference |Reference curve|Reference|OSDU|
+|Sedimentation Rate|Curve describing the sedimentation rate|SedimentationRate|OSDU|
 |Stress Gradient|Curve describing a Stress test Gradient|StressGradient|OSDU|
-|Effective Stress Gradient|Curve describing an Effective Stress test Gradient|EffectiveStressGradient|OSDU|
-|Overpressure Gradient|Curve from an Overpressure Gradient|OverpressureGradient|OSDU|
-|Compaction Trendline|Curve describing The Normal Compaction Trend Line eg the sonic and resistivity values if the pore pressure were normal |CompactionTrendline|OSDU|
+|Stress|Curve describing a Stress test|Stress|OSDU|
+|Temperature|Temperature values curve|Temperature|OSDU|
 |Transform Model Parameter|Curve describing the Transform Model applied to the data|TransformModelParameter|OSDU|
 |Window|Curve describing the Window of PPFG calculation|Window|OSDU|
-|Margin|Curve describing the margin used for the PPFG Study|Margin|OSDU|
-|MPD |Curve displaying the Managed Pressure Drilling|MPD|OSDU|
-|Temperature|Temperature values curve|Temperature|OSDU|
-|Sedimentation Rate|Curve describing the sedimentation rate|SedimentationRate|OSDU|
-|Reference |Reference curve|Reference|OSDU|
-|Geomechnanics|Curve describing the value from a Geomechanical answer analysis|Geomechnanics|OSDU|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

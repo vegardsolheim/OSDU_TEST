@@ -74,13 +74,15 @@ Status: Published
 
 |Name|Description|Code|
 |-----|-----|-----|
+|Field|Indicates that the Seismic processing is at the Field stage|Field|
+|Inversion|Indicates that the Seismic processing is at the Inversion stage|Inversion|
 |Migration|Indicates that the Seismic processing is at the Migration stage|Migration|
 |Modeling Result|Indicates that the Seismic processing is at the Modeling Result stage|ModelingResult|
-|Synthetic Model|Indicates that the Seismic processing is at the Synthetic modeling stage|SyntheticModel|
-|Inversion|Indicates that the Seismic processing is at the Inversion stage|Inversion|
 |Phase Rotation|Indicates that the Seismic processing is at the Phase Rotation stage|PhaseRotation|
 |Stack|Indicates that the Seismic processing is at the Stack stage|Stack|
-|Field|Indicates that the Seismic processing is at the Field stage|Field|
+|Synthetic Model|Indicates that the Seismic processing is at the Synthetic modeling stage|SyntheticModel|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

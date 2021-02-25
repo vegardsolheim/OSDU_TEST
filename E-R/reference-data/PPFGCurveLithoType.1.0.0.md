@@ -74,12 +74,14 @@ Status: Authoring
 
 |Name|Description|Code|AttributionAuthority|
 |-----|-----|-----|-----|
+|Carbonate|Curve associated to a carbonate dominant lithology|Carbonate|OSDU|
+|Composite|Curve associated to a composite lithology|Composite|OSDU|
+|Igneous|Curve associated to a igneous rock dominant lithology|Igneous|OSDU|
+|Salt|Curve associated to a salt dominant lithology|Salt|OSDU|
 |Sand|Curve associated to a sand dominant lithology|Sand|OSDU|
 |Shale|Curve associated to a shale dominant lithology|Shale|OSDU|
-|Carbonate|Curve associated to a carbonate dominant lithology|Carbonate|OSDU|
-|Salt|Curve associated to a salt dominant lithology|Salt|OSDU|
-|Igneous|Curve associated to a igneous rock dominant lithology|Igneous|OSDU|
-|Composite|Curve associated to a composite lithology|Composite|OSDU|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

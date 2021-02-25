@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # ProspectType 
-ProspectType further classifies a prospect.
+A kind of potential trap that must be evaluated by drilling to determine whether it contains commercial quantities of petroleum.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ProspectType:1.0.0`
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
@@ -62,6 +62,41 @@ ProspectType further classifies a prospect.
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for ProspectType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|AttributionAuthority|AttributionPublication|
+|-----|-----|-----|-----|-----|
+|-|-|StructuralStratigraphic.FaultImbricate|PPDM Members|-|
+|Anticline|Reservoir is porous rock abutting a sealing fault or non-permeable rock across the fault.|Stratigraphic.Unconformity|PPDM Members|https://en.wikipedia.org/wiki/Petroleum_trap#Stratigraphic_trap|
+|Backreef|Reservoir is sand fill in a river channel.|Stratigraphic.PinnacleReef|PPDM Members|https://project.geo.msu.edu/geogmich/pinnacle_reefs_II.html|
+|Beach|Reservoir is porous sand tapering updip into shale.|Stratigraphic.SandBar|PPDM Members|-|
+|Channel|Reservoir is sand bar deposited in a river.|Stratigraphic.Backreef|PPDM Members|-|
+|Delta|Reservoir is sand moved by gravity flow down the continental margin and deposited as a sand lens in the basin.|Stratigraphic.StackedPay|PPDM Members|-|
+|Fault Imbricate|-|StructuralStratigraphic.Hybrid|PPDM Members|-|
+|Fault Plane|Porous rocks deformed and sealed by a salt diapir moving upward through the strata.|Structural.Anticline|PPDM Members|-|
+|Hybrid Trap|Porous reservoir capped by top seal and laterally truncated by sealing fault.|Unconventional.Hydrodynamic|PPDM Members|-|
+|Hydrodynamic Trap|Prospect involves more than one trapping constraint.|Unconventional.Shale|PPDM Members|-|
+|Pinchout|Reservoir rock is overlain by non-porous sediments deposited after a major gap in the geological time record.|Stratigraphic.Beach|PPDM Members|-|
+|Pinnacle Reef|Porous carbonate reservoir behind a reef margin.|Stratigraphic.ReefMargin|PPDM Members|-|
+|Reef Margin|Isolated carbonate reef in marine shale.|Stratigraphic.Reef|PPDM Members|-|
+|Salt Dome|Reservoir is tilted or deformed porous sediments beneath a salt layer.|Structural.FaultPlane|PPDM Members|-|
+|Sand Bar|Reservoir is sand beach on a marine margin.|Stratigraphic.Channel|PPDM Members|-|
+|Shale|Hydocarbons trapped by a flowing aquifer in reservoir.|Unconventional.TightSand|PPDM Members|-|
+|Stacked Pay|Reservoir is river deposits at the marine margin.|Structural.Subsalt|PPDM Members|-|
+|Subsalt|Multiple hydrocarbon reservoir zones in a thick vertical section.|Structural.SaltDome|PPDM Members|https://en.wikipedia.org/wiki/Petroleum_trap#Salt_dome_trap|
+|Tight Sand|Hydrocarbon-bearing shale requiring specialized unconventional completion methods.|Stratigraphic.TurbiditeSand|PPDM Members|-|
+|Turbidite|Very low porosity sand requiring specialized unconventional completion methods.|Stratigraphic.DeltaSand|PPDM Members|-|
+|Unconformity|Reservoir is convex-upward sequence of porous rocks capped by a seal (impermeable rock).|Stratigraphic.Pinchout|PPDM Members|-|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

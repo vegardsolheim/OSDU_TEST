@@ -74,11 +74,13 @@ Status: Published
 
 |Name|Description|Code|
 |-----|-----|-----|
-|Peak|Picked on local maximum.|Peak|
-|Trough|Picked on local minimum.|Trough|
-|Plus to Minus Zero Crossing|Picked on zero crossing, high to low.|ZeroDown|
-|Minus to Plus Zero Crossing|Picked on zero crossing, low to high.|ZeroUp|
 |Envelope|Picked on peak of energy envelope.|Env|
+|Minus to Plus Zero Crossing|Picked on zero crossing, low to high.|ZeroUp|
+|Peak|Picked on local maximum.|Peak|
+|Plus to Minus Zero Crossing|Picked on zero crossing, high to low.|ZeroDown|
+|Trough|Picked on local minimum.|Trough|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

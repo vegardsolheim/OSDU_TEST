@@ -75,19 +75,19 @@ Status: Published
 |Name|Description|Code|AttributionAuthority|
 |-----|-----|-----|-----|
 |Abandon|Date of abandoning the facility.|Abandon|OSDU|
-|Decomissioned|Date of decomissioning the facility.|Decomissioned|OSDU|
-|Plugged|Date of plugging activity.|Plugged|OSDU|
 |Cancel|This is the Cancellation event|Cancel|OSDU|
 |Closeout|Date data collected.|Closeout|OSDU|
-|Completion|Date of completion.|Completion|OSDU|
 |Completion Report|Date of completion report of the wellbore (latest if there are re-completions).|CompletionReport|OSDU|
-|End of Well Report|Date of end of well report for the wellbore.|EndOfWellReport|OSDU|
+|Completion|Date of completion.|Completion|OSDU|
 |Confidentiality Remove|Date that confidential information about the facility can be released outside the organisation. |ConfidentialityRemove|OSDU|
 |Contract Date|Date that the contract was agreed for drilling the wellbore.|ContractDate|OSDU|
+|Decomissioned|Date of decomissioning the facility.|Decomissioned|OSDU|
+|End of Well Report|Date of end of well report for the wellbore.|EndOfWellReport|OSDU|
 |Last Completion|Date of installing the final completion in the wellbore.|LastCompletion|OSDU|
 |On Injection|Date when the wellbore first reported injection.|OnInjection|OSDU|
 |On Production|Date the wellbore first went on production accounting hydrocarbons.|OnProduction|OSDU|
 |Permit|Date that the permit was issued.|Permit|OSDU|
+|Plugged|Date of plugging activity.|Plugged|OSDU|
 |Production Finish|Date of Production Finish|ProductionFinish|OSDU|
 |Production Start|Date of Production Start. When the well is flowing, but not on line. |ProductionStart|OSDU|
 |Public Release|Date that  the wellbore data was released to the public.|PublicRelease|OSDU|
@@ -95,12 +95,14 @@ Status: Published
 |Report to Government|Date that the end of wellbore report was filed with the government.|ReportToGovernment|OSDU|
 |Resume|Date of resuming activities after suspension.|Resume|OSDU|
 |Rig Release|Date of release of the drilling or workover rig following well operations. |RigRelease|OSDU|
+|Shut-in|Date when well was temporarily closed to stop production.|ShutIn|OSDU|
 |Spud|Date the drillbit first penetrates the earth&#x27;s surface for a new well which may coincide with the drilling start of the well&#x27;s first wellbore.|Spud|OSDU|
 |Suspension|Date that the wellbore activities were suspended.|Suspension|OSDU|
 |TD Reached|Date of reaching the total depth of the wellbore.|TDReached|OSDU|
-|Workover Start|Start date of a workover event|WorkoverStart|OSDU|
 |Workover Finish|End date of a workover event|WorkoverFinish|OSDU|
-|Shut-in|Date when well was temporarily closed to stop production.|ShutIn|OSDU|
+|Workover Start|Start date of a workover event|WorkoverStart|OSDU|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

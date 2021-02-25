@@ -20,6 +20,7 @@ binning
 bioevent
 biostratigraphy
 bipm
+bluware
 boolean
 bushing
 c
@@ -179,6 +180,7 @@ prestack
 proj
 projjson
 prototyped
+raster
 regex
 reprojected
 resistivity
@@ -191,6 +193,7 @@ rulebase
 ruleset
 s
 schemas
+schlumberger
 segy
 seismic2d
 seismic3d
@@ -198,6 +201,7 @@ seismicdomaintype
 semver
 serialized
 shotpoint
+slb
 southing
 sp
 spacings
@@ -243,6 +247,7 @@ utc
 utils
 utm
 v0
+vds
 versioning
 vertexes
 vibroseis
@@ -272,4 +277,5 @@ xline
 z
 z0
 za
+zgy
 θ

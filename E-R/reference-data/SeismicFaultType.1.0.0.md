@@ -74,10 +74,12 @@ Status: Published
 
 |Name|Description|Code|
 |-----|-----|-----|
-|Thrust|Low angle dip-slip fault with hanging wall moving up relative to footwall.|Thrust|
-|Reverse|High angle dip-slip fault with hanging wall moving up relative to footwall.|Reverse|
 |Normal|Dip-slip fault with hanging wall moving down relative to foot wall.|Normal|
+|Reverse|High angle dip-slip fault with hanging wall moving up relative to footwall.|Reverse|
 |Strike-slip|Fault with lateral slip.|Strikeslip|
+|Thrust|Low angle dip-slip fault with hanging wall moving up relative to footwall.|Thrust|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

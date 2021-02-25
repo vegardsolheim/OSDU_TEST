@@ -76,6 +76,8 @@ Status: Published
 |-----|-----|-----|
 |NMO|Indicates that the velocity analysis method uses NMO (Normal Moveout)|NMO|
 |Tomography|Indicates that the velocity analysis method uses Tomography|Tomography|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

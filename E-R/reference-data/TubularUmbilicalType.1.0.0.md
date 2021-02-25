@@ -72,10 +72,12 @@ Used to describe the type of tubular umbilical.
 Status: Authoring
 
 
-|Name|
-|-----|
-|Top To Bottom|
-|Bottom To Top|
+|Name|Code|
+|-----|-----|
+|Bottom to Top|BottomToTop|
+|Top to Bottom|TopToBottom|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

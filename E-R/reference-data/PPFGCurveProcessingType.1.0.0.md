@@ -74,14 +74,16 @@ Status: Authoring
 
 |Name|Description|Code|AttributionAuthority|
 |-----|-----|-----|-----|
-|Filtered|Applies to PPFG Dataset that has been filtered|Filtered|OSDU|
-|Smoothed|Applies to PPFG Dataset that has been smoothed|Smoothed|OSDU|
-|Interpolated|Applies to PPFG Dataset that has been interpolated|Interpolated|OSDU|
-|Transformed|Applies to PPFG Dataset that has been transformed|Transformed|OSDU|
 |Calibrated|Applies to PPFG Dataset that has been calibrated|Calibrated|OSDU|
-|Interpreted|Applies to PPFG Dataset that has been interpreted|Interpreted|OSDU|
 |Corrected|Applies to PPFG Dataset that has been corrected|Corrected|OSDU|
+|Filtered|Applies to PPFG Dataset that has been filtered|Filtered|OSDU|
+|Interpolated|Applies to PPFG Dataset that has been interpolated|Interpolated|OSDU|
+|Interpreted|Applies to PPFG Dataset that has been interpreted|Interpreted|OSDU|
 |Normalized|Applies to PPFG Dataset that has been normalized|Normalized|OSDU|
+|Smoothed|Applies to PPFG Dataset that has been smoothed|Smoothed|OSDU|
+|Transformed|Applies to PPFG Dataset that has been transformed|Transformed|OSDU|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
