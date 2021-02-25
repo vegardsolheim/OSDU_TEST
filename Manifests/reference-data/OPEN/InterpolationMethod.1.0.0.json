@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:Linear%20In%20Space",
+      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:LinearInSpace",
       "kind": "osdu:wks:reference-data--InterpolationMethod:1.0.0",
       "acl": {
         "owners": [
@@ -22,13 +22,14 @@
       },
       "data": {
         "Name": "Linear In Space",
-        "ID": "Linear%20In%20Space",
-        "Code": "Linear In Space",
-        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "Linear interpolation between 3D references points (X;Y;Z)",
+        "Code": "LinearInSpace",
+        "ID": "LinearInSpace",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:Bicubic%20Spline",
+      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:BicubicSpline",
       "kind": "osdu:wks:reference-data--InterpolationMethod:1.0.0",
       "acl": {
         "owners": [
@@ -48,13 +49,14 @@
       },
       "data": {
         "Name": "Bicubic Spline",
-        "ID": "Bicubic%20Spline",
-        "Code": "Bicubic Spline",
-        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "Double Surface based interpolation piecewise defined from 3rd degrees polynomials.",
+        "Code": "BicubicSpline",
+        "ID": "BicubicSpline",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:Linear%20In%20Time",
+      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:LinearInTime",
       "kind": "osdu:wks:reference-data--InterpolationMethod:1.0.0",
       "acl": {
         "owners": [
@@ -74,9 +76,10 @@
       },
       "data": {
         "Name": "Linear In Time",
-        "ID": "Linear%20In%20Time",
-        "Code": "Linear In Time",
-        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "Linear interpolation between multiple 'time locations'.",
+        "Code": "LinearInTime",
+        "ID": "LinearInTime",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
@@ -100,13 +103,14 @@
       },
       "data": {
         "Name": "Trilinear",
-        "ID": "Trilinear",
+        "Description": "3D interpolation built from three dependent 1D equations.",
         "Code": "Trilinear",
-        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Trilinear",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:Horizon%20Based",
+      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:HorizonBased",
       "kind": "osdu:wks:reference-data--InterpolationMethod:1.0.0",
       "acl": {
         "owners": [
@@ -126,13 +130,14 @@
       },
       "data": {
         "Name": "Horizon Based",
-        "ID": "Horizon%20Based",
-        "Code": "Horizon Based",
-        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "Seismic Horizon steered/constrained type of interpolation",
+        "Code": "HorizonBased",
+        "ID": "HorizonBased",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:Constant%20Vertically%20Up",
+      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:ConstantVerticallyUp",
       "kind": "osdu:wks:reference-data--InterpolationMethod:1.0.0",
       "acl": {
         "owners": [
@@ -152,13 +157,14 @@
       },
       "data": {
         "Name": "Constant Vertically Up",
-        "ID": "Constant%20Vertically%20Up",
-        "Code": "Constant Vertically Up",
-        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "Same constant applied vertically, Upward",
+        "Code": "ConstantVerticallyUp",
+        "ID": "ConstantVerticallyUp",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:Constant%20Vertically%20Down",
+      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:ConstantVerticallyDown",
       "kind": "osdu:wks:reference-data--InterpolationMethod:1.0.0",
       "acl": {
         "owners": [
@@ -178,13 +184,14 @@
       },
       "data": {
         "Name": "Constant Vertically Down",
-        "ID": "Constant%20Vertically%20Down",
-        "Code": "Constant Vertically Down",
-        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "Same constant applied vertically, Downward",
+        "Code": "ConstantVerticallyDown",
+        "ID": "ConstantVerticallyDown",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:Constant%20Vertically%20Midway",
+      "id": "{{NAMESPACE}}:reference-data--InterpolationMethod:ConstantVerticallyMidway",
       "kind": "osdu:wks:reference-data--InterpolationMethod:1.0.0",
       "acl": {
         "owners": [
@@ -204,9 +211,10 @@
       },
       "data": {
         "Name": "Constant Vertically Midway",
-        "ID": "Constant%20Vertically%20Midway",
-        "Code": "Constant Vertically Midway",
-        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "Same constant applied vertically, Midway",
+        "Code": "ConstantVerticallyMidway",
+        "ID": "ConstantVerticallyMidway",
+        "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 6e0f5715."
       }
     }
   ]

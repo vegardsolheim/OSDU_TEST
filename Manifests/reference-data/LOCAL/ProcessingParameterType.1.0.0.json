@@ -1,0 +1,598 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:CMPInterval",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CMP interval",
+        "NameAlias": [
+          {
+            "AliasName": "Common midpoint interval"
+          }
+        ],
+        "Description": "The distance between common midpoints.",
+        "Code": "CMPInterval",
+        "AttributionAuthority": "SEG",
+        "AttributionPublication": "https://wiki.seg.org/wiki/",
+        "ID": "CMPInterval",
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:Fold",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Processing Fold",
+        "NameAlias": [
+          {
+            "AliasName": "Fold"
+          }
+        ],
+        "Description": "The multiplicity of common-midpoint data or the number of midpoints per bin.",
+        "Code": "Fold",
+        "AttributionAuthority": "SEG",
+        "AttributionPublication": "https://wiki.seg.org/wiki/",
+        "ID": "Fold",
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:SamplingInterval",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sampling Interval",
+        "NameAlias": [
+          {
+            "AliasName": "Sampling Interval"
+          }
+        ],
+        "Description": "In digital recording, the continuous (analog) seismic signal is sampled at a fixed rate in time, called the sampling interval (or sampling rate).",
+        "Code": "SamplingInterval",
+        "AttributionAuthority": "SEG",
+        "AttributionPublication": "https://wiki.seg.org/wiki/",
+        "ID": "SamplingInterval",
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:NMOVelocity",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NMO Velocity",
+        "NameAlias": [
+          {
+            "AliasName": "Normal Moveout Velocity"
+          }
+        ],
+        "Description": "Velocity calculated from normal-moveout measurements and a constant-velocity model. Also called stacking velocity.",
+        "Code": "NMOVelocity",
+        "AttributionAuthority": "SEG",
+        "AttributionPublication": "https://wiki.seg.org/wiki/",
+        "ID": "NMOVelocity",
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:MinOffset",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Min Offset",
+        "NameAlias": [
+          {
+            "AliasName": "Minimum Offset"
+          }
+        ],
+        "Description": "The minimum source-receiver offset distance.",
+        "Code": "MinOffset",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "MinOffset",
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:MaxOffset",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Max Offset",
+        "NameAlias": [
+          {
+            "AliasName": "Maximum Offset"
+          }
+        ],
+        "Description": "The maximum source-receiver offset distance.",
+        "Code": "MaxOffset",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "MaxOffset",
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:NumCMP",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Num CMP",
+        "NameAlias": [
+          {
+            "AliasName": "Number of Common Midpoints"
+          }
+        ],
+        "Description": "The number of traces having the same distance between source and detector or gathered into one processing bin",
+        "Code": "NumCMP",
+        "AttributionAuthority": "SEG",
+        "AttributionPublication": "https://wiki.seg.org/wiki/",
+        "ID": "NumCMP",
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:MaxTime",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Max Time",
+        "NameAlias": [
+          {
+            "AliasName": "Maximum Time"
+          }
+        ],
+        "Description": "The maximum recording time (milliseconds)",
+        "Code": "MaxTime",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "MaxTime",
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:BinSize",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Bin Size",
+        "NameAlias": [
+          {
+            "AliasName": "Bin Size"
+          }
+        ],
+        "Description": "The dimensions (length x width) of a subdivision of a 3-D seismic dataset.",
+        "Code": "BinSize",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "BinSize",
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:GroupInterval",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Group Interval",
+        "NameAlias": [
+          {
+            "AliasName": "Group Interval"
+          }
+        ],
+        "Description": "The horizontal distance between the centers of adjacent geophone groups.",
+        "Code": "GroupInterval",
+        "AttributionAuthority": "SEG",
+        "AttributionPublication": "https://wiki.seg.org/wiki/",
+        "ID": "GroupInterval",
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:GainCorrection",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gain correction",
+        "Description": "The method or value applied to the gain.",
+        "Code": "GainCorrection",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "GainCorrection",
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:GainDerivationGateLength",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gain derivation gate length",
+        "Description": "The length of the gate to which gain is applied",
+        "Code": "GainDerivationGateLength",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "GainDerivationGateLength",
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:GainAppliedPoint",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gain applied point",
+        "Description": "The point in the gain window to which the gain is applied (mid point, one third from start etc.)",
+        "Code": "GainAppliedPoint",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "GainAppliedPoint",
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:StaticMethod",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Static Method",
+        "Description": "The method used to determine static corrections (residual, subsurface)",
+        "Code": "StaticMethod",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "StaticMethod",
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:StaticBulkTraceCorrection",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Static bulk trace correction",
+        "Description": "The correction value applied to each specified trace",
+        "Code": "StaticBulkTraceCorrection",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "StaticBulkTraceCorrection",
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:StaticTimeVariantTraceCorrection",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Static Time Variant trace correction",
+        "Description": "The correction value applied to each time interval on each trace",
+        "Code": "StaticTimeVariantTraceCorrection",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "StaticTimeVariantTraceCorrection",
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:DatumTime",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Datum Time",
+        "Description": "A calculation of the time required for a seismic pulse to travel from the source to the datum plane and from the datum plane to the geophone. This value is subtracted from observed reflection times to give the arrival time as if sources and geophones had been located on the datum surface without any low or irregular velocities below the datum. (derived from SEG.org)",
+        "Code": "DatumTime",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "DatumTime",
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:WeatheringVelocity",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Weathering velocity",
+        "Description": "The velocity in the surface of the earth, usually where air rather than water fills the pore spaces of rocks or unconsolidated earth. Weathering velocities are typically 500 to 800 m/s (although weathering velocity may be 150 m/s for the first few cm).  Derived from SEG.org",
+        "Code": "WeatheringVelocity",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "WeatheringVelocity",
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:SubWeatheringVelocity",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sub-weathering velocity",
+        "NameAlias": [
+          {
+            "AliasName": "Datum correction velocity"
+          }
+        ],
+        "Description": "The velocity in the deeper surface of the earth, typically 1500 m/s or more.  Derived from SEG.org",
+        "Code": "SubWeatheringVelocity",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "SubWeatheringVelocity",
+        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f3a43ce6."
+      }
+    }
+  ]
+}

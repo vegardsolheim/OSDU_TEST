@@ -1,0 +1,594 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:Stratigraphic.Reef",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Reef Margin",
+        "Description": "Isolated carbonate reef in marine shale.",
+        "Code": "Stratigraphic.Reef",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Stratigraphic.Reef",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:Stratigraphic.ReefMargin",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pinnacle Reef",
+        "Description": "Porous carbonate reservoir behind a reef margin.",
+        "Code": "Stratigraphic.ReefMargin",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Stratigraphic.ReefMargin",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:Stratigraphic.PinnacleReef",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Backreef",
+        "Description": "Reservoir is sand fill in a river channel.",
+        "Code": "Stratigraphic.PinnacleReef",
+        "AttributionAuthority": "PPDM Members",
+        "AttributionPublication": "https://project.geo.msu.edu/geogmich/pinnacle_reefs_II.html",
+        "ID": "Stratigraphic.PinnacleReef",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:Stratigraphic.Backreef",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Channel",
+        "Description": "Reservoir is sand bar deposited in a river.",
+        "Code": "Stratigraphic.Backreef",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Stratigraphic.Backreef",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:Stratigraphic.Channel",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sand Bar",
+        "Description": "Reservoir is sand beach on a marine margin.",
+        "Code": "Stratigraphic.Channel",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Stratigraphic.Channel",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:Stratigraphic.SandBar",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Beach",
+        "Description": "Reservoir is porous sand tapering updip into shale.",
+        "Code": "Stratigraphic.SandBar",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Stratigraphic.SandBar",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:Stratigraphic.Beach",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pinchout",
+        "Description": "Reservoir rock is overlain by non-porous sediments deposited after a major gap in the geological time record.",
+        "Code": "Stratigraphic.Beach",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Stratigraphic.Beach",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:Stratigraphic.Pinchout",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unconformity",
+        "Description": "Reservoir is convex-upward sequence of porous rocks capped by a seal (impermeable rock).",
+        "Code": "Stratigraphic.Pinchout",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Stratigraphic.Pinchout",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:Stratigraphic.Unconformity",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Anticline",
+        "Description": "Reservoir is porous rock abutting a sealing fault or non-permeable rock across the fault.",
+        "Code": "Stratigraphic.Unconformity",
+        "AttributionAuthority": "PPDM Members",
+        "AttributionPublication": "https://en.wikipedia.org/wiki/Petroleum_trap#Stratigraphic_trap",
+        "ID": "Stratigraphic.Unconformity",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:Structural.Anticline",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fault Plane",
+        "Description": "Porous rocks deformed and sealed by a salt diapir moving upward through the strata.",
+        "Code": "Structural.Anticline",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Structural.Anticline",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:Structural.FaultPlane",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Salt Dome",
+        "Description": "Reservoir is tilted or deformed porous sediments beneath a salt layer.",
+        "Code": "Structural.FaultPlane",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Structural.FaultPlane",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:Structural.SaltDome",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Subsalt",
+        "Description": "Multiple hydrocarbon reservoir zones in a thick vertical section.",
+        "Code": "Structural.SaltDome",
+        "AttributionAuthority": "PPDM Members",
+        "AttributionPublication": "https://en.wikipedia.org/wiki/Petroleum_trap#Salt_dome_trap",
+        "ID": "Structural.SaltDome",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:Structural.Subsalt",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stacked Pay",
+        "Description": "Reservoir is river deposits at the marine margin.",
+        "Code": "Structural.Subsalt",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Structural.Subsalt",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:Stratigraphic.StackedPay",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Delta",
+        "Description": "Reservoir is sand moved by gravity flow down the continental margin and deposited as a sand lens in the basin.",
+        "Code": "Stratigraphic.StackedPay",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Stratigraphic.StackedPay",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:Stratigraphic.DeltaSand",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Turbidite",
+        "Description": "Very low porosity sand requiring specialized unconventional completion methods.",
+        "Code": "Stratigraphic.DeltaSand",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Stratigraphic.DeltaSand",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:Stratigraphic.TurbiditeSand",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tight Sand",
+        "Description": "Hydrocarbon-bearing shale requiring specialized unconventional completion methods.",
+        "Code": "Stratigraphic.TurbiditeSand",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Stratigraphic.TurbiditeSand",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:Unconventional.TightSand",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Shale",
+        "Description": "Hydocarbons trapped by a flowing aquifer in reservoir.",
+        "Code": "Unconventional.TightSand",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Unconventional.TightSand",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:Unconventional.Shale",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hydrodynamic Trap",
+        "Description": "Prospect involves more than one trapping constraint.",
+        "Code": "Unconventional.Shale",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Unconventional.Shale",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:Unconventional.Hydrodynamic",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hybrid Trap",
+        "Description": "Porous reservoir capped by top seal and laterally truncated by sealing fault.",
+        "Code": "Unconventional.Hydrodynamic",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Unconventional.Hydrodynamic",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:StructuralStratigraphic.Hybrid",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fault Imbricate",
+        "Code": "StructuralStratigraphic.Hybrid",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "StructuralStratigraphic.Hybrid",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ProspectType:StructuralStratigraphic.FaultImbricate",
+      "kind": "osdu:wks:reference-data--ProspectType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Code": "StructuralStratigraphic.FaultImbricate",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "StructuralStratigraphic.FaultImbricate",
+        "Name": "StructuralStratigraphic.FaultImbricate",
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+      }
+    }
+  ]
+}
