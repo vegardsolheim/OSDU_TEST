@@ -183,6 +183,8 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | referred to by | [WellboreCompletion.1.0.0](WellboreCompletion.1.0.0.md) | WellboreCompletionID | one |
 | referred to by | [WellboreCompletion.1.0.0](WellboreCompletion.1.0.0.md) | WellboreID | one |
 | referred to by | [WellboreCompletion.1.0.0](WellboreCompletion.1.0.0.md) | VerticalMeasurementID | one |
+| referred to by | [WellboreContactInterval.1.0.0](WellboreContactInterval.1.0.0.md) | WellboreID | one |
+| referred to by | [WellboreContactInterval.1.0.0](WellboreContactInterval.1.0.0.md) | VerticalMeasurementID | one |
 | referred to by | [WellboreIntersectionSet.1.0.0](../work-product-component/WellboreIntersectionSet.1.0.0.md) | WellboreID | one |
 | referred to by | [WellboreIntersectionSet.1.0.0](../work-product-component/WellboreIntersectionSet.1.0.0.md) | VerticalMeasurementID | one |
 | referred to by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | WellboreID | one |

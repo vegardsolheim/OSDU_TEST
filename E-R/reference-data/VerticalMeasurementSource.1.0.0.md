@@ -66,20 +66,6 @@ Used to describe the type of vertical measurement sources.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for VerticalMeasurementSource.1.0.0
-
-
-Status: Authoring
-
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Driller|Measurement was taken by the Drilling company|DRL|
-|Logger|Measurement was taken by the Logging company|LOG|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # VerticalMeasurementSource.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

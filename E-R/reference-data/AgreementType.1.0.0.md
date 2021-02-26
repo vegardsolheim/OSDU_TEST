@@ -66,22 +66,6 @@ Used to describe the type of agreements.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for AgreementType.1.0.0
-
-
-Status: Authoring
-
-
-|Name|Code|
-|-----|-----|
-|License|License|
-|Purchase|Purchase|
-|Trade|Trade|
-|Non-disclosure|NDA|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # AgreementType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

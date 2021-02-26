@@ -59,8 +59,10 @@
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | allOf | one |
+| included by | [WellReportingStream.1.0.0](../master-data/WellReportingStream.1.0.0.md) | allOf | one |
 | included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | allOf | one |
 | included by | [WellboreCompletion.1.0.0](../master-data/WellboreCompletion.1.0.0.md) | allOf | one |
+| included by | [WellboreContactInterval.1.0.0](../master-data/WellboreContactInterval.1.0.0.md) | allOf | one |
 | included by | [WellheadStream.1.0.0](../master-data/WellheadStream.1.0.0.md) | allOf | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
