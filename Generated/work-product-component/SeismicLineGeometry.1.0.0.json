@@ -113,9 +113,9 @@
                 }
               ]
             },
-            "Preferred2DInterpretationSurveyID": {
+            "Preferred2DInterpretationSetID": {
               "type": "string",
-              "description": "Reference to the 2D Interpretation Survey which collects the favored geometries in an area or survey.",
+              "description": "Reference to the Seismic2DInterpretationSet which collects the favored geometries in an area or interpretation set.",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Seismic2DInterpretationSet:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -186,6 +186,11 @@
     "legal"
   ],
   "additionalProperties": false,
+  "x-osdu-supported-file-formats": [
+    "P1/11",
+    "P1/90",
+    "csv"
+  ],
   "x-osdu-inheriting-from-kind": [
     {
       "name": "WorkProductComponent",

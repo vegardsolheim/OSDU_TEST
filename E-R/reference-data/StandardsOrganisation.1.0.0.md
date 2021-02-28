@@ -72,9 +72,18 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
 Status: Authoring
 
 
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|International Organization for Standardization|The International Organization for Standardization is an international standard-setting body composed of representatives from various national standards organizations.|ISO|OSDU|
+|Name|AliasName|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|-----|
+|ASTM International|American Society for Testing and Materials|ASTM International, formerly known as American Society for Testing and Materials, is an international standards organization that develops and publishes voluntary consensus technical standards for a wide range of materials, products, systems, and services. |ASTM|OSDU|
+|Energistics|-|Energistics an interprofessional standard-setting body composed of representatives from various Oil &amp; Gas Producers and Services companies aiming to provide standardized format and protocols for Data Exchanges |ENERGISTICS|OSDU|
+|European Petroleum Survey Group|-|EPSG was a scientific organization with ties to the European petroleum industry consisting of specialists working in applied geodesy, surveying, and cartography related to oil exploration.|EPSG|OSDU|
+|Industry|-|Used for so-called industry standard aliases.|Industry|OSDU|
+|International Organization for Standardization|-|The International Organization for Standardization is an international standard-setting body composed of representatives from various national standards organizations.|ISO|OSDU|
+|PPDM|-|The Professional Petroleum Data Management  is an interprofessional standard-setting body composed of representatives from various Oil &amp; Gas Producers and Services companies aiming to provide a unified data model, reference value lists, and standardized data management practices for Oil &amp; Gas activities|PPDM|OSDU|
+|The American Petroleum Institute |-|The American Petroleum Institute (API) is the largest U.S. trade association for the oil and natural gas industry. Its mission is to promote safety across the industry globally and influence public policy in support of a strong, viable U.S. oil and natural gas industry.|API|OSDU|
+|The International Association of Oil &amp; Gas Producers|-|The International Association of Oil &amp; Gas Producers (IOGP) is the petroleum industry&#x27;s global forum in which members identify and share best practices to achieve improvements in health, safety, the environment, security, social responsibility, engineering and operations|IOGP|OSDU|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

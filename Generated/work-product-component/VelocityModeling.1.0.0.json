@@ -366,6 +366,12 @@
     "legal"
   ],
   "additionalProperties": false,
+  "x-osdu-supported-file-formats": [
+    "RESQML",
+    "SEGY",
+    "OpenVDS",
+    "OpenZGY"
+  ],
   "x-osdu-inheriting-from-kind": [
     {
       "name": "WorkProductComponent",

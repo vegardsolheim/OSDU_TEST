@@ -72,109 +72,109 @@ Specifies the types of components that can be used in a tubular string. These ar
 Status: Authoring
 
 
-|Name|
-|-----|
-|Launcher|
-|Exit Sub|
-|Liner Drop-off Tool|
-|Flag Joint|
-|Pup Joint With Centralizer|
-|Blind Pipe|
-|Liner Ball catcher Sub|
-|Hot Oil Circulating String|
-|Holed Casing|
-|Crossover (diameter change) up|
-|External casing Patch|
-|Milled Window|
-|Casing Swivel|
-|Liner Tieback Seal Assembly|
-|Liner Slotted Telltale|
-|Liner WWS Telltale|
-|Lateral Window|
-|Liner (WWS)|
-|Liner X/O Bushing|
-|Mud Line Suspension Cap|
-|Liner Bullnose|
-|Landing Collar|
-|Liner Flapper Valve|
-|Casing MLS Hanger|
-|Liner Funnel|
-|Liner Hanger|
-|Liner Hanger/Nipple Sub-Assy|
-|Liner Collar|
-|Liner Non Return Valve|
-|Liner Overshot|
-|Liner Plug Bushing Holder|
-|Liner Reverse Plug Cutter|
-|Liner Shear Sub|
-|Liner Setting Sleeve|
-|Liner Swivel|
-|Casing MLS Running Tool|
-|Liner Tie Back Seal|
-|Perforated Joint(s)|
-|Pup Joint|
-|Slotted Casing|
-|Stage Collar|
-|Tail End (For Pipe w/o shoe)|
-|Liner Tieback Receptacle|
-|Liner Tieback Sleeve|
-|Tail Joint|
-|Crossover (diameter change) down|
-|Crossover (thread change)|
-|Casing|
-|Casing Collar|
-|Casing Head Housing|
-|Connector. Collar. Coupling|
-|Conductor. Stove Pipe|
-|Casing Patch|
-|Circulating String|
-|Expandable Solid Casing|
-|Float Collar|
-|Dual Pack Off Tubing Hanger|
-|Tubing Hanger (tension)|
-|Tubing Hanger (bowl weevil)|
-|Tubing Hanger|
-|Split|
-|Slip and Seal|
-|Casing|
-|Boll Weevil|
-|Pack Off Tubing Hanger|
-|Dual Tubing|
-|Extended neck|
-|Flex Lock Tubing Hanger|
-|Mandrel Insert|
-|Mud-Line Tubing Hanger|
-|Polished Bore Receptacles|
-|PBR Traveller|
-|PBR With Seal Stem|
-|PBR Female|
-|Extenda|
-|Extra Long Tubing Seal Receptacle|
-|Packer|
-|Annulus Barrier|
-|Annular Safety Valve Packer|
-|Casing External Packer|
-|Dual Packer|
-|Debra Seal Packer|
-|ESP Packer|
-|Gravel Packer|
-|Hydraulic Packer|
-|Inflatable Packer|
-|Inject through Packer|
-|Liner Hanger Packer|
-|Liner Packer|
-|Liner Tie Back Packer|
-|Mechanical Packer|
-|Open Hole Packer|
-|Permanent Packer|
-|Retrievable Packer|
-|Squeeze Packer|
-|Straddle Packer|
-|Swelling Packer|
-|Casing Scraper|
-|Unknown|
-|Circulating Sleeve|
-|Tubing Drain|
+|Name|Code|
+|-----|-----|
+|Annular Safety Valve Packer|-|
+|Annulus Barrier|-|
+|Blind Pipe|-|
+|Boll Weevil|-|
+|Casing Collar|-|
+|Casing External Packer|-|
+|Casing Head Housing|-|
+|Casing MLS Hanger|-|
+|Casing MLS Running Tool|-|
+|Casing Patch|-|
+|Casing Scraper|-|
+|Casing Swivel|-|
+|Casing|-|
+|Casing|-|
+|Circulating Sleeve|-|
+|Circulating String|-|
+|Conductor. Stove Pipe|-|
+|Connector. Collar. Coupling|-|
+|Crossover (diameter change) down|-|
+|Crossover (diameter change) up|-|
+|Crossover (thread change)|-|
+|Debra Seal Packer|-|
+|Dual Pack Off Tubing Hanger|-|
+|Dual Packer|-|
+|Dual Tubing|-|
+|ESP Packer|-|
+|Exit Sub|-|
+|Expandable Solid Casing|-|
+|Extenda|-|
+|Extended neck|-|
+|External casing Patch|-|
+|Extra Long Tubing Seal Receptacle|-|
+|Flag Joint|-|
+|Flex Lock Tubing Hanger|-|
+|Float Collar|-|
+|Gravel Packer|-|
+|Holed Casing|-|
+|Hot Oil Circulating String|-|
+|Hydraulic Packer|-|
+|Inflatable Packer|-|
+|Inject through Packer|-|
+|Landing Collar|-|
+|Lateral Window|-|
+|Launcher|-|
+|Liner (WWS)|-|
+|Liner Ball catcher Sub|-|
+|Liner Bullnose|-|
+|Liner Collar|-|
+|Liner Drop-off Tool|-|
+|Liner Flapper Valve|-|
+|Liner Funnel|-|
+|Liner Hanger Packer|-|
+|Liner Hanger/Nipple Sub-Assy|-|
+|Liner Hanger|-|
+|Liner Non Return Valve|-|
+|Liner Overshot|-|
+|Liner Packer|-|
+|Liner Plug Bushing Holder|-|
+|Liner Reverse Plug Cutter|-|
+|Liner Setting Sleeve|-|
+|Liner Shear Sub|-|
+|Liner Slotted Telltale|-|
+|Liner Swivel|-|
+|Liner Tie Back Packer|-|
+|Liner Tie Back Seal|-|
+|Liner Tieback Receptacle|-|
+|Liner Tieback Seal Assembly|-|
+|Liner Tieback Sleeve|-|
+|Liner WWS Telltale|-|
+|Liner X/O Bushing|-|
+|Mandrel Insert|-|
+|Mechanical Packer|-|
+|Milled Window|-|
+|Mud Line Suspension Cap|-|
+|Mud-Line Tubing Hanger|-|
+|Open Hole Packer|-|
+|PBR Female|-|
+|PBR Traveller|-|
+|PBR With Seal Stem|-|
+|Pack Off Tubing Hanger|-|
+|Packer|-|
+|Perforated Joint(s)|-|
+|Permanent Packer|-|
+|Polished Bore Receptacles|-|
+|Pup Joint With Centralizer|-|
+|Pup Joint|-|
+|Retrievable Packer|-|
+|Slip and Seal|-|
+|Slotted Casing|-|
+|Split|-|
+|Squeeze Packer|-|
+|Stage Collar|-|
+|Straddle Packer|-|
+|Swelling Packer|-|
+|Tail End (For Pipe w/o shoe)|-|
+|Tail Joint|-|
+|Tubing Drain|-|
+|Tubing Hanger (bowl weevil)|-|
+|Tubing Hanger (tension)|-|
+|Tubing Hanger|-|
+|Unknown|-|
 
 **_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
 

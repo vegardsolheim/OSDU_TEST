@@ -36,7 +36,7 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 |-----|-----|-----|-----|
 | included by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | VerticalMeasurement | one |
 | included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | VerticalMeasurements.allOf | one |
-| included by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | Curves.VerticalMeasurement | many (as array) |
+| included by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | VerticalMeasurement | one |
 | included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | VerticalMeasurements.allOf | one |
 | included by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | VerticalMeasurement | one |
 | included by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | VerticalMeasurement | one |

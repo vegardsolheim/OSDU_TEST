@@ -72,19 +72,21 @@ Used to describe the service the umbilical is designed for (such as "Standard", 
 Status: Authoring
 
 
-|Name|
-|-----|
-|E1|
-|E2|
-|E3|
-|E4|
-|E5|
-|Standard Service|
-|H2S Sour Service|
-|CO2 Service|
-|Special Service|
-|H2S Sour|
-|CO2 Service|
+|Name|Code|
+|-----|-----|
+|CO2 Service|CO2Service|
+|CO2 Service|CO2Service|
+|E1|E1|
+|E2|E2|
+|E3|E3|
+|E4|E4|
+|E5|E5|
+|H2S Sour Service|H2SSourService|
+|H2S Sour|H2SSour|
+|Special Service|SpecialService|
+|Standard Service|StandardService|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

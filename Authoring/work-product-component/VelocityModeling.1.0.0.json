@@ -4,6 +4,12 @@
   "title": "VelocityModeling",
   "description": "An earth model describing seismic velocities.",
   "type": "object",
+  "x-osdu-supported-file-formats": [
+    "RESQML",
+    "SEGY",
+    "OpenVDS",
+    "OpenZGY"
+  ],
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"

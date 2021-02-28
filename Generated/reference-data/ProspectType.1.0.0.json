@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--ProspectType:1.0.0",
   "title": "ProspectType",
-  "description": "ProspectType further classifies a prospect.",
+  "description": "A kind of potential trap that must be evaluated by drilling to determine whether it contains commercial quantities of petroleum.",
   "type": "object",
   "properties": {
     "id": {

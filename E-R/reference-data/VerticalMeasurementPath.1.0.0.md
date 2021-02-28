@@ -66,6 +66,23 @@ Used to describe the vertical measurement paths.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for VerticalMeasurementPath.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|
+|-----|-----|-----|
+|Elevation|Measurement is in the positive vertical direction and therefore represents an elevation|ELEV|
+|Measured Depth|Measurement follows the route taken by the channel being measured and therefore represents the distance travelled|MD|
+|True Vertical Depth|Measurement is in the negative vertical direction and therefore represents a depth, measured from an equivalent point at the reference data directly in line vertically with the measurement location at depth.|TVD|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # VerticalMeasurementPath.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

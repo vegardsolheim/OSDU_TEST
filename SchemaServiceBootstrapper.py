@@ -40,14 +40,15 @@ class SchemaInfo(object):
 class SchemaServiceBootstrapper(object):
     TARGET_FOLDERS = ['SchemaServiceBootstrap', 'shared-schemas', 'osdu']
     OSDU_WKS = 'osdu:wks:'
+    SKIP = ['AbstractSystemProperties.1.0.0.json']
 
     def __init__(self):
         parser = argparse.ArgumentParser(
             description="Given the generated schemas, create bootstrap records for the Schema Service.")
         parser.add_argument('-a', type=str,
                             help='The schema authority or data-partition, which becomes the first part of the kind.'
-                                 ' no argument: osdu',
-                            default='osdu')
+                                 ' no argument: {{schema-authority}} as variable',
+                            default='{{schema-authority}}')
         parser.add_argument('-p', action='store_true', help='PUBLISHED Schema Status (default false=DEVELOPMENT)',
                             default=False)
         parser.add_argument('-l', type=str,
@@ -66,12 +67,13 @@ class SchemaServiceBootstrapper(object):
 
         paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT)  # all .json
         for path in paths:
-            schema = Utility.load_json(path)
-            self.__swap_file_reference_with_kind(schema)
-            #  scs = SelfContainedSchema(schema, dict())
-            #  schema = scs.create()
-            schema_info = self.__make_schema_info(schema)
-            self.__save_bootstrap_file(schema_info, schema, path)
+            if self.__do_not_skip_me(os.path.basename(path)):
+                schema = Utility.load_json(path)
+                self.__swap_file_reference_with_kind(schema)
+                #  scs = SelfContainedSchema(schema, dict())
+                #  schema = scs.create()
+                schema_info = self.__make_schema_info(schema)
+                self.__save_bootstrap_file(schema_info, schema, path)
         self.__build_dependency_list()
 
     def __make_schema_info(self, schema: dict) -> dict:
@@ -99,25 +101,32 @@ class SchemaServiceBootstrapper(object):
         else:
             idx = len(done)
         for dep in dep_info["dependencies"]:
-            if dep not in done:
+            if dep not in done or SchemaServiceBootstrapper.__do_not_skip_me(dep):
                 done.insert(idx, dep)
                 idx = idx + 1
         if key not in done:
             done.append(key)
 
+    @staticmethod
+    def __do_not_skip_me(file_name_wo_ext: str) -> bool:
+        if file_name_wo_ext.endswith(Constants.JSON_EXTENSION):
+            fn = file_name_wo_ext
+        else:
+            fn = file_name_wo_ext+Constants.JSON_EXTENSION
+        return fn not in SchemaServiceBootstrapper.SKIP
+
     def __make_load_sequence(self, file_names: list) -> list:
         top = os.path.join(Constants.SCHEMA_ROOT, SchemaServiceBootstrapper.TARGET_FOLDERS[0])
         ext = Constants.JSON_EXTENSION
-        if SchemaInfo.STATUS == 'DEVELOPMENT':
-            ext = '.dev' + ext
         load_sequence = list()
         ftp = self.__file_to_path()
         for file_name in file_names:
-            path = ftp.get(file_name + ext)
-            schema = Utility.load_json(path)
-            kind = schema['schemaInfo']['schemaIdentity']['id']
-            rel_path = pathlib.Path(Utility.get_relative_path(path, top)).as_posix()
-            load_sequence.append({Constants.SYS_KIND: kind, "relativePath": rel_path})
+            if self.__do_not_skip_me(file_name):
+                path = ftp.get(file_name + ext)
+                schema = Utility.load_json(path)
+                kind = schema['schemaInfo']['schemaIdentity']['id']
+                rel_path = pathlib.Path(Utility.get_relative_path(path, top)).as_posix()
+                load_sequence.append({Constants.SYS_KIND: kind, "relativePath": rel_path})
         return load_sequence
 
     def __re_order_dependencies(self, done: list) -> list:
@@ -151,8 +160,6 @@ class SchemaServiceBootstrapper(object):
     def __save_bootstrap_file(self, schema_info: dict, schema: dict, path: str):
         bootstrap = {'schemaInfo': schema_info, 'schema': schema}
         ext = Constants.JSON_EXTENSION
-        if SchemaInfo.STATUS == 'DEVELOPMENT':
-            ext = '.dev' + ext
         file_name = os.path.basename(path)
         file_name = file_name.replace(Constants.JSON_EXTENSION, ext)
         dir_name = os.path.basename(os.path.dirname(path))

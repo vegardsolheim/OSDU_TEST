@@ -72,15 +72,17 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 Status: Published
 
 
-|Name|
-|-----|
-|V0|
-|Vnmo|
-|Vp|
-|Vs|
-|Delta|
-|Eta|
-|Epsilon|
+|Name|Description|Code|
+|-----|-----|-----|
+|Delta|Anisotropy parameter - near offset |Delta|
+|Epsilon|Anisotropy parameter - horizontal versus vertical difference|Epsilon|
+|Eta|Anisotropy parameter - long offset deviation from nmo|Eta|
+|V0|Velocity parameter - zero offset|V0|
+|Vnmo|Velocity parameter - hyperbolic moveout|Vnmo|
+|Vp|Velocity parameter - primary wave group velocity|Vp|
+|Vs|Velocity parameter - shear wave group velocity|Vs|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

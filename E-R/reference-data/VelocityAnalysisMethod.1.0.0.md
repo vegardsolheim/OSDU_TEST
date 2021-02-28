@@ -72,10 +72,12 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
 Status: Published
 
 
-|Name|
-|-----|
-|NMO|
-|Tomography|
+|Name|Description|Code|
+|-----|-----|-----|
+|NMO|Indicates that the velocity analysis method uses NMO (Normal Moveout)|NMO|
+|Tomography|Indicates that the velocity analysis method uses Tomography|Tomography|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

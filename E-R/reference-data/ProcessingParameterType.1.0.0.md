@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # ProcessingParameterType 
-Parameter type of property or characteristic.
+A variable that can be changed independently and often arbitrarily between calculations but which remains constant during any calculation. (SEG)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ProcessingParameterType:1.0.0`
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
@@ -62,6 +62,39 @@ Parameter type of property or characteristic.
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for ProcessingParameterType.1.0.0
+
+
+Status: Published
+
+
+|Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|
+|-----|-----|-----|-----|-----|-----|
+|Bin Size|Bin Size|The dimensions (length x width) of a subdivision of a 3-D seismic dataset.|BinSize|PPDM Members|-|
+|CMP interval|Common midpoint interval|The distance between common midpoints.|CMPInterval|SEG|https://wiki.seg.org/wiki/|
+|Datum Time|-|A calculation of the time required for a seismic pulse to travel from the source to the datum plane and from the datum plane to the geophone. This value is subtracted from observed reflection times to give the arrival time as if sources and geophones had been located on the datum surface without any low or irregular velocities below the datum. (derived from SEG.org)|DatumTime|PPDM Members|-|
+|Gain applied point|-|The point in the gain window to which the gain is applied (mid point, one third from start etc.)|GainAppliedPoint|PPDM Members|-|
+|Gain correction|-|The method or value applied to the gain.|GainCorrection|PPDM Members|-|
+|Gain derivation gate length|-|The length of the gate to which gain is applied|GainDerivationGateLength|PPDM Members|-|
+|Group Interval|Group Interval|The horizontal distance between the centers of adjacent geophone groups.|GroupInterval|SEG|https://wiki.seg.org/wiki/|
+|Max Offset|Maximum Offset|The maximum source-receiver offset distance.|MaxOffset|PPDM Members|-|
+|Max Time|Maximum Time|The maximum recording time (milliseconds)|MaxTime|PPDM Members|-|
+|Min Offset|Minimum Offset|The minimum source-receiver offset distance.|MinOffset|PPDM Members|-|
+|NMO Velocity|Normal Moveout Velocity|Velocity calculated from normal-moveout measurements and a constant-velocity model. Also called stacking velocity.|NMOVelocity|SEG|https://wiki.seg.org/wiki/|
+|Num CMP|Number of Common Midpoints|The number of traces having the same distance between source and detector or gathered into one processing bin|NumCMP|SEG|https://wiki.seg.org/wiki/|
+|Processing Fold|Fold|The multiplicity of common-midpoint data or the number of midpoints per bin.|Fold|SEG|https://wiki.seg.org/wiki/|
+|Sampling Interval|Sampling Interval|In digital recording, the continuous (analog) seismic signal is sampled at a fixed rate in time, called the sampling interval (or sampling rate).|SamplingInterval|SEG|https://wiki.seg.org/wiki/|
+|Static Method|-|The method used to determine static corrections (residual, subsurface)|StaticMethod|PPDM Members|-|
+|Static Time Variant trace correction|-|The correction value applied to each time interval on each trace|StaticTimeVariantTraceCorrection|PPDM Members|-|
+|Static bulk trace correction|-|The correction value applied to each specified trace|StaticBulkTraceCorrection|PPDM Members|-|
+|Sub-weathering velocity|Datum correction velocity|The velocity in the deeper surface of the earth, typically 1500 m/s or more.  Derived from SEG.org|SubWeatheringVelocity|PPDM Members|-|
+|Weathering velocity|-|The velocity in the surface of the earth, usually where air rather than water fills the pore spaces of rocks or unconsolidated earth. Weathering velocities are typically 500 to 800 m/s (although weathering velocity may be 150 m/s for the first few cm).  Derived from SEG.org|WeatheringVelocity|PPDM Members|-|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

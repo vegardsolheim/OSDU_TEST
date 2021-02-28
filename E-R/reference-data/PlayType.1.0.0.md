@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # PlayType 
-PlayType further classifies a play.
+The focus or area conducive to hydrocarbon discovery and includes the related activities for the development and production of the reservoir.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PlayType:1.0.0`
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
@@ -62,6 +62,29 @@ PlayType further classifies a play.
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for PlayType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|
+|-----|-----|-----|-----|-----|-----|
+|Carbon Capture Storage|Carbon Capture and Storage, CCS, CCUS|An intention or development to sequester and/or store CO2 in the subsurface.|CarbonCaptureStorage|PPDM Well Status and Classification|www.ppdm.org|
+|Coalbed Methane|Coalbed Methane, CBM|An intention or development to produce hydrocarbons from an impermeable matrix of coal beds.|CoalbedMethane|PPDM Well Status and Classification|www.ppdm.org|
+|Conventional|Conventional|An intention or development to produce hydrocarbons from a typical, porous and permeable reservoir.|Conventional|PPDM Well Status and Classification|www.ppdm.org|
+|Gas Hydrate|Gas Hydrate|An intention or development to produce methane trapped within the molecular structure of solid water (ice.) Gas hydrates occur on some continental margins and polar regions.|GasHydrate|PPDM Well Status and Classification|www.ppdm.org|
+|Non-hydrocarbon|Non-hydrocarbon|This Play Type does not have hydrocarbons as the main objective. Examples are geothermal, potash, uranium and sulphur.|NonHydrocarbon|PPDM Well Status and Classification|www.ppdm.org|
+|Oil Sands|Oil Sands|An intention or development to produce bitumen or very heavy oil from a sand reservoir.|OilSands|PPDM Well Status and Classification|www.ppdm.org|
+|Shale|Shale|An intention or development to produce hydrocarbons from shale, using special methods to release the hydrocarbons from the very low permeability mudrock.|Shale|PPDM Well Status and Classification|www.ppdm.org|
+|Sub-salt|Sub-Salt|An intention or development to produce hydrocarbons from beneath a salt layer.|SubSalt|PPDM Well Status and Classification|www.ppdm.org|
+|Tight Sand|Tight Sand|An intention or development to produce hydrocarbons from a low-permeability reservoir using special completion techniques.|TightSand|PPDM Well Status and Classification|www.ppdm.org|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

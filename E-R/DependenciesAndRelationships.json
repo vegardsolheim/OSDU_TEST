@@ -1744,14 +1744,7 @@
         "cardinality": "*",
         "name": "Resources",
         "targetEntity": "AnyObject",
-        "targetGroup": "work-product",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "Resources",
-        "targetEntity": "AnyObject",
-        "targetGroup": "work-product-component",
+        "targetGroup": "any-group-type",
         "type": "relation"
       }
     ]
@@ -2398,6 +2391,41 @@
       }
     ]
   },
+  "FileCollection.Bluware.OpenVDS.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractFileCollection.1.0.0"
+    ],
+    "entity_name": "FileCollection.Bluware.OpenVDS",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.0",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "FileCollection.Generic.1.0.0": {
     "dependencies": [
       "AbstractDataset.1.0.0",
@@ -2471,6 +2499,41 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractVectorHeaderMapping.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "FileCollection.Slb.OpenZGY.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractFileCollection.1.0.0"
+    ],
+    "entity_name": "FileCollection.Slb.OpenZGY",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.0",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -4761,7 +4824,7 @@
       },
       {
         "cardinality": "1",
-        "name": "Preferred2DInterpretationSurveyID",
+        "name": "Preferred2DInterpretationSetID",
         "targetEntity": "Seismic2DInterpretationSet",
         "targetGroup": "master-data",
         "type": "relation"
@@ -5000,14 +5063,14 @@
       },
       {
         "cardinality": "1",
-        "name": "Preferred3DInterpretationSurveyID",
+        "name": "Preferred3DInterpretationSetID",
         "targetEntity": "Seismic3DInterpretationSet",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
-        "name": "Preferred2DInterpretationSurveyID",
+        "name": "Preferred2DInterpretationSetID",
         "targetEntity": "Seismic2DInterpretationSet",
         "targetGroup": "master-data",
         "type": "relation"
@@ -6169,6 +6232,13 @@
         "type": "relation"
       },
       {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
         "cardinality": "*",
         "name": "Curves.DepthUnit",
         "targetEntity": "UnitOfMeasure",
@@ -6209,13 +6279,6 @@
         "targetEntity": "LogCurveFamily",
         "targetGroup": "reference-data",
         "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "Curves.VerticalMeasurement",
-        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
       }
     ]
   },

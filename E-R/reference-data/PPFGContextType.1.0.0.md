@@ -72,16 +72,18 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
 Status: Authoring
 
 
-|Name|Description|AttributionAuthority|
-|-----|-----|-----|
-|Interpretation- PreDrill|Dataset resulting from a PreDrill Interpretation|OSDU|
-|Interpretation- PostDrill|Dataset resulting from a PostDrill Interpretation|OSDU|
-|Measured|Dataset resulting from raw measurement on site|OSDU|
-|Inferred|Dataset deducted from a parent data|OSDU|
-|Estimated|Dataset built as an estimation from other datasource|OSDU|
-|Transform|Dataset resulting from a transformation|OSDU|
-|Basin Model|Dataset resulting from a general basin modeling|OSDU|
-|RealTime|Raw dataset resulting from a real time acquisition|OSDU|
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|Basin Model|Dataset resulting from a general basin modeling|BasinModel|OSDU|
+|Estimated|Dataset built as an estimation from other datasource|Estimated|OSDU|
+|Inferred|Dataset deducted from a parent data|Inferred|OSDU|
+|Interpretation- PostDrill|Dataset resulting from a PostDrill Interpretation|InterpretationPostDrill|OSDU|
+|Interpretation- PreDrill|Dataset resulting from a PreDrill Interpretation|InterpretationPreDrill|OSDU|
+|Measured|Dataset resulting from raw measurement on site|Measured|OSDU|
+|RealTime|Raw dataset resulting from a real time acquisition|RealTime|OSDU|
+|Transform|Dataset resulting from a transformation|Transform|OSDU|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

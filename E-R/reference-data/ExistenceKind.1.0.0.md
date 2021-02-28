@@ -72,11 +72,18 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 Status: Authoring
 
 
-|Name|Description|AttributionAuthority|Comment|
-|-----|-----|-----|-----|
-|Prototype|The data describes a concrete implementation currently setup on field for TEST purpose|OSDU|Proposed for Tubular (Well Delivery Schema)|
-|Planned|The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed|OSDU|Proposed for Tubular (Well Delivery Schema)|
-|Actual|The data describes a concrete, real implementation currently setup on field|OSDU|Proposed for Tubular (Well Delivery Schema)|
+|Name|Description|Code|AttributionAuthority|Comment|
+|-----|-----|-----|-----|-----|
+|Actual|The data describes a concrete, real implementation currently setup on field.|Actual|OSDU|Proposed for Tubular (Well Delivery Schema)|
+|Inactive|The data described are no longer active.|Inactive|OSDU|-|
+|Marked for Disposal|The data are marked for disposal.|MarkedForDisposal|OSDU|-|
+|Planned|The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed.|Planned|OSDU|Proposed for Tubular (Well Delivery Schema)|
+|Predicted|The data describes a prediction or forecast.|Predicted|OSDU|-|
+|Proposed|The data describes a proposed implementation of object under study and/or analysis, subject to evolve - prior to being planned.|Proposed|OSDU|-|
+|Prototype|The data describes a concrete implementation currently setup on field for TEST purpose.|Prototype|OSDU|Proposed for Tubular (Well Delivery Schema)|
+|Simulated|The data is generated as a result of a simulation.|Simulated|OSDU|-|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

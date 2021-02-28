@@ -66,6 +66,24 @@ Used to describe the log curve business values.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for LogCurveBusinessValue.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|AttributionAuthority|AttributionPublication|
+|-----|-----|-----|-----|-----|
+|High|Those Curves that are commonly used for standard petrophysical analyses.|High|Energistics|V3.0|
+|Low|These are Curves that are used early in the acquisition process and require specialised (usually acquisition) software to handle them.|Low|Energistics|V3.0|
+|Medium|Those Curves that are direct pre-cursors of the primary (or High value) curves.|Med|Energistics|V3.0|
+|Undefined|Curves that are of little or no interest beyond the acquisition phase.|Undefined|Energistics|V3.0|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # LogCurveBusinessValue.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

@@ -72,10 +72,12 @@ Direction or orientation associated with the velocity model such as vertical, di
 Status: Published
 
 
-|Name|
-|-----|
-|Vertical|
-|Dip-Azimuth|
+|Name|Description|Code|
+|-----|-----|-----|
+|Dip-Azimuth|The velocity follows the Dip-Azimuth direction|DipAzimuth|
+|Vertical|The velocity follows the vertical direction|Vertical|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

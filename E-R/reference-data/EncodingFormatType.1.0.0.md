@@ -74,10 +74,12 @@ Status: Authoring
 
 |Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
 |-----|-----|-----|-----|-----|-----|-----|
+|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|XLSX|Excel or OpenOffice spreadsheets.|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|IANA|https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|MURATA Makoto, 2011-03-16|
 |text/csv|CSV|Text with comma-separated values.|text/csv|IANA|https://tools.ietf.org/html/rfc4180|RFC 4180, October 2005|
 |text/markdown|MD|Text as markdown.|text/markdown|-|https://tools.ietf.org/html/rfc7763|RFC 7763, March 2016|
 |text/xml|XML|Text as Extensible Markup Language (XML).|text/xml|-|https://tools.ietf.org/html/rfc7303|RFC 7303, July 2014|
-|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|XLSX|Excel or OpenOffice spreadsheets.|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|IANA|https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|MURATA Makoto, 2011-03-16|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -72,12 +72,14 @@ Purpose or intended use of a work product component, such as Stacking, Depth Mig
 Status: Published
 
 
-|Name|
-|-----|
-|Stacking|
-|Depth Migration|
-|Time Migration|
-|Time Depth Conversion|
+|Name|Code|
+|-----|-----|
+|Depth Migration|DepthMigration|
+|Stacking|Stacking|
+|Time Depth Conversion|TimeDepthConversion|
+|Time Migration|TimeMigration|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

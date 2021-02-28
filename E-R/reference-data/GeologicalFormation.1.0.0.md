@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # GeologicalFormation 
-Used to describe the type of geological formations.
+The name given to a body of rock having a consistent set of physical (litho-stratigraphic), temporal (chrono-stratigraphic) or fossil (bio-stratigraphic) characteristics that distinguishes it from adjacent bodies of rock, and which occupies a particular position in the layers of rock in a geographical region.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GeologicalFormation:1.0.0`
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
@@ -62,6 +62,34 @@ Used to describe the type of geological formations.
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for GeologicalFormation.1.0.0
+
+
+Status: Authoring
+
+
+|Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|
+|-----|-----|-----|-----|-----|-----|
+|Bakken|Bakken Formation|USA|Bakken|PPDM Members|https://www.dmr.nd.gov/ndgs/documents/Publication_List/pdf/Strat-column-NDGS-(2009).pdf|
+|Eagle Ford|Eagle Ford Formation|USA|EagleFord|PPDM Members|https://pubs.usgs.gov/of/1994/0461/report.pdf|
+|Ekofisk|Ekofisk Formation|North Sea|Ekofisk|PPDM Members|https://www.npd.no/en/facts/geology/lithostratigraphy/|
+|Heart Member|Kingfisher Heart Member|Australia|Kingfisher.HeartMember|PPDM Members|https://asud.ga.gov.au/search-stratigraphic-units|
+|Kingfisher Shale|Kingfisher Shale|Australia|KingFisher.Shale|PPDM Members|https://asud.ga.gov.au/search-stratigraphic-units|
+|Kingfisher|Kingfisher Formation|Australia|KingFisher|PPDM Members|https://asud.ga.gov.au/search-stratigraphic-units|
+|Lodgepole|Lodgepole Formation|USA|Lodgepole|PPDM Members|https://www.dmr.nd.gov/ndgs/documents/Publication_List/pdf/Strat-column-NDGS-(2009).pdf|
+|Melke|Melke Formation|Norway|VikingGroup.Melke|PPDM Members|http://nhm2.uio.no/norges/litho.html|
+|Rogn|Rogn Formation|Norway|VikingGroup.Rogn|PPDM Members|http://nhm2.uio.no/norges/litho.html|
+|Spekk|Spekk Formation|Norway|VikingGroup.Spekk|PPDM Members|http://nhm2.uio.no/norges/litho.html|
+|Viking A|Viking A Sand|Western Canada|VikingASand|PPDM Members|https://ags.aer.ca/publication/alberta-table-formations|
+|Viking B|Viking B Sand|Western Canada|VikingBSand|PPDM Members|https://ags.aer.ca/publication/alberta-table-formations|
+|Viking Formation|-|Western Canada|VikingFormation|PPDM Members|https://ags.aer.ca/publication/alberta-table-formations|
+|Viking Group|-|Norway|VikingGroup|PPDM Members|http://nhm2.uio.no/norges/litho.html|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

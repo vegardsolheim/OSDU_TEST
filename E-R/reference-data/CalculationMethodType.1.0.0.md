@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # CalculationMethodType 
-Used to describe the type of calculation methods.
+The algorithm to determine the positional coordinates along a wellbore path.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CalculationMethodType:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
@@ -62,6 +62,26 @@ Used to describe the type of calculation methods.
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for CalculationMethodType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|
+|-----|-----|-----|-----|-----|-----|
+|Average Angle|-|The method uses the average of the inclination and hole-direction angles measured at the upper and lower ends of the course length. The average of the two sets of angles is assumed to be the inclination and the direction for the course length. The well path is then calculated with simple trigonometric functions.|AverageAngle|SPE|https://petrowiki.spe.org/Calculation_methods_for_directional_survey|
+|Balanced Tangential|trapezoidal|Modifying the tangential method by taking the direction of the top station for the first half of the course length, then that of the lower station for the second half can substantially reduce the errors in that method. This modification is known as the balanced-tangential method. This method is very simple to program on hand-held calculators and in spreadsheets and gives accuracy comparable to the minimum-curvature method.|BalancedTangential|SPE|https://petrowiki.spe.org/Calculation_methods_for_directional_survey|
+|Curvature Radius|-|With the inclination and hole direction measured at the upper and lower ends of the course length, this method generates a circular arc when viewed in both the vertical and horizontal planes. Curvature radius is one of the most accurate methods available.|CurvatureRadius|SPE|https://petrowiki.spe.org/Calculation_methods_for_directional_survey|
+|Mercury|-|So called because it was used at Mercury, Nevada at the U. S. nuclear test site. This directional survey calculation method combines the tangential and balanced tangential calculation methods, and takes into account the length of the survey tool (STL).It treats the portion of the course over the length of the survey tool as a straight line (i.e.tangential) and the rest of the course in a balanced tangential manner.|Mercury|SPE|https://www.drillingmanual.com/2017/10/directional-drilling-survey-calculations-excel-spreadsheet.html|
+|Minimum Curvature |-|Like the curvature-radius method, this method, the most accurate of all listed, uses the inclination and hole direction measured at the upper and lower ends of the course length to generate a smooth arc representing the well path. The difference between the curvature-radius and minimum-curvature methods is that curvature radius uses the inclination change for the course length to calculate displacement in the horizontal plane (the true vertical depth [TVD] is unaffected), whereas the minimum-curvature method uses the Dogleg Severity (DLS) to calculate displacements in both planes. Minimum curvature is considered to be the most accurate method, but it does not lend itself easily to normal, hand-calculation procedures.|MinimumCurvature |SPE|https://petrowiki.spe.org/Calculation_methods_for_directional_survey|
+|Tangential|-|The method uses the inclination and hole direction at the lower end of the course length to calculate a straight line representing the wellbore that passes through the lower end of the course length. Because the wellbore is assumed to be a straight line throughout the course length, it is the most inaccurate of the methods discussed and should be abandoned completely.|Tangential|SPE|https://petrowiki.spe.org/Calculation_methods_for_directional_survey|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -199,7 +199,7 @@
                   "ResourceID": {
                     "description": "Reference to an information Resource which is governed by the agreement.",
                     "type": "string",
-                    "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": []
                   }
                 }

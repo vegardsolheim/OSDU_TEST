@@ -72,15 +72,17 @@ Describes what main process or workflow manipulated the data before arriving at 
 Status: Published
 
 
-|Name|
-|-----|
-|Migration|
-|Modeling Result|
-|Synthetic Model|
-|Inversion|
-|Phase Rotation|
-|Stack|
-|Field|
+|Name|Description|Code|
+|-----|-----|-----|
+|Field|Indicates that the Seismic processing is at the Field stage|Field|
+|Inversion|Indicates that the Seismic processing is at the Inversion stage|Inversion|
+|Migration|Indicates that the Seismic processing is at the Migration stage|Migration|
+|Modeling Result|Indicates that the Seismic processing is at the Modeling Result stage|ModelingResult|
+|Phase Rotation|Indicates that the Seismic processing is at the Phase Rotation stage|PhaseRotation|
+|Stack|Indicates that the Seismic processing is at the Stack stage|Stack|
+|Synthetic Model|Indicates that the Seismic processing is at the Synthetic modeling stage|SyntheticModel|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

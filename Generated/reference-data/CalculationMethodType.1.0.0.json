@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
   "title": "CalculationMethodType",
-  "description": "Used to describe the type of calculation methods.",
+  "description": "The algorithm to determine the positional coordinates along a wellbore path.",
   "type": "object",
   "properties": {
     "id": {

@@ -72,12 +72,14 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
 Status: Published
 
 
-|Name|
-|-----|
-|Thrust|
-|Reverse|
-|Normal|
-|Strike-slip|
+|Name|Description|Code|
+|-----|-----|-----|
+|Normal|Dip-slip fault with hanging wall moving down relative to foot wall.|Normal|
+|Reverse|High angle dip-slip fault with hanging wall moving up relative to footwall.|Reverse|
+|Strike-slip|Fault with lateral slip.|Strikeslip|
+|Thrust|Low angle dip-slip fault with hanging wall moving up relative to footwall.|Thrust|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

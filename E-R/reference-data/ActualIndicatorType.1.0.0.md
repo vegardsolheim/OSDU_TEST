@@ -65,6 +65,23 @@ Object that describes the actual planning status of an object - such as Tubular 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# Reference Values for ActualIndicatorType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|
+|-----|-----|-----|
+|Concrete|The described object is in place, delivered and finalized|Concrete|
+|Planned|The described object is in a planning phase|Planned|
+|Prototyped|The described object is in delivered but on a testing/prototype version|Prototyped|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram ActualIndicatorType
  

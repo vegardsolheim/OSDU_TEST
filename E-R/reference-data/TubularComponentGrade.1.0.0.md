@@ -72,109 +72,109 @@ Id of tubing grade - eg. the tensile strength of the tubing material. A system o
 Status: Authoring
 
 
-|Name|
-|-----|
-|CRA C-276-125 15Cr60Ni16Mo, ISO 13680|
-|CRA C-276-140 15Cr60Ni16Mo, ISO 13680|
-|JFE HP1-13Cr-95 (Super13Cr4Ni1Mo)|
-|JFE HP1-13Cr-110 (Super13Cr4Ni1Mo)|
-|SM 13CrM-110 (Super13Cr5Ni1Mo)|
-|L360 or X52, ISO 3183/API 5L|
-|Coil X56C, API 5CP|
-|SM 13CrS-110 (Super13Cr5Ni2Mo)|
-|JFE HP2-13Cr-95 (Super13Cr5Ni2Mo)|
-|JFE HP2-13Cr-110 (Super13Cr5Ni2Mo)|
-|SM 22Cr-125 (Dup22Cr5Ni3Mo)|
-|SM 25CrW-125 (Dup25Cr7Ni4Mo)|
-|Coil X60C, API 5CP|
-|Coil X65C, API 5CP|
-|L390 or X56, ISO 3183/API 5L|
-|P110, ISO 11960/API 5CT|
-|L245 or B, ISO 3183/API 5L|
-|L415 or X60, ISO 3183/API 5L|
-|L290 or X42, ISO 3183/API 5L|
-|N80 Type Q, ISO 11960/API 5CT|
-|L450 or X65, ISO 3183/API 5L|
-|L485 or X80, ISO 3183/API 5L|
-|Coil X70C, API 5CP|
-|CRA Alloy 28-125 27Cr31Ni4Mo, ISO 13680|
-|SM 2535-110 (2535-110 25Cr32Ni3Mo)|
-|Dup25Cr7Ni3Mo-125, ISO 13680|
-|Dup25Cr7Ni4Mo-110, ISO 13680|
-|Dup25Cr7Ni4Mo-125, ISO 13680|
-|Dup25Cr7Ni4Mo-140, ISO 13680|
-|Dup26Cr6Ni3Mo-110, ISO 13680|
-|C75, ISO 11960/API 5CT Custom|
-|L80 9Cr, ISO 11960/API 5CT|
-|Dup26Cr6Ni3Mo-125, ISO 13680|
-|SM 2535-125 (CRA 2535-125 25Cr32Ni3Mo)|
-|SM 2242-125 (CRA 825-125 21Cr42Ni3Mo)|
-|15-15LC Gr100, API 7 (Non-Mag SS) Custom|
-|X-95, ISO 11961/API 5D/7|
-|R95, ISO 11960/API 5CT|
-|Tool Joint-120, ISO 11961/API 5D/7|
-|L485 or X70, ISO 3183/API 5L|
-|C90, ISO 11960/API 5CT|
-|C95, ISO 11960/API 5CT|
-|H40, ISO 11960/API 5CT|
-|J55, ISO 11960/API 5CT|
-|P105, ISO 11960/API 5CT Custom|
-|C105, ISO 11960/API 5CT Custom|
-|4145 Gr120, AISI/ ASTM  A29|
-|13Cr1Ni-80, ISO 13680|
-|13Cr1Ni-95, ISO 13680|
-|13Cr1Ni-110, ISO 13680|
-|Super13Cr4Ni1Mo-80, ISO 13680 Custom|
-|Super13Cr5Ni2Mo-80, ISO 13680|
-|Super13Cr5Ni2Mo-90, ISO 13680|
-|Super13Cr5Ni2Mo-95, ISO 13680|
-|Super13Cr5Ni2Mo-110, ISO 13680|
-|Super13Cr5Ni3Mo-125, ISO 13680 Custom|
-|Dup25Cr7Ni3Mo-110, ISO 13680|
-|CRA 2535-110 25Cr32Ni3Mo, ISO 13680|
-|CRA 2550-125 25Cr50Ni6Mo, ISO 13680|
-|CRA 2550-130 25Cr50Ni6Mo, ISO 13680|
-|CRA 2550-140 25Cr50Ni6Mo, ISO 13680|
-|CRA G3-125 22Cr50Ni7Mo, ISO 13680|
-|CRA G3-140 22Cr50Ni7Mo, ISO 13680|
-|Drill Collars-100, API 7 (Steel)|
-|Drill Collars-110, API 7 (Steel)|
-|SM 2731-110 (CRA Alloy 28-110 27Cr31Ni4Mo)|
-|CRA Alloy 28-110 27Cr31Ni4Mo, ISO 13680|
-|C100, ISO 11960/API 5CT Custom|
-|Coil X80C, API 5CP|
-|S-135, ISO 11961/API 5D/7|
-|Coil X90C, API 5CP|
-|L80 13Cr, ISO 11960/API 5CT|
-|13Cr Gr80 S42000, ISO 13680 Custom|
-|13Cr Gr85 S42000, ISO 13680 Custom|
-|13Cr Gr95 S42000, ISO 13680 Custom|
-|CRA 2535-125 25Cr32Ni3Mo, ISO 13680|
-|CRA 825-125 21Cr42Ni3Mo, ISO 13680|
-|Dup22Cr5Ni3Mo-110, ISO 13680|
-|Dup22Cr5Ni3Mo-125, ISO 13680|
-|Dup22Cr5Ni3Mo-140, ISO 13680|
-|Super13Cr4Ni1Mo-110, ISO 13680 Custom|
-|Super13Cr4Ni1Mo-95, ISO 13680 Custom|
-|Super13Cr5Ni1Mo-110, ISO 13680 Custom|
-|Super13Cr5Ni1Mo-80, ISO 13680 Custom|
-|Super13Cr5Ni1Mo-95, ISO 13680 Custom|
-|Alloy 25 Gr100, API 7 (Non-Mag BeCu) Custom|
-|Alloy 25 Gr110, API 7 (Non-Mag BeCu) Custom|
-|CRA 2035-110 22Cr35Ni4Mo, ISO 13680|
-|CRA 2035-125 22Cr35Ni4Mo, ISO 13680|
-|CRA 2035-140 22Cr35Ni4Mo, ISO 13680|
-|L80 1Cr, ISO 11960/API 5CT Custom|
-|C110, ISO 11960/API 5CT|
-|K55, ISO 11960/API 5CT|
-|L80, ISO 11960/API 5CT|
-|N80, ISO 11960/API 5CT|
-|Q125, ISO 11960/API 5CT|
-|T95, ISO 11960/API 5CT|
-|4145 Gr100, AISI/ ASTM  A29|
-|ASTM A106 GrB, ASTM A106|
-|E-75, ISO 11961/API 5D/7|
-|G-105, ISO 11961/API 5D/7|
+|Name|AliasName|DefinitionOrganisationID|Description|Code|
+|-----|-----|-----|-----|-----|
+|13Cr Gr80 S42000|ISO 13680 Custom|ISO|&#x27;13Cr Gr80 S42000&#x27; Required Grade for tubing Component - as defined from international industry members|13CrGr80S42000|
+|13Cr Gr85 S42000|ISO 13680 Custom|ISO|&#x27;13Cr Gr85 S42000&#x27; Required Grade for tubing Component - as defined from international industry members|13CrGr85S42000|
+|13Cr Gr95 S42000|ISO 13680 Custom|ISO|&#x27;13Cr Gr95 S42000&#x27; Required Grade for tubing Component - as defined from international industry members|13CrGr95S42000|
+|13Cr1Ni-110|ISO 13680|ISO|&#x27;13Cr1Ni-110&#x27; Required Grade for tubing Component - as defined from international industry members|13Cr1Ni110|
+|13Cr1Ni-80|ISO 13680|ISO|&#x27;13Cr1Ni-80&#x27; Required Grade for tubing Component - as defined from international industry members|13Cr1Ni80|
+|13Cr1Ni-95|ISO 13680|ISO|&#x27;13Cr1Ni-95&#x27; Required Grade for tubing Component - as defined from international industry members|13Cr1Ni95|
+|15-15LC Gr100|API 7 (Non-Mag SS) Custom|API|&#x27;15-15LC Gr100&#x27; Required Grade for tubing Component - as defined from international industry members|1515LCGr100|
+|4145 Gr100|AISI/ ASTM  A29|ASTM|&#x27;4145 Gr100&#x27; Required Grade for tubing Component - as defined from international industry members|4145Gr100|
+|4145 Gr120|AISI/ ASTM  A29|ASTM|&#x27;4145 Gr120&#x27; Required Grade for tubing Component - as defined from international industry members|4145Gr120|
+|ASTM A106 GrB|ASTM A106|ASTM|&#x27;ASTM A106 GrB&#x27; Required Grade for tubing Component - as defined from international industry members|ASTMA106GrB|
+|Alloy 25 Gr100|API 7 (Non-Mag BeCu) Custom|API|&#x27;Alloy 25 Gr100&#x27; Required Grade for tubing Component - as defined from international industry members|Alloy25Gr100|
+|Alloy 25 Gr110|API 7 (Non-Mag BeCu) Custom|API|&#x27;Alloy 25 Gr110&#x27; Required Grade for tubing Component - as defined from international industry members|Alloy25Gr110|
+|C100|ISO 11960, API 5CT Custom|ISO, API|&#x27;C100&#x27; Required Grade for tubing Component - as defined from international industry members|C100|
+|C105|ISO 11960, API 5CT Custom|ISO, API|&#x27;C105&#x27; Required Grade for tubing Component - as defined from international industry members|C105|
+|C110|ISO 11960, API 5CT|ISO, API|&#x27;C110&#x27; Required Grade for tubing Component - as defined from international industry members|C110|
+|C75|ISO 11960, API 5CT Custom|ISO, API|&#x27;C75&#x27; Required Grade for tubing Component - as defined from international industry members|C75|
+|C90|ISO 11960, API 5CT|ISO, API|&#x27;C90&#x27; Required Grade for tubing Component - as defined from international industry members|C90|
+|C95|ISO 11960, API 5CT|ISO, API|&#x27;C95&#x27; Required Grade for tubing Component - as defined from international industry members|C95|
+|CRA 2035-110 22Cr35Ni4Mo|ISO 13680|ISO|&#x27;CRA 2035-110 22Cr35Ni4Mo&#x27; Required Grade for tubing Component - as defined from international industry members|CRA203511022Cr35Ni4Mo|
+|CRA 2035-125 22Cr35Ni4Mo|ISO 13680|ISO|&#x27;CRA 2035-125 22Cr35Ni4Mo&#x27; Required Grade for tubing Component - as defined from international industry members|CRA203512522Cr35Ni4Mo|
+|CRA 2035-140 22Cr35Ni4Mo|ISO 13680|ISO|&#x27;CRA 2035-140 22Cr35Ni4Mo&#x27; Required Grade for tubing Component - as defined from international industry members|CRA203514022Cr35Ni4Mo|
+|CRA 2535-110 25Cr32Ni3Mo|ISO 13680|ISO|&#x27;CRA 2535-110 25Cr32Ni3Mo&#x27; Required Grade for tubing Component - as defined from international industry members|CRA253511025Cr32Ni3Mo|
+|CRA 2535-125 25Cr32Ni3Mo|ISO 13680|ISO|&#x27;CRA 2535-125 25Cr32Ni3Mo&#x27; Required Grade for tubing Component - as defined from international industry members|CRA253512525Cr32Ni3Mo|
+|CRA 2550-125 25Cr50Ni6Mo|ISO 13680|ISO|&#x27;CRA 2550-125 25Cr50Ni6Mo&#x27; Required Grade for tubing Component - as defined from international industry members|CRA255012525Cr50Ni6Mo|
+|CRA 2550-130 25Cr50Ni6Mo|ISO 13680|ISO|&#x27;CRA 2550-130 25Cr50Ni6Mo&#x27; Required Grade for tubing Component - as defined from international industry members|CRA255013025Cr50Ni6Mo|
+|CRA 2550-140 25Cr50Ni6Mo|ISO 13680|ISO|&#x27;CRA 2550-140 25Cr50Ni6Mo&#x27; Required Grade for tubing Component - as defined from international industry members|CRA255014025Cr50Ni6Mo|
+|CRA 825-125 21Cr42Ni3Mo|ISO 13680|ISO|&#x27;CRA 825-125 21Cr42Ni3Mo&#x27; Required Grade for tubing Component - as defined from international industry members|CRA82512521Cr42Ni3Mo|
+|CRA Alloy 28-110 27Cr31Ni4Mo|ISO 13680|ISO|&#x27;CRA Alloy 28-110 27Cr31Ni4Mo&#x27; Required Grade for tubing Component - as defined from international industry members|CRAAlloy2811027Cr31Ni4Mo|
+|CRA Alloy 28-125 27Cr31Ni4Mo|ISO 13680|ISO|&#x27;CRA Alloy 28-125 27Cr31Ni4Mo&#x27; Required Grade for tubing Component - as defined from international industry members|CRAAlloy2812527Cr31Ni4Mo|
+|CRA C-276-125 15Cr60Ni16Mo|ISO 13680|ISO|&#x27;CRA C-276-125 15Cr60Ni16Mo&#x27; Required Grade for tubing Component - as defined from international industry members|CRAC27612515Cr60Ni16Mo|
+|CRA C-276-140 15Cr60Ni16Mo|ISO 13680|ISO|&#x27;CRA C-276-140 15Cr60Ni16Mo&#x27; Required Grade for tubing Component - as defined from international industry members|CRAC27614015Cr60Ni16Mo|
+|CRA G3-125 22Cr50Ni7Mo|ISO 13680|ISO|&#x27;CRA G3-125 22Cr50Ni7Mo&#x27; Required Grade for tubing Component - as defined from international industry members|CRAG312522Cr50Ni7Mo|
+|CRA G3-140 22Cr50Ni7Mo|ISO 13680|ISO|&#x27;CRA G3-140 22Cr50Ni7Mo&#x27; Required Grade for tubing Component - as defined from international industry members|CRAG314022Cr50Ni7Mo|
+|Coil X56C|API 5CP|API|&#x27;Coil X56C&#x27; Required Grade for tubing Component - as defined from international industry members|CoilX56C|
+|Coil X60C|API 5CP|API|&#x27;Coil X60C&#x27; Required Grade for tubing Component - as defined from international industry members|CoilX60C|
+|Coil X65C|API 5CP|API|&#x27;Coil X65C&#x27; Required Grade for tubing Component - as defined from international industry members|CoilX65C|
+|Coil X70C|API 5CP|API|&#x27;Coil X70C&#x27; Required Grade for tubing Component - as defined from international industry members|CoilX70C|
+|Coil X80C|API 5CP|API|&#x27;Coil X80C&#x27; Required Grade for tubing Component - as defined from international industry members|CoilX80C|
+|Coil X90C|API 5CP|API|&#x27;Coil X90C&#x27; Required Grade for tubing Component - as defined from international industry members|CoilX90C|
+|Drill Collars-100|API 7 (Steel)|API|&#x27;Drill Collars-100&#x27; Required Grade for tubing Component - as defined from international industry members|DrillCollars100|
+|Drill Collars-110|API 7 (Steel)|API|&#x27;Drill Collars-110&#x27; Required Grade for tubing Component - as defined from international industry members|DrillCollars110|
+|Dup22Cr5Ni3Mo-110|ISO 13680|ISO|&#x27;Dup22Cr5Ni3Mo-110&#x27; Required Grade for tubing Component - as defined from international industry members|Dup22Cr5Ni3Mo110|
+|Dup22Cr5Ni3Mo-125|ISO 13680|ISO|&#x27;Dup22Cr5Ni3Mo-125&#x27; Required Grade for tubing Component - as defined from international industry members|Dup22Cr5Ni3Mo125|
+|Dup22Cr5Ni3Mo-140|ISO 13680|ISO|&#x27;Dup22Cr5Ni3Mo-140&#x27; Required Grade for tubing Component - as defined from international industry members|Dup22Cr5Ni3Mo140|
+|Dup25Cr7Ni3Mo-110|ISO 13680|ISO|&#x27;Dup25Cr7Ni3Mo-110&#x27; Required Grade for tubing Component - as defined from international industry members|Dup25Cr7Ni3Mo110|
+|Dup25Cr7Ni3Mo-125|ISO 13680|ISO|&#x27;Dup25Cr7Ni3Mo-125&#x27; Required Grade for tubing Component - as defined from international industry members|Dup25Cr7Ni3Mo125|
+|Dup25Cr7Ni4Mo-110|ISO 13680|ISO|&#x27;Dup25Cr7Ni4Mo-110&#x27; Required Grade for tubing Component - as defined from international industry members|Dup25Cr7Ni4Mo110|
+|Dup25Cr7Ni4Mo-125|ISO 13680|ISO|&#x27;Dup25Cr7Ni4Mo-125&#x27; Required Grade for tubing Component - as defined from international industry members|Dup25Cr7Ni4Mo125|
+|Dup25Cr7Ni4Mo-140|ISO 13680|ISO|&#x27;Dup25Cr7Ni4Mo-140&#x27; Required Grade for tubing Component - as defined from international industry members|Dup25Cr7Ni4Mo140|
+|Dup26Cr6Ni3Mo-110|ISO 13680|ISO|&#x27;Dup26Cr6Ni3Mo-110&#x27; Required Grade for tubing Component - as defined from international industry members|Dup26Cr6Ni3Mo110|
+|Dup26Cr6Ni3Mo-125|ISO 13680|ISO|&#x27;Dup26Cr6Ni3Mo-125&#x27; Required Grade for tubing Component - as defined from international industry members|Dup26Cr6Ni3Mo125|
+|E-75|ISO 11961, API 5D/7|ISO, API|&#x27;E-75&#x27; Required Grade for tubing Component - as defined from international industry members|E75|
+|G-105|ISO 11961, API 5D/7|ISO, API|&#x27;G-105&#x27; Required Grade for tubing Component - as defined from international industry members|G105|
+|H40|ISO 11960, API 5CT|ISO, API|&#x27;H40&#x27; Required Grade for tubing Component - as defined from international industry members|H40|
+|J55|ISO 11960, API 5CT|ISO, API|&#x27;J55&#x27; Required Grade for tubing Component - as defined from international industry members|J55|
+|JFE HP1-13Cr-110|Super13Cr4Ni1Mo|Industry|&#x27;JFE HP1-13Cr-110&#x27; Required Grade for tubing Component - as defined from international industry members|JFEHP113Cr110|
+|JFE HP1-13Cr-95|Super13Cr4Ni1Mo|Industry|&#x27;JFE HP1-13Cr-95&#x27; Required Grade for tubing Component - as defined from international industry members|JFEHP113Cr95|
+|JFE HP2-13Cr-110|Super13Cr5Ni2Mo|Industry|&#x27;JFE HP2-13Cr-110&#x27; Required Grade for tubing Component - as defined from international industry members|JFEHP213Cr110|
+|JFE HP2-13Cr-95 |Super13Cr5Ni2Mo|Industry|&#x27;JFE HP2-13Cr-95 &#x27; Required Grade for tubing Component - as defined from international industry members|JFEHP213Cr95|
+|K55|ISO 11960, API 5CT|ISO, API|&#x27;K55&#x27; Required Grade for tubing Component - as defined from international industry members|K55|
+|L245|B, ISO 3183, API 5L|Industry, ISO, API|&#x27;L245&#x27; Required Grade for tubing Component - as defined from international industry members|L245|
+|L290|X42, ISO 3183, API 5L|Industry, ISO, API|&#x27;L290&#x27; Required Grade for tubing Component - as defined from international industry members|L290|
+|L360|X52 : ISO 3183, API 5L|Industry, ISO, API|&#x27;L360&#x27; Required Grade for tubing Component - as defined from international industry members|L360|
+|L390|X56, ISO 3183, API 5L|Industry, ISO, API|&#x27;L390&#x27; Required Grade for tubing Component - as defined from international industry members|L390|
+|L415|X60, ISO 3183, API 5L|Industry, ISO, API|&#x27;L415&#x27; Required Grade for tubing Component - as defined from international industry members|L415|
+|L450|X65, ISO 3183, API 5L|Industry, ISO, API|&#x27;L450&#x27; Required Grade for tubing Component - as defined from international industry members|L450|
+|L485|X70, ISO 3183, API 5L|Industry, ISO, API|&#x27;L485&#x27; Required Grade for tubing Component - as defined from international industry members|L485|
+|L485|X80, ISO 3183, API 5L|Industry, ISO, API|&#x27;L485&#x27; Required Grade for tubing Component - as defined from international industry members|L485|
+|L80 13Cr|ISO 11960, API 5CT|ISO, API|&#x27;L80 13Cr&#x27; Required Grade for tubing Component - as defined from international industry members|L8013Cr|
+|L80 1Cr|ISO 11960, API 5CT Custom|ISO, API|&#x27;L80 1Cr&#x27; Required Grade for tubing Component - as defined from international industry members|L801Cr|
+|L80 9Cr|ISO 11960, API 5CT|ISO, API|&#x27;L80 9Cr&#x27; Required Grade for tubing Component - as defined from international industry members|L809Cr|
+|L80|ISO 11960, API 5CT|ISO, API|&#x27;L80&#x27; Required Grade for tubing Component - as defined from international industry members|L80|
+|N80 Type Q|ISO 11960, API 5CT|ISO|&#x27;N80 Type Q&#x27; Required Grade for tubing Component - as defined from international industry members|N80TypeQ|
+|N80|ISO 11960, API 5CT|ISO, API|&#x27;N80&#x27; Required Grade for tubing Component - as defined from international industry members|N80|
+|P105|ISO 11960, API 5CT Custom|ISO, API|&#x27;P105&#x27; Required Grade for tubing Component - as defined from international industry members|P105|
+|P110|ISO 11960, API 5CT|ISO, API|&#x27;P110&#x27; Required Grade for tubing Component - as defined from international industry members|P110|
+|Q125|ISO 11960, API 5CT|ISO, API|&#x27;Q125&#x27; Required Grade for tubing Component - as defined from international industry members|Q125|
+|R95|ISO 11960, API 5CT|ISO, API|&#x27;R95&#x27; Required Grade for tubing Component - as defined from international industry members|R95|
+|S-135|ISO 11961, API 5D/7|ISO, API|&#x27;S-135&#x27; Required Grade for tubing Component - as defined from international industry members|S135|
+|SM 13CrM-110 |Super13Cr5Ni1Mo|Industry|&#x27;SM 13CrM-110 &#x27; Required Grade for tubing Component - as defined from international industry members|SM13CrM110|
+|SM 13CrS-110 |Super13Cr5Ni2Mo|Industry|&#x27;SM 13CrS-110 &#x27; Required Grade for tubing Component - as defined from international industry members|SM13CrS110|
+|SM 2242-125 |CRA 825-125 21Cr42Ni3Mo|Industry|&#x27;SM 2242-125 &#x27; Required Grade for tubing Component - as defined from international industry members|SM2242125|
+|SM 22Cr-125 |Dup22Cr5Ni3Mo|Industry|&#x27;SM 22Cr-125 &#x27; Required Grade for tubing Component - as defined from international industry members|SM22Cr125|
+|SM 2535-110|2535-110 25Cr32Ni3Mo|Industry|&#x27;SM 2535-110&#x27; Required Grade for tubing Component - as defined from international industry members|SM2535110|
+|SM 2535-125|CRA 2535-125 25Cr32Ni3Mo|Industry|&#x27;SM 2535-125&#x27; Required Grade for tubing Component - as defined from international industry members|SM2535125|
+|SM 25CrW-125 |Dup25Cr7Ni4Mo|Industry|&#x27;SM 25CrW-125 &#x27; Required Grade for tubing Component - as defined from international industry members|SM25CrW125|
+|SM 2731-110|CRA Alloy 28-110 27Cr31Ni4Mo|Industry|&#x27;SM 2731-110&#x27; Required Grade for tubing Component - as defined from international industry members|SM2731110|
+|Super13Cr4Ni1Mo-110|ISO 13680 Custom|ISO|&#x27;Super13Cr4Ni1Mo-110&#x27; Required Grade for tubing Component - as defined from international industry members|Super13Cr4Ni1Mo110|
+|Super13Cr4Ni1Mo-80|ISO 13680 Custom|ISO|&#x27;Super13Cr4Ni1Mo-80&#x27; Required Grade for tubing Component - as defined from international industry members|Super13Cr4Ni1Mo80|
+|Super13Cr4Ni1Mo-95|ISO 13680 Custom|ISO|&#x27;Super13Cr4Ni1Mo-95&#x27; Required Grade for tubing Component - as defined from international industry members|Super13Cr4Ni1Mo95|
+|Super13Cr5Ni1Mo-110|ISO 13680 Custom|ISO|&#x27;Super13Cr5Ni1Mo-110&#x27; Required Grade for tubing Component - as defined from international industry members|Super13Cr5Ni1Mo110|
+|Super13Cr5Ni1Mo-80|ISO 13680 Custom|ISO|&#x27;Super13Cr5Ni1Mo-80&#x27; Required Grade for tubing Component - as defined from international industry members|Super13Cr5Ni1Mo80|
+|Super13Cr5Ni1Mo-95|ISO 13680 Custom|ISO|&#x27;Super13Cr5Ni1Mo-95&#x27; Required Grade for tubing Component - as defined from international industry members|Super13Cr5Ni1Mo95|
+|Super13Cr5Ni2Mo-110|ISO 13680|ISO|&#x27;Super13Cr5Ni2Mo-110&#x27; Required Grade for tubing Component - as defined from international industry members|Super13Cr5Ni2Mo110|
+|Super13Cr5Ni2Mo-80|ISO 13680|ISO|&#x27;Super13Cr5Ni2Mo-80&#x27; Required Grade for tubing Component - as defined from international industry members|Super13Cr5Ni2Mo80|
+|Super13Cr5Ni2Mo-90|ISO 13680|ISO|&#x27;Super13Cr5Ni2Mo-90&#x27; Required Grade for tubing Component - as defined from international industry members|Super13Cr5Ni2Mo90|
+|Super13Cr5Ni2Mo-95|ISO 13680|ISO|&#x27;Super13Cr5Ni2Mo-95&#x27; Required Grade for tubing Component - as defined from international industry members|Super13Cr5Ni2Mo95|
+|Super13Cr5Ni3Mo-125|ISO 13680 Custom|ISO|&#x27;Super13Cr5Ni3Mo-125&#x27; Required Grade for tubing Component - as defined from international industry members|Super13Cr5Ni3Mo125|
+|T95|ISO 11960, API 5CT|ISO, API|&#x27;T95&#x27; Required Grade for tubing Component - as defined from international industry members|T95|
+|Tool Joint-120|ISO 11961, API 5D/7|ISO, API|&#x27;Tool Joint-120&#x27; Required Grade for tubing Component - as defined from international industry members|ToolJoint120|
+|X-95|ISO 11961, API 5D/7|ISO, API|&#x27;X-95&#x27; Required Grade for tubing Component - as defined from international industry members|X95|
 
 **_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
 

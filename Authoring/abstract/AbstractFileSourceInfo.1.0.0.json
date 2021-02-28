@@ -66,6 +66,20 @@
       "description": "Only used in FileCollection where the EncodingFormatType differs from data DatasetDefault specified in data.EncodingFormatTypeID: the media type specification for this dataset.",
       "example": "namespace:reference-data--EncodingFormatType:application%2Fgeo%2Bjson:",
       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-EncodingFormatType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    },
+    "Checksum": {
+      "type": "string",
+      "title": "Checksum",
+      "description": "Checksum of file bytes - a hexadecimal number with even number of bytes.",
+      "example": "d41d8cd98f00b204e9800998ecf8427e",
+      "pattern": "^([0-9a-fA-F]{2})+$",
+      "x-osdu-skip-indexing": true
+    },
+    "ChecksumAlgorithm": {
+      "type": "string",
+      "title": "Checksum Algorithm",
+      "description": "The name of the checksum algorithm e.g. MD5, SHA-256.",
+      "example": "SHA-256"
     }
   },
   "required": [

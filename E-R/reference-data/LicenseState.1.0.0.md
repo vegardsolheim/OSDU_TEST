@@ -65,6 +65,24 @@ The record's license state. Typical values are: "Proprietary", "Licensed", "Unli
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# Reference Values for LicenseState.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|
+|-----|-----|-----|
+|Licensed|The data usage is under control of a license agreement (owned by other)|Licensed|
+|Open|The data is under control of an open licensing|Open|
+|Proprietary|The data is owned by the company|Proprietary|
+|Unlicensed|The data is public - without any license usage right that apply|Unlicensed|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram LicenseState
  
