@@ -751,6 +751,9 @@ class ExampleGenerator(object):
                 self.__generate_recursive(example, key + '.' + p_k, value)
             elif v_type == Constants.OBJECT:
                 self.__generate_recursive(example, k, value)
+            elif v_type == Constants.ARRAY and \
+                    value.get(Constants.ITEMS, dict()).get(Constants.TYPE, '') == Constants.OBJECT:
+                self.__generate_array(example, k, value)
             else:
                 val = self.__auto_generate_simple_property(schema_fragment[Constants.ITEMS][Constants.PROPERTIES][p_k],
                                                            k)
