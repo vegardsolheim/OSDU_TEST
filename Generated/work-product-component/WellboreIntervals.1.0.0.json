@@ -1,9 +1,9 @@
 {
   "x-osdu-license": "Copyright 2021, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
-  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreIntersectionSet.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreIntervals.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "x-osdu-schema-source": "osdu:wks:work-product-component--WellboreIntersectionSet:1.0.0",
-  "title": "WellboreIntersectionSet",
+  "x-osdu-schema-source": "osdu:wks:work-product-component--WellboreIntervals:1.0.0",
+  "title": "WellboreIntervals",
   "description": "This work product component is meant to display an array of ranges within a Wellbore that intersects different stratigraphic intervals (i.e. Formation, a Reservoir, a Zone, a Reservoir-Zone or other defined stratigraphic unit.) Wellbore Intersections are derivatives of Markers and other Wellbore Construction data types.",
   "type": "object",
   "properties": {
@@ -11,15 +11,15 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellboreIntersectionSet:[\\w\\-\\.\\:\\%]+$",
-      "example": "namespace:work-product-component--WellboreIntersectionSet:39a18586-a85b-526f-ae04-8fd950810eb2"
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellboreIntervals:[\\w\\-\\.\\:\\%]+$",
+      "example": "namespace:work-product-component--WellboreIntervals:d25a7b38-0a69-5881-bee0-f2120f1481b8"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
       "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
-      "example": "osdu:wks:work-product-component--WellboreIntersectionSet:1.0.0"
+      "example": "osdu:wks:work-product-component--WellboreIntervals:1.0.0"
     },
     "version": {
       "description": "The version number of this OSDU resource; set by the framework.",
@@ -130,14 +130,14 @@
                 }
               ]
             },
-            "WellboreIntersections": {
+            "WellboreIntervals": {
               "type": "array",
-              "title": "WellboreIntersections",
+              "title": "WellboreIntervals",
               "description": "This represents a set of Wellbore Intersections associated with the Wellbore",
               "items": {
                 "type": "object",
-                "title": "WellboreIntersections",
-                "description": "This is a single WellboreIntersection describing the point of entry and exit of a feature.",
+                "title": "WellboreIntervals",
+                "description": "This is a single WellboreInterval array which describes the point of entry and exit of a feature.",
                 "properties": {
                   "SequenceNumber": {
                     "type": "integer",
@@ -154,6 +154,41 @@
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "Evergreen"
+                  },
+                  "AssociatedWellComponent": {
+                    "type": "array",
+                    "title": "AssociatedWellComponent",
+                    "description": "An array of Well Master components associated with this WellboreInterval. This is intended for associations with WellboreCompletion, WellheadStream, and WellReportingStream.",
+                    "x-osdu-skip-indexing": true,
+                    "x-osdu-attribution-authority": "The Open Group",
+                    "x-osdu-attribution-publication": "The Open Group",
+                    "items": {
+                      "type": "object",
+                      "title": "Associated Well Component",
+                      "description": "An array of Well Master components associated with this WellboreInterval. This is intended for associations with WellboreCompletion, WellheadStream, and WellReportingStream.",
+                      "properties": {
+                        "WellComponentType": {
+                          "type": "string",
+                          "title": "Well Component Type",
+                          "description": "This represents the type of Well Component (ex: WellboreCompletion, WellheadStream) that is related to the WellboreInterval.",
+                          "x-osdu-attribution-authority": "The Open Group",
+                          "x-osdu-attribution-publication": "The OSDU Data Platform",
+                          "x-osdu-attribution-revision": "Evergreen"
+                        },
+                        "WellComponentID": {
+                          "type": "string",
+                          "title": "Well Component ID",
+                          "description": "This is the associated SRN of the Well Component.",
+                          "x-osdu-attribution-authority": "The Open Group",
+                          "x-osdu-attribution-publication": "The OSDU Data Platform",
+                          "x-osdu-attribution-revision": "Evergreen"
+                        }
+                      },
+                      "required": [
+                        "WellComponentType",
+                        "WellComponentID"
+                      ]
+                    }
                   },
                   "FeatureEntry": {
                     "type": "object",
@@ -222,7 +257,7 @@
           },
           "required": [
             "WellboreID",
-            "WellboreIntersections"
+            "WellboreIntervals"
           ]
         },
         {

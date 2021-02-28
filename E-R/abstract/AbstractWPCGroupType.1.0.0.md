@@ -43,7 +43,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | included by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | allOf | one |
 | included by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | allOf | one |
 | included by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | allOf | one |
-| included by | [WellboreIntersectionSet.1.0.0](../work-product-component/WellboreIntersectionSet.1.0.0.md) | allOf | one |
+| included by | [WellboreIntervals.1.0.0](../work-product-component/WellboreIntervals.1.0.0.md) | allOf | one |
 | included by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | allOf | one |
 | included by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | allOf | one |
  

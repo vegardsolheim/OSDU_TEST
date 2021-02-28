@@ -6523,13 +6523,13 @@
       }
     ]
   },
-  "WellboreIntersectionSet.1.0.0": {
+  "WellboreIntervals.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
       "AbstractWorkProductComponent.1.0.0",
       "AbstractPoint.1.0.0"
     ],
-    "entity_name": "WellboreIntersectionSet",
+    "entity_name": "WellboreIntervals",
     "group": "work-product-component",
     "inherited_from": [
       {
@@ -6537,7 +6537,7 @@
         "name": "WorkProductComponent"
       }
     ],
-    "kind": "osdu:wks:work-product-component--WellboreIntersectionSet:1.0.0",
+    "kind": "osdu:wks:work-product-component--WellboreIntervals:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -6569,14 +6569,14 @@
       },
       {
         "cardinality": "*",
-        "name": "WellboreIntersections.FeatureEntry.MarkerPoint",
+        "name": "WellboreIntervals.FeatureEntry.MarkerPoint",
         "targetEntity": "AbstractPoint.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
       {
         "cardinality": "*",
-        "name": "WellboreIntersections.FeatureExit.MarkerPoint",
+        "name": "WellboreIntervals.FeatureExit.MarkerPoint",
         "targetEntity": "AbstractPoint.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"

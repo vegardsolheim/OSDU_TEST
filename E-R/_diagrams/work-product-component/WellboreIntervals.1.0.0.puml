@@ -15,12 +15,12 @@ skinparam class {
     BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
-package "WellboreIntersectionSet.1.0.0 Entity" <<rectangle>>
+package "WellboreIntervals.1.0.0 Entity" <<rectangle>>
 {
 abstract class "Abstraction of WorkProductComponent" <<WorkProductComponent>>
-"Abstraction of WorkProductComponent" <|-- "WellboreIntersectionSet"
-class "WellboreIntersectionSet" <<work-product-component>>
-   note top of "WellboreIntersectionSet" : Class evaluated\nin this E-R diagram
+"Abstraction of WorkProductComponent" <|-- "WellboreIntervals"
+class "WellboreIntervals" <<work-product-component>>
+   note top of "WellboreIntervals" : Class evaluated\nin this E-R diagram
    abstract class "AbstractWPCGroupType" <<abstract>>
    class "dataset/AnyObject" <<dataset>>
    "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets"
@@ -112,10 +112,10 @@ class "WellboreIntersectionSet" <<work-product-component>>
    abstract class "AbstractFeatureCollection" <<abstract>>
    "AbstractPoint" *-- "1" "AbstractSpatialLocation" : "GeographicPointLocation"
    "AbstractPoint" *-- "1" "AbstractSpatialLocation" : "ProjectedPointLocation"
-   "WellboreIntersectionSet" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "WellboreIntersectionSet" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "WellboreIntervals" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "WellboreIntervals" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "Wellbore" <<master-data>>
-   "WellboreIntersectionSet" --> "1" "Wellbore" : "WellboreID"
+   "WellboreIntervals" --> "1" "Wellbore" : "WellboreID"
    "Wellbore" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractFacility" <<abstract>>
    "Wellbore" *-- "1" "AbstractFacility" : "allOf"
@@ -166,9 +166,9 @@ class "WellboreIntersectionSet" <<work-product-component>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
-   "WellboreIntersectionSet" --> "1" "Wellbore" : "VerticalMeasurementID"
-   "WellboreIntersectionSet" *-- "*" "AbstractPoint" : "WellboreIntersections.FeatureEntry.MarkerPoint"
-   "WellboreIntersectionSet" *-- "*" "AbstractPoint" : "WellboreIntersections.FeatureExit.MarkerPoint"
+   "WellboreIntervals" --> "1" "Wellbore" : "VerticalMeasurementID"
+   "WellboreIntervals" *-- "*" "AbstractPoint" : "WellboreIntervals.FeatureEntry.MarkerPoint"
+   "WellboreIntervals" *-- "*" "AbstractPoint" : "WellboreIntervals.FeatureExit.MarkerPoint"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

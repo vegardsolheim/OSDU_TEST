@@ -1,6 +1,6 @@
 {
-  "id": "namespace:work-product-component--WellboreIntersectionSet:39a18586-a85b-526f-ae04-8fd950810eb2",
-  "kind": "osdu:wks:work-product-component--WellboreIntersectionSet:1.0.0",
+  "id": "namespace:work-product-component--WellboreIntervals:d25a7b38-0a69-5881-bee0-f2120f1481b8",
+  "kind": "osdu:wks:work-product-component--WellboreIntervals:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -36,17 +36,17 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "WellboreIntersections[].FeatureEntry.MarkerPoint.MeasuredDepth",
-        "WellboreIntersections[].FeatureEntry.MarkerPoint.TrueVerticalDepth",
-        "WellboreIntersections[].FeatureExit.MarkerPoint.MeasuredDepth",
-        "WellboreIntersections[].FeatureExit.MarkerPoint.TrueVerticalDepth"
+        "WellboreIntervals[].FeatureEntry.MarkerPoint.MeasuredDepth",
+        "WellboreIntervals[].FeatureEntry.MarkerPoint.TrueVerticalDepth",
+        "WellboreIntervals[].FeatureExit.MarkerPoint.MeasuredDepth",
+        "WellboreIntervals[].FeatureExit.MarkerPoint.TrueVerticalDepth"
       ]
     }
   ],
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
+      "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
@@ -58,7 +58,7 @@
     ],
     "Artefacts": [
       {
-        "RoleID": "namespace:reference-data--ArtefactRole:SomeUniqueArtefactRoleID:",
+        "RoleID": "namespace:reference-data--ArtefactRole:ConvertedContent:",
         "ResourceKind": "namespace:source_name:group_type--IndividualType:0.0.0",
         "ResourceID": "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
       }
@@ -73,8 +73,8 @@
     ],
     "SpatialPoint": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:SomeUniqueQuantitativeAccuracyBandID:",
-      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:SomeUniqueQualitativeSpatialAccuracyTypeID:",
+      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
+      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
       "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
       "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
       "CoordinateQualityCheckRemarks": [
@@ -162,8 +162,8 @@
     },
     "SpatialArea": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:SomeUniqueQuantitativeAccuracyBandID:",
-      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:SomeUniqueQualitativeSpatialAccuracyTypeID:",
+      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
+      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
       "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
       "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
       "CoordinateQualityCheckRemarks": [
@@ -252,15 +252,15 @@
     "GeoContexts": [
       {
         "BasinID": "namespace:master-data--Basin:SomeUniqueBasinID:",
-        "GeoTypeID": "namespace:reference-data--BasinType:SomeUniqueBasinTypeID:"
+        "GeoTypeID": "namespace:reference-data--BasinType:ArcWrenchOceanContinent:"
       }
     ],
     "SubmitterName": "Example SubmitterName",
     "BusinessActivities": [
-      "Example BusinessActivities"
+      "Example Business Activity"
     ],
     "AuthorIDs": [
-      "Example AuthorIDs"
+      "Example Author ID"
     ],
     "LineageAssertions": [
       {
@@ -270,10 +270,16 @@
     ],
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "VerticalMeasurementID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "WellboreIntersections": [
+    "WellboreIntervals": [
       {
         "SequenceNumber": 2,
         "FeatureName": "Example Feature Name",
+        "AssociatedWellComponent": [
+          {
+            "WellComponentType": "Example Well Component Type",
+            "WellComponentID": "Example Well Component ID"
+          }
+        ],
         "FeatureEntry": {
           "MarkerName": "Example Marker Name",
           "MarkerPoint": {
@@ -281,8 +287,8 @@
             "TrueVerticalDepth": 12345.6,
             "GeographicPointLocation": {
               "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-              "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:SomeUniqueQuantitativeAccuracyBandID:",
-              "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:SomeUniqueQualitativeSpatialAccuracyTypeID:",
+              "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
+              "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
               "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
               "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
               "CoordinateQualityCheckRemarks": [
@@ -370,8 +376,8 @@
             },
             "ProjectedPointLocation": {
               "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-              "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:SomeUniqueQuantitativeAccuracyBandID:",
-              "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:SomeUniqueQualitativeSpatialAccuracyTypeID:",
+              "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
+              "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
               "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
               "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
               "CoordinateQualityCheckRemarks": [
@@ -466,8 +472,8 @@
             "TrueVerticalDepth": 12345.6,
             "GeographicPointLocation": {
               "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-              "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:SomeUniqueQuantitativeAccuracyBandID:",
-              "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:SomeUniqueQualitativeSpatialAccuracyTypeID:",
+              "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
+              "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
               "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
               "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
               "CoordinateQualityCheckRemarks": [
@@ -555,8 +561,8 @@
             },
             "ProjectedPointLocation": {
               "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-              "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:SomeUniqueQuantitativeAccuracyBandID:",
-              "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:SomeUniqueQualitativeSpatialAccuracyTypeID:",
+              "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
+              "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
               "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
               "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
               "CoordinateQualityCheckRemarks": [
