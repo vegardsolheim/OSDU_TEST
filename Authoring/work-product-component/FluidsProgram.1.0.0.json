@@ -26,13 +26,80 @@
           "title": "Fluid Intervals",
           "description": "An array of fluid intervals that in turn describe the target fluid properties that should be implemented",
           "items": {
-            "type": "object"
+            "type": "object",
+            "title": "Fluids Interval",
+            "description": "A fluid used in the drilling of a wellbore's section",
+            "properties": {
+              "IntervalName": {
+                "type": "string",
+                "title": "Interval Name",
+                "description": "The name of an interval in which the fluid will be used"
+              },
+              "IntervalTopMeasuredDepth": {
+                "type": "number",
+                "title": "Interval Top Measured Depth",
+                "description": "The top measured depth of the interval in which the fluid will be used (in many cases, this Measured Depth will be the same than the one provided by WellboreArchitecture.HoleSection content)",
+                "x-osdu-frame-of-reference": "UOM:Depth"
+              },
+              "IntervalBaseMeasuredDepth": {
+                "type": "number",
+                "title": "Interval Base Measured Depth",
+                "description": "The bottom measured depth of the interval in which the fluid will be used (in many cases, this Measured Depth will be the same than the one provided by WellboreArchitecture.HoleSection content)",
+                "x-osdu-frame-of-reference": "UOM:Depth"
+              },
+              "HoleSectionWellboreArchitectureID": {
+                "type": "string",
+                "title": "Hole Section Wellbore Architecture ID",
+                "description": "The identifier of the Wellbore Architecture that holds the hole section in which the fluid will be used (for cunstructing the section)",
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreArchitecture:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "HoleSectionName": {
+                "type": "string",
+                "title": "Hole Section Name",
+                "description": "the name of the hole section in which the fluid will be used (for cunstructing the section)"
+              },
+              "InstalledTubularAssemblyID": {
+                "type": "string",
+                "title": "Installed Tubular Assembly ID",
+                "description": "The identifier of the tubular to be installed.",
+                "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "FluidTypeID": {
+                "type": "string",
+                "title": "Fluid Type ID",
+                "description": "A fixed list of reference values describing the high level type of the drilling fluid",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "LabReferenceNumber": {
+                "type": "number",
+                "title": "Lab Reference Number",
+                "description": "A reference number allowing traceability back to the analysis of the fluid in a lab"
+              },
+              "ViscosityFunnel": {
+                "type": "number",
+                "title": "Viscosity Funnel",
+                "description": "Funnel viscosity in seconds.",
+                "x-osdu-frame-of-reference": "UOM:time"
+              },
+              "Comments": {
+                "type": "string",
+                "title": "Comments",
+                "description": "Comments and remarks.",
+                "x-osdu-skip-indexing": true
+              }
+            },
+            "required": [
+              "IntervalName",
+              "IntervalTopMeasuredDepth",
+              "IntervalBaseMeasuredDepth"
+            ]
           }
         },
         "FluidsSupplierID": {
           "type": "string",
           "title": "Fluids Supplier ID",
-          "description": "Identifier of the fluids supplier company"
+          "description": "Identifier of the fluids supplier company",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       },
       "required": [
