@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:True%20Vertical%20Depth",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:TrueVerticalDepth",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -28,14 +28,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : True Vertical Depth",
+        "Code": "TrueVerticalDepth",
         "AttributionAuthority": "OSDU",
-        "ID": "True%20Vertical%20Depth",
-        "Code": "True Vertical Depth",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "TrueVerticalDepth",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Measured%20Depth",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:MeasuredDepth",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -61,14 +61,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Measured Depth",
+        "Code": "MeasuredDepth",
         "AttributionAuthority": "OSDU",
-        "ID": "Measured%20Depth",
-        "Code": "Measured Depth",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "MeasuredDepth",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Two%20Way%20Time",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:TwoWayTime",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -94,14 +94,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Two Way Time",
+        "Code": "TwoWayTime",
         "AttributionAuthority": "OSDU",
-        "ID": "Two%20Way%20Time",
-        "Code": "Two Way Time",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "TwoWayTime",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Hydrostatic%20Pressure",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:NormalHydrostaticPressure",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -127,14 +127,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Hydrostatic Pressure",
+        "Code": "NormalHydrostaticPressure",
         "AttributionAuthority": "OSDU",
-        "ID": "Normal%20Hydrostatic%20Pressure",
-        "Code": "Normal Hydrostatic Pressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "NormalHydrostaticPressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20%20Pressure",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressure",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -160,14 +160,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore  Pressure",
+        "Code": "PorePressure",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20%20Pressure",
-        "Code": "Pore  Pressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Estimated%20from%20Log",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureEstimatedFromLog",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -193,14 +193,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Log",
+        "Code": "PorePressureEstimatedFromLog",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Estimated%20from%20Log",
-        "Code": "Pore Pressure Estimated from Log",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureEstimatedFromLog",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Estimated%20from%20Drilling%20Parameter",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureEstimatedFromDrillingParameter",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -226,14 +226,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Drilling Parameter",
+        "Code": "PorePressureEstimatedFromDrillingParameter",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Estimated%20from%20Drilling%20Parameter",
-        "Code": "Pore Pressure Estimated from Drilling Parameter",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureEstimatedFromDrillingParameter",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Estimated%20from%20Connection%20Gas",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureEstimatedFromConnectionGas",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -259,14 +259,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Connection Gas ",
+        "Code": "PorePressureEstimatedFromConnectionGas",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Estimated%20from%20Connection%20Gas",
-        "Code": "Pore Pressure Estimated from Connection Gas ",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureEstimatedFromConnectionGas",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Estimated%20from%20Drill%20Gas",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureEstimatedFromDrillGas",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -292,14 +292,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Drill Gas ",
+        "Code": "PorePressureEstimatedFromDrillGas",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Estimated%20from%20Drill%20Gas",
-        "Code": "Pore Pressure Estimated from Drill Gas ",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureEstimatedFromDrillGas",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Estimated%20from%20Sonic",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureEstimatedFromSonic",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -325,14 +325,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Sonic",
+        "Code": "PorePressureEstimatedFromSonic",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Estimated%20from%20Sonic",
-        "Code": "Pore Pressure Estimated from Sonic",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureEstimatedFromSonic",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Estimated%20from%20Resistivity",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureEstimatedFromResistivity",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -358,14 +358,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Resistivity",
+        "Code": "PorePressureEstimatedFromResistivity",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Estimated%20from%20Resistivity",
-        "Code": "Pore Pressure Estimated from Resistivity",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureEstimatedFromResistivity",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Estimated%20from%20Density",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureEstimatedFromDensity",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -391,14 +391,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Density",
+        "Code": "PorePressureEstimatedFromDensity",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Estimated%20from%20Density",
-        "Code": "Pore Pressure Estimated from Density",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureEstimatedFromDensity",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Estimated%20from%20Total%20Porosity",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureEstimatedFromTotalPorosity",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -424,14 +424,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Total Porosity",
+        "Code": "PorePressureEstimatedFromTotalPorosity",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Estimated%20from%20Total%20Porosity",
-        "Code": "Pore Pressure Estimated from Total Porosity",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureEstimatedFromTotalPorosity",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20from%20Corrected%20Drilling%20Exponent",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureFromCorrectedDrillingExponent",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -457,14 +457,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure from Corrected Drilling Exponent",
+        "Code": "PorePressureFromCorrectedDrillingExponent",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20from%20Corrected%20Drilling%20Exponent",
-        "Code": "Pore Pressure from Corrected Drilling Exponent",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureFromCorrectedDrillingExponent",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20from%20Mechanical%20Specific%20Energy",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureFromMechanicalSpecificEnergy",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -490,14 +490,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure from Mechanical Specific Energy",
+        "Code": "PorePressureFromMechanicalSpecificEnergy",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20from%20Mechanical%20Specific%20Energy",
-        "Code": "Pore Pressure from Mechanical Specific Energy",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureFromMechanicalSpecificEnergy",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20from%20Basin%20Model",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureFromBasinModel",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -523,14 +523,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure from Basin Model",
+        "Code": "PorePressureFromBasinModel",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20from%20Basin%20Model",
-        "Code": "Pore Pressure from Basin Model",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureFromBasinModel",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Estimated%20from%20Seismic%20Velocity",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureEstimatedFromSeismicVelocity",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -556,14 +556,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Seismic Velocity ",
+        "Code": "PorePressureEstimatedFromSeismicVelocity",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Estimated%20from%20Seismic%20Velocity",
-        "Code": "Pore Pressure Estimated from Seismic Velocity ",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureEstimatedFromSeismicVelocity",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Structurally%20Adjusted%20Pore%20Pressure",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:StructurallyAdjustedPorePressure",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -589,14 +589,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Structurally Adjusted Pore Pressure",
+        "Code": "StructurallyAdjustedPorePressure",
         "AttributionAuthority": "OSDU",
-        "ID": "Structurally%20Adjusted%20Pore%20Pressure",
-        "Code": "Structurally Adjusted Pore Pressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "StructurallyAdjustedPorePressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Measured%20Formation%20Pressure",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:MeasuredFormationPressure",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -622,14 +622,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Measured Formation Pressure",
+        "Code": "MeasuredFormationPressure",
         "AttributionAuthority": "OSDU",
-        "ID": "Measured%20Formation%20Pressure",
-        "Code": "Measured Formation Pressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "MeasuredFormationPressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Fracture%20Pressure",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:FracturePressure",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -655,14 +655,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Pressure",
+        "Code": "FracturePressure",
         "AttributionAuthority": "OSDU",
-        "ID": "Fracture%20Pressure",
-        "Code": "Fracture Pressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "FracturePressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Fracture%20Initiation%20Pressure",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:FractureInitiationPressure",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -688,14 +688,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Initiation Pressure",
+        "Code": "FractureInitiationPressure",
         "AttributionAuthority": "OSDU",
-        "ID": "Fracture%20Initiation%20Pressure",
-        "Code": "Fracture Initiation Pressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "FractureInitiationPressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Fracture%20Propagation%20Pressure",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:FracturePropagationPressure",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -721,14 +721,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Propagation Pressure",
+        "Code": "FracturePropagationPressure",
         "AttributionAuthority": "OSDU",
-        "ID": "Fracture%20Propagation%20Pressure",
-        "Code": "Fracture Propagation Pressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "FracturePropagationPressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Fracture%20Breakdown%20Pressure",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:FractureBreakdownPressure",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -754,14 +754,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Breakdown Pressure",
+        "Code": "FractureBreakdownPressure",
         "AttributionAuthority": "OSDU",
-        "ID": "Fracture%20Breakdown%20Pressure",
-        "Code": "Fracture Breakdown Pressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "FractureBreakdownPressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Fracture%20Closure%20Pressure",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:FractureClosurePressure",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -787,14 +787,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Closure Pressure",
+        "Code": "FractureClosurePressure",
         "AttributionAuthority": "OSDU",
-        "ID": "Fracture%20Closure%20Pressure",
-        "Code": "Fracture Closure Pressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "FractureClosurePressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Least%20Principle%20Stress",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:LeastPrincipleStress",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -820,14 +820,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Least Principle Stress",
+        "Code": "LeastPrincipleStress",
         "AttributionAuthority": "OSDU",
-        "ID": "Least%20Principle%20Stress",
-        "Code": "Least Principle Stress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "LeastPrincipleStress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Intermediate%20Principle%20Stress",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:IntermediatePrincipleStress",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -853,14 +853,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Intermediate Principle Stress",
+        "Code": "IntermediatePrincipleStress",
         "AttributionAuthority": "OSDU",
-        "ID": "Intermediate%20Principle%20Stress",
-        "Code": "Intermediate Principle Stress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "IntermediatePrincipleStress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Maximum%20Principle%20Stress",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:MaximumPrincipleStress",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -886,14 +886,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Maximum Principle Stress",
+        "Code": "MaximumPrincipleStress",
         "AttributionAuthority": "OSDU",
-        "ID": "Maximum%20Principle%20Stress",
-        "Code": "Maximum Principle Stress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "MaximumPrincipleStress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Max%20Horizontal%20Stress",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:MaxHorizontalStress",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -919,14 +919,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Max Horizontal Stress",
+        "Code": "MaxHorizontalStress",
         "AttributionAuthority": "OSDU",
-        "ID": "Max%20Horizontal%20Stress",
-        "Code": "Max Horizontal Stress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "MaxHorizontalStress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Minimum%20Horizontal%20Stress",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:MinimumHorizontalStress",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -952,14 +952,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Minimum Horizontal Stress",
+        "Code": "MinimumHorizontalStress",
         "AttributionAuthority": "OSDU",
-        "ID": "Minimum%20Horizontal%20Stress",
-        "Code": "Minimum Horizontal Stress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "MinimumHorizontalStress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Vertical%20Stress",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:VerticalStress",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -985,14 +985,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Vertical Stress",
+        "Code": "VerticalStress",
         "AttributionAuthority": "OSDU",
-        "ID": "Vertical%20Stress",
-        "Code": "Vertical Stress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "VerticalStress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Mean%20Stress",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:MeanStress",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1018,14 +1018,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Mean Stress",
+        "Code": "MeanStress",
         "AttributionAuthority": "OSDU",
-        "ID": "Mean%20Stress",
-        "Code": "Mean Stress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "MeanStress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Overburden%20Pressure",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:OverburdenPressure",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1051,14 +1051,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Overburden Pressure",
+        "Code": "OverburdenPressure",
         "AttributionAuthority": "OSDU",
-        "ID": "Overburden%20Pressure",
-        "Code": "Overburden Pressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "OverburdenPressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Maximum%20Horizontal%20Stress%20Azimuth",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:MaximumHorizontalStressAzimuth",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1084,14 +1084,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Maximum Horizontal Stress Azimuth",
+        "Code": "MaximumHorizontalStressAzimuth",
         "AttributionAuthority": "OSDU",
-        "ID": "Maximum%20Horizontal%20Stress%20Azimuth",
-        "Code": "Maximum Horizontal Stress Azimuth",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "MaximumHorizontalStressAzimuth",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Effective%20Stress",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:EffectiveStress",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1117,14 +1117,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Effective Stress",
+        "Code": "EffectiveStress",
         "AttributionAuthority": "OSDU",
-        "ID": "Effective%20Stress",
-        "Code": "Effective Stress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "EffectiveStress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Effective%20Stress",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:NormalEffectiveStress",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1150,14 +1150,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Effective Stress",
+        "Code": "NormalEffectiveStress",
         "AttributionAuthority": "OSDU",
-        "ID": "Normal%20Effective%20Stress",
-        "Code": "Normal Effective Stress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "NormalEffectiveStress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Vertical%20Effective%20Stress",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:VerticalEffectiveStress",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1183,14 +1183,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Vertical Effective Stress",
+        "Code": "VerticalEffectiveStress",
         "AttributionAuthority": "OSDU",
-        "ID": "Vertical%20Effective%20Stress",
-        "Code": "Vertical Effective Stress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "VerticalEffectiveStress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Mean%20Effective%20Stress",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:MeanEffectiveStress",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1216,10 +1216,10 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Mean Effective Stress",
+        "Code": "MeanEffectiveStress",
         "AttributionAuthority": "OSDU",
-        "ID": "Mean%20Effective%20Stress",
-        "Code": "Mean Effective Stress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "MeanEffectiveStress",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1249,14 +1249,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Overpressure",
+        "Code": "Overpressure",
         "AttributionAuthority": "OSDU",
         "ID": "Overpressure",
-        "Code": "Overpressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Subnormal%20Pressure",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:SubnormalPressure",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1282,14 +1282,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Subnormal Pressure",
+        "Code": "SubnormalPressure",
         "AttributionAuthority": "OSDU",
-        "ID": "Subnormal%20Pressure",
-        "Code": "Subnormal Pressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "SubnormalPressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Breakout%20width%2C%20in%20degrees%20%28angle%29",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:BreakoutWidthInDegreesAngle",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1315,14 +1315,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Breakout width, in degrees (angle)",
+        "Code": "BreakoutWidthInDegreesAngle",
         "AttributionAuthority": "OSDU",
-        "ID": "Breakout%20width%2C%20in%20degrees%20%28angle%29",
-        "Code": "Breakout width, in degrees (angle)",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "BreakoutWidthInDegreesAngle",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Shear%20Failure%20Pressure%20%28Collapse%20Pressure%29",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:ShearFailurePressureCollapsePressure",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1348,14 +1348,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Shear Failure Pressure (Collapse Pressure)",
+        "Code": "ShearFailurePressureCollapsePressure",
         "AttributionAuthority": "OSDU",
-        "ID": "Shear%20Failure%20Pressure%20%28Collapse%20Pressure%29",
-        "Code": "Shear Failure Pressure (Collapse Pressure)",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "ShearFailurePressureCollapsePressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Shear%20Failure%20Pressure%20Gradient%20%28Collapse%20Pressure%20Gradient%29",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:ShearFailurePressureGradientCollapsePressureGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1381,14 +1381,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Shear Failure Pressure Gradient (Collapse Pressure Gradient)",
+        "Code": "ShearFailurePressureGradientCollapsePressureGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Shear%20Failure%20Pressure%20Gradient%20%28Collapse%20Pressure%20Gradient%29",
-        "Code": "Shear Failure Pressure Gradient (Collapse Pressure Gradient)",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "ShearFailurePressureGradientCollapsePressureGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Friction%20Angle%20%28Failure%20Criteria%29",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:FrictionAngleFailureCriteria",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1414,14 +1414,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Friction Angle (Failure Criteria)",
+        "Code": "FrictionAngleFailureCriteria",
         "AttributionAuthority": "OSDU",
-        "ID": "Friction%20Angle%20%28Failure%20Criteria%29",
-        "Code": "Friction Angle (Failure Criteria)",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "FrictionAngleFailureCriteria",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Unconfined%20Compressive%20Strength",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:UnconfinedCompressiveStrength",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1447,14 +1447,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Unconfined Compressive Strength    ",
+        "Code": "UnconfinedCompressiveStrength",
         "AttributionAuthority": "OSDU",
-        "ID": "Unconfined%20Compressive%20Strength",
-        "Code": "Unconfined Compressive Strength    ",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "UnconfinedCompressiveStrength",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Hydrostatic%20Pressure%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:NormalHydrostaticPressureGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1480,14 +1480,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Hydrostatic Pressure Gradient",
+        "Code": "NormalHydrostaticPressureGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Normal%20Hydrostatic%20Pressure%20Gradient",
-        "Code": "Normal Hydrostatic Pressure Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "NormalHydrostaticPressureGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1513,14 +1513,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient",
+        "Code": "PorePressureGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Gradient",
-        "Code": "Pore Pressure Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20Estimated%20from%20Log",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureGradientEstimatedFromLog",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1546,14 +1546,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Log",
+        "Code": "PorePressureGradientEstimatedFromLog",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Gradient%20Estimated%20from%20Log",
-        "Code": "Pore Pressure Gradient Estimated from Log",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureGradientEstimatedFromLog",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20Estimated%20from%20Drilling%20Parameter",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureGradientEstimatedFromDrillingParameter",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1579,14 +1579,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Drilling Parameter",
+        "Code": "PorePressureGradientEstimatedFromDrillingParameter",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Gradient%20Estimated%20from%20Drilling%20Parameter",
-        "Code": "Pore Pressure Gradient Estimated from Drilling Parameter",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureGradientEstimatedFromDrillingParameter",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20Estimated%20from%20Drill%20Gas",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureGradientEstimatedFromDrillGas",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1612,14 +1612,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Drill Gas ",
+        "Code": "PorePressureGradientEstimatedFromDrillGas",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Gradient%20Estimated%20from%20Drill%20Gas",
-        "Code": "Pore Pressure Gradient Estimated from Drill Gas ",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureGradientEstimatedFromDrillGas",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20Estimated%20from%20Connection%20Gas",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureGradientEstimatedFromConnectionGas",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1645,14 +1645,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Connection Gas",
+        "Code": "PorePressureGradientEstimatedFromConnectionGas",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Gradient%20Estimated%20from%20Connection%20Gas",
-        "Code": "Pore Pressure Gradient Estimated from Connection Gas",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureGradientEstimatedFromConnectionGas",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20Estimated%20from%20Sonic",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureGradientEstimatedFromSonic",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1678,14 +1678,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Sonic",
+        "Code": "PorePressureGradientEstimatedFromSonic",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Gradient%20Estimated%20from%20Sonic",
-        "Code": "Pore Pressure Gradient Estimated from Sonic",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureGradientEstimatedFromSonic",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20Estimated%20from%20Resistivity",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureGradientEstimatedFromResistivity",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1711,14 +1711,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Resistivity",
+        "Code": "PorePressureGradientEstimatedFromResistivity",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Gradient%20Estimated%20from%20Resistivity",
-        "Code": "Pore Pressure Gradient Estimated from Resistivity",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureGradientEstimatedFromResistivity",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20Estimated%20from%20Density",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureGradientEstimatedFromDensity",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1744,14 +1744,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Density",
+        "Code": "PorePressureGradientEstimatedFromDensity",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Gradient%20Estimated%20from%20Density",
-        "Code": "Pore Pressure Gradient Estimated from Density",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureGradientEstimatedFromDensity",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20Estimated%20from%20Total%20Porosity",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureGradientEstimatedFromTotalPorosity",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1777,14 +1777,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Total Porosity",
+        "Code": "PorePressureGradientEstimatedFromTotalPorosity",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Gradient%20Estimated%20from%20Total%20Porosity",
-        "Code": "Pore Pressure Gradient Estimated from Total Porosity",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureGradientEstimatedFromTotalPorosity",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20from%20Corrected%20Drilling%20Exponent",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureGradientFromCorrectedDrillingExponent",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1810,14 +1810,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient from Corrected Drilling Exponent",
+        "Code": "PorePressureGradientFromCorrectedDrillingExponent",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Gradient%20from%20Corrected%20Drilling%20Exponent",
-        "Code": "Pore Pressure Gradient from Corrected Drilling Exponent",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureGradientFromCorrectedDrillingExponent",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20from%20Mechanical%20Specific%20Energy",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureGradientFromMechanicalSpecificEnergy",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1843,14 +1843,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient from Mechanical Specific Energy",
+        "Code": "PorePressureGradientFromMechanicalSpecificEnergy",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Gradient%20from%20Mechanical%20Specific%20Energy",
-        "Code": "Pore Pressure Gradient from Mechanical Specific Energy",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureGradientFromMechanicalSpecificEnergy",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20Estimated%20from%20Seismic%20Velocity",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureGradientEstimatedFromSeismicVelocity",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1876,14 +1876,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Seismic Velocity ",
+        "Code": "PorePressureGradientEstimatedFromSeismicVelocity",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Gradient%20Estimated%20from%20Seismic%20Velocity",
-        "Code": "Pore Pressure Gradient Estimated from Seismic Velocity ",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureGradientEstimatedFromSeismicVelocity",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore%20Pressure%20Gradient%20from%20Basin%20Model",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PorePressureGradientFromBasinModel",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1909,14 +1909,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient from Basin Model",
+        "Code": "PorePressureGradientFromBasinModel",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore%20Pressure%20Gradient%20from%20Basin%20Model",
-        "Code": "Pore Pressure Gradient from Basin Model",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PorePressureGradientFromBasinModel",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Structurally%20Adjusted%20Pore%20Pressure%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:StructurallyAdjustedPorePressureGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1942,14 +1942,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Structurally Adjusted Pore Pressure Gradient",
+        "Code": "StructurallyAdjustedPorePressureGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Structurally%20Adjusted%20Pore%20Pressure%20Gradient",
-        "Code": "Structurally Adjusted Pore Pressure Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "StructurallyAdjustedPorePressureGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Measured%20Formation%20Pressure%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:MeasuredFormationPressureGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -1975,14 +1975,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Measured Formation Pressure Gradient",
+        "Code": "MeasuredFormationPressureGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Measured%20Formation%20Pressure%20Gradient",
-        "Code": "Measured Formation Pressure Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "MeasuredFormationPressureGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Fracture%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:FractureGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2008,14 +2008,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Gradient",
+        "Code": "FractureGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Fracture%20Gradient",
-        "Code": "Fracture Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "FractureGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Fracture%20Initiation%20Pressure%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:FractureInitiationPressureGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2041,14 +2041,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Initiation Pressure Gradient",
+        "Code": "FractureInitiationPressureGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Fracture%20Initiation%20Pressure%20Gradient",
-        "Code": "Fracture Initiation Pressure Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "FractureInitiationPressureGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Fracture%20Propagation%20Pressure%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:FracturePropagationPressureGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2074,14 +2074,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Propagation Pressure Gradient",
+        "Code": "FracturePropagationPressureGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Fracture%20Propagation%20Pressure%20Gradient",
-        "Code": "Fracture Propagation Pressure Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "FracturePropagationPressureGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Fracture%20Breakdown%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:FractureBreakdownGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2107,14 +2107,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Breakdown Gradient",
+        "Code": "FractureBreakdownGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Fracture%20Breakdown%20Gradient",
-        "Code": "Fracture Breakdown Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "FractureBreakdownGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Fracture%20Closure%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:FractureClosureGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2140,14 +2140,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Fracture Closure Gradient",
+        "Code": "FractureClosureGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Fracture%20Closure%20Gradient",
-        "Code": "Fracture Closure Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "FractureClosureGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Achievable%20Fracture%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:AchievableFractureGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2173,14 +2173,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Achievable Fracture Gradient",
+        "Code": "AchievableFractureGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Achievable%20Fracture%20Gradient",
-        "Code": "Achievable Fracture Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "AchievableFractureGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Strengthened%20Fracture%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:StrengthenedFractureGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2206,14 +2206,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Strengthened Fracture Gradient",
+        "Code": "StrengthenedFractureGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Strengthened%20Fracture%20Gradient",
-        "Code": "Strengthened Fracture Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "StrengthenedFractureGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Modeled%20Fracture%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:ModeledFractureGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2239,14 +2239,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Modeled Fracture Gradient",
+        "Code": "ModeledFractureGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Modeled%20Fracture%20Gradient",
-        "Code": "Modeled Fracture Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "ModeledFractureGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Least%20Principle%20Stress%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:LeastPrincipleStressGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2272,14 +2272,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Least Principle Stress Gradient",
+        "Code": "LeastPrincipleStressGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Least%20Principle%20Stress%20Gradient",
-        "Code": "Least Principle Stress Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "LeastPrincipleStressGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Intermediate%20Principle%20Stress%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:IntermediatePrincipleStressGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2305,14 +2305,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Intermediate Principle Stress Gradient",
+        "Code": "IntermediatePrincipleStressGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Intermediate%20Principle%20Stress%20Gradient",
-        "Code": "Intermediate Principle Stress Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "IntermediatePrincipleStressGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Maximum%20Principle%20Stress%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:MaximumPrincipleStressGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2338,14 +2338,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Maximum Principle Stress Gradient",
+        "Code": "MaximumPrincipleStressGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Maximum%20Principle%20Stress%20Gradient",
-        "Code": "Maximum Principle Stress Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "MaximumPrincipleStressGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Max%20Horizontal%20Stress%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:MaxHorizontalStressGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2371,14 +2371,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Max Horizontal Stress Gradient",
+        "Code": "MaxHorizontalStressGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Max%20Horizontal%20Stress%20Gradient",
-        "Code": "Max Horizontal Stress Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "MaxHorizontalStressGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Minimum%20Horizontal%20Stress%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:MinimumHorizontalStressGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2404,14 +2404,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Minimum Horizontal Stress Gradient",
+        "Code": "MinimumHorizontalStressGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Minimum%20Horizontal%20Stress%20Gradient",
-        "Code": "Minimum Horizontal Stress Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "MinimumHorizontalStressGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Vertical%20Stress%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:VerticalStressGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2437,14 +2437,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Vertical Stress Gradient",
+        "Code": "VerticalStressGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Vertical%20Stress%20Gradient",
-        "Code": "Vertical Stress Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "VerticalStressGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Mean%20Stress%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:MeanStressGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2470,14 +2470,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Mean Stress Gradient",
+        "Code": "MeanStressGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Mean%20Stress%20Gradient",
-        "Code": "Mean Stress Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "MeanStressGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Overburden%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:OverburdenGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2503,14 +2503,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Overburden Gradient",
+        "Code": "OverburdenGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Overburden%20Gradient",
-        "Code": "Overburden Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "OverburdenGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Effective%20Stress%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:EffectiveStressGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2536,14 +2536,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Effective Stress Gradient",
+        "Code": "EffectiveStressGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Effective%20Stress%20Gradient",
-        "Code": "Effective Stress Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "EffectiveStressGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Effective%20Stress%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:NormalEffectiveStressGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2569,14 +2569,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Effective Stress Gradient",
+        "Code": "NormalEffectiveStressGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Normal%20Effective%20Stress%20Gradient",
-        "Code": "Normal Effective Stress Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "NormalEffectiveStressGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Vertical%20Effective%20Stress%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:VerticalEffectiveStressGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2602,14 +2602,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Vertical Effective Stress Gradient",
+        "Code": "VerticalEffectiveStressGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Vertical%20Effective%20Stress%20Gradient",
-        "Code": "Vertical Effective Stress Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "VerticalEffectiveStressGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Mean%20Effective%20Stress%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:MeanEffectiveStressGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2635,14 +2635,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Mean Effective Stress Gradient",
+        "Code": "MeanEffectiveStressGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Mean%20Effective%20Stress%20Gradient",
-        "Code": "Mean Effective Stress Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "MeanEffectiveStressGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Overpressure%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:OverpressureGradient",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2668,14 +2668,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Overpressure Gradient",
+        "Code": "OverpressureGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "Overpressure%20Gradient",
-        "Code": "Overpressure Gradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "OverpressureGradient",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Compaction%20Trendline",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:NormalCompactionTrendline",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2701,14 +2701,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline ",
+        "Code": "NormalCompactionTrendline",
         "AttributionAuthority": "OSDU",
-        "ID": "Normal%20Compaction%20Trendline",
-        "Code": "Normal Compaction Trendline ",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "NormalCompactionTrendline",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Compaction%20Trendline%20-%20Sonic",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:NormalCompactionTrendlineSonic",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2734,14 +2734,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Sonic",
+        "Code": "NormalCompactionTrendlineSonic",
         "AttributionAuthority": "OSDU",
-        "ID": "Normal%20Compaction%20Trendline%20-%20Sonic",
-        "Code": "Normal Compaction Trendline - Sonic",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "NormalCompactionTrendlineSonic",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Compaction%20Trendline%20-%20Resistivity",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:NormalCompactionTrendlineResistivity",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2767,14 +2767,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Resistivity",
+        "Code": "NormalCompactionTrendlineResistivity",
         "AttributionAuthority": "OSDU",
-        "ID": "Normal%20Compaction%20Trendline%20-%20Resistivity",
-        "Code": "Normal Compaction Trendline - Resistivity",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "NormalCompactionTrendlineResistivity",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Compaction%20Trendline%20-%20Density",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:NormalCompactionTrendlineDensity",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2800,14 +2800,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Density",
+        "Code": "NormalCompactionTrendlineDensity",
         "AttributionAuthority": "OSDU",
-        "ID": "Normal%20Compaction%20Trendline%20-%20Density",
-        "Code": "Normal Compaction Trendline - Density",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "NormalCompactionTrendlineDensity",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Compaction%20Trendline%20-%20Corrected%20Drilling%20Exponent",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:NormalCompactionTrendlineCorrectedDrillingExponent",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2833,14 +2833,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Corrected Drilling Exponent",
+        "Code": "NormalCompactionTrendlineCorrectedDrillingExponent",
         "AttributionAuthority": "OSDU",
-        "ID": "Normal%20Compaction%20Trendline%20-%20Corrected%20Drilling%20Exponent",
-        "Code": "Normal Compaction Trendline - Corrected Drilling Exponent",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "NormalCompactionTrendlineCorrectedDrillingExponent",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Compaction%20Trendline%20-%20Mechanical%20Specific%20Energy",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:NormalCompactionTrendlineMechanicalSpecificEnergy",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2866,14 +2866,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Mechanical Specific Energy",
+        "Code": "NormalCompactionTrendlineMechanicalSpecificEnergy",
         "AttributionAuthority": "OSDU",
-        "ID": "Normal%20Compaction%20Trendline%20-%20Mechanical%20Specific%20Energy",
-        "Code": "Normal Compaction Trendline - Mechanical Specific Energy",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "NormalCompactionTrendlineMechanicalSpecificEnergy",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Normal%20Compaction%20Trendline%20-%20Total%20Porosity",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:NormalCompactionTrendlineTotalPorosity",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2899,14 +2899,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Total Porosity",
+        "Code": "NormalCompactionTrendlineTotalPorosity",
         "AttributionAuthority": "OSDU",
-        "ID": "Normal%20Compaction%20Trendline%20-%20Total%20Porosity",
-        "Code": "Normal Compaction Trendline - Total Porosity",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "NormalCompactionTrendlineTotalPorosity",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Pore-Frac%20Window",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:PoreFracWindow",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2932,10 +2932,10 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Pore-Frac Window",
+        "Code": "PoreFracWindow",
         "AttributionAuthority": "OSDU",
-        "ID": "Pore-Frac%20Window",
-        "Code": "Pore-Frac Window",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "PoreFracWindow",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -2965,14 +2965,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Margin",
+        "Code": "Margin",
         "AttributionAuthority": "OSDU",
         "ID": "Margin",
-        "Code": "Margin",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Safe%20Drilling%20Margin",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:SafeDrillingMargin",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2998,14 +2998,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Safe Drilling Margin",
+        "Code": "SafeDrillingMargin",
         "AttributionAuthority": "OSDU",
-        "ID": "Safe%20Drilling%20Margin",
-        "Code": "Safe Drilling Margin",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "SafeDrillingMargin",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:MPD%20Back%20Pressure",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:MPDBackPressure",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -3031,14 +3031,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : MPD Back Pressure",
+        "Code": "MPDBackPressure",
         "AttributionAuthority": "OSDU",
-        "ID": "MPD%20Back%20Pressure",
-        "Code": "MPD Back Pressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "MPDBackPressure",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Temperature%20BHA",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:TemperatureBHA",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -3064,14 +3064,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Temperature BHA ",
+        "Code": "TemperatureBHA",
         "AttributionAuthority": "OSDU",
-        "ID": "Temperature%20BHA",
-        "Code": "Temperature BHA ",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "TemperatureBHA",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Temperature%20Annular",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:TemperatureAnnular",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -3097,14 +3097,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Temperature Annular ",
+        "Code": "TemperatureAnnular",
         "AttributionAuthority": "OSDU",
-        "ID": "Temperature%20Annular",
-        "Code": "Temperature Annular ",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "TemperatureAnnular",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Formation%20Temperature",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:FormationTemperature",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -3130,14 +3130,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Formation Temperature",
+        "Code": "FormationTemperature",
         "AttributionAuthority": "OSDU",
-        "ID": "Formation%20Temperature",
-        "Code": "Formation Temperature",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "FormationTemperature",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Corrected%20Temperature",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:CorrectedTemperature",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -3163,14 +3163,14 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Corrected Temperature",
+        "Code": "CorrectedTemperature",
         "AttributionAuthority": "OSDU",
-        "ID": "Corrected%20Temperature",
-        "Code": "Corrected Temperature",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "CorrectedTemperature",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:Sedimentation%20Rate",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveFamily:SedimentationRate",
       "kind": "osdu:wks:reference-data--PPFGCurveFamily:1.0.0",
       "acl": {
         "owners": [
@@ -3196,10 +3196,10 @@
           }
         ],
         "Description": "PPFG Curve representing the physical quantity of an analysis from the type : Sedimentation Rate",
+        "Code": "SedimentationRate",
         "AttributionAuthority": "OSDU",
-        "ID": "Sedimentation%20Rate",
-        "Code": "Sedimentation Rate",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "SedimentationRate",
+        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

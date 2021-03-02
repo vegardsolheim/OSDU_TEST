@@ -22,9 +22,10 @@
       },
       "data": {
         "Name": "Peak",
-        "ID": "Peak",
+        "Description": "Picked on local maximum.",
         "Code": "Peak",
-        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Peak",
+        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
@@ -48,13 +49,14 @@
       },
       "data": {
         "Name": "Trough",
-        "ID": "Trough",
+        "Description": "Picked on local minimum.",
         "Code": "Trough",
-        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Trough",
+        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicHorizonType:Plus%20to%20Minus%20Zero%20Crossing",
+      "id": "{{NAMESPACE}}:reference-data--SeismicHorizonType:ZeroDown",
       "kind": "osdu:wks:reference-data--SeismicHorizonType:1.0.0",
       "acl": {
         "owners": [
@@ -74,13 +76,14 @@
       },
       "data": {
         "Name": "Plus to Minus Zero Crossing",
-        "ID": "Plus%20to%20Minus%20Zero%20Crossing",
-        "Code": "Plus to Minus Zero Crossing",
-        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "Picked on zero crossing, high to low.",
+        "Code": "ZeroDown",
+        "ID": "ZeroDown",
+        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicHorizonType:Minus%20to%20Plus%20Zero%20Crossing",
+      "id": "{{NAMESPACE}}:reference-data--SeismicHorizonType:ZeroUp",
       "kind": "osdu:wks:reference-data--SeismicHorizonType:1.0.0",
       "acl": {
         "owners": [
@@ -100,13 +103,14 @@
       },
       "data": {
         "Name": "Minus to Plus Zero Crossing",
-        "ID": "Minus%20to%20Plus%20Zero%20Crossing",
-        "Code": "Minus to Plus Zero Crossing",
-        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "Picked on zero crossing, low to high.",
+        "Code": "ZeroUp",
+        "ID": "ZeroUp",
+        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicHorizonType:Envelope",
+      "id": "{{NAMESPACE}}:reference-data--SeismicHorizonType:Env",
       "kind": "osdu:wks:reference-data--SeismicHorizonType:1.0.0",
       "acl": {
         "owners": [
@@ -126,9 +130,10 @@
       },
       "data": {
         "Name": "Envelope",
-        "ID": "Envelope",
-        "Code": "Envelope",
-        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "Picked on peak of energy envelope.",
+        "Code": "Env",
+        "ID": "Env",
+        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436."
       }
     }
   ]

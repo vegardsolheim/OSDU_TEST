@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:STEEL",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:Steel",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -21,16 +21,17 @@
         ]
       },
       "data": {
-        "Name": "STEEL",
+        "Name": "Steel",
+        "Description": "Tubular Component made from 'Steel' based material",
+        "Code": "Steel",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "STEEL",
-        "Code": "STEEL",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "Steel",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:BRASS",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:Brass",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -49,16 +50,17 @@
         ]
       },
       "data": {
-        "Name": "BRASS",
+        "Name": "Brass",
+        "Description": "Tubular Component made from 'Brass' based material",
+        "Code": "Brass",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "BRASS",
-        "Code": "BRASS",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "Brass",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:MONEL",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:Monel",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -77,16 +79,17 @@
         ]
       },
       "data": {
-        "Name": "MONEL",
+        "Name": "Monel",
+        "Description": "Tubular Component made from 'Monel' based material",
+        "Code": "Monel",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "MONEL",
-        "Code": "MONEL",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "Monel",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:STAINLESS%20STEEL",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:StainlessSteel",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -105,16 +108,17 @@
         ]
       },
       "data": {
-        "Name": "STAINLESS STEEL",
+        "Name": "StainlessSteel",
+        "Description": "Tubular Component made from 'StainlessSteel' based material",
+        "Code": "StainlessSteel",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "STAINLESS%20STEEL",
-        "Code": "STAINLESS STEEL",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "StainlessSteel",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:2535%2025Cr32Ni3Mo",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:253525Cr32Ni3Mo",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -133,16 +137,17 @@
         ]
       },
       "data": {
-        "Name": "2535 25Cr32Ni3Mo",
+        "Name": "253525Cr32Ni3Mo",
+        "Description": "Tubular Component made from '253525Cr32Ni3Mo' based material",
+        "Code": "253525Cr32Ni3Mo",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "2535%2025Cr32Ni3Mo",
-        "Code": "2535 25Cr32Ni3Mo",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "253525Cr32Ni3Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:Super%2013Cr5Ni1Mo",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:Super13Cr5Ni1Mo",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -161,16 +166,17 @@
         ]
       },
       "data": {
-        "Name": "Super 13Cr5Ni1Mo",
+        "Name": "Super13Cr5Ni1Mo",
+        "Description": "Tubular Component made from 'Super13Cr5Ni1Mo' based material",
+        "Code": "Super13Cr5Ni1Mo",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "Super%2013Cr5Ni1Mo",
-        "Code": "Super 13Cr5Ni1Mo",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "Super13Cr5Ni1Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:9Cr%20L80%2C%20Casing%20%26%20Tubing",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:9CrL80Casing%26Tubing",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -189,16 +195,17 @@
         ]
       },
       "data": {
-        "Name": "9Cr L80, Casing & Tubing",
+        "Name": "9CrL80Casing&Tubing",
+        "Description": "Tubular Component made from '9CrL80Casing&Tubing' based material",
+        "Code": "9CrL80Casing&Tubing",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "9Cr%20L80%2C%20Casing%20%26%20Tubing",
-        "Code": "9Cr L80, Casing & Tubing",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "9CrL80Casing%26Tubing",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:Steel%2C%20Drill%20Collar",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:SteelDrillCollar",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -217,16 +224,17 @@
         ]
       },
       "data": {
-        "Name": "Steel, Drill Collar",
+        "Name": "SteelDrillCollar",
+        "Description": "Tubular Component made from 'SteelDrillCollar' based material",
+        "Code": "SteelDrillCollar",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "Steel%2C%20Drill%20Collar",
-        "Code": "Steel, Drill Collar",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "SteelDrillCollar",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:Super%2013Cr4Ni1Mo",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:Super13Cr4Ni1Mo",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -245,16 +253,17 @@
         ]
       },
       "data": {
-        "Name": "Super 13Cr4Ni1Mo",
+        "Name": "Super13Cr4Ni1Mo",
+        "Description": "Tubular Component made from 'Super13Cr4Ni1Mo' based material",
+        "Code": "Super13Cr4Ni1Mo",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "Super%2013Cr4Ni1Mo",
-        "Code": "Super 13Cr4Ni1Mo",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "Super13Cr4Ni1Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:Alloy%2025%2C%20Drill%20Collar",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:Alloy25DrillCollar",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -273,16 +282,17 @@
         ]
       },
       "data": {
-        "Name": "Alloy 25, Drill Collar",
+        "Name": "Alloy25DrillCollar",
+        "Description": "Tubular Component made from 'Alloy25DrillCollar' based material",
+        "Code": "Alloy25DrillCollar",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "Alloy%2025%2C%20Drill%20Collar",
-        "Code": "Alloy 25, Drill Collar",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "Alloy25DrillCollar",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:Alloy%2028%2027Cr31Ni4Mo",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:Alloy2827Cr31Ni4Mo",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -301,12 +311,13 @@
         ]
       },
       "data": {
-        "Name": "Alloy 28 27Cr31Ni4Mo",
+        "Name": "Alloy2827Cr31Ni4Mo",
+        "Description": "Tubular Component made from 'Alloy2827Cr31Ni4Mo' based material",
+        "Code": "Alloy2827Cr31Ni4Mo",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "Alloy%2028%2027Cr31Ni4Mo",
-        "Code": "Alloy 28 27Cr31Ni4Mo",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "Alloy2827Cr31Ni4Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -330,15 +341,16 @@
       },
       "data": {
         "Name": "13Cr1Ni",
-        "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "13Cr1Ni",
+        "Description": "Tubular Component made from '13Cr1Ni' based material",
         "Code": "13Cr1Ni",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "AttributionAuthority": "OSDU",
+        "Comment": "TubularComponentValue",
+        "ID": "13Cr1Ni",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:Super%20Duplex%2026Cr6Ni3Mo",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:SuperDuplex26Cr6Ni3Mo",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -357,16 +369,17 @@
         ]
       },
       "data": {
-        "Name": "Super Duplex 26Cr6Ni3Mo",
+        "Name": "SuperDuplex26Cr6Ni3Mo",
+        "Description": "Tubular Component made from 'SuperDuplex26Cr6Ni3Mo' based material",
+        "Code": "SuperDuplex26Cr6Ni3Mo",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "Super%20Duplex%2026Cr6Ni3Mo",
-        "Code": "Super Duplex 26Cr6Ni3Mo",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "SuperDuplex26Cr6Ni3Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:Super%20Duplex%2025Cr7Ni4Mo",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:SuperDuplex25Cr7Ni4Mo",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -385,16 +398,17 @@
         ]
       },
       "data": {
-        "Name": "Super Duplex 25Cr7Ni4Mo",
+        "Name": "SuperDuplex25Cr7Ni4Mo",
+        "Description": "Tubular Component made from 'SuperDuplex25Cr7Ni4Mo' based material",
+        "Code": "SuperDuplex25Cr7Ni4Mo",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "Super%20Duplex%2025Cr7Ni4Mo",
-        "Code": "Super Duplex 25Cr7Ni4Mo",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "SuperDuplex25Cr7Ni4Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:Steel%2C%20Line%20Pipe%20ASTM",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:SteelLinePipeASTM",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -413,16 +427,17 @@
         ]
       },
       "data": {
-        "Name": "Steel, Line Pipe ASTM",
+        "Name": "SteelLinePipeASTM",
+        "Description": "Tubular Component made from 'SteelLinePipeASTM' based material",
+        "Code": "SteelLinePipeASTM",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "Steel%2C%20Line%20Pipe%20ASTM",
-        "Code": "Steel, Line Pipe ASTM",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "SteelLinePipeASTM",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:Steel%2C%20Casing%20%26%20Tubing",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:SteelCasing%26Tubing",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -441,16 +456,17 @@
         ]
       },
       "data": {
-        "Name": "Steel, Casing & Tubing",
+        "Name": "SteelCasing&Tubing",
+        "Description": "Tubular Component made from 'SteelCasing&Tubing' based material",
+        "Code": "SteelCasing&Tubing",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "Steel%2C%20Casing%20%26%20Tubing",
-        "Code": "Steel, Casing & Tubing",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "SteelCasing%26Tubing",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:Steel%2C%20Drill%20Pipe",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:SteelDrillPipe",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -469,16 +485,17 @@
         ]
       },
       "data": {
-        "Name": "Steel, Drill Pipe",
+        "Name": "SteelDrillPipe",
+        "Description": "Tubular Component made from 'SteelDrillPipe' based material",
+        "Code": "SteelDrillPipe",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "Steel%2C%20Drill%20Pipe",
-        "Code": "Steel, Drill Pipe",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "SteelDrillPipe",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:Steel%2C%20Line%20Pipe",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:SteelLinePipe",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -497,16 +514,17 @@
         ]
       },
       "data": {
-        "Name": "Steel, Line Pipe",
+        "Name": "SteelLinePipe",
+        "Description": "Tubular Component made from 'SteelLinePipe' based material",
+        "Code": "SteelLinePipe",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "Steel%2C%20Line%20Pipe",
-        "Code": "Steel, Line Pipe",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "SteelLinePipe",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:Steel%2C%20Coiled%20Tubing",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:SteelCoiledTubing",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -525,16 +543,17 @@
         ]
       },
       "data": {
-        "Name": "Steel, Coiled Tubing",
+        "Name": "SteelCoiledTubing",
+        "Description": "Tubular Component made from 'SteelCoiledTubing' based material",
+        "Code": "SteelCoiledTubing",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "Steel%2C%20Coiled%20Tubing",
-        "Code": "Steel, Coiled Tubing",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "SteelCoiledTubing",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:15-15LC%2C%20Drill%20Collar",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:1515LCDrillCollar",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -553,16 +572,17 @@
         ]
       },
       "data": {
-        "Name": "15-15LC, Drill Collar",
+        "Name": "1515LCDrillCollar",
+        "Description": "Tubular Component made from '1515LCDrillCollar' based material",
+        "Code": "1515LCDrillCollar",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "15-15LC%2C%20Drill%20Collar",
-        "Code": "15-15LC, Drill Collar",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "1515LCDrillCollar",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:15-15LC%2C",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:1515LC",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -581,16 +601,17 @@
         ]
       },
       "data": {
-        "Name": "15-15LC,",
+        "Name": "1515LC",
+        "Description": "Tubular Component made from '1515LC' based material",
+        "Code": "1515LC",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "15-15LC%2C",
-        "Code": "15-15LC,",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "1515LC",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:CRA%20C-276%2015Cr60Ni16Mo",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:CRAC27615Cr60Ni16Mo",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -609,16 +630,17 @@
         ]
       },
       "data": {
-        "Name": "CRA C-276 15Cr60Ni16Mo",
+        "Name": "CRAC27615Cr60Ni16Mo",
+        "Description": "Tubular Component made from 'CRAC27615Cr60Ni16Mo' based material",
+        "Code": "CRAC27615Cr60Ni16Mo",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "CRA%20C-276%2015Cr60Ni16Mo",
-        "Code": "CRA C-276 15Cr60Ni16Mo",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "CRAC27615Cr60Ni16Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:13Cr%20L80%2C%20Casing%20%26%20Tubing",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:13CrL80Casing%26Tubing",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -637,16 +659,17 @@
         ]
       },
       "data": {
-        "Name": "13Cr L80, Casing & Tubing",
+        "Name": "13CrL80Casing&Tubing",
+        "Description": "Tubular Component made from '13CrL80Casing&Tubing' based material",
+        "Code": "13CrL80Casing&Tubing",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "13Cr%20L80%2C%20Casing%20%26%20Tubing",
-        "Code": "13Cr L80, Casing & Tubing",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "13CrL80Casing%26Tubing",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:Steel%2C%20Low%20Alloy%20Steel",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:SteelLowAlloySteel",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -665,12 +688,13 @@
         ]
       },
       "data": {
-        "Name": "Steel, Low Alloy Steel",
+        "Name": "SteelLowAlloySteel",
+        "Description": "Tubular Component made from 'SteelLowAlloySteel' based material",
+        "Code": "SteelLowAlloySteel",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "Steel%2C%20Low%20Alloy%20Steel",
-        "Code": "Steel, Low Alloy Steel",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "SteelLowAlloySteel",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -694,15 +718,16 @@
       },
       "data": {
         "Name": "13Cr",
-        "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "13Cr",
+        "Description": "Tubular Component made from '13Cr' based material",
         "Code": "13Cr",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "AttributionAuthority": "OSDU",
+        "Comment": "TubularComponentValue",
+        "ID": "13Cr",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:Duplex%2025Cr7Ni3Mo",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:Duplex25Cr7Ni3Mo",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -721,16 +746,17 @@
         ]
       },
       "data": {
-        "Name": "Duplex 25Cr7Ni3Mo",
+        "Name": "Duplex25Cr7Ni3Mo",
+        "Description": "Tubular Component made from 'Duplex25Cr7Ni3Mo' based material",
+        "Code": "Duplex25Cr7Ni3Mo",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "Duplex%2025Cr7Ni3Mo",
-        "Code": "Duplex 25Cr7Ni3Mo",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "Duplex25Cr7Ni3Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:Super%2013Cr5Ni2Mo",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:Super13Cr5Ni2Mo",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -749,16 +775,17 @@
         ]
       },
       "data": {
-        "Name": "Super 13Cr5Ni2Mo",
+        "Name": "Super13Cr5Ni2Mo",
+        "Description": "Tubular Component made from 'Super13Cr5Ni2Mo' based material",
+        "Code": "Super13Cr5Ni2Mo",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "Super%2013Cr5Ni2Mo",
-        "Code": "Super 13Cr5Ni2Mo",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "Super13Cr5Ni2Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:Super%2013Cr5Ni3Mo",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:Super13Cr5Ni3Mo",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -777,16 +804,17 @@
         ]
       },
       "data": {
-        "Name": "Super 13Cr5Ni3Mo",
+        "Name": "Super13Cr5Ni3Mo",
+        "Description": "Tubular Component made from 'Super13Cr5Ni3Mo' based material",
+        "Code": "Super13Cr5Ni3Mo",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "Super%2013Cr5Ni3Mo",
-        "Code": "Super 13Cr5Ni3Mo",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "Super13Cr5Ni3Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:Duplex%2022Cr5Ni3Mo",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:Duplex22Cr5Ni3Mo",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -805,16 +833,17 @@
         ]
       },
       "data": {
-        "Name": "Duplex 22Cr5Ni3Mo",
+        "Name": "Duplex22Cr5Ni3Mo",
+        "Description": "Tubular Component made from 'Duplex22Cr5Ni3Mo' based material",
+        "Code": "Duplex22Cr5Ni3Mo",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "Duplex%2022Cr5Ni3Mo",
-        "Code": "Duplex 22Cr5Ni3Mo",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "Duplex22Cr5Ni3Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:2035%2022Cr35Ni4Mo",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:203522Cr35Ni4Mo",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -833,16 +862,17 @@
         ]
       },
       "data": {
-        "Name": "2035 22Cr35Ni4Mo",
+        "Name": "203522Cr35Ni4Mo",
+        "Description": "Tubular Component made from '203522Cr35Ni4Mo' based material",
+        "Code": "203522Cr35Ni4Mo",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "2035%2022Cr35Ni4Mo",
-        "Code": "2035 22Cr35Ni4Mo",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "203522Cr35Ni4Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:2550%2025Cr50Ni6Mo",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:255025Cr50Ni6Mo",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -861,16 +891,17 @@
         ]
       },
       "data": {
-        "Name": "2550 25Cr50Ni6Mo",
+        "Name": "255025Cr50Ni6Mo",
+        "Description": "Tubular Component made from '255025Cr50Ni6Mo' based material",
+        "Code": "255025Cr50Ni6Mo",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "2550%2025Cr50Ni6Mo",
-        "Code": "2550 25Cr50Ni6Mo",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "255025Cr50Ni6Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:825%2021Cr42Ni3Mo",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:82521Cr42Ni3Mo",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -889,16 +920,17 @@
         ]
       },
       "data": {
-        "Name": "825 21Cr42Ni3Mo",
+        "Name": "82521Cr42Ni3Mo",
+        "Description": "Tubular Component made from '82521Cr42Ni3Mo' based material",
+        "Code": "82521Cr42Ni3Mo",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "825%2021Cr42Ni3Mo",
-        "Code": "825 21Cr42Ni3Mo",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "82521Cr42Ni3Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:G3%2022Cr50Ni7Mo",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:G322Cr50Ni7Mo",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -917,12 +949,13 @@
         ]
       },
       "data": {
-        "Name": "G3 22Cr50Ni7Mo",
+        "Name": "G322Cr50Ni7Mo",
+        "Description": "Tubular Component made from 'G322Cr50Ni7Mo' based material",
+        "Code": "G322Cr50Ni7Mo",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "G3%2022Cr50Ni7Mo",
-        "Code": "G3 22Cr50Ni7Mo",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "G322Cr50Ni7Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -946,11 +979,12 @@
       },
       "data": {
         "Name": "9Cr1Mo",
-        "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "9Cr1Mo",
+        "Description": "Tubular Component made from '9Cr1Mo' based material",
         "Code": "9Cr1Mo",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "AttributionAuthority": "OSDU",
+        "Comment": "TubularComponentValue",
+        "ID": "9Cr1Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -974,11 +1008,12 @@
       },
       "data": {
         "Name": "CS",
-        "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "CS",
+        "Description": "Tubular Component made from 'CS' based material",
         "Code": "CS",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "AttributionAuthority": "OSDU",
+        "Comment": "TubularComponentValue",
+        "ID": "CS",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1002,11 +1037,12 @@
       },
       "data": {
         "Name": "SST",
-        "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "SST",
+        "Description": "Tubular Component made from 'SST' based material",
         "Code": "SST",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "AttributionAuthority": "OSDU",
+        "Comment": "TubularComponentValue",
+        "ID": "SST",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1030,11 +1066,12 @@
       },
       "data": {
         "Name": "718",
-        "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "718",
+        "Description": "Tubular Component made from '718' based material",
         "Code": "718",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "AttributionAuthority": "OSDU",
+        "Comment": "TubularComponentValue",
+        "ID": "718",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1058,15 +1095,16 @@
       },
       "data": {
         "Name": "925",
-        "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "925",
+        "Description": "Tubular Component made from '925' based material",
         "Code": "925",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "AttributionAuthority": "OSDU",
+        "Comment": "TubularComponentValue",
+        "ID": "925",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:17-4%20PH",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:174PH",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -1085,12 +1123,13 @@
         ]
       },
       "data": {
-        "Name": "17-4 PH",
+        "Name": "174PH",
+        "Description": "Tubular Component made from '174PH' based material",
+        "Code": "174PH",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "17-4%20PH",
-        "Code": "17-4 PH",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "174PH",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1114,11 +1153,12 @@
       },
       "data": {
         "Name": "4140",
-        "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "4140",
+        "Description": "Tubular Component made from '4140' based material",
         "Code": "4140",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "AttributionAuthority": "OSDU",
+        "Comment": "TubularComponentValue",
+        "ID": "4140",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -1142,15 +1182,16 @@
       },
       "data": {
         "Name": "42Cr4Mo",
-        "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "42Cr4Mo",
+        "Description": "Tubular Component made from '42Cr4Mo' based material",
         "Code": "42Cr4Mo",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "AttributionAuthority": "OSDU",
+        "Comment": "TubularComponentValue",
+        "ID": "42Cr4Mo",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:4140-110",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:4140110",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -1169,12 +1210,13 @@
         ]
       },
       "data": {
-        "Name": "4140-110",
+        "Name": "4140110",
+        "Description": "Tubular Component made from '4140110' based material",
+        "Code": "4140110",
         "AttributionAuthority": "OSDU",
-        "Comment": "TubularComponent Value",
-        "ID": "4140-110",
-        "Code": "4140-110",
-        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 87901df8."
+        "Comment": "TubularComponentValue",
+        "ID": "4140110",
+        "Source": "Workbook Authoring/MaterialType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

@@ -25,11 +25,11 @@
         "Description": "Performs data acquisition.",
         "Code": "Record",
         "ID": "Record",
-        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 04925f03."
+        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ContractorType:LineClear",
+      "id": "{{NAMESPACE}}:reference-data--ContractorType:LineClearing",
       "kind": "osdu:wks:reference-data--ContractorType:1.0.0",
       "acl": {
         "owners": [
@@ -50,9 +50,9 @@
       "data": {
         "Name": "Line Clearing",
         "Description": "Prepares onshore swath access.",
-        "Code": "LineClear",
-        "ID": "LineClear",
-        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 04925f03."
+        "Code": "LineClearing",
+        "ID": "LineClearing",
+        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -79,11 +79,11 @@
         "Description": "Establishes location of surface equipment.",
         "Code": "Position",
         "ID": "Position",
-        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 04925f03."
+        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ContractorType:DataProc",
+      "id": "{{NAMESPACE}}:reference-data--ContractorType:DataProcessing",
       "kind": "osdu:wks:reference-data--ContractorType:1.0.0",
       "acl": {
         "owners": [
@@ -104,9 +104,9 @@
       "data": {
         "Name": "Data Processing",
         "Description": "Transforms data.",
-        "Code": "DataProc",
-        "ID": "DataProc",
-        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 04925f03."
+        "Code": "DataProcessing",
+        "ID": "DataProcessing",
+        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

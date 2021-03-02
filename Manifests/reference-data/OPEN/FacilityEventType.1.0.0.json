@@ -23,10 +23,10 @@
       "data": {
         "Name": "Abandon",
         "Description": "Date of abandoning the facility.",
+        "Code": "Abandon",
         "AttributionAuthority": "OSDU",
         "ID": "Abandon",
-        "Code": "Abandon",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -51,10 +51,10 @@
       "data": {
         "Name": "Decomissioned",
         "Description": "Date of decomissioning the facility.",
+        "Code": "Decomissioned",
         "AttributionAuthority": "OSDU",
         "ID": "Decomissioned",
-        "Code": "Decomissioned",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -79,10 +79,10 @@
       "data": {
         "Name": "Plugged",
         "Description": "Date of plugging activity.",
+        "Code": "Plugged",
         "AttributionAuthority": "OSDU",
         "ID": "Plugged",
-        "Code": "Plugged",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -107,10 +107,10 @@
       "data": {
         "Name": "Cancel",
         "Description": "This is the Cancellation event",
+        "Code": "Cancel",
         "AttributionAuthority": "OSDU",
         "ID": "Cancel",
-        "Code": "Cancel",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -135,10 +135,10 @@
       "data": {
         "Name": "Closeout",
         "Description": "Date data collected.",
+        "Code": "Closeout",
         "AttributionAuthority": "OSDU",
         "ID": "Closeout",
-        "Code": "Closeout",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -163,14 +163,14 @@
       "data": {
         "Name": "Completion",
         "Description": "Date of completion.",
+        "Code": "Completion",
         "AttributionAuthority": "OSDU",
         "ID": "Completion",
-        "Code": "Completion",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Completion%20Report",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:CompletionReport",
       "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
@@ -191,14 +191,14 @@
       "data": {
         "Name": "Completion Report",
         "Description": "Date of completion report of the wellbore (latest if there are re-completions).",
+        "Code": "CompletionReport",
         "AttributionAuthority": "OSDU",
-        "ID": "Completion%20Report",
-        "Code": "Completion Report",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "CompletionReport",
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:End%20of%20Well%20Report",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:EndOfWellReport",
       "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
@@ -219,14 +219,14 @@
       "data": {
         "Name": "End of Well Report",
         "Description": "Date of end of well report for the wellbore.",
+        "Code": "EndOfWellReport",
         "AttributionAuthority": "OSDU",
-        "ID": "End%20of%20Well%20Report",
-        "Code": "End of Well Report",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "EndOfWellReport",
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Confidentiality%20Remove",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:ConfidentialityRemove",
       "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
@@ -247,14 +247,14 @@
       "data": {
         "Name": "Confidentiality Remove",
         "Description": "Date that confidential information about the facility can be released outside the organisation. ",
+        "Code": "ConfidentialityRemove",
         "AttributionAuthority": "OSDU",
-        "ID": "Confidentiality%20Remove",
-        "Code": "Confidentiality Remove",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "ConfidentialityRemove",
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Contract%20Date",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:ContractDate",
       "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
@@ -275,14 +275,14 @@
       "data": {
         "Name": "Contract Date",
         "Description": "Date that the contract was agreed for drilling the wellbore.",
+        "Code": "ContractDate",
         "AttributionAuthority": "OSDU",
-        "ID": "Contract%20Date",
-        "Code": "Contract Date",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "ContractDate",
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Last%20Completion",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:LastCompletion",
       "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
@@ -303,14 +303,14 @@
       "data": {
         "Name": "Last Completion",
         "Description": "Date of installing the final completion in the wellbore.",
+        "Code": "LastCompletion",
         "AttributionAuthority": "OSDU",
-        "ID": "Last%20Completion",
-        "Code": "Last Completion",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "LastCompletion",
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:On%20Injection",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:OnInjection",
       "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
@@ -331,14 +331,14 @@
       "data": {
         "Name": "On Injection",
         "Description": "Date when the wellbore first reported injection.",
+        "Code": "OnInjection",
         "AttributionAuthority": "OSDU",
-        "ID": "On%20Injection",
-        "Code": "On Injection",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "OnInjection",
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:On%20Production",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:OnProduction",
       "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
@@ -359,10 +359,10 @@
       "data": {
         "Name": "On Production",
         "Description": "Date the wellbore first went on production accounting hydrocarbons.",
+        "Code": "OnProduction",
         "AttributionAuthority": "OSDU",
-        "ID": "On%20Production",
-        "Code": "On Production",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "OnProduction",
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -387,14 +387,14 @@
       "data": {
         "Name": "Permit",
         "Description": "Date that the permit was issued.",
+        "Code": "Permit",
         "AttributionAuthority": "OSDU",
         "ID": "Permit",
-        "Code": "Permit",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Production%20Finish",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:ProductionFinish",
       "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
@@ -415,14 +415,14 @@
       "data": {
         "Name": "Production Finish",
         "Description": "Date of Production Finish",
+        "Code": "ProductionFinish",
         "AttributionAuthority": "OSDU",
-        "ID": "Production%20Finish",
-        "Code": "Production Finish",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "ProductionFinish",
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Production%20Start",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:ProductionStart",
       "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
@@ -443,14 +443,14 @@
       "data": {
         "Name": "Production Start",
         "Description": "Date of Production Start. When the well is flowing, but not on line. ",
+        "Code": "ProductionStart",
         "AttributionAuthority": "OSDU",
-        "ID": "Production%20Start",
-        "Code": "Production Start",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "ProductionStart",
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Public%20Release",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:PublicRelease",
       "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
@@ -471,10 +471,10 @@
       "data": {
         "Name": "Public Release",
         "Description": "Date that  the wellbore data was released to the public.",
+        "Code": "PublicRelease",
         "AttributionAuthority": "OSDU",
-        "ID": "Public%20Release",
-        "Code": "Public Release",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "PublicRelease",
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -499,14 +499,14 @@
       "data": {
         "Name": "Reentry",
         "Description": "Date of re-entry of the wellbore with a drilling rig.",
+        "Code": "Reentry",
         "AttributionAuthority": "OSDU",
         "ID": "Reentry",
-        "Code": "Reentry",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Report%20To%20Government",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:ReportToGovernment",
       "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
@@ -525,12 +525,12 @@
         ]
       },
       "data": {
-        "Name": "Report To Government",
+        "Name": "Report to Government",
         "Description": "Date that the end of wellbore report was filed with the government.",
+        "Code": "ReportToGovernment",
         "AttributionAuthority": "OSDU",
-        "ID": "Report%20To%20Government",
-        "Code": "Report To Government",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "ReportToGovernment",
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -555,14 +555,14 @@
       "data": {
         "Name": "Resume",
         "Description": "Date of resuming activities after suspension.",
+        "Code": "Resume",
         "AttributionAuthority": "OSDU",
         "ID": "Resume",
-        "Code": "Resume",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Rig%20Release",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:RigRelease",
       "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
@@ -583,10 +583,10 @@
       "data": {
         "Name": "Rig Release",
         "Description": "Date of release of the drilling or workover rig following well operations. ",
+        "Code": "RigRelease",
         "AttributionAuthority": "OSDU",
-        "ID": "Rig%20Release",
-        "Code": "Rig Release",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "RigRelease",
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -611,10 +611,10 @@
       "data": {
         "Name": "Spud",
         "Description": "Date the drillbit first penetrates the earth's surface for a new well which may coincide with the drilling start of the well's first wellbore.",
+        "Code": "Spud",
         "AttributionAuthority": "OSDU",
         "ID": "Spud",
-        "Code": "Spud",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -639,14 +639,14 @@
       "data": {
         "Name": "Suspension",
         "Description": "Date that the wellbore activities were suspended.",
+        "Code": "Suspension",
         "AttributionAuthority": "OSDU",
         "ID": "Suspension",
-        "Code": "Suspension",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:TD%20Reached",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:TDReached",
       "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
@@ -667,14 +667,14 @@
       "data": {
         "Name": "TD Reached",
         "Description": "Date of reaching the total depth of the wellbore.",
+        "Code": "TDReached",
         "AttributionAuthority": "OSDU",
-        "ID": "TD%20Reached",
-        "Code": "TD Reached",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "TDReached",
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Workover%20Start",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:WorkoverStart",
       "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
@@ -695,14 +695,14 @@
       "data": {
         "Name": "Workover Start",
         "Description": "Start date of a workover event",
+        "Code": "WorkoverStart",
         "AttributionAuthority": "OSDU",
-        "ID": "Workover%20Start",
-        "Code": "Workover Start",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "WorkoverStart",
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Workover%20Finish",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:WorkoverFinish",
       "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
@@ -723,14 +723,14 @@
       "data": {
         "Name": "Workover Finish",
         "Description": "End date of a workover event",
+        "Code": "WorkoverFinish",
         "AttributionAuthority": "OSDU",
-        "ID": "Workover%20Finish",
-        "Code": "Workover Finish",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "WorkoverFinish",
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:Shut-in",
+      "id": "{{NAMESPACE}}:reference-data--FacilityEventType:ShutIn",
       "kind": "osdu:wks:reference-data--FacilityEventType:1.0.0",
       "acl": {
         "owners": [
@@ -751,10 +751,10 @@
       "data": {
         "Name": "Shut-in",
         "Description": "Date when well was temporarily closed to stop production.",
+        "Code": "ShutIn",
         "AttributionAuthority": "OSDU",
-        "ID": "Shut-in",
-        "Code": "Shut-in",
-        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "ShutIn",
+        "Source": "Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

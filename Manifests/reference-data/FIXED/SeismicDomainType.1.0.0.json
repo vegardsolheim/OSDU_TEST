@@ -22,10 +22,10 @@
       },
       "data": {
         "Name": "Time",
-        "Description": "Vertical dimension is in seismic time (ambiguous in one-way or two-way)",
+        "Description": "Vertical dimension is in seismic time (ambiguous in one-way or two-way).",
         "Code": "Time",
         "ID": "Time",
-        "Source": "Workbook Published/SeismicDomainType.1.0.0.xlsx; commit SHA 59321cb6."
+        "Source": "Workbook Published/SeismicDomainType.1.0.0.xlsx; commit SHA 442d3234."
       }
     },
     {
@@ -52,7 +52,7 @@
         "Description": "Vertical dimension is in converted or imaged depth below datum.",
         "Code": "Depth",
         "ID": "Depth",
-        "Source": "Workbook Published/SeismicDomainType.1.0.0.xlsx; commit SHA 59321cb6."
+        "Source": "Workbook Published/SeismicDomainType.1.0.0.xlsx; commit SHA 442d3234."
       }
     }
   ]
