@@ -1,4 +1,5 @@
 {
+  "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
       "acl": {
@@ -341,12 +342,22 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1311",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
         ],
         "viewers": [
           "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
       "data": {
@@ -435,16 +446,6 @@
           }
         ],
         "Variant": 18
-      },
-      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1311",
-      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.0.0",
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
       }
     },
     {
@@ -554,12 +555,22 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1612",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
         ],
         "viewers": [
           "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
       "data": {
@@ -648,25 +659,25 @@
           }
         ],
         "Variant": 23
-      },
-      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1612",
-      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.0.0",
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1613",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
         ],
         "viewers": [
           "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
       "data": {
@@ -755,18 +766,7 @@
           }
         ],
         "Variant": 24
-      },
-      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1613",
-      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.0.0",
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
       }
     }
-  ],
-  "kind": "osdu:wks:Manifest:1.0.0"
+  ]
 }
