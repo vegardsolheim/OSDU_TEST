@@ -79,10 +79,11 @@
                     "WellComponentID": {
                       "type": "string",
                       "title": "Well Component ID",
-                      "description": "This is the associated SRN of the Well Component.",
+                      "description": "This is the associated id of the Well Component, either WellboreCompletion or WellheadStream.",
                       "x-osdu-attribution-authority": "The Open Group",
                       "x-osdu-attribution-publication": "The OSDU Data Platform",
-                      "x-osdu-attribution-revision": "Evergreen"
+                      "x-osdu-attribution-revision": "Evergreen",
+                      "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-WellboreCompletion|master-data\\-\\-WellheadStream):[\\w\\-\\.\\:\\%]+:[0-9]*$"
                     }
                   },
                   "required": [

@@ -6569,6 +6569,20 @@
       },
       {
         "cardinality": "*",
+        "name": "WellboreIntervals.AssociatedWellComponent.WellComponentID",
+        "targetEntity": "WellboreCompletion",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellboreIntervals.AssociatedWellComponent.WellComponentID",
+        "targetEntity": "WellheadStream",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
         "name": "WellboreIntervals.FeatureEntry.MarkerPoint",
         "targetEntity": "AbstractPoint.1.0.0",
         "targetGroup": "abstract",

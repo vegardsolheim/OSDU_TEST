@@ -277,7 +277,7 @@
         "AssociatedWellComponent": [
           {
             "WellComponentType": "Example Well Component Type",
-            "WellComponentID": "Example Well Component ID"
+            "WellComponentID": "namespace:master-data--WellheadStream:SomeUniqueWellheadStreamID:"
           }
         ],
         "FeatureEntry": {
