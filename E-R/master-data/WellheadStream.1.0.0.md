@@ -128,6 +128,15 @@ This object represents a flow of fluids through a conduit determined by an insta
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# WellheadStream.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| referred to by | [WellboreIntervals.1.0.0](../work-product-component/WellboreIntervals.1.0.0.md) | WellboreIntervals.AssociatedWellComponent.WellComponentID | many (as array) |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram WellheadStream
  
