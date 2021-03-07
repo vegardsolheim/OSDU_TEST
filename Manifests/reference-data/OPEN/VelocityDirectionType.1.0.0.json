@@ -1,0 +1,59 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--VelocityDirectionType:Vertical",
+      "kind": "osdu:wks:reference-data--VelocityDirectionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Vertical",
+        "Description": "The velocity follows the vertical direction",
+        "Code": "Vertical",
+        "ID": "Vertical",
+        "Source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VelocityDirectionType:DipAzimuth",
+      "kind": "osdu:wks:reference-data--VelocityDirectionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dip-Azimuth",
+        "Description": "The velocity follows the Dip-Azimuth direction",
+        "Code": "DipAzimuth",
+        "ID": "DipAzimuth",
+        "Source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    }
+  ]
+}

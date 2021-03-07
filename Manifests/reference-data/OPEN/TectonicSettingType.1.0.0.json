@@ -1,0 +1,145 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--TectonicSettingType:Compressional",
+      "kind": "osdu:wks:reference-data--TectonicSettingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Compressional",
+        "Description": "Dataset computed within a compressional tectonic context",
+        "Code": "Compressional",
+        "AttributionAuthority": "OSDU",
+        "ID": "Compressional",
+        "Source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TectonicSettingType:StrikeSlip",
+      "kind": "osdu:wks:reference-data--TectonicSettingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Strike Slip",
+        "Description": "Dataset computed within a StrikeSlip tectonic context",
+        "Code": "StrikeSlip",
+        "AttributionAuthority": "OSDU",
+        "ID": "StrikeSlip",
+        "Source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TectonicSettingType:Extensional",
+      "kind": "osdu:wks:reference-data--TectonicSettingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Extensional",
+        "Description": "Dataset computed within an extensional tectonic context",
+        "Code": "Extensional",
+        "AttributionAuthority": "OSDU",
+        "ID": "Extensional",
+        "Source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TectonicSettingType:Transpressional",
+      "kind": "osdu:wks:reference-data--TectonicSettingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Transpressional",
+        "Description": "Dataset computed within a transpressional tectonic context",
+        "Code": "Transpressional",
+        "AttributionAuthority": "OSDU",
+        "ID": "Transpressional",
+        "Source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TectonicSettingType:Transtensional",
+      "kind": "osdu:wks:reference-data--TectonicSettingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Transtensional",
+        "Description": "Dataset computed within a transtensional tectonic context",
+        "Code": "Transtensional",
+        "AttributionAuthority": "OSDU",
+        "ID": "Transtensional",
+        "Source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    }
+  ]
+}

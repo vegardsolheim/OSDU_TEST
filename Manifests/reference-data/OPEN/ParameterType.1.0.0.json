@@ -1,0 +1,61 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ParameterType:SlotName",
+      "kind": "osdu:wks:reference-data--ParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Slot Name",
+        "Description": "Slot Name",
+        "Code": "SlotName",
+        "AttributionAuthority": "OSDU",
+        "ID": "SlotName",
+        "Source": "Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ParameterType:PermitNumber",
+      "kind": "osdu:wks:reference-data--ParameterType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Permit Number",
+        "Description": "Permit Number",
+        "Code": "PermitNumber",
+        "AttributionAuthority": "OSDU",
+        "ID": "PermitNumber",
+        "Source": "Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    }
+  ]
+}

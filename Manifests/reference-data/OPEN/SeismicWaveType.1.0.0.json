@@ -1,0 +1,140 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:P",
+      "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "P",
+        "Description": "Indicates that the seismic waves correspond to Pressure or Primary waves",
+        "Code": "P",
+        "ID": "P",
+        "Source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:Sh",
+      "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sh",
+        "Description": "Indicates that the seismic waves correspond to Horizontal Shear waves",
+        "Code": "Sh",
+        "ID": "Sh",
+        "Source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:Sv",
+      "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sv",
+        "Description": "Indicates that the seismic waves correspond to Vertical Shear waves",
+        "Code": "Sv",
+        "ID": "Sv",
+        "Source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:PSv",
+      "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "P-Sv",
+        "Description": "Indicates that the seismic waves correspond to a mix of Pressure and Vertical Shear waves",
+        "Code": "PSv",
+        "ID": "PSv",
+        "Source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:PSh",
+      "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "P-Sh",
+        "Description": "Indicates that the seismic waves correspond to a mix of Pressure and Horizontal Shear waves",
+        "Code": "PSh",
+        "ID": "PSh",
+        "Source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    }
+  ]
+}

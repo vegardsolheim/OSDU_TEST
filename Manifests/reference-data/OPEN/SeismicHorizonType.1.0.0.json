@@ -1,0 +1,140 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicHorizonType:Peak",
+      "kind": "osdu:wks:reference-data--SeismicHorizonType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Peak",
+        "Description": "Picked on local maximum.",
+        "Code": "Peak",
+        "ID": "Peak",
+        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicHorizonType:Trough",
+      "kind": "osdu:wks:reference-data--SeismicHorizonType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Trough",
+        "Description": "Picked on local minimum.",
+        "Code": "Trough",
+        "ID": "Trough",
+        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicHorizonType:ZeroDown",
+      "kind": "osdu:wks:reference-data--SeismicHorizonType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Plus to Minus Zero Crossing",
+        "Description": "Picked on zero crossing, high to low.",
+        "Code": "ZeroDown",
+        "ID": "ZeroDown",
+        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicHorizonType:ZeroUp",
+      "kind": "osdu:wks:reference-data--SeismicHorizonType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Minus to Plus Zero Crossing",
+        "Description": "Picked on zero crossing, low to high.",
+        "Code": "ZeroUp",
+        "ID": "ZeroUp",
+        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicHorizonType:Env",
+      "kind": "osdu:wks:reference-data--SeismicHorizonType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Envelope",
+        "Description": "Picked on peak of energy envelope.",
+        "Code": "Env",
+        "ID": "Env",
+        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436."
+      }
+    }
+  ]
+}

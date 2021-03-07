@@ -1,0 +1,201 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--FeatureType:Base",
+      "kind": "osdu:wks:reference-data--FeatureType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Base",
+        "Description": "An intersection with the base or bottom of a layer or an interval.",
+        "Code": "Base",
+        "AttributionAuthority": "OSDU",
+        "ID": "Base",
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FeatureType:Top",
+      "kind": "osdu:wks:reference-data--FeatureType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Top",
+        "Description": "An intersection the top or bottom of a layer or an interval.",
+        "Code": "Top",
+        "AttributionAuthority": "OSDU",
+        "ID": "Top",
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FeatureType:Fault",
+      "kind": "osdu:wks:reference-data--FeatureType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fault",
+        "Description": "An intersection with a fault, fracture or discontinuity. ",
+        "Code": "Fault",
+        "AttributionAuthority": "OSDU",
+        "ID": "Fault",
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FeatureType:Seafloor",
+      "kind": "osdu:wks:reference-data--FeatureType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Seafloor",
+        "Description": "Also known as seabed, is the bottom of the ocean.",
+        "Code": "Seafloor",
+        "AttributionAuthority": "OSDU",
+        "ID": "Seafloor",
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FeatureType:OilWaterContact",
+      "kind": "osdu:wks:reference-data--FeatureType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Oil-Water Contact",
+        "Description": "The location where the pore fluid changes from oil to water.",
+        "Code": "OilWaterContact",
+        "AttributionAuthority": "OSDU",
+        "ID": "OilWaterContact",
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FeatureType:GasWaterContact",
+      "kind": "osdu:wks:reference-data--FeatureType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas-Water Contact",
+        "Description": "The location where the pore fluid changes from gas to water.",
+        "Code": "GasWaterContact",
+        "AttributionAuthority": "OSDU",
+        "ID": "GasWaterContact",
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FeatureType:GasOilContact",
+      "kind": "osdu:wks:reference-data--FeatureType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas-Oil Contact",
+        "Description": "The location where the pore fluid changes from gas to oil.",
+        "Code": "GasOilContact",
+        "AttributionAuthority": "OSDU",
+        "ID": "GasOilContact",
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    }
+  ]
+}

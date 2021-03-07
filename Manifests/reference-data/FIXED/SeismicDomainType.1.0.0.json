@@ -1,0 +1,59 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicDomainType:Time",
+      "kind": "osdu:wks:reference-data--SeismicDomainType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Time",
+        "Description": "Vertical dimension is in seismic time (ambiguous in one-way or two-way).",
+        "Code": "Time",
+        "ID": "Time",
+        "Source": "Workbook Published/SeismicDomainType.1.0.0.xlsx; commit SHA 442d3234."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicDomainType:Depth",
+      "kind": "osdu:wks:reference-data--SeismicDomainType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Depth",
+        "Description": "Vertical dimension is in converted or imaged depth below datum.",
+        "Code": "Depth",
+        "ID": "Depth",
+        "Source": "Workbook Published/SeismicDomainType.1.0.0.xlsx; commit SHA 442d3234."
+      }
+    }
+  ]
+}

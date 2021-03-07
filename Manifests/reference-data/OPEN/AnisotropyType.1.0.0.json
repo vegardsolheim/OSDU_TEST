@@ -1,0 +1,140 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--AnisotropyType:Isotropic",
+      "kind": "osdu:wks:reference-data--AnisotropyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Isotropic",
+        "Description": "Media does not exhibit anisotropy.",
+        "Code": "Isotropic",
+        "ID": "Isotropic",
+        "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AnisotropyType:VTI",
+      "kind": "osdu:wks:reference-data--AnisotropyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "VTI",
+        "Description": "Vertical transverse isotropy.",
+        "Code": "VTI",
+        "ID": "VTI",
+        "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AnisotropyType:HTI",
+      "kind": "osdu:wks:reference-data--AnisotropyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "HTI",
+        "Description": "Horizontal transverse isotropy.",
+        "Code": "HTI",
+        "ID": "HTI",
+        "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AnisotropyType:TTI",
+      "kind": "osdu:wks:reference-data--AnisotropyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TTI",
+        "Description": "Tilted transverse isotropy.",
+        "Code": "TTI",
+        "ID": "TTI",
+        "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AnisotropyType:Orthorhombic",
+      "kind": "osdu:wks:reference-data--AnisotropyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Orthorhombic",
+        "Description": "Three orthogonal planes of symmetry.",
+        "Code": "Orthorhombic",
+        "ID": "Orthorhombic",
+        "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5."
+      }
+    }
+  ]
+}

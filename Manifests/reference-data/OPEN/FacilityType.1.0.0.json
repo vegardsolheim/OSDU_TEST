@@ -1,0 +1,63 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--FacilityType:Well",
+      "kind": "osdu:wks:reference-data--FacilityType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Well",
+        "Description": "A Well is a permitted or actual drilled hole in the ground designed to exchange (or facilitate the exchange of) fluids between a subsurface reservoir and the surface (or another reservoir), or to enable the detection and measurement of rock properties.",
+        "Code": "Well",
+        "AttributionAuthority": "PPDM",
+        "AttributionPublication": "https://whatisawell.ppdm.org/components",
+        "ID": "Well",
+        "Source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FacilityType:Wellbore",
+      "kind": "osdu:wks:reference-data--FacilityType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wellbore",
+        "Description": "A Wellbore is a path of drilled footage, from the Well (top/start) to a terminating point (bottom/end).",
+        "Code": "Wellbore",
+        "AttributionAuthority": "PPDM",
+        "AttributionPublication": "https://whatisawell.ppdm.org/components",
+        "ID": "Wellbore",
+        "Source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    }
+  ]
+}

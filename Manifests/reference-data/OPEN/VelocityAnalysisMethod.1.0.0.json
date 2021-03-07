@@ -1,0 +1,59 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--VelocityAnalysisMethod:NMO",
+      "kind": "osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NMO",
+        "Description": "Indicates that the velocity analysis method uses NMO (Normal Moveout)",
+        "Code": "NMO",
+        "ID": "NMO",
+        "Source": "Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VelocityAnalysisMethod:Tomography",
+      "kind": "osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tomography",
+        "Description": "Indicates that the velocity analysis method uses Tomography",
+        "Code": "Tomography",
+        "ID": "Tomography",
+        "Source": "Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--CalculationMethodType:MinimumCurvature",
+      "kind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Minimum Curvature ",
+        "Description": "Like the curvature-radius method, this method, the most accurate of all listed, uses the inclination and hole direction measured at the upper and lower ends of the course length to generate a smooth arc representing the well path. The difference between the curvature-radius and minimum-curvature methods is that curvature radius uses the inclination change for the course length to calculate displacement in the horizontal plane (the true vertical depth [TVD] is unaffected), whereas the minimum-curvature method uses the Dogleg Severity (DLS) to calculate displacements in both planes. Minimum curvature is considered to be the most accurate method, but it does not lend itself easily to normal, hand-calculation procedures.",
+        "Code": "MinimumCurvature ",
+        "AttributionAuthority": "SPE",
+        "AttributionPublication": "https://petrowiki.spe.org/Calculation_methods_for_directional_survey",
+        "ID": "MinimumCurvature",
+        "Source": "Workbook Authoring/CalculationMethodType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CalculationMethodType:Tangential",
+      "kind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tangential",
+        "Description": "The method uses the inclination and hole direction at the lower end of the course length to calculate a straight line representing the wellbore that passes through the lower end of the course length. Because the wellbore is assumed to be a straight line throughout the course length, it is the most inaccurate of the methods discussed and should be abandoned completely.",
+        "Code": "Tangential",
+        "AttributionAuthority": "SPE",
+        "AttributionPublication": "https://petrowiki.spe.org/Calculation_methods_for_directional_survey",
+        "ID": "Tangential",
+        "Source": "Workbook Authoring/CalculationMethodType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CalculationMethodType:BalancedTangential",
+      "kind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Balanced Tangential",
+        "NameAlias": [
+          {
+            "AliasName": "trapezoidal"
+          }
+        ],
+        "Description": "Modifying the tangential method by taking the direction of the top station for the first half of the course length, then that of the lower station for the second half can substantially reduce the errors in that method. This modification is known as the balanced-tangential method. This method is very simple to program on hand-held calculators and in spreadsheets and gives accuracy comparable to the minimum-curvature method.",
+        "Code": "BalancedTangential",
+        "AttributionAuthority": "SPE",
+        "AttributionPublication": "https://petrowiki.spe.org/Calculation_methods_for_directional_survey",
+        "ID": "BalancedTangential",
+        "Source": "Workbook Authoring/CalculationMethodType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CalculationMethodType:Mercury",
+      "kind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mercury",
+        "Description": "So called because it was used at Mercury, Nevada at the U. S. nuclear test site. This directional survey calculation method combines the tangential and balanced tangential calculation methods, and takes into account the length of the survey tool (STL).It treats the portion of the course over the length of the survey tool as a straight line (i.e.tangential) and the rest of the course in a balanced tangential manner.",
+        "Code": "Mercury",
+        "AttributionAuthority": "SPE",
+        "AttributionPublication": "https://www.drillingmanual.com/2017/10/directional-drilling-survey-calculations-excel-spreadsheet.html",
+        "ID": "Mercury",
+        "Source": "Workbook Authoring/CalculationMethodType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CalculationMethodType:AverageAngle",
+      "kind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Average Angle",
+        "Description": "The method uses the average of the inclination and hole-direction angles measured at the upper and lower ends of the course length. The average of the two sets of angles is assumed to be the inclination and the direction for the course length. The well path is then calculated with simple trigonometric functions.",
+        "Code": "AverageAngle",
+        "AttributionAuthority": "SPE",
+        "AttributionPublication": "https://petrowiki.spe.org/Calculation_methods_for_directional_survey",
+        "ID": "AverageAngle",
+        "Source": "Workbook Authoring/CalculationMethodType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CalculationMethodType:CurvatureRadius",
+      "kind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Curvature Radius",
+        "Description": "With the inclination and hole direction measured at the upper and lower ends of the course length, this method generates a circular arc when viewed in both the vertical and horizontal planes. Curvature radius is one of the most accurate methods available.",
+        "Code": "CurvatureRadius",
+        "AttributionAuthority": "SPE",
+        "AttributionPublication": "https://petrowiki.spe.org/Calculation_methods_for_directional_survey",
+        "ID": "CurvatureRadius",
+        "Source": "Workbook Authoring/CalculationMethodType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    }
+  ]
+}

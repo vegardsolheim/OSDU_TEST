@@ -1,0 +1,194 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicProcessingStageType:Migration",
+      "kind": "osdu:wks:reference-data--SeismicProcessingStageType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Migration",
+        "Description": "Indicates that the Seismic processing is at the Migration stage",
+        "Code": "Migration",
+        "ID": "Migration",
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicProcessingStageType:ModelingResult",
+      "kind": "osdu:wks:reference-data--SeismicProcessingStageType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Modeling Result",
+        "Description": "Indicates that the Seismic processing is at the Modeling Result stage",
+        "Code": "ModelingResult",
+        "ID": "ModelingResult",
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicProcessingStageType:SyntheticModel",
+      "kind": "osdu:wks:reference-data--SeismicProcessingStageType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Synthetic Model",
+        "Description": "Indicates that the Seismic processing is at the Synthetic modeling stage",
+        "Code": "SyntheticModel",
+        "ID": "SyntheticModel",
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicProcessingStageType:Inversion",
+      "kind": "osdu:wks:reference-data--SeismicProcessingStageType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Inversion",
+        "Description": "Indicates that the Seismic processing is at the Inversion stage",
+        "Code": "Inversion",
+        "ID": "Inversion",
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicProcessingStageType:PhaseRotation",
+      "kind": "osdu:wks:reference-data--SeismicProcessingStageType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Phase Rotation",
+        "Description": "Indicates that the Seismic processing is at the Phase Rotation stage",
+        "Code": "PhaseRotation",
+        "ID": "PhaseRotation",
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicProcessingStageType:Stack",
+      "kind": "osdu:wks:reference-data--SeismicProcessingStageType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stack",
+        "Description": "Indicates that the Seismic processing is at the Stack stage",
+        "Code": "Stack",
+        "ID": "Stack",
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicProcessingStageType:Field",
+      "kind": "osdu:wks:reference-data--SeismicProcessingStageType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Field",
+        "Description": "Indicates that the Seismic processing is at the Field stage",
+        "Code": "Field",
+        "ID": "Field",
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    }
+  ]
+}

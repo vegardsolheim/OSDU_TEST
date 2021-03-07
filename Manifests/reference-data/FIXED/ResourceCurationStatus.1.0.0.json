@@ -1,0 +1,89 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CREATED",
+      "kind": "osdu:wks:reference-data--ResourceCurationStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CREATED",
+        "Description": "The resource instance has been created, but ingestion has not yet started.",
+        "Code": "CREATED",
+        "AttributionAuthority": "OSDU",
+        "ID": "CREATED",
+        "Source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CURATING",
+      "kind": "osdu:wks:reference-data--ResourceCurationStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CURATING",
+        "Description": "The curation process is in progress. E.g. A Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.",
+        "Code": "CURATING",
+        "AttributionAuthority": "OSDU",
+        "ID": "CURATING",
+        "Source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CURATED",
+      "kind": "osdu:wks:reference-data--ResourceCurationStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CURATED",
+        "Description": "The curation process has completed.\u00a0 ",
+        "Code": "CURATED",
+        "AttributionAuthority": "OSDU",
+        "ID": "CURATED",
+        "Source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    }
+  ]
+}

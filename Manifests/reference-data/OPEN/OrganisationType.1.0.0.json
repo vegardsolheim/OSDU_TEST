@@ -1,0 +1,145 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--OrganisationType:OrganisationUnit",
+      "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Organisation Unit",
+        "Description": "Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit). ",
+        "Code": "OrganisationUnit",
+        "AttributionAuthority": "OSDU",
+        "ID": "OrganisationUnit",
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OrganisationType:GovernmentAgency",
+      "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Government Agency",
+        "Description": "An organization performing an official governmental function. \u00a0",
+        "Code": "GovernmentAgency",
+        "AttributionAuthority": "OSDU",
+        "ID": "GovernmentAgency",
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OrganisationType:AcademicInstitution",
+      "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Academic Institution",
+        "Description": "Institution of higher learning.",
+        "Code": "AcademicInstitution",
+        "AttributionAuthority": "OSDU",
+        "ID": "AcademicInstitution",
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OrganisationType:IndustryOrganization",
+      "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Industry Organization",
+        "Description": "Association of industry companies for benefit of common good.",
+        "Code": "IndustryOrganization",
+        "AttributionAuthority": "OSDU",
+        "ID": "IndustryOrganization",
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OrganisationType:NonGovernmentalOrganization",
+      "kind": "osdu:wks:reference-data--OrganisationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Non-Governmental Organization",
+        "Description": "Not-for-profit private agency.",
+        "Code": "NonGovernmentalOrganization",
+        "AttributionAuthority": "OSDU",
+        "ID": "NonGovernmentalOrganization",
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    }
+  ]
+}

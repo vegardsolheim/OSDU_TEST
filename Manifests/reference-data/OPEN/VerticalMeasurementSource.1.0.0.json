@@ -1,0 +1,59 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementSource:DRL",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementSource:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Driller",
+        "Description": "Measurement was taken by the Drilling company",
+        "Code": "DRL",
+        "ID": "DRL",
+        "Source": "Workbook Authoring/VerticalMeasurementSource.1.0.0.xlsx; commit SHA 3480b769."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementSource:LOG",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementSource:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Logger",
+        "Description": "Measurement was taken by the Logging company",
+        "Code": "LOG",
+        "ID": "LOG",
+        "Source": "Workbook Authoring/VerticalMeasurementSource.1.0.0.xlsx; commit SHA 3480b769."
+      }
+    }
+  ]
+}

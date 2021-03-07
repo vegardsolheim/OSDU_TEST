@@ -1,0 +1,113 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PetroleumSystemElementType:Reservoir",
+      "kind": "osdu:wks:reference-data--PetroleumSystemElementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Reservoir",
+        "Description": "'Reservoir'  type element of the petroleum system description",
+        "Code": "Reservoir",
+        "ID": "Reservoir",
+        "Source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PetroleumSystemElementType:Source",
+      "kind": "osdu:wks:reference-data--PetroleumSystemElementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Source",
+        "Description": "Source'  type element of the petroleum system description",
+        "Code": "Source",
+        "ID": "Source",
+        "Source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PetroleumSystemElementType:Seal",
+      "kind": "osdu:wks:reference-data--PetroleumSystemElementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Seal",
+        "Description": "Seal'  type element of the petroleum system description",
+        "Code": "Seal",
+        "ID": "Seal",
+        "Source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PetroleumSystemElementType:Geometry",
+      "kind": "osdu:wks:reference-data--PetroleumSystemElementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Geometry",
+        "Description": "Geometry'  type element of the petroleum system description",
+        "Code": "Geometry",
+        "ID": "Geometry",
+        "Source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    }
+  ]
+}

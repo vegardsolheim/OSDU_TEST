@@ -1,0 +1,86 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--LinerType:Slotted",
+      "kind": "osdu:wks:reference-data--LinerType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Slotted",
+        "Description": "Slotted Liner",
+        "Code": "Slotted",
+        "ID": "Slotted",
+        "Source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LinerType:GravelPacked",
+      "kind": "osdu:wks:reference-data--LinerType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gravel Packed",
+        "Description": "Gravel Packed Liner",
+        "Code": "GravelPacked",
+        "ID": "GravelPacked",
+        "Source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LinerType:PrePerforated",
+      "kind": "osdu:wks:reference-data--LinerType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pre-Perforated",
+        "Description": "Pre-Perforated Liner",
+        "Code": "PrePerforated",
+        "ID": "PrePerforated",
+        "Source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    }
+  ]
+}

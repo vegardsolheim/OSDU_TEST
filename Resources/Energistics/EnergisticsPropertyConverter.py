@@ -3,19 +3,22 @@ import openpyxl
 import json
 from openpyxl.worksheet.worksheet import Worksheet
 from openpyxl.utils.cell import coordinate_from_string
+import urllib
 
 
 class EnergisticsPropertyConverter(object):
-    PROPERTIES_XLSX = 'PWLS 3 properties RC v01.xlsx'
+    PROPERTIES_XLSX = 'PWLS v3.0 Properties.xlsx'
     PROPERTY_KEY = 'Property GUID'
-    PARENT = 'parent property'
+    PROPERTY_NAME = 'PWLS 3 property'
+    PARENT = 'Parent PWLS 3 Property'
+    PRIMARY_QTY_CLASS = 'Primary QuantityClass'
     SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
 
     def __init__(self):
         self.unit_quantity_look_up = UnitQuantity().unit_quantities
         self.ws_property = self.read_properties()
         self.title = self.ws_property.cell(row=1, column=1).value
-        self.date = '2020-05-12T01:42:00Z'
+        self.date = '2021-02-25T12:00:00Z'
         self.uom = UnitOfMeasure()
         self.properties = Catalog(self.ws_property, self.PROPERTY_KEY)
         properties_catalog = dict()
@@ -68,7 +71,7 @@ class EnergisticsPropertyConverter(object):
         n = 0
         for one_property in properties_catalog.values():
             if isinstance(one_property, dict) and 'UnitQuantity' not in one_property:
-                parent = self.__search_record_by_parent(properties_catalog, one_property.get(self.PARENT))
+                parent = self.__search_record_by_parent(properties_catalog, one_property)
                 if parent:
                     one_property['UnitQuantity'] = parent.get('UnitQuantity')
             if 'UnitQuantity' in one_property:
@@ -76,18 +79,32 @@ class EnergisticsPropertyConverter(object):
         return n
 
     @staticmethod
-    def __search_record_by_parent(properties_catalog: dict, parent: str):
+    def __no_unit_exceptions() -> list:
+        return ['address']
+
+    def __search_record_by_parent(self, properties_catalog: dict, one_property: dict):
+        parent = one_property.get(self.PARENT)
+        name = one_property.get(self.PROPERTY_NAME)
+        if parent == 'property' and name in self.__no_unit_exceptions():  # unreliable root
+            qty = self.uom.look_up.get('non-dimensional')
+            self.__fill_qty(one_property, qty)
+            return None
+        elif parent == 'property':
+            qty = self.uom.look_up.get('dimensionless')
+            self.__fill_qty(one_property, qty)
+            return None
+
         for item in properties_catalog.values():
-            if isinstance(item, dict) and item.get(EnergisticsPropertyConverter.PARENT) == parent:
+            if isinstance(item, dict) and item.get(self.PARENT) == parent:
                 return item
         return None
 
     def __augment_unit_quantity(self, one_property):
-        qty = self.__unit_quantity_by_name(one_property.get('property'))
+        qty = self.__unit_quantity_by_name(one_property.get(self.PRIMARY_QTY_CLASS))
         if qty is not None:
             self.__fill_qty(one_property, qty)
         else:
-            qty = self.__unit_quantity_by_name(one_property.get('EML QuantityClass'))
+            qty = self.__unit_quantity_by_name(one_property.get(self.PROPERTY_NAME))
             if qty is not None:
                 self.__fill_qty(one_property, qty)
 
@@ -107,6 +124,8 @@ class EnergisticsPropertyConverter(object):
                 result = '1'
             else:
                 result = self.uom.look_up.get(name)
+                if result is None:
+                    print('{} not found.'.format(name))
         return result
 
     @staticmethod
@@ -133,7 +152,7 @@ class EnergisticsPropertyConverter(object):
         #   'TerminationDateTime_1', 'ID', 'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication',
         #   'Revision', ParentName	ParentPropertyTypeID	UnitQuantityID 'Action', 'Comment',
         #   '(COMPANY: insert comment)', 'State']
-        translate = {'property': 'Name',
+        translate = {'PWLS 3 property': 'Name',
                      self.PARENT: 'ParentName',
                      'Source': 'Publication',
                      'AliasName_1': 'AliasName_1',
@@ -164,10 +183,15 @@ class EnergisticsPropertyConverter(object):
             row += 1
 
     def __handle_relationships(self, column_name: str, raw_value: str) -> str:
+
         if column_name == 'ParentPropertyTypeID':
-            value = '{}:reference-data/PropertyType:{}:'.format(self.SRN_NAMESPACE_PREFIX, raw_value)
+            value = '{}:reference-data--PropertyType:{}:'.format(self.SRN_NAMESPACE_PREFIX, raw_value)
         elif column_name == 'UnitQuantityID':
-            value = '{}:reference-data/UnitQuantity:{}:'.format(self.SRN_NAMESPACE_PREFIX, raw_value)
+            if raw_value is None:
+                value = 'non-dimensional'
+            else:
+                value = urllib.parse.quote(raw_value)
+            value = '{}:reference-data--UnitQuantity:{}:'.format(self.SRN_NAMESPACE_PREFIX, value)
         else:
             value = raw_value
         return value
@@ -189,7 +213,7 @@ class UnitQuantity(object):
     def __init__(self):
         file_path = os.path.abspath(__file__)
         root = os.path.dirname(os.path.dirname(os.path.dirname(file_path)))
-        path = os.path.join(root, 'Manifests', 'reference-data', 'UnitQuantity.1.0.0.json')
+        path = os.path.join(root, 'Manifests', 'reference-data', 'OPEN', 'UnitQuantity.1.0.0.json')
         manifest = UnitOfMeasure.load_json(path)
         self.unit_quantities = dict()
         for uq in manifest.get('ReferenceData'):
@@ -197,6 +221,9 @@ class UnitQuantity(object):
             uq_code = uq.get('data', dict()).get('Code')
             if uq_id and uq_code:
                 self.unit_quantities[uq_code] = uq_id
+                if '(' in uq_code:
+                    c = uq_code.replace('(', '').replace(')', '')
+                    self.unit_quantities[c] = uq_id
 
 
 class UnitOfMeasure(object):
@@ -214,6 +241,9 @@ class UnitOfMeasure(object):
             name = qty['name']
             dm = self.look_up[qty['dimension']]['dimension']
             self.look_up[name] = {'name': name, 'dimension': dm}
+            if '(' in name:
+                n = name.replace('(', '').replace(')', '')
+                self.look_up[n] = {'name': name, 'dimension': dm}
 
     @staticmethod
     def load_json(path):
@@ -246,7 +276,7 @@ class Catalog(object):
                         look_up[cell.column] = value
                     else:
                         record[look_up[cell.column]] = cell.value
-                elif past_header:
+                elif past_header and cell.value is not None:
                     record[look_up[cell.column]] = cell.value
             if past_header:
                 item = CatalogItem(record, key)

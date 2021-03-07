@@ -1,0 +1,1578 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:CapillaryString",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Capillary String",
+        "Code": "CapillaryString",
+        "ID": "CapillaryString",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:CasingPatch",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Casing Patch",
+        "NameAlias": [
+          {
+            "AliasName": "casing"
+          }
+        ],
+        "Code": "CasingPatch",
+        "ID": "CasingPatch",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:CementedMonobore",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cemented Monobore",
+        "Code": "CementedMonobore",
+        "ID": "CementedMonobore",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:CementingString",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cementing String",
+        "NameAlias": [
+          {
+            "AliasName": "cementing"
+          }
+        ],
+        "Code": "CementingString",
+        "ID": "CementingString",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:CleanoutString",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cleanout String",
+        "NameAlias": [
+          {
+            "AliasName": "clean out"
+          }
+        ],
+        "Code": "CleanoutString",
+        "ID": "CleanoutString",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:CoalProtectiveCasing",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Coal Protective Casing",
+        "Code": "CoalProtectiveCasing",
+        "ID": "CoalProtectiveCasing",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:CoiledTubing",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Coiled Tubing",
+        "Code": "CoiledTubing",
+        "ID": "CoiledTubing",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:CoiledTubingWithTractor",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Coiled Tubing with Tractor",
+        "Code": "CoiledTubingWithTractor",
+        "ID": "CoiledTubingWithTractor",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:CompletionStringLong",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Completion String - Long",
+        "NameAlias": [
+          {
+            "AliasName": "completion or testing"
+          }
+        ],
+        "Code": "CompletionStringLong",
+        "ID": "CompletionStringLong",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:CompletionStringShort",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Completion String - Short",
+        "NameAlias": [
+          {
+            "AliasName": "completion or testing"
+          }
+        ],
+        "Code": "CompletionStringShort",
+        "ID": "CompletionStringShort",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:CompletionStringSingle",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Completion String - Single",
+        "NameAlias": [
+          {
+            "AliasName": "completion or testing"
+          }
+        ],
+        "Code": "CompletionStringSingle",
+        "ID": "CompletionStringSingle",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:CompositeCasing",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Composite Casing",
+        "Code": "CompositeCasing",
+        "ID": "CompositeCasing",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:ConditionMud",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Condition Mud",
+        "Code": "ConditionMud",
+        "ID": "ConditionMud",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:ConductorDriven",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Conductor - driven",
+        "NameAlias": [
+          {
+            "AliasName": "tubing conveyed logging"
+          }
+        ],
+        "Code": "ConductorDriven",
+        "ID": "ConductorDriven",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:ConductorJet",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Conductor - jet",
+        "Code": "ConductorJet",
+        "ID": "ConductorJet",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:ConductorRun",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Conductor - run",
+        "Code": "ConductorRun",
+        "ID": "ConductorRun",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:Coring",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Coring",
+        "Code": "Coring",
+        "ID": "Coring",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:Drillstring",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drillstring",
+        "NameAlias": [
+          {
+            "AliasName": "drilling"
+          }
+        ],
+        "Code": "Drillstring",
+        "ID": "Drillstring",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:DirectionalDrillstring",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Directional Drillstring",
+        "NameAlias": [
+          {
+            "AliasName": "directional drilling"
+          }
+        ],
+        "Code": "DirectionalDrillstring",
+        "ID": "DirectionalDrillstring",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:DualConcentric",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dual Concentric",
+        "Code": "DualConcentric",
+        "ID": "DualConcentric",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:DualPackerWithTail",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dual Packer with Tail",
+        "Code": "DualPackerWithTail",
+        "ID": "DualPackerWithTail",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:ExpandableCasing",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Expandable Casing",
+        "Code": "ExpandableCasing",
+        "ID": "ExpandableCasing",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:ExpandableZonalInflowProfilerLiner",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Expandable Zonal Inflow Profiler Liner",
+        "Code": "ExpandableZonalInflowProfilerLiner",
+        "ID": "ExpandableZonalInflowProfilerLiner",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:Fish",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fish",
+        "Code": "Fish",
+        "ID": "Fish",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:FishingString",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fishing String",
+        "NameAlias": [
+          {
+            "AliasName": "fishing"
+          }
+        ],
+        "Code": "FishingString",
+        "ID": "FishingString",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:HoleOpening",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hole Opening ",
+        "NameAlias": [
+          {
+            "AliasName": "underreaming"
+          }
+        ],
+        "Code": "HoleOpening",
+        "ID": "HoleOpening",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:HotWaterCirculatingString",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hot Water Circulating String",
+        "Code": "HotWaterCirculatingString",
+        "ID": "HotWaterCirculatingString",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:InstrumentString",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Instrument String",
+        "Code": "InstrumentString",
+        "ID": "InstrumentString",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:IntermediateCasing",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Intermediate Casing",
+        "Code": "IntermediateCasing",
+        "ID": "IntermediateCasing",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:IntermediateLiner",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Intermediate Liner",
+        "Code": "IntermediateLiner",
+        "ID": "IntermediateLiner",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:Jetting",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Jetting",
+        "Code": "Jetting",
+        "ID": "Jetting",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:KillString",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Kill String",
+        "Code": "KillString",
+        "ID": "KillString",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:LockdownAssembly",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lockdown Assembly",
+        "Code": "LockdownAssembly",
+        "ID": "LockdownAssembly",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:MechanicalItem",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mechanical Item",
+        "Code": "MechanicalItem",
+        "ID": "MechanicalItem",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:MillString",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mill String",
+        "Code": "MillString",
+        "ID": "MillString",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:MillingString",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Milling String",
+        "NameAlias": [
+          {
+            "AliasName": "milling ; dressing ; cutting"
+          }
+        ],
+        "Code": "MillingString",
+        "ID": "MillingString",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:PackerWithTail",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Packer with Tail",
+        "Code": "PackerWithTail",
+        "ID": "PackerWithTail",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:PackerlessLinerTopPBR",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Packerless - Liner top PBR",
+        "Code": "PackerlessLinerTopPBR",
+        "ID": "PackerlessLinerTopPBR",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:ProductionCasing",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Production Casing",
+        "Code": "ProductionCasing",
+        "ID": "ProductionCasing",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:ProductionLiner",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Production Liner",
+        "Code": "ProductionLiner",
+        "ID": "ProductionLiner",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:ProductionPackerAssembly",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Production Packer Assembly",
+        "Code": "ProductionPackerAssembly",
+        "ID": "ProductionPackerAssembly",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:Riser",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Riser",
+        "Code": "Riser",
+        "ID": "Riser",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:SandScreens",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sand Screens",
+        "Code": "SandScreens",
+        "ID": "SandScreens",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:ScabLiner",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Scab Liner",
+        "Code": "ScabLiner",
+        "ID": "ScabLiner",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:SharedConductorDriven",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Shared Conductor - Driven",
+        "Code": "SharedConductorDriven",
+        "ID": "SharedConductorDriven",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:SharedConductorRun",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Shared Conductor - Run",
+        "Code": "SharedConductorRun",
+        "ID": "SharedConductorRun",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:SlottedLiner",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Slotted Liner",
+        "Code": "SlottedLiner",
+        "ID": "SlottedLiner",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:StovePipe",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stove Pipe",
+        "Code": "StovePipe",
+        "ID": "StovePipe",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:SuckerRods",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sucker Rods",
+        "Code": "SuckerRods",
+        "ID": "SuckerRods",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:SurfaceCasing",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Surface Casing",
+        "Code": "SurfaceCasing",
+        "ID": "SurfaceCasing",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:SwagedCasing",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Swaged Casing",
+        "Code": "SwagedCasing",
+        "ID": "SwagedCasing",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:TaperedString",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tapered String",
+        "Code": "TaperedString",
+        "ID": "TaperedString",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:TCPString",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TCP String",
+        "Code": "TCPString",
+        "ID": "TCPString",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:TiebackString",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tieback String",
+        "Code": "TiebackString",
+        "ID": "TiebackString",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:VelocityString",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Velocity String",
+        "Code": "VelocityString",
+        "ID": "VelocityString",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:Whipstock",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Whipstock",
+        "Code": "Whipstock",
+        "ID": "Whipstock",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:Wiper",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wiper ",
+        "NameAlias": [
+          {
+            "AliasName": "check ; reaming"
+          }
+        ],
+        "Code": "Wiper",
+        "ID": "Wiper",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularAssemblyStatusType:WirelineItem",
+      "kind": "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wireline Item",
+        "Code": "WirelineItem",
+        "ID": "WirelineItem",
+        "Source": "Workbook Authoring/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    }
+  ]
+}

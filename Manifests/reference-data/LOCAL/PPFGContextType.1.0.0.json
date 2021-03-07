@@ -1,0 +1,229 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:InterpretationPreDrill",
+      "kind": "osdu:wks:reference-data--PPFGContextType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Interpretation- PreDrill",
+        "Description": "Dataset resulting from a PreDrill Interpretation",
+        "Code": "InterpretationPreDrill",
+        "AttributionAuthority": "OSDU",
+        "ID": "InterpretationPreDrill",
+        "Source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:InterpretationPostDrill",
+      "kind": "osdu:wks:reference-data--PPFGContextType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Interpretation- PostDrill",
+        "Description": "Dataset resulting from a PostDrill Interpretation",
+        "Code": "InterpretationPostDrill",
+        "AttributionAuthority": "OSDU",
+        "ID": "InterpretationPostDrill",
+        "Source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:Measured",
+      "kind": "osdu:wks:reference-data--PPFGContextType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Measured",
+        "Description": "Dataset resulting from raw measurement on site",
+        "Code": "Measured",
+        "AttributionAuthority": "OSDU",
+        "ID": "Measured",
+        "Source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:Inferred",
+      "kind": "osdu:wks:reference-data--PPFGContextType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Inferred",
+        "Description": "Dataset deducted from a parent data",
+        "Code": "Inferred",
+        "AttributionAuthority": "OSDU",
+        "ID": "Inferred",
+        "Source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:Estimated",
+      "kind": "osdu:wks:reference-data--PPFGContextType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Estimated",
+        "Description": "Dataset built as an estimation from other datasource",
+        "Code": "Estimated",
+        "AttributionAuthority": "OSDU",
+        "ID": "Estimated",
+        "Source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:Transform",
+      "kind": "osdu:wks:reference-data--PPFGContextType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Transform",
+        "Description": "Dataset resulting from a transformation",
+        "Code": "Transform",
+        "AttributionAuthority": "OSDU",
+        "ID": "Transform",
+        "Source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:BasinModel",
+      "kind": "osdu:wks:reference-data--PPFGContextType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Basin Model",
+        "Description": "Dataset resulting from a general basin modeling",
+        "Code": "BasinModel",
+        "AttributionAuthority": "OSDU",
+        "ID": "BasinModel",
+        "Source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:RealTime",
+      "kind": "osdu:wks:reference-data--PPFGContextType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RealTime",
+        "Description": "Raw dataset resulting from a real time acquisition",
+        "Code": "RealTime",
+        "AttributionAuthority": "OSDU",
+        "ID": "RealTime",
+        "Source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    }
+  ]
+}
