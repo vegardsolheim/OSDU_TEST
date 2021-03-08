@@ -8,6 +8,7 @@ from typing import Tuple
 
 
 class EnergisticsPropertyConverter(object):
+    SAVE_PROPERTY = False
     PROPERTIES_XLSX = 'PWLS v3.0 Properties.xlsx'
     PROPERTY_KEY = 'Property GUID'
     PROPERTY_NAME = 'PWLS 3 property'
@@ -25,6 +26,8 @@ class EnergisticsPropertyConverter(object):
         self.properties_catalog = dict()
         self.__augment_properties_catalog()
         self.__add_aliases()
+        if not self.SAVE_PROPERTY:
+            return
         self.__save_to_workbook()
 
     def read_properties(self) -> Worksheet:
@@ -420,7 +423,7 @@ class MainFamiliesAndFamilies(object):
         for prp in self.properties_catalog.values():
             pn = prp.get(EnergisticsPropertyConverter.PROPERTY_NAME)
             if pn == property_name or pn == lc_prp or pn == lc_pwu:
-                pty = prp.get('PWLS 3 Property')
+                pty = prp.get(EnergisticsPropertyConverter.PROPERTY_NAME)
                 des = prp.get('Property Description')
                 p_guid = prp.get('Property GUID')
                 qty = prp.get('UnitQuantity')
@@ -433,7 +436,7 @@ class MainFamiliesAndFamilies(object):
                        '13a742f9-296e-4b96-b3af-49eb373f0f87', 'dimensionless', '1'
             if unit in u.get('memberUnit', list()):
                 dml_pty = u.get('name')
-                dml_des = u.get('description')
+                dml_des = u.get('description', 'Derived via unit from UnitQuantity.')
                 dml_dim = u.get('dimension')
                 dml_qty = u.get('name')
                 return dml_pty, dml_des, dml_guid, dml_qty, dml_dim
