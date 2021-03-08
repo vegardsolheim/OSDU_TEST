@@ -51,8 +51,6 @@ A specific marker designating the entry to (top), or exit from (bottom) the feat
 |-----|-----|-----|-----|
 | included by | [WellboreCompletion.1.0.0](../master-data/WellboreCompletion.1.0.0.md) | WellboreCompletionTopPoint | one |
 | included by | [WellboreCompletion.1.0.0](../master-data/WellboreCompletion.1.0.0.md) | WellboreCompletionBottomPoint | one |
-| included by | [WellboreIntervals.1.0.0](../work-product-component/WellboreIntervals.1.0.0.md) | WellboreIntervals.FeatureEntry.MarkerPoint | many (as array) |
-| included by | [WellboreIntervals.1.0.0](../work-product-component/WellboreIntervals.1.0.0.md) | WellboreIntervals.FeatureExit.MarkerPoint | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

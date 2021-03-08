@@ -184,7 +184,7 @@ An isolated interval in the Wellbore that functions to produce or inject fluids.
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | referred to by | [WellboreContactInterval.1.0.0](WellboreContactInterval.1.0.0.md) | WellboreCompletionID | many (as array) |
-| referred to by | [WellboreIntervals.1.0.0](../work-product-component/WellboreIntervals.1.0.0.md) | WellboreIntervals.AssociatedWellComponent.WellComponentID | many (as array) |
+| referred to by | [WellboreIntervalSet.1.0.0](../work-product-component/WellboreIntervalSet.1.0.0.md) | WellboreIntervals.AssociatedWellComponent.WellComponentID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

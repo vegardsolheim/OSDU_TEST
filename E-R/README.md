@@ -212,7 +212,7 @@
 * [TubularUmbilical.1.0.0](work-product-component/TubularUmbilical.1.0.0.md)
 * [VelocityModeling.1.0.0](work-product-component/VelocityModeling.1.0.0.md)
 * [WellLog.1.0.0](work-product-component/WellLog.1.0.0.md)
-* [WellboreIntervals.1.0.0](work-product-component/WellboreIntervals.1.0.0.md)
+* [WellboreIntervalSet.1.0.0](work-product-component/WellboreIntervalSet.1.0.0.md)
 * [WellboreMarkerSet.1.0.0](work-product-component/WellboreMarkerSet.1.0.0.md)
 * [WellboreTrajectory.1.0.0](work-product-component/WellboreTrajectory.1.0.0.md)
 ## "work-product" Schemas

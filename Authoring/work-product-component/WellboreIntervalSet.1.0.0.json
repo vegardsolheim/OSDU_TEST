@@ -1,9 +1,9 @@
 {
   "x-osdu-review-status": "NOT APPROVED!",
-  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreIntervals.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreIntervalSet.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "WellboreIntervalSet",
-  "description": "This work product component is meant to display an array of ranges within a Wellbore that intersects different stratigraphic intervals (i.e. Formation, a Reservoir, a Zone, a Reservoir-Zone or other defined stratigraphic unit.) Wellbore Intersections are derivatives of Markers and other Wellbore Construction data types.",
+  "description": "This work product component is meant to display an array of ranges within a Wellbore that intersects different stratigraphic intervals (i.e. Formation, a Reservoir, a Zone, a Reservoir-Zone or other defined stratigraphic unit.) Wellbore Intervals are derivatives of Markers and other Wellbore Construction data types.",
   "type": "object",
   "allOf": [
     {
@@ -18,7 +18,7 @@
         "WellboreID": {
           "type": "string",
           "title": "Wellbore",
-          "description": "The Wellbore for which the Wellbore Intersections have been interpreted.",
+          "description": "The Wellbore for which the Wellbore Intervals have been interpreted.",
           "x-osdu-attribution-authority": "OSDU",
           "x-osdu-attribution-revision": "evergreen",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
@@ -26,15 +26,22 @@
         "VerticalMeasurementID": {
           "type": "string",
           "title": "VerticalMeasurementID",
-          "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all marker depths of the wellbore intersections set array.",
+          "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all marker depths of the wellbore Intervals set array.",
           "x-osdu-attribution-authority": "OSDU",
           "x-osdu-attribution-revision": "evergreen",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
+        "WellboreIntervalSetType": {
+          "type": "string",
+          "title": "WellboreIntervalType",
+          "description": "Either Stratigraphic or Fluid Intervals",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-revision": "evergreen"
+        },
         "WellboreIntervals": {
           "type": "array",
           "title": "WellboreIntervals",
-          "description": "This represents a set of Wellbore Intersections associated with the Wellbore",
+          "description": "This represents a set of Wellbore Intervals associated with the Wellbore",
           "items": {
             "type": "object",
             "title": "WellboreIntervals",
@@ -43,7 +50,7 @@
               "SequenceNumber": {
                 "type": "integer",
                 "title": "SequenceNumber",
-                "description": "The sequential number assigned to a Wellbore Intersection in the order it is recorded in the Wellbore.",
+                "description": "The sequential number assigned to a Wellbore Interval in the order it is recorded in the Wellbore.",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "Evergreen"
@@ -59,7 +66,7 @@
               "AssociatedWellComponent": {
                 "type": "array",
                 "title": "AssociatedWellComponent",
-                "description": "An array of Well Master components associated with this WellboreInterval. This is intended for associations with WellboreCompletion, WellheadStream, and WellReportingStream.",
+                "description": "An array of Well Master components associated with this WellboreInterval. This is intended for associations with WellboreCompletion, WellboreContactInterval, WellheadStream, and WellReportingStream",
                 "x-osdu-skip-indexing": true,
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The Open Group",
@@ -71,7 +78,7 @@
                     "WellComponentType": {
                       "type": "string",
                       "title": "Well Component Type",
-                      "description": "This represents the type of Well Component (ex: WellboreCompletion, WellheadStream) that is related to the WellboreInterval.",
+                      "description": "This represents the type of Well Component (ex: WellboreCompletion, WellheadStream) that is related to the WellboreInterval. This is intended for associations with WellboreCompletion, WellboreContactInterval, WellheadStream, and WellReportingStream.",
                       "x-osdu-attribution-authority": "The Open Group",
                       "x-osdu-attribution-publication": "The OSDU Data Platform",
                       "x-osdu-attribution-revision": "Evergreen"
@@ -79,7 +86,7 @@
                     "WellComponentID": {
                       "type": "string",
                       "title": "Well Component ID",
-                      "description": "This is the associated id of the Well Component, either WellboreCompletion or WellheadStream.",
+                      "description": "This is the associated ID of the Well Component.",
                       "x-osdu-attribution-authority": "The Open Group",
                       "x-osdu-attribution-publication": "The OSDU Data Platform",
                       "x-osdu-attribution-revision": "Evergreen",
@@ -92,67 +99,45 @@
                   ]
                 }
               },
-              "FeatureEntry": {
-                "type": "object",
+              "FeatureEntryMD": {
+                "type": "number",
                 "title": "Feature Entry",
-                "description": "The measured depth along the Wellbore to the top/start point (closest to the WELL ORIGIN) of the Wellbore Intersection.",
+                "description": "The measured depth along the Wellbore to the top/start point (closest to the WELL ORIGIN) of the Wellbore Interval.",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
-                "x-osdu-attribution-revision": "Evergreen",
-                "properties": {
-                  "MarkerName": {
-                    "type": "string",
-                    "title": "Marker Name",
-                    "description": "This is the name of the associated Marker.",
-                    "x-osdu-attribution-authority": "The Open Group",
-                    "x-osdu-attribution-publication": "The OSDU Data Platform",
-                    "x-osdu-attribution-revision": "Evergreen"
-                  },
-                  "MarkerPoint": {
-                    "$ref": "../abstract/AbstractPoint.1.0.0.json",
-                    "title": "Marker Point",
-                    "description": "This is the location of the marker through an abstract spatial location.",
-                    "x-osdu-attribution-authority": "The Open Group",
-                    "x-osdu-attribution-publication": "The OSDU Data Platform",
-                    "x-osdu-attribution-revision": "Evergreen"
-                  }
-                },
-                "required": [
-                  "MarkerName"
-                ]
+                "x-osdu-attribution-revision": "Evergreen"
               },
-              "FeatureExit": {
-                "type": "object",
+              "FeatureExitMD": {
+                "type": "number",
                 "title": "Feature Exit",
-                "description": "The measured depth along the Wellbore to the bottom/end point (furthest from the WELL ORIGIN) of the Wellbore Intersection.",
+                "description": "The measured depth along the Wellbore to the bottom/end point (furthest from the WELL ORIGIN) of the Wellbore Interval.",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
-                "x-osdu-attribution-revision": "Evergreen",
-                "properties": {
-                  "MarkerName": {
-                    "type": "string",
-                    "title": "Marker Name",
-                    "description": "This is the name of the associated Marker.",
-                    "x-osdu-attribution-authority": "The Open Group",
-                    "x-osdu-attribution-publication": "The OSDU Data Platform",
-                    "x-osdu-attribution-revision": "Evergreen"
-                  },
-                  "MarkerPoint": {
-                    "$ref": "../abstract/AbstractPoint.1.0.0.json",
-                    "title": "Marker Point",
-                    "description": "This is the location of the marker through an abstract spatial location.",
-                    "x-osdu-attribution-authority": "The Open Group",
-                    "x-osdu-attribution-publication": "The OSDU Data Platform",
-                    "x-osdu-attribution-revision": "Evergreen"
-                  }
-                },
-                "required": [
-                  "MarkerName"
-                ]
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "TopMarkerName": {
+                "type": "string",
+                "title": "Marker",
+                "description": "This is the name of the associated Marker.",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "BottomMarkerName": {
+                "type": "string",
+                "title": "Marker",
+                "description": "This is the name of the associated Marker.",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
               }
             },
             "required": [
-              "FeatureName"
+              "FeatureName",
+              "TopMarkerName",
+              "BottomMarkerName"
             ]
           }
         }
