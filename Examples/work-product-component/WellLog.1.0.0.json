@@ -318,8 +318,8 @@
         "Mnemonic": "Example Mnemonic",
         "LogCurveTypeID": "namespace:reference-data--LogCurveType:SomeUniqueLogCurveTypeID:",
         "LogCurveBusinessValueID": "namespace:reference-data--LogCurveBusinessValue:High:",
-        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:SomeUniqueLogCurveMainFamilyID:",
-        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:SomeUniqueLogCurveFamilyID:"
+        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Acoustic:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Acoustic%20Amplitude:"
       }
     ],
     "ExtensionProperties": {}

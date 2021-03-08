@@ -15,12 +15,12 @@ skinparam class {
     BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
-package "WellboreIntervals.1.0.0 Entity" <<rectangle>>
+package "WellboreIntervalSet.1.0.0 Entity" <<rectangle>>
 {
 abstract class "Abstraction of WorkProductComponent" <<WorkProductComponent>>
-"Abstraction of WorkProductComponent" <|-- "WellboreIntervals"
-class "WellboreIntervals" <<work-product-component>>
-   note top of "WellboreIntervals" : Class evaluated\nin this E-R diagram
+"Abstraction of WorkProductComponent" <|-- "WellboreIntervalSet"
+class "WellboreIntervalSet" <<work-product-component>>
+   note top of "WellboreIntervalSet" : Class evaluated\nin this E-R diagram
    abstract class "AbstractWPCGroupType" <<abstract>>
    class "dataset/AnyObject" <<dataset>>
    "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets"
@@ -106,16 +106,10 @@ class "WellboreIntervals" <<work-product-component>>
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts"
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
-   abstract class "AbstractPoint" <<abstract>>
-   abstract class "AbstractSpatialLocation" <<abstract>>
-   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
-   abstract class "AbstractFeatureCollection" <<abstract>>
-   "AbstractPoint" *-- "1" "AbstractSpatialLocation" : "GeographicPointLocation"
-   "AbstractPoint" *-- "1" "AbstractSpatialLocation" : "ProjectedPointLocation"
-   "WellboreIntervals" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "WellboreIntervals" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "WellboreIntervalSet" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "WellboreIntervalSet" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "Wellbore" <<master-data>>
-   "WellboreIntervals" --> "1" "Wellbore" : "WellboreID"
+   "WellboreIntervalSet" --> "1" "Wellbore" : "WellboreID"
    "Wellbore" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractFacility" <<abstract>>
    "Wellbore" *-- "1" "AbstractFacility" : "allOf"
@@ -166,23 +160,24 @@ class "WellboreIntervals" <<work-product-component>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
-   "WellboreIntervals" --> "1" "Wellbore" : "VerticalMeasurementID"
+   "WellboreIntervalSet" --> "1" "Wellbore" : "VerticalMeasurementID"
    class "WellboreCompletion" <<master-data>>
-   "WellboreIntervals" --> "*" "WellboreCompletion" : "WellboreIntervals.AssociatedWellComponent.WellComponentID"
+   "WellboreIntervalSet" --> "*" "WellboreCompletion" : "WellboreIntervals.AssociatedWellComponent.WellComponentID"
    "WellboreCompletion" *-- "1" "AbstractMaster" : "allOf"
    "WellboreCompletion" *-- "1" "AbstractFacility" : "allOf"
    "WellboreCompletion" --> "1" "Wellbore" : "WellboreCompletionID"
    "WellboreCompletion" --> "1" "Wellbore" : "WellboreID"
    "WellboreCompletion" --> "1" "Wellbore" : "VerticalMeasurementID"
+   abstract class "AbstractPoint" <<abstract>>
    "WellboreCompletion" *-- "1" "AbstractPoint" : "WellboreCompletionTopPoint"
+   "AbstractPoint" *-- "1" "AbstractSpatialLocation" : "GeographicPointLocation"
+   "AbstractPoint" *-- "1" "AbstractSpatialLocation" : "ProjectedPointLocation"
    "WellboreCompletion" *-- "1" "AbstractPoint" : "WellboreCompletionBottomPoint"
    class "WellheadStream" <<master-data>>
-   "WellboreIntervals" --> "*" "WellheadStream" : "WellboreIntervals.AssociatedWellComponent.WellComponentID"
+   "WellboreIntervalSet" --> "*" "WellheadStream" : "WellboreIntervals.AssociatedWellComponent.WellComponentID"
    "WellheadStream" *-- "1" "AbstractMaster" : "allOf"
    "WellheadStream" *-- "1" "AbstractFacility" : "allOf"
    "WellheadStream" --> "1" "Well" : "WellID"
-   "WellboreIntervals" *-- "*" "AbstractPoint" : "WellboreIntervals.FeatureEntry.MarkerPoint"
-   "WellboreIntervals" *-- "*" "AbstractPoint" : "WellboreIntervals.FeatureExit.MarkerPoint"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>
