@@ -4,6 +4,7 @@ import json
 from openpyxl.worksheet.worksheet import Worksheet
 from openpyxl.utils.cell import coordinate_from_string
 import urllib
+from typing import Tuple
 
 
 class EnergisticsPropertyConverter(object):
@@ -21,19 +22,18 @@ class EnergisticsPropertyConverter(object):
         self.date = '2021-02-25T12:00:00Z'
         self.uom = UnitOfMeasure()
         self.properties = Catalog(self.ws_property, self.PROPERTY_KEY)
-        properties_catalog = dict()
-        self.__augment_properties_catalog(properties_catalog)
-        self.__add_aliases(properties_catalog)
-        self.__save_to_workbook(properties_catalog)
+        self.properties_catalog = dict()
+        self.__augment_properties_catalog()
+        self.__add_aliases()
+        self.__save_to_workbook()
 
     def read_properties(self) -> Worksheet:
         path = os.path.join(os.path.dirname(__file__), self.PROPERTIES_XLSX)
         wb = openpyxl.load_workbook(filename=path, data_only=True)
         return wb['Properties']
 
-    @staticmethod
-    def __add_aliases(properties_catalog):
-        for key, prp in properties_catalog.items():
+    def __add_aliases(self):
+        for key, prp in self.properties_catalog.items():
             nam = prp.get('Name')
             ana = list()
             ata = list()
@@ -49,29 +49,29 @@ class EnergisticsPropertyConverter(object):
             prp['AliasNameTypeID_1'] = '|'.join(ata)
             prp['DefinitionOrganisationID_1'] = '|'.join(doa)
 
-    def __augment_properties_catalog(self, properties_catalog):
+    def __augment_properties_catalog(self):
         n = 0
         all_n = len(self.properties.catalog_items)
         for key, catalog_item in self.properties.catalog_items.items():
             if key is not None:
-                one_property = properties_catalog.get(key, dict())
+                one_property = self.properties_catalog.get(key, dict())
                 self.__set_initial_record(one_property, catalog_item)
                 self.__augment_unit_quantity(one_property)
                 if 'UnitQuantity' in one_property:
                     n += 1
-                properties_catalog[key] = one_property
+                self.properties_catalog[key] = one_property
         last_n = 0
         print('Populated {} out of {} records with unit quantity information.'.format(n, all_n))
         while last_n < n != all_n:
             last_n = n
-            n = self.__scan_parents_for_unit_quantity(properties_catalog)
+            n = self.__scan_parents_for_unit_quantity()
             print('Populated {} out of {} records with unit quantity information.'.format(n, all_n))
 
-    def __scan_parents_for_unit_quantity(self, properties_catalog):
+    def __scan_parents_for_unit_quantity(self):
         n = 0
-        for one_property in properties_catalog.values():
+        for one_property in self.properties_catalog.values():
             if isinstance(one_property, dict) and 'UnitQuantity' not in one_property:
-                parent = self.__search_record_by_parent(properties_catalog, one_property)
+                parent = self.__search_record_by_parent(one_property)
                 if parent:
                     one_property['UnitQuantity'] = parent.get('UnitQuantity')
             if 'UnitQuantity' in one_property:
@@ -82,7 +82,7 @@ class EnergisticsPropertyConverter(object):
     def __no_unit_exceptions() -> list:
         return ['address']
 
-    def __search_record_by_parent(self, properties_catalog: dict, one_property: dict):
+    def __search_record_by_parent(self, one_property: dict):
         parent = one_property.get(self.PARENT)
         name = one_property.get(self.PROPERTY_NAME)
         if parent == 'property' and name in self.__no_unit_exceptions():  # unreliable root
@@ -94,7 +94,7 @@ class EnergisticsPropertyConverter(object):
             self.__fill_qty(one_property, qty)
             return None
 
-        for item in properties_catalog.values():
+        for item in self.properties_catalog.values():
             if isinstance(item, dict) and item.get(self.PARENT) == parent:
                 return item
         return None
@@ -134,14 +134,13 @@ class EnergisticsPropertyConverter(object):
             for k, v in catalog_item[0].record.items():
                 one_property[k] = v
 
-    def __save_to_workbook(self, properties_catalog: dict):
-        file_path = os.path.abspath(__file__)
-        root = os.path.dirname(os.path.dirname(os.path.dirname(file_path)))
+    def __save_to_workbook(self):
+        root = Utility.get_authoring_root()
         target = os.path.join(root, 'Authoring', 'PropertyType.1.0.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['PropertyType']
-            self.__populate_worksheet(ws, properties_catalog)
+            self.__populate_worksheet(ws, self.properties_catalog)
             try:
                 wb.save(target)
             except PermissionError:
@@ -160,7 +159,7 @@ class EnergisticsPropertyConverter(object):
                      'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1',
                      'Property GUID': 'ID',
                      'Parent Property GUID': 'ParentPropertyTypeID',
-                     'Description': 'Description',
+                     'Property Description': 'Description',
                      'UnitQuantity': 'UnitQuantityID'
                      }
         fixed = {
@@ -214,7 +213,7 @@ class UnitQuantity(object):
         file_path = os.path.abspath(__file__)
         root = os.path.dirname(os.path.dirname(os.path.dirname(file_path)))
         path = os.path.join(root, 'Manifests', 'reference-data', 'OPEN', 'UnitQuantity.1.0.0.json')
-        manifest = UnitOfMeasure.load_json(path)
+        manifest = Utility.load_json(path)
         self.unit_quantities = dict()
         for uq in manifest.get('ReferenceData'):
             uq_id = uq.get('id')
@@ -230,7 +229,7 @@ class UnitOfMeasure(object):
     UOM = 'EnergisticsUoM.json'
 
     def __init__(self):
-        self.energistics_uom = self.load_json(self.UOM)
+        self.energistics_uom = Utility.load_json(self.UOM)
         self.look_up = dict()
         for dim in self.energistics_uom['uomDictionary']['unitDimensionSet']['unitDimension']:
             name = dim['dimension']
@@ -245,6 +244,11 @@ class UnitOfMeasure(object):
                 n = name.replace('(', '').replace(')', '')
                 self.look_up[n] = {'name': name, 'dimension': dm}
 
+
+class Utility(object):
+    def __init__(self):
+        pass  # nothing to do here
+
     @staticmethod
     def load_json(path):
         """Load a JSON file given as path"""
@@ -256,34 +260,47 @@ class UnitOfMeasure(object):
             print('Error loading JSON {}: {}.'.format(path, str(err)))
             exit(-1)
 
+    @staticmethod
+    def get_authoring_root() -> str:
+        file_path = os.path.abspath(__file__)
+        root = os.path.dirname(os.path.dirname(os.path.dirname(file_path)))
+        return root
+
+
 
 class Catalog(object):
     def __init__(self, work_sheet: Worksheet, key: str):
         self.ws = work_sheet
         self.catalog_item_records = list()
         self.catalog_items = dict()
-        freeze_row = coordinate_from_string(self.ws.freeze_panes)[1]
-        past_header = False
-        look_up = dict()
+        self.freeze_row = coordinate_from_string(self.ws.freeze_panes)[1]
+        self.past_header = False
+        self.look_up = dict()
         for i, row in enumerate(self.ws):
             record = dict()
             for cell in row:
-                if cell.value is not None:
-                    value = cell.value
-                    past_header = past_header or cell.row >= freeze_row
-                    if not past_header:
-                        look_up[value] = cell.column
-                        look_up[cell.column] = value
-                    else:
-                        record[look_up[cell.column]] = cell.value
-                elif past_header and cell.value is not None:
-                    record[look_up[cell.column]] = cell.value
-            if past_header:
-                item = CatalogItem(record, key)
-                self.catalog_item_records.append(item)
-                cs = self.catalog_items.get(item.get_key(), list())
-                cs.append(item)
-                self.catalog_items[item.get_key()] = cs
+                self.__process_header_or_record_cell(cell, record)
+            if self.past_header:
+                self.__add_record_to_catalog(key, record)
+
+    def __process_header_or_record_cell(self, cell, record):
+        if cell.value is not None:
+            value = cell.value
+            self.past_header = self.past_header or cell.row >= self.freeze_row
+            if not self.past_header:
+                self.look_up[value] = cell.column
+                self.look_up[cell.column] = value
+            else:
+                record[self.look_up[cell.column]] = cell.value
+        elif self.past_header and cell.value is not None:
+            record[self.look_up[cell.column]] = cell.value
+
+    def __add_record_to_catalog(self, key, record):
+        item = CatalogItem(record, key)
+        self.catalog_item_records.append(item)
+        cs = self.catalog_items.get(item.get_key(), list())
+        cs.append(item)
+        self.catalog_items[item.get_key()] = cs
 
 
 class CatalogItem(object):
@@ -295,5 +312,81 @@ class CatalogItem(object):
         return self.record.get(self.__key, 'None')
 
 
+class MainFamiliesAndFamilies(object):
+    F_TO_MF = 'family_to_main_family_catalog.json'
+
+    def __init__(self, properties: EnergisticsPropertyConverter):
+        self.properties_catalog = properties.properties_catalog
+        self.uom_dictionary = properties.uom.energistics_uom.get('uomDictionary')
+        self.main_families = dict()
+        self.families = dict()
+        raw_catalog = Utility.load_json(self.F_TO_MF)
+        log_infos = raw_catalog.get('LogFiles', dict()).get('loginfo')
+        if log_infos:
+            for item in log_infos:
+                self.__process_one_family(item)
+        print('Done')
+
+    def __process_one_family(self, main_family_to_family: dict):
+        fmt = '{} PropertyType: {} UnitQuantity: {}; Dimension: {}; PropertyTypeID {}'
+        main_family = main_family_to_family.get('MainFamily')
+        family = main_family_to_family.get('Family')
+        if isinstance(main_family, str)  and isinstance(family, str):
+            mf = self.main_families.get(main_family, dict())
+            measurement = main_family_to_family.get('Measurement')
+            unit = main_family_to_family.get('Unit')
+            mf['Members'] = mf.get('Families', list())
+            mf['Members'].append(family)
+            mf['Name'] = main_family
+            mf['Description'] = 'This Main Family contains ' + ','.join(mf['Members'])
+            self.main_families[main_family] = mf
+            pty, des, p_guid, qty, dim = self.__look_up_unit_property_and_unit_quantity(measurement, unit)
+            if pty == '' and qty == '':
+                return  # give up
+            fam = dict()
+            fam['Name'] = family
+            fam['Description'] = fmt.format(des, pty, qty, dim, p_guid)
+            if self.families.get(family) is not None:
+                print('Non-Unique family {}'.format(family))
+            self.families[family] = fam
+
+    def __look_up_unit_property_and_unit_quantity(self, property_name: str, unit: str) -> Tuple[str, str, str, str, str]:
+        dml_pty = ''
+        dml_des = ''
+        dml_guid = ''
+        dml_qty = ''
+        dml_dim = ''
+        lc_prp = property_name.lower()
+        lc_pwu = lc_prp.replace('_', ' ')
+        for prp in self.properties_catalog.values():
+            pn = prp.get(EnergisticsPropertyConverter.PROPERTY_NAME)
+            if pn == property_name or pn == lc_prp or pn == lc_pwu:
+                pty = prp.get('PWLS 3 Property')
+                des = prp.get('Property Description')
+                p_guid = prp.get('Property GUID')
+                qty = prp.get('UnitQuantity')
+                dim = prp.get('Property Dimension')
+                return pty, des, p_guid, qty, dim
+        # try via unit
+        for u in self.uom_dictionary.get('quantityClassSet', dict()).get('quantityClass'):
+            if unit in u.get('memberUnit', list()):
+                dml_pty = u.get('name')
+                dml_des = u.get('description')
+                dml_dim = u.get('dimension')
+                dml_qty = u.get('name')
+                return dml_pty, dml_des, dml_guid, dml_qty, dml_dim
+        for u in self.uom_dictionary.get('unitSet', dict()).get('unit'):
+            if u.get('symbol', '') == unit:
+                dml_dim = u.get('dimension', '1')
+                dml_pty = dml_dim
+                dml_qty = dml_dim
+                dml_guid = ''
+                dml_des = u.get('description')
+                return dml_pty, dml_des, dml_guid, dml_qty, dml_dim
+        print('Property {} - no association; unit {}'.format(property_name, unit))
+        return dml_pty, dml_des, dml_guid, dml_qty, dml_dim
+
+
 if __name__ == '__main__':
-    EnergisticsPropertyConverter()
+    pc = EnergisticsPropertyConverter()
+    MainFamiliesAndFamilies(pc)
