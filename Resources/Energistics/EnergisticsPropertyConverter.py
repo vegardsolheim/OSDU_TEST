@@ -14,12 +14,12 @@ class EnergisticsPropertyConverter(object):
     PARENT = 'Parent PWLS 3 Property'
     PRIMARY_QTY_CLASS = 'Primary QuantityClass'
     SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
+    DATE = '2021-02-25T12:00:00Z'
 
     def __init__(self):
         self.unit_quantity_look_up = UnitQuantity().unit_quantities
         self.ws_property = self.read_properties()
         self.title = self.ws_property.cell(row=1, column=1).value
-        self.date = '2021-02-25T12:00:00Z'
         self.uom = UnitOfMeasure()
         self.properties = Catalog(self.ws_property, self.PROPERTY_KEY)
         self.properties_catalog = dict()
@@ -135,22 +135,6 @@ class EnergisticsPropertyConverter(object):
                 one_property[k] = v
 
     def __save_to_workbook(self):
-        root = Utility.get_authoring_root()
-        target = os.path.join(root, 'Authoring', 'PropertyType.1.0.0.xlsx')
-        if os.path.exists(target):
-            wb = openpyxl.load_workbook(filename=target, data_only=True)
-            ws = wb['PropertyType']
-            self.__populate_worksheet(ws, self.properties_catalog)
-            try:
-                wb.save(target)
-            except PermissionError:
-                print('Error: no permission to write {} - file opened in Excel?'.format(target))
-
-    def __populate_worksheet(self, ws: Worksheet, catalog: dict):
-        #  ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1', 'EffectiveDateTime_1',
-        #   'TerminationDateTime_1', 'ID', 'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication',
-        #   'Revision', ParentName	ParentPropertyTypeID	UnitQuantityID 'Action', 'Comment',
-        #   '(COMPANY: insert comment)', 'State']
         translate = {'PWLS 3 property': 'Name',
                      self.PARENT: 'ParentName',
                      'Source': 'Publication',
@@ -164,15 +148,37 @@ class EnergisticsPropertyConverter(object):
                      }
         fixed = {
             'Authority': 'Energistics PWLS-3',
-            'Revision': self.date
+            'Revision': EnergisticsPropertyConverter.DATE
         }
-        look_up = self.__get_workbook_look_up(ws)
+        root = Utility.get_authoring_root()
+        target = os.path.join(root, 'Authoring', 'PropertyType.1.0.0.xlsx')
+        if os.path.exists(target):
+            wb = openpyxl.load_workbook(filename=target, data_only=True)
+            ws = wb['PropertyType']
+            ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.properties_catalog)
+            try:
+                wb.save(target)
+            except PermissionError:
+                print('Error: no permission to write {} - file opened in Excel?'.format(target))
+
+
+class ReferenceDataWorkBook(object):
+    def __init__(self):
+        pass  # all static here
+
+    @staticmethod
+    def populate_worksheet(ws: Worksheet, translate: dict, fixed: dict, catalog: dict):
+        #  ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1', 'EffectiveDateTime_1',
+        #   'TerminationDateTime_1', 'ID', 'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication',
+        #   'Revision', ParentName	ParentPropertyTypeID	UnitQuantityID 'Action', 'Comment',
+        #   '(COMPANY: insert comment)', 'State']
+        look_up = ReferenceDataWorkBook.__get_workbook_look_up(ws)
         row = 2
         for code, item in catalog.items():
             for k, v in item.items():
                 key = translate.get(k, '')
                 column = look_up.get(key)
-                final_value = self.__handle_relationships(key, v)
+                final_value = ReferenceDataWorkBook.__handle_relationships(key, v)
                 if column is not None:
                     ws.cell(row, column, final_value)
             for k, v in fixed.items():
@@ -181,16 +187,18 @@ class EnergisticsPropertyConverter(object):
                     ws.cell(row, column, v)
             row += 1
 
-    def __handle_relationships(self, column_name: str, raw_value: str) -> str:
-
+    @staticmethod
+    def __handle_relationships(column_name: str, raw_value: str) -> str:
         if column_name == 'ParentPropertyTypeID':
-            value = '{}:reference-data--PropertyType:{}:'.format(self.SRN_NAMESPACE_PREFIX, raw_value)
+            value = '{}:reference-data--PropertyType:{}:'.format(EnergisticsPropertyConverter.SRN_NAMESPACE_PREFIX,
+                                                                 raw_value)
         elif column_name == 'UnitQuantityID':
             if raw_value is None:
                 value = 'non-dimensional'
             else:
                 value = urllib.parse.quote(raw_value)
-            value = '{}:reference-data--UnitQuantity:{}:'.format(self.SRN_NAMESPACE_PREFIX, value)
+            value = '{}:reference-data--UnitQuantity:{}:'.format(EnergisticsPropertyConverter.SRN_NAMESPACE_PREFIX,
+                                                                 value)
         else:
             value = raw_value
         return value
@@ -267,7 +275,6 @@ class Utility(object):
         return root
 
 
-
 class Catalog(object):
     def __init__(self, work_sheet: Worksheet, key: str):
         self.ws = work_sheet
@@ -325,20 +332,71 @@ class MainFamiliesAndFamilies(object):
         if log_infos:
             for item in log_infos:
                 self.__process_one_family(item)
+        self.__make_main_family_workbook()
+        self.__make_family_workbook()
         print('Done')
 
+    def __make_main_family_workbook(self):
+        translate = {'Name': 'Name',
+                     'Description': 'Description',
+                     'Code': 'Code',
+                     'Source': 'Publication',
+                     'AliasName_1': 'AliasName_1',
+                     'AliasNameTypeID_1': 'AliasNameTypeID_1',
+                     'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1'
+                     }
+        fixed = {
+            'Authority': 'OSDU, Schlumberger',
+            'Revision': '2021-03-05T12:00:00Z'
+        }
+        root = Utility.get_authoring_root()
+        target = os.path.join(root, 'Authoring', 'LogCurveMainFamily.1.0.0.xlsx')
+        if os.path.exists(target):
+            wb = openpyxl.load_workbook(filename=target, data_only=True)
+            ws = wb['LogCurveMainFamily']
+            ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.main_families)
+            try:
+                wb.save(target)
+            except PermissionError:
+                print('Error: no permission to write {} - file opened in Excel?'.format(target))
+
+    def __make_family_workbook(self):
+        translate = {'Name': 'Name',
+                     'Description': 'Description',
+                     'Code': 'Code',
+                     'Source': 'Publication',
+                     'AliasName_1': 'AliasName_1',
+                     'AliasNameTypeID_1': 'AliasNameTypeID_1',
+                     'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1'
+                     }
+        fixed = {
+            'Authority': 'OSDU, Schlumberger',
+            'Revision': '2021-03-05T12:00:00Z'
+        }
+        root = Utility.get_authoring_root()
+        target = os.path.join(root, 'Authoring', 'LogCurveFamily.1.0.0.xlsx')
+        if os.path.exists(target):
+            wb = openpyxl.load_workbook(filename=target, data_only=True)
+            ws = wb['LogCurveFamily']
+            ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.families)
+            try:
+                wb.save(target)
+            except PermissionError:
+                print('Error: no permission to write {} - file opened in Excel?'.format(target))
+
     def __process_one_family(self, main_family_to_family: dict):
-        fmt = '{} PropertyType: {} UnitQuantity: {}; Dimension: {}; PropertyTypeID {}'
+        fmt = '{} PropertyType: {} UnitQuantity: {}; Dimension: {}; PropertyTypeID: {}'
         main_family = main_family_to_family.get('MainFamily')
         family = main_family_to_family.get('Family')
-        if isinstance(main_family, str)  and isinstance(family, str):
+        if isinstance(main_family, str) and isinstance(family, str):
             mf = self.main_families.get(main_family, dict())
             measurement = main_family_to_family.get('Measurement')
             unit = main_family_to_family.get('Unit')
-            mf['Members'] = mf.get('Families', list())
+            mf['Members'] = mf.get('Members', list())
             mf['Members'].append(family)
             mf['Name'] = main_family
-            mf['Description'] = 'This Main Family contains ' + ','.join(mf['Members'])
+            mf['Code'] = main_family.replace(' ', '')
+            mf['Description'] = 'This Main Family contains ' + ', '.join(mf['Members'])
             self.main_families[main_family] = mf
             pty, des, p_guid, qty, dim = self.__look_up_unit_property_and_unit_quantity(measurement, unit)
             if pty == '' and qty == '':
@@ -350,7 +408,8 @@ class MainFamiliesAndFamilies(object):
                 print('Non-Unique family {}'.format(family))
             self.families[family] = fam
 
-    def __look_up_unit_property_and_unit_quantity(self, property_name: str, unit: str) -> Tuple[str, str, str, str, str]:
+    def __look_up_unit_property_and_unit_quantity(self, property_name: str, unit: str) -> Tuple[
+        str, str, str, str, str]:
         dml_pty = ''
         dml_des = ''
         dml_guid = ''
@@ -369,6 +428,9 @@ class MainFamiliesAndFamilies(object):
                 return pty, des, p_guid, qty, dim
         # try via unit
         for u in self.uom_dictionary.get('quantityClassSet', dict()).get('quantityClass'):
+            if unit == '%':
+                return 'dimensionless', 'A dimensionless quantity is the ratio of two alike dimensional quantities.', \
+                       '13a742f9-296e-4b96-b3af-49eb373f0f87', 'dimensionless', '1'
             if unit in u.get('memberUnit', list()):
                 dml_pty = u.get('name')
                 dml_des = u.get('description')
