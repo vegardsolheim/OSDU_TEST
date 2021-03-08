@@ -678,7 +678,17 @@ class ExampleGenerator(object):
                 return
             self.__generate_recursive_example(example, key, schema_fragment, val)
 
+    @staticmethod
+    def __is_deprecated(schema_fragment) -> bool:
+        if isinstance(schema_fragment, dict):
+            description = schema_fragment.get(Constants.DESCRIPTION)
+            if description is not None and description.startswith('DEPRECATED'):
+                return True
+        return False
+
     def __generate_recursive_example(self, example: dict, key: str, schema_fragment, val):
+        if self.__is_deprecated(schema_fragment):
+            return
         if 'allOf' in schema_fragment or 'oneOf' in schema_fragment or 'anyOf' in schema_fragment:
             self.__generate_all_any_one_of(example, key, schema_fragment)
         elif 'const' in schema_fragment:

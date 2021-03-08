@@ -11,7 +11,7 @@
     "FileSource": {
       "type": "string",
       "title": "File Source",
-      "description": "The location of the file. It can be a relative path. The actual access is provided via the File Service. This property is required.",
+      "description": "The location of the file. It can be a relative path. The actual access is provided via the File Service. When used in context of a FileCollection (dataset--FileCollection*) FileSource is a relative path from the FileCollectionPath. It can be used by consumers to pull an individual file if they so choose by concatenating the FileCollectionPath with the FileSource. This property is required.",
       "example": "s3://default_bucket/r1/data/provided/documents/1000.witsml"
     },
     "PreloadFilePath": {
