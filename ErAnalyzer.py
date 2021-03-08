@@ -537,6 +537,9 @@ class Report(object):
         self.suppressed_items = suppressed_items
         self.entity = entity
         self.definitions = None
+        self.is_deprecated = False
+        self.is_deprecated_prefix = 'None'
+        self.description_in_context = None
         all_properties = list()
         path = Utility.get_generated_path(entity)
         self.md_path = self.make_md_path(path)
@@ -630,6 +633,8 @@ class Report(object):
         lines.append('This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.')
         lines.append('The documentation of the `PropertyBlock` object will appear in _italic_.')
         lines.append(' ')
+        lines.append('DEPRECATED properties or sub-structures are marked with ~~strike through text~~.')
+        lines.append(' ')
         lines.append('Arrays are indicated in "Cumulative Name" by `[]`.')
         lines.append(' ')
         lines.append('In some places the schema uses the `oneOf` JSON schema keyword. The array '
@@ -705,8 +710,8 @@ class Report(object):
 
     @staticmethod
     def __data_block_begins(prev_cum_id: str, current_cum_id: str) -> bool:
-        p = prev_cum_id.replace('_', '', 1)
-        c = current_cum_id.replace('_', '', 1)
+        p = prev_cum_id.replace('_', '', 1).replace('~~', '')
+        c = current_cum_id.replace('_', '', 1).replace('~~', '')
         return not p.startswith(Constants.SYS_DATA) and c.startswith(Constants.SYS_DATA)
 
     @staticmethod
@@ -773,8 +778,14 @@ class Report(object):
             if 'properties' in schema:
                 self.__process_schema_properties(all_properties, cumulative_name, parent_type, schema)
             elif Constants.TYPE in schema or 'const' in schema:
+                self.description_in_context = schema.get(Constants.DESCRIPTION, '')
+                if 'DEPRECATED' in self.description_in_context:
+                    self.is_deprecated = cumulative_name
+                    self.is_deprecated_prefix = cumulative_name
+                self.is_deprecated = cumulative_name.startswith(self.is_deprecated_prefix)
                 self.__process_schema_type(all_properties, cumulative_name, parent_schema, parent_type, required,
                                            schema)
+                self.description_in_context = None  # reset
             elif 'allOf' in schema or 'oneOf' in schema or 'anyOf' in schema:
                 self.__process_schema_of(all_properties, cumulative_name, parent_type, required, schema)
             elif '$ref' in schema:
@@ -786,7 +797,15 @@ class Report(object):
     def __add_object_description(self, schema: dict, cumulative_name: str, all_properties: list, parent_type,
                                  parent_schema, required):
         typ = schema.get(Constants.TYPE, 'None')
+        parts = list()
+        if self.description_in_context is not None and self.description_in_context != '':
+            parts.append(self.description_in_context)
         description = schema.get(Constants.DESCRIPTION)
+        if description is not None:
+            parts.append(description)
+        if len(parts) > 0:
+            description = ' Fragment Description: '.join(parts)
+            self.description_in_context = description
         title = schema.get(Constants.TITLE)
         worth_it = description is not None or title is not None
         if cumulative_name != ' ' and typ == Constants.OBJECT and worth_it:  # and description is not None:
@@ -836,9 +855,14 @@ class Report(object):
     def __add_property_info(self, all_properties, cumulative_name, parent_schema, parent_type, required, schema,
                             is_italic=False):
         info = self.__compose_info(cumulative_name, parent_type, schema, parent_schema, required)
+        fmt = '{}'
         if is_italic:
+            fmt = '_{}_'
+        if self.is_deprecated:
+            fmt = '~~' + fmt + '~~'
+        if fmt != '{}':
             for key in info.keys():
-                info[key] = '_{}_'.format(info[key])
+                info[key] = fmt.format(info[key])
         all_properties.append(info)
 
     def __process_schema_properties(self, all_properties, cumulative_name, parent_type, schema):
@@ -1026,8 +1050,7 @@ class Report(object):
         else:
             info[pp] = parent_schema[pp]
 
-    @staticmethod
-    def __set_info(info: dict, pp: str, schema: dict):
+    def __set_info(self, info: dict, pp: str, schema: dict):
         if isinstance(schema[pp], list):
             if pp != Constants.REQUIRED:
                 info[pp] = schema[pp][0]
@@ -1042,6 +1065,8 @@ class Report(object):
             info[pp] = json.dumps(schema[pp])
         elif pp == Constants.TYPE and 'enum' in schema:
             Report.__set_info_enum(info, schema)
+        elif pp == Constants.DESCRIPTION and self.description_in_context is not None:
+            info[pp] = self.description_in_context
         else:
             info[pp] = schema[pp]
 

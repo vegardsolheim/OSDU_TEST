@@ -80,7 +80,7 @@
       "type": "string"
     },
     "FacilityNameAliases": {
-      "description": "Alternative names, including historical, by which this facility is/has been known.",
+      "description": "DEPRECATED: please use data.NameAliases. Alternative names, including historical, by which this facility is/has been known.",
       "type": "array",
       "items": {
         "$ref": "AbstractAliasNames.1.0.0.json"
