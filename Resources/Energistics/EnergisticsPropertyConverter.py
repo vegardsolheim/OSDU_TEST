@@ -16,6 +16,7 @@ class EnergisticsPropertyConverter(object):
     PRIMARY_QTY_CLASS = 'Primary QuantityClass'
     SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
     DATE = '2021-02-25T12:00:00Z'
+    WARN = 'Error: no permission to write {} - file opened in Excel?'
 
     def __init__(self):
         self.unit_quantity_look_up = UnitQuantity().unit_quantities
@@ -144,7 +145,7 @@ class EnergisticsPropertyConverter(object):
                      'AliasName_1': 'AliasName_1',
                      'AliasNameTypeID_1': 'AliasNameTypeID_1',
                      'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1',
-                     'Property GUID': 'ID',
+                     self.PROPERTY_KEY: 'ID',
                      'Parent Property GUID': 'ParentPropertyTypeID',
                      'Property Description': 'Description',
                      'UnitQuantity': 'UnitQuantityID'
@@ -162,7 +163,7 @@ class EnergisticsPropertyConverter(object):
             try:
                 wb.save(target)
             except PermissionError:
-                print('Error: no permission to write {} - file opened in Excel?'.format(target))
+                print(EnergisticsPropertyConverter.WARN.format(target))
 
 
 class ReferenceDataWorkBook(object):
@@ -361,7 +362,7 @@ class MainFamiliesAndFamilies(object):
             try:
                 wb.save(target)
             except PermissionError:
-                print('Error: no permission to write {} - file opened in Excel?'.format(target))
+                print(EnergisticsPropertyConverter.WARN.format(target))
 
     def __make_family_workbook(self):
         translate = {'Name': 'Name',
@@ -385,7 +386,7 @@ class MainFamiliesAndFamilies(object):
             try:
                 wb.save(target)
             except PermissionError:
-                print('Error: no permission to write {} - file opened in Excel?'.format(target))
+                print(EnergisticsPropertyConverter.WARN.format(target))
 
     def __process_one_family(self, main_family_to_family: dict):
         fmt = '{} PropertyType: {} UnitQuantity: {}; Dimension: {}; PropertyTypeID: {}'
@@ -425,7 +426,7 @@ class MainFamiliesAndFamilies(object):
             if pn == property_name or pn == lc_prp or pn == lc_pwu:
                 pty = prp.get(EnergisticsPropertyConverter.PROPERTY_NAME)
                 des = prp.get('Property Description')
-                p_guid = prp.get('Property GUID')
+                p_guid = prp.get(EnergisticsPropertyConverter.PROPERTY_KEY)
                 qty = prp.get('UnitQuantity')
                 dim = prp.get('Property Dimension')
                 return pty, des, p_guid, qty, dim
