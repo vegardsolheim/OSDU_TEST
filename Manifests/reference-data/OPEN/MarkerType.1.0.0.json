@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--MarkerType:BIOSTRATIGRAPHY",
+      "id": "{{NAMESPACE}}:reference-data--MarkerType:BioStratigraphy",
       "kind": "osdu:wks:reference-data--MarkerType:1.0.0",
       "acl": {
         "owners": [
@@ -21,15 +21,16 @@
         ]
       },
       "data": {
-        "Name": "BIOSTRATIGRAPHY",
+        "Name": "Bio Stratigraphy",
+        "Description": "A bio-stratigraphic marker. Bio-stratigraphy is the branch of stratigraphy which focuses on correlating and assigning relative ages of rock strata by using the fossil assemblages contained within them.",
+        "Code": "BioStratigraphy",
         "AttributionAuthority": "OSDU",
-        "ID": "BIOSTRATIGRAPHY",
-        "Code": "BIOSTRATIGRAPHY",
-        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "BioStratigraphy",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MarkerType:CHRONOSTRATIGRAPHY",
+      "id": "{{NAMESPACE}}:reference-data--MarkerType:ChronoStratigraphy",
       "kind": "osdu:wks:reference-data--MarkerType:1.0.0",
       "acl": {
         "owners": [
@@ -48,15 +49,16 @@
         ]
       },
       "data": {
-        "Name": "CHRONOSTRATIGRAPHY",
+        "Name": "Chrono Stratigraphy",
+        "Description": "A chrono-stratigraphic marker. Chrono-stratigraphy is the branch of stratigraphy that studies the ages of rock strata in relation to time.",
+        "Code": "ChronoStratigraphy",
         "AttributionAuthority": "OSDU",
-        "ID": "CHRONOSTRATIGRAPHY",
-        "Code": "CHRONOSTRATIGRAPHY",
-        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "ChronoStratigraphy",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MarkerType:LITHOSTRATIGRAPHY",
+      "id": "{{NAMESPACE}}:reference-data--MarkerType:LithoStratigraphy",
       "kind": "osdu:wks:reference-data--MarkerType:1.0.0",
       "acl": {
         "owners": [
@@ -75,15 +77,16 @@
         ]
       },
       "data": {
-        "Name": "LITHOSTRATIGRAPHY",
+        "Name": "Litho Stratigraphy",
+        "Description": "A litho-stratigraphic marker. Litho-stratigraphy is a sub-discipline of stratigraphy, the geological science associated with the study of strata or rock layers.",
+        "Code": "LithoStratigraphy",
         "AttributionAuthority": "OSDU",
-        "ID": "LITHOSTRATIGRAPHY",
-        "Code": "LITHOSTRATIGRAPHY",
-        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "LithoStratigraphy",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MarkerType:SEQUENCESTRATIGRAPHY",
+      "id": "{{NAMESPACE}}:reference-data--MarkerType:SequenceStratigraphy",
       "kind": "osdu:wks:reference-data--MarkerType:1.0.0",
       "acl": {
         "owners": [
@@ -102,15 +105,16 @@
         ]
       },
       "data": {
-        "Name": "SEQUENCESTRATIGRAPHY",
+        "Name": "Sequence Stratigraphy",
+        "Description": "A sequence stratigraphic marker. Sequence stratigraphy is a branch of geology that attempts to subdivide and link sedimentary deposits into unconformity bound units on a variety of scales and explain these stratigraphic units in terms of variations in sediment supply and variations in the rate of change in accommodation space.",
+        "Code": "SequenceStratigraphy",
         "AttributionAuthority": "OSDU",
-        "ID": "SEQUENCESTRATIGRAPHY",
-        "Code": "SEQUENCESTRATIGRAPHY",
-        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "SequenceStratigraphy",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MarkerType:SEISMIC",
+      "id": "{{NAMESPACE}}:reference-data--MarkerType:Seismic",
       "kind": "osdu:wks:reference-data--MarkerType:1.0.0",
       "acl": {
         "owners": [
@@ -129,15 +133,16 @@
         ]
       },
       "data": {
-        "Name": "SEISMIC",
+        "Name": "Seismic",
+        "Description": "A seismic marker, typically based on an interpretation of seismic reflection data.",
+        "Code": "Seismic",
         "AttributionAuthority": "OSDU",
-        "ID": "SEISMIC",
-        "Code": "SEISMIC",
-        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Seismic",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MarkerType:Fluid%20Stratigraphy",
+      "id": "{{NAMESPACE}}:reference-data--MarkerType:FluidStratigraphy",
       "kind": "osdu:wks:reference-data--MarkerType:1.0.0",
       "acl": {
         "owners": [
@@ -157,14 +162,15 @@
       },
       "data": {
         "Name": "Fluid Stratigraphy",
+        "Description": "A fluid stratigraphic marker. Typically identifying a change of pore fluid type.",
+        "Code": "FluidStratigraphy",
         "AttributionAuthority": "OSDU",
-        "ID": "Fluid%20Stratigraphy",
-        "Code": "Fluid Stratigraphy",
-        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "FluidStratigraphy",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MarkerType:Magnetostratigraphic",
+      "id": "{{NAMESPACE}}:reference-data--MarkerType:MagnetoStratigraphy",
       "kind": "osdu:wks:reference-data--MarkerType:1.0.0",
       "acl": {
         "owners": [
@@ -183,11 +189,12 @@
         ]
       },
       "data": {
-        "Name": "Magnetostratigraphic",
+        "Name": "Magneto Stratigraphy",
+        "Description": "A magneto stratigraphic marker. Magneto-stratigraphy is a geophysical correlation technique used to date sedimentary and volcanic sequences.",
+        "Code": "MagnetoStratigraphy",
         "AttributionAuthority": "OSDU",
-        "ID": "Magnetostratigraphic",
-        "Code": "Magnetostratigraphic",
-        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "MagnetoStratigraphy",
+        "Source": "Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

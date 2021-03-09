@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--ObligationType:Nondisclosure",
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:WorkCommitment",
       "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
       "acl": {
         "owners": [
@@ -21,14 +21,16 @@
         ]
       },
       "data": {
-        "Name": "Nondisclosure",
-        "ID": "Nondisclosure",
-        "Code": "Nondisclosure",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA ff488633."
+        "Name": "Work Commitment",
+        "Description": "Activities and/or expenditures specified in an agreement. These are usually associated with start and/or end dates.",
+        "Code": "WorkCommitment",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "WorkCommitment",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ObligationType:T%20ermination%20Of%20Use",
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:Offset",
       "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
       "acl": {
         "owners": [
@@ -47,14 +49,17 @@
         ]
       },
       "data": {
-        "Name": "T ermination Of Use",
-        "ID": "T%20ermination%20Of%20Use",
-        "Code": "T ermination Of Use",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA ff488633."
+        "Name": "Offset",
+        "Description": "An obligation in some leases that requires the holder of the mineral rights, by virtue of the terms of lease, to drill or take some other action on lands that offset [are adjacent to] acreage found to be productive. The lessor usually issues this obligation.",
+        "Code": "Offset",
+        "AttributionAuthority": "CAPLA",
+        "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
+        "ID": "Offset",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ObligationType:Non-assignment",
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:Rental",
       "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
       "acl": {
         "owners": [
@@ -73,14 +78,17 @@
         ]
       },
       "data": {
-        "Name": "Non-assignment",
-        "ID": "Non-assignment",
-        "Code": "Non-assignment",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA ff488633."
+        "Name": "Rental",
+        "Description": "[Period payments, usually] including royalties, dues, fees, rates or charges other than money... but does not include money payable as the whole or part of a purchase price.",
+        "Code": "Rental",
+        "AttributionAuthority": "CAPLA",
+        "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
+        "ID": "Rental",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ObligationType:Export%20Restriction",
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:SurrenderNotice",
       "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
       "acl": {
         "owners": [
@@ -99,14 +107,212 @@
         ]
       },
       "data": {
-        "Name": "Export Restriction",
-        "ID": "Export%20Restriction",
-        "Code": "Export Restriction",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA ff488633."
+        "Name": "Surrender Notice",
+        "Description": "An application to the lessor (permittor) whereby the lessee (permittee) indicates the intention to terminate all or part of the lease.",
+        "Code": "SurrenderNotice",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "SurrenderNotice",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ObligationType:Limitation%20On%20Derivatives",
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:SuspensionNotice",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Suspension Notice",
+        "Description": "Notice given to the lessor that a previously completed well is no longer being produced.",
+        "Code": "SuspensionNotice",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "SuspensionNotice",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:Reporting",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Reporting",
+        "Description": "A requirement to submit interim, periodic or final reports to other parties in an agreement. ",
+        "Code": "Reporting",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Reporting",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:Drilling",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drilling",
+        "Description": "As set out in an agreement, a requirement to spud or complete a well or wells before a specified date, in specified locations or according to other conditions in the agreement.",
+        "Code": "Drilling",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Drilling",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:ReportingData",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Reporting Data",
+        "Description": "A requirement to submit data to another party to the agreement. The agreement may define the data types, formats, quality, timing of delivery, etc.",
+        "Code": "ReportingData",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "ReportingData",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:ReturningData",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Returning Data",
+        "Description": "A requirement to return all data, obtained through an agreement for data sharing or data subscription, after a specified period of time or other conditions.",
+        "Code": "ReturningData",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "ReturningData",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:IntendedUseOfData",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Intended Use of Data",
+        "Description": "A requirement that data shared or delivered according to the agreement is used only for specified purposes.",
+        "Code": "IntendedUseOfData",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "IntendedUseOfData",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:DeleteData",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Delete Data",
+        "Description": "A requirement to destroy all data, obtained through an agreement for data sharing or data subscription, after a specified period of time or other conditions.",
+        "Code": "DeleteData",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "DeleteData",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:LimitationOnDerivatives",
       "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
       "acl": {
         "owners": [
@@ -126,9 +332,237 @@
       },
       "data": {
         "Name": "Limitation On Derivatives",
-        "ID": "Limitation%20On%20Derivatives",
-        "Code": "Limitation On Derivatives",
-        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA ff488633."
+        "Description": "A restriction on the use of certain products derived from data obtained through purchase or subscription from a third party.",
+        "Code": "LimitationOnDerivatives",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "LimitationOnDerivatives",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:DataConfidentiality",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Data Confidentiality",
+        "Description": "A requirement, specified in a data sale or data sharing agreement, or a joint venture agreement, to hold confidential all data obtained pursuant to the agreement.",
+        "Code": "DataConfidentiality",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "DataConfidentiality",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:ExportRestriction",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Export Restriction",
+        "Description": "A limitation on the quantity of product exported to a specific country or countries by a Government.",
+        "Code": "ExportRestriction",
+        "AttributionAuthority": "Wikipedia",
+        "AttributionPublication": "https://en.wikipedia.org/wiki/Export_restriction",
+        "ID": "ExportRestriction",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:LeaseTermination",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lease Termination",
+        "Description": "A requirement to give advance notice to the lessor (permittor) or partners whereby the lessee (permittee) indicates the intention to terminate all or part of the lease.",
+        "Code": "LeaseTermination",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "LeaseTermination",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:DataSecurity",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Data Security",
+        "Description": "A specified duty to secure the data against unauthorized or unlawful access.",
+        "Code": "DataSecurity",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "DataSecurity",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:DataSharing",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Data Sharing",
+        "Description": "A duty, specified in a JOA or other agreement, to share with all parties the data obtained during the life the agreement.",
+        "Code": "DataSharing",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "DataSharing",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:Financial",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Financial",
+        "Description": "Obligations for financial payments and accounting are specified in a Joint Operating Agreement, Lease, Purchase and Sale Agreement or other contract.",
+        "Code": "Financial",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Financial",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:Royalty",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Royalty",
+        "Description": "A requirement to pay money to a lessor (government or private) or the holder of a non-working interest. The royalty is based on the value of the produced resource. The rate and payment schedule are set out in an agreement (e.g. lease.)",
+        "Code": "Royalty",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Royalty",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ObligationType:OperationsNotice",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Operations Notice",
+        "Description": "[A requirement to issue advance notice] of a proposed operation by a party in writing (usually the Operator) pursuant to an operating agreement to participate or not in the joint operation. The notice has a date in which responses must be received.",
+        "Code": "OperationsNotice",
+        "AttributionAuthority": "CAPLA",
+        "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
+        "ID": "OperationsNotice",
+        "Source": "Workbook Authoring/ObligationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

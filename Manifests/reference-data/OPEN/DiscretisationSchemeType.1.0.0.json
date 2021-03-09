@@ -22,9 +22,10 @@
       },
       "data": {
         "Name": "Vertex",
-        "ID": "Vertex",
+        "Description": "Vertex-Centered Discretisation Schema",
         "Code": "Vertex",
-        "Source": "Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 0a9d434d."
+        "ID": "Vertex",
+        "Source": "Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -48,9 +49,10 @@
       },
       "data": {
         "Name": "Center",
-        "ID": "Center",
+        "Description": "Center Discretisation Scheme",
         "Code": "Center",
-        "Source": "Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 0a9d434d."
+        "ID": "Center",
+        "Source": "Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -74,9 +76,10 @@
       },
       "data": {
         "Name": "Average",
-        "ID": "Average",
+        "Description": "Average Based Discretisation Scheme",
         "Code": "Average",
-        "Source": "Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 0a9d434d."
+        "ID": "Average",
+        "Source": "Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

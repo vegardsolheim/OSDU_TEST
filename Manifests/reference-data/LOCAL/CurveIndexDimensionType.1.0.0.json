@@ -1,0 +1,86 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--CurveIndexDimensionType:Time",
+      "kind": "osdu:wks:reference-data--CurveIndexDimensionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Time ",
+        "Description": "Curve describing time series",
+        "Code": "Time ",
+        "ID": "Time",
+        "Source": "Workbook Authoring/CurveIndexDimensionType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CurveIndexDimensionType:Depth",
+      "kind": "osdu:wks:reference-data--CurveIndexDimensionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Depth",
+        "Description": "Curve describing depth series",
+        "Code": "Depth",
+        "ID": "Depth",
+        "Source": "Workbook Authoring/CurveIndexDimensionType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CurveIndexDimensionType:Unitless",
+      "kind": "osdu:wks:reference-data--CurveIndexDimensionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unitless",
+        "Description": "Curve describing series which sequence being not associated to any physical growth",
+        "Code": "Unitless",
+        "ID": "Unitless",
+        "Source": "Workbook Authoring/CurveIndexDimensionType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    }
+  ]
+}

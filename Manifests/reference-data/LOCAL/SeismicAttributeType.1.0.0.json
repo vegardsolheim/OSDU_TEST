@@ -22,10 +22,11 @@
       },
       "data": {
         "Name": "Amplitude",
+        "Description": "Undifferentiated seismic data.",
+        "Code": "Amplitude",
         "AttributionAuthority": "OSDU",
         "ID": "Amplitude",
-        "Code": "Amplitude",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
@@ -49,10 +50,11 @@
       },
       "data": {
         "Name": "Phase",
+        "Description": "Undifferentiated phase vector data.",
+        "Code": "Phase",
         "AttributionAuthority": "OSDU",
         "ID": "Phase",
-        "Code": "Phase",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
@@ -76,10 +78,11 @@
       },
       "data": {
         "Name": "Dip",
+        "Description": "Slope of inferred event.",
+        "Code": "Dip",
         "AttributionAuthority": "OSDU",
         "ID": "Dip",
-        "Code": "Dip",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
@@ -103,10 +106,11 @@
       },
       "data": {
         "Name": "Azimuth",
+        "Description": "Compass direction of dipping inferred event.",
+        "Code": "Azimuth",
         "AttributionAuthority": "OSDU",
         "ID": "Azimuth",
-        "Code": "Azimuth",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
@@ -130,10 +134,11 @@
       },
       "data": {
         "Name": "Coherence",
+        "Description": "Measure of similarity.",
+        "Code": "Coherence",
         "AttributionAuthority": "OSDU",
         "ID": "Coherence",
-        "Code": "Coherence",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
@@ -157,14 +162,15 @@
       },
       "data": {
         "Name": "Curvature",
+        "Description": "Rate of direction change of inferred surface.",
+        "Code": "Curvature",
         "AttributionAuthority": "OSDU",
         "ID": "Curvature",
-        "Code": "Curvature",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Amplitude%20-%20Peak",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:AmpPeak",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -184,14 +190,15 @@
       },
       "data": {
         "Name": "Amplitude - Peak",
+        "Description": "Nearest maximum amplitude.",
+        "Code": "AmpPeak",
         "AttributionAuthority": "OSDU",
-        "ID": "Amplitude%20-%20Peak",
-        "Code": "Amplitude - Peak",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "AmpPeak",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Amplitude%20-%20Average",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:AmpAvg",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -211,14 +218,15 @@
       },
       "data": {
         "Name": "Amplitude - Average",
+        "Description": "Mean amplitude over some window.",
+        "Code": "AmpAvg",
         "AttributionAuthority": "OSDU",
-        "ID": "Amplitude%20-%20Average",
-        "Code": "Amplitude - Average",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "AmpAvg",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Amplitude%20-%20Envelope",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:AmpEnv",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -238,14 +246,15 @@
       },
       "data": {
         "Name": "Amplitude - Envelope",
+        "Description": "Magnitude of a smoothed representation of the signal.",
+        "Code": "AmpEnv",
         "AttributionAuthority": "OSDU",
-        "ID": "Amplitude%20-%20Envelope",
-        "Code": "Amplitude - Envelope",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "AmpEnv",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Amplitude%20-%20RMS",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:AmpRMS",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -265,14 +274,15 @@
       },
       "data": {
         "Name": "Amplitude - RMS",
+        "Description": "Root-mean-square over some window.",
+        "Code": "AmpRMS",
         "AttributionAuthority": "OSDU",
-        "ID": "Amplitude%20-%20RMS",
-        "Code": "Amplitude - RMS",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "AmpRMS",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Amplitude%20-%20Instantaneous",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:AmpInst",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -292,14 +302,15 @@
       },
       "data": {
         "Name": "Amplitude - Instantaneous",
+        "Description": "Magnitude of analytic signal.",
+        "Code": "AmpInst",
         "AttributionAuthority": "OSDU",
-        "ID": "Amplitude%20-%20Instantaneous",
-        "Code": "Amplitude - Instantaneous",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "AmpInst",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Frequency%20-%20Instantaneous",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:FreqInst",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -319,14 +330,15 @@
       },
       "data": {
         "Name": "Frequency - Instantaneous",
+        "Description": "Rate of change of phase of analytic signal.",
+        "Code": "FreqInst",
         "AttributionAuthority": "OSDU",
-        "ID": "Frequency%20-%20Instantaneous",
-        "Code": "Frequency - Instantaneous",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "FreqInst",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Phase%20-%20Instantaneous",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:PhaseInst",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -346,14 +358,15 @@
       },
       "data": {
         "Name": "Phase - Instantaneous",
+        "Description": "Polar position of analytic signal.",
+        "Code": "PhaseInst",
         "AttributionAuthority": "OSDU",
-        "ID": "Phase%20-%20Instantaneous",
-        "Code": "Phase - Instantaneous",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "PhaseInst",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:AVO%20-%20Intercept",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:AVOIntercept",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -373,14 +386,15 @@
       },
       "data": {
         "Name": "AVO - Intercept",
+        "Description": "Zero offset amplitude projection of amplitude-versus-offset trend.",
+        "Code": "AVOIntercept",
         "AttributionAuthority": "OSDU",
-        "ID": "AVO%20-%20Intercept",
-        "Code": "AVO - Intercept",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "AVOIntercept",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:AVO%20-%20Gradient",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:AVOGradient",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -400,14 +414,15 @@
       },
       "data": {
         "Name": "AVO - Gradient",
+        "Description": "Slope of amplitude-versus-offset trend.",
+        "Code": "AVOGradient",
         "AttributionAuthority": "OSDU",
-        "ID": "AVO%20-%20Gradient",
-        "Code": "AVO - Gradient",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "AVOGradient",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Time%20domain%20seismic%20data",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Seismic",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -427,12 +442,13 @@
       },
       "data": {
         "Name": "Time domain seismic data",
+        "Description": "Undifferentiated seismic data in time.",
+        "Code": "Seismic",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Time%20domain%20seismic%20data",
-        "Code": "Time domain seismic data",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Seismic",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
@@ -456,12 +472,13 @@
       },
       "data": {
         "Name": "Uphole",
+        "Description": "Signal measured on dynamite uphole geophone.",
+        "Code": "Uphole",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Uphole",
-        "Code": "Uphole",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
@@ -485,12 +502,13 @@
       },
       "data": {
         "Name": "Sweep",
+        "Description": "Ideal pilot signal for vibrator.",
+        "Code": "Sweep",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Sweep",
-        "Code": "Sweep",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
@@ -514,12 +532,13 @@
       },
       "data": {
         "Name": "Timing",
+        "Description": "Clock signal.",
+        "Code": "Timing",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Timing",
-        "Code": "Timing",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
@@ -543,16 +562,17 @@
       },
       "data": {
         "Name": "Waterbreak",
+        "Description": "Signal from waterbreak detector.",
+        "Code": "Waterbreak",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
         "ID": "Waterbreak",
-        "Code": "Waterbreak",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Near-field%20gun%20signature",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:GunSigNear",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -572,16 +592,17 @@
       },
       "data": {
         "Name": "Near-field gun signature",
+        "Description": "Signal from near water-column gun phone.",
+        "Code": "GunSigNear",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Near-field%20gun%20signature",
-        "Code": "Near-field gun signature",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "GunSigNear",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Far-field%20gun%20signature",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:GunSigFar",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -601,16 +622,17 @@
       },
       "data": {
         "Name": "Far-field gun signature",
+        "Description": "Signal from distant water-column gun phone.",
+        "Code": "GunSigFar",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Far-field%20gun%20signature",
-        "Code": "Far-field gun signature",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "GunSigFar",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Seismic%20pressure%20sensor",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Pressure",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -630,16 +652,17 @@
       },
       "data": {
         "Name": "Seismic pressure sensor",
+        "Description": "Signal from hydrophone.",
+        "Code": "Pressure",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Seismic%20pressure%20sensor",
-        "Code": "Seismic pressure sensor",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Pressure",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Multicomponent%20seismic%20sensor%20%E2%80%93%20Vertical%20component",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:VerticalComp",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -659,16 +682,17 @@
       },
       "data": {
         "Name": "Multicomponent seismic sensor \u2013 Vertical component",
+        "Description": "Signal from velocity phone, vertical particle motion.",
+        "Code": "VerticalComp",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Multicomponent%20seismic%20sensor%20%E2%80%93%20Vertical%20component",
-        "Code": "Multicomponent seismic sensor \u2013 Vertical component",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "VerticalComp",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Multicomponent%20seismic%20sensor%20%E2%80%93%20Cross-line%20component",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:CrosslineComp",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -688,16 +712,17 @@
       },
       "data": {
         "Name": "Multicomponent seismic sensor \u2013 Cross-line component",
+        "Description": "Signal from velocity phone, horizontal particle motion, crossline orientation.",
+        "Code": "CrosslineComp",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Multicomponent%20seismic%20sensor%20%E2%80%93%20Cross-line%20component",
-        "Code": "Multicomponent seismic sensor \u2013 Cross-line component",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "CrosslineComp",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Multicomponent%20seismic%20sensor%20%E2%80%93%20In-line%20component",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:InlineComp",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -717,16 +742,17 @@
       },
       "data": {
         "Name": "Multicomponent seismic sensor \u2013 In-line component",
+        "Description": "Signal from velocity phone, horizontal particle motion, inline orientation.",
+        "Code": "InlineComp",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Multicomponent%20seismic%20sensor%20%E2%80%93%20In-line%20component",
-        "Code": "Multicomponent seismic sensor \u2013 In-line component",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "InlineComp",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Rotated%20multicomponent%20seismic%20sensor%20%E2%80%93%20Vertical%20component",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:VerticalRotated",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -746,16 +772,17 @@
       },
       "data": {
         "Name": "Rotated multicomponent seismic sensor \u2013 Vertical component",
+        "Description": "Computed multicomponent signal, vertical motion.",
+        "Code": "VerticalRotated",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Rotated%20multicomponent%20seismic%20sensor%20%E2%80%93%20Vertical%20component",
-        "Code": "Rotated multicomponent seismic sensor \u2013 Vertical component",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "VerticalRotated",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Rotated%20multicomponent%20seismic%20sensor%20%E2%80%93%20Transverse%20component",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:TransverseRotated",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -775,16 +802,17 @@
       },
       "data": {
         "Name": "Rotated multicomponent seismic sensor \u2013 Transverse component",
+        "Description": "Computed multicomponent signal, motion perpendicular to shot-receiver.",
+        "Code": "TransverseRotated",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Rotated%20multicomponent%20seismic%20sensor%20%E2%80%93%20Transverse%20component",
-        "Code": "Rotated multicomponent seismic sensor \u2013 Transverse component",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "TransverseRotated",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Rotated%20multicomponent%20seismic%20sensor%20%E2%80%93%20Radial%20component",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:RadialRotated",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -804,16 +832,17 @@
       },
       "data": {
         "Name": "Rotated multicomponent seismic sensor \u2013 Radial component",
+        "Description": "Computed multicomponent signal, motion inline to shot-receiver.",
+        "Code": "RadialRotated",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Rotated%20multicomponent%20seismic%20sensor%20%E2%80%93%20Radial%20component",
-        "Code": "Rotated multicomponent seismic sensor \u2013 Radial component",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "RadialRotated",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Vibrator%20reaction%20mass",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:AccelReactionMass",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -833,16 +862,17 @@
       },
       "data": {
         "Name": "Vibrator reaction mass",
+        "Description": "Accelerometer signal on vibrator mass.",
+        "Code": "AccelReactionMass",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Vibrator%20reaction%20mass",
-        "Code": "Vibrator reaction mass",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "AccelReactionMass",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Vibrator%20baseplate",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:AccelBaseplate",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -862,16 +892,17 @@
       },
       "data": {
         "Name": "Vibrator baseplate",
+        "Description": "Accelerometer signal on vibrator baseplate.",
+        "Code": "AccelBaseplate",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Vibrator%20baseplate",
-        "Code": "Vibrator baseplate",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "AccelBaseplate",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Vibrator%20estimated%20ground%20force",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:GroundForce",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -891,16 +922,17 @@
       },
       "data": {
         "Name": "Vibrator estimated ground force",
+        "Description": "Computed net ground force from vibrator.",
+        "Code": "GroundForce",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Vibrator%20estimated%20ground%20force",
-        "Code": "Vibrator estimated ground force",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "GroundForce",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Vibrator%20reference",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:VibRef",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -920,16 +952,17 @@
       },
       "data": {
         "Name": "Vibrator reference",
+        "Description": "Filtered vibrator pilot.",
+        "Code": "VibRef",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Vibrator%20reference",
-        "Code": "Vibrator reference",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "VibRef",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Time-velocity%20pairs",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:TimeVeloc",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -949,16 +982,17 @@
       },
       "data": {
         "Name": "Time-velocity pairs",
+        "Description": "Velocities in time.",
+        "Code": "TimeVeloc",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Time-velocity%20pairs",
-        "Code": "Time-velocity pairs",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "TimeVeloc",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Time-depth%20pairs",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:TimeDepth",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -978,16 +1012,17 @@
       },
       "data": {
         "Name": "Time-depth pairs",
+        "Description": "Time-to-depth correspondence.",
+        "Code": "TimeDepth",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Time-depth%20pairs",
-        "Code": "Time-depth pairs",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "TimeDepth",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Depth-velocity%20pairs",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:DepthVeloc",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -1007,16 +1042,17 @@
       },
       "data": {
         "Name": "Depth-velocity pairs",
+        "Description": "Velocities in depth.",
+        "Code": "DepthVeloc",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Depth-velocity%20pairs",
-        "Code": "Depth-velocity pairs",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "DepthVeloc",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Depth%20domain%20seismic%20data",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:DepthDomain",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -1036,16 +1072,17 @@
       },
       "data": {
         "Name": "Depth domain seismic data",
+        "Description": "Undifferentiated seismic data in depth.",
+        "Code": "DepthDomain",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Depth%20domain%20seismic%20data",
-        "Code": "Depth domain seismic data",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "DepthDomain",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Gravity%20potential",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Gravity",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -1065,16 +1102,17 @@
       },
       "data": {
         "Name": "Gravity potential",
+        "Description": "Undifferentiated measurement of gravity field.",
+        "Code": "Gravity",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Gravity%20potential",
-        "Code": "Gravity potential",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Gravity",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Electric%20field%20%E2%80%93%20Vertical%20component",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:ElecVerticalComp",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -1094,16 +1132,17 @@
       },
       "data": {
         "Name": "Electric field \u2013 Vertical component",
+        "Description": "Measurement of electric field, vertical dimension.",
+        "Code": "ElecVerticalComp",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Electric%20field%20%E2%80%93%20Vertical%20component",
-        "Code": "Electric field \u2013 Vertical component",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "ElecVerticalComp",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Electric%20field%20%E2%80%93%20Cross-line%20component",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:ElecCrosslineComp",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -1123,16 +1162,17 @@
       },
       "data": {
         "Name": "Electric field \u2013 Cross-line component",
+        "Description": "Measurement of electric field, horizontal dimension, oriented crossline.",
+        "Code": "ElecCrosslineComp",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Electric%20field%20%E2%80%93%20Cross-line%20component",
-        "Code": "Electric field \u2013 Cross-line component",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "ElecCrosslineComp",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Electric%20field%20%E2%80%93%20In-line%20component",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:ElecInlineComp",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -1152,16 +1192,17 @@
       },
       "data": {
         "Name": "Electric field \u2013 In-line component",
+        "Description": "Measurement of electric field, horizontal dimension, oriented inline.",
+        "Code": "ElecInlineComp",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Electric%20field%20%E2%80%93%20In-line%20component",
-        "Code": "Electric field \u2013 In-line component",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "ElecInlineComp",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Rotated%20electric%20field%20%E2%80%93%20Vertical%20component",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:ElecVerticalRotated",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -1181,16 +1222,17 @@
       },
       "data": {
         "Name": "Rotated electric field \u2013 Vertical component",
+        "Description": "Computed electric signal, vertical dimension.",
+        "Code": "ElecVerticalRotated",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Rotated%20electric%20field%20%E2%80%93%20Vertical%20component",
-        "Code": "Rotated electric field \u2013 Vertical component",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "ElecVerticalRotated",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Rotated%20electric%20field%20%E2%80%93%20Transverse%20component",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:ElecTransverseRotated",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -1210,16 +1252,17 @@
       },
       "data": {
         "Name": "Rotated electric field \u2013 Transverse component",
+        "Description": "Computed electric signal, oriented perpendicular to transducers.",
+        "Code": "ElecTransverseRotated",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Rotated%20electric%20field%20%E2%80%93%20Transverse%20component",
-        "Code": "Rotated electric field \u2013 Transverse component",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "ElecTransverseRotated",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Rotated%20electric%20field%20%E2%80%93%20Radial%20component",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:ElecRadialRotated",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -1239,16 +1282,17 @@
       },
       "data": {
         "Name": "Rotated electric field \u2013 Radial component",
+        "Description": "Computed electric signal, oriented inline to transducers.",
+        "Code": "ElecRadialRotated",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Rotated%20electric%20field%20%E2%80%93%20Radial%20component",
-        "Code": "Rotated electric field \u2013 Radial component",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "ElecRadialRotated",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Magnetic%20field%20%E2%80%93%20Vertical%20component",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:MagVerticalComp",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -1268,16 +1312,17 @@
       },
       "data": {
         "Name": "Magnetic field \u2013 Vertical component",
+        "Description": "Measurement of electric field, vertical dimension.",
+        "Code": "MagVerticalComp",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Magnetic%20field%20%E2%80%93%20Vertical%20component",
-        "Code": "Magnetic field \u2013 Vertical component",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "MagVerticalComp",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Magnetic%20field%20%E2%80%93%20Cross-line%20component",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:MagCrosslineComp",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -1297,16 +1342,17 @@
       },
       "data": {
         "Name": "Magnetic field \u2013 Cross-line component",
+        "Description": "Measurement of magnetic field, horizontal dimension, oriented crossline.",
+        "Code": "MagCrosslineComp",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Magnetic%20field%20%E2%80%93%20Cross-line%20component",
-        "Code": "Magnetic field \u2013 Cross-line component",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "MagCrosslineComp",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Magnetic%20field%20%E2%80%93%20In-line%20component",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:MagInlineComp",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -1326,16 +1372,17 @@
       },
       "data": {
         "Name": "Magnetic field \u2013 In-line component",
+        "Description": "Measurement of magnetic field, horizontal dimension, oriented inline.",
+        "Code": "MagInlineComp",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Magnetic%20field%20%E2%80%93%20In-line%20component",
-        "Code": "Magnetic field \u2013 In-line component",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "MagInlineComp",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Rotated%20magnetic%20field%20%E2%80%93%20Vertical%20component",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:MagVerticalRotated",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -1355,16 +1402,17 @@
       },
       "data": {
         "Name": "Rotated magnetic field \u2013 Vertical component",
+        "Description": "Computed magnetic signal, vertical dimension.",
+        "Code": "MagVerticalRotated",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Rotated%20magnetic%20field%20%E2%80%93%20Vertical%20component",
-        "Code": "Rotated magnetic field \u2013 Vertical component",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "MagVerticalRotated",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Rotated%20magnetic%20field%20%E2%80%93%20Transverse%20component",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:MagTransverseRotated",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -1384,16 +1432,17 @@
       },
       "data": {
         "Name": "Rotated magnetic field \u2013 Transverse component",
+        "Description": "Computed magnetic signal, oriented perpendicular to transducers.",
+        "Code": "MagTransverseRotated",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Rotated%20magnetic%20field%20%E2%80%93%20Transverse%20component",
-        "Code": "Rotated magnetic field \u2013 Transverse component",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "MagTransverseRotated",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Rotated%20magnetic%20field%20%E2%80%93%20Radial%20component",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:MagRadialRotated",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -1413,16 +1462,17 @@
       },
       "data": {
         "Name": "Rotated magnetic field \u2013 Radial component",
+        "Description": "Computed magnetic signal, oriented inline to transducers.",
+        "Code": "MagRadialRotated",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Rotated%20magnetic%20field%20%E2%80%93%20Radial%20component",
-        "Code": "Rotated magnetic field \u2013 Radial component",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "MagRadialRotated",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Rotational%20sensor%20%E2%80%93%20Pitch",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Pitch",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -1442,16 +1492,17 @@
       },
       "data": {
         "Name": "Rotational sensor \u2013 Pitch",
+        "Description": "Vessel motion signal, pitch orientation.",
+        "Code": "Pitch",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Rotational%20sensor%20%E2%80%93%20Pitch",
-        "Code": "Rotational sensor \u2013 Pitch",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Pitch",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Rotational%20sensor%20%E2%80%93%20Roll",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Roll",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -1471,16 +1522,17 @@
       },
       "data": {
         "Name": "Rotational sensor \u2013 Roll",
+        "Description": "Vessel motion signal, roll orientation.",
+        "Code": "Roll",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Rotational%20sensor%20%E2%80%93%20Roll",
-        "Code": "Rotational sensor \u2013 Roll",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Roll",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Rotational%20sensor%20%E2%80%93%20Yaw",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAttributeType:Yaw",
       "kind": "osdu:wks:reference-data--SeismicAttributeType:1.0.0",
       "acl": {
         "owners": [
@@ -1500,12 +1552,13 @@
       },
       "data": {
         "Name": "Rotational sensor \u2013 Yaw",
+        "Description": "Vessel motion signal, yaw orientation.",
+        "Code": "Yaw",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format",
         "AttributionRevision": "Revision 2.0",
-        "ID": "Rotational%20sensor%20%E2%80%93%20Yaw",
-        "Code": "Rotational sensor \u2013 Yaw",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Yaw",
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436."
       }
     }
   ]

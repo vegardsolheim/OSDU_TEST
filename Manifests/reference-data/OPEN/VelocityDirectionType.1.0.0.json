@@ -22,13 +22,14 @@
       },
       "data": {
         "Name": "Vertical",
-        "ID": "Vertical",
+        "Description": "The velocity follows the vertical direction",
         "Code": "Vertical",
-        "Source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Vertical",
+        "Source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--VelocityDirectionType:Dip-Azimuth",
+      "id": "{{NAMESPACE}}:reference-data--VelocityDirectionType:DipAzimuth",
       "kind": "osdu:wks:reference-data--VelocityDirectionType:1.0.0",
       "acl": {
         "owners": [
@@ -48,9 +49,10 @@
       },
       "data": {
         "Name": "Dip-Azimuth",
-        "ID": "Dip-Azimuth",
-        "Code": "Dip-Azimuth",
-        "Source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Description": "The velocity follows the Dip-Azimuth direction",
+        "Code": "DipAzimuth",
+        "ID": "DipAzimuth",
+        "Source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

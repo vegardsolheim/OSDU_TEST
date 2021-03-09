@@ -23,10 +23,10 @@
       "data": {
         "Name": "Eaton",
         "Description": "PPFG curve computed based on an Eaton calibrated model ",
+        "Code": "Eaton",
         "AttributionAuthority": "OSDU",
         "ID": "Eaton",
-        "Code": "Eaton",
-        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -51,14 +51,14 @@
       "data": {
         "Name": "Bowers",
         "Description": "PPFG curve computed based on a Bowers calibrated model ",
+        "Code": "Bowers",
         "AttributionAuthority": "OSDU",
         "ID": "Bowers",
-        "Code": "Bowers",
-        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveTransformModelType:Equivalent%20Depth",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveTransformModelType:EquivalentDepth",
       "kind": "osdu:wks:reference-data--PPFGCurveTransformModelType:1.0.0",
       "acl": {
         "owners": [
@@ -79,10 +79,10 @@
       "data": {
         "Name": "Equivalent Depth",
         "Description": "PPFG curve computed based on an \"Equivalent Depth\" calibrated model ",
+        "Code": "EquivalentDepth",
         "AttributionAuthority": "OSDU",
-        "ID": "Equivalent%20Depth",
-        "Code": "Equivalent Depth",
-        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "EquivalentDepth",
+        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -107,14 +107,14 @@
       "data": {
         "Name": "Diagenetic",
         "Description": "PPFG curve computed based on a Diagenetic calibrated model ",
+        "Code": "Diagenetic",
         "AttributionAuthority": "OSDU",
         "ID": "Diagenetic",
-        "Code": "Diagenetic",
-        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveTransformModelType:Eaton-Daines",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveTransformModelType:EatonDaines",
       "kind": "osdu:wks:reference-data--PPFGCurveTransformModelType:1.0.0",
       "acl": {
         "owners": [
@@ -135,14 +135,14 @@
       "data": {
         "Name": "Eaton-Daines",
         "Description": "PPFG curve computed based on an Eaton-Daines calibrated model ",
+        "Code": "EatonDaines",
         "AttributionAuthority": "OSDU",
-        "ID": "Eaton-Daines",
-        "Code": "Eaton-Daines",
-        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "EatonDaines",
+        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveTransformModelType:Apparent%20Poisson%27s%20Ratio",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveTransformModelType:ApparentPoissonsRatio",
       "kind": "osdu:wks:reference-data--PPFGCurveTransformModelType:1.0.0",
       "acl": {
         "owners": [
@@ -163,14 +163,14 @@
       "data": {
         "Name": "Apparent Poisson's Ratio",
         "Description": "PPFG curve computed based on an apparent Poisson's Ratio calibrated model ",
+        "Code": "ApparentPoissonsRatio",
         "AttributionAuthority": "OSDU",
-        "ID": "Apparent%20Poisson%27s%20Ratio",
-        "Code": "Apparent Poisson's Ratio",
-        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "ApparentPoissonsRatio",
+        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGCurveTransformModelType:Stress%20Path",
+      "id": "{{NAMESPACE}}:reference-data--PPFGCurveTransformModelType:StressPath",
       "kind": "osdu:wks:reference-data--PPFGCurveTransformModelType:1.0.0",
       "acl": {
         "owners": [
@@ -191,10 +191,10 @@
       "data": {
         "Name": "Stress Path",
         "Description": "PPFG curve computed based on a \"Stress Path\" calibrated model ",
+        "Code": "StressPath",
         "AttributionAuthority": "OSDU",
-        "ID": "Stress%20Path",
-        "Code": "Stress Path",
-        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096."
+        "ID": "StressPath",
+        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -219,10 +219,10 @@
       "data": {
         "Name": "K0",
         "Description": "PPFG curve computed based on a K0 calibrated model ",
+        "Code": "K0",
         "AttributionAuthority": "OSDU",
         "ID": "K0",
-        "Code": "K0",
-        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

@@ -22,10 +22,11 @@
       },
       "data": {
         "Name": "Base",
+        "Description": "An intersection with the base or bottom of a layer or an interval.",
+        "Code": "Base",
         "AttributionAuthority": "OSDU",
         "ID": "Base",
-        "Code": "Base",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -49,10 +50,11 @@
       },
       "data": {
         "Name": "Top",
+        "Description": "An intersection the top or bottom of a layer or an interval.",
+        "Code": "Top",
         "AttributionAuthority": "OSDU",
         "ID": "Top",
-        "Code": "Top",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -76,14 +78,15 @@
       },
       "data": {
         "Name": "Fault",
+        "Description": "An intersection with a fault, fracture or discontinuity. ",
+        "Code": "Fault",
         "AttributionAuthority": "OSDU",
         "ID": "Fault",
-        "Code": "Fault",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FeatureType:SeaFloor",
+      "id": "{{NAMESPACE}}:reference-data--FeatureType:Seafloor",
       "kind": "osdu:wks:reference-data--FeatureType:1.0.0",
       "acl": {
         "owners": [
@@ -102,15 +105,16 @@
         ]
       },
       "data": {
-        "Name": "SeaFloor",
+        "Name": "Seafloor",
+        "Description": "Also known as seabed, is the bottom of the ocean.",
+        "Code": "Seafloor",
         "AttributionAuthority": "OSDU",
-        "ID": "SeaFloor",
-        "Code": "SeaFloor",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "Seafloor",
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FeatureType:Oil%2Fwater%20contact",
+      "id": "{{NAMESPACE}}:reference-data--FeatureType:OilWaterContact",
       "kind": "osdu:wks:reference-data--FeatureType:1.0.0",
       "acl": {
         "owners": [
@@ -129,15 +133,16 @@
         ]
       },
       "data": {
-        "Name": "Oil/water contact",
+        "Name": "Oil-Water Contact",
+        "Description": "The location where the pore fluid changes from oil to water.",
+        "Code": "OilWaterContact",
         "AttributionAuthority": "OSDU",
-        "ID": "Oil%2Fwater%20contact",
-        "Code": "Oil/water contact",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "OilWaterContact",
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FeatureType:Gas%2FWater%20Contact",
+      "id": "{{NAMESPACE}}:reference-data--FeatureType:GasWaterContact",
       "kind": "osdu:wks:reference-data--FeatureType:1.0.0",
       "acl": {
         "owners": [
@@ -156,15 +161,16 @@
         ]
       },
       "data": {
-        "Name": "Gas/Water Contact",
+        "Name": "Gas-Water Contact",
+        "Description": "The location where the pore fluid changes from gas to water.",
+        "Code": "GasWaterContact",
         "AttributionAuthority": "OSDU",
-        "ID": "Gas%2FWater%20Contact",
-        "Code": "Gas/Water Contact",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "GasWaterContact",
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FeatureType:Gas%2FOil%20Contact",
+      "id": "{{NAMESPACE}}:reference-data--FeatureType:GasOilContact",
       "kind": "osdu:wks:reference-data--FeatureType:1.0.0",
       "acl": {
         "owners": [
@@ -183,11 +189,12 @@
         ]
       },
       "data": {
-        "Name": "Gas/Oil Contact",
+        "Name": "Gas-Oil Contact",
+        "Description": "The location where the pore fluid changes from gas to oil.",
+        "Code": "GasOilContact",
         "AttributionAuthority": "OSDU",
-        "ID": "Gas%2FOil%20Contact",
-        "Code": "Gas/Oil Contact",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "ID": "GasOilContact",
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

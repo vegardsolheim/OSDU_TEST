@@ -1,0 +1,1023 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:ArcWrenchOceanContinent",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Arc Wrench Ocean-Continent",
+        "NameAlias": [
+          {
+            "AliasName": "Arc-related Wrench (Ocean - Continent)"
+          }
+        ],
+        "Description": "Pullapart (strike slip) basin developed on margin of continental crust that is obliqely overriding subducting oceanic plate.",
+        "Code": "ArcWrenchOceanContinent",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "ArcWrenchOceanContinent",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:ArcWrenchOceanOcean",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Arc Wrench Ocean-Ocean",
+        "NameAlias": [
+          {
+            "AliasName": "Arc-related Wrench (Ocean - Ocean)"
+          }
+        ],
+        "Description": "Pullapart (strike slip) basin developed on oceanic arc that is obliquely overriding another subducting oceanic plate.",
+        "Code": "ArcWrenchOceanOcean",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "ArcWrenchOceanOcean",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:ForearcOceanContinent",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Forearc Ocean-Continent",
+        "NameAlias": [
+          {
+            "AliasName": "Fore-arc (Ocean - Continent)"
+          }
+        ],
+        "Description": "Structural basin developed on top of accretionary prism in front of oceanic arc developed on leading edge of continental plate that is overriding subducting oceanic plate .",
+        "Code": "ForearcOceanContinent",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "ForearcOceanContinent",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:ForearcOceanOcean",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Forearc Ocean-Ocean",
+        "NameAlias": [
+          {
+            "AliasName": "Fore-arc (Ocean - Ocean)"
+          }
+        ],
+        "Description": "Structural basin developed on top of accretionary prism in front of oceanic arc developed on leading edge of oceanic plate that is overriding subducting oceanic plate .",
+        "Code": "ForearcOceanOcean",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "ForearcOceanOcean",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:ForearcPiggybackOceanContinent",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Forearc Piggyback Ocean-Continent",
+        "NameAlias": [
+          {
+            "AliasName": "Fore-arc with Piggyback (Ocean - Continent)"
+          }
+        ],
+        "Description": "Fore-arc with basin carried on thrust sheet at continental margin.",
+        "Code": "ForearcPiggybackOceanContinent",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "ForearcPiggybackOceanContinent",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:ForearcPiggybackOceanOcean",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Forearc Piggyback Ocean-Ocean",
+        "NameAlias": [
+          {
+            "AliasName": "Fore-arc with Piggyback (Ocean - Ocean)"
+          }
+        ],
+        "Description": "Fore-arc with basin carried on thrust sheet in front of oceanic arc.",
+        "Code": "ForearcPiggybackOceanOcean",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "ForearcPiggybackOceanOcean",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:ForelandBasin",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Foreland Basin",
+        "NameAlias": [
+          {
+            "AliasName": "Foreland Basin"
+          }
+        ],
+        "Description": "Basin developed immediately in front of advancing thrust or transpressional strike slip belt by loading/depression of (continental) crust by overriding crustal material (eg thrust sheets).",
+        "Code": "ForelandBasin",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "ForelandBasin",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:IntracratonicPostwrenchSag",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Intracratonic Postwrench Sag",
+        "NameAlias": [
+          {
+            "AliasName": "Intracratonic Post-wrench Sag"
+          }
+        ],
+        "Description": "A depression entirely within continental crust caused by thermal subsidence following strike-slip pullapart within the continental crust.",
+        "Code": "IntracratonicPostwrenchSag",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "IntracratonicPostwrenchSag",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:IntracratonicSag",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Intracratonic Sag",
+        "NameAlias": [
+          {
+            "AliasName": "Intracratonic Sag"
+          }
+        ],
+        "Description": "A depression entirely within continental crust caused by thermal subsidence and/or sediment loading in a region of crustal weakness.",
+        "Code": "IntracratonicSag",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "IntracratonicSag",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:IntracratonicWrench",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Intracratonic Wrench",
+        "NameAlias": [
+          {
+            "AliasName": "Intracratonic Wrench"
+          }
+        ],
+        "Description": "Pullapart (strike-slip) basin formed at extensional (non-restraining) offset in strike slip fault entirely within continental crust.",
+        "Code": "IntracratonicWrench",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "IntracratonicWrench",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:IntramontaneWrenchContinentContinent",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Intramontane Wrench Continent-Continent",
+        "NameAlias": [
+          {
+            "AliasName": "Intramontane Wrench (Continent - Continent)"
+          }
+        ],
+        "Description": "Pullapart (strike slip) basin developed within mountainous collision zone where continental crust is obliqely colliding with another continental plate.",
+        "Code": "IntramontaneWrenchContinentContinent",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "IntramontaneWrenchContinentContinent",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:LatePostorogenicExtensionContinentContinent",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Late Postorogenic Extension Continent-Continent",
+        "NameAlias": [
+          {
+            "AliasName": "Late to Post-orogenic Extension (Continent - Continent)"
+          }
+        ],
+        "Description": "Extensional basin formed by crustal delamination and/or crustal relaxation and thermal subsidence following collision between two continental plates.",
+        "Code": "LatePostorogenicExtensionContinentContinent",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "LatePostorogenicExtensionContinentContinent",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:PassiveMargin",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Passive Margin",
+        "NameAlias": [
+          {
+            "AliasName": "Passive Margin"
+          }
+        ],
+        "Description": "Shallow to deep marine sediments deposited on trailing continental margin, across transition from extended continental to newer oceanic crust.",
+        "Code": "PassiveMargin",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "PassiveMargin",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:MassiveMarginInversion",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Massive Margin Inversion",
+        "NameAlias": [
+          {
+            "AliasName": "Passive Margin with Inversion"
+          }
+        ],
+        "Description": "Redeposition of passive margin basin sediments on margins of uplift caused by later reverse movement on one or more continental margin extension faults.",
+        "Code": "MassiveMarginInversion",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "MassiveMarginInversion",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:PeripheralForelandContinentContinent",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Peripheral Foreland Continent-Continent",
+        "NameAlias": [
+          {
+            "AliasName": "Peripheral Foreland (Continent - Continent)"
+          }
+        ],
+        "Description": "Basin developed on one or both sides of mountainous collision massif developed in continent-continent collision zone.",
+        "Code": "PeripheralForelandContinentContinent",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "PeripheralForelandContinentContinent",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:Piggyback",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Piggyback",
+        "NameAlias": [
+          {
+            "AliasName": "Piggyback"
+          }
+        ],
+        "Description": "Local topographic basin typically developed on top of active thrust and fold belt.",
+        "Code": "Piggyback",
+        "AttributionAuthority": "PPDM Members",
+        "ID": "Piggyback",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:PostriftSag",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Postrift Sag",
+        "NameAlias": [
+          {
+            "AliasName": "Post-rift Sag"
+          }
+        ],
+        "Description": "Basin localized by thermal subsidence of failed or inactive continental rift.",
+        "Code": "PostriftSag",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "PostriftSag",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:PostriftSagInversion",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Postrift Sag Inversion",
+        "NameAlias": [
+          {
+            "AliasName": "Post-rift Sag with Inversion"
+          }
+        ],
+        "Description": "Redeposition of post-rift sag deposits on margins of uplift caused by later reverse motion on one or more rift-bounding extension faults.",
+        "Code": "PostriftSagInversion",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "PostriftSagInversion",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:RetroarcExtensionalOceanContinent",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Retroarc Extensional Ocean-Continent",
+        "NameAlias": [
+          {
+            "AliasName": "Retro-arc Extensional (Ocean - Continent)"
+          }
+        ],
+        "Description": "Extensional basin occuring behind arc developed on continental margin above subducting oceanic slab.",
+        "Code": "RetroarcExtensionalOceanContinent",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "RetroarcExtensionalOceanContinent",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:RetroarcExtensionalOceanContinentInversion",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Retroarc Extensional Ocean-Continent Inversion",
+        "NameAlias": [
+          {
+            "AliasName": "Retro-arc Extensional (Ocean - Continent) with Inversion"
+          }
+        ],
+        "Description": "Redeposition of retro-arc sediments adjacent to uplift caused by reverse motion on extensional basin occuring behind arc developed on continental margin above subducting oceanic slab.",
+        "Code": "RetroarcExtensionalOceanContinentInversion",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "RetroarcExtensionalOceanContinentInversion",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:RetroarcExtensionalOceanOcean",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Retroarc Extensional Ocean-Ocean",
+        "NameAlias": [
+          {
+            "AliasName": "Retro-arc Extensional (Ocean - Ocean)"
+          }
+        ],
+        "Description": "Extensional basin occuring behind volcanic arc developed on overriding oceanic crust above subducting oceanic slab.",
+        "Code": "RetroarcExtensionalOceanOcean",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "RetroarcExtensionalOceanOcean",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:RetroarcForelandOceanContinent",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Retroarc Foreland Ocean-Continent",
+        "NameAlias": [
+          {
+            "AliasName": "Retro-arc Foreland (Ocean - Continent)"
+          }
+        ],
+        "Description": "Basin developed behind volcanic arc superimposed on continental crust that is being thrust over itself, loading and depressing the adjacent continental crust.",
+        "Code": "RetroarcForelandOceanContinent",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "RetroarcForelandOceanContinent",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:RetroarcForelandOceanOcean",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Retroarc Foreland Ocean-Ocean",
+        "NameAlias": [
+          {
+            "AliasName": "Retro-arc Foreland (Ocean - Ocean)"
+          }
+        ],
+        "Description": "Basin developed behind volcanic arc superimposed on oceanic crust that is being thrust over itself, loading and depressing the adjacent oceanic crust.",
+        "Code": "RetroarcForelandOceanOcean",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "RetroarcForelandOceanOcean",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:RetroarcPostextensionalSagOceanContinent",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Retroarc Postextensional Sag Ocean-Continent",
+        "NameAlias": [
+          {
+            "AliasName": "Retro-arc Post-extensional Sag (Ocean - Continent)"
+          }
+        ],
+        "Description": "Later thermal subsidence of extensional basin occuring behind arc developed on continental margin above subducting oceanic slab.",
+        "Code": "RetroarcPostextensionalSagOceanContinent",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "RetroarcPostextensionalSagOceanContinent",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:RetroarcPostextensionalSagOceanContinentInversion",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Retroarc Postextensional Sag Ocean-Continent Inversion",
+        "NameAlias": [
+          {
+            "AliasName": "Retro-arc Post-extensional Sag (Ocean - Continent) with Inversion"
+          }
+        ],
+        "Description": "Redeposition of retro-arc post-extensional sediments adjacent to uplift caused by reverse motion on earlier extension faults near ocean-continent margin.",
+        "Code": "RetroarcPostextensionalSagOceanContinentInversion",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "RetroarcPostextensionalSagOceanContinentInversion",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:RetroarcPostextensionalSagOceanOcean",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RetroarcPostextensional Sag Ocean-Ocean",
+        "NameAlias": [
+          {
+            "AliasName": "Retro-arc Post-extensional Sag (Ocean - Ocean)"
+          }
+        ],
+        "Description": "Later thermal subsidence of extensional basin occuring behind volcanic arc developed on overriding oceanic crust above subducting oceanic slab.",
+        "Code": "RetroarcPostextensionalSagOceanOcean",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "RetroarcPostextensionalSagOceanOcean",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:Rift",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rift",
+        "NameAlias": [
+          {
+            "AliasName": "Rift"
+          }
+        ],
+        "Description": "Typically a somewhat linear feature where continental crust has been pulled apart (extended).",
+        "Code": "Rift",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "Rift",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:SynorogenicExtensionalContinentContinent",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Synorogenic Extensional Continent-Continent",
+        "NameAlias": [
+          {
+            "AliasName": "Syn-orogenic Extensional (Continent - Continent)"
+          }
+        ],
+        "Description": "Basin developed on extended top of mountainous collision massif developed in continent-continent collision zone.",
+        "Code": "SynorogenicExtensionalContinentContinent",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "SynorogenicExtensionalContinentContinent",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:TrappedOceanicCrustalSagContinentContinent",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Trapped Oceanic Crustal Sag Continent-Continent",
+        "NameAlias": [
+          {
+            "AliasName": "Trapped Oceanic Crustal Sag (Continent - Continent)"
+          }
+        ],
+        "Description": "Mechanical and thermal subsidence of (narrow) ocean basin trapped between two convergent continental masses.",
+        "Code": "TrappedOceanicCrustalSagContinentContinent",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "TrappedOceanicCrustalSagContinentContinent",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BasinType:WrenchOceanContinent",
+      "kind": "osdu:wks:reference-data--BasinType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wrench Ocean-Continent",
+        "NameAlias": [
+          {
+            "AliasName": "Wrench (Ocean - Continent)"
+          }
+        ],
+        "Description": "Pullapart (strike-slip) basin formed at extensional (non-restraining) offset in strike slip fault system at margin between continental and oceanic crustal blocks.",
+        "Code": "WrenchOceanContinent",
+        "AttributionAuthority": "CGGRobertson",
+        "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
+        "ID": "WrenchOceanContinent",
+        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+      }
+    }
+  ]
+}

@@ -22,14 +22,14 @@
       },
       "data": {
         "Name": "Recording",
-        "Description": "Performs data acquisition",
+        "Description": "Performs data acquisition.",
         "Code": "Record",
         "ID": "Record",
-        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ContractorType:LineClear",
+      "id": "{{NAMESPACE}}:reference-data--ContractorType:LineClearing",
       "kind": "osdu:wks:reference-data--ContractorType:1.0.0",
       "acl": {
         "owners": [
@@ -49,10 +49,10 @@
       },
       "data": {
         "Name": "Line Clearing",
-        "Description": "Prepares onshore swath access",
-        "Code": "LineClear",
-        "ID": "LineClear",
-        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Description": "Prepares onshore swath access.",
+        "Code": "LineClearing",
+        "ID": "LineClearing",
+        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -76,14 +76,14 @@
       },
       "data": {
         "Name": "Positioning",
-        "Description": "Establishes location of surface equipment",
+        "Description": "Establishes location of surface equipment.",
         "Code": "Position",
         "ID": "Position",
-        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ContractorType:DataProc",
+      "id": "{{NAMESPACE}}:reference-data--ContractorType:DataProcessing",
       "kind": "osdu:wks:reference-data--ContractorType:1.0.0",
       "acl": {
         "owners": [
@@ -103,10 +103,10 @@
       },
       "data": {
         "Name": "Data Processing",
-        "Description": "Transforms data",
-        "Code": "DataProc",
-        "ID": "DataProc",
-        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA f4f85d65."
+        "Description": "Transforms data.",
+        "Code": "DataProcessing",
+        "ID": "DataProcessing",
+        "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularUmbilicalType:Top%20To%20Bottom",
+      "id": "{{NAMESPACE}}:reference-data--TubularUmbilicalType:TopToBottom",
       "kind": "osdu:wks:reference-data--TubularUmbilicalType:1.0.0",
       "acl": {
         "owners": [
@@ -21,14 +21,14 @@
         ]
       },
       "data": {
-        "Name": "Top To Bottom",
-        "ID": "Top%20To%20Bottom",
-        "Code": "Top To Bottom",
-        "Source": "Workbook Authoring/TubularUmbilicalType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Top to Bottom",
+        "Code": "TopToBottom",
+        "ID": "TopToBottom",
+        "Source": "Workbook Authoring/TubularUmbilicalType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularUmbilicalType:Bottom%20To%20Top",
+      "id": "{{NAMESPACE}}:reference-data--TubularUmbilicalType:BottomToTop",
       "kind": "osdu:wks:reference-data--TubularUmbilicalType:1.0.0",
       "acl": {
         "owners": [
@@ -47,10 +47,10 @@
         ]
       },
       "data": {
-        "Name": "Bottom To Top",
-        "ID": "Bottom%20To%20Top",
-        "Code": "Bottom To Top",
-        "Source": "Workbook Authoring/TubularUmbilicalType.1.0.0.xlsx; commit SHA dc28d096."
+        "Name": "Bottom to Top",
+        "Code": "BottomToTop",
+        "ID": "BottomToTop",
+        "Source": "Workbook Authoring/TubularUmbilicalType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]
