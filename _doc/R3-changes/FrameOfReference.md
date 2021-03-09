@@ -385,11 +385,11 @@ Special cases:
   it is used in string-serialized form as `persistableReference`, e.g. in
   [AbstractMetaItem](../../Authoring/abstract/AbstractMetaItem.1.0.0.json).
 
-## file GroupType
-1. [File](../../Authoring/file/File.1.0.0.json)
+## dataset GroupType
+1. File.Generic
    * unchanged: `UoM` - in array
 ## master-data GroupType
-1. [SeismicAcquisitionProject](../../Authoring/master-data/SeismicAcquisitionProject.1.0.0.json) <br/>Changes
+1. [SeismicAcquisitionProject](../../Authoring/master-data/SeismicAcquisitionSurvey.1.0.0.json) <br/>Changes
    * `ShotpointIncrementDistance` &rarr; `UOM:length`
    * `SourceArraySeparationDistance` &rarr; `UOM:length`
    * `SampleInterval` &rarr; `UOM:time` - acquisition is always in time.
@@ -472,7 +472,7 @@ In array:
    * `ReplacementVelocity` &rarr; `UOM:velocity`
    * `RecordLength` &rarr; `UOM_via_property:SeismicDomainUoM`
      applies.    
-1. [WellboreMarker](../../Authoring/work-product-component/WellboreMarker.1.0.0.json)
+1. [WellboreMarkerSet](../../Authoring/work-product-component/WellboreMarkerSet.1.0.0.json)
 `WellboreMarker` implies homogeneous units per value (-column): implied by the `DepthUnit`. However,
 it doesn't define the units for plane angle and geologic age.
    * `DepthUnit` _**removed**_. 

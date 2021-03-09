@@ -18,7 +18,7 @@
         "UnitQuantityID": {
           "description": "Unit Quantity is a semantic description of the quantity the UoM is describing ('length' for instance)",
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitQuantity:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitQuantity:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "UnitDimensionCode": {
           "description": "The dimensionality using the symbols for dimension as defined in https://www.bipm.org/utils/common/documents/jcgm/JCGM_200_2012.pdf, i.e. L for length, M for mass, T for time, I for electric current, N for amount of substance, J for luminous intensity; except \u0398 for thermodynamic temperature, which is replaced by the symbol K, the additional symbol D for temperature difference and the additional symbol 0 for no dimension.",

@@ -4,6 +4,9 @@
   "title": "DataQuality",
   "description": "This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules.",
   "type": "object",
+  "x-osdu-supported-file-formats": [
+    "csv"
+  ],
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
@@ -17,7 +20,7 @@
         "EvaluatedRecordID": {
           "description": "The reference to the evaluated data record. The record version number is required.",
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:(master-data|work-product|work-product-component)\\/[\\w\\-\\.]+:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:(master-data|work-product|work-product-component)\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "BusinessRules": {
           "description": "The BusinessRules on which this quality evaluation is based on combined with the run status results.",

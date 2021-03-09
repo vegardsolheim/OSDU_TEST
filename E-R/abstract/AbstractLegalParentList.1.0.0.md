@@ -13,22 +13,23 @@ A list of entity IDs in the data ecosystem, which act as legal parents to the cu
  
 ## Table of Parent List Properties (Version 1.0.0)
  
-Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example
------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
-parents[]| |string|optional|Parents|An array of none, one or many entity references in the data ecosystem, which identify the source of data in the legal sense. Example: the 'parents' will be queried when e.g. the subscription of source data services is terminated; access to the derivatives is also terminated.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|[]
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|parents[]| |string|optional|Parents|An array of none, one or many entity references in the data ecosystem, which identify the source of data in the legal sense. In contract to other relationships, the source record version is required. Example: the 'parents' will be queried when e.g. the subscription of source data services is terminated; access to the derivatives is also terminated.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|[]|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
 # AbstractLegalParentList.1.0.0 Usage
 
-Usage Kind|Target Entity|Target Property|Cardinality
------|-----|-----|-----
-included by | [AbstractAnyRecordFile.1.0.0](AbstractAnyRecordFile.1.0.0.md) | ancestry | one
-included by | [AbstractAnyRecordMasterData.1.0.0](AbstractAnyRecordMasterData.1.0.0.md) | ancestry | one
-included by | [AbstractAnyRecordReferenceData.1.0.0](AbstractAnyRecordReferenceData.1.0.0.md) | ancestry | one
-included by | [AbstractAnyRecordWorkProduct.1.0.0](AbstractAnyRecordWorkProduct.1.0.0.md) | ancestry | one
-included by | [AbstractAnyRecordWorkProductComponent.1.0.0](AbstractAnyRecordWorkProductComponent.1.0.0.md) | ancestry | one
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| included by | [AbstractSystemProperties.1.0.0](AbstractSystemProperties.1.0.0.md) | ancestry | one |
+| included by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | ancestry | one |
+| included by | [GenericMasterData.1.0.0](../manifest/GenericMasterData.1.0.0.md) | ancestry | one |
+| included by | [GenericReferenceData.1.0.0](../manifest/GenericReferenceData.1.0.0.md) | ancestry | one |
+| included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | ancestry | one |
+| included by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | ancestry | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -53,6 +54,8 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
+ 
+DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
  
 Arrays are indicated in "Cumulative Name" by `[]`.
  

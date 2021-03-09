@@ -2,8 +2,16 @@
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/WellLog.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "WellLog",
-  "description": "",
+  "description": "A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called \"curves\") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases.",
   "type": "object",
+  "x-osdu-supported-file-formats": [
+    "WITSML",
+    "DLIS",
+    "LIS",
+    "LAS2",
+    "LAS3",
+    "csv"
+  ],
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
@@ -16,13 +24,13 @@
       "properties": {
         "WellboreID": {
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:master-data\\/Wellbore:.+:[0-9]*$",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
           "description": "The Wellbore where the Well Log Work Product Component was recorded"
         },
         "WellLogTypeID": {
           "description": "Well Log Type short Description such as Raw; Evaluated; Composite;....",
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/LogType:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LogType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "TopMeasuredDepth": {
           "title": "Top Measured Depth",
@@ -39,7 +47,7 @@
         "ServiceCompanyID": {
           "description": "Service Company ID",
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:master-data\\/Organisation:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "LogSource": {
           "description": "OSDU Native Log Source - will be updated for later releases - not to be used yet ",
@@ -102,8 +110,12 @@
         },
         "VerticalMeasurementID": {
           "type": "string",
-          "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all curve measured depths."
-       },
+          "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all curve measured depths. Either VerticalMeasurementID or VerticalMeasurement are populated."
+        },
+        "VerticalMeasurement": {
+          "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+          "description": "The vertical measurement reference for the log curves, which defines the vertical reference datum for the logged depths. Either VerticalMeasurement or VerticalMeasurementID are populated."
+        },
         "Curves": {
           "type": "array",
           "items": {
@@ -161,12 +173,12 @@
               "DepthUnit": {
                 "description": "Unit of Measure for Top and Base depth",
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitOfMeasure:.+:[0-9]*$"
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "CurveUnit": {
                 "description": "Unit of Measure for the Log Curve",
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitOfMeasure:.+:[0-9]*$"
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "Mnemonic": {
                 "description": "The Mnemonic of the Log Curve is the value as received either from Raw Providers or from Internal Processing team ",
@@ -175,26 +187,22 @@
               "LogCurveTypeID": {
                 "description": "The SRN of the Log Curve Type - which is the standard mnemonic chosen by the company - OSDU provides an initial list",
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\/LogCurveType:.+:[0-9]*$"
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LogCurveType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "LogCurveBusinessValueID": {
                 "description": "The SRN of the Log Curve Business Value Type.",
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\/LogCurveBusinessValue:.+:[0-9]*$"
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LogCurveBusinessValue:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "LogCurveMainFamilyID": {
                 "description": "The SRN of the Log Curve Main Family Type - which is the Geological Physical Quantity measured - such as porosity.",
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\/LogCurveMainFamily:.+:[0-9]*$"
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LogCurveMainFamily:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "LogCurveFamilyID": {
                 "description": "The SRN of the Log Curve Family - which is the detailed Geological Physical Quantity Measured - such as neutron porosity",
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\/LogCurveFamily:.+:[0-9]*$"
-              },
-              "VerticalMeasurement": {
-                "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
-                "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for the logged depths."
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LogCurveFamily:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               }
             }
           }

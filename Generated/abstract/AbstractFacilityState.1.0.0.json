@@ -10,17 +10,19 @@
     "EffectiveDateTime": {
       "description": "The date and time at which the facility state becomes effective.",
       "type": "string",
-      "format": "date-time"
+      "format": "date-time",
+      "x-osdu-frame-of-reference": "DateTime"
     },
     "TerminationDateTime": {
       "description": "The date and time at which the facility state is no longer in effect.",
       "type": "string",
-      "format": "date-time"
+      "format": "date-time",
+      "x-osdu-frame-of-reference": "DateTime"
     },
     "FacilityStateTypeID": {
       "description": "The facility life cycle state from planning to abandonment.",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\/FacilityStateType:.+:[0-9]*$",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FacilityStateType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
       "x-osdu-relationship": [
         {
           "GroupType": "reference-data",

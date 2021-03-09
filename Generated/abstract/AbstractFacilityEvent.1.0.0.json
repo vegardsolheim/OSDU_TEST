@@ -10,7 +10,7 @@
     "FacilityEventTypeID": {
       "description": "The facility event type is a picklist. Examples: 'Permit', 'Spud', 'Abandon', etc.",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\/FacilityEventType:.+:[0-9]*$",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FacilityEventType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
       "x-osdu-relationship": [
         {
           "GroupType": "reference-data",
@@ -21,12 +21,14 @@
     "EffectiveDateTime": {
       "description": "The date and time at which the event took place or takes effect.",
       "type": "string",
-      "format": "date-time"
+      "format": "date-time",
+      "x-osdu-frame-of-reference": "DateTime"
     },
     "TerminationDateTime": {
       "description": "The date and time at which the event is no longer in effect. For point-in-time events the 'TerminationDateTime' must be set equal to 'EffectiveDateTime'. Open time intervals have an absent 'TerminationDateTime'.",
       "type": "string",
-      "format": "date-time"
+      "format": "date-time",
+      "x-osdu-frame-of-reference": "DateTime"
     }
   },
   "x-osdu-inheriting-from-kind": []

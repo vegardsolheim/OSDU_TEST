@@ -4,6 +4,9 @@
   "title": "TubularAssembly",
   "description": "Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out.",
   "type": "object",
+  "x-osdu-supported-file-formats": [
+    "WITSML"
+  ],
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
@@ -17,12 +20,12 @@
         "ParentWellboreID": {
           "type": "string",
           "description": "Identifier of the wellbore the Component is standing in.",
-          "pattern": "^[\\w\\-\\.]+:master-data\\/Wellbore:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ParentAssemblyID": {
           "type": "string",
           "description": "Optional - Identifier of the parent assembly (in case of side-track, multi-nesting,\u2026) - The Concentric Tubular model is used to identify the Assembly that an Assembly sits inside e.g. Surface Casing set inside Conductor, Tubing set inside Production Casing, a Bumper Spring set inside a Production Tubing Profile Nipple, Liner set inside Casing, etc. This is needed to enable a Digital Well Sketch application to understand relationships between Assemblies and their parent Wellbores.",
-          "pattern": "^[\\w\\-\\.]+:work-product-component\\/TubularAssembly:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "TubularAssemblyStatus": {
           "description": "Record that reflects the status of the Assembly - as 'installed', 'pulled', 'planned',... - Applicable to tubing/completions as opposed to drillstrings",
@@ -31,7 +34,7 @@
             "StatusTypeID": {
               "description": "SRN of a reference value status type",
               "type": "string",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\/TubularAssemblyStatusType:.+:[0-9]*$"
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularAssemblyStatusType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
             },
             "Description": {
               "description": "Used to describe the reason of Activity - such as cut/pull, pulling,",
@@ -40,7 +43,8 @@
             "Date": {
               "description": "Date the status has been established",
               "type": "string",
-              "format": "date-time"
+              "format": "date-time",
+              "x-osdu-frame-of-reference": "DateTime"
             }
           }
         },
@@ -56,17 +60,17 @@
         "TubularAssemblyTypeID": {
           "description": "Type of tubular assembly.",
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/TubularAssemblyType:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularAssemblyType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "StringClassID": {
           "description": "Descriptor for Assembly, e.g. Production, Surface, Conductor, Intermediate, Drilling",
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/StringClass:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-StringClass:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ActivityTypeID": {
           "description": "Used to describe if it belongs to a RunActivity or to a PullActivity",
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/ActivityType:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ActivityType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ActivityTypeReasonDescription": {
           "description": "Used to describe the reason of Activity - such as cut/pull, pulling,\u2026",
@@ -75,12 +79,12 @@
         "ArtificialLiftTypeID": {
           "description": "Type of Artificial Lift used (could be \"Surface Pump\" / \"Submersible Pump\" / \"Gas Lift\"\u2026.)",
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/ArtificialLiftType:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ArtificialLiftType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "LinerTypeID": {
           "description": "This reference table describes the type of liner used in the borehole. For example, slotted, gravel packed or pre-perforated etc.",
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/LinerType:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LinerType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "MixedStringIndicator": {
           "description": "A YES or NO flag indicating the assembly is a mixed string. The length of the assembly may be made up of joints with different tensile strengths, or collapse resistance and yield strengths.",

@@ -4,6 +4,11 @@
   "title": "SeismicLineGeometry",
   "description": "The 2D processing geometry of a 2D seismic line.  This is not the navigation (acquisition surface geometry). The fully sampled geometry is contained in the work product component's file.  This shows the relationship between CMP, X, Y, and station label. The ends and bends version for mapping purposes is in the work product component's spatial area.  The Name universal property is essential for describing the Line Name.",
   "type": "object",
+  "x-osdu-supported-file-formats": [
+    "P1/11",
+    "P1/90",
+    "csv"
+  ],
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
@@ -17,17 +22,17 @@
         "NotionalSeismicLineID": {
           "type": "string",
           "description": "SRN reference to the Line concept that comprises all the 2D geometries belonging to the same seismic transect, of which this one is a part.",
-          "pattern": "^[\\w\\-\\.]+:work-product-component\\/NotionalSeismicLine:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-NotionalSeismicLine:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "Preferred2DInterpretationSurveyID": {
+        "Preferred2DInterpretationSetID": {
           "type": "string",
-          "description": "Reference to the 2D Interpretation Survey which collects the favored geometries in an area or survey.",
-          "pattern": "^[\\w\\-\\.]+:master-data\\/Seismic2DInterpretationSurvey:.+:[0-9]*$"
+          "description": "Reference to the Seismic2DInterpretationSet which collects the favored geometries in an area or interpretation set.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Seismic2DInterpretationSet:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "HorizontalCRSID": {
           "description": "Reference to CRS of CMP table File if absent from File or given ambiguously.",
           "type": "string",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/CoordinateReferenceSystem:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "FirstCMP": {
           "type": "number",

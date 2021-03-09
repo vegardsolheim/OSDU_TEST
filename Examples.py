@@ -1,13 +1,15 @@
 import argparse
 import os
+import fnmatch
 import json
 import jsonschema
+import copy
 from typing import Union, Tuple
 from OsduSchemaComposer import Constants, Utility
 
 
 class MainExampleGenerator(object):
-    MANIFEST_REF_DATA = 'ReferenceData'
+    MANIFEST_REF_DATA = Constants.MANIFEST_REF_DATA
     VAL_ERROR = 'Error: {} failed validation.'
 
     def __init__(self):
@@ -54,14 +56,7 @@ class MainExampleGenerator(object):
 
     @staticmethod
     def __validate(arguments):
-        if not os.path.isfile(arguments.v):
-            print('Error: invalid record path.')
-            exit(-1)
-        record = Utility.load_json(arguments.v)
-        if isinstance(record, list):
-            records = record
-        else:
-            records = [record]
+        records = MainExampleGenerator.__extract_records(arguments)
         for record in records:
             kind = record.get(Constants.SYS_KIND)
             if kind is None:
@@ -71,38 +66,100 @@ class MainExampleGenerator(object):
                 entity = MainExampleGenerator.__extract_entity_name(arguments, kind)
                 paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, entity + '.*')
                 if len(paths) > 0:
-                    scs = SelfContainedSchema(Utility.load_json(paths[0]), dict())
-                    schema = scs.create()
-                    record = MainExampleGenerator.__replace_curly_variables(record)
-                    validator = ExampleValidator(schema, record)
-                    is_ok = validator.validate()
-                    if is_ok:
-                        print('The record {} was successfully validated against schema {}.'.format(
-                            os.path.basename(record.get(Constants.SYS_ID)),
-                            os.path.basename(paths[0])
-                        ))
+                    MainExampleGenerator.__validate_one(paths[0], record)
                 else:
                     print('Error: kind {} did not resolve to a schema definition.'.format(kind))
             except IndexError:
                 print('Error: invalid kind format, must be {namespace}:{context}:{entity}:{semantic-version}')
 
     @staticmethod
+    def __extract_records(arguments) -> list:
+        if not os.path.isfile(arguments.v):
+            print('Error: invalid record path.')
+            exit(-1)
+        record = Utility.load_json(arguments.v)
+        if isinstance(record, list):
+            records = record
+        else:
+            records = [record]
+        return records
+
+    @staticmethod
+    def __validate_one(path, record):
+        scs = SelfContainedSchema(Utility.load_json(path), dict())
+        schema = scs.create()
+        record = MainExampleGenerator.__replace_curly_variables(record)
+        validator = ExampleValidator(schema, record)
+        is_ok = validator.validate()
+        if is_ok:
+            if 'wks:Manifest' in record.get(Constants.SYS_KIND):
+                print('Manifest schema validation passed, analysing manifest components.')
+                MainExampleGenerator.__validate_manifest(record)
+            else:
+                print('The record {} was successfully validated against schema {}.'.format(
+                    os.path.basename(record.get(Constants.SYS_ID, 'no id')),
+                    os.path.basename(path)
+                ))
+
+    @staticmethod
+    def __validate_manifest(manifest: dict):
+        for record in manifest.get(Constants.MANIFEST_REF_DATA, list()):
+            kind = record.get(Constants.SYS_KIND)
+            path = MainExampleGenerator.__get_schema_path(kind)
+            MainExampleGenerator.__validate_one(path, record)
+        for record in manifest.get("MasterData", list()):
+            kind = record.get(Constants.SYS_KIND)
+            path = MainExampleGenerator.__get_schema_path(kind)
+            MainExampleGenerator.__validate_one(path, record)
+        data = manifest.get('Data')
+        if data is not None:
+            MainExampleGenerator.__validate_manifest_wpc(data)
+
+    @staticmethod
+    def __validate_manifest_wpc(data: dict):
+        record = data.get('WorkProduct')
+        if record is not None:
+            kind = record.get(Constants.SYS_KIND)
+            path = MainExampleGenerator.__get_schema_path(kind)
+            MainExampleGenerator.__validate_one(path, record)
+        for record in data.get('WorkProductComponents', list()):
+            kind = record.get(Constants.SYS_KIND)
+            path = MainExampleGenerator.__get_schema_path(kind)
+            MainExampleGenerator.__validate_one(path, record)
+        for record in data.get('Datasets', list()):
+            kind = record.get(Constants.SYS_KIND)
+            path = MainExampleGenerator.__get_schema_path(kind)
+            MainExampleGenerator.__validate_one(path, record)
+
+    @staticmethod
+    def __get_schema_path(kind: str) -> str:
+        entity = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+        paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, entity + '.*')
+        if len(paths) > 0:
+            return paths[0]
+        else:
+            exit('Error: kind {} did not resolve into an OSDU canonical kind.'.format(kind))
+
+    @staticmethod
     def __extract_entity_name(arguments, kind):
         if arguments.e is not None:
             entity = arguments.e.split('.')[0]
         else:
-            entity = kind.split(':')[2].split('.')[-1].split('/')[-1]
+            entity = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
         return entity
 
     def __validate_reference_manifests(self, entity, schema):
         if Constants.REFERENCE_VALUES_REPO is not None:
-            p = os.path.join(Constants.REFERENCE_VALUES_REPO, 'Manifests', 'reference-data',
-                             os.path.basename(entity))
-            self.__validate_a_manifest(p, entity, schema)
+            p = os.path.join(Constants.REFERENCE_VALUES_REPO, 'Manifests', 'reference-data')
+            search_expression = os.path.basename(entity)
+            for root, dirs, files in os.walk(p):
+                for one_file in fnmatch.filter(files, search_expression):
+                    manifest = os.path.join(root, one_file)
+                    self.__validate_a_manifest(manifest, entity, schema)
 
     def __validate_spatial_catalogs(self, entity, schema):
         if Constants.REFERENCE_VALUES_REPO is not None and 'Coordinate' in os.path.basename(entity):
-            els = 'Resources/IOGP/Manifests/reference-data'.split('/')
+            els = 'Resources/IOGP/Manifests/reference-data'.split(Constants.SEPARATOR_UNESCAPED)
             els.append(os.path.basename(entity))
             p = os.path.join(Constants.REFERENCE_VALUES_REPO, *els)
             self.__validate_a_manifest(p, entity, schema)
@@ -126,6 +183,50 @@ class MainExampleGenerator(object):
         as_string = as_string.replace('{{DATA_VIEWERS_GROUP}}', 'everybody@osdu.com')
         as_string = as_string.replace('{{ISO_3166_ALPHA_2_CODE}}', 'US')
         result = json.loads(as_string)
+        # now handle surrogate-key
+        MainExampleGenerator.__handle_surrogate_keys_dict(result)
+        return result
+
+    @staticmethod
+    def __handle_surrogate_keys_dict(result: dict):
+        sid = result.get(Constants.SYS_ID, '')
+        if 'surrogate-key:' in sid:
+            kind = result.get(Constants.SYS_KIND, '')
+            et = kind.split(':')[2]
+            sid = ':'.join([Constants.SRN_NAMESPACE_PREFIX, et, sid])
+            result[Constants.SYS_ID] = sid
+        for key, value in result.items():
+            if key != Constants.SYS_ID and isinstance(value, str) and 'surrogate-key:' in value:
+                sid = MainExampleGenerator.__fix_surrogate_relationship(key, value)
+                result[key] = sid
+            elif isinstance(value, list):
+                MainExampleGenerator.__handle_surrogate_keys_list(key, value)
+            elif isinstance(value, dict):
+                MainExampleGenerator.__handle_surrogate_keys_dict(value)
+
+    @staticmethod
+    def __handle_surrogate_keys_list(key: str, result: list):
+        for i, item in enumerate(copy.deepcopy(result)):
+            if isinstance(item, str):
+                sid = MainExampleGenerator.__fix_surrogate_relationship(key, item)
+                if sid is not None:
+                    result[i] = sid
+            if isinstance(item, dict):
+                MainExampleGenerator.__handle_surrogate_keys_dict(item)
+            elif isinstance(item, list):
+                MainExampleGenerator.__handle_surrogate_keys_list(key, item)
+
+    @staticmethod
+    def __fix_surrogate_relationship(key: str, relation: str) ->  Union[str, None]:
+        result = None
+        if key == 'Datasets':
+            et = 'dataset--AnyDataset'
+            sid = ':'.join([Constants.SRN_NAMESPACE_PREFIX, et, relation, ''])
+            result = sid
+        elif key == 'Components':
+            et = 'work-product-component--AnyWorkProductComponent'
+            sid = ':'.join([Constants.SRN_NAMESPACE_PREFIX, et, relation, ''])
+            result = sid
         return result
 
     @staticmethod
@@ -134,8 +235,13 @@ class MainExampleGenerator(object):
         entities = list()
         for path in paths:
             schema = Utility.load_json(path)
-            if isinstance(schema, dict) and schema.get(Constants.PROPERTIES, dict()).get(Constants.SYS_ID) is not None:
-                entities.append(path)
+            if isinstance(schema, dict):
+                if schema.get(Constants.PROPERTIES, dict()).get(Constants.SYS_ID) is not None:
+                    entities.append(path)
+                else:
+                    kind = schema.get(Constants.X_SCHEMA_SOURCE, '')
+                    if kind.startswith('osdu:wks:Manifest'):
+                        entities.append(path)
         return sorted(entities)
 
     @staticmethod
@@ -157,6 +263,8 @@ class SelfContainedSchema(object):
     TO_BE_CLEANED = ['$id', Constants.LICENSE_KEY]
 
     def __init__(self, schema: dict, fragments: dict):
+        dp = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
+        self.dependencies = Utility.load_json(dp)
         self.fragments = fragments
         self.schema = schema
         self.definitions = dict()
@@ -190,23 +298,25 @@ class SelfContainedSchema(object):
             elif isinstance(item, list):
                 self.__create_self_contained_schema_array(item)
 
-    @staticmethod
-    def __json_to_definition(d_ref: str) -> str:
-        fragment = d_ref.split('/')[-1].replace(Constants.JSON_EXTENSION, '')
+    def __json_to_definition(self, d_ref: str) -> str:
+        fragment = self.__key_to_kind(d_ref)
         return Constants.HASH_DEFINITIONS + fragment
 
     def __get_fragment(self, d_ref):
-        key = d_ref.split('/')[-1]
+        key = self.__key_to_kind(d_ref)
         fragment = self.fragments.get(key)
         if fragment is None:  # not yet cached
-            paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, key)
+            paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, d_ref.split('/')[-1])
             if len(paths) > 0:
                 fragment = Utility.load_json(paths[0])
                 fragment = self.__clean(fragment)
                 self.fragments[key] = fragment
                 self.__create_self_contained_schema_dict(fragment)
-        dk = key.replace(Constants.JSON_EXTENSION, '')
-        self.definitions[dk] = fragment
+            else:
+                fragment = self.schema.get(self.DEF, dict()).get(key)
+                assert (fragment is not None)
+                return
+        self.definitions[key] = fragment
 
     @staticmethod
     def __clean(schema: dict, is_main=False) -> dict:
@@ -216,6 +326,14 @@ class SelfContainedSchema(object):
         if not is_main:
             del scratch['$schema']
         return scratch
+
+    def __key_to_kind(self, d_ref: str) -> str:
+        key = d_ref.split('/')[-1]
+        key = key.replace(Constants.JSON_EXTENSION, '')
+        dep = self.dependencies.get(key)
+        if dep is not None:
+            return dep[Constants.SYS_KIND]
+        return d_ref
 
 
 class ReferenceValueExamples(object):
@@ -245,18 +363,24 @@ class ReferenceValueExamples(object):
                                                          Constants.SRN_NAMESPACE_PREFIX)
                 if et not in ReferenceValueExamples.EXAMPLE:
                     ReferenceValueExamples.EXAMPLE[et] = dict()
-                ReferenceValueExamples.EXAMPLE[et]['default'] = iid
                 if et != 'UnitOfMeasure':
+                    ReferenceValueExamples.EXAMPLE[et]['default'] = iid
                     break
                 else:
-                    um = item.get('data', dict()).get('UnitDimensionName')
-                    if um and um not in ReferenceValueExamples.EXAMPLE[et]:
-                        ReferenceValueExamples.EXAMPLE[et][um] = iid
-                        pr = item.get(Constants.SYS_DATA, dict()).get('PersistableReference')
-                        name = item.get(Constants.SYS_DATA, dict()).get('Code')
-                        ReferenceValueExamples.UOM[um] = {Constants.SYS_ID: iid,
-                                                          'persistableReference': pr,
-                                                          'name': name}
+                    ReferenceValueExamples.__built_uom_references(et, item, iid)
+
+    @staticmethod
+    def __built_uom_references(et: str, item: dict, iid: str):
+        um = item.get('data', dict()).get('UnitDimensionName')
+        if um and um not in ReferenceValueExamples.EXAMPLE[et]:
+            ReferenceValueExamples.EXAMPLE[et][um] = iid
+            pr = item.get(Constants.SYS_DATA, dict()).get('PersistableReference')
+            name = item.get(Constants.SYS_DATA, dict()).get('Code')
+            ReferenceValueExamples.UOM[um] = {Constants.SYS_ID: iid,
+                                              'persistableReference': pr,
+                                              'name': name}
+            if 'default' not in ReferenceValueExamples.EXAMPLE[et] and um == 'length':
+                ReferenceValueExamples.EXAMPLE[et]['default'] = iid
 
 
 class ExampleGenerator(object):
@@ -294,6 +418,8 @@ class ExampleGenerator(object):
             self.__generate_recursive(example, '', schema)
         self.__adjust_kind(example)
         self.__update_meta(example)
+        if 'Manifest' in example.get(Constants.SYS_KIND, ''):
+            self.__post_process_manifest(example)
         return example
 
     def __update_meta(self, example: dict):
@@ -302,10 +428,11 @@ class ExampleGenerator(object):
 
     def __adjust_kind(self, example: dict):
         entity = self.__schema_id.split(os.path.sep)[-1]
-        version = entity.split('.')
-        if len(version) >= 4:
+        parts = entity.split('.')
+        if len(parts) >= 4:
+            sem_version = '.'.join(parts[-4:-1])  # .json removed
             kind_parts = example[Constants.SYS_KIND].split(':')
-            kind_parts[-1] = '.'.join(version[1:4])
+            kind_parts[-1] = sem_version
             example[Constants.SYS_KIND] = ':'.join(kind_parts)
 
     def de_schema(self):
@@ -400,14 +527,15 @@ class ExampleGenerator(object):
     def __reference_from_relationship_pattern(pattern: str, relationship_hint: Union[list, None]) -> str:
         if pattern == Constants.ANY_KIND_PATTERN:
             return '{}:{}:{}:0.0.0'.format(Constants.SRN_NAMESPACE_PREFIX, 'source_name',
-                                           'group_type.IndividualType')
+                                           'group_type' + Constants.SEPARATOR_UNESCAPED + 'IndividualType')
         gt, ty = ExampleGenerator.__handle_pattern_wildcards(relationship_hint)
         reference = ExampleGenerator.__try_find_a_reference_value(gt, ty)
         if reference is None:
             entity = 'SomeUnique{}ID'.format(ty)
             if 'work-product' in gt or 'file' in gt:
                 entity = ty + '-911bb71f-06ab-4deb-8e68-b8c9229dc76b'
-            reference = '{}:{}/{}:{}:'.format(Constants.SRN_NAMESPACE_PREFIX, gt, ty, entity)
+            reference = '{}:{}{}{}:{}:'.format(Constants.SRN_NAMESPACE_PREFIX,
+                                               gt, Constants.SEPARATOR_UNESCAPED, ty, entity)
         return reference
 
     @staticmethod
@@ -418,8 +546,10 @@ class ExampleGenerator(object):
             for rel in relationship_hint:
                 if Constants.GROUP_TYPE_LABEL in rel:
                     gt = rel.get(Constants.GROUP_TYPE_LABEL)
+                    gt = gt.replace('*', 'Any')
                 if Constants.ENTITY_TYPE_LABEL in rel:
                     ty = rel.get(Constants.ENTITY_TYPE_LABEL)
+                    ty = ty.replace('*', 'Any')
             ty = ExampleGenerator.__improve_type_name(gt, ty)
         return gt, ty
 
@@ -459,6 +589,8 @@ class ExampleGenerator(object):
                 no = s_fragment.get('minItems', 1)
                 sv = self.__auto_generate_simple_property(s_fragment[Constants.ITEMS], key)
                 simple = [sv] * no
+            elif typ == Constants.OBJECT:
+                simple = {'Object': 'Object Value'}
             else:  # string
                 simple = self.__auto_generate_simple_string_property(key, s_fragment)
 
@@ -516,6 +648,13 @@ class ExampleGenerator(object):
         return False
 
     @staticmethod
+    def __is_object_type_array_all_of_item(schema_fragment) -> bool:
+        if isinstance(schema_fragment, dict) and Constants.ITEMS in schema_fragment and \
+                Constants.ALL_OF in schema_fragment[Constants.ITEMS]:
+            return True
+        return False
+
+    @staticmethod
     def __get_value_type_format(schema_fragment):
         v_t = ''
         if isinstance(schema_fragment, dict):
@@ -539,7 +678,17 @@ class ExampleGenerator(object):
                 return
             self.__generate_recursive_example(example, key, schema_fragment, val)
 
+    @staticmethod
+    def __is_deprecated(schema_fragment) -> bool:
+        if isinstance(schema_fragment, dict):
+            description = schema_fragment.get(Constants.DESCRIPTION)
+            if description is not None and description.startswith('DEPRECATED'):
+                return True
+        return False
+
     def __generate_recursive_example(self, example: dict, key: str, schema_fragment, val):
+        if self.__is_deprecated(schema_fragment):
+            return
         if 'allOf' in schema_fragment or 'oneOf' in schema_fragment or 'anyOf' in schema_fragment:
             self.__generate_all_any_one_of(example, key, schema_fragment)
         elif 'const' in schema_fragment:
@@ -559,6 +708,8 @@ class ExampleGenerator(object):
                 self.__generate_recursive(example, key + '[]', value)
         elif self.__is_object_type_array_item(schema_fragment):
             self.__generate_array(example, key, schema_fragment)
+        elif self.__is_object_type_array_all_of_item(schema_fragment):
+            self.__generate_all_any_one_of(example, key + '[]', schema_fragment.get(Constants.ITEMS, dict()))
         else:
             self.__generate_process_dictionary(example, key, schema_fragment)
 
@@ -610,6 +761,9 @@ class ExampleGenerator(object):
                 self.__generate_recursive(example, key + '.' + p_k, value)
             elif v_type == Constants.OBJECT:
                 self.__generate_recursive(example, k, value)
+            elif v_type == Constants.ARRAY and \
+                    value.get(Constants.ITEMS, dict()).get(Constants.TYPE, '') == Constants.OBJECT:
+                self.__generate_array(example, k, value)
             else:
                 val = self.__auto_generate_simple_property(schema_fragment[Constants.ITEMS][Constants.PROPERTIES][p_k],
                                                            k)
@@ -662,8 +816,11 @@ class ExampleGenerator(object):
             item['subSchema'] = self.sub_schema_stack[len(self.sub_schema_stack) - 1]
         self.all_properties.append(item)
 
-    def __merge_example(self, example: dict, key_string: str, value, v_type=''):
+    def __merge_example(self, example: dict, key_string: str, in_value, v_type=''):
         self.__make_de_schema(v_type, key_string)
+        value = in_value
+        if v_type is not None and v_type == 'string' and not isinstance(in_value, list):
+            value = str(in_value)
         d = example
         keys = key_string.split('.')
         for i in range(1, len(keys)):
@@ -738,6 +895,20 @@ class ExampleGenerator(object):
                                             'persistableReference': uom['persistableReference'],
                                             'unitOfMeasureID': uom[Constants.SYS_ID] + ':',
                                             'propertyNames': [key]})
+
+    @staticmethod
+    def __post_process_manifest(example: dict):
+        wpc_key = 'surrogate-key:wpc-id-1'
+        file_key = 'surrogate-key:file-1'
+        artefact_key = 'surrogate-key:file-2'
+        example['Data']['WorkProduct'][Constants.SYS_ID] = 'surrogate-key:wp-id-1'
+        example['Data']['WorkProduct'][Constants.SYS_DATA]['Components'] = [wpc_key]
+        example['Data']['WorkProductComponents'][0][Constants.SYS_ID] = wpc_key
+        example['Data']['WorkProductComponents'][0][Constants.SYS_DATA]['DatasetIDs'] = [file_key]
+        example['Data']['WorkProductComponents'][0][Constants.SYS_DATA]['Artefacts'][0]['ResourceID'] = artefact_key
+        example['Data']['Datasets'][0][Constants.SYS_ID] = file_key
+        example['Data']['Datasets'].append(copy.deepcopy(example['Data']['Datasets'][0]))
+        example['Data']['Datasets'][1][Constants.SYS_ID] = artefact_key
 
 
 class ExampleValidator(object):

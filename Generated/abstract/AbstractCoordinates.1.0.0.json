@@ -7,11 +7,11 @@
   "description": "A geographic position on the surface of the earth.",
   "type": "object",
   "properties": {
-    "x": {
+    "X": {
       "description": "x is Easting or Longitude.",
       "type": "number"
     },
-    "y": {
+    "Y": {
       "description": "y is Northing or Latitude.",
       "type": "number"
     }
