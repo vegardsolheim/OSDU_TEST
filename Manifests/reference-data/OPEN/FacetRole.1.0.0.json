@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:I",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:I",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,19 +20,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "I",
         "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
         "Code": "I",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "I"
+        "ID": "I",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:J",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:J",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -49,19 +49,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "J",
         "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
         "Code": "J",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "J"
+        "ID": "J",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:K",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:K",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -78,19 +78,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "K",
         "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
         "Code": "K",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "K"
+        "ID": "K",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:X",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:X",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -107,19 +107,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "X",
         "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
         "Code": "X",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "X"
+        "ID": "X",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:Y",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:Y",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -136,19 +136,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "Y",
         "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
         "Code": "Y",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "Y"
+        "ID": "Y",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:Z",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:Z",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -165,19 +165,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "Z",
         "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
         "Code": "Z",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "Z"
+        "ID": "Z",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:I+",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:I%2B",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -194,19 +194,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "I+",
         "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
         "Code": "I+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "I+"
+        "ID": "I%2B",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:J+",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:J%2B",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -223,19 +223,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "J+",
         "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
         "Code": "J+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "J+"
+        "ID": "J%2B",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:K+",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:K%2B",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -252,19 +252,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "K+",
         "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
         "Code": "K+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "K+"
+        "ID": "K%2B",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:X+",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:X%2B",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -281,19 +281,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "X+",
         "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
         "Code": "X+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "X+"
+        "ID": "X%2B",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:Y+",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:Y%2B",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -310,19 +310,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "Y+",
         "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
         "Code": "Y+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "Y+"
+        "ID": "Y%2B",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:Z+",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:Z%2B",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -339,19 +339,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "Z+",
         "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
         "Code": "Z+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "Z+"
+        "ID": "Z%2B",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:I-",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:I-",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -368,19 +368,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "I-",
         "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
         "Code": "I-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "I-"
+        "ID": "I-",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:J-",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:J-",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -397,19 +397,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "J-",
         "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
         "Code": "J-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "J-"
+        "ID": "J-",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:K-",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:K-",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -426,19 +426,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "K-",
         "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
         "Code": "K-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "K-"
+        "ID": "K-",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:X-",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:X-",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -455,19 +455,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "X-",
         "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
         "Code": "X-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "X-"
+        "ID": "X-",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:Y-",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:Y-",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -484,19 +484,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "Y-",
         "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
         "Code": "Y-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "Y-"
+        "ID": "Y-",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:Z-",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:Z-",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -513,19 +513,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "Z-",
         "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
         "Code": "Z-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "Z-"
+        "ID": "Z-",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:net",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:net",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -542,19 +542,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "net",
         "Description": "Linked to FacetType netgross: Indicates that the property is of kind net or gross, i.e., indicates that the spatial support of a property is averaged only over the net rock or all of the rock. rock or all of the rock.",
         "Code": "net",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "net"
+        "ID": "net",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:gross",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:gross",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -571,19 +571,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "gross",
         "Description": "Linked to FacetType netgross: Indicates that the property is of kind net or gross, i.e., indicates that the spatial support of a property is averaged only over the net rock or all of the rock. rock or all of the rock.",
         "Code": "gross",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "gross"
+        "ID": "gross",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:plus",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:plus",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -600,19 +600,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "plus",
         "Description": "Linked to FacetType direction and used in association with an axis definition such as I, J, K, X, Y, Z, ...: Indicates the direction on a particular axis. Example \"T-\" : My property is associated to the negative direction of my T axis.",
         "Code": "plus",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "plus"
+        "ID": "plus",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:minus",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:minus",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -629,19 +629,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "minus",
         "Description": "Linked to FacetType direction and used in association with an axis definition such as I, J, K, X, Y, Z, ...: Indicates the direction on a particular axis. Example \"T+\" : My property is associated to the positive direction of my T axis.",
         "Code": "minus",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "minus"
+        "ID": "minus",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:average",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:average",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -658,19 +658,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "average",
         "Description": "Linked to FacetType Statistics - Indicates values such as minimum, maximum, average, etc.",
         "Code": "average",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "average"
+        "ID": "average",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:maximum",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:maximum",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -687,19 +687,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "maximum",
         "Description": "Linked to FacetType Statistics - Indicates values such as minimum, maximum, average, etc.",
         "Code": "maximum",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "maximum"
+        "ID": "maximum",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:minimum",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:minimum",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -716,19 +716,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "minimum",
         "Description": "Linked to FacetType Statistics - Indicates values such as minimum, maximum, average, etc.",
         "Code": "minimum",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "minimum"
+        "ID": "minimum",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:minimum threshold",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:minimum%20threshold",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -745,19 +745,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "minimum threshold",
         "Description": "Linked to FacetType Statistics - Indicates values such as minimum, maximum, average, etc.",
         "Code": "minimum threshold",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "minimum threshold"
+        "ID": "minimum%20threshold",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:maximum threshold",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:maximum%20threshold",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -774,19 +774,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "maximum threshold",
         "Description": "Linked to FacetType Statistics - Indicates values such as minimum, maximum, average, etc.",
         "Code": "maximum threshold",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "maximum threshold"
+        "ID": "maximum%20threshold",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:cumulative",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:cumulative",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -803,19 +803,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "cumulative",
         "Description": "Linked to FacetType \"statistics\". Indicates that the associated values are cumulated. Example : \"Cumulative\" for a property kind \"Volume\" indicates that the measured volume have been cumulated.",
         "Code": "cumulative",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "cumulative"
+        "ID": "cumulative",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:surface condition",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:surface%20condition",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -832,19 +832,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "surface condition",
         "Description": "Linked to FacetType conditions: Indicates condition of how the property was acquired, e.g., distinguishing surface condition of a fluid compared to reservoir conditions.",
         "Code": "surface condition",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "surface condition"
+        "ID": "surface%20condition",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:reservoir condition",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:reservoir%20condition",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -861,19 +861,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "reservoir condition",
         "Description": "Linked to FacetType conditions: Indicates condition of how the property was acquired, e.g., distinguishing surface condition of a fluid compared to reservoir conditions.",
         "Code": "reservoir condition",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "reservoir condition"
+        "ID": "reservoir%20condition",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:oil",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:oil",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -890,19 +890,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "oil",
         "Description": "Linked to FacetType \"what\". Indicates that the oil is the element a measure is based on. Example \"oil\" for a property kind \"saturation\" indicates that the quantity is a \"saturation\" of \"oil\".",
         "Code": "oil",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "oil"
+        "ID": "oil",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:water",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:water",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -919,19 +919,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "water",
         "Description": "Linked to FacetType \"what\". Indicates that the water is the element a measure is based on. Example \"water\" for a property kind \"saturation\" indicates that the quantity is a \"saturation\" of \"water\".",
         "Code": "water",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "water"
+        "ID": "water",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:gas",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:gas",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -948,19 +948,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "gas",
         "Description": "Linked to FacetType \"what\". Indicates that the gas is the element a measure is based on. Example \"gas\" for a property kind \"saturation\" indicates that the quantity is a \"saturation\" of \"gas\".",
         "Code": "gas",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "gas"
+        "ID": "gas",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetRole:condensate",
-      "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:condensate",
+      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -977,14 +977,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "condensate",
         "Description": "Linked to FacetType \"what\". Indicates that the gas is the element a measure is based on. ",
         "Code": "condensate",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "condensate"
+        "ID": "condensate",
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     }
   ]

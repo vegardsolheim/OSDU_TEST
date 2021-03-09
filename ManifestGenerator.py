@@ -400,15 +400,16 @@ class ManifestGenerator(object):
         aliases = result.get(ManifestGenerator.NAME_ALIAS, list())
         values = ManifestGenerator.__extract_array_elements(value)
         for i, v in enumerate(values):
+            val = urllib.parse.quote(v)
             if i + 1 > len(aliases):
                 aliases.append(dict())
             alias = aliases[i]
             if key == 'AliasNameTypeID':
                 alias[key] = '{}:reference-data{}AliasNameType:{}:'.format(Constants.SRN_NAMESPACE_PREFIX,
-                                                                           Constants.GROUP_TYPE_SEPARATOR, v)
+                                                                           Constants.GROUP_TYPE_SEPARATOR, val)
             elif key == 'DefinitionOrganisationID':
                 alias[key] = '{}:reference-data{}StandardsOrganisation:{}:'.format(Constants.SRN_NAMESPACE_PREFIX,
-                                                                                   Constants.GROUP_TYPE_SEPARATOR, v)
+                                                                                   Constants.GROUP_TYPE_SEPARATOR, val)
             else:
                 alias[key] = v
         return aliases

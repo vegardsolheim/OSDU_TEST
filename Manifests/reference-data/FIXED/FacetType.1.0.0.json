@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetType:conditions",
-      "kind": "osdu:wks:reference-data.FacetType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetType:conditions",
+      "kind": "osdu:wks:reference-data--FacetType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,19 +20,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "conditions",
         "Description": "Indicates condition of how the property was acquired, e.g., distinguishing surface condition of a fluid compared to reservoir conditions.",
         "Code": "conditions",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "conditions"
+        "ID": "conditions",
+        "Source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetType:direction",
-      "kind": "osdu:wks:reference-data.FacetType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetType:direction",
+      "kind": "osdu:wks:reference-data--FacetType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -49,19 +49,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "direction",
         "Description": "Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
         "Code": "direction",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "direction"
+        "ID": "direction",
+        "Source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetType:netgross",
-      "kind": "osdu:wks:reference-data.FacetType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetType:netgross",
+      "kind": "osdu:wks:reference-data--FacetType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -78,19 +78,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "netgross",
         "Description": "Indicates that the property is of kind net or gross, i.e., indicates that the spatial support of a property is averaged only over the net rock or all of the rock. rock or all of the rock.",
         "Code": "netgross",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "netgross"
+        "ID": "netgross",
+        "Source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetType:qualifier",
-      "kind": "osdu:wks:reference-data.FacetType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetType:qualifier",
+      "kind": "osdu:wks:reference-data--FacetType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -107,19 +107,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "qualifier",
         "Description": "Used to capture any other context not covered by the other facet types listed here.",
         "Code": "qualifier",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "qualifier"
+        "ID": "qualifier",
+        "Source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetType:statistics",
-      "kind": "osdu:wks:reference-data.FacetType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetType:statistics",
+      "kind": "osdu:wks:reference-data--FacetType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -136,19 +136,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "statistics",
         "Description": "Indicates values such as minimum, maximum, average, etc.",
         "Code": "statistics",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "statistics"
+        "ID": "statistics",
+        "Source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/FacetType:what",
-      "kind": "osdu:wks:reference-data.FacetType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FacetType:what",
+      "kind": "osdu:wks:reference-data--FacetType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -165,14 +165,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "what",
         "Description": "Indicates the element that is measured, for example, the concentration of a mineral.",
         "Code": "what",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "what"
+        "ID": "what",
+        "Source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd."
       }
     }
   ]

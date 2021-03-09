@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:cells",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:cells",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -20,19 +20,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "cells",
         "Description": "Allows to select representation's cells",
         "Code": "cells",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "cells"
+        "ID": "cells",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:column edges",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:column%20edges",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -49,19 +49,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "column edges",
         "Description": "Allows to select representation's column edges",
         "Code": "column edges",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "column edges"
+        "ID": "column%20edges",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:columns",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:columns",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -78,19 +78,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "columns",
         "Description": "Allows to select representation's columns",
         "Code": "columns",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "columns"
+        "ID": "columns",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:contacts",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:contacts",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -107,19 +107,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "contacts",
         "Description": "Allows to select representation's contacts",
         "Code": "contacts",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "contacts"
+        "ID": "contacts",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:coordinate lines",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:coordinate%20lines",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -136,19 +136,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "coordinate lines",
         "Description": "Allows to select representation's coordinate lines",
         "Code": "coordinate lines",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "coordinate lines"
+        "ID": "coordinate%20lines",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:edges",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:edges",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -165,19 +165,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "edges",
         "Description": "Allows to select representation's edges",
         "Code": "edges",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "edges"
+        "ID": "edges",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:edges per column",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:edges%20per%20column",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -194,19 +194,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "edges per column",
         "Description": "Allows to select representation's edges per column",
         "Code": "edges per column",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "edges per column"
+        "ID": "edges%20per%20column",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:enumerated elements",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:enumerated%20elements",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -223,19 +223,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "enumerated elements",
         "Description": "Allows to select representation's enumerated elements",
         "Code": "enumerated elements",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "enumerated elements"
+        "ID": "enumerated%20elements",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:faces",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:faces",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -252,19 +252,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "faces",
         "Description": "Allows to select representation's faces",
         "Code": "faces",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "faces"
+        "ID": "faces",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:faces per cell",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:faces%20per%20cell",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -281,19 +281,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "faces per cell",
         "Description": "Allows to select representation's faces per cell",
         "Code": "faces per cell",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "faces per cell"
+        "ID": "faces%20per%20cell",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:interval edges",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:interval%20edges",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -310,19 +310,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "interval edges",
         "Description": "Allows to select representation's interval edges",
         "Code": "interval edges",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "interval edges"
+        "ID": "interval%20edges",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:intervals",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:intervals",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -339,19 +339,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "intervals",
         "Description": "Allows to select representation's intervals",
         "Code": "intervals",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "intervals"
+        "ID": "intervals",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:I0",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:I0",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -368,19 +368,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "I0",
         "Description": "Allows to select representation's I0",
         "Code": "I0",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "I0"
+        "ID": "I0",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:I0 edges",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:I0%20edges",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -397,19 +397,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "I0 edges",
         "Description": "Allows to select representation's I0 edges",
         "Code": "I0 edges",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "I0 edges"
+        "ID": "I0%20edges",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:J0",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:J0",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -426,19 +426,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "J0",
         "Description": "Allows to select representation's J0",
         "Code": "J0",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "J0"
+        "ID": "J0",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:J0 edges",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:J0%20edges",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -455,19 +455,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "J0 edges",
         "Description": "Allows to select representation's J0 edges",
         "Code": "J0 edges",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "J0 edges"
+        "ID": "J0%20edges",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:layers",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:layers",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -484,19 +484,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "layers",
         "Description": "Allows to select representation's layers",
         "Code": "layers",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "layers"
+        "ID": "layers",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:nodes",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:nodes",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -513,19 +513,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "nodes",
         "Description": "Allows to select representation's nodes",
         "Code": "nodes",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "nodes"
+        "ID": "nodes",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:nodes per cell",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:nodes%20per%20cell",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -542,19 +542,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "nodes per cell",
         "Description": "Allows to select representation's nodes per cell",
         "Code": "nodes per cell",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "nodes per cell"
+        "ID": "nodes%20per%20cell",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:nodes per edge",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:nodes%20per%20edge",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -571,19 +571,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "nodes per edge",
         "Description": "Allows to select representation's nodes per edge",
         "Code": "nodes per edge",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "nodes per edge"
+        "ID": "nodes%20per%20edge",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:nodes per face",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:nodes%20per%20face",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -600,19 +600,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "nodes per face",
         "Description": "Allows to select representation's nodes per face",
         "Code": "nodes per face",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "nodes per face"
+        "ID": "nodes%20per%20face",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:patches",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:patches",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -629,19 +629,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "patches",
         "Description": "Allows to select representation's patches",
         "Code": "patches",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "patches"
+        "ID": "patches",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:pillars",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:pillars",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -658,19 +658,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "pillars",
         "Description": "Allows to select representation's pillars",
         "Code": "pillars",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "pillars"
+        "ID": "pillars",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:regions",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:regions",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -687,19 +687,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "regions",
         "Description": "Allows to select representation's regions",
         "Code": "regions",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "regions"
+        "ID": "regions",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:representation",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:representation",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -716,19 +716,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "representation",
         "Description": "Allows to select representation's representation",
         "Code": "representation",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "representation"
+        "ID": "representation",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:subnodes",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:subnodes",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -745,19 +745,19 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "subnodes",
         "Description": "Allows to select representation's subnodes",
         "Code": "subnodes",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "subnodes"
+        "ID": "subnodes",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data/IndexableElement:triangles",
-      "kind": "osdu:wks:reference-data.IndexableElement:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:triangles",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -774,14 +774,14 @@
           "{{ISO_3166_ALPHA_2_CODE}}"
         ]
       },
-      "source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.",
       "data": {
         "Name": "triangles",
         "Description": "Allows to select representation's triangles",
         "Code": "triangles",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "triangles"
+        "ID": "triangles",
+        "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     }
   ]

@@ -1,0 +1,61 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyTableLookupType:StringTableLookup",
+      "kind": "osdu:wks:reference-data--PropertyTableLookupType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "String Table Lookup",
+        "Description": "A String to Integer Lookup table, used to associate a integer to a string value, commonly used in Facies property description.",
+        "Code": "StringTableLookup",
+        "AttributionAuthority": "OSDU",
+        "ID": "StringTableLookup",
+        "Source": "Workbook Authoring/PropertyTableLookupType.1.0.0.xlsx; commit SHA dac613a6."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyTableLookupType:DoubleTableLookup",
+      "kind": "osdu:wks:reference-data--PropertyTableLookupType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Double Table Lookup",
+        "Description": "A Double lookup table, used to associated key value pairs",
+        "Code": "DoubleTableLookup",
+        "AttributionAuthority": "OSDU",
+        "ID": "DoubleTableLookup",
+        "Source": "Workbook Authoring/PropertyTableLookupType.1.0.0.xlsx; commit SHA dac613a6."
+      }
+    }
+  ]
+}

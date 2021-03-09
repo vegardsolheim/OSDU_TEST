@@ -8,7 +8,7 @@ from typing import Tuple
 
 
 class EnergisticsPropertyConverter(object):
-    SAVE_PROPERTY = False
+    SAVE_PROPERTY = True
     PROPERTIES_XLSX = 'PWLS v3.0 Properties.xlsx'
     PROPERTY_KEY = 'Property GUID'
     PROPERTY_NAME = 'PWLS 3 property'
