@@ -24,13 +24,16 @@
           "x-osdu-attribution-publication": "PWLS 3",
           "x-osdu-attribution-revision": 3,
           "x-osdu-existing-standard": "PWLS 3",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/PropertyType:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PropertyType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ParentName": {
           "type": "string",
           "title": "Parent Name",
           "description": "The name of the parent PropertyType.",
-          "x-osdu-is-derived": "PropertyType:Name",
+          "x-osdu-is-derived": {
+            "RelationshipPropertyName": "ParentPropertyTypeID",
+            "TargetPropertyName": "Name"
+          },
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-attribution-publication": "PWLS 3",
           "x-osdu-attribution-revision": 3
@@ -43,7 +46,7 @@
           "x-osdu-attribution-publication": "PWLS 3",
           "x-osdu-attribution-revision": 3,
           "x-osdu-existing-standard": "PWLS 3",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitQuantity:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitQuantity:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       },
       "required": [

@@ -19,13 +19,17 @@
           "type": "array",
           "title": "UTCDateTimeValues",
           "description": "Array of datetime in iso-format (in ascending order) \"yyyy-MM-dd  HH:mm\\\":\\\"UTC\\\",\\\"type\\\":\\\"DTM\\\"",
-          "items": {}
+          "items": {
+            "type": "string"
+          }
         },
         "GeologicTimeValues": {
           "type": "array",
           "title": "GeologicTimeValues",
           "description": "Array of geologic time values in Year (annums). This value must be positive if it represents a Geological Event in the past.\nMust be negative if it represents a geological event in the future.",
-          "items": {}
+          "items": {
+            "type": "number"
+          }
         }
       }
     }

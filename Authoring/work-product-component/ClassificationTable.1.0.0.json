@@ -28,14 +28,14 @@
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-attribution-publication": "The OSDU Data Platform"
         },
-        "PropertyTableLookupType": {
+        "PropertyTableLookupTypeID": {
           "type": "string",
-          "title": "PropertyTableLookupType",
-          "description": "Defines the type of Property table lookup. It can be either a StringTableLookup or a DoubleTableLookup. \nString to Integer Lookup table, used to associate a integer to a string value, commonly used in Facies property description.\nDouble lookup table, used to associated key value pairs",
-          "example": "StringTable or DoubleTable",
+          "title": "Property Table Lookup Type ID",
+          "description": "Defines the type of Property table lookup. It can be either a StringTableLookup or a DoubleTableLookup. \nString to Integer Lookup table, used to associate a integer to a string value, commonly used in Facies property description.\nDouble lookup table, used to associated key value pairs.",
+          "example": "namespace:reference-data--PropertyTableLookupType:StringTableLookup:",
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/PropertyTableLookupType:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PropertyTableLookupType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }

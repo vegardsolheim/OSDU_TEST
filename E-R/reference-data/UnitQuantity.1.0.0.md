@@ -192,6 +192,7 @@ Status: Authoring
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | referred to by | [ParameterType.1.0.0](ParameterType.1.0.0.md) | QuantityTypeID | one |
+| referred to by | [PropertyType.1.0.0](PropertyType.1.0.0.md) | UnitQuantityID | one |
 | referred to by | [UnitOfMeasure.1.0.0](UnitOfMeasure.1.0.0.md) | UnitQuantityID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

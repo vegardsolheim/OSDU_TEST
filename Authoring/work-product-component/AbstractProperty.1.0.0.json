@@ -30,7 +30,7 @@
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-existing-standard": "RESQML",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/IndexableElement:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-IndexableElement:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "CategoryID": {
           "type": "string",
@@ -38,7 +38,7 @@
           "description": "The category the property belongs to. It can be either discrete, categorical, Continuous, Comment or a Boolean",
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-existing-standard": "RESQML",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/PropertyCategory:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PropertyCategory:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "MaxValue": {
           "type": "number",
@@ -75,7 +75,7 @@
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-existing-standard": "FrameOfReference",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/UnitOfMeasure:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ClassificationTableID": {
           "type": "string",
@@ -84,7 +84,7 @@
           "format": "json-pointer",
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "pattern": "^[\\w\\-\\.]+:work-product-component\\/ClassificationTable:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-ClassificationTable:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "PropertyTypeID": {
           "type": "string",
@@ -93,7 +93,7 @@
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-existing-standard": "PWLS 3.0",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\/PropertyType:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PropertyType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "RealizationIndices": {
           "type": "array",
@@ -101,7 +101,9 @@
           "description": "Optional element indicating the realization index (metadata). Used if the property is the result of a multi-realization process.",
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "items": {}
+          "items": {
+            "type": "number"
+          }
         },
         "FacetIDs": {
           "type": "array",
@@ -113,7 +115,7 @@
           "items": {
             "type": "object",
             "title": "Facet",
-            "description": "A tuple FacetType, FacetRole, both calling specific references_x000D__x000D_FacetType: Enumeration of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics). _x000D__x000D_FacetRole: Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as \"maximum\", \"minimum\" which apply to a lot of different property types.",
+            "description": "A tuple FacetType, FacetRole, both calling specific references\n\nFacetType: Enumeration of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics). \n\nFacetRole: Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as \"maximum\", \"minimum\" which apply to a lot of different property types.",
             "properties": {
               "FacetTypeID": {
                 "type": "string",
@@ -123,7 +125,7 @@
                 "x-osdu-attribution-authority": "Energistics",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-existing-standard": "RESQML",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\/FacetType:.+:[0-9]*$"
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FacetType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "FacetRoleID": {
                 "type": "string",
@@ -133,7 +135,7 @@
                 "x-osdu-attribution-authority": "Energistics",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-existing-standard": "RESQML",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\/FacetRole:.+:[0-9]*$"
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FacetRole:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               }
             },
             "required": [
@@ -146,10 +148,12 @@
           "type": "array",
           "title": "TimeValues",
           "description": "Always present when attached to time values, even when time values defined through time series (array of date-times). If the property is attached to a time-series object, denormalized array of time to ease search",
-          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime",
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "items": {}
+          "items": {
+            "type": "string"
+          }
         },
         "TimeIndices": {
           "type": "number",
@@ -165,7 +169,7 @@
           "format": "json-pointer",
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "pattern": "^[\\w\\-\\.]+:work-product-component\\/TimeSeries:.+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TimeSeries:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }
