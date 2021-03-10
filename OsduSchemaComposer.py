@@ -725,6 +725,10 @@ class ExcelProposalParser(object):
             else:
                 for p in pps.properties:
                     self.__add_nested_member(p, prp_dict)
+        else:
+            Logger.log_error_or_warning(
+                'Error: {}:{} is not in the list of worksheets: {}'.format(self.current_workbook, rfo,
+                                                                           ', '.join(self.named_objects.keys())))
 
     def __import_all_of_from_sheet(self, prp_dict, pps):
         d = {Constants.TYPE: Constants.OBJECT}
@@ -961,8 +965,8 @@ class ProposalSheet(object):
     def __get_cell_value_cleaned(self, column, row_no):
         cell = self.sheet.cell(row_no, column)
         value = cell.value
-        if cell.font.strike:
-            value = 'strike: {}'.format(value)
+        # This only works for entire cell font settings: if cell.font.strike:
+        #     value = 'strike: {}'.format(value)  # nobody reacts on this either
         return value
 
     @staticmethod
