@@ -197,12 +197,190 @@
                     "title": "Comments",
                     "description": "Comments and remarks.",
                     "x-osdu-skip-indexing": true
+                  },
+                  "FluidSystem": {
+                    "type": "object",
+                    "title": "Fluid System",
+                    "description": "Provides the overall description of the drilling fluids system.",
+                    "properties": {
+                      "FluidSystemName": {
+                        "type": "string",
+                        "title": "Fluid System Name",
+                        "description": "Free text string of the common name or product name of the drilling mud.",
+                        "example": "KCL Polymer"
+                      },
+                      "FluidPurposeID": {
+                        "type": "string",
+                        "title": "Fluid Purpose ID",
+                        "description": "The purpose the mud will play in this hole section (can be Sweep, Displacement Mud).",
+                        "example": "Sweep, Displacement Mud",
+                        "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidRole:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                        "x-osdu-relationship": [
+                          {
+                            "GroupType": "reference-data",
+                            "EntityType": "FluidRole"
+                          }
+                        ]
+                      },
+                      "FluidProperties": {
+                        "type": "array",
+                        "title": "Fluid Properties",
+                        "description": "An array of planned / designed properties of the fluid for the Interval / Phase. Properties may have a specified value or a range that should be maintained",
+                        "items": {
+                          "type": "object",
+                          "title": "Fluids Property",
+                          "description": "A description of fluid used in the drilling of a wellbore",
+                          "properties": {
+                            "FluidPropertyNameID": {
+                              "type": "string",
+                              "title": "Fluid Property Name",
+                              "description": "An open reference list of fluid properties",
+                              "example": "MW, PV, YP, Gels (10sec), Gels (10min)",
+                              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidPropertyName:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                              "x-osdu-relationship": [
+                                {
+                                  "GroupType": "reference-data",
+                                  "EntityType": "FluidPropertyName"
+                                }
+                              ]
+                            },
+                            "FluidFacets": {
+                              "type": "array",
+                              "title": "Fluid Facets",
+                              "description": "Array of Fluids facet that describes each individual programmed property of the fluids.",
+                              "example": "Measured, Range (Min), Range (Max)",
+                              "items": {
+                                "type": "object",
+                                "title": "Fluid Facet",
+                                "description": "A description of an individual facet composing a fluid",
+                                "properties": {
+                                  "Name": {
+                                    "type": "string",
+                                    "title": "Title",
+                                    "description": "Description",
+                                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidPropertyFacetName:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                    "x-osdu-relationship": [
+                                      {
+                                        "GroupType": "reference-data",
+                                        "EntityType": "FluidPropertyFacetName"
+                                      }
+                                    ]
+                                  },
+                                  "FluidPropertyFacetNameID": {
+                                    "type": "number",
+                                    "title": "Fluid Property Type Facet Name ID",
+                                    "description": "Identifier to the list of potential types of Fluid Property Facet (e.g. Measured, Range (Min), Range (Max)",
+                                    "example": "Measured, Range (Min), Range (Max)",
+                                    "x-osdu-frame-of-reference": "UOM:FluidPropertyUnit"
+                                  },
+                                  "FluidPropertyUnit": {
+                                    "type": "string",
+                                    "title": "Fluid Property Unit",
+                                    "description": "The measurement unit of the Fluid Property Value",
+                                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                    "x-osdu-relationship": [
+                                      {
+                                        "GroupType": "reference-data",
+                                        "EntityType": "UnitOfMeasure"
+                                      }
+                                    ]
+                                  },
+                                  "MeasuredPropertyID": {
+                                    "type": "string",
+                                    "title": "Measured Property Identifier",
+                                    "description": "The unique identifier of the fluid property (density or temperature measurement,\u2026.)",
+                                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitQuantity:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                    "x-osdu-relationship": [
+                                      {
+                                        "GroupType": "reference-data",
+                                        "EntityType": "UnitQuantity"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "required": [
+                                  "Name",
+                                  "FluidPropertyFacetNameID",
+                                  "FluidPropertyUnit",
+                                  "MeasuredPropertyID"
+                                ]
+                              }
+                            }
+                          },
+                          "required": [
+                            "FluidPropertyNameID",
+                            "FluidFacets"
+                          ]
+                        }
+                      },
+                      "BarrelFormulation": {
+                        "type": "object",
+                        "title": "Barrel Formulation",
+                        "description": "Description of the formulation to be used for the drilling activity",
+                        "properties": {
+                          "BarrelFormulationProductName": {
+                            "type": "string",
+                            "title": "Barrel Formulation Name",
+                            "description": "Name of the formulation",
+                            "example": "Bentonite, Caustic Soda, Soda Ash"
+                          },
+                          "BarrelFormulationConcentrationValue": {
+                            "type": "number",
+                            "title": "Barrel Formulation Value",
+                            "description": "The actual value of the Barrel Formulation concentration",
+                            "x-osdu-frame-of-reference": "UOM:BarrelFormulationConcentrationUnitOfMeasure"
+                          },
+                          "BarrelFormulationConcentrationUnitOfMeasure": {
+                            "type": "string",
+                            "title": "Barrel Formulation Concentration Unit",
+                            "description": "The concentration unit of the Barrel Formulation",
+                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                            "x-osdu-relationship": [
+                              {
+                                "GroupType": "reference-data",
+                                "EntityType": "UnitOfMeasure"
+                              }
+                            ]
+                          },
+                          "BarrelFormulationQuantityValue": {
+                            "type": "number",
+                            "title": "Barrel Formulation Quantity",
+                            "description": "The actual value of the Barrel Formulation quantity"
+                          },
+                          "BarrelFormulationQuantityUnitOfMeasure": {
+                            "type": "string",
+                            "title": "Barrel Formulation Concentration Unit",
+                            "description": "The quantity unit of measure of the Barrel Formulation",
+                            "x-osdu-frame-of-reference": "UOM:BarrelFormulationQuantityUnitOfMeasure",
+                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                            "x-osdu-relationship": [
+                              {
+                                "GroupType": "reference-data",
+                                "EntityType": "UnitOfMeasure"
+                              }
+                            ]
+                          }
+                        },
+                        "required": [
+                          "BarrelFormulationProductName"
+                        ]
+                      },
+                      "PolymerType": {
+                        "type": "string",
+                        "title": "Polymer Type",
+                        "description": "Type of polymers present in mud system."
+                      }
+                    },
+                    "required": [
+                      "FluidProperties"
+                    ]
                   }
                 },
                 "required": [
                   "IntervalName",
                   "IntervalTopMeasuredDepth",
-                  "IntervalBaseMeasuredDepth"
+                  "IntervalBaseMeasuredDepth",
+                  "FluidSystem"
                 ]
               }
             },

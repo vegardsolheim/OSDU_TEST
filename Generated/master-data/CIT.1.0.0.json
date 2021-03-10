@@ -1,0 +1,223 @@
+{
+  "x-osdu-license": "Copyright 2021, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/CIT.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "x-osdu-schema-source": "osdu:wks:master-data--CIT:1.0.0",
+  "title": "CIT",
+  "description": "Operating parameters of a Casing Integrity Test",
+  "type": "object",
+  "properties": {
+    "id": {
+      "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
+      "title": "Entity ID",
+      "type": "string",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-CIT:[\\w\\-\\.\\:\\%]+$",
+      "example": "namespace:master-data--CIT:3b71126f-a780-5518-9ab8-3c30605248fc"
+    },
+    "kind": {
+      "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
+      "title": "Entity Kind",
+      "type": "string",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
+      "example": "osdu:wks:master-data--CIT:1.0.0"
+    },
+    "version": {
+      "description": "The version number of this OSDU resource; set by the framework.",
+      "title": "Version Number",
+      "type": "integer",
+      "format": "int64",
+      "example": 1562066009929332
+    },
+    "acl": {
+      "description": "The access control tags associated with this entity.",
+      "title": "Access Control List",
+      "$ref": "../abstract/AbstractAccessControlList.1.0.0.json"
+    },
+    "legal": {
+      "description": "The entity's legal tags and compliance status. The actual contents associated with the legal tags is managed by the Compliance Service.",
+      "title": "Legal Tags",
+      "$ref": "../abstract/AbstractLegalTags.1.0.0.json"
+    },
+    "tags": {
+      "title": "Tag Dictionary",
+      "description": "A generic dictionary of string keys mapping to string value. Only strings are permitted as keys and values.",
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "example": {
+        "NameOfKey": "String value"
+      }
+    },
+    "createTime": {
+      "description": "Timestamp of the time at which initial version of this OSDU resource object was created. Set by the System. The value is a combined date-time string in ISO-8601 given in UTC.",
+      "title": "Resource Object Creation DateTime",
+      "type": "string",
+      "format": "date-time",
+      "example": "2020-12-16T11:46:20.163Z"
+    },
+    "createUser": {
+      "title": "Resource Object Creation User Reference",
+      "description": "The user reference, which created the first version of this resource object. Set by the System.",
+      "type": "string",
+      "example": "some-user@some-company-cloud.com"
+    },
+    "modifyTime": {
+      "description": "Timestamp of the time at which this version of the OSDU resource object was created. Set by the System. The value is a combined date-time string in ISO-8601 given in UTC.",
+      "title": "Resource Object Version Creation DateTime",
+      "type": "string",
+      "format": "date-time",
+      "example": "2020-12-16T11:52:24.477Z"
+    },
+    "modifyUser": {
+      "title": "Resource Object Version Creation User Reference",
+      "description": "The user reference, which created this version of this resource object. Set by the System.",
+      "type": "string",
+      "example": "some-user@some-company-cloud.com"
+    },
+    "ancestry": {
+      "description": "The links to data, which constitute the inputs.",
+      "title": "Ancestry",
+      "$ref": "../abstract/AbstractLegalParentList.1.0.0.json"
+    },
+    "meta": {
+      "description": "The Frame of Reference meta data section linking the named properties to self-contained definitions.",
+      "title": "Frame of Reference Meta Data",
+      "type": "array",
+      "items": {
+        "$ref": "../abstract/AbstractMetaItem.1.0.0.json"
+      }
+    },
+    "data": {
+      "allOf": [
+        {
+          "$ref": "../abstract/AbstractCommonResources.1.0.0.json"
+        },
+        {
+          "$ref": "../abstract/AbstractMaster.1.0.0.json"
+        },
+        {
+          "$ref": "../abstract/AbstractProject.1.0.0.json"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "CasingIntegrityEvaluation": {
+              "type": "object",
+              "title": "Casing Integrity Evaluation",
+              "description": "a link to the casing integrity evaluation information",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen",
+              "properties": {
+                "Name": {
+                  "type": "string",
+                  "title": "Name",
+                  "description": "A name given to the evaluation",
+                  "example": "CIT",
+                  "x-osdu-skip-indexing": true,
+                  "x-osdu-attribution-authority": "The Open Group",
+                  "x-osdu-attribution-publication": "The OSDU Data Platform",
+                  "x-osdu-attribution-revision": "evergreen"
+                },
+                "TestFluidDensity": {
+                  "type": "number",
+                  "title": "Test Fluid Density",
+                  "description": "The density of the test fluid used during this integrity test",
+                  "x-osdu-skip-indexing": true,
+                  "x-osdu-frame-of-reference": "UOM:density",
+                  "x-osdu-attribution-authority": "The Open Group",
+                  "x-osdu-attribution-publication": "The OSDU Data Platform",
+                  "x-osdu-attribution-revision": "evergreen"
+                },
+                "TestPressure": {
+                  "type": "number",
+                  "title": "Test Pressure",
+                  "description": "The pressure to be used during the test",
+                  "x-osdu-skip-indexing": true,
+                  "x-osdu-frame-of-reference": "UOM:pressure",
+                  "x-osdu-attribution-authority": "The Open Group",
+                  "x-osdu-attribution-publication": "The OSDU Data Platform",
+                  "x-osdu-attribution-revision": "evergreen"
+                },
+                "TestPumpingRate": {
+                  "type": "number",
+                  "title": "Test Pumping Rate",
+                  "description": "The pumping rate to be used during the integrity test",
+                  "x-osdu-skip-indexing": true,
+                  "x-osdu-frame-of-reference": "UOM:flow rate",
+                  "x-osdu-attribution-authority": "The Open Group",
+                  "x-osdu-attribution-publication": "The OSDU Data Platform",
+                  "x-osdu-attribution-revision": "evergreen"
+                },
+                "HoldTime": {
+                  "type": "string",
+                  "title": "Hold Time",
+                  "description": "The amount of time that the test pressure should be maintained during the integrity test",
+                  "format": "date-time",
+                  "x-osdu-skip-indexing": true,
+                  "x-osdu-frame-of-reference": "DateTime",
+                  "x-osdu-attribution-authority": "The Open Group",
+                  "x-osdu-attribution-publication": "The OSDU Data Platform",
+                  "x-osdu-attribution-revision": "evergreen"
+                },
+                "Comments": {
+                  "type": "string",
+                  "title": "Comments",
+                  "description": "Comments associated with the integrity test",
+                  "x-osdu-skip-indexing": true,
+                  "x-osdu-attribution-authority": "The Open Group",
+                  "x-osdu-attribution-publication": "The OSDU Data Platform",
+                  "x-osdu-attribution-revision": "evergreen"
+                },
+                "TubularAssemblyID": {
+                  "type": "string",
+                  "title": "Tubular Assembly ID",
+                  "description": "Identifier of the Tubular Assembly to be tested",
+                  "x-osdu-skip-indexing": true,
+                  "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                  "x-osdu-relationship": [
+                    {
+                      "GroupType": "work-product-component",
+                      "EntityType": "TubularAssembly"
+                    }
+                  ]
+                }
+              }
+            },
+            "WellboreID": {
+              "type": "none",
+              "title": "Wellbore ID"
+            },
+            "RigUtilizationID": {
+              "type": "none",
+              "title": "Rig Utilization ID"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "properties": {
+            "ExtensionProperties": {
+              "type": "object"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "required": [
+    "kind",
+    "acl",
+    "legal"
+  ],
+  "additionalProperties": false,
+  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-inheriting-from-kind": [
+    {
+      "name": "Project",
+      "kind": "osdu:wks:AbstractProject:1.0.0"
+    }
+  ]
+}

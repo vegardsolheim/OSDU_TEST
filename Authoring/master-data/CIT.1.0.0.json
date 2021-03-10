@@ -1,0 +1,107 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/CIT.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Casing Integrity Test",
+  "description": "Operating parameters of a Casing Integrity Test",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractProject.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "CasingIntegrityEvaluation": {
+          "type": "object",
+          "title": "Casing Integrity Evaluation",
+          "description": "a link to the casing integrity evaluation information",
+          "x-osdu-skip-indexing": true,
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen",
+          "properties": {
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "A name given to the evaluation",
+              "example": "CIT",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
+            "TestFluidDensity": {
+              "type": "number",
+              "title": "Test Fluid Density",
+              "description": "The density of the test fluid used during this integrity test",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-frame-of-reference": "UOM:density",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
+            "TestPressure": {
+              "type": "number",
+              "title": "Test Pressure",
+              "description": "The pressure to be used during the test",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-frame-of-reference": "UOM:pressure",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
+            "TestPumpingRate": {
+              "type": "number",
+              "title": "Test Pumping Rate",
+              "description": "The pumping rate to be used during the integrity test",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-frame-of-reference": "UOM:flow rate",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
+            "HoldTime": {
+              "type": "string",
+              "title": "Hold Time",
+              "description": "The amount of time that the test pressure should be maintained during the integrity test",
+              "format": "date-time",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-frame-of-reference": "DateTime",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
+            "Comments": {
+              "type": "string",
+              "title": "Comments",
+              "description": "Comments associated with the integrity test",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
+            "TubularAssemblyID": {
+              "type": "string",
+              "title": "Tubular Assembly ID",
+              "description": "Identifier of the Tubular Assembly to be tested",
+              "x-osdu-skip-indexing": true,
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            }
+          }
+        },
+        "WellboreID": {
+          "type": "none",
+          "title": "Wellbore ID"
+        },
+        "RigUtilizationID": {
+          "type": "none",
+          "title": "Rig Utilization ID"
+        }
+      }
+    }
+  ]
+}

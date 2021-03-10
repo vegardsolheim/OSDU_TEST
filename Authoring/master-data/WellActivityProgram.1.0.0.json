@@ -100,7 +100,7 @@
                 "x-osdu-attribution-revision": "evergreen",
                 "items": {
                   "type": "string",
-                  "pattern": "^[\\w\\-\\.]+:master-data\\-\\-BHARun:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                  "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-BHARun:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                 }
               },
               "PlannedLithologyIDs": {
@@ -134,7 +134,7 @@
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen",
-                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-EvaluationPlan:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-EvaluationPlan:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "KickTolerance": {
                 "type": "number",

@@ -107,8 +107,8 @@ class Constants(object):
     WILDCARD = '*'
     CARDINALITY_MANY = WILDCARD
     SURROGATE_KEY = '(surrogate-key:.+|'
-    COLLECTION_PATTERN = '(work-product|work-product-component)'
     ANY_NUMBER_PATTERN = '^[0-9]+$'
+    ANY_RECORD_ID_PATTERN = ':'.join([SRN_NAMESPACE_PREFIX_P, ANY_ENTITY_PATTERN, ANY_PATTERN, ANY_VERSION_OR_NONE])
     GROUP_TYPE_LABEL = 'GroupType'
     ENTITY_TYPE_LABEL = 'EntityType'
     DOLLAR_ID = 'https://schema.osdu.opengroup.org/json/{}/{}.{}.json'
@@ -144,6 +144,7 @@ class Constants(object):
     X_NATURAL_KEY = 'x-osdu-natural-key'
     X_SCHEMA_SOURCE = 'x-osdu-schema-source'
     X_INHERITING_FROM = 'x-osdu-inheriting-from-kind'
+    X_SUPPORTED_FORMATS = 'x-osdu-supported-file-formats'
     ABSTRACTIONS = {'AbstractReferenceType': 'ReferenceType',
                     'AbstractWPCGroupType': 'WorkProductComponent',
                     'AbstractProject': 'Project',
@@ -158,16 +159,19 @@ class Constants(object):
 
     @staticmethod
     def create_pattern(group_type: str, entity_type: str) -> str:
-        if group_type == Constants.WILDCARD:
-            group_type = Constants.ANY_GROUP_PATTERN
-        else:  # incoming *
-            group_type = group_type.replace(Constants.WILDCARD, Constants.ANY_GROUP_ENTITY_PATTERN_PREFIX)
-        if entity_type == Constants.WILDCARD:
-            entity_type = Constants.ANY_ENTITY_PATTERN
-        else:  # incoming *
-            entity_type = entity_type.replace(Constants.WILDCARD, Constants.ANY_GROUP_ENTITY_PATTERN_PREFIX)
+        if group_type == Constants.WILDCARD and entity_type == Constants.WILDCARD:
+            type_expression = Constants.ANY_GROUP_PATTERN
+        else:
+            if group_type == Constants.WILDCARD:
+                group_type = Constants.ANY_GROUP_PATTERN
+            else:  # incoming *
+                group_type = group_type.replace(Constants.WILDCARD, Constants.ANY_GROUP_ENTITY_PATTERN_PREFIX)
+            if entity_type == Constants.WILDCARD:
+                entity_type = Constants.ANY_ENTITY_PATTERN
+            else:  # incoming *
+                entity_type = entity_type.replace(Constants.WILDCARD, Constants.ANY_GROUP_ENTITY_PATTERN_PREFIX)
 
-        type_expression = Constants.de_multiplex(group_type, entity_type)
+            type_expression = Constants.de_multiplex(group_type, entity_type)
 
         fmt = Constants.SRN_NAMESPACE_PREFIX_P + ':{}:' + Constants.ANY_PATTERN + ':' + Constants.ANY_VERSION_OR_NONE
         return fmt.format(type_expression)
@@ -177,6 +181,10 @@ class Constants(object):
         group_types = list()
         entity_types = list()
         if in_pattern is None or in_pattern == Constants.ANY_KIND_PATTERN:
+            return group_types, entity_types
+        elif in_pattern == Constants.ANY_RECORD_ID_PATTERN:
+            group_types.append(Constants.ANY_GROUP)
+            entity_types.append(Constants.ANY_OBJECT)
             return group_types, entity_types
         pattern = Constants.__remove_standard_elements(in_pattern)
         if pattern != in_pattern and pattern != Constants.ANY_KIND_PATTERN:
@@ -526,7 +534,7 @@ class ExcelProposalParser(object):
     HDR_OBJ_ROW = 1
     HDR_PRP_ROW = 4
     HDR_OBJ = ['Version', 'Object Name', 'Title', 'Description', 'Group Type',
-               'Governance Model', 'Governance Authorities']
+               'Governance Model', 'Governance Authorities', 'Supported File Formats']
     HDR_VERSION = 0
     HDR_ENTITY_TYPE = 1
     HDR_TITLE = 2
@@ -534,6 +542,7 @@ class ExcelProposalParser(object):
     HDR_GROUP_TYPE = 4
     HDR_GOV_MODEL = 5
     HDR_GOV_AUTHORITIES = 6
+    HDR_SUPPORTED_FORMATS = 7
     HDR_PRP = ['Name', 'Title', 'Description', 'Type', 'Format', 'Constant', 'Example', 'Referenced Object',
                'RO Version', 'RO Group Type', 'Is Required?', 'Is Derived?', 'Is Indexed?', 'State', 'Action',
                'Frame of Reference', 'Authority', 'Publication', 'Revision', 'Existing Standard']
@@ -637,8 +646,11 @@ class ExcelProposalParser(object):
         self.major = versions[0]
         self.minor = versions[1]
         self.patch = versions[2]
-        self.__create_schema()
-        Utility.save_json(self.schema, self.pps.authoring)
+        if self.__create_schema():
+            Utility.save_json(self.schema, self.pps.authoring)
+        else:
+            Logger.log_error_or_warning(
+                'Error: workbook {} has not been saved with computed cells.'.format(self.current_workbook))
 
     def __fix_un_versioned_references(self):
         latest_version = dict()
@@ -676,13 +688,18 @@ class ExcelProposalParser(object):
                 group_type = Constants.ABSTRACT
             schema[key] = Constants.create_dollar_ref(group_type, latest_version[entity])
 
-    def __create_schema(self):
+    def __create_schema(self) -> bool:
         self.__create_entity_schema_header()
         sheet_group_type = self.pps.header_obj_values.get(self.HDR_OBJ[self.HDR_GROUP_TYPE], 'None')
-        container, obj_prp = self.__create_group_type_common_schema(sheet_group_type)
-        required = self.__add_properties(obj_prp)
-        if len(required) > 0:
-            container[Constants.REQUIRED] = required
+        if isinstance(sheet_group_type, str):
+            container, obj_prp = self.__create_group_type_common_schema(sheet_group_type)
+            required = self.__add_properties(obj_prp)
+            if len(required) > 0:
+                container[Constants.REQUIRED] = required
+            ok = True
+        else:
+            ok = False
+        return ok
 
     def __add_properties(self, prp):
         required = list()
@@ -708,6 +725,10 @@ class ExcelProposalParser(object):
             else:
                 for p in pps.properties:
                     self.__add_nested_member(p, prp_dict)
+        else:
+            Logger.log_error_or_warning(
+                'Error: {}:{} is not in the list of worksheets: {}'.format(self.current_workbook, rfo,
+                                                                           ', '.join(self.named_objects.keys())))
 
     def __import_all_of_from_sheet(self, prp_dict, pps):
         d = {Constants.TYPE: Constants.OBJECT}
@@ -765,7 +786,9 @@ class ExcelProposalParser(object):
     def __create_entity_schema_header(self):
         gov_model = self.pps.header_obj_values.get(self.HDR_OBJ[self.HDR_GOV_MODEL])
         gov_authorities = self.pps.header_obj_values.get(self.HDR_OBJ[self.HDR_GOV_AUTHORITIES])
+        supported_formats = self.pps.header_obj_values.get(self.HDR_OBJ[self.HDR_SUPPORTED_FORMATS])
         self.schema = {Constants.OSDU_REVIEW_STATUS: self.pps.approval_state,
+                       Constants.X_SUPPORTED_FORMATS: [],
                        Constants.X_GOVERNANCE_MODEL: gov_model,
                        Constants.X_GOVERNANCE_AUTHORITIES: gov_model,
                        Constants.D_ID: Constants.DOLLAR_ID.format(self.group_type, self.pps.entity_type,
@@ -778,18 +801,23 @@ class ExcelProposalParser(object):
                                                                                  self.pps.entity_type)),
                        Constants.TYPE: Constants.OBJECT
                        }
-        self.__set_governance(gov_model, gov_authorities)
+        self.__set_governance(gov_model, gov_authorities, supported_formats)
 
-    def __set_governance(self, gov_model, gov_authorities):
+    def __set_governance(self, gov_model, gov_authorities, supported_formats):
         if gov_model is None:
             self.schema = self.__delete_schema_key(self.schema, Constants.X_GOVERNANCE_MODEL)
-        else:
+        elif isinstance(gov_model, str):
             self.schema[Constants.X_GOVERNANCE_MODEL] = gov_model.upper()
         if gov_authorities is None or not isinstance(gov_authorities, str):
             self.schema = self.__delete_schema_key(self.schema, Constants.X_GOVERNANCE_AUTHORITIES)
         else:
             org_codes = gov_authorities.split(Constants.WORKBOOK_ARRAY_SEPARATOR)
             self.schema[Constants.X_GOVERNANCE_AUTHORITIES] = org_codes
+        if supported_formats is None or not isinstance(supported_formats, str):
+            self.schema = self.__delete_schema_key(self.schema, Constants.X_SUPPORTED_FORMATS)
+        else:
+            formats = supported_formats.split(Constants.WORKBOOK_ARRAY_SEPARATOR)
+            self.schema[Constants.X_SUPPORTED_FORMATS] = formats
 
     @staticmethod
     def __delete_schema_key(schema: dict, key: str) -> dict:
@@ -937,8 +965,8 @@ class ProposalSheet(object):
     def __get_cell_value_cleaned(self, column, row_no):
         cell = self.sheet.cell(row_no, column)
         value = cell.value
-        if cell.font.strike:
-            value = 'strike: {}'.format(value)
+        # This only works for entire cell font settings: if cell.font.strike:
+        #     value = 'strike: {}'.format(value)  # nobody reacts on this either
         return value
 
     @staticmethod
@@ -956,7 +984,7 @@ class ProposalSheet(object):
     def __assert_headers(self):
         message = list()
         group_type = self.header_obj_values.get(ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_GROUP_TYPE], 'None')
-        if group_type != Constants.NESTED and len(ExcelProposalParser.HDR_OBJ) != len(self.headers_obj):
+        if group_type != Constants.NESTED and not self.__all_required_headers_present():
             message.append(
                 'Not all entity type headers found. Expected: {}'.format(', '.join(ExcelProposalParser.HDR_OBJ)))
         if len(ExcelProposalParser.HDR_PRP) != len(self.headers_prp):
@@ -973,12 +1001,25 @@ class ProposalSheet(object):
             else:
                 Logger.log_error_or_warning('\n'.join(message))
 
+    def __all_required_headers_present(self) -> bool:
+        ok = True
+        required = ExcelProposalParser.HDR_OBJ[:-1]
+        headers = self.headers_obj.keys()
+        for r in required:
+            ok = ok and r in headers
+        return ok
+
     def __assert_header_consistency(self, message):
         self.entity_type = self.header_obj_values.get(ExcelProposalParser.HDR_OBJ[ExcelProposalParser.HDR_ENTITY_TYPE],
                                                       None)
         if self.entity_type is None:
             et = 'Missing EntityName'
             message.append(et)
+        elif not isinstance(self.entity_type, str):
+            sheet = self.sheet.title
+            message.append('Error extracting fundamental entity properties from sheet "{}" -'
+                           ' please open the workbook and save it to make computed values available.'.format(sheet))
+            return message
         else:
             et = self.entity_type
             self.authoring = os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, self.group_type,
@@ -996,8 +1037,7 @@ class ProposalSheet(object):
                                         'None') not in Constants.NESTED_OPTIONS:
             message.append(
                 'Unexpected group-type "{}", expected "nested" '
-                'because the sheet name does not contain a semantic version number.'.format(
-                    et))
+                'because the sheet name does not contain a semantic version number.'.format(et))
         return message
 
 
@@ -1051,6 +1091,8 @@ class ProposalRecord(object):
                     self.pattern = js.get(Constants.PATTERN)
                     if self.pattern is not None:  # only then change example
                         self.example = js.get(Constants.EXAMPLE)
+                    else:
+                        self.example = js
             except json.JSONDecodeError:
                 pass
             except Exception:
@@ -1633,7 +1675,7 @@ class OsduSchemaComposer(object):
                 self.entity_info.entity_type, root))
         groups, entities = Constants.unpack_pattern(raw[Constants.PATTERN])
         if len(groups) == 0 and len(entities) == 0:
-            Logger.error_abort(
+            Logger.log_error_or_warning(
                 'Error: relationship pattern for {} does not resolve: {}'.format(root, raw[Constants.PATTERN]))
         for i in range(0, len(entities)):
             entity = entities[i]

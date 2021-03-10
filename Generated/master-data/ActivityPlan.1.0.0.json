@@ -223,13 +223,13 @@
                     "items": {
                       "type": "object",
                       "title": "Statistics",
-                      "description": "Individual Statistics that define the rate of penetration of an activity",
+                      "description": "Structure that describes a individual statistic record of the operations from an activity.",
                       "properties": {
                         "StatisticRecord": {
                           "type": "number",
                           "title": "Statistic Record",
                           "description": "Record of the statistic estimation",
-                          "x-osdu-frame-of-reference": "UOM:length per time"
+                          "x-osdu-frame-of-reference": "UOM:time"
                         },
                         "ProbabilityTypeID": {
                           "type": "string",
@@ -257,13 +257,13 @@
                     "items": {
                       "type": "object",
                       "title": "Statistics",
-                      "description": "Individual Statistics that define the rate of penetration of an activity",
+                      "description": "Structure that describes a individual statistic record of the operations from an activity.",
                       "properties": {
                         "StatisticRecord": {
                           "type": "number",
                           "title": "Statistic Record",
                           "description": "Record of the statistic estimation",
-                          "x-osdu-frame-of-reference": "UOM:length per time"
+                          "x-osdu-frame-of-reference": "UOM:time"
                         },
                         "ProbabilityTypeID": {
                           "type": "string",
@@ -289,7 +289,33 @@
                     "title": "Rate Of Penetration Statiscs",
                     "description": "Statistics that define the rate of penetration of this activity",
                     "items": {
-                      "type": "object"
+                      "type": "object",
+                      "title": "ROP Statistics",
+                      "description": "Individual Statistics that define the rate of penetration of an activity",
+                      "properties": {
+                        "StatisticRecord": {
+                          "type": "number",
+                          "title": "Statistic Record",
+                          "description": "Record of the statistic estimation",
+                          "x-osdu-frame-of-reference": "UOM:length per time"
+                        },
+                        "ProbabilityTypeID": {
+                          "type": "string",
+                          "title": "Probability Type Identifier",
+                          "description": "Identifier of the probability type the value is describing",
+                          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PPFGCurveProbability:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                          "x-osdu-relationship": [
+                            {
+                              "GroupType": "reference-data",
+                              "EntityType": "PPFGCurveProbability"
+                            }
+                          ]
+                        }
+                      },
+                      "required": [
+                        "StatisticRecord",
+                        "ProbabilityTypeID"
+                      ]
                     }
                   },
                   "Comment": {

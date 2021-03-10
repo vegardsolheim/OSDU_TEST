@@ -15,29 +15,30 @@
     {
       "type": "object",
       "properties": {
-        "RiskID": {
+        "WellboreID": {
           "type": "string",
-          "title": "RiskID",
-          "description": "an individual risk",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Risk:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "title": "Wellbore ID",
+          "description": "Identifier of the planned Wellbore",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "RiskStartDepth": {
-          "type": "string",
-          "title": "Risk Start Depth",
-          "description": "start depth of the risk interval",
-          "x-osdu-frame-of-reference": "UOM:Length"
+        "FluidIntervals": {
+          "type": "array",
+          "title": "Fluid Intervals",
+          "description": "An array of fluid intervals that in turn describe the target fluid properties that should be implemented",
+          "items": {
+            "type": "object"
+          }
         },
-        "RiskEndDepth": {
+        "FluidsSupplierID": {
           "type": "string",
-          "title": "Risk End Depth",
-          "description": "end depth of the risk interval",
-          "x-osdu-frame-of-reference": "UOM:Length"
+          "title": "Fluids Supplier ID",
+          "description": "Identifier of the fluids supplier company",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       },
       "required": [
-        "RiskID",
-        "RiskStartDepth",
-        "RiskEndDepth"
+        "WellboreID",
+        "FluidIntervals"
       ]
     }
   ]

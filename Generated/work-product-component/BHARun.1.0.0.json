@@ -1,0 +1,2796 @@
+{
+  "x-osdu-license": "Copyright 2021, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/BHARun.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "x-osdu-schema-source": "osdu:wks:work-product-component--BHARun:1.0.0",
+  "title": "BHARun",
+  "description": "A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole.",
+  "type": "object",
+  "properties": {
+    "id": {
+      "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
+      "title": "Entity ID",
+      "type": "string",
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-BHARun:[\\w\\-\\.\\:\\%]+$",
+      "example": "namespace:work-product-component--BHARun:0260e996-daaf-5b2c-af65-b8ade75340e5"
+    },
+    "kind": {
+      "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
+      "title": "Entity Kind",
+      "type": "string",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
+      "example": "osdu:wks:work-product-component--BHARun:1.0.0"
+    },
+    "version": {
+      "description": "The version number of this OSDU resource; set by the framework.",
+      "title": "Version Number",
+      "type": "integer",
+      "format": "int64",
+      "example": 1562066009929332
+    },
+    "acl": {
+      "description": "The access control tags associated with this entity.",
+      "title": "Access Control List",
+      "$ref": "../abstract/AbstractAccessControlList.1.0.0.json"
+    },
+    "legal": {
+      "description": "The entity's legal tags and compliance status. The actual contents associated with the legal tags is managed by the Compliance Service.",
+      "title": "Legal Tags",
+      "$ref": "../abstract/AbstractLegalTags.1.0.0.json"
+    },
+    "tags": {
+      "title": "Tag Dictionary",
+      "description": "A generic dictionary of string keys mapping to string value. Only strings are permitted as keys and values.",
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "example": {
+        "NameOfKey": "String value"
+      }
+    },
+    "createTime": {
+      "description": "Timestamp of the time at which initial version of this OSDU resource object was created. Set by the System. The value is a combined date-time string in ISO-8601 given in UTC.",
+      "title": "Resource Object Creation DateTime",
+      "type": "string",
+      "format": "date-time",
+      "example": "2020-12-16T11:46:20.163Z"
+    },
+    "createUser": {
+      "title": "Resource Object Creation User Reference",
+      "description": "The user reference, which created the first version of this resource object. Set by the System.",
+      "type": "string",
+      "example": "some-user@some-company-cloud.com"
+    },
+    "modifyTime": {
+      "description": "Timestamp of the time at which this version of the OSDU resource object was created. Set by the System. The value is a combined date-time string in ISO-8601 given in UTC.",
+      "title": "Resource Object Version Creation DateTime",
+      "type": "string",
+      "format": "date-time",
+      "example": "2020-12-16T11:52:24.477Z"
+    },
+    "modifyUser": {
+      "title": "Resource Object Version Creation User Reference",
+      "description": "The user reference, which created this version of this resource object. Set by the System.",
+      "type": "string",
+      "example": "some-user@some-company-cloud.com"
+    },
+    "ancestry": {
+      "description": "The links to data, which constitute the inputs.",
+      "title": "Ancestry",
+      "$ref": "../abstract/AbstractLegalParentList.1.0.0.json"
+    },
+    "meta": {
+      "description": "The Frame of Reference meta data section linking the named properties to self-contained definitions.",
+      "title": "Frame of Reference Meta Data",
+      "type": "array",
+      "items": {
+        "$ref": "../abstract/AbstractMetaItem.1.0.0.json"
+      }
+    },
+    "data": {
+      "allOf": [
+        {
+          "$ref": "../abstract/AbstractCommonResources.1.0.0.json"
+        },
+        {
+          "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+        },
+        {
+          "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "NameWell": {
+              "type": "string",
+              "title": "Name Well",
+              "description": "Human recognizable context for the well that contains the wellbore.",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
+            "NameWellbore": {
+              "type": "string",
+              "title": "Name Wellbore",
+              "description": "Human recognizable context for the wellbore that contains the bottom hole assembly.",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "Human recognizable context for the run.",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
+            "TubularID": {
+              "type": "string",
+              "title": "Tubular I D",
+              "description": "This represents a foreign key to the tubular (assembly) \n\t\t\t\t\tthat was utilized in this run.",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "work-product-component",
+                  "EntityType": "TubularAssembly"
+                }
+              ]
+            },
+            "ActivityStartDateTime": {
+              "type": "string",
+              "title": "Activity Start Date-Time",
+              "description": "Date and time that activities started.",
+              "format": "date-time",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-frame-of-reference": "DateTime",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
+            "ActivityStopDateTime": {
+              "type": "string",
+              "title": "Activity Stop Date-Time",
+              "description": "Date and time that activities stopped.",
+              "format": "date-time",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-frame-of-reference": "DateTime",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
+            "DrillingStartDateTime": {
+              "type": "string",
+              "title": "Drilling Start Date-Time",
+              "description": "Start on bottom - date and time.",
+              "format": "date-time",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-frame-of-reference": "DateTime",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
+            "DrillingStopDateTime": {
+              "type": "string",
+              "title": "Drilling Stop Date-Time",
+              "description": "Start off bottom - date and time.",
+              "format": "date-time",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-frame-of-reference": "DateTime",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
+            "Dogleg": {
+              "type": "number",
+              "title": "Dogleg",
+              "description": "Planned dogleg severity.",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-frame-of-reference": "UOM:angle per length",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
+            "DoglegMx": {
+              "type": "number",
+              "title": "Dogleg Mx",
+              "description": "dogleg severity - Maximum.",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-frame-of-reference": "UOM:angle per length",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
+            "StatusBha": {
+              "type": "string",
+              "title": "Status Bha",
+              "description": "Bottom hole assembly status.",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen",
+              "x-osdu-existing-standard": "Proposed reference values: final, progress, plan, unknown",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BhaStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "BhaStatus"
+                }
+              ]
+            },
+            "NumBitRun": {
+              "type": "string",
+              "title": "Num Bit Run",
+              "description": "Bit run number.",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
+            "NumStringRun": {
+              "type": "number",
+              "title": "Num String Run",
+              "description": "The BHA (drilling string) run number.",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
+            "TripReason": {
+              "type": "string",
+              "title": "Reason Trip",
+              "description": "Reason for trip.",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ReasonTripType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "ReasonTripType"
+                }
+              ]
+            },
+            "ObjectiveBha": {
+              "type": "string",
+              "title": "Objective Bha",
+              "description": "Objective of bottom hole assembly.",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
+            "WellID": {
+              "type": "string",
+              "title": "Well I D",
+              "description": "Unique identifier for the well. This uniquely represents\n\t\t\t\tthe well referenced by the (possibly non-unique) nameWell.",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "Well"
+                }
+              ]
+            },
+            "WellboreID": {
+              "type": "string",
+              "title": "Wellbore I D",
+              "description": "Unique identifier for the wellbore.  This uniquely represents\n\t\t\t\tthe wellbore referenced by the (possibly non-unique) nameWellbore.",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "Wellbore"
+                }
+              ]
+            },
+            "RunParameterPlans": {
+              "type": "array",
+              "title": "Run Parameter Plans",
+              "description": "Identifiers of the associated run parameter plans.",
+              "x-osdu-skip-indexing": true,
+              "items": {
+                "type": "object",
+                "title": "Run Parameter Plan",
+                "description": "Operating parameters of a drill string run",
+                "properties": {
+                  "RunStartHoleMeasuredDepth": {
+                    "type": "number",
+                    "title": "Run-Start Hole Measured-Depth",
+                    "description": "The start measured depth of the hole section at the start of the run",
+                    "x-osdu-skip-indexing": true,
+                    "x-osdu-frame-of-reference": "UOM:length",
+                    "x-osdu-attribution-authority": "The Open Group",
+                    "x-osdu-attribution-publication": "The OSDU Data Platform",
+                    "x-osdu-attribution-revision": "evergreen"
+                  },
+                  "RunEndtHoleMeasuredDepth": {
+                    "type": "number",
+                    "title": "Run-End Hole Measured-Depth",
+                    "description": "The end measured depth of the hole section at the end of the run",
+                    "x-osdu-skip-indexing": true,
+                    "x-osdu-frame-of-reference": "UOM:length",
+                    "x-osdu-attribution-authority": "The Open Group",
+                    "x-osdu-attribution-publication": "The OSDU Data Platform",
+                    "x-osdu-attribution-revision": "evergreen"
+                  },
+                  "OperationParameterPlan": {
+                    "type": "object",
+                    "title": "Operation Parameter Plan",
+                    "description": "A series of operating parameters observed during the run",
+                    "x-osdu-skip-indexing": true,
+                    "x-osdu-attribution-authority": "The Open Group",
+                    "x-osdu-attribution-publication": "The OSDU Data Platform",
+                    "x-osdu-attribution-revision": "evergreen",
+                    "properties": {
+                      "RealizationStrategy": {
+                        "type": "string",
+                        "title": "Realization Strategy",
+                        "description": "The realization strategy utilized in this series of operation parameters",
+                        "example": "linearInterpolation",
+                        "x-osdu-skip-indexing": true,
+                        "x-osdu-attribution-authority": "The Open Group",
+                        "x-osdu-attribution-publication": "The OSDU Data Platform",
+                        "x-osdu-attribution-revision": "evergreen"
+                      },
+                      "TorqueOnBottomGroup": {
+                        "type": "object",
+                        "title": "Torque On Bottom Group",
+                        "description": "A group of parameters that refer to Torque on Bottom",
+                        "x-osdu-skip-indexing": true,
+                        "x-osdu-attribution-authority": "The Open Group",
+                        "x-osdu-attribution-publication": "The OSDU Data Platform",
+                        "x-osdu-attribution-revision": "evergreen",
+                        "properties": {
+                          "MaximumTorqueOnBottom": {
+                            "type": "object",
+                            "title": "Maximum Torque On Bottom",
+                            "description": "The planned maximum torque while on bottom",
+                            "x-osdu-skip-indexing": true,
+                            "x-osdu-attribution-authority": "The Open Group",
+                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                            "x-osdu-attribution-revision": "evergreen",
+                            "properties": {
+                              "Point": {
+                                "type": "array",
+                                "title": "Point",
+                                "description": "the pair of points associated with the parameter group.",
+                                "x-osdu-skip-indexing": true,
+                                "x-osdu-attribution-authority": "The Open Group",
+                                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                "x-osdu-attribution-revision": "evergreen",
+                                "items": {
+                                  "type": "object",
+                                  "title": "Point",
+                                  "description": "The definition of the point",
+                                  "properties": {
+                                    "ObservationMeasuredDepth": {
+                                      "type": "number",
+                                      "title": "M D",
+                                      "description": "The measured depth at which the measurement was observed",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-frame-of-reference": "UOM:length",
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "Value": {
+                                      "type": "number",
+                                      "title": "Value",
+                                      "description": "The value observed at the measured depth",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "ValueUnitID": {
+                                      "type": "string",
+                                      "title": "Value Unit I D",
+                                      "description": "Unit of measure of the Value value",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                      "x-osdu-relationship": [
+                                        {
+                                          "GroupType": "reference-data",
+                                          "EntityType": "UnitOfMeasure"
+                                        }
+                                      ]
+                                    },
+                                    "PointsSources": {
+                                      "type": "array",
+                                      "title": "Points Sources",
+                                      "description": "The source indicator associated with this point.",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "items": {
+                                        "type": "object",
+                                        "title": "The definition of the points used as a source for each individual critical point",
+                                        "description": "Parameters set or observed during a BHA run",
+                                        "properties": {
+                                          "Name": {
+                                            "type": "string",
+                                            "title": "Name",
+                                            "description": "The name of the Source Indicator Type. For example Manual Input",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "Value": {
+                                            "type": "number",
+                                            "title": "Value",
+                                            "description": "The value at that point.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "ValueUnitID": {
+                                            "type": "string",
+                                            "title": "Value Unit I D",
+                                            "description": "Unit of measure of the Value value",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen",
+                                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                            "x-osdu-relationship": [
+                                              {
+                                                "GroupType": "reference-data",
+                                                "EntityType": "UnitOfMeasure"
+                                              }
+                                            ]
+                                          },
+                                          "Description": {
+                                            "type": "string",
+                                            "title": "Description",
+                                            "description": "Description associated with the source indicator type.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          }
+                                        },
+                                        "required": [
+                                          "Name",
+                                          "Value",
+                                          "ValueUnitID"
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "required": [
+                                    "ObservationMeasuredDepth",
+                                    "Value",
+                                    "ValueUnitID",
+                                    "PointsSources"
+                                  ]
+                                }
+                              }
+                            },
+                            "required": [
+                              "Point"
+                            ]
+                          },
+                          "MinimumTorqueOnBottom": {
+                            "type": "object",
+                            "title": "Minimum Torque On Bottom",
+                            "description": "The planned minimum torque while on bottom",
+                            "x-osdu-skip-indexing": true,
+                            "x-osdu-attribution-authority": "The Open Group",
+                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                            "x-osdu-attribution-revision": "evergreen",
+                            "properties": {
+                              "Point": {
+                                "type": "array",
+                                "title": "Point",
+                                "description": "the pair of points associated with the parameter group.",
+                                "x-osdu-skip-indexing": true,
+                                "x-osdu-attribution-authority": "The Open Group",
+                                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                "x-osdu-attribution-revision": "evergreen",
+                                "items": {
+                                  "type": "object",
+                                  "title": "Point",
+                                  "description": "The definition of the point",
+                                  "properties": {
+                                    "ObservationMeasuredDepth": {
+                                      "type": "number",
+                                      "title": "M D",
+                                      "description": "The measured depth at which the measurement was observed",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-frame-of-reference": "UOM:length",
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "Value": {
+                                      "type": "number",
+                                      "title": "Value",
+                                      "description": "The value observed at the measured depth",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "ValueUnitID": {
+                                      "type": "string",
+                                      "title": "Value Unit I D",
+                                      "description": "Unit of measure of the Value value",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                      "x-osdu-relationship": [
+                                        {
+                                          "GroupType": "reference-data",
+                                          "EntityType": "UnitOfMeasure"
+                                        }
+                                      ]
+                                    },
+                                    "PointsSources": {
+                                      "type": "array",
+                                      "title": "Points Sources",
+                                      "description": "The source indicator associated with this point.",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "items": {
+                                        "type": "object",
+                                        "title": "The definition of the points used as a source for each individual critical point",
+                                        "description": "Parameters set or observed during a BHA run",
+                                        "properties": {
+                                          "Name": {
+                                            "type": "string",
+                                            "title": "Name",
+                                            "description": "The name of the Source Indicator Type. For example Manual Input",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "Value": {
+                                            "type": "number",
+                                            "title": "Value",
+                                            "description": "The value at that point.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "ValueUnitID": {
+                                            "type": "string",
+                                            "title": "Value Unit I D",
+                                            "description": "Unit of measure of the Value value",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen",
+                                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                            "x-osdu-relationship": [
+                                              {
+                                                "GroupType": "reference-data",
+                                                "EntityType": "UnitOfMeasure"
+                                              }
+                                            ]
+                                          },
+                                          "Description": {
+                                            "type": "string",
+                                            "title": "Description",
+                                            "description": "Description associated with the source indicator type.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          }
+                                        },
+                                        "required": [
+                                          "Name",
+                                          "Value",
+                                          "ValueUnitID"
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "required": [
+                                    "ObservationMeasuredDepth",
+                                    "Value",
+                                    "ValueUnitID",
+                                    "PointsSources"
+                                  ]
+                                }
+                              }
+                            },
+                            "required": [
+                              "Point"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "MaximumTorqueOnBottom",
+                          "MinimumTorqueOnBottom"
+                        ]
+                      },
+                      "RPMGroup": {
+                        "type": "object",
+                        "title": "R.P.M. Group",
+                        "description": "A group of parameters that refer to RPM (rotations per minute)",
+                        "x-osdu-skip-indexing": true,
+                        "x-osdu-attribution-authority": "The Open Group",
+                        "x-osdu-attribution-publication": "The OSDU Data Platform",
+                        "x-osdu-attribution-revision": "evergreen",
+                        "properties": {
+                          "MaximumRPM": {
+                            "type": "object",
+                            "title": "Maximum RPM",
+                            "description": "The planned maximum rotary speed for the run",
+                            "x-osdu-skip-indexing": true,
+                            "x-osdu-attribution-authority": "The Open Group",
+                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                            "x-osdu-attribution-revision": "evergreen",
+                            "properties": {
+                              "Point": {
+                                "type": "array",
+                                "title": "Point",
+                                "description": "the pair of points associated with the parameter group.",
+                                "x-osdu-skip-indexing": true,
+                                "x-osdu-attribution-authority": "The Open Group",
+                                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                "x-osdu-attribution-revision": "evergreen",
+                                "items": {
+                                  "type": "object",
+                                  "title": "Point",
+                                  "description": "The definition of the point",
+                                  "properties": {
+                                    "ObservationMeasuredDepth": {
+                                      "type": "number",
+                                      "title": "M D",
+                                      "description": "The measured depth at which the measurement was observed",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-frame-of-reference": "UOM:length",
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "Value": {
+                                      "type": "number",
+                                      "title": "Value",
+                                      "description": "The value observed at the measured depth",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "ValueUnitID": {
+                                      "type": "string",
+                                      "title": "Value Unit I D",
+                                      "description": "Unit of measure of the Value value",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                      "x-osdu-relationship": [
+                                        {
+                                          "GroupType": "reference-data",
+                                          "EntityType": "UnitOfMeasure"
+                                        }
+                                      ]
+                                    },
+                                    "PointsSources": {
+                                      "type": "array",
+                                      "title": "Points Sources",
+                                      "description": "The source indicator associated with this point.",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "items": {
+                                        "type": "object",
+                                        "title": "The definition of the points used as a source for each individual critical point",
+                                        "description": "Parameters set or observed during a BHA run",
+                                        "properties": {
+                                          "Name": {
+                                            "type": "string",
+                                            "title": "Name",
+                                            "description": "The name of the Source Indicator Type. For example Manual Input",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "Value": {
+                                            "type": "number",
+                                            "title": "Value",
+                                            "description": "The value at that point.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "ValueUnitID": {
+                                            "type": "string",
+                                            "title": "Value Unit I D",
+                                            "description": "Unit of measure of the Value value",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen",
+                                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                            "x-osdu-relationship": [
+                                              {
+                                                "GroupType": "reference-data",
+                                                "EntityType": "UnitOfMeasure"
+                                              }
+                                            ]
+                                          },
+                                          "Description": {
+                                            "type": "string",
+                                            "title": "Description",
+                                            "description": "Description associated with the source indicator type.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          }
+                                        },
+                                        "required": [
+                                          "Name",
+                                          "Value",
+                                          "ValueUnitID"
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "required": [
+                                    "ObservationMeasuredDepth",
+                                    "Value",
+                                    "ValueUnitID",
+                                    "PointsSources"
+                                  ]
+                                }
+                              }
+                            },
+                            "required": [
+                              "Point"
+                            ]
+                          },
+                          "MinimumRPM": {
+                            "type": "object",
+                            "title": "Minimum RPM",
+                            "description": "The planned minimum rotary speed for the run",
+                            "x-osdu-skip-indexing": true,
+                            "x-osdu-attribution-authority": "The Open Group",
+                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                            "x-osdu-attribution-revision": "evergreen",
+                            "properties": {
+                              "Point": {
+                                "type": "array",
+                                "title": "Point",
+                                "description": "the pair of points associated with the parameter group.",
+                                "x-osdu-skip-indexing": true,
+                                "x-osdu-attribution-authority": "The Open Group",
+                                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                "x-osdu-attribution-revision": "evergreen",
+                                "items": {
+                                  "type": "object",
+                                  "title": "Point",
+                                  "description": "The definition of the point",
+                                  "properties": {
+                                    "ObservationMeasuredDepth": {
+                                      "type": "number",
+                                      "title": "M D",
+                                      "description": "The measured depth at which the measurement was observed",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-frame-of-reference": "UOM:length",
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "Value": {
+                                      "type": "number",
+                                      "title": "Value",
+                                      "description": "The value observed at the measured depth",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "ValueUnitID": {
+                                      "type": "string",
+                                      "title": "Value Unit I D",
+                                      "description": "Unit of measure of the Value value",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                      "x-osdu-relationship": [
+                                        {
+                                          "GroupType": "reference-data",
+                                          "EntityType": "UnitOfMeasure"
+                                        }
+                                      ]
+                                    },
+                                    "PointsSources": {
+                                      "type": "array",
+                                      "title": "Points Sources",
+                                      "description": "The source indicator associated with this point.",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "items": {
+                                        "type": "object",
+                                        "title": "The definition of the points used as a source for each individual critical point",
+                                        "description": "Parameters set or observed during a BHA run",
+                                        "properties": {
+                                          "Name": {
+                                            "type": "string",
+                                            "title": "Name",
+                                            "description": "The name of the Source Indicator Type. For example Manual Input",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "Value": {
+                                            "type": "number",
+                                            "title": "Value",
+                                            "description": "The value at that point.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "ValueUnitID": {
+                                            "type": "string",
+                                            "title": "Value Unit I D",
+                                            "description": "Unit of measure of the Value value",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen",
+                                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                            "x-osdu-relationship": [
+                                              {
+                                                "GroupType": "reference-data",
+                                                "EntityType": "UnitOfMeasure"
+                                              }
+                                            ]
+                                          },
+                                          "Description": {
+                                            "type": "string",
+                                            "title": "Description",
+                                            "description": "Description associated with the source indicator type.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          }
+                                        },
+                                        "required": [
+                                          "Name",
+                                          "Value",
+                                          "ValueUnitID"
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "required": [
+                                    "ObservationMeasuredDepth",
+                                    "Value",
+                                    "ValueUnitID",
+                                    "PointsSources"
+                                  ]
+                                }
+                              }
+                            },
+                            "required": [
+                              "Point"
+                            ]
+                          },
+                          "RecommendedRPM": {
+                            "type": "object",
+                            "title": "Recommended RPM",
+                            "description": "The recommended rotary speed for the run",
+                            "x-osdu-skip-indexing": true,
+                            "x-osdu-attribution-authority": "The Open Group",
+                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                            "x-osdu-attribution-revision": "evergreen",
+                            "properties": {
+                              "Point": {
+                                "type": "array",
+                                "title": "Point",
+                                "description": "the pair of points associated with the parameter group.",
+                                "x-osdu-skip-indexing": true,
+                                "x-osdu-attribution-authority": "The Open Group",
+                                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                "x-osdu-attribution-revision": "evergreen",
+                                "items": {
+                                  "type": "object",
+                                  "title": "Point",
+                                  "description": "The definition of the point",
+                                  "properties": {
+                                    "ObservationMeasuredDepth": {
+                                      "type": "number",
+                                      "title": "M D",
+                                      "description": "The measured depth at which the measurement was observed",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-frame-of-reference": "UOM:length",
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "Value": {
+                                      "type": "number",
+                                      "title": "Value",
+                                      "description": "The value observed at the measured depth",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "ValueUnitID": {
+                                      "type": "string",
+                                      "title": "Value Unit I D",
+                                      "description": "Unit of measure of the Value value",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                      "x-osdu-relationship": [
+                                        {
+                                          "GroupType": "reference-data",
+                                          "EntityType": "UnitOfMeasure"
+                                        }
+                                      ]
+                                    },
+                                    "PointsSources": {
+                                      "type": "array",
+                                      "title": "Points Sources",
+                                      "description": "The source indicator associated with this point.",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "items": {
+                                        "type": "object",
+                                        "title": "The definition of the points used as a source for each individual critical point",
+                                        "description": "Parameters set or observed during a BHA run",
+                                        "properties": {
+                                          "Name": {
+                                            "type": "string",
+                                            "title": "Name",
+                                            "description": "The name of the Source Indicator Type. For example Manual Input",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "Value": {
+                                            "type": "number",
+                                            "title": "Value",
+                                            "description": "The value at that point.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "ValueUnitID": {
+                                            "type": "string",
+                                            "title": "Value Unit I D",
+                                            "description": "Unit of measure of the Value value",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen",
+                                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                            "x-osdu-relationship": [
+                                              {
+                                                "GroupType": "reference-data",
+                                                "EntityType": "UnitOfMeasure"
+                                              }
+                                            ]
+                                          },
+                                          "Description": {
+                                            "type": "string",
+                                            "title": "Description",
+                                            "description": "Description associated with the source indicator type.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          }
+                                        },
+                                        "required": [
+                                          "Name",
+                                          "Value",
+                                          "ValueUnitID"
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "required": [
+                                    "ObservationMeasuredDepth",
+                                    "Value",
+                                    "ValueUnitID",
+                                    "PointsSources"
+                                  ]
+                                }
+                              }
+                            },
+                            "required": [
+                              "Point"
+                            ]
+                          },
+                          "DownHoleMaximumRPM": {
+                            "type": "object",
+                            "title": "DownHole Maximum RPM",
+                            "description": "The down-hole planned maximum rotary speed for the run",
+                            "x-osdu-skip-indexing": true,
+                            "properties": {
+                              "Point": {
+                                "type": "array",
+                                "title": "Point",
+                                "description": "the pair of points associated with the parameter group.",
+                                "x-osdu-skip-indexing": true,
+                                "x-osdu-attribution-authority": "The Open Group",
+                                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                "x-osdu-attribution-revision": "evergreen",
+                                "items": {
+                                  "type": "object",
+                                  "title": "Point",
+                                  "description": "The definition of the point",
+                                  "properties": {
+                                    "ObservationMeasuredDepth": {
+                                      "type": "number",
+                                      "title": "M D",
+                                      "description": "The measured depth at which the measurement was observed",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-frame-of-reference": "UOM:length",
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "Value": {
+                                      "type": "number",
+                                      "title": "Value",
+                                      "description": "The value observed at the measured depth",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "ValueUnitID": {
+                                      "type": "string",
+                                      "title": "Value Unit I D",
+                                      "description": "Unit of measure of the Value value",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                      "x-osdu-relationship": [
+                                        {
+                                          "GroupType": "reference-data",
+                                          "EntityType": "UnitOfMeasure"
+                                        }
+                                      ]
+                                    },
+                                    "PointsSources": {
+                                      "type": "array",
+                                      "title": "Points Sources",
+                                      "description": "The source indicator associated with this point.",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "items": {
+                                        "type": "object",
+                                        "title": "The definition of the points used as a source for each individual critical point",
+                                        "description": "Parameters set or observed during a BHA run",
+                                        "properties": {
+                                          "Name": {
+                                            "type": "string",
+                                            "title": "Name",
+                                            "description": "The name of the Source Indicator Type. For example Manual Input",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "Value": {
+                                            "type": "number",
+                                            "title": "Value",
+                                            "description": "The value at that point.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "ValueUnitID": {
+                                            "type": "string",
+                                            "title": "Value Unit I D",
+                                            "description": "Unit of measure of the Value value",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen",
+                                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                            "x-osdu-relationship": [
+                                              {
+                                                "GroupType": "reference-data",
+                                                "EntityType": "UnitOfMeasure"
+                                              }
+                                            ]
+                                          },
+                                          "Description": {
+                                            "type": "string",
+                                            "title": "Description",
+                                            "description": "Description associated with the source indicator type.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          }
+                                        },
+                                        "required": [
+                                          "Name",
+                                          "Value",
+                                          "ValueUnitID"
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "required": [
+                                    "ObservationMeasuredDepth",
+                                    "Value",
+                                    "ValueUnitID",
+                                    "PointsSources"
+                                  ]
+                                }
+                              }
+                            },
+                            "required": [
+                              "Point"
+                            ]
+                          },
+                          "DownHoleMinimumRPM": {
+                            "type": "object",
+                            "title": "DownHole Minimum RPM",
+                            "description": "The down-hole planned minimum rotary speed for the run",
+                            "x-osdu-skip-indexing": true,
+                            "properties": {
+                              "Point": {
+                                "type": "array",
+                                "title": "Point",
+                                "description": "the pair of points associated with the parameter group.",
+                                "x-osdu-skip-indexing": true,
+                                "x-osdu-attribution-authority": "The Open Group",
+                                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                "x-osdu-attribution-revision": "evergreen",
+                                "items": {
+                                  "type": "object",
+                                  "title": "Point",
+                                  "description": "The definition of the point",
+                                  "properties": {
+                                    "ObservationMeasuredDepth": {
+                                      "type": "number",
+                                      "title": "M D",
+                                      "description": "The measured depth at which the measurement was observed",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-frame-of-reference": "UOM:length",
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "Value": {
+                                      "type": "number",
+                                      "title": "Value",
+                                      "description": "The value observed at the measured depth",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "ValueUnitID": {
+                                      "type": "string",
+                                      "title": "Value Unit I D",
+                                      "description": "Unit of measure of the Value value",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                      "x-osdu-relationship": [
+                                        {
+                                          "GroupType": "reference-data",
+                                          "EntityType": "UnitOfMeasure"
+                                        }
+                                      ]
+                                    },
+                                    "PointsSources": {
+                                      "type": "array",
+                                      "title": "Points Sources",
+                                      "description": "The source indicator associated with this point.",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "items": {
+                                        "type": "object",
+                                        "title": "The definition of the points used as a source for each individual critical point",
+                                        "description": "Parameters set or observed during a BHA run",
+                                        "properties": {
+                                          "Name": {
+                                            "type": "string",
+                                            "title": "Name",
+                                            "description": "The name of the Source Indicator Type. For example Manual Input",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "Value": {
+                                            "type": "number",
+                                            "title": "Value",
+                                            "description": "The value at that point.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "ValueUnitID": {
+                                            "type": "string",
+                                            "title": "Value Unit I D",
+                                            "description": "Unit of measure of the Value value",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen",
+                                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                            "x-osdu-relationship": [
+                                              {
+                                                "GroupType": "reference-data",
+                                                "EntityType": "UnitOfMeasure"
+                                              }
+                                            ]
+                                          },
+                                          "Description": {
+                                            "type": "string",
+                                            "title": "Description",
+                                            "description": "Description associated with the source indicator type.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          }
+                                        },
+                                        "required": [
+                                          "Name",
+                                          "Value",
+                                          "ValueUnitID"
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "required": [
+                                    "ObservationMeasuredDepth",
+                                    "Value",
+                                    "ValueUnitID",
+                                    "PointsSources"
+                                  ]
+                                }
+                              }
+                            },
+                            "required": [
+                              "Point"
+                            ]
+                          },
+                          "DownHoleRecommendedRPM": {
+                            "type": "object",
+                            "title": "DownHole Recommended RPM",
+                            "description": "The down-hole recommended rotary speed for the run",
+                            "x-osdu-skip-indexing": true,
+                            "properties": {
+                              "Point": {
+                                "type": "array",
+                                "title": "Point",
+                                "description": "the pair of points associated with the parameter group.",
+                                "x-osdu-skip-indexing": true,
+                                "x-osdu-attribution-authority": "The Open Group",
+                                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                "x-osdu-attribution-revision": "evergreen",
+                                "items": {
+                                  "type": "object",
+                                  "title": "Point",
+                                  "description": "The definition of the point",
+                                  "properties": {
+                                    "ObservationMeasuredDepth": {
+                                      "type": "number",
+                                      "title": "M D",
+                                      "description": "The measured depth at which the measurement was observed",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-frame-of-reference": "UOM:length",
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "Value": {
+                                      "type": "number",
+                                      "title": "Value",
+                                      "description": "The value observed at the measured depth",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "ValueUnitID": {
+                                      "type": "string",
+                                      "title": "Value Unit I D",
+                                      "description": "Unit of measure of the Value value",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                      "x-osdu-relationship": [
+                                        {
+                                          "GroupType": "reference-data",
+                                          "EntityType": "UnitOfMeasure"
+                                        }
+                                      ]
+                                    },
+                                    "PointsSources": {
+                                      "type": "array",
+                                      "title": "Points Sources",
+                                      "description": "The source indicator associated with this point.",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "items": {
+                                        "type": "object",
+                                        "title": "The definition of the points used as a source for each individual critical point",
+                                        "description": "Parameters set or observed during a BHA run",
+                                        "properties": {
+                                          "Name": {
+                                            "type": "string",
+                                            "title": "Name",
+                                            "description": "The name of the Source Indicator Type. For example Manual Input",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "Value": {
+                                            "type": "number",
+                                            "title": "Value",
+                                            "description": "The value at that point.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "ValueUnitID": {
+                                            "type": "string",
+                                            "title": "Value Unit I D",
+                                            "description": "Unit of measure of the Value value",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen",
+                                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                            "x-osdu-relationship": [
+                                              {
+                                                "GroupType": "reference-data",
+                                                "EntityType": "UnitOfMeasure"
+                                              }
+                                            ]
+                                          },
+                                          "Description": {
+                                            "type": "string",
+                                            "title": "Description",
+                                            "description": "Description associated with the source indicator type.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          }
+                                        },
+                                        "required": [
+                                          "Name",
+                                          "Value",
+                                          "ValueUnitID"
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "required": [
+                                    "ObservationMeasuredDepth",
+                                    "Value",
+                                    "ValueUnitID",
+                                    "PointsSources"
+                                  ]
+                                }
+                              }
+                            },
+                            "required": [
+                              "Point"
+                            ]
+                          }
+                        }
+                      },
+                      "ROPGroup": {
+                        "type": "object",
+                        "title": "R.O.P. Group",
+                        "description": "A group of parameters that refer to ROP (rate of penetration)",
+                        "x-osdu-skip-indexing": true,
+                        "x-osdu-attribution-authority": "The Open Group",
+                        "x-osdu-attribution-publication": "The OSDU Data Platform",
+                        "x-osdu-attribution-revision": "evergreen",
+                        "properties": {
+                          "MaximumROP": {
+                            "type": "object",
+                            "title": "Maximum R.O.P.",
+                            "description": "The planned maximum rate of penetration for the run",
+                            "x-osdu-skip-indexing": true,
+                            "x-osdu-attribution-authority": "The Open Group",
+                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                            "x-osdu-attribution-revision": "evergreen",
+                            "properties": {
+                              "Point": {
+                                "type": "array",
+                                "title": "Point",
+                                "description": "the pair of points associated with the parameter group.",
+                                "x-osdu-skip-indexing": true,
+                                "x-osdu-attribution-authority": "The Open Group",
+                                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                "x-osdu-attribution-revision": "evergreen",
+                                "items": {
+                                  "type": "object",
+                                  "title": "Point",
+                                  "description": "The definition of the point",
+                                  "properties": {
+                                    "ObservationMeasuredDepth": {
+                                      "type": "number",
+                                      "title": "M D",
+                                      "description": "The measured depth at which the measurement was observed",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-frame-of-reference": "UOM:length",
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "Value": {
+                                      "type": "number",
+                                      "title": "Value",
+                                      "description": "The value observed at the measured depth",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "ValueUnitID": {
+                                      "type": "string",
+                                      "title": "Value Unit I D",
+                                      "description": "Unit of measure of the Value value",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                      "x-osdu-relationship": [
+                                        {
+                                          "GroupType": "reference-data",
+                                          "EntityType": "UnitOfMeasure"
+                                        }
+                                      ]
+                                    },
+                                    "PointsSources": {
+                                      "type": "array",
+                                      "title": "Points Sources",
+                                      "description": "The source indicator associated with this point.",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "items": {
+                                        "type": "object",
+                                        "title": "The definition of the points used as a source for each individual critical point",
+                                        "description": "Parameters set or observed during a BHA run",
+                                        "properties": {
+                                          "Name": {
+                                            "type": "string",
+                                            "title": "Name",
+                                            "description": "The name of the Source Indicator Type. For example Manual Input",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "Value": {
+                                            "type": "number",
+                                            "title": "Value",
+                                            "description": "The value at that point.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "ValueUnitID": {
+                                            "type": "string",
+                                            "title": "Value Unit I D",
+                                            "description": "Unit of measure of the Value value",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen",
+                                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                            "x-osdu-relationship": [
+                                              {
+                                                "GroupType": "reference-data",
+                                                "EntityType": "UnitOfMeasure"
+                                              }
+                                            ]
+                                          },
+                                          "Description": {
+                                            "type": "string",
+                                            "title": "Description",
+                                            "description": "Description associated with the source indicator type.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          }
+                                        },
+                                        "required": [
+                                          "Name",
+                                          "Value",
+                                          "ValueUnitID"
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "required": [
+                                    "ObservationMeasuredDepth",
+                                    "Value",
+                                    "ValueUnitID",
+                                    "PointsSources"
+                                  ]
+                                }
+                              }
+                            },
+                            "required": [
+                              "Point"
+                            ]
+                          },
+                          "MinimumROP": {
+                            "type": "object",
+                            "title": "Minimum R.O.P.",
+                            "description": "The planned minimum rate of penetration for the run",
+                            "x-osdu-skip-indexing": true,
+                            "x-osdu-attribution-authority": "The Open Group",
+                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                            "x-osdu-attribution-revision": "evergreen",
+                            "properties": {
+                              "Point": {
+                                "type": "array",
+                                "title": "Point",
+                                "description": "the pair of points associated with the parameter group.",
+                                "x-osdu-skip-indexing": true,
+                                "x-osdu-attribution-authority": "The Open Group",
+                                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                "x-osdu-attribution-revision": "evergreen",
+                                "items": {
+                                  "type": "object",
+                                  "title": "Point",
+                                  "description": "The definition of the point",
+                                  "properties": {
+                                    "ObservationMeasuredDepth": {
+                                      "type": "number",
+                                      "title": "M D",
+                                      "description": "The measured depth at which the measurement was observed",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-frame-of-reference": "UOM:length",
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "Value": {
+                                      "type": "number",
+                                      "title": "Value",
+                                      "description": "The value observed at the measured depth",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "ValueUnitID": {
+                                      "type": "string",
+                                      "title": "Value Unit I D",
+                                      "description": "Unit of measure of the Value value",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                      "x-osdu-relationship": [
+                                        {
+                                          "GroupType": "reference-data",
+                                          "EntityType": "UnitOfMeasure"
+                                        }
+                                      ]
+                                    },
+                                    "PointsSources": {
+                                      "type": "array",
+                                      "title": "Points Sources",
+                                      "description": "The source indicator associated with this point.",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "items": {
+                                        "type": "object",
+                                        "title": "The definition of the points used as a source for each individual critical point",
+                                        "description": "Parameters set or observed during a BHA run",
+                                        "properties": {
+                                          "Name": {
+                                            "type": "string",
+                                            "title": "Name",
+                                            "description": "The name of the Source Indicator Type. For example Manual Input",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "Value": {
+                                            "type": "number",
+                                            "title": "Value",
+                                            "description": "The value at that point.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "ValueUnitID": {
+                                            "type": "string",
+                                            "title": "Value Unit I D",
+                                            "description": "Unit of measure of the Value value",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen",
+                                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                            "x-osdu-relationship": [
+                                              {
+                                                "GroupType": "reference-data",
+                                                "EntityType": "UnitOfMeasure"
+                                              }
+                                            ]
+                                          },
+                                          "Description": {
+                                            "type": "string",
+                                            "title": "Description",
+                                            "description": "Description associated with the source indicator type.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          }
+                                        },
+                                        "required": [
+                                          "Name",
+                                          "Value",
+                                          "ValueUnitID"
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "required": [
+                                    "ObservationMeasuredDepth",
+                                    "Value",
+                                    "ValueUnitID",
+                                    "PointsSources"
+                                  ]
+                                }
+                              }
+                            },
+                            "required": [
+                              "Point"
+                            ]
+                          },
+                          "RecommendedROP": {
+                            "type": "object",
+                            "title": "Recommended R.O.P.",
+                            "description": "The recommended rate of penetration for the run",
+                            "x-osdu-skip-indexing": true,
+                            "x-osdu-attribution-authority": "The Open Group",
+                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                            "x-osdu-attribution-revision": "evergreen",
+                            "properties": {
+                              "Point": {
+                                "type": "array",
+                                "title": "Point",
+                                "description": "the pair of points associated with the parameter group.",
+                                "x-osdu-skip-indexing": true,
+                                "x-osdu-attribution-authority": "The Open Group",
+                                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                "x-osdu-attribution-revision": "evergreen",
+                                "items": {
+                                  "type": "object",
+                                  "title": "Point",
+                                  "description": "The definition of the point",
+                                  "properties": {
+                                    "ObservationMeasuredDepth": {
+                                      "type": "number",
+                                      "title": "M D",
+                                      "description": "The measured depth at which the measurement was observed",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-frame-of-reference": "UOM:length",
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "Value": {
+                                      "type": "number",
+                                      "title": "Value",
+                                      "description": "The value observed at the measured depth",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "ValueUnitID": {
+                                      "type": "string",
+                                      "title": "Value Unit I D",
+                                      "description": "Unit of measure of the Value value",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                      "x-osdu-relationship": [
+                                        {
+                                          "GroupType": "reference-data",
+                                          "EntityType": "UnitOfMeasure"
+                                        }
+                                      ]
+                                    },
+                                    "PointsSources": {
+                                      "type": "array",
+                                      "title": "Points Sources",
+                                      "description": "The source indicator associated with this point.",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "items": {
+                                        "type": "object",
+                                        "title": "The definition of the points used as a source for each individual critical point",
+                                        "description": "Parameters set or observed during a BHA run",
+                                        "properties": {
+                                          "Name": {
+                                            "type": "string",
+                                            "title": "Name",
+                                            "description": "The name of the Source Indicator Type. For example Manual Input",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "Value": {
+                                            "type": "number",
+                                            "title": "Value",
+                                            "description": "The value at that point.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "ValueUnitID": {
+                                            "type": "string",
+                                            "title": "Value Unit I D",
+                                            "description": "Unit of measure of the Value value",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen",
+                                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                            "x-osdu-relationship": [
+                                              {
+                                                "GroupType": "reference-data",
+                                                "EntityType": "UnitOfMeasure"
+                                              }
+                                            ]
+                                          },
+                                          "Description": {
+                                            "type": "string",
+                                            "title": "Description",
+                                            "description": "Description associated with the source indicator type.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          }
+                                        },
+                                        "required": [
+                                          "Name",
+                                          "Value",
+                                          "ValueUnitID"
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "required": [
+                                    "ObservationMeasuredDepth",
+                                    "Value",
+                                    "ValueUnitID",
+                                    "PointsSources"
+                                  ]
+                                }
+                              }
+                            },
+                            "required": [
+                              "Point"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "MaximumROP",
+                          "MinimumROP"
+                        ]
+                      },
+                      "WOBGroup": {
+                        "type": "object",
+                        "title": "W.O.B. Group",
+                        "description": "A group of parameters that refer to WOB (weight on bit)",
+                        "x-osdu-skip-indexing": true,
+                        "x-osdu-attribution-authority": "The Open Group",
+                        "x-osdu-attribution-publication": "The OSDU Data Platform",
+                        "x-osdu-attribution-revision": "evergreen",
+                        "properties": {
+                          "MaximumWOB": {
+                            "type": "object",
+                            "title": "Maximum W.O.B.",
+                            "description": "The planned maximum weight on bit for this run",
+                            "x-osdu-skip-indexing": true,
+                            "x-osdu-attribution-authority": "The Open Group",
+                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                            "x-osdu-attribution-revision": "evergreen",
+                            "properties": {
+                              "Point": {
+                                "type": "array",
+                                "title": "Point",
+                                "description": "the pair of points associated with the parameter group.",
+                                "x-osdu-skip-indexing": true,
+                                "x-osdu-attribution-authority": "The Open Group",
+                                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                "x-osdu-attribution-revision": "evergreen",
+                                "items": {
+                                  "type": "object",
+                                  "title": "Point",
+                                  "description": "The definition of the point",
+                                  "properties": {
+                                    "ObservationMeasuredDepth": {
+                                      "type": "number",
+                                      "title": "M D",
+                                      "description": "The measured depth at which the measurement was observed",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-frame-of-reference": "UOM:length",
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "Value": {
+                                      "type": "number",
+                                      "title": "Value",
+                                      "description": "The value observed at the measured depth",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "ValueUnitID": {
+                                      "type": "string",
+                                      "title": "Value Unit I D",
+                                      "description": "Unit of measure of the Value value",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                      "x-osdu-relationship": [
+                                        {
+                                          "GroupType": "reference-data",
+                                          "EntityType": "UnitOfMeasure"
+                                        }
+                                      ]
+                                    },
+                                    "PointsSources": {
+                                      "type": "array",
+                                      "title": "Points Sources",
+                                      "description": "The source indicator associated with this point.",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "items": {
+                                        "type": "object",
+                                        "title": "The definition of the points used as a source for each individual critical point",
+                                        "description": "Parameters set or observed during a BHA run",
+                                        "properties": {
+                                          "Name": {
+                                            "type": "string",
+                                            "title": "Name",
+                                            "description": "The name of the Source Indicator Type. For example Manual Input",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "Value": {
+                                            "type": "number",
+                                            "title": "Value",
+                                            "description": "The value at that point.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "ValueUnitID": {
+                                            "type": "string",
+                                            "title": "Value Unit I D",
+                                            "description": "Unit of measure of the Value value",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen",
+                                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                            "x-osdu-relationship": [
+                                              {
+                                                "GroupType": "reference-data",
+                                                "EntityType": "UnitOfMeasure"
+                                              }
+                                            ]
+                                          },
+                                          "Description": {
+                                            "type": "string",
+                                            "title": "Description",
+                                            "description": "Description associated with the source indicator type.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          }
+                                        },
+                                        "required": [
+                                          "Name",
+                                          "Value",
+                                          "ValueUnitID"
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "required": [
+                                    "ObservationMeasuredDepth",
+                                    "Value",
+                                    "ValueUnitID",
+                                    "PointsSources"
+                                  ]
+                                }
+                              }
+                            },
+                            "required": [
+                              "Point"
+                            ]
+                          },
+                          "MinimumWOB": {
+                            "type": "object",
+                            "title": "Minimum W.O.B.",
+                            "description": "The planned minimum weight on bit for this run",
+                            "x-osdu-skip-indexing": true,
+                            "x-osdu-attribution-authority": "The Open Group",
+                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                            "x-osdu-attribution-revision": "evergreen",
+                            "properties": {
+                              "Point": {
+                                "type": "array",
+                                "title": "Point",
+                                "description": "the pair of points associated with the parameter group.",
+                                "x-osdu-skip-indexing": true,
+                                "x-osdu-attribution-authority": "The Open Group",
+                                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                "x-osdu-attribution-revision": "evergreen",
+                                "items": {
+                                  "type": "object",
+                                  "title": "Point",
+                                  "description": "The definition of the point",
+                                  "properties": {
+                                    "ObservationMeasuredDepth": {
+                                      "type": "number",
+                                      "title": "M D",
+                                      "description": "The measured depth at which the measurement was observed",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-frame-of-reference": "UOM:length",
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "Value": {
+                                      "type": "number",
+                                      "title": "Value",
+                                      "description": "The value observed at the measured depth",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "ValueUnitID": {
+                                      "type": "string",
+                                      "title": "Value Unit I D",
+                                      "description": "Unit of measure of the Value value",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                      "x-osdu-relationship": [
+                                        {
+                                          "GroupType": "reference-data",
+                                          "EntityType": "UnitOfMeasure"
+                                        }
+                                      ]
+                                    },
+                                    "PointsSources": {
+                                      "type": "array",
+                                      "title": "Points Sources",
+                                      "description": "The source indicator associated with this point.",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "items": {
+                                        "type": "object",
+                                        "title": "The definition of the points used as a source for each individual critical point",
+                                        "description": "Parameters set or observed during a BHA run",
+                                        "properties": {
+                                          "Name": {
+                                            "type": "string",
+                                            "title": "Name",
+                                            "description": "The name of the Source Indicator Type. For example Manual Input",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "Value": {
+                                            "type": "number",
+                                            "title": "Value",
+                                            "description": "The value at that point.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "ValueUnitID": {
+                                            "type": "string",
+                                            "title": "Value Unit I D",
+                                            "description": "Unit of measure of the Value value",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen",
+                                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                            "x-osdu-relationship": [
+                                              {
+                                                "GroupType": "reference-data",
+                                                "EntityType": "UnitOfMeasure"
+                                              }
+                                            ]
+                                          },
+                                          "Description": {
+                                            "type": "string",
+                                            "title": "Description",
+                                            "description": "Description associated with the source indicator type.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          }
+                                        },
+                                        "required": [
+                                          "Name",
+                                          "Value",
+                                          "ValueUnitID"
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "required": [
+                                    "ObservationMeasuredDepth",
+                                    "Value",
+                                    "ValueUnitID",
+                                    "PointsSources"
+                                  ]
+                                }
+                              }
+                            },
+                            "required": [
+                              "Point"
+                            ]
+                          },
+                          "RecommendedWOB": {
+                            "type": "object",
+                            "title": "Recommended W.O.B.",
+                            "description": "The recommended weight on bit for this run",
+                            "x-osdu-skip-indexing": true,
+                            "x-osdu-attribution-authority": "The Open Group",
+                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                            "x-osdu-attribution-revision": "evergreen",
+                            "properties": {
+                              "Point": {
+                                "type": "array",
+                                "title": "Point",
+                                "description": "the pair of points associated with the parameter group.",
+                                "x-osdu-skip-indexing": true,
+                                "x-osdu-attribution-authority": "The Open Group",
+                                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                "x-osdu-attribution-revision": "evergreen",
+                                "items": {
+                                  "type": "object",
+                                  "title": "Point",
+                                  "description": "The definition of the point",
+                                  "properties": {
+                                    "ObservationMeasuredDepth": {
+                                      "type": "number",
+                                      "title": "M D",
+                                      "description": "The measured depth at which the measurement was observed",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-frame-of-reference": "UOM:length",
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "Value": {
+                                      "type": "number",
+                                      "title": "Value",
+                                      "description": "The value observed at the measured depth",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "ValueUnitID": {
+                                      "type": "string",
+                                      "title": "Value Unit I D",
+                                      "description": "Unit of measure of the Value value",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                      "x-osdu-relationship": [
+                                        {
+                                          "GroupType": "reference-data",
+                                          "EntityType": "UnitOfMeasure"
+                                        }
+                                      ]
+                                    },
+                                    "PointsSources": {
+                                      "type": "array",
+                                      "title": "Points Sources",
+                                      "description": "The source indicator associated with this point.",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "items": {
+                                        "type": "object",
+                                        "title": "The definition of the points used as a source for each individual critical point",
+                                        "description": "Parameters set or observed during a BHA run",
+                                        "properties": {
+                                          "Name": {
+                                            "type": "string",
+                                            "title": "Name",
+                                            "description": "The name of the Source Indicator Type. For example Manual Input",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "Value": {
+                                            "type": "number",
+                                            "title": "Value",
+                                            "description": "The value at that point.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "ValueUnitID": {
+                                            "type": "string",
+                                            "title": "Value Unit I D",
+                                            "description": "Unit of measure of the Value value",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen",
+                                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                            "x-osdu-relationship": [
+                                              {
+                                                "GroupType": "reference-data",
+                                                "EntityType": "UnitOfMeasure"
+                                              }
+                                            ]
+                                          },
+                                          "Description": {
+                                            "type": "string",
+                                            "title": "Description",
+                                            "description": "Description associated with the source indicator type.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          }
+                                        },
+                                        "required": [
+                                          "Name",
+                                          "Value",
+                                          "ValueUnitID"
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "required": [
+                                    "ObservationMeasuredDepth",
+                                    "Value",
+                                    "ValueUnitID",
+                                    "PointsSources"
+                                  ]
+                                }
+                              }
+                            },
+                            "required": [
+                              "Point"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "MaximumWOB",
+                          "MinimumWOB"
+                        ]
+                      },
+                      "FlowratePumpGroup": {
+                        "type": "object",
+                        "title": "Flowrate Pump Group",
+                        "description": "A group of parameters that refer to flowrate",
+                        "x-osdu-skip-indexing": true,
+                        "x-osdu-attribution-authority": "The Open Group",
+                        "x-osdu-attribution-publication": "The OSDU Data Platform",
+                        "x-osdu-attribution-revision": "evergreen",
+                        "properties": {
+                          "MaximumFlowratePump": {
+                            "type": "object",
+                            "title": "Flowrate Pump Mx",
+                            "description": "The planned maximum flowrate for the run",
+                            "x-osdu-skip-indexing": true,
+                            "x-osdu-attribution-authority": "The Open Group",
+                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                            "x-osdu-attribution-revision": "evergreen",
+                            "properties": {
+                              "Point": {
+                                "type": "array",
+                                "title": "Point",
+                                "description": "the pair of points associated with the parameter group.",
+                                "x-osdu-skip-indexing": true,
+                                "x-osdu-attribution-authority": "The Open Group",
+                                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                "x-osdu-attribution-revision": "evergreen",
+                                "items": {
+                                  "type": "object",
+                                  "title": "Point",
+                                  "description": "The definition of the point",
+                                  "properties": {
+                                    "ObservationMeasuredDepth": {
+                                      "type": "number",
+                                      "title": "M D",
+                                      "description": "The measured depth at which the measurement was observed",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-frame-of-reference": "UOM:length",
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "Value": {
+                                      "type": "number",
+                                      "title": "Value",
+                                      "description": "The value observed at the measured depth",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "ValueUnitID": {
+                                      "type": "string",
+                                      "title": "Value Unit I D",
+                                      "description": "Unit of measure of the Value value",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                      "x-osdu-relationship": [
+                                        {
+                                          "GroupType": "reference-data",
+                                          "EntityType": "UnitOfMeasure"
+                                        }
+                                      ]
+                                    },
+                                    "PointsSources": {
+                                      "type": "array",
+                                      "title": "Points Sources",
+                                      "description": "The source indicator associated with this point.",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "items": {
+                                        "type": "object",
+                                        "title": "The definition of the points used as a source for each individual critical point",
+                                        "description": "Parameters set or observed during a BHA run",
+                                        "properties": {
+                                          "Name": {
+                                            "type": "string",
+                                            "title": "Name",
+                                            "description": "The name of the Source Indicator Type. For example Manual Input",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "Value": {
+                                            "type": "number",
+                                            "title": "Value",
+                                            "description": "The value at that point.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "ValueUnitID": {
+                                            "type": "string",
+                                            "title": "Value Unit I D",
+                                            "description": "Unit of measure of the Value value",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen",
+                                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                            "x-osdu-relationship": [
+                                              {
+                                                "GroupType": "reference-data",
+                                                "EntityType": "UnitOfMeasure"
+                                              }
+                                            ]
+                                          },
+                                          "Description": {
+                                            "type": "string",
+                                            "title": "Description",
+                                            "description": "Description associated with the source indicator type.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          }
+                                        },
+                                        "required": [
+                                          "Name",
+                                          "Value",
+                                          "ValueUnitID"
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "required": [
+                                    "ObservationMeasuredDepth",
+                                    "Value",
+                                    "ValueUnitID",
+                                    "PointsSources"
+                                  ]
+                                }
+                              }
+                            },
+                            "required": [
+                              "Point"
+                            ]
+                          },
+                          "MinimumFlowratePump": {
+                            "type": "object",
+                            "title": "Flowrate Pump Mn",
+                            "description": "The planned minimum flowrate for the run",
+                            "x-osdu-skip-indexing": true,
+                            "x-osdu-attribution-authority": "The Open Group",
+                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                            "x-osdu-attribution-revision": "evergreen",
+                            "properties": {
+                              "Point": {
+                                "type": "array",
+                                "title": "Point",
+                                "description": "the pair of points associated with the parameter group.",
+                                "x-osdu-skip-indexing": true,
+                                "x-osdu-attribution-authority": "The Open Group",
+                                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                "x-osdu-attribution-revision": "evergreen",
+                                "items": {
+                                  "type": "object",
+                                  "title": "Point",
+                                  "description": "The definition of the point",
+                                  "properties": {
+                                    "ObservationMeasuredDepth": {
+                                      "type": "number",
+                                      "title": "M D",
+                                      "description": "The measured depth at which the measurement was observed",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-frame-of-reference": "UOM:length",
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "Value": {
+                                      "type": "number",
+                                      "title": "Value",
+                                      "description": "The value observed at the measured depth",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "ValueUnitID": {
+                                      "type": "string",
+                                      "title": "Value Unit I D",
+                                      "description": "Unit of measure of the Value value",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                      "x-osdu-relationship": [
+                                        {
+                                          "GroupType": "reference-data",
+                                          "EntityType": "UnitOfMeasure"
+                                        }
+                                      ]
+                                    },
+                                    "PointsSources": {
+                                      "type": "array",
+                                      "title": "Points Sources",
+                                      "description": "The source indicator associated with this point.",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "items": {
+                                        "type": "object",
+                                        "title": "The definition of the points used as a source for each individual critical point",
+                                        "description": "Parameters set or observed during a BHA run",
+                                        "properties": {
+                                          "Name": {
+                                            "type": "string",
+                                            "title": "Name",
+                                            "description": "The name of the Source Indicator Type. For example Manual Input",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "Value": {
+                                            "type": "number",
+                                            "title": "Value",
+                                            "description": "The value at that point.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "ValueUnitID": {
+                                            "type": "string",
+                                            "title": "Value Unit I D",
+                                            "description": "Unit of measure of the Value value",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen",
+                                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                            "x-osdu-relationship": [
+                                              {
+                                                "GroupType": "reference-data",
+                                                "EntityType": "UnitOfMeasure"
+                                              }
+                                            ]
+                                          },
+                                          "Description": {
+                                            "type": "string",
+                                            "title": "Description",
+                                            "description": "Description associated with the source indicator type.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          }
+                                        },
+                                        "required": [
+                                          "Name",
+                                          "Value",
+                                          "ValueUnitID"
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "required": [
+                                    "ObservationMeasuredDepth",
+                                    "Value",
+                                    "ValueUnitID",
+                                    "PointsSources"
+                                  ]
+                                }
+                              }
+                            },
+                            "required": [
+                              "Point"
+                            ]
+                          },
+                          "RecommendedFlowratePump": {
+                            "type": "object",
+                            "title": "Flowrate Pump Recommended",
+                            "description": "The recommended flowrate for the run",
+                            "x-osdu-skip-indexing": true,
+                            "x-osdu-attribution-authority": "The Open Group",
+                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                            "x-osdu-attribution-revision": "evergreen",
+                            "properties": {
+                              "Point": {
+                                "type": "array",
+                                "title": "Point",
+                                "description": "the pair of points associated with the parameter group.",
+                                "x-osdu-skip-indexing": true,
+                                "x-osdu-attribution-authority": "The Open Group",
+                                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                "x-osdu-attribution-revision": "evergreen",
+                                "items": {
+                                  "type": "object",
+                                  "title": "Point",
+                                  "description": "The definition of the point",
+                                  "properties": {
+                                    "ObservationMeasuredDepth": {
+                                      "type": "number",
+                                      "title": "M D",
+                                      "description": "The measured depth at which the measurement was observed",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-frame-of-reference": "UOM:length",
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "Value": {
+                                      "type": "number",
+                                      "title": "Value",
+                                      "description": "The value observed at the measured depth",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen"
+                                    },
+                                    "ValueUnitID": {
+                                      "type": "string",
+                                      "title": "Value Unit I D",
+                                      "description": "Unit of measure of the Value value",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                      "x-osdu-relationship": [
+                                        {
+                                          "GroupType": "reference-data",
+                                          "EntityType": "UnitOfMeasure"
+                                        }
+                                      ]
+                                    },
+                                    "PointsSources": {
+                                      "type": "array",
+                                      "title": "Points Sources",
+                                      "description": "The source indicator associated with this point.",
+                                      "x-osdu-skip-indexing": true,
+                                      "x-osdu-attribution-authority": "The Open Group",
+                                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                      "x-osdu-attribution-revision": "evergreen",
+                                      "items": {
+                                        "type": "object",
+                                        "title": "The definition of the points used as a source for each individual critical point",
+                                        "description": "Parameters set or observed during a BHA run",
+                                        "properties": {
+                                          "Name": {
+                                            "type": "string",
+                                            "title": "Name",
+                                            "description": "The name of the Source Indicator Type. For example Manual Input",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "Value": {
+                                            "type": "number",
+                                            "title": "Value",
+                                            "description": "The value at that point.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          },
+                                          "ValueUnitID": {
+                                            "type": "string",
+                                            "title": "Value Unit I D",
+                                            "description": "Unit of measure of the Value value",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen",
+                                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                                            "x-osdu-relationship": [
+                                              {
+                                                "GroupType": "reference-data",
+                                                "EntityType": "UnitOfMeasure"
+                                              }
+                                            ]
+                                          },
+                                          "Description": {
+                                            "type": "string",
+                                            "title": "Description",
+                                            "description": "Description associated with the source indicator type.",
+                                            "x-osdu-skip-indexing": true,
+                                            "x-osdu-attribution-authority": "The Open Group",
+                                            "x-osdu-attribution-publication": "The OSDU Data Platform",
+                                            "x-osdu-attribution-revision": "evergreen"
+                                          }
+                                        },
+                                        "required": [
+                                          "Name",
+                                          "Value",
+                                          "ValueUnitID"
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "required": [
+                                    "ObservationMeasuredDepth",
+                                    "Value",
+                                    "ValueUnitID",
+                                    "PointsSources"
+                                  ]
+                                }
+                              }
+                            },
+                            "required": [
+                              "Point"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "MaximumFlowratePump",
+                          "MinimumFlowratePump"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "RealizationStrategy",
+                      "TorqueOnBottomGroup",
+                      "RPMGroup",
+                      "ROPGroup",
+                      "WOBGroup",
+                      "FlowratePumpGroup"
+                    ]
+                  }
+                }
+              }
+            },
+            "RunComment": {
+              "type": "string",
+              "title": "Run Comment",
+              "description": "Free text allowing any comment associated to the run",
+              "x-osdu-skip-indexing": true
+            },
+            "MeasuredDepthRunStart": {
+              "type": "number",
+              "title": "Measured Depth Run Start",
+              "description": "Measured depth at run start.",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "MeasuredDepthRunStop": {
+              "type": "number",
+              "title": "Measured Depth Run Stop",
+              "description": "Measured depth at run stop.",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "HoleDiameter": {
+              "type": "number",
+              "title": "Hole Diameter",
+              "description": "Diameter of the hole",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "WtAboveJar": {
+              "type": "number",
+              "title": "Wt Above Jar",
+              "description": "Weight above jars.",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-frame-of-reference": "UOM:mass"
+            },
+            "WtBelowJar": {
+              "type": "number",
+              "title": "Wt Below Jar",
+              "description": "Weight below jars.",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-frame-of-reference": "UOM:mass"
+            }
+          },
+          "required": [
+            "NameWell",
+            "NameWellbore",
+            "Name",
+            "TubularID"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "ExtensionProperties": {
+              "type": "object"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "required": [
+    "kind",
+    "acl",
+    "legal"
+  ],
+  "additionalProperties": false,
+  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-inheriting-from-kind": [
+    {
+      "name": "WorkProductComponent",
+      "kind": "osdu:wks:AbstractWPCGroupType:1.0.0"
+    }
+  ]
+}

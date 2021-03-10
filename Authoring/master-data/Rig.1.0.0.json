@@ -10,8 +10,42 @@
       "$ref": "../abstract/AbstractMaster.1.0.0.json"
     },
     {
+      "$ref": "../abstract/AbstractFacility.1.0.0.json"
+    },
+    {
       "type": "object",
-      "properties": {}
+      "properties": {
+        "OwnerID": {
+          "type": "string",
+          "title": "Owner ID",
+          "description": "The identifier of the company that owns the rig.",
+          "x-osdu-skip-indexing": true,
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "TypeRig": {
+          "type": "string",
+          "title": "Type Rig",
+          "description": "The type of rig (e.g., semi-submersible, jack-up, etc.)",
+          "x-osdu-skip-indexing": true,
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen",
+          "x-osdu-existing-standard": "Proposed reference values: Barge,  Floater, Jackup, Land, Platform, Semi_Submersible",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RigType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ClassRig": {
+          "type": "string",
+          "title": "Class Rig",
+          "description": "Classification of the rig.",
+          "x-osdu-skip-indexing": true,
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen"
+        }
+      }
     }
   ]
 }
