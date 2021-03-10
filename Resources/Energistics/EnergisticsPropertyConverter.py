@@ -108,6 +108,7 @@ class EnergisticsPropertyConverter(object):
     WARN = 'Error: no permission to write {} - file opened in Excel?'
 
     def __init__(self):
+        self.unit_quantities_not_found = dict()
         self.unit_quantity_look_up = UnitQuantity().unit_quantities
         self.ws_property = self.read_properties()
         self.title = self.ws_property.cell(row=1, column=1).value
@@ -116,6 +117,13 @@ class EnergisticsPropertyConverter(object):
         self.properties_catalog = dict()
         self.__augment_properties_catalog()
         self.__add_aliases()
+        if len(self.unit_quantities_not_found) > 0:
+            print('Warning: The following properties and unit quantities could not be associated '
+                  'with a formal UnitQuantity')
+            n = 0
+            for k, v in self.unit_quantities_not_found.items():
+                n += 1
+                print('{:4d} "{}", references {} times'.format(n, k, v))
         if not self.SAVE_PROPERTY:
             return
         self.__save_to_workbook()
@@ -218,7 +226,8 @@ class EnergisticsPropertyConverter(object):
             else:
                 result = self.uom.look_up.get(name)
                 if result is None:
-                    print('{} not found.'.format(name))
+                    n = self.unit_quantities_not_found.get(name, 0) + 1
+                    self.unit_quantities_not_found[name] = n
         return result
 
     @staticmethod
@@ -543,6 +552,6 @@ class MainFamiliesAndFamilies(object):
 
 
 if __name__ == '__main__':
-    LogCurvesConverter()
     pc = EnergisticsPropertyConverter()
     MainFamiliesAndFamilies(pc)
+    LogCurvesConverter()
