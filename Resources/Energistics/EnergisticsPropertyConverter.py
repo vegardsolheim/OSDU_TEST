@@ -58,7 +58,7 @@ class LogCurvesConverter(object):
             if self.LIS_CODE in in_record:
                 ana.append(str(in_record[self.LIS_CODE]))
                 ata.append('IndustryCode')
-                doa.append('Schlumberger') # LIS is a Schlumberger standard from 1979
+                doa.append('Schlumberger:LIS')  # LIS is a Schlumberger standard from 1979
             record['AliasName_1'] = '|'.join(ana)
             record['AliasNameTypeID_1'] = '|'.join(ata)
             record['DefinitionOrganisationID_1'] = '|'.join(doa)
@@ -298,7 +298,7 @@ class ReferenceDataWorkBook(object):
             if raw_value is None:
                 value = 'non-dimensional'
             else:
-                value = urllib.parse.quote(raw_value)
+                value = urllib.parse.quote(raw_value, safe=':')
             value = '{}:reference-data--UnitQuantity:{}:'.format(EnergisticsPropertyConverter.SRN_NAMESPACE_PREFIX,
                                                                  value)
         else:
@@ -510,8 +510,8 @@ class MainFamiliesAndFamilies(object):
                 print('Non-Unique family {}'.format(family))
             self.families[family] = fam
 
-    def __look_up_unit_property_and_unit_quantity(self, property_name: str, unit: str) -> Tuple[
-        str, str, str, str, str]:
+    def __look_up_unit_property_and_unit_quantity(self, property_name: str, unit: str) -> \
+            Tuple[str, str, str, str, str]:
         dml_pty = ''
         dml_des = ''
         dml_guid = ''
