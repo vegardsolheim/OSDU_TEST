@@ -1,0 +1,62 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/GeobodyBoundaryInterpretation.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GeobodyBoundaryInterpretation",
+  "description": "Geologic information associated to geobody boundary-related objects  (marker, seismic picks, modeled objects like triangulated surface)",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "BoundaryRelationTypeID": {
+          "type": "string",
+          "title": "BoundaryRelationTypeID",
+          "description": "Describes the geobody boundary relation with surrounding stratigraphic units: unconformable, conformable",
+          "format": "uri-reference",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BoudaryRelationType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "OlderPossibleAge": {
+          "type": "integer",
+          "title": "OlderPossibleAge",
+          "description": "Possible older age for the Horizon Interpretation, expressed in Geological Time",
+          "example": 145000000,
+          "x-osdu-frame-of-reference": "UOM:geologic time"
+        },
+        "YoungerPossibleAge": {
+          "type": "integer",
+          "title": "YoungerPossibleAge",
+          "description": "Possible younger age for the Horizon Interpretation, expressed in Geological Time",
+          "example": 129400000,
+          "x-osdu-frame-of-reference": "UOM:geologic time"
+        },
+        "DomainTypeID": {
+          "type": "string",
+          "title": "DomainTypeID",
+          "description": "Describes the domain of the geobody boundary interpretation: Depth, Time, Mixed",
+          "format": "uri-reference",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DomainType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "FeatureID": {
+          "type": "string",
+          "title": "FeatureID",
+          "description": "Reference to the Feature the Interpretation refers to",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Feature:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "FeatureTypeID": {
+          "type": "string",
+          "title": "FeatureTypeID",
+          "description": "References to the Feature type the Interpretation refers to",
+          "format": "uri-reference",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FeatureType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      }
+    }
+  ]
+}

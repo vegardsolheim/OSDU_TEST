@@ -1,0 +1,60 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/FluidBoundaryInterpretation.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FluidBoundaryInterpretation",
+  "description": "Geologic knowledge associated to fluid boundary related objects (marker, seismic picks, modeled objects etc\u2026)",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "FluidContactTypeID": {
+          "type": "string",
+          "title": "FluidContactTypeID",
+          "description": "Describes the fluid contact type (free water contact, gas oil contact, gas water contact, seal water oil contact)",
+          "format": "uri-reference",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidContactType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "OlderPossibleAge": {
+          "type": "integer",
+          "title": "OlderPossibleAge",
+          "description": "Possible older age for the Fluid contact Interpretation, expressed in Geological Time",
+          "example": 100500000
+        },
+        "YoungerPossibleAge": {
+          "type": "integer",
+          "title": "YoungerPossibleAge",
+          "description": "Possible younger age for the Fluid contact Interpretation, expressed in Geological Time",
+          "example": 89800000
+        },
+        "DomainTypeID": {
+          "type": "string",
+          "title": "DomainTypeID",
+          "description": "Describes the domain of the fluid contact boundary interpretation: Depth, Time, Mixed",
+          "format": "uri-reference",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DomainType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "FeatureID": {
+          "type": "string",
+          "title": "FeatureID",
+          "description": "Reference to the Feature the Interpretation refers to",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Feature:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "FeatureTypeID": {
+          "type": "string",
+          "title": "FeatureTypeID",
+          "description": "References to the Feature type the Interpretation refers to",
+          "format": "uri-reference",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FeatureType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      }
+    }
+  ]
+}

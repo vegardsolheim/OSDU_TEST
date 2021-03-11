@@ -1,0 +1,87 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/HorizonInterpretation.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "HorizonInterpretation",
+  "description": "Geologic information associated to horizon-related object types (marker, seismic picks, modeled objects etc\u2026)",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "HorizonStratigraphicRoleTypeID": {
+          "type": "array",
+          "title": "HorizonStratigraphicRoleTypeID",
+          "description": "Describes the horizon stratigraphic role (chronostratigraphic, lithostratigraphic, biostratigraphic)",
+          "format": "uri-reference",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-HorizonStratigraphicRoleType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "SequenceStratigraphySurfaceTypeID": {
+          "type": "string",
+          "title": "SequenceStratigraphySurfaceTypeID",
+          "description": "Describes the horizon sequence stratigraphic information (flooding, ravinement, maximum flooding, transgressive)",
+          "format": "uri-reference",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SequenceStratigraphySurfaceType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ChronoTop": {
+          "type": "boolean",
+          "title": "ChronoTop",
+          "description": "TBD"
+        },
+        "ChronoBottom": {
+          "type": "boolean",
+          "title": "ChronoBottom",
+          "description": "TBD"
+        },
+        "OlderPossibleAge": {
+          "type": "integer",
+          "title": "OlderPossibleAge",
+          "description": "Represents the older possible age for the horizon deposition. Expressed in Geological time, and value muse be positive.",
+          "example": 100000000,
+          "x-osdu-frame-of-reference": "UOM:geologic time"
+        },
+        "YoungerPossibleAge": {
+          "type": "integer",
+          "title": "YoungerPossibleAge",
+          "description": "Represents the younger possible age for the horizon deposition. Expressed in Geological time, and value muse be positive.",
+          "example": 80000000,
+          "x-osdu-frame-of-reference": "UOM:geologic time"
+        },
+        "DomainTypeID": {
+          "type": "string",
+          "title": "DomainTypeID",
+          "description": "Describes the domain of the horizon interpretation: Depth, Time, Mixed",
+          "format": "uri-reference",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DomainType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "FeatureID": {
+          "type": "string",
+          "title": "FeatureID",
+          "description": "Reference to the Feature the Interpretation refers to",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Feature:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "FeatureTypeID": {
+          "type": "string",
+          "title": "FeatureTypeID",
+          "description": "References to the Feature type the Interpretation refers to",
+          "format": "uri-reference",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FeatureType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "FeatureName": {
+          "type": "string",
+          "title": "FeatureName",
+          "description": "Name of the feature the Interpretation refers to"
+        }
+      }
+    }
+  ]
+}

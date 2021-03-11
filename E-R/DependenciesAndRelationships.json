@@ -2085,6 +2085,65 @@
       }
     ]
   },
+  "FaultInterpretation.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0"
+    ],
+    "entity_name": "FaultInterpretation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--FaultInterpretation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "FaultThrow.FaultThrowTypeID",
+        "targetEntity": "FaultThrowType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DomainTypeID",
+        "targetEntity": "DomainType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "Feature",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureTypeID",
+        "targetEntity": "FeatureType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "FaultSystem.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
@@ -2539,6 +2598,65 @@
       }
     ]
   },
+  "FluidBoundaryInterpretation.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0"
+    ],
+    "entity_name": "FluidBoundaryInterpretation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--FluidBoundaryInterpretation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "FluidContactTypeID",
+        "targetEntity": "FluidContactType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DomainTypeID",
+        "targetEntity": "DomainType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "Feature",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureTypeID",
+        "targetEntity": "FeatureType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "GenericDataset.1.0.0": {
     "dependencies": [
       "AbstractAccessControlList.1.0.0",
@@ -2902,6 +3020,65 @@
       }
     ]
   },
+  "GeobodyBoundaryInterpretation.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0"
+    ],
+    "entity_name": "GeobodyBoundaryInterpretation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--GeobodyBoundaryInterpretation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "BoundaryRelationTypeID",
+        "targetEntity": "BoudaryRelationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DomainTypeID",
+        "targetEntity": "DomainType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "Feature",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureTypeID",
+        "targetEntity": "FeatureType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "GeologicalFormation.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -2945,6 +3122,72 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      }
+    ]
+  },
+  "HorizonInterpretation.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0"
+    ],
+    "entity_name": "HorizonInterpretation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--HorizonInterpretation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "HorizonStratigraphicRoleTypeID",
+        "targetEntity": "HorizonStratigraphicRoleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SequenceStratigraphySurfaceTypeID",
+        "targetEntity": "SequenceStratigraphySurfaceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DomainTypeID",
+        "targetEntity": "DomainType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "Feature",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureTypeID",
+        "targetEntity": "FeatureType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },
@@ -6560,24 +6803,45 @@
         "type": "relation"
       },
       {
-        "cardinality": "1",
-        "name": "VerticalMeasurementID",
-        "targetEntity": "Wellbore",
-        "targetGroup": "master-data",
+        "cardinality": "*",
+        "name": "Intervals.MarkerSetID",
+        "targetEntity": "WellboreMarkerSet",
+        "targetGroup": "work-product-component",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "WellboreIntervals.AssociatedWellComponent.WellComponentID",
-        "targetEntity": "WellboreCompletion",
-        "targetGroup": "master-data",
+        "name": "Intervals.StratigraphicUnitIDs",
+        "targetEntity": "StratigraphicUnit",
+        "targetGroup": "work-product-component",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "WellboreIntervals.AssociatedWellComponent.WellComponentID",
-        "targetEntity": "WellheadStream",
-        "targetGroup": "master-data",
+        "name": "StratigraphicIntervalBoundaries.MarkerSetID",
+        "targetEntity": "WellboreMarkerSet",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "StratigraphicIntervalBoundaries.HorizonInterpretationID",
+        "targetEntity": "HorizonInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "FluidIntervalBoundaries.MarkerSetID",
+        "targetEntity": "WellboreMarkerSet",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "FluidIntervalBoundaries.FluidBoundaryInterpretationID",
+        "targetEntity": "FluidBoundaryInterpretation",
+        "targetGroup": "work-product-component",
         "type": "relation"
       }
     ]
