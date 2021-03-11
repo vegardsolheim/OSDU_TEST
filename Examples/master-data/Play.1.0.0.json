@@ -31,9 +31,9 @@
   },
   "meta": [],
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
+      "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
@@ -43,7 +43,7 @@
     "NameAliases": [
       {
         "AliasName": "Example AliasName",
-        "AliasNameTypeID": "namespace:reference-data--AliasNameType:Regulatory%20Identifier:",
+        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
         "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "TerminationDateTime": "2020-02-13T09:13:15.55Z"
@@ -52,13 +52,13 @@
     "GeoContexts": [
       {
         "BasinID": "namespace:master-data--Basin:SomeUniqueBasinID:",
-        "GeoTypeID": "namespace:reference-data--BasinType:SomeUniqueBasinTypeID:"
+        "GeoTypeID": "namespace:reference-data--BasinType:ArcWrenchOceanContinent:"
       }
     ],
     "SpatialLocation": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:%3C1%20m:",
-      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:SomeUniqueQualitativeSpatialAccuracyTypeID:",
+      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
+      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
       "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
       "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
       "CoordinateQualityCheckRemarks": [
@@ -147,19 +147,10 @@
     "VersionCreationReason": "Example VersionCreationReason",
     "PlayID": "Example Play ID",
     "PlayName": "Example PlayName",
-    "PlayNameAliases": [
-      {
-        "AliasName": "Example AliasName",
-        "AliasNameTypeID": "namespace:reference-data--AliasNameType:Regulatory%20Identifier:",
-        "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
-      }
-    ],
     "PlayDescription": "Example PlayDescription",
     "EffectiveDate": "2020-02-13T09:13:15.55Z",
     "TerminationDate": "2020-02-13T09:13:15.55Z",
-    "PlayTypeID": "namespace:reference-data--PlayType:SomeUniquePlayTypeID:",
+    "PlayTypeID": "namespace:reference-data--PlayType:Conventional:",
     "ExtensionProperties": {}
   }
 }

@@ -139,7 +139,7 @@ class "Seismic2DInterpretationSet" <<master-data>>
    "NotionalSeismicLine" *-- "1" "AbstractWPCGroupType" : "allOf"
    "NotionalSeismicLine" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "Seismic2DInterpretationSet" <<master-data>>
-   "SeismicLineGeometry" --> "1" "Seismic2DInterpretationSet" : "Preferred2DInterpretationSurveyID"
+   "SeismicLineGeometry" --> "1" "Seismic2DInterpretationSet" : "Preferred2DInterpretationSetID"
    "SeismicLineGeometry" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "FirstLocation"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "LastLocation"

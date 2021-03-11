@@ -31,9 +31,9 @@
   },
   "meta": [],
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
+      "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
@@ -43,7 +43,7 @@
     "NameAliases": [
       {
         "AliasName": "Example AliasName",
-        "AliasNameTypeID": "namespace:reference-data--AliasNameType:Regulatory%20Identifier:",
+        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
         "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "TerminationDateTime": "2020-02-13T09:13:15.55Z"
@@ -52,13 +52,13 @@
     "GeoContexts": [
       {
         "BasinID": "namespace:master-data--Basin:SomeUniqueBasinID:",
-        "GeoTypeID": "namespace:reference-data--BasinType:SomeUniqueBasinTypeID:"
+        "GeoTypeID": "namespace:reference-data--BasinType:ArcWrenchOceanContinent:"
       }
     ],
     "SpatialLocation": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:%3C1%20m:",
-      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:SomeUniqueQualitativeSpatialAccuracyTypeID:",
+      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
+      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
       "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
       "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
       "CoordinateQualityCheckRemarks": [
@@ -147,18 +147,9 @@
     "VersionCreationReason": "Example VersionCreationReason",
     "BasinID": "Example BasinID",
     "BasinName": "Example BasinName",
-    "BasinNameAliases": [
-      {
-        "AliasName": "Example AliasName",
-        "AliasNameTypeID": "namespace:reference-data--AliasNameType:Regulatory%20Identifier:",
-        "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
-      }
-    ],
     "BasinDescription": "Example BasinDescription",
     "ProspectFlag": true,
-    "BasinTypeID": "namespace:reference-data--BasinType:SomeUniqueBasinTypeID:",
+    "BasinTypeID": "namespace:reference-data--BasinType:ArcWrenchOceanContinent:",
     "ParentBasinID": "namespace:master-data--Basin:SomeUniqueBasinID:",
     "ExtensionProperties": {}
   }

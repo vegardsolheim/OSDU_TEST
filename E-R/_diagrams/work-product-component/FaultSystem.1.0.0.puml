@@ -132,7 +132,7 @@ class "FaultSystem" <<work-product-component>>
    "NotionalSeismicLine" *-- "1" "AbstractWPCGroupType" : "allOf"
    "NotionalSeismicLine" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "Seismic2DInterpretationSet" <<master-data>>
-   "SeismicLineGeometry" --> "1" "Seismic2DInterpretationSet" : "Preferred2DInterpretationSurveyID"
+   "SeismicLineGeometry" --> "1" "Seismic2DInterpretationSet" : "Preferred2DInterpretationSetID"
    "Seismic2DInterpretationSet" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractProject" <<abstract>>
    "Seismic2DInterpretationSet" *-- "1" "AbstractProject" : "allOf"
@@ -168,11 +168,11 @@ class "FaultSystem" <<work-product-component>>
    "SeismicProcessingProject" *-- "1" "AbstractProject" : "allOf"
    "SeismicProcessingProject" --> "*" "SeismicAcquisitionSurvey" : "SeismicAcquisitionSurveys"
    class "Seismic3DInterpretationSet" <<master-data>>
-   "SeismicTraceData" --> "1" "Seismic3DInterpretationSet" : "Preferred3DInterpretationSurveyID"
+   "SeismicTraceData" --> "1" "Seismic3DInterpretationSet" : "Preferred3DInterpretationSetID"
    "Seismic3DInterpretationSet" *-- "1" "AbstractMaster" : "allOf"
    "Seismic3DInterpretationSet" *-- "1" "AbstractProject" : "allOf"
    "Seismic3DInterpretationSet" --> "1" "SeismicBinGrid" : "SeismicBinGridID"
-   "SeismicTraceData" --> "1" "Seismic2DInterpretationSet" : "Preferred2DInterpretationSurveyID"
+   "SeismicTraceData" --> "1" "Seismic2DInterpretationSet" : "Preferred2DInterpretationSetID"
    "SeismicTraceData" --> "1" "UnitOfMeasure" : "TraceDomainUOM"
    "FaultSystem" --> "1" "UnitOfMeasure" : "SeismicDomainUOM"
    "FaultSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"

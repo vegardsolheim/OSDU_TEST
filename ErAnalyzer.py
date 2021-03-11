@@ -69,6 +69,8 @@ class ErAnalyzer(object):
         self.__create_reports(entities)
         if arguments.ref_val_workbooks:
             GenerateProposedReferenceValueWorkbooks()
+        supported_formats = SupportedFormatsReport()
+        supported_formats.create_report()
         Logger.report(report_spelling=False)
 
     def __create_reports(self, entities):
@@ -294,8 +296,6 @@ class ErAnalyzer(object):
     def __class_definition(name: str, group_type=None, main_class=False) -> Tuple[str, str]:
         if group_type is None:
             group_type = ErAnalyzer.__get_group_type(name)
-        if group_type == Constants.COLLECTION_PATTERN:
-            group_type = 'work-product-{component}'
         entity = ErAnalyzer.__swap_dots_remove_version_no(name)  # swap . with : to prevent hiccups in puml
         prefix = '   '
         if main_class:
@@ -311,7 +311,7 @@ class ErAnalyzer(object):
     def __swap_dots_remove_version_no(name: str) -> str:
         parts = name.split('.')
         if len(parts) >= 4:
-            name = ':'.join(parts[:len(parts)-3])
+            name = ':'.join(parts[:len(parts) - 3])
         else:
             name = ':'.join(parts)
         return name
@@ -407,10 +407,12 @@ class ReferenceValueWorkbookReader(object):
     def create_markdown(self) -> list:
         lines = list()
         if self.is_ok():
+            last = '\n'
             n = 0
             lines.append('\n# Reference Values for {}\n'.format(self.entity))
             lines.append('\nStatus: {}'.format(self.state))
             lines.extend(self.__add_table_header())
+            ref_records = list()
             for item in self.table:
                 elements = list()
                 for key in self.headers:
@@ -418,12 +420,14 @@ class ReferenceValueWorkbookReader(object):
                     if '[]' in key or self.COL_SEP in value:  # these are encoded array elements
                         value = ', '.join(value.split(self.COL_SEP))
                     elements.append(value)
-                lines.append(self.COL_SEP + self.COL_SEP.join(elements) + self.COL_SEP)
+                ref_records.append(self.COL_SEP + self.COL_SEP.join(elements) + self.COL_SEP)
                 n += 1
                 if n > 100:
-                    lines.append('\n**_This reference value type contains more than 100 entries and is therefore '
-                                 'truncated. See the reference-values repository for the complete list._**\n')
+                    last = '\n**_This reference value type contains more than 100 entries and is therefore '\
+                           'truncated. See the reference-values repository for the complete list._**\n'
                     break
+            lines.extend(sorted(ref_records))
+            lines.append(last)
         return lines
 
     def __add_table_header(self) -> list:
@@ -450,6 +454,50 @@ class ReferenceValueWorkbookReader(object):
                     value = ReferenceValueProposalWorkbook.DEFAULT_PRP[i]
                 look_up[value] = cell.column
                 look_up[cell.column] = value
+
+
+class SupportedFormatsReport(object):
+    WPC = 'work-product-component'
+    GENERATED_WPC = [Constants.GENERATED_FOLDER[0], WPC]
+    SUPPORTED_FORMATS_REPORT_PATH = os.path.join(Constants.SCHEMA_ROOT, Constants.ER_FOLDER[0], WPC, 'README.md')
+
+    def __init__(self):
+        self.generated = sorted(Utility.find_files(self.GENERATED_WPC, Constants.SCHEMA_ROOT))
+        self.report_path =  self.SUPPORTED_FORMATS_REPORT_PATH
+        self.lines = ['# Supported Bulk Standards']
+        self.__link_to_overview_md()
+        self.lines.extend([
+            '| Schema ID (kind) | Description | Supported File Formats / Standards|',
+            '|----|----|----|'])
+
+    def create_report(self):
+        for item in self.generated:
+            schema = Utility.load_json(item)
+            elements = list()
+            kind = schema.get(Constants.X_SCHEMA_SOURCE, '')
+            kind_link = self.__link_to_md(kind, item)
+            elements.append(kind_link)
+            description = schema.get(Constants.DESCRIPTION, '-')
+            if description == "":
+                description = '-'
+            elements.append(description)
+            elements.append(Report.formatted_comma_separated_list(schema))
+            self.lines.append(Report.COL_SEP + Report.COL_SEP.join(elements) + Report.COL_SEP)
+        self.__link_to_overview_md()
+        Report.save_md(self.lines, self.report_path)
+
+    def __link_to_md(self, kind: str, path: str) -> str:
+        lnk = Report.make_md_path(path)
+        ref = pathlib.Path(os.path.relpath(self.report_path, lnk)).as_posix()
+        result = '&rarr; [{}]({})'.format(kind, ref)
+        return result
+
+    def __link_to_overview_md(self):
+        self.overview = Report.get_overview_readme_path()
+        ref = pathlib.Path(os.path.relpath(self.overview, self.report_path)).as_posix()
+        self.lines.append(' ')
+        self.lines.append('[Back to Overview README]({})'.format(ref))
+        self.lines.append(' ')
 
 
 class Report(object):
@@ -489,9 +537,12 @@ class Report(object):
         self.suppressed_items = suppressed_items
         self.entity = entity
         self.definitions = None
+        self.is_deprecated = False
+        self.is_deprecated_prefix = 'None'
+        self.description_in_context = None
         all_properties = list()
         path = Utility.get_generated_path(entity)
-        self.md_path = self.__make_md_path(path)
+        self.md_path = self.make_md_path(path)
         if not os.path.isfile(path):
             Logger.log_error_or_warning('The entity {} does not exist: {}'.format(entity, path))
             return
@@ -516,7 +567,7 @@ class Report(object):
         self.__create_report(entity, schema, all_properties, path)
 
     def __create_report(self, entity, schema, all_properties, path):
-        md_path = Report.__make_md_path(path)
+        md_path = Report.make_md_path(path)
         lines = list()
         parts = entity.split('.')
         version = '.'.join(parts[1:])
@@ -527,7 +578,7 @@ class Report(object):
             lines.append(schema['description'])
         lines.append('* Source `kind` (`{}`): `{}`'.format(Constants.X_SCHEMA_SOURCE,
                                                            schema.get(Constants.X_SCHEMA_SOURCE, 'Not defined')))
-        lines.extend(self.__report_type_meta(entity))
+        lines.extend(self.__report_type_meta(schema))
         self.__links_to_json_schemas(entity, path, md_path, lines)
         self.__back_to_overview(lines)
         lines.append(
@@ -565,7 +616,7 @@ class Report(object):
         license_text = schema.get(Constants.LICENSE_KEY, 'Error retrieving license text.').split('\\n')
         lines.append('_**{}**_ <br/>'.format(license_text[0].strip()))
         lines.append('_{}_'.format(license_text[-1].strip()))
-        Report.__save_md(lines, md_path)
+        Report.save_md(lines, md_path)
 
     def __need_review_proposal(self) -> bool:
         return self.generate_review_proposal and self.generate_review_proposal in self.entity
@@ -581,6 +632,8 @@ class Report(object):
         lines.append('```\n{\n  "PropertyBlock": {\n    "NestedProperty": "Value"\n  }\n}\n```')
         lines.append('This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.')
         lines.append('The documentation of the `PropertyBlock` object will appear in _italic_.')
+        lines.append(' ')
+        lines.append('DEPRECATED properties or sub-structures are marked with ~~strike through text~~.')
         lines.append(' ')
         lines.append('Arrays are indicated in "Cumulative Name" by `[]`.')
         lines.append(' ')
@@ -624,7 +677,7 @@ class Report(object):
                 ref_obj_gt = os.path.basename(os.path.dirname(file_name))
         return ref_obj, ref_obj_ver, ref_obj_gt
 
-    def __report_type_meta(self, entity: str) -> list:
+    def __report_type_meta(self, schema: dict) -> list:
         lines = list()
         catalog = self.workbook_reader.scanner.find_type_catalog_entry(self.kind)
         if len(catalog) > 0:
@@ -633,7 +686,19 @@ class Report(object):
             if ref_val:
                 lines.append(
                     '* Reference value type, governance model: {}'.format(catalog.get('GovernanceModel', 'Unknown')))
+        if Constants.X_SUPPORTED_FORMATS in schema:
+            formats = self.formatted_comma_separated_list(schema)
+            lines.append('* Supported formats: {}'.format(formats))
         return lines
+
+    @staticmethod
+    def formatted_comma_separated_list(schema: dict) -> str:
+        if Constants.X_SUPPORTED_FORMATS in schema:
+            formats = list()
+            for fmt in schema[Constants.X_SUPPORTED_FORMATS]:
+                formats.append('`{}`'.format(fmt))
+            return ', '.join(formats)
+        return ''
 
     @staticmethod
     def __get_title_and_status(entity: str, schema: dict):
@@ -645,8 +710,8 @@ class Report(object):
 
     @staticmethod
     def __data_block_begins(prev_cum_id: str, current_cum_id: str) -> bool:
-        p = prev_cum_id.replace('_', '', 1)
-        c = current_cum_id.replace('_', '', 1)
+        p = prev_cum_id.replace('_', '', 1).replace('~~', '')
+        c = current_cum_id.replace('_', '', 1).replace('~~', '')
         return not p.startswith(Constants.SYS_DATA) and c.startswith(Constants.SYS_DATA)
 
     @staticmethod
@@ -713,8 +778,14 @@ class Report(object):
             if 'properties' in schema:
                 self.__process_schema_properties(all_properties, cumulative_name, parent_type, schema)
             elif Constants.TYPE in schema or 'const' in schema:
+                self.description_in_context = schema.get(Constants.DESCRIPTION, '')
+                if 'DEPRECATED' in self.description_in_context:
+                    self.is_deprecated = cumulative_name
+                    self.is_deprecated_prefix = cumulative_name
+                self.is_deprecated = cumulative_name.startswith(self.is_deprecated_prefix)
                 self.__process_schema_type(all_properties, cumulative_name, parent_schema, parent_type, required,
                                            schema)
+                self.description_in_context = None  # reset
             elif 'allOf' in schema or 'oneOf' in schema or 'anyOf' in schema:
                 self.__process_schema_of(all_properties, cumulative_name, parent_type, required, schema)
             elif '$ref' in schema:
@@ -726,8 +797,18 @@ class Report(object):
     def __add_object_description(self, schema: dict, cumulative_name: str, all_properties: list, parent_type,
                                  parent_schema, required):
         typ = schema.get(Constants.TYPE, 'None')
+        parts = list()
+        if self.description_in_context is not None and self.description_in_context != '':
+            parts.append(self.description_in_context)
         description = schema.get(Constants.DESCRIPTION)
-        if cumulative_name != ' ' and typ == Constants.OBJECT and description is not None:
+        if description is not None:
+            parts.append(description)
+        if len(parts) > 0:
+            description = ' Fragment Description: '.join(parts)
+            self.description_in_context = description
+        title = schema.get(Constants.TITLE)
+        worth_it = description is not None or title is not None
+        if cumulative_name != ' ' and typ == Constants.OBJECT and worth_it:  # and description is not None:
             self.__add_property_info(all_properties, cumulative_name, parent_schema, parent_type, required, schema,
                                      is_italic=True)
 
@@ -774,9 +855,14 @@ class Report(object):
     def __add_property_info(self, all_properties, cumulative_name, parent_schema, parent_type, required, schema,
                             is_italic=False):
         info = self.__compose_info(cumulative_name, parent_type, schema, parent_schema, required)
+        fmt = '{}'
         if is_italic:
+            fmt = '_{}_'
+        if self.is_deprecated:
+            fmt = '~~' + fmt + '~~'
+        if fmt != '{}':
             for key in info.keys():
-                info[key] = '_{}_'.format(info[key])
+                info[key] = fmt.format(info[key])
         all_properties.append(info)
 
     def __process_schema_properties(self, all_properties, cumulative_name, parent_type, schema):
@@ -964,8 +1050,7 @@ class Report(object):
         else:
             info[pp] = parent_schema[pp]
 
-    @staticmethod
-    def __set_info(info: dict, pp: str, schema: dict):
+    def __set_info(self, info: dict, pp: str, schema: dict):
         if isinstance(schema[pp], list):
             if pp != Constants.REQUIRED:
                 info[pp] = schema[pp][0]
@@ -980,6 +1065,8 @@ class Report(object):
             info[pp] = json.dumps(schema[pp])
         elif pp == Constants.TYPE and 'enum' in schema:
             Report.__set_info_enum(info, schema)
+        elif pp == Constants.DESCRIPTION and self.description_in_context is not None:
+            info[pp] = self.description_in_context
         else:
             info[pp] = schema[pp]
 
@@ -1056,7 +1143,7 @@ class Report(object):
 
     def __back_to_overview(self, lines):
         dir_path = os.path.dirname(self.md_path)
-        overview_path = Report.__get_overview_readme_path()
+        overview_path = Report.get_overview_readme_path()
         ref = pathlib.Path(os.path.relpath(overview_path, dir_path)).as_posix()
         lines.append(' ')
         lines.append('[Back to Overview README]({}) --- [Back to TOC](#TOC)'.format(ref))
@@ -1135,13 +1222,13 @@ class Report(object):
         return result
 
     @staticmethod
-    def __make_md_path(path):
+    def make_md_path(path):
         path = Utility.get_target_path(path, Constants.ER_FOLDER[0])
         path = path.replace(Constants.JSON_EXTENSION, '.md')
         return path
 
     @staticmethod
-    def __save_md(lines, path):
+    def save_md(lines, path):
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding='utf-8') as text_file:
             text_file.writelines('\n'.join(lines))
@@ -1174,18 +1261,18 @@ class Report(object):
         return None
 
     @staticmethod
-    def __get_overview_readme_path():
+    def get_overview_readme_path():
         return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, 'README.md')
 
     @staticmethod
     def create_e_r_readme():
         files = Utility.find_files(Constants.ER_FOLDER, Constants.SCHEMA_ROOT, '*.md')
-        path = Report.__get_overview_readme_path()
+        path = Report.get_overview_readme_path()
         dir_path = os.path.dirname(path)
         lines = ['### Table of Contents', ' ', '[[_TOC_]]', ' ', '# List of Documented Entities', ' ']
         group = ''
         for file in sorted(files):
-            if file != path:  # ignore the README.md
+            if os.path.basename(file) != os.path.basename(path):  # ignore the README.md
                 ref = pathlib.Path(os.path.relpath(file, dir_path)).as_posix()
                 entity = os.path.basename(os.path.splitext(file)[0])
                 new_group = os.path.basename(os.path.dirname(file))
@@ -1193,6 +1280,11 @@ class Report(object):
                     lines.append('## "{}" Schemas'.format(new_group))
                     group = new_group
                 lines.append('* [{}]({})'.format(entity, ref))
+        lines.append('## Supported File Formats')
+        ref = pathlib.Path(os.path.relpath(SupportedFormatsReport.SUPPORTED_FORMATS_REPORT_PATH, dir_path)).as_posix()
+        lines.append('* [{}]({})'.format('Table of `work-product-component` types with supported bulk file formats',
+                                         ref))
+
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding='utf-8') as text_file:
             text_file.writelines('\n'.join(lines))

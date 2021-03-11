@@ -31,9 +31,9 @@
   },
   "meta": [],
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
+      "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
@@ -56,7 +56,9 @@
         "PreloadFileModifyDate": "2019-12-20T17:20:05.356Z",
         "Name": "1000.witsml",
         "FileSize": "95463",
-        "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:application%2Fgeo%2Bjson:"
+        "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:application%2Fgeo%2Bjson:",
+        "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
+        "ChecksumAlgorithm": "SHA-256"
       }
     },
     "Checksum": "d41d8cd98f00b204e9800998ecf8427e",

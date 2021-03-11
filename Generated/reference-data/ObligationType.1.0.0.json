@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--ObligationType:1.0.0",
   "title": "ObligationType",
-  "description": "Used to describe the type of obligations.",
+  "description": "A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement.",
   "type": "object",
   "properties": {
     "id": {

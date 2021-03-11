@@ -265,6 +265,14 @@
     "legal"
   ],
   "additionalProperties": false,
+  "x-osdu-supported-file-formats": [
+    "WITSML",
+    "P7/17",
+    "P7/2000",
+    "LAS2",
+    "LAS3",
+    "csv"
+  ],
   "x-osdu-inheriting-from-kind": [
     {
       "name": "WorkProductComponent",

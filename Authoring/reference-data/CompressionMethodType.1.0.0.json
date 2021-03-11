@@ -2,7 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/CompressionMethodType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "CompressionMethodType",
-  "description": "The reference type for compression method.",
+  "description": "A scheme for packing data into a smaller digital space.",
   "x-osdu-governance-authorities": [
     "None"
   ],
