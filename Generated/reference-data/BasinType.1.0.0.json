@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--BasinType:1.0.0",
   "title": "BasinType",
-  "description": "Used to describe the type of basins.",
+  "description": "A geologic region where an accumulation of deposited sediments has depressed or is preserved within the crust.",
   "type": "object",
   "properties": {
     "id": {

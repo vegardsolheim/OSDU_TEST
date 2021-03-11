@@ -55,7 +55,7 @@
     ],
     "Artefacts": [
       {
-        "RoleID": "namespace:reference-data--ArtefactRole:SomeUniqueArtefactRoleID:",
+        "RoleID": "namespace:reference-data--ArtefactRole:ConvertedContent:",
         "ResourceKind": "namespace:source_name:group_type--IndividualType:0.0.0",
         "ResourceID": "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
       }
@@ -70,8 +70,8 @@
     ],
     "SpatialPoint": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:%3C1%20m:",
-      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:SomeUniqueQualitativeSpatialAccuracyTypeID:",
+      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
+      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
       "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
       "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
       "CoordinateQualityCheckRemarks": [
@@ -159,8 +159,8 @@
     },
     "SpatialArea": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:%3C1%20m:",
-      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:SomeUniqueQualitativeSpatialAccuracyTypeID:",
+      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
+      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
       "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
       "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
       "CoordinateQualityCheckRemarks": [
@@ -249,15 +249,15 @@
     "GeoContexts": [
       {
         "BasinID": "namespace:master-data--Basin:SomeUniqueBasinID:",
-        "GeoTypeID": "namespace:reference-data--BasinType:SomeUniqueBasinTypeID:"
+        "GeoTypeID": "namespace:reference-data--BasinType:ArcWrenchOceanContinent:"
       }
     ],
     "SubmitterName": "Example SubmitterName",
     "BusinessActivities": [
-      "Example BusinessActivities"
+      "Example Business Activity"
     ],
     "AuthorIDs": [
-      "Example AuthorIDs"
+      "Example Author ID"
     ],
     "LineageAssertions": [
       {
@@ -269,7 +269,7 @@
     "ParentAssemblyID": "namespace:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ConnectedTubularComponentID": "namespace:work-product-component--TubularComponent:TubularComponent-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "WellheadOutletKeyID": "Example WellHead Outlet Identifier",
-    "UmbilicalTypeID": "namespace:reference-data--TubularUmbilicalType:Top%20To%20Bottom:",
+    "UmbilicalTypeID": "namespace:reference-data--TubularUmbilicalType:TopToBottom:",
     "Cut": true,
     "CutDate": "Example Cut Date",
     "CutMD": 12345.6,

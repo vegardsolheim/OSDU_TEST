@@ -4,6 +4,13 @@
   "title": "Document",
   "description": "A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports.",
   "type": "object",
+  "x-osdu-supported-file-formats": [
+    "pdf",
+    "csv",
+    "txt",
+    "docx",
+    "xlsx"
+  ],
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
