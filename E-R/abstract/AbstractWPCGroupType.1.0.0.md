@@ -30,6 +30,7 @@ Generic reference object containing the universal group-type properties of a Wor
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| included by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | allOf | one |
 | included by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | allOf | one |
 | included by | [Document.1.0.0](../work-product-component/Document.1.0.0.md) | allOf | one |
 | included by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | allOf | one |

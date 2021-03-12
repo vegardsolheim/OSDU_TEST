@@ -166,11 +166,6 @@ class "CoreSample" <<master-data>>
    "CoreSample" --> "1" "CoreInterval" : "CoreIntervalID"
    "CoreInterval" *-- "1" "AbstractMaster" : "allOf"
    "CoreInterval" --> "1" "Wellbore" : "WellboreID"
-   class "CoreSegment" <<master-data>>
-   "CoreSample" --> "1" "CoreSegment" : "CoreSegmentID"
-   "CoreSegment" *-- "1" "AbstractMaster" : "allOf"
-   "CoreSegment" --> "1" "Wellbore" : "WellboreID"
-   "CoreSegment" --> "1" "CoreInterval" : "CoreIntervalID"
    class "CoreSample" <<master-data>>
    "CoreSample" --> "1" "CoreSample" : "ParentCoreSampleID"
 }

@@ -164,18 +164,13 @@ class "CoreAnalysis" <<work-product-component>>
    "CoreAnalysis" --> "1" "CoreInterval" : "CoreIntervalID"
    "CoreInterval" *-- "1" "AbstractMaster" : "allOf"
    "CoreInterval" --> "1" "Wellbore" : "WellboreID"
-   class "CoreSegment" <<master-data>>
-   "CoreAnalysis" --> "1" "CoreSegment" : "CoreSegmentID"
-   "CoreSegment" *-- "1" "AbstractMaster" : "allOf"
-   "CoreSegment" --> "1" "Wellbore" : "WellboreID"
-   "CoreSegment" --> "1" "CoreInterval" : "CoreIntervalID"
    class "CoreSample" <<master-data>>
    "CoreAnalysis" --> "1" "CoreSample" : "CoreSampleID"
    "CoreSample" *-- "1" "AbstractMaster" : "allOf"
    "CoreSample" --> "1" "Wellbore" : "WellboreID"
    "CoreSample" --> "1" "CoreInterval" : "CoreIntervalID"
-   "CoreSample" --> "1" "CoreSegment" : "CoreSegmentID"
    "CoreSample" --> "1" "CoreSample" : "ParentCoreSampleID"
+   "CoreAnalysis" --> "1" "Organisation" : "ServiceCompanyID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

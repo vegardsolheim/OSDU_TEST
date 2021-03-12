@@ -175,6 +175,9 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | WellboreID | one |
+| referred to by | [CoreInterval.1.0.0](CoreInterval.1.0.0.md) | WellboreID | one |
+| referred to by | [CoreSample.1.0.0](CoreSample.1.0.0.md) | WellboreID | one |
 | referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | WellboreID | one |
 | referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | OffsetWellboreIDs | many (as array) |
 | referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | ParentWellboreID | one |

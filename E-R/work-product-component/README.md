@@ -4,6 +4,7 @@
  
 | Schema ID (kind) | Description | Supported File Formats / Standards|
 |----|----|----|
+|&rarr; [osdu:wks:work-product-component--CoreAnalysis:1.0.0](../README.md)|Enter a meaningful description for CoreAnalysis.||
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.0.0](../README.md)|This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules.|`csv`|
 |&rarr; [osdu:wks:work-product-component--Document:1.0.0](../README.md)|A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports.|`pdf`, `csv`, `txt`, `docx`, `xlsx`|
 |&rarr; [osdu:wks:work-product-component--FaultSystem:1.0.0](../README.md)|A set of picked faults.|`RESQML`, `csv`|
