@@ -334,7 +334,7 @@
                 "x-osdu-skip-indexing": true,
                 "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreArchitecture:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
-              "HoleSectionName": {
+              "WellboreArchitectureHoleSectionName": {
                 "type": "string",
                 "title": "Hole Section Name",
                 "description": "Name used to identify the Hole Section within the WellboreArchitecture Object",

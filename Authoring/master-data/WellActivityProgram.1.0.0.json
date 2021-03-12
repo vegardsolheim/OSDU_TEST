@@ -45,16 +45,12 @@
                 "type": "string",
                 "title": "Type ID",
                 "description": "A reference to the object that holds the information about the type of phase that is described (such as Workover, Completion\u2026)",
-                "x-osdu-attribution-authority": "Workgroup",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellActivityPhaseType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "WellActivityplanID": {
                 "type": "string",
                 "title": "Well Activity Plan I D",
                 "description": "A reference to the object that holds the information about the activity plan for this Well Activity program",
-                "x-osdu-attribution-authority": "The Open Group",
-                "x-osdu-attribution-publication": "The OSDU Data Platform",
-                "x-osdu-attribution-revision": "evergreen",
                 "pattern": "^[\\w\\-\\.]+:master-data\\-\\-ActivityPlan:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "SequenceNo": {
@@ -95,9 +91,6 @@
                 "type": "array",
                 "title": "BHA Run IDS",
                 "description": "Reference to the dfferent BHA runs",
-                "x-osdu-attribution-authority": "The Open Group",
-                "x-osdu-attribution-publication": "The OSDU Data Platform",
-                "x-osdu-attribution-revision": "evergreen",
                 "items": {
                   "type": "string",
                   "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-BHARun:[\\w\\-\\.\\:\\%]+:[0-9]*$"
@@ -107,9 +100,6 @@
                 "type": "array",
                 "title": "Planned Lithology IDs",
                 "description": "Reference to the objects that hold the expected lithology designs information about the drilling program for this phase",
-                "x-osdu-attribution-authority": "The Open Group",
-                "x-osdu-attribution-publication": "The OSDU Data Platform",
-                "x-osdu-attribution-revision": "evergreen",
                 "items": {
                   "type": "string",
                   "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PlannedLithology:[\\w\\-\\.\\:\\%]+:[0-9]*$"
@@ -119,9 +109,6 @@
                 "type": "array",
                 "title": "Planned Cement Job IDs",
                 "description": "Reference to the objects that hold the cementing design information about the drilling program for this phase",
-                "x-osdu-attribution-authority": "The Open Group",
-                "x-osdu-attribution-publication": "The OSDU Data Platform",
-                "x-osdu-attribution-revision": "evergreen",
                 "items": {
                   "type": "string",
                   "pattern": "^[\\w\\-\\.]+:master-data\\-\\-PlannedCementJob:[\\w\\-\\.\\:\\%]+:[0-9]*$"
@@ -131,28 +118,31 @@
                 "type": "string",
                 "title": "Evaluation Plan ID",
                 "description": "A reference to the object that holds the evaluation information about the drilling program for this phase.",
-                "x-osdu-attribution-authority": "The Open Group",
-                "x-osdu-attribution-publication": "The OSDU Data Platform",
-                "x-osdu-attribution-revision": "evergreen",
                 "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-EvaluationPlan:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "KickTolerance": {
                 "type": "number",
                 "title": "Kick Tolerance",
                 "description": "Volume of a kick that will not cause a pressure exceeding the formation fracture pressure.",
-                "x-osdu-frame-of-reference": "UOM:volume",
-                "x-osdu-attribution-authority": "The Open Group",
-                "x-osdu-attribution-publication": "The OSDU Data Platform",
-                "x-osdu-attribution-revision": "evergreen"
+                "x-osdu-frame-of-reference": "UOM:volume"
+              },
+              "MAASP": {
+                "type": "number",
+                "title": "Maximum Allowable Annulus Surface Pressure",
+                "description": "An absolute upper limit for the pressure in the annulus of an oil and gas well as measured at the wellhead. It's a number with pressure units",
+                "x-osdu-frame-of-reference": "UOM:Pressure"
               },
               "WellboreArchitectureID": {
                 "type": "string",
                 "title": "Wellbore Architecture ID",
                 "description": "A reference to the object that describes the physical structure of a borehole",
-                "x-osdu-attribution-authority": "The Open Group",
-                "x-osdu-attribution-publication": "The OSDU Data Platform",
-                "x-osdu-attribution-revision": "evergreen",
                 "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreArchitecture:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "WellBarrierElementTestID": {
+                "type": "string",
+                "title": "Well Barrier Element Test ID",
+                "description": "Identifier of the description from the Well Barrier Element Test to be run",
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellBarrierElementTest:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               }
             },
             "required": [

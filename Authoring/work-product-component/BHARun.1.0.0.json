@@ -15,23 +15,25 @@
     {
       "type": "object",
       "properties": {
-        "NameWell": {
+        "WellID": {
           "type": "string",
-          "title": "Name Well",
-          "description": "Human recognizable context for the well that contains the wellbore.",
+          "title": "Well I D",
+          "description": "Unique identifier for the well. This uniquely represents\n\t\t\t\tthe well referenced by the (possibly non-unique) nameWell.",
           "x-osdu-skip-indexing": true,
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "x-osdu-attribution-revision": "evergreen"
+          "x-osdu-attribution-revision": "evergreen",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "NameWellbore": {
+        "WellboreID": {
           "type": "string",
-          "title": "Name Wellbore",
-          "description": "Human recognizable context for the wellbore that contains the bottom hole assembly.",
+          "title": "Wellbore I D",
+          "description": "Unique identifier for the wellbore.  This uniquely represents\n\t\t\t\tthe wellbore referenced by the (possibly non-unique) nameWellbore.",
           "x-osdu-skip-indexing": true,
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "x-osdu-attribution-revision": "evergreen"
+          "x-osdu-attribution-revision": "evergreen",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "Name": {
           "type": "string",
@@ -106,7 +108,7 @@
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "evergreen"
         },
-        "DoglegMx": {
+        "MaximumDogleg": {
           "type": "number",
           "title": "Dogleg Mx",
           "description": "dogleg severity - Maximum.",
@@ -116,7 +118,7 @@
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "evergreen"
         },
-        "StatusBha": {
+        "StatusBhaID": {
           "type": "string",
           "title": "Status Bha",
           "description": "Bottom hole assembly status.",
@@ -127,27 +129,27 @@
           "x-osdu-existing-standard": "Proposed reference values: final, progress, plan, unknown",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BhaStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "NumBitRun": {
+        "BitRunNumber": {
           "type": "string",
-          "title": "Num Bit Run",
+          "title": "Bit Run Number",
           "description": "Bit run number.",
           "x-osdu-skip-indexing": true,
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "evergreen"
         },
-        "NumStringRun": {
+        "StringRunNumber": {
           "type": "number",
-          "title": "Num String Run",
+          "title": "String Run Number",
           "description": "The BHA (drilling string) run number.",
           "x-osdu-skip-indexing": true,
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "evergreen"
         },
-        "TripReason": {
+        "TripReasonID": {
           "type": "string",
-          "title": "Reason Trip",
+          "title": "Trip Reason ID",
           "description": "Reason for trip.",
           "x-osdu-skip-indexing": true,
           "x-osdu-attribution-authority": "The Open Group",
@@ -163,26 +165,6 @@
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "evergreen"
-        },
-        "WellID": {
-          "type": "string",
-          "title": "Well I D",
-          "description": "Unique identifier for the well. This uniquely represents\n\t\t\t\tthe well referenced by the (possibly non-unique) nameWell.",
-          "x-osdu-skip-indexing": true,
-          "x-osdu-attribution-authority": "The Open Group",
-          "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "x-osdu-attribution-revision": "evergreen",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
-        "WellboreID": {
-          "type": "string",
-          "title": "Wellbore I D",
-          "description": "Unique identifier for the wellbore.  This uniquely represents\n\t\t\t\tthe wellbore referenced by the (possibly non-unique) nameWellbore.",
-          "x-osdu-skip-indexing": true,
-          "x-osdu-attribution-authority": "The Open Group",
-          "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "x-osdu-attribution-revision": "evergreen",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "RunParameterPlans": {
           "type": "array",
@@ -303,8 +285,8 @@
                                   "x-osdu-attribution-revision": "evergreen",
                                   "items": {
                                     "type": "object",
-                                    "title": "The definition of the points used as a source for each individual critical point",
-                                    "description": "Parameters set or observed during a BHA run",
+                                    "title": "Points Source",
+                                    "description": "The definition of the points used as a source for each individual critical point, resulting from parameters set or observed during a BHA run",
                                     "properties": {
                                       "Name": {
                                         "type": "string",
@@ -426,8 +408,8 @@
                                   "x-osdu-attribution-revision": "evergreen",
                                   "items": {
                                     "type": "object",
-                                    "title": "The definition of the points used as a source for each individual critical point",
-                                    "description": "Parameters set or observed during a BHA run",
+                                    "title": "Points Source",
+                                    "description": "The definition of the points used as a source for each individual critical point, resulting from parameters set or observed during a BHA run",
                                     "properties": {
                                       "Name": {
                                         "type": "string",
@@ -564,8 +546,8 @@
                                   "x-osdu-attribution-revision": "evergreen",
                                   "items": {
                                     "type": "object",
-                                    "title": "The definition of the points used as a source for each individual critical point",
-                                    "description": "Parameters set or observed during a BHA run",
+                                    "title": "Points Source",
+                                    "description": "The definition of the points used as a source for each individual critical point, resulting from parameters set or observed during a BHA run",
                                     "properties": {
                                       "Name": {
                                         "type": "string",
@@ -687,8 +669,8 @@
                                   "x-osdu-attribution-revision": "evergreen",
                                   "items": {
                                     "type": "object",
-                                    "title": "The definition of the points used as a source for each individual critical point",
-                                    "description": "Parameters set or observed during a BHA run",
+                                    "title": "Points Source",
+                                    "description": "The definition of the points used as a source for each individual critical point, resulting from parameters set or observed during a BHA run",
                                     "properties": {
                                       "Name": {
                                         "type": "string",
@@ -810,8 +792,8 @@
                                   "x-osdu-attribution-revision": "evergreen",
                                   "items": {
                                     "type": "object",
-                                    "title": "The definition of the points used as a source for each individual critical point",
-                                    "description": "Parameters set or observed during a BHA run",
+                                    "title": "Points Source",
+                                    "description": "The definition of the points used as a source for each individual critical point, resulting from parameters set or observed during a BHA run",
                                     "properties": {
                                       "Name": {
                                         "type": "string",
@@ -930,8 +912,8 @@
                                   "x-osdu-attribution-revision": "evergreen",
                                   "items": {
                                     "type": "object",
-                                    "title": "The definition of the points used as a source for each individual critical point",
-                                    "description": "Parameters set or observed during a BHA run",
+                                    "title": "Points Source",
+                                    "description": "The definition of the points used as a source for each individual critical point, resulting from parameters set or observed during a BHA run",
                                     "properties": {
                                       "Name": {
                                         "type": "string",
@@ -1050,8 +1032,8 @@
                                   "x-osdu-attribution-revision": "evergreen",
                                   "items": {
                                     "type": "object",
-                                    "title": "The definition of the points used as a source for each individual critical point",
-                                    "description": "Parameters set or observed during a BHA run",
+                                    "title": "Points Source",
+                                    "description": "The definition of the points used as a source for each individual critical point, resulting from parameters set or observed during a BHA run",
                                     "properties": {
                                       "Name": {
                                         "type": "string",
@@ -1170,8 +1152,8 @@
                                   "x-osdu-attribution-revision": "evergreen",
                                   "items": {
                                     "type": "object",
-                                    "title": "The definition of the points used as a source for each individual critical point",
-                                    "description": "Parameters set or observed during a BHA run",
+                                    "title": "Points Source",
+                                    "description": "The definition of the points used as a source for each individual critical point, resulting from parameters set or observed during a BHA run",
                                     "properties": {
                                       "Name": {
                                         "type": "string",
@@ -1304,8 +1286,8 @@
                                   "x-osdu-attribution-revision": "evergreen",
                                   "items": {
                                     "type": "object",
-                                    "title": "The definition of the points used as a source for each individual critical point",
-                                    "description": "Parameters set or observed during a BHA run",
+                                    "title": "Points Source",
+                                    "description": "The definition of the points used as a source for each individual critical point, resulting from parameters set or observed during a BHA run",
                                     "properties": {
                                       "Name": {
                                         "type": "string",
@@ -1427,8 +1409,8 @@
                                   "x-osdu-attribution-revision": "evergreen",
                                   "items": {
                                     "type": "object",
-                                    "title": "The definition of the points used as a source for each individual critical point",
-                                    "description": "Parameters set or observed during a BHA run",
+                                    "title": "Points Source",
+                                    "description": "The definition of the points used as a source for each individual critical point, resulting from parameters set or observed during a BHA run",
                                     "properties": {
                                       "Name": {
                                         "type": "string",
@@ -1550,8 +1532,8 @@
                                   "x-osdu-attribution-revision": "evergreen",
                                   "items": {
                                     "type": "object",
-                                    "title": "The definition of the points used as a source for each individual critical point",
-                                    "description": "Parameters set or observed during a BHA run",
+                                    "title": "Points Source",
+                                    "description": "The definition of the points used as a source for each individual critical point, resulting from parameters set or observed during a BHA run",
                                     "properties": {
                                       "Name": {
                                         "type": "string",
@@ -1688,8 +1670,8 @@
                                   "x-osdu-attribution-revision": "evergreen",
                                   "items": {
                                     "type": "object",
-                                    "title": "The definition of the points used as a source for each individual critical point",
-                                    "description": "Parameters set or observed during a BHA run",
+                                    "title": "Points Source",
+                                    "description": "The definition of the points used as a source for each individual critical point, resulting from parameters set or observed during a BHA run",
                                     "properties": {
                                       "Name": {
                                         "type": "string",
@@ -1811,8 +1793,8 @@
                                   "x-osdu-attribution-revision": "evergreen",
                                   "items": {
                                     "type": "object",
-                                    "title": "The definition of the points used as a source for each individual critical point",
-                                    "description": "Parameters set or observed during a BHA run",
+                                    "title": "Points Source",
+                                    "description": "The definition of the points used as a source for each individual critical point, resulting from parameters set or observed during a BHA run",
                                     "properties": {
                                       "Name": {
                                         "type": "string",
@@ -1934,8 +1916,8 @@
                                   "x-osdu-attribution-revision": "evergreen",
                                   "items": {
                                     "type": "object",
-                                    "title": "The definition of the points used as a source for each individual critical point",
-                                    "description": "Parameters set or observed during a BHA run",
+                                    "title": "Points Source",
+                                    "description": "The definition of the points used as a source for each individual critical point, resulting from parameters set or observed during a BHA run",
                                     "properties": {
                                       "Name": {
                                         "type": "string",
@@ -2072,8 +2054,8 @@
                                   "x-osdu-attribution-revision": "evergreen",
                                   "items": {
                                     "type": "object",
-                                    "title": "The definition of the points used as a source for each individual critical point",
-                                    "description": "Parameters set or observed during a BHA run",
+                                    "title": "Points Source",
+                                    "description": "The definition of the points used as a source for each individual critical point, resulting from parameters set or observed during a BHA run",
                                     "properties": {
                                       "Name": {
                                         "type": "string",
@@ -2195,8 +2177,8 @@
                                   "x-osdu-attribution-revision": "evergreen",
                                   "items": {
                                     "type": "object",
-                                    "title": "The definition of the points used as a source for each individual critical point",
-                                    "description": "Parameters set or observed during a BHA run",
+                                    "title": "Points Source",
+                                    "description": "The definition of the points used as a source for each individual critical point, resulting from parameters set or observed during a BHA run",
                                     "properties": {
                                       "Name": {
                                         "type": "string",
@@ -2318,8 +2300,8 @@
                                   "x-osdu-attribution-revision": "evergreen",
                                   "items": {
                                     "type": "object",
-                                    "title": "The definition of the points used as a source for each individual critical point",
-                                    "description": "Parameters set or observed during a BHA run",
+                                    "title": "Points Source",
+                                    "description": "The definition of the points used as a source for each individual critical point, resulting from parameters set or observed during a BHA run",
                                     "properties": {
                                       "Name": {
                                         "type": "string",
@@ -2428,22 +2410,20 @@
         },
         "WtAboveJar": {
           "type": "number",
-          "title": "Wt Above Jar",
-          "description": "Weight above jars.",
+          "title": "Weight Above Jar",
+          "description": "Desired weight to be placed above the Jar - to optimize its efficiency",
           "x-osdu-skip-indexing": true,
           "x-osdu-frame-of-reference": "UOM:mass"
         },
         "WtBelowJar": {
           "type": "number",
-          "title": "Wt Below Jar",
-          "description": "Weight below jars.",
+          "title": "Weight Below Jar",
+          "description": "Desired weight to be placed blow the Jar - to optimize its efficiency",
           "x-osdu-skip-indexing": true,
           "x-osdu-frame-of-reference": "UOM:mass"
         }
       },
       "required": [
-        "NameWell",
-        "NameWellbore",
         "Name",
         "TubularID"
       ]

@@ -1,0 +1,491 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/WellBarrierElementTest.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Well Barrier Element Test",
+  "description": "Describes a complete sequence to test for the Well Integrity",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractProject.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "RigUtilizationID": {
+          "type": "string",
+          "title": "Rig Utilization ID",
+          "description": "The ID of the Rig on which the test will be performed",
+          "x-osdu-skip-indexing": true,
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-RigUtilization:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "WellID": {
+          "type": "string",
+          "title": "Well ID",
+          "description": "The ID of the Well on which the test will be performed",
+          "x-osdu-skip-indexing": true,
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "WellboreID": {
+          "type": "string",
+          "title": "Wellbore ID",
+          "description": "The ID of the Wellbore on which the test will be performed",
+          "x-osdu-skip-indexing": true,
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "WellActivityProgramID": {
+          "type": "string",
+          "title": "Well Activity Program ID",
+          "description": "The ID of the Well Activity Program that holds the Phase description",
+          "x-osdu-skip-indexing": true,
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellActivityProgram:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "WellActivityProgramPhaseSequenceNumber": {
+          "type": "number",
+          "title": "Well Activity Program Phase Sequence Number",
+          "description": "Number that identifies the Phase within its WellActivityProgram."
+        },
+        "WellboreArchitectureID": {
+          "type": "string",
+          "title": "Wellbore Architecture ID",
+          "description": "The ID of the Wellbore Architecture applicable at the time of the test",
+          "x-osdu-skip-indexing": true,
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreArchitecture:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "WBETestPlanName": {
+          "type": "string",
+          "title": "W.B.E Test Plan Name",
+          "description": "The name of the Well Barrier Element Test Plan",
+          "x-osdu-skip-indexing": true
+        },
+        "TestTypeID": {
+          "type": "string",
+          "title": "Test Type ID",
+          "description": "References an Open reference list for the Well Barrier Element Test Type.\nDifferent test types will have different templated pass/fail or acceptance criteria. The list is Reference data has governance open to allow for addition of different test types (e.g. BSEE BOP test and A. N. Other BOP Test)",
+          "example": "BOP, Casing, Coil Tubing, Completion, Deck, Inflow, Pressure Record, Stump, Wellbore",
+          "x-osdu-skip-indexing": true,
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TestType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "TestSubTypeID": {
+          "type": "string",
+          "title": "Test Sub Type ID",
+          "description": "The Well Barrier Element Test Sub-Type - typically the barrier component being tested. For example, a test of a Packer/Hanger. Free text or Open list (perhaps local)",
+          "example": "e.g. Packer/Hanger",
+          "x-osdu-skip-indexing": true,
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TestSubType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "TestDescription": {
+          "type": "string",
+          "title": "Test Description",
+          "description": "Descption / summary text",
+          "x-osdu-skip-indexing": true
+        },
+        "OperationalProcedureDesc": {
+          "type": "string",
+          "title": "Operational Procedure Desc",
+          "description": "Textual description of the operational procedure and decision points",
+          "x-osdu-skip-indexing": true
+        },
+        "TestSteps": {
+          "type": "array",
+          "title": "Test Steps",
+          "description": "One or more test steps, their parameters and their criteria",
+          "x-osdu-skip-indexing": true,
+          "items": {
+            "type": "object",
+            "title": "W.B.E. Test Step",
+            "description": "Description of an individual step of the overall Well Barrier Element Test",
+            "properties": {
+              "StepNumber": {
+                "type": "integer",
+                "title": "Step Number",
+                "description": "An integer that describes the order in which the pressure test steps will be performed"
+              },
+              "CriteriaTemplateName": {
+                "type": "string",
+                "title": "Criteria Template Name",
+                "description": "The name of a pass/fail or acceptance criteria template that applies for the step",
+                "x-osdu-skip-indexing": true
+              },
+              "HighPressureCriterias": {
+                "type": "array",
+                "title": "High Pressure Criterias",
+                "description": "Link to the object containing the high pressure criteria.",
+                "x-osdu-skip-indexing": true,
+                "items": {
+                  "type": "object",
+                  "title": "Pressure Criteria",
+                  "description": "Generic description of an individual pressure criterion for a single step of the test",
+                  "properties": {
+                    "TargetPressureMin": {
+                      "type": "number",
+                      "title": "Target Pressure Min",
+                      "description": "A successful positive pressure test requires the pressure to remain above the minimum allowable target test pressure.",
+                      "x-osdu-skip-indexing": true,
+                      "x-osdu-frame-of-reference": "UOM:Pressure"
+                    },
+                    "TargetPressureMax": {
+                      "type": "number",
+                      "title": "Target Pressure Max",
+                      "description": "A successful negative pressure test or inflow test using the shut-in pressure method requires the pressure to remain below the maximum allowable target test pressure.",
+                      "x-osdu-skip-indexing": true,
+                      "x-osdu-frame-of-reference": "UOM:Pressure"
+                    },
+                    "ValidationDuration": {
+                      "type": "number",
+                      "title": "Validation Duration",
+                      "description": "The time duration for which a pressure test must \u201chold\u201d (to a prescribed testing criteria) in order for the test to be validated (typically minutes e.g. 5mins (BOP, 30mins Casing)",
+                      "x-osdu-skip-indexing": true,
+                      "x-osdu-frame-of-reference": "UOM:Time"
+                    },
+                    "MaxAllowedPercentageDecline": {
+                      "type": "number",
+                      "title": "Max Allowed Percentage Decline",
+                      "description": "the maximum allowable pressure loss for a pressure decline test (expressed as a percentage of test pressure)",
+                      "x-osdu-skip-indexing": true
+                    },
+                    "MaxAllowedAbsoluteDecline": {
+                      "type": "number",
+                      "title": "Max Allowed Absolute Decline",
+                      "description": "the maximum allowable pressure loss for a pressure decline test (expressed as an absolute value)",
+                      "x-osdu-skip-indexing": true,
+                      "x-osdu-frame-of-reference": "UOM:Pressure"
+                    },
+                    "MaxAllowedRateofChange": {
+                      "type": "number",
+                      "title": "Max Allowed Rate of Change",
+                      "description": "Criteria pressure rate of change for a flat-line test. Averaged over the duration of  the Validation Duration",
+                      "x-osdu-skip-indexing": true,
+                      "x-osdu-frame-of-reference": "UOM:PressureByTime (To be validated)"
+                    },
+                    "IsHigh": {
+                      "type": "boolean",
+                      "title": "Is High",
+                      "description": "Boolean that states if the criteria are for the high pressure stage (low pressure stage otherwise)",
+                      "x-osdu-skip-indexing": true
+                    }
+                  }
+                }
+              },
+              "LowPressureCriterias": {
+                "type": "array",
+                "title": "Low Pressure Criterias",
+                "description": "Link to the object containing the low pressure criteria .",
+                "x-osdu-skip-indexing": true,
+                "items": {
+                  "type": "object",
+                  "title": "Pressure Criteria",
+                  "description": "Generic description of an individual pressure criterion for a single step of the test",
+                  "properties": {
+                    "TargetPressureMin": {
+                      "type": "number",
+                      "title": "Target Pressure Min",
+                      "description": "A successful positive pressure test requires the pressure to remain above the minimum allowable target test pressure.",
+                      "x-osdu-skip-indexing": true,
+                      "x-osdu-frame-of-reference": "UOM:Pressure"
+                    },
+                    "TargetPressureMax": {
+                      "type": "number",
+                      "title": "Target Pressure Max",
+                      "description": "A successful negative pressure test or inflow test using the shut-in pressure method requires the pressure to remain below the maximum allowable target test pressure.",
+                      "x-osdu-skip-indexing": true,
+                      "x-osdu-frame-of-reference": "UOM:Pressure"
+                    },
+                    "ValidationDuration": {
+                      "type": "number",
+                      "title": "Validation Duration",
+                      "description": "The time duration for which a pressure test must \u201chold\u201d (to a prescribed testing criteria) in order for the test to be validated (typically minutes e.g. 5mins (BOP, 30mins Casing)",
+                      "x-osdu-skip-indexing": true,
+                      "x-osdu-frame-of-reference": "UOM:Time"
+                    },
+                    "MaxAllowedPercentageDecline": {
+                      "type": "number",
+                      "title": "Max Allowed Percentage Decline",
+                      "description": "the maximum allowable pressure loss for a pressure decline test (expressed as a percentage of test pressure)",
+                      "x-osdu-skip-indexing": true
+                    },
+                    "MaxAllowedAbsoluteDecline": {
+                      "type": "number",
+                      "title": "Max Allowed Absolute Decline",
+                      "description": "the maximum allowable pressure loss for a pressure decline test (expressed as an absolute value)",
+                      "x-osdu-skip-indexing": true,
+                      "x-osdu-frame-of-reference": "UOM:Pressure"
+                    },
+                    "MaxAllowedRateofChange": {
+                      "type": "number",
+                      "title": "Max Allowed Rate of Change",
+                      "description": "Criteria pressure rate of change for a flat-line test. Averaged over the duration of  the Validation Duration",
+                      "x-osdu-skip-indexing": true,
+                      "x-osdu-frame-of-reference": "UOM:PressureByTime (To be validated)"
+                    },
+                    "IsHigh": {
+                      "type": "boolean",
+                      "title": "Is High",
+                      "description": "Boolean that states if the criteria are for the high pressure stage (low pressure stage otherwise)",
+                      "x-osdu-skip-indexing": true
+                    }
+                  }
+                }
+              },
+              "ComponentsTested": {
+                "type": "string",
+                "title": "Components Tested",
+                "description": "Text string for noting the components tested",
+                "x-osdu-skip-indexing": true
+              },
+              "StepNotes": {
+                "type": "string",
+                "title": "Step Notes",
+                "description": "Additional notes on the test step",
+                "x-osdu-skip-indexing": true
+              },
+              "SchematicID": {
+                "type": "string",
+                "title": "Schematic ID",
+                "description": "The ID of a schematic document that describes the pressure path / line-up",
+                "x-osdu-skip-indexing": true,
+                "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Document:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "ParallelWBETestStepIDs": {
+                "type": "array",
+                "title": "Parallel W.B.E. Test Step IDs",
+                "description": "For use when executing simultaneous tests using two or more different sets of criteria",
+                "x-osdu-skip-indexing": true,
+                "items": {
+                  "type": "string"
+                }
+              },
+              "ExpectedPressureChangeDueToThermalEffects": {
+                "type": "number",
+                "title": "Expected Pressure Change Due To Thermal Effects",
+                "description": "The expected pressure change due to thermal effects",
+                "x-osdu-frame-of-reference": "UOM:Pressure"
+              },
+              "ExpectedPressureChangeDueToThermalEffectsComments": {
+                "type": "string",
+                "title": "Expected Pressure Change Due To Thermal Effects Comments",
+                "description": "Comments on the expected pressure change due to thermal effects. Can be used to provide an explanation as to why a value was not entered (e.g. expansion not expected to impact test results)",
+                "x-osdu-skip-indexing": true
+              },
+              "TotalVolumeTestSystem": {
+                "type": "number",
+                "title": "Total Volume Test System",
+                "description": "The cumulative total volume of the systems lined up for the test",
+                "x-osdu-skip-indexing": true,
+                "x-osdu-frame-of-reference": "UOM:Volume"
+              },
+              "ComponentVolumesTestSystem": {
+                "type": "array",
+                "title": "Component Volumes Test System",
+                "description": "A list of sytems and their volumes (type: tbc)",
+                "x-osdu-skip-indexing": true,
+                "items": {
+                  "type": "object",
+                  "title": "Component Volumes Test System",
+                  "description": "Description of the tested component during a singe step.",
+                  "properties": {
+                    "SystemComponentName": {
+                      "type": "string",
+                      "title": "System Component Name",
+                      "description": "e.g. surface lines, choke/kill Lines, BOP, Casing",
+                      "x-osdu-skip-indexing": true
+                    },
+                    "SystemComponentVolume": {
+                      "type": "number",
+                      "title": "System Component Volume",
+                      "description": "The volume of the named system",
+                      "x-osdu-frame-of-reference": "UOM:Volume"
+                    }
+                  },
+                  "required": [
+                    "SystemComponentVolume"
+                  ]
+                }
+              },
+              "ExpectedVolumesPumped": {
+                "type": "array",
+                "title": "Expected Volumes Pumped",
+                "description": "A list of pressures and the expected volume pumped at the given pressure (type: tbc)",
+                "x-osdu-skip-indexing": true,
+                "items": {
+                  "type": "object",
+                  "title": "Expected Volume",
+                  "description": "Individual description, for a given pressure, of the Volume Pumped expectations for a single step of the test.",
+                  "properties": {
+                    "Pressure": {
+                      "type": "number",
+                      "title": "Pressure",
+                      "description": "Value for planned pressure",
+                      "x-osdu-frame-of-reference": "UOM:Pressure",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "evergreen"
+                    },
+                    "MinimumVolume": {
+                      "type": "number",
+                      "title": "Minimum Cumulative Volume Pumped",
+                      "description": "Minimum expected  volume pumped at specified pressure",
+                      "x-osdu-frame-of-reference": "UOM:Volume",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "evergreen"
+                    },
+                    "Volume": {
+                      "type": "number",
+                      "title": "Expected Cumulative Volume Pumped",
+                      "description": "Expected volume pumped at specified pressure",
+                      "x-osdu-frame-of-reference": "UOM:Volume",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "evergreen"
+                    },
+                    "MaximumVolume": {
+                      "type": "number",
+                      "title": "Maximum Cumulative Volume Pumped",
+                      "description": "Maximum expected volume pumped at specified pressure",
+                      "x-osdu-frame-of-reference": "UOM:Volume",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "evergreen"
+                    }
+                  },
+                  "required": [
+                    "Pressure"
+                  ]
+                }
+              },
+              "ExpectedVolumesBledBack": {
+                "type": "array",
+                "title": "Expected Volumes BledBack",
+                "description": "A list of pressures and the expected volume bled back at the given pressure (type: tbc)",
+                "x-osdu-skip-indexing": true,
+                "items": {
+                  "type": "object",
+                  "title": "Expected Volume",
+                  "description": "Individual description, for a given pressure, of the Volume Pumped expectations for a single step of the test.",
+                  "properties": {
+                    "Pressure": {
+                      "type": "number",
+                      "title": "Pressure",
+                      "description": "Value for planned pressure",
+                      "x-osdu-frame-of-reference": "UOM:Pressure",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "evergreen"
+                    },
+                    "MinimumVolume": {
+                      "type": "number",
+                      "title": "Minimum Cumulative Volume Pumped",
+                      "description": "Minimum expected  volume pumped at specified pressure",
+                      "x-osdu-frame-of-reference": "UOM:Volume",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "evergreen"
+                    },
+                    "Volume": {
+                      "type": "number",
+                      "title": "Expected Cumulative Volume Pumped",
+                      "description": "Expected volume pumped at specified pressure",
+                      "x-osdu-frame-of-reference": "UOM:Volume",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "evergreen"
+                    },
+                    "MaximumVolume": {
+                      "type": "number",
+                      "title": "Maximum Cumulative Volume Pumped",
+                      "description": "Maximum expected volume pumped at specified pressure",
+                      "x-osdu-frame-of-reference": "UOM:Volume",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "evergreen"
+                    }
+                  },
+                  "required": [
+                    "Pressure"
+                  ]
+                }
+              },
+              "TestFluids": {
+                "type": "array",
+                "title": "Test Fluids",
+                "description": "A list of test fluids and their properties (type: tbc)",
+                "x-osdu-skip-indexing": true,
+                "items": {
+                  "type": "object",
+                  "title": "Test Fluid",
+                  "description": "Description, for a given step of the test, of the Fluid System used for this step.",
+                  "properties": {
+                    "TestFluidTypeID": {
+                      "type": "string",
+                      "title": "Test Fluid Type ID",
+                      "description": "Same type reference list as used in Fluids Program",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "evergreen",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                    },
+                    "FluidDensityTest": {
+                      "type": "number",
+                      "title": "Test Fluid Density",
+                      "description": "Density value for the test fluid",
+                      "x-osdu-frame-of-reference": "UOM:Density",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "evergreen"
+                    },
+                    "FluidDensitySystem": {
+                      "type": "number",
+                      "title": "System Fluid Density",
+                      "description": "Density value for the system fluid",
+                      "x-osdu-skip-indexing": true,
+                      "x-osdu-frame-of-reference": "UOM:Density",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "evergreen"
+                    },
+                    "AmbientTemperature": {
+                      "type": "number",
+                      "title": "Ambient Temperature",
+                      "description": "Ambient temperate value",
+                      "x-osdu-skip-indexing": true,
+                      "x-osdu-frame-of-reference": "UOM:Temperature",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "evergreen"
+                    },
+                    "DownholeTemperature": {
+                      "type": "number",
+                      "title": "Downhole Temperature",
+                      "description": "Downhole temperature value",
+                      "x-osdu-skip-indexing": true,
+                      "x-osdu-frame-of-reference": "UOM:Temperature",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "evergreen"
+                    }
+                  }
+                }
+              }
+            },
+            "required": [
+              "StepNumber",
+              "HighPressureCriterias",
+              "ExpectedPressureChangeDueToThermalEffects",
+              "TotalVolumeTestSystem"
+            ]
+          }
+        }
+      },
+      "required": [
+        "WellID",
+        "WellboreID",
+        "TestTypeID",
+        "TestSteps"
+      ]
+    }
+  ]
+}

@@ -12,16 +12,6 @@
     {
       "type": "object",
       "properties": {
-        "WellName": {
-          "type": "string",
-          "title": "Well Name",
-          "description": "Human recognizable context for the well that contains the wellbore."
-        },
-        "WellboreName": {
-          "type": "string",
-          "title": "Wellbore Name",
-          "description": "Human recognizable context for the wellbore that contains the cement job."
-        },
         "Name": {
           "type": "string",
           "title": "Name",
@@ -62,10 +52,11 @@
           "description": "Identifier of the TubularAssembly that describes the cement work string",
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "Contractor": {
+        "ContractorID": {
           "type": "string",
-          "title": "Contractor",
-          "description": "Name of cementing contractor."
+          "title": "Contractor ID",
+          "description": "Identifier of cementing contractor.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "IsoffshoreJob": {
           "type": "boolean",
@@ -682,8 +673,6 @@
         }
       },
       "required": [
-        "WellName",
-        "WellboreName",
         "Name",
         "WellID",
         "WellboreID",

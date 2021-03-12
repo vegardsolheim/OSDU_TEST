@@ -15,16 +15,6 @@
     {
       "type": "object",
       "properties": {
-        "TubularID": {
-          "type": "string",
-          "title": "Tubular I D",
-          "description": "A reference to the Tubular records that are associated with this Casing Design",
-          "x-osdu-skip-indexing": true,
-          "x-osdu-attribution-authority": "The Open Group",
-          "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "x-osdu-attribution-revision": "evergreen",
-          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularComponent:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
         "WellboreArchitectureID": {
           "type": "string",
           "title": "Wellbore Architecture ID",
@@ -35,28 +25,41 @@
           "x-osdu-attribution-revision": "evergreen",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreArchitecture:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "WellboreID": {
+        "WellboreArchitectureHoleSectionName": {
           "type": "string",
-          "title": "Wellbore ID",
-          "description": "Identifier of the planned Wellbore",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "title": "Wellbore Architecture HoleSection Name",
+          "description": "Name of the specific HoleSection from the WellboreArchitecture to be part of this CasingDesign",
+          "x-osdu-skip-indexing": true
         },
-        "WellID": {
+        "TubularID": {
           "type": "string",
-          "title": "Wellbore ID",
-          "description": "Identifier of the planned Well",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "title": "Tubular ID",
+          "description": "A reference to the Tubular records that are associated with this Casing Design",
+          "x-osdu-skip-indexing": true,
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "PPFGDatasetID": {
           "type": "string",
           "title": "PPFG Dataset ID",
+          "description": "A reference to the PPFG data set associated with this Casing Design",
           "x-osdu-skip-indexing": true,
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PPFGDataset:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "TrajectoryID": {
+          "type": "string",
+          "title": "Trajectory ID",
+          "description": "A reference to the trajectory used to define this casing design",
+          "x-osdu-skip-indexing": true,
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellboreTrajectory:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       },
       "required": [
-        "WellboreID",
-        "WellID"
+        "WellboreArchitectureID",
+        "WellboreArchitectureHoleSectionName",
+        "TubularID"
       ]
     }
   ]

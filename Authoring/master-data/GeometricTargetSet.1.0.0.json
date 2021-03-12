@@ -12,11 +12,11 @@
     {
       "type": "object",
       "properties": {
-        "WellboreID": {
+        "WellID": {
           "type": "string",
-          "title": "Wellbore ID",
-          "description": "Identifier of the Wellbore",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "title": "Well ID",
+          "description": "Identifier of the Well",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "WellboreName": {
           "type": "string",
@@ -123,6 +123,16 @@
                       "title": "Geometry Section",
                       "description": "The geometric sections that combine to define the shape of a complex target",
                       "properties": {
+                        "SectionNumber": {
+                          "type": "number",
+                          "title": "Section Number",
+                          "description": "Sequence number of the section (1,2,3\u2026)"
+                        },
+                        "SectionName": {
+                          "type": "string",
+                          "title": "Section Name",
+                          "description": "Name of this Geometry Section"
+                        },
                         "TypeTargetSectionScope": {
                           "type": "string",
                           "title": "Type Target Section Scope",
@@ -151,6 +161,17 @@
                           "title": "Thickness Below",
                           "description": "Depth of target below center point at the start of the section. In the case of an arc, the thickness below should vary linearly with the arc length.",
                           "x-osdu-frame-of-reference": "UOM:length"
+                        },
+                        "Location": {
+                          "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json",
+                          "title": "Location",
+                          "description": "2D coordinates that defines the start of the section."
+                        },
+                        "SectionTVD": {
+                          "type": "number",
+                          "title": "Section TVD",
+                          "description": "True Vertical Depth of this section",
+                          "x-osdu-frame-of-reference": "UOM:length"
                         }
                       }
                     }
@@ -164,6 +185,7 @@
               },
               "TargetConfidence": {
                 "type": "number",
+                "title": "Target Confidence",
                 "description": "Confidence factor for target",
                 "x-osdu-frame-of-reference": "UoM:percent"
               },
@@ -182,7 +204,7 @@
         }
       },
       "required": [
-        "WellboreID",
+        "WellID",
         "Targets"
       ]
     }

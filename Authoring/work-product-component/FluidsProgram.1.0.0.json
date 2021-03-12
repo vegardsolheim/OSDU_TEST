@@ -47,15 +47,15 @@
                 "description": "The bottom measured depth of the interval in which the fluid will be used (in many cases, this Measured Depth will be the same than the one provided by WellboreArchitecture.HoleSection content)",
                 "x-osdu-frame-of-reference": "UOM:Depth"
               },
-              "HoleSectionWellboreArchitectureID": {
+              "WellboreArchitectureID": {
                 "type": "string",
-                "title": "Hole Section Wellbore Architecture ID",
+                "title": "Wellbore Architecture ID",
                 "description": "The identifier of the Wellbore Architecture that holds the hole section in which the fluid will be used (for cunstructing the section)",
                 "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreArchitecture:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
-              "HoleSectionName": {
+              "WellboreArchitectureHoleSectionName": {
                 "type": "string",
-                "title": "Hole Section Name",
+                "title": "Wellbore Architecture Hole Section Name",
                 "description": "the name of the hole section in which the fluid will be used (for cunstructing the section)"
               },
               "InstalledTubularAssemblyID": {
@@ -87,7 +87,7 @@
                 "description": "Comments and remarks.",
                 "x-osdu-skip-indexing": true
               },
-              "FluidSystem": {
+              "FluidsSystem": {
                 "type": "object",
                 "title": "Fluid System",
                 "description": "Provides the overall description of the drilling fluids system.",
@@ -137,7 +137,7 @@
                                 "description": "Description",
                                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidPropertyFacetName:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                               },
-                              "FluidPropertyFacetNameID": {
+                              "FluidPropertyFacetName ID": {
                                 "type": "number",
                                 "title": "Fluid Property Type Facet Name ID",
                                 "description": "Identifier to the list of potential types of Fluid Property Facet (e.g. Measured, Range (Min), Range (Max)",
@@ -159,7 +159,7 @@
                             },
                             "required": [
                               "Name",
-                              "FluidPropertyFacetNameID",
+                              "FluidPropertyFacetName ID",
                               "FluidPropertyUnit",
                               "MeasuredPropertyID"
                             ]
@@ -227,7 +227,7 @@
               "IntervalName",
               "IntervalTopMeasuredDepth",
               "IntervalBaseMeasuredDepth",
-              "FluidSystem"
+              "FluidsSystem"
             ]
           }
         },

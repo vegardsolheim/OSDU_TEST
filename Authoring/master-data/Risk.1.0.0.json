@@ -15,10 +15,10 @@
         "Preventions": {
           "type": "array",
           "title": "Preventions",
-          "description": "A textual description of the steps to prevent this risk.",
+          "description": "A textual description of the steps to prevent this risk",
           "items": {
             "type": "object",
-            "title": "Risk Response",
+            "title": "Risk Reponse",
             "description": "Describe a set of action to prevent for a risk or to mitigate its consequences",
             "properties": {
               "Name": {
@@ -72,13 +72,13 @@
         "Cause": {
           "type": "string",
           "title": "Cause",
-          "description": "A textual description of the cause of this risk.",
+          "description": "A textual description of the cause of this risk",
           "x-osdu-skip-indexing": true
         },
         "Consequence": {
           "type": "string",
           "title": "Consequence",
-          "description": "A textual description of the consequence of this risk occurring."
+          "description": "A textual description of the consequence of this risk occuring"
         },
         "ConsequenceCategoryID": {
           "type": "string",
@@ -100,14 +100,14 @@
         "RiskAssociatedObjectIDs": {
           "type": "array",
           "title": "Risk Associated Object IDs",
-          "description": "Array of identifiers from the risk to related objects or documents (such as BHA, Mud design, Activity plans...)",
+          "description": "Array of identifiers from the risk to related objects or documents (such as BHA, Mud design, Activitie plans...)",
           "items": {
             "type": "string"
           }
         },
         "PublicationDate": {
           "type": "string",
-          "title": "Publication Date",
+          "title": "Publicatio Date",
           "description": "Date a resource is formed outside of OSDU before loading",
           "format": "date-time",
           "x-osdu-frame-of-reference": "DateTime"
@@ -162,7 +162,7 @@
           "description": "Describes the measure or measures that may be applied to the risk to mitigate its consequences",
           "items": {
             "type": "object",
-            "title": "Risk Response",
+            "title": "Risk Reponse",
             "description": "Describe a set of action to prevent for a risk or to mitigate its consequences",
             "properties": {
               "Name": {
@@ -256,7 +256,7 @@
         "RiskResponsibles": {
           "type": "array",
           "title": "Responsibles",
-          "description": "Describes the responsible (person/role/entity) for managing the risk",
+          "description": "Describes the responsibles (person/role/entity) for managing the risk",
           "items": {
             "$ref": "../abstract/AbstractContact.1.0.0.json"
           }

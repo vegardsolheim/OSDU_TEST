@@ -107,9 +107,6 @@
               "title": "Wellbore Architecture ID",
               "description": "Identifier of the wellbore architecture that holds the hole section that is being drilled",
               "x-osdu-skip-indexing": true,
-              "x-osdu-attribution-authority": "The Open Group",
-              "x-osdu-attribution-publication": "The OSDU Data Platform",
-              "x-osdu-attribution-revision": "evergreen",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreArchitecture:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -118,14 +115,17 @@
                 }
               ]
             },
+            "WellboreArchitectureHoleSectionName": {
+              "type": "string",
+              "title": "Hole Section Name",
+              "description": "Name that identifies, within the WellboreArchiteture object, the Hole section that is being drilled",
+              "x-osdu-skip-indexing": true
+            },
             "RigID": {
               "type": "string",
-              "title": "Rig I D",
+              "title": "Rig ID",
               "description": "The rig that is being utilized to drill this depth range of this section.",
               "x-osdu-skip-indexing": true,
-              "x-osdu-attribution-authority": "The Open Group",
-              "x-osdu-attribution-publication": "The OSDU Data Platform",
-              "x-osdu-attribution-revision": "evergreen",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Rig:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -139,20 +139,14 @@
               "title": "Start Hole Depth",
               "description": "Measured depth of the wellbore when operations performed with this rig started.",
               "x-osdu-skip-indexing": true,
-              "x-osdu-frame-of-reference": "UOM:length",
-              "x-osdu-attribution-authority": "The Open Group",
-              "x-osdu-attribution-publication": "The OSDU Data Platform",
-              "x-osdu-attribution-revision": "evergreen"
+              "x-osdu-frame-of-reference": "UOM:length"
             },
             "EndHoleDepth": {
               "type": "number",
               "title": "End Hole Depth",
               "description": "Measured depth of the wellbore when operations performed with this rig ended.",
               "x-osdu-skip-indexing": true,
-              "x-osdu-frame-of-reference": "UOM:length",
-              "x-osdu-attribution-authority": "The Open Group",
-              "x-osdu-attribution-publication": "The OSDU Data Platform",
-              "x-osdu-attribution-revision": "evergreen"
+              "x-osdu-frame-of-reference": "UOM:length"
             },
             "StartDateActivity": {
               "type": "string",
@@ -160,10 +154,7 @@
               "description": "The start date and time for the activity that this rig was utilized for",
               "format": "date-time",
               "x-osdu-skip-indexing": true,
-              "x-osdu-frame-of-reference": "DateTime",
-              "x-osdu-attribution-authority": "The Open Group",
-              "x-osdu-attribution-publication": "The OSDU Data Platform",
-              "x-osdu-attribution-revision": "evergreen"
+              "x-osdu-frame-of-reference": "DateTime"
             },
             "EndDateActivity": {
               "type": "string",
@@ -171,52 +162,121 @@
               "description": "The end date and time for the activity that this rig was utilized for",
               "format": "date-time",
               "x-osdu-skip-indexing": true,
-              "x-osdu-frame-of-reference": "DateTime",
-              "x-osdu-attribution-authority": "The Open Group",
-              "x-osdu-attribution-publication": "The OSDU Data Platform",
-              "x-osdu-attribution-revision": "evergreen"
+              "x-osdu-frame-of-reference": "DateTime"
             },
             "RequiredHoistingCapacity": {
               "type": "number",
               "title": "Required Hoisting Capacity",
               "description": "Requird hoisting capacity based on derrick / drawworks",
+              "x-osdu-skip-indexing": true,
               "x-osdu-frame-of-reference": "UOM:Weight (pounds, short tons)"
             },
             "RequiredStandpipePressure": {
               "type": "number",
               "title": "Required Standpipe Pressure",
               "description": "Required Standpipe pressure",
+              "x-osdu-skip-indexing": true,
               "x-osdu-frame-of-reference": "UOM:pressure (psi, bar)"
             },
             "MaxWaterDepth": {
               "type": "number",
               "title": "Max Water Depth",
               "description": "Required maximum workable water depth for the rig.",
+              "x-osdu-skip-indexing": true,
               "x-osdu-frame-of-reference": "UOM:length (m)"
             },
             "RiserInsideDiameter": {
               "type": "string",
               "title": "Riser Inside Diameter",
               "description": "Nominal inside diameter of the riser",
+              "x-osdu-skip-indexing": true,
               "x-osdu-frame-of-reference": "UOM:length (m)"
             },
             "RiserWorkingPressure": {
               "type": "number",
               "title": "Riser Working Pressure",
               "description": "Designed riser working pressure.",
+              "x-osdu-skip-indexing": true,
               "x-osdu-frame-of-reference": "UOM:pressure (psi, bar)"
             },
             "TopDriveTorqueRating": {
               "type": "number",
               "title": "Top Drive Torque Rating",
               "description": "Required maximum torque for the top drive.",
+              "x-osdu-skip-indexing": true,
               "x-osdu-frame-of-reference": "UOM:torque"
             },
             "RequiredFlowRate": {
               "type": "number",
               "title": "Required Flow Rate",
               "description": "Required mud flow rates delivered by the pump system.",
+              "x-osdu-skip-indexing": true,
               "x-osdu-frame-of-reference": "UOM:flow"
+            },
+            "MudPumps": {
+              "type": "array",
+              "title": "Mud Pumps",
+              "description": "Mud pump equipment on the rig",
+              "x-osdu-skip-indexing": true,
+              "items": {
+                "type": "object",
+                "title": "Mud Pump",
+                "description": "Pumps present on the rig",
+                "properties": {
+                  "Name": {
+                    "type": "string",
+                    "title": "Name",
+                    "description": "The name of the mud pump (model)",
+                    "x-osdu-skip-indexing": true,
+                    "x-osdu-attribution-authority": "The Open Group",
+                    "x-osdu-attribution-publication": "The OSDU Data Platform",
+                    "x-osdu-attribution-revision": "evergreen"
+                  },
+                  "Number": {
+                    "type": "integer",
+                    "title": "Number",
+                    "description": "Number of pump of that type on the rig.",
+                    "x-osdu-skip-indexing": true,
+                    "x-osdu-attribution-authority": "The Open Group",
+                    "x-osdu-attribution-publication": "The OSDU Data Platform",
+                    "x-osdu-attribution-revision": "evergreen"
+                  },
+                  "MaxPower": {
+                    "type": "number",
+                    "title": "Max Power",
+                    "description": "Maximum power defined by the manufacturer.",
+                    "x-osdu-skip-indexing": true,
+                    "x-osdu-frame-of-reference": "UOM: power (hp, kW)",
+                    "x-osdu-attribution-authority": "The Open Group",
+                    "x-osdu-attribution-publication": "The OSDU Data Platform",
+                    "x-osdu-attribution-revision": "evergreen"
+                  },
+                  "WorkingPower": {
+                    "type": "number",
+                    "title": "Working Power",
+                    "description": "Maximum power authorized by the drilling contractor",
+                    "x-osdu-skip-indexing": true,
+                    "x-osdu-frame-of-reference": "UOM: power (hp, kW)",
+                    "x-osdu-attribution-authority": "The Open Group",
+                    "x-osdu-attribution-publication": "The OSDU Data Platform",
+                    "x-osdu-attribution-revision": "evergreen"
+                  },
+                  "MaxPumpPressure": {
+                    "type": "number",
+                    "title": "Maximum Pump Pressure",
+                    "description": "Maximum required/delivered pressure from/by the pump",
+                    "x-osdu-skip-indexing": true,
+                    "x-osdu-frame-of-reference": "UOM:pressure (psi, bar)"
+                  },
+                  "MaxPumpFlowrate": {
+                    "type": "number",
+                    "title": "Maximum Pump Flowrate",
+                    "description": "Maximum required/delivered flowrate from/by the pump",
+                    "x-osdu-skip-indexing": true,
+                    "x-osdu-frame-of-reference": "UOM:flow"
+                  }
+                }
+              }
             }
           }
         },
