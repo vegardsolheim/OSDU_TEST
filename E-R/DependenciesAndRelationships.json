@@ -1707,16 +1707,74 @@
       },
       {
         "cardinality": "1",
-        "name": "CoreSegmentID",
-        "targetEntity": "CoreSegment",
+        "name": "CoreSampleID",
+        "targetEntity": "CoreSample",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
-        "name": "CoreSampleID",
-        "targetEntity": "CoreSample",
+        "name": "SampleType",
+        "targetEntity": "CoreSampleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TypeOfPlug",
+        "targetEntity": "CorePlugType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ServiceCompanyID",
+        "targetEntity": "Organisation",
         "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Measurements.FirstSampleId",
+        "targetEntity": "CoreSampleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Measurements.LastSampleId",
+        "targetEntity": "CoreSampleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "CoreAnalysisType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "CoreAnalysisType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentID",
+        "targetEntity": "CoreAnalysisType",
+        "targetGroup": "reference-data",
         "type": "relation"
       }
     ]
@@ -1743,6 +1801,29 @@
         "targetEntity": "Wellbore",
         "targetGroup": "master-data",
         "type": "relation"
+      }
+    ]
+  },
+  "CorePlugType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "CorePlugType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--CorePlugType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -1773,13 +1854,6 @@
         "cardinality": "1",
         "name": "CoreIntervalID",
         "targetEntity": "CoreInterval",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "CoreSegmentID",
-        "targetEntity": "CoreSegment",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -1819,38 +1893,6 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
-      }
-    ]
-  },
-  "CoreSegment.1.0.0": {
-    "dependencies": [
-      "AbstractMaster.1.0.0"
-    ],
-    "entity_name": "CoreSegment",
-    "group": "master-data",
-    "inherited_from": [],
-    "kind": "osdu:wks:master-data--CoreSegment:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "WellboreID",
-        "targetEntity": "Wellbore",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "CoreIntervalID",
-        "targetEntity": "CoreInterval",
-        "targetGroup": "master-data",
-        "type": "relation"
       }
     ]
   },

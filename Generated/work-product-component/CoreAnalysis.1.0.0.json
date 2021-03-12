@@ -126,18 +126,6 @@
                 }
               ]
             },
-            "CoreSegmentID": {
-              "type": "string",
-              "title": "Core Segment ID",
-              "description": "The relationship to the CoreSegment to which this core analysis belongs.",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-CoreSegment:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "master-data",
-                  "EntityType": "CoreSegment"
-                }
-              ]
-            },
             "CoreSampleID": {
               "type": "string",
               "title": "Core Sample ID",
@@ -149,6 +137,197 @@
                   "EntityType": "CoreSample"
                 }
               ]
+            },
+            "CoreAnalysisTypeID": {
+              "type": "string",
+              "title": "Core Analysis Type ID",
+              "description": "The classification of this core analysis."
+            },
+            "MinGeologicalAge": {
+              "type": "string",
+              "title": "MinGeologicalAge",
+              "description": "Minimum Geological Age. Example: Cretaceous, Early | Ecoene | Paleocene"
+            },
+            "MaxGeologicalAge": {
+              "type": "string",
+              "title": "MaxGeologicalAge",
+              "description": "Maximum Geological Age. Example: Cretaceous, Early | Ecoene | Paleocene"
+            },
+            "Sample": {
+              "type": "object",
+              "title": "Sample",
+              "description": "Details of the sample collected from a wellbore"
+            },
+            "DateOfCollection": {
+              "type": "string",
+              "title": "DateOfCollection",
+              "description": "Date on which Sample was collected",
+              "format": "date",
+              "x-osdu-frame-of-reference": "DateTime"
+            },
+            "SampleType": {
+              "type": "string",
+              "title": "SampleType",
+              "description": "Describes the type of sample. Example: Whole Core | Plug | Cuttings",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoreSampleType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "CoreSampleType"
+                }
+              ]
+            },
+            "TypeOfPlug": {
+              "type": "string",
+              "title": "TypeOfPlug",
+              "description": "Describes the type of plug. Example: RSWC | PSWC",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CorePlugType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "CorePlugType"
+                }
+              ]
+            },
+            "orientation": {
+              "type": "string",
+              "title": "Orientation",
+              "description": "Describes the Orientation. Example: horizontonal or Vertical"
+            },
+            "LabTest": {
+              "type": "string",
+              "title": "LabTest",
+              "description": "Describes the name of the Lab test"
+            },
+            "MeasuredDiameter": {
+              "type": "number",
+              "title": "MeasuredDiameter",
+              "description": "Measured Diameter of the Core Sample",
+              "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "MeasuredLength": {
+              "type": "number",
+              "title": "MeasuredLength",
+              "description": "Measured Length of the Core Sample",
+              "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "MeasuredWeight": {
+              "type": "number",
+              "title": "MeasuredWeight",
+              "description": "Measured weight of the Core Sample",
+              "x-osdu-frame-of-reference": "UOM:mass"
+            },
+            "TopMeasuredDepth": {
+              "type": "number",
+              "title": "TopMeasuredDepth",
+              "description": "OSDU Native Top Measured Depth of the Core Sample",
+              "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "BottomMeasuredDepth": {
+              "type": "number",
+              "title": "BottomMeasuredDepth",
+              "description": "OSDU Native Bottom Measured Depth of the Core Sample",
+              "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "ServiceCompanyID": {
+              "type": "string",
+              "title": "ServiceCompanyID",
+              "description": "Service Company ID",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "Organisation"
+                }
+              ]
+            },
+            "Measurements": {
+              "type": "array",
+              "title": "Measurements",
+              "description": "Lab measurement of the sample collected from a wellbore",
+              "items": {
+                "type": "object",
+                "title": "Measurement",
+                "description": "A single CoreAnalysis measurement.",
+                "properties": {
+                  "LabTestName": {
+                    "type": "string",
+                    "title": "LabTestName",
+                    "description": "Describes the Name of the lab measurements RCA, LPSA, Core Gamma Ray etc.,"
+                  },
+                  "Mnemonic": {
+                    "type": "string",
+                    "title": "Mnemonic",
+                    "description": "The Mnemonic of the Core Lab test. Example RCA has Mnemonic as Porosity, Permeability, Grain Density etc.,"
+                  },
+                  "TopDepth": {
+                    "type": "number",
+                    "title": "TopDepth",
+                    "description": "Top Depth",
+                    "x-osdu-frame-of-reference": "UOM:length"
+                  },
+                  "BaseDepth": {
+                    "type": "number",
+                    "title": "BaseDepth",
+                    "description": "Base Depth",
+                    "x-osdu-frame-of-reference": "UOM:length"
+                  },
+                  "DepthUnit": {
+                    "type": "string",
+                    "title": "DepthUnit",
+                    "description": "Unit of Measure for Top and Base depth"
+                  },
+                  "MeasurementUnit": {
+                    "type": "string",
+                    "title": "MeasurementUnit",
+                    "description": "Unit of Measure for the Mnemonic md, % etc.,"
+                  },
+                  "FirstSampleId": {
+                    "type": "string",
+                    "title": "FirstSampleId",
+                    "description": "First collected Sample Id or Sample Number",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoreSampleType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "CoreSampleType"
+                      }
+                    ]
+                  },
+                  "LastSampleId": {
+                    "type": "string",
+                    "title": "LastSampleId",
+                    "description": "Last collected Sample Id or Sample Number",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoreSampleType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "CoreSampleType"
+                      }
+                    ]
+                  },
+                  "Min": {
+                    "type": "number",
+                    "title": "Min",
+                    "description": "Min value of the Mnemonic [Max value of Porosity]"
+                  },
+                  "Max": {
+                    "type": "number",
+                    "title": "Max",
+                    "description": "Max value of the Mnemonic [Max value of Porosity]"
+                  },
+                  "Avg": {
+                    "type": "number",
+                    "title": "Avg",
+                    "description": "Average value of the Mnemonic [Min value of Porosity]"
+                  },
+                  "MeasurementQualityIndex": {
+                    "type": "string",
+                    "title": "MeasurementQualityIndex",
+                    "description": "Quality index of the values collected"
+                  }
+                }
+              }
             }
           }
         },

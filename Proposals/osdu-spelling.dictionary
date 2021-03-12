@@ -11,6 +11,7 @@ anisotropy
 aou
 auth
 autotracked
+avg
 azr
 b
 bbox
@@ -67,6 +68,7 @@ dx
 easting
 ebc
 ebcdic
+ecoene
 ed50
 endian
 endianness
@@ -92,6 +94,7 @@ gyroscopic
 h2s
 hh
 hh24
+horizontonal
 horz
 hti
 https
@@ -126,6 +129,7 @@ lithological
 lithology
 lithostratigraphy
 lossy
+lpsa
 ls
 m
 mappings
@@ -158,6 +162,7 @@ owsg
 p
 p50
 p6
+paleocene
 parameterization
 parameterized
 pb
@@ -182,6 +187,7 @@ prestack
 proj
 projjson
 prototyped
+pswc
 raster
 regex
 reprojected
@@ -191,6 +197,7 @@ rev2
 rms
 rop
 rs
+rswc
 rulebase
 ruleset
 s

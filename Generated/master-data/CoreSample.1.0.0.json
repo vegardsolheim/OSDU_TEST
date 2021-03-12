@@ -123,18 +123,6 @@
                 }
               ]
             },
-            "CoreSegmentID": {
-              "type": "string",
-              "title": "Core Segment ID",
-              "description": "The relationship to the CoreSegment to which this sample belongs.",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-CoreSegment:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "master-data",
-                  "EntityType": "CoreSegment"
-                }
-              ]
-            },
             "CoreSampleTypeID": {
               "type": "string",
               "title": "Core Sample Type ID",
