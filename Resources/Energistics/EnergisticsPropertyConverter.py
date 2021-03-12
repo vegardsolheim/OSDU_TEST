@@ -7,6 +7,95 @@ import urllib
 from typing import Tuple
 
 
+class LogCurvesConverter(object):
+    LOGS_XLSX = 'PWLS v3.0 Logs.xlsx'
+    PROPERTY_KEY = 'UniqueKey'
+    CURVE_MNEMONIC = 'Curve Mnemonic'
+    PROPERTY_NAME = 'PWLS v3 Property'
+    UNIT_QUANTITY = 'Curve Unit Quantity Class'
+    CURVE_DESCRIPTION = 'Curve Description'
+    DESCRIPTION = 'Description'
+    COMPANY_CODE = 'Company Code'
+    COMPANY_NAME = 'Company'
+    LIS_CODE = 'LIS Curve Mnemonic'
+    NAME = 'Name'
+    CODE = 'Code'
+    SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
+    DATE = '2021-02-25T12:00:00Z'
+    WARN = 'Error: no permission to write {} - file opened in Excel?'
+
+    def __init__(self):
+        self.wb = None
+        self.ws_property = self.read_properties()
+        self.properties = Catalog(self.ws_property, self.PROPERTY_KEY)
+        self.wb.close()
+        self.properties_catalog = dict()
+        self.__augment_catalog()
+        self.__save_to_workbook()
+
+    def __augment_catalog(self):
+        for key, curve in self.properties.catalog_items.items():
+            if key is None:
+                continue
+            in_record = curve[0].record
+            record = dict()
+            company = in_record.get(self.COMPANY_NAME)
+            parts = list()
+            if self.CURVE_DESCRIPTION in in_record:
+                parts.append(in_record[self.CURVE_DESCRIPTION])
+            parts.append('Company: {} ({})'.format(company, in_record.get(self.COMPANY_CODE, '---')))
+            if self.PROPERTY_NAME in in_record:
+                parts.append('PropertyTypeName: {}'.format(in_record[self.PROPERTY_NAME]))
+            if self.UNIT_QUANTITY in in_record:
+                parts.append('UnitQuantity: {}'.format(in_record[self.UNIT_QUANTITY]))
+            the_key = str(key).strip()
+            record[self.NAME] = the_key
+            record[self.CODE] = the_key
+            record[self.DESCRIPTION] = '; '.join(parts)
+            ana = [str(in_record[self.CURVE_MNEMONIC])]
+            ata = ['IndustryCode']
+            doa = [the_key.split(':')[0]]
+            if self.LIS_CODE in in_record:
+                ana.append(str(in_record[self.LIS_CODE]))
+                ata.append('IndustryCode')
+                doa.append('Schlumberger:LIS')  # LIS is a Schlumberger standard from 1979
+            record['AliasName_1'] = '|'.join(ana)
+            record['AliasNameTypeID_1'] = '|'.join(ata)
+            record['DefinitionOrganisationID_1'] = '|'.join(doa)
+            self.properties_catalog[key] = record
+
+    def read_properties(self) -> Worksheet:
+        print('Reading {}'.format(self.LOGS_XLSX))
+        path = os.path.join(os.path.dirname(__file__), self.LOGS_XLSX)
+        self.wb = openpyxl.load_workbook(filename=path, data_only=True)
+        print('Loaded {}'.format(self.LOGS_XLSX))
+        return self.wb['Curves']
+
+    def __save_to_workbook(self):
+        translate = {
+            self.NAME: 'Name',
+            self.CODE: self.CODE,
+            self.DESCRIPTION: self.DESCRIPTION,
+            'AliasName_1': 'AliasName_1',
+            'AliasNameTypeID_1': 'AliasNameTypeID_1',
+            'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1',
+        }
+        fixed = {
+            'Authority': 'Energistics PWLS-3',
+            'Revision': EnergisticsPropertyConverter.DATE
+        }
+        root = Utility.get_authoring_root()
+        target = os.path.join(root, 'Authoring', 'LogCurveType.1.0.0.xlsx')
+        if os.path.exists(target):
+            wb = openpyxl.load_workbook(filename=target, data_only=True)
+            ws = wb['LogCurveType']
+            ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.properties_catalog)
+            try:
+                wb.save(target)
+            except PermissionError:
+                print(EnergisticsPropertyConverter.WARN.format(target))
+
+
 class EnergisticsPropertyConverter(object):
     SAVE_PROPERTY = True
     PROPERTIES_XLSX = 'PWLS v3.0 Properties.xlsx'
@@ -19,6 +108,7 @@ class EnergisticsPropertyConverter(object):
     WARN = 'Error: no permission to write {} - file opened in Excel?'
 
     def __init__(self):
+        self.unit_quantities_not_found = dict()
         self.unit_quantity_look_up = UnitQuantity().unit_quantities
         self.ws_property = self.read_properties()
         self.title = self.ws_property.cell(row=1, column=1).value
@@ -27,6 +117,13 @@ class EnergisticsPropertyConverter(object):
         self.properties_catalog = dict()
         self.__augment_properties_catalog()
         self.__add_aliases()
+        if len(self.unit_quantities_not_found) > 0:
+            print('Warning: The following properties and unit quantities could not be associated '
+                  'with a formal UnitQuantity')
+            n = 0
+            for k, v in self.unit_quantities_not_found.items():
+                n += 1
+                print('{:4d} "{}", references {} times'.format(n, k, v))
         if not self.SAVE_PROPERTY:
             return
         self.__save_to_workbook()
@@ -129,7 +226,8 @@ class EnergisticsPropertyConverter(object):
             else:
                 result = self.uom.look_up.get(name)
                 if result is None:
-                    print('{} not found.'.format(name))
+                    n = self.unit_quantities_not_found.get(name, 0) + 1
+                    self.unit_quantities_not_found[name] = n
         return result
 
     @staticmethod
@@ -200,7 +298,7 @@ class ReferenceDataWorkBook(object):
             if raw_value is None:
                 value = 'non-dimensional'
             else:
-                value = urllib.parse.quote(raw_value)
+                value = urllib.parse.quote(raw_value, safe=':')
             value = '{}:reference-data--UnitQuantity:{}:'.format(EnergisticsPropertyConverter.SRN_NAMESPACE_PREFIX,
                                                                  value)
         else:
@@ -412,8 +510,8 @@ class MainFamiliesAndFamilies(object):
                 print('Non-Unique family {}'.format(family))
             self.families[family] = fam
 
-    def __look_up_unit_property_and_unit_quantity(self, property_name: str, unit: str) -> Tuple[
-        str, str, str, str, str]:
+    def __look_up_unit_property_and_unit_quantity(self, property_name: str, unit: str) -> \
+            Tuple[str, str, str, str, str]:
         dml_pty = ''
         dml_des = ''
         dml_guid = ''
@@ -456,3 +554,4 @@ class MainFamiliesAndFamilies(object):
 if __name__ == '__main__':
     pc = EnergisticsPropertyConverter()
     MainFamiliesAndFamilies(pc)
+    LogCurvesConverter()

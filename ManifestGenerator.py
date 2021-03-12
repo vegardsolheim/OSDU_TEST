@@ -400,7 +400,7 @@ class ManifestGenerator(object):
         aliases = result.get(ManifestGenerator.NAME_ALIAS, list())
         values = ManifestGenerator.__extract_array_elements(value)
         for i, v in enumerate(values):
-            val = urllib.parse.quote(v)
+            val = urllib.parse.quote(v, safe=':')
             if i + 1 > len(aliases):
                 aliases.append(dict())
             alias = aliases[i]
