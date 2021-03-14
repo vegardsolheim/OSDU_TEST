@@ -118,7 +118,7 @@
   ],
   "additionalProperties": false,
   "x-osdu-review-status": "Pending",
-  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
     "SomeAuthority"
   ],

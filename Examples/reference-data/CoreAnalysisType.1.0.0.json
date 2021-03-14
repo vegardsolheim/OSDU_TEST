@@ -57,7 +57,7 @@
     "AttributionAuthority": "Example AttributionAuthority",
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
-    "ParentID": "namespace:reference-data--CoreAnalysisType:SomeUniqueCoreAnalysisTypeID:",
+    "ParentID": "namespace:reference-data--CoreAnalysisType:Petrophysics:",
     "ExtensionProperties": {}
   }
 }

@@ -66,6 +66,52 @@ The classification of a CoreAnalysis.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# Reference Values for CoreAnalysisType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|ParentID|
+|-----|-----|-----|-----|
+|Biostratigraphy|Core analysis category Biostratigraphy.|Biostratigraphy|-|
+|Cation Exchange Capacity - Ammonium Acetate|-|Mineralogy:CationExchangeCapacity-AmmoniumAcetate|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
+|Electric Log - Curve Data|-|Petrophysicw:ElectricLog-CurveData|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrophysics:|
+|Electric Log - Petrophysical Evaluation|-|Petrophysics:ElectricLog-PetrophysicalEvaluation|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrophysics:|
+|Elemental analysis - EDS|-|Mineralogy:ElementalAnalysis-EDS|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
+|Geochemistry|Core analysis category Geochemistry.|Geochemistry|-|
+|Geology|Core analysis category Geology.|Geology|-|
+|Geomechanics|Core analysis category Geomechanics.|Geomechanics|-|
+|Mineralogical Analysis - Mineralog (FTIR)|-|Mineralogy:MineralogicalAnalysis-Mineralog-FTIR|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
+|Mineralogy|Core analysis category Mineralogy.|Mineralogy|-|
+|Organic Petrography and UV Fluorescence|-|Petrology:OrganicPetrographyAndUVFluorescence|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|PVT|Core analysis category PVT.|PVT|-|
+|Petrology|Core analysis category Petrology.|Petrology|-|
+|Petrophysics|Core analysis category Petrophysics.|Petrophysics|-|
+|RCA|Core analysis category RCA.|RCA|-|
+|Rock catalog - SEM image - Pore cast|-|Petrology:RockCatalog-SEM-Image-PoreCast|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Rock catalog - SEM image|-|Petrology:RockCatalog-SEM image|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Rock catalog - Thin section image|-|Petrology:RockCatalog-ThinSectionImage|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Rock catalog - Whole thin section image|-|Petrology:RockCatalog-WholeThinSectionImage|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|SCAL|Core analysis category SCAL.|SCAL|-|
+|SEM - Image|-|Petrology:SEM-Image|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Stratigraphy|Core analysis category Stratigraphy.|Stratigraphy|-|
+|Thin Section - Clay Coat|-|Petrology:ThinSection-ClayCoat|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Thin Section - Image (epifluorescent)|-|Petrology:ThinSection-ImageEpifluorescent|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Thin Section - Image (plane light)|-|Petrology:ThinSection-ImagePlaneLight|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Thin Section - Petrographic Analysis|-|Petrology:ThinSection-PetrographicAnalysis|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Thin Section - Petrographic grain size|-|Petrology:ThinSection-PetrographicGrainSize|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Thin Section - Petrographic point count|-|Petrology:ThinSection-PetrographicPointCount|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Whole Thin Section Image|-|Petrology:WholeThinSectionImage|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|X-ray diffraction - Bulk|-|Mineralogy:X-RayDiffraction-Bulk|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
+|X-ray diffraction - Clay|-|Mineralogy:X-RayDiffraction-Clay|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
+|X-ray diffraction - QXRD|-|Mineralogy:X-RayDiffraction-QXRD|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram CoreAnalysisType
  

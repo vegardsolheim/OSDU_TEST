@@ -147,7 +147,7 @@
     "VersionCreationReason": "Example VersionCreationReason",
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "CoreIntervalID": "namespace:master-data--CoreInterval:SomeUniqueCoreIntervalID:",
-    "CoreSampleTypeID": "namespace:reference-data--CoreSampleType:SomeUniqueCoreSampleTypeID:",
+    "CoreSampleTypeID": "namespace:reference-data--CoreSampleType:Barrel:",
     "ParentCoreSampleID": "namespace:master-data--CoreSample:SomeUniqueCoreSampleID:",
     "ExtensionProperties": {}
   }

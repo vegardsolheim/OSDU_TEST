@@ -66,6 +66,22 @@ The reference catalog member schema for core plug types.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for CorePlugType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Code|
+|-----|-----|
+|PSWC|PSWC|
+|RSWC|RSWC|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # CorePlugType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
