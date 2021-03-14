@@ -1453,6 +1453,10 @@ class GenerateProposedReferenceValueWorkbooks(object):
     exists. If not, create an empty workbook with the schema's properties."""
 
     def __init__(self):
+        if Constants.REFERENCE_VALUES_REPO is None:
+            Logger.log_error_or_warning('Warning: Environment setting "REFERENCE_VALUES_REPO" to connect to the '
+                                        'reference-data repository is missing.')
+            return
         existing = set()
         defined = set()
         paths = copy.deepcopy(Constants.GENERATED_FOLDER)
@@ -1520,6 +1524,7 @@ class GenerateProposedReferenceValueWorkbooks(object):
 class ReferenceValueRepoScanner(object):
     def __init__(self, priority_list: list):
         self.books = dict()
+        self.type_catalog = dict()
         if Constants.REFERENCE_VALUES_REPO is not None:
             self.type_catalog = self.__load_type_catalog()
             folders = list()
@@ -1531,6 +1536,9 @@ class ReferenceValueRepoScanner(object):
                 for file in files:
                     entity = os.path.splitext(os.path.basename(file))[0]
                     self.books[entity] = file
+        else:
+            Logger.log_error_or_warning('Warning: Environment setting "REFERENCE_VALUES_REPO" to connect to the '
+                                        'reference-data repository is missing ')
 
     @staticmethod
     def __load_type_catalog() -> dict:
