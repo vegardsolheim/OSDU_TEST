@@ -59,4 +59,4 @@ Entity {entity-name} not found in {path} | The requested entity is not found.
 Error loading JSON  {path}: {error}. | The schema file contains in valid JSON syntax. The offending file path and the JSON load error is appended to the message.
 Error no file for entity with name {path} found. | A file is expected but missing. The path is given in the error message.
 Warning: entity {entity-name} not found as target definition. | There is an incorrect pattern definition; no schema exists for the entity name.
- 
+Warning: Environment setting "REFERENCE_VALUES_REPO" to connect to the reference-data repository is missing. | Please clone the [reference-data repository](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/tree/master) and set the "REFERENCE_VALUES_REPO" environment variable to the cloned location.
