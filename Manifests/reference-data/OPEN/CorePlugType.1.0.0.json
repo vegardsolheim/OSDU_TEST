@@ -1,0 +1,57 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--CorePlugType:RSWC",
+      "kind": "osdu:wks:reference-data--CorePlugType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RSWC",
+        "Code": "RSWC",
+        "ID": "RSWC",
+        "Source": "Workbook Authoring/CorePlugType.1.0.0.xlsx; commit SHA bb1c15aa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CorePlugType:PSWC",
+      "kind": "osdu:wks:reference-data--CorePlugType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PSWC",
+        "Code": "PSWC",
+        "ID": "PSWC",
+        "Source": "Workbook Authoring/CorePlugType.1.0.0.xlsx; commit SHA bb1c15aa."
+      }
+    }
+  ]
+}

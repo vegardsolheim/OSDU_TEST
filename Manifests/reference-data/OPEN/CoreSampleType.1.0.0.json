@@ -1,0 +1,187 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreSampleType:Barrel",
+      "kind": "osdu:wks:reference-data--CoreSampleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Barrel",
+        "Code": "Barrel",
+        "ID": "Barrel",
+        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreSampleType:CoreSegment",
+      "kind": "osdu:wks:reference-data--CoreSampleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Core Segment",
+        "Code": "CoreSegment",
+        "ID": "CoreSegment",
+        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreSampleType:Slab",
+      "kind": "osdu:wks:reference-data--CoreSampleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Slab",
+        "Code": "Slab",
+        "ID": "Slab",
+        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreSampleType:Core",
+      "kind": "osdu:wks:reference-data--CoreSampleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Core",
+        "Code": "Core",
+        "ID": "Core",
+        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreSampleType:Plug",
+      "kind": "osdu:wks:reference-data--CoreSampleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Plug",
+        "Code": "Plug",
+        "ID": "Plug",
+        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreSampleType:Cutting",
+      "kind": "osdu:wks:reference-data--CoreSampleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cutting",
+        "Code": "Cutting",
+        "ID": "Cutting",
+        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreSampleType:MudLog",
+      "kind": "osdu:wks:reference-data--CoreSampleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mud Log",
+        "Code": "MudLog",
+        "ID": "MudLog",
+        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
+      }
+    }
+  ]
+}

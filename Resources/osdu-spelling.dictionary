@@ -1142,6 +1142,7 @@ bicubic
 bidimensional
 bif
 bimodal
+biostratigraphy
 biot
 biotx
 bioty
@@ -3808,6 +3809,7 @@ epersi
 eperso
 epez
 ephi
+epifluorescent
 epithermal
 epmf
 epor
@@ -4759,6 +4761,7 @@ fthn
 fthv
 fthx
 ftim
+ftir
 ftm
 ftmd
 ftmp
@@ -4909,6 +4912,7 @@ gdtmp
 gdts
 gdv
 genv
+geochemistry
 geochronological
 geodesy
 geodip
@@ -7157,6 +7161,7 @@ mincaliperx
 mincalorientx
 mindia
 mindw
+mineralog
 minf
 minilog
 minima
@@ -8530,7 +8535,12 @@ pesd
 pesdh
 pesi
 petcom
+petrographic
+petrography
+petrology
 petrophysical
+petrophysics
+petrophysicw
 petrowiki
 peue
 peuh
@@ -9194,6 +9204,7 @@ psup
 psur
 psus
 psw
+pswc
 psx
 psxo
 pt
@@ -9807,6 +9818,7 @@ qwfl
 qwmn
 qwmx
 qwt
+qxrd
 qzsi
 r
 raa
@@ -10791,6 +10803,7 @@ rsvl
 rsw
 rswa
 rswb
+rswc
 rsxz
 rsyx
 rszref
@@ -11123,6 +11136,7 @@ sbx
 sby
 sbz
 sc
+scal
 scandium
 scap
 scau

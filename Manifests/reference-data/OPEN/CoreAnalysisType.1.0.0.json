@@ -1,0 +1,869 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrophysics",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Petrophysics",
+        "Description": "Core analysis category Petrophysics.",
+        "Code": "Petrophysics",
+        "ID": "Petrophysics",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Petrology",
+        "Description": "Core analysis category Petrology.",
+        "Code": "Petrology",
+        "ID": "Petrology",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mineralogy",
+        "Description": "Core analysis category Mineralogy.",
+        "Code": "Mineralogy",
+        "ID": "Mineralogy",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Geomechanics",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Geomechanics",
+        "Description": "Core analysis category Geomechanics.",
+        "Code": "Geomechanics",
+        "ID": "Geomechanics",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Geochemistry",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Geochemistry",
+        "Description": "Core analysis category Geochemistry.",
+        "Code": "Geochemistry",
+        "ID": "Geochemistry",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Stratigraphy",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stratigraphy",
+        "Description": "Core analysis category Stratigraphy.",
+        "Code": "Stratigraphy",
+        "ID": "Stratigraphy",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Geology",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Geology",
+        "Description": "Core analysis category Geology.",
+        "Code": "Geology",
+        "ID": "Geology",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Biostratigraphy",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Biostratigraphy",
+        "Description": "Core analysis category Biostratigraphy.",
+        "Code": "Biostratigraphy",
+        "ID": "Biostratigraphy",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:RCA",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RCA",
+        "Description": "Core analysis category RCA.",
+        "Code": "RCA",
+        "ID": "RCA",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:SCAL",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SCAL",
+        "Description": "Core analysis category SCAL.",
+        "Code": "SCAL",
+        "ID": "SCAL",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:PVT",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PVT",
+        "Description": "Core analysis category PVT.",
+        "Code": "PVT",
+        "ID": "PVT",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrophysicw:ElectricLog-CurveData",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Electric Log - Curve Data",
+        "Code": "Petrophysicw:ElectricLog-CurveData",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrophysics:",
+        "ID": "Petrophysicw",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrophysics:ElectricLog-PetrophysicalEvaluation",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Electric Log - Petrophysical Evaluation",
+        "Code": "Petrophysics:ElectricLog-PetrophysicalEvaluation",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrophysics:",
+        "ID": "Petrophysics",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:OrganicPetrographyAndUVFluorescence",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Organic Petrography and UV Fluorescence",
+        "Code": "Petrology:OrganicPetrographyAndUVFluorescence",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
+        "ID": "Petrology",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:ThinSection-PetrographicPointCount",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Thin Section - Petrographic point count",
+        "Code": "Petrology:ThinSection-PetrographicPointCount",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
+        "ID": "Petrology",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:ThinSection-PetrographicGrainSize",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Thin Section - Petrographic grain size",
+        "Code": "Petrology:ThinSection-PetrographicGrainSize",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
+        "ID": "Petrology",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:ThinSection-ClayCoat",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Thin Section - Clay Coat",
+        "Code": "Petrology:ThinSection-ClayCoat",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
+        "ID": "Petrology",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:ThinSection-PetrographicAnalysis",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Thin Section - Petrographic Analysis",
+        "Code": "Petrology:ThinSection-PetrographicAnalysis",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
+        "ID": "Petrology",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:WholeThinSectionImage",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Whole Thin Section Image",
+        "Code": "Petrology:WholeThinSectionImage",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
+        "ID": "Petrology",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:RockCatalog-WholeThinSectionImage",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rock catalog - Whole thin section image",
+        "Code": "Petrology:RockCatalog-WholeThinSectionImage",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
+        "ID": "Petrology",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:ThinSection-ImagePlaneLight",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Thin Section - Image (plane light)",
+        "Code": "Petrology:ThinSection-ImagePlaneLight",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
+        "ID": "Petrology",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:ThinSection-ImageEpifluorescent",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Thin Section - Image (epifluorescent)",
+        "Code": "Petrology:ThinSection-ImageEpifluorescent",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
+        "ID": "Petrology",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:RockCatalog-ThinSectionImage",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rock catalog - Thin section image",
+        "Code": "Petrology:RockCatalog-ThinSectionImage",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
+        "ID": "Petrology",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:SEM-Image",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SEM - Image",
+        "Code": "Petrology:SEM-Image",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
+        "ID": "Petrology",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:RockCatalog-SEM%20image",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rock catalog - SEM image",
+        "Code": "Petrology:RockCatalog-SEM image",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
+        "ID": "Petrology",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:RockCatalog-SEM-Image-PoreCast",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rock catalog - SEM image - Pore cast",
+        "Code": "Petrology:RockCatalog-SEM-Image-PoreCast",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
+        "ID": "Petrology",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:X-RayDiffraction-QXRD",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "X-ray diffraction - QXRD",
+        "Code": "Mineralogy:X-RayDiffraction-QXRD",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:",
+        "ID": "Mineralogy",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:X-RayDiffraction-Bulk",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "X-ray diffraction - Bulk",
+        "Code": "Mineralogy:X-RayDiffraction-Bulk",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:",
+        "ID": "Mineralogy",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:X-RayDiffraction-Clay",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "X-ray diffraction - Clay",
+        "Code": "Mineralogy:X-RayDiffraction-Clay",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:",
+        "ID": "Mineralogy",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:MineralogicalAnalysis-Mineralog-FTIR",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mineralogical Analysis -\u00a0Mineralog\u00a0(FTIR)",
+        "Code": "Mineralogy:MineralogicalAnalysis-Mineralog-FTIR",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:",
+        "ID": "Mineralogy",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:ElementalAnalysis-EDS",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Elemental analysis - EDS",
+        "Code": "Mineralogy:ElementalAnalysis-EDS",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:",
+        "ID": "Mineralogy",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:CationExchangeCapacity-AmmoniumAcetate",
+      "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cation Exchange Capacity - Ammonium Acetate",
+        "Code": "Mineralogy:CationExchangeCapacity-AmmoniumAcetate",
+        "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:",
+        "ID": "Mineralogy",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+      }
+    }
+  ]
+}
