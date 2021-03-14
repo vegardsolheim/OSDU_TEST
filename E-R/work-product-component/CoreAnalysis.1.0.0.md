@@ -6,6 +6,7 @@
 # CoreAnalysis [Status: Pending]
 Enter a meaningful description for CoreAnalysis.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--CoreAnalysis:1.0.0`
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema CoreAnalysis.1.0.0](../../Authoring/work-product-component/CoreAnalysis.1.0.0.json)
 * Link to &rarr; [Generated Schema CoreAnalysis.1.0.0](../../Generated/work-product-component/CoreAnalysis.1.0.0.json)
 * Link to &rarr; [Example Record CoreAnalysis.1.0.0](../../Examples/work-product-component/CoreAnalysis.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -112,8 +113,8 @@ Enter a meaningful description for CoreAnalysis.
 |data.Sample| |object|optional|Sample|Details of the sample collected from a wellbore|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.DateOfCollection| |string|optional|DateOfCollection|Date on which Sample was collected|(No pattern)|date|DateTime|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.SampleType &rarr; [CoreSampleType](../reference-data/CoreSampleType.1.0.0.md)| |string|optional|SampleType|Describes the type of sample. Example: Whole Core &#124; Plug &#124; Cuttings|<code>^[\w\-\.]+:reference-data\-\-CoreSampleType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoreSampleType](../reference-data/CoreSampleType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
-|data.TypeOfPlug| |string|optional|TypeOfPlug|Describes the type of plug. Example: RSWC &#124; PSWC|<code>^[\w\-\.]+:reference-data\-\-CorePlugType:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
-|data.orientation| |string|optional|Orientation|Describes the Orientation. Example: horizontonal or Vertical|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|data.TypeOfPlug &rarr; [CorePlugType](../reference-data/CorePlugType.1.0.0.md)| |string|optional|TypeOfPlug|Describes the type of plug. Example: RSWC &#124; PSWC|<code>^[\w\-\.]+:reference-data\-\-CorePlugType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CorePlugType](../reference-data/CorePlugType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|data.orientation| |string|optional|Orientation|Describes the Orientation. Example: Horizontal or Vertical|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.LabTest| |string|optional|LabTest|Describes the name of the Lab test|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.MeasuredDiameter| |number|optional|MeasuredDiameter|Measured Diameter of the Core Sample|(No pattern)|(No format)|UOM:length|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.MeasuredLength| |number|optional|MeasuredLength|Measured Length of the Core Sample|(No pattern)|(No format)|UOM:length|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|

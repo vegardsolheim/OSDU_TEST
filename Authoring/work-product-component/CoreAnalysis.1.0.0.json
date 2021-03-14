@@ -75,7 +75,7 @@
         "orientation": {
           "type": "string",
           "title": "Orientation",
-          "description": "Describes the Orientation. Example: horizontonal or Vertical"
+          "description": "Describes the Orientation. Example: Horizontal or Vertical"
         },
         "LabTest": {
           "type": "string",

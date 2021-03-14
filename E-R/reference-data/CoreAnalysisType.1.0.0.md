@@ -6,6 +6,8 @@
 # CoreAnalysisType [Status: Pending]
 The classification of a CoreAnalysis.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CoreAnalysisType:1.0.0`
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema CoreAnalysisType.1.0.0](../../Authoring/reference-data/CoreAnalysisType.1.0.0.json)
 * Link to &rarr; [Generated Schema CoreAnalysisType.1.0.0](../../Generated/reference-data/CoreAnalysisType.1.0.0.json)
 * Link to &rarr; [Example Record CoreAnalysisType.1.0.0](../../Examples/reference-data/CoreAnalysisType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -59,7 +61,7 @@ The classification of a CoreAnalysis.
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
-|data.ParentID| |string|optional|Parent Core Analysis Type ID|The super-type of this CoreAnalysisType. Absent for super types.|<code>^[\w\-\.]+:reference-data\-\-CoreAnalysisType:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|data.ParentID &rarr; [CoreAnalysisType](CoreAnalysisType.1.0.0.md)| |string|optional|Parent Core Analysis Type ID|The super-type of this CoreAnalysisType. Absent for super types.|<code>^[\w\-\.]+:reference-data\-\-CoreAnalysisType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoreAnalysisType](CoreAnalysisType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -6,6 +6,8 @@
 # CorePlugType [Status: Pending]
 The reference catalog member schema for core plug types.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CorePlugType:1.0.0`
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema CorePlugType.1.0.0](../../Authoring/reference-data/CorePlugType.1.0.0.json)
 * Link to &rarr; [Generated Schema CorePlugType.1.0.0](../../Generated/reference-data/CorePlugType.1.0.0.json)
 * Link to &rarr; [Example Record CorePlugType.1.0.0](../../Examples/reference-data/CorePlugType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
