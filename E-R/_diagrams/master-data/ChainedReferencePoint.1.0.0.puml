@@ -1,0 +1,72 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<Survey>> LightSkyBlue
+    BackgroundColor<<Dataset>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    packageStyle rectangle
+}
+package "ChainedReferencePoint.1.0.0 Entity" <<rectangle>>
+{
+class "ChainedReferencePoint" <<master-data>>
+   note top of "ChainedReferencePoint" : Class evaluated\nin this E-R diagram
+   abstract class "AbstractChainedReferencePoint" <<abstract>>
+   class "ReferencePoint" <<master-data>>
+   "AbstractChainedReferencePoint" --> "1" "ReferencePoint" : "ReferencePointID"
+   abstract class "AbstractReferencePoint" <<abstract>>
+   "ReferencePoint" *-- "1" "AbstractReferencePoint" : "allOf"
+   class "CoordinateReferenceSystem" <<reference-data>>
+   "AbstractReferencePoint" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   class "CoordinateTransformation" <<reference-data>>
+   "CoordinateReferenceSystem" --> "1" "CoordinateTransformation" : "TransformationID"
+   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations.TransformationID"
+   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   class "UnitOfMeasure" <<reference-data>>
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
+   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   abstract class "AbstractSpatialLocation" <<abstract>>
+   "AbstractReferencePoint" *-- "1" "AbstractSpatialLocation" : "ReferencePoint"
+   class "QuantitativeAccuracyBand" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "AsIngestedCoordinates"
+   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
+   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
+   abstract class "AbstractFeatureCollection" <<abstract>>
+   "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+   class "ChainedReferencePoint" <<master-data>>
+   "AbstractChainedReferencePoint" --> "1" "ChainedReferencePoint" : "ReferencePointID"
+   "ChainedReferencePoint" *-- "1" "AbstractChainedReferencePoint" : "Point"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   abstract class "Super Type" <<Abstraction>>
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<abstract>>
+   "Super Type" <|-- MasterDataEntity
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\nto many
+   class ReferenceEntity << reference-data >>
+   WorkProductComponent --> "1" ReferenceEntity: Named relationship\nto one
+}
+@enduml

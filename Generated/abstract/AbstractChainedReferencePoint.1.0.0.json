@@ -1,0 +1,94 @@
+{
+  "x-osdu-license": "Copyright 2021, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractChainedReferencePoint.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "x-osdu-schema-source": "osdu:wks:AbstractChainedReferencePoint:1.0.0",
+  "title": "AbstractChainedReferencePoint",
+  "description": "Offset to a reference point.",
+  "type": "object",
+  "oneOf": [
+    {
+      "title": "ChainedVerticalReference",
+      "description": "A vertical offset to a reference point.",
+      "properties": {
+        "ReferencePointID": {
+          "type": "string",
+          "title": "Reference Point ID",
+          "description": "The relationship to the chained reference point.",
+          "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-ReferencePoint|master-data\\-\\-ChainedReferencePoint):[\\w\\-\\.\\:\\%]+:[0-9]*$",
+          "x-osdu-relationship": [
+            {
+              "GroupType": "master-data",
+              "EntityType": "ReferencePoint"
+            },
+            {
+              "GroupType": "master-data",
+              "EntityType": "ChainedReferencePoint"
+            }
+          ]
+        },
+        "OffsetElevation": {
+          "type": "number",
+          "title": "Offset Elevation",
+          "description": "The vertical offset as elevation, positive upwards.",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "Type": {
+          "type": "string",
+          "title": "Type",
+          "description": "The fixed type of chained reference, ChainedVerticalReference.",
+          "enum": [
+            "ChainedVerticalReference"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Chained3DimensionalReference",
+      "description": "A 3-dimensional offset offset to a reference point.",
+      "properties": {
+        "ReferencePointID": {
+          "type": "string",
+          "title": "Reference Point ID",
+          "description": "The relationship to the chained reference point.",
+          "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-ReferencePoint|master-data\\-\\-ChainedReferencePoint):[\\w\\-\\.\\:\\%]+:[0-9]*$",
+          "x-osdu-relationship": [
+            {
+              "GroupType": "master-data",
+              "EntityType": "ReferencePoint"
+            },
+            {
+              "GroupType": "master-data",
+              "EntityType": "ChainedReferencePoint"
+            }
+          ]
+        },
+        "OffsetX": {
+          "type": "number",
+          "title": "Offset X",
+          "description": "The X offset to the ReferencePoint data.ReferencePoint.AsIngestedCoordinates.features[0].geometry[0]. The unit and CRS context are given by data.ReferencePoint.AsIngestedCoordinates.CoordinateReferenceSystemID."
+        },
+        "OffsetY": {
+          "type": "number",
+          "title": "Offset Y",
+          "description": "The Y offset to the ReferencePoint data.ReferencePoint.AsIngestedCoordinates.features[0].geometry[1]. The unit and CRS context are given by data.ReferencePoint.AsIngestedCoordinates.CoordinateReferenceSystemID."
+        },
+        "OffsetZ": {
+          "type": "number",
+          "title": "Offset Z",
+          "description": "The Z offset as elevation to the ReferencePoint data.ReferencePoint.AsIngestedCoordinates.features[0].geometry[2]. The unit and CRS context are given by data.ReferencePoint.AsIngestedCoordinates.CoordinateReferenceSystemID. OffsetZ is an elevation, positive upwards."
+        },
+        "Type": {
+          "type": "string",
+          "title": "Type",
+          "description": "The fixed type of chained reference, Chained3DimensionalReference.",
+          "enum": [
+            "Chained3DimensionalReference"
+          ]
+        }
+      }
+    }
+  ],
+  "x-osdu-inheriting-from-kind": []
+}

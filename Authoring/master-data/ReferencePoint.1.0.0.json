@@ -1,0 +1,34 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/ReferencePoint.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ReferencePoint",
+  "description": "A reference point in 1D (vertical) or 2D or 3D.",
+  "type": "object",
+  "allOf": [
+    {
+      "title": "ObjectProperties",
+      "description": "The name of the reference point.",
+      "properties": {
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "The name of the reference point",
+          "example": "SW Template Corner"
+        },
+        "Description": {
+          "type": "string",
+          "title": "Description",
+          "description": "A description or remarks about this reference point."
+        }
+      }
+    },
+    {
+      "$ref": "../abstract/AbstractReferencePoint.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {}
+    }
+  ]
+}

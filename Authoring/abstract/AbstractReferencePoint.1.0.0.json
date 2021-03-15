@@ -1,0 +1,50 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractReferencePoint.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractReferencePoint",
+  "description": "AbstractReferencePoint is an abstraction allowing one of the schema fragments for 2D and 3D reference point or a vertical reference.",
+  "type": "object",
+  "oneOf": [
+    {
+      "title": "VerticalReference",
+      "description": "A vertical reference point.",
+      "properties": {
+        "VerticalCoordinateReferenceSystemID": {
+          "type": "string",
+          "title": "Vertical Coordinate Reference System ID",
+          "description": "The relationship to the vertical CRS defining the reference surface.",
+          "example": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS.EPSG.5714:",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "Type": {
+          "type": "string",
+          "title": "Type",
+          "description": "The fixed type of reference point, ReferencePoint3D.",
+          "enum": [
+            "VerticalReference"
+          ]
+        }
+      }
+    },
+    {
+      "title": "ReferencePoint3D",
+      "description": "A 3-dimensional reference point.",
+      "properties": {
+        "ReferencePoint": {
+          "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json",
+          "title": "3D Reference Point",
+          "description": "The 3-dimensional reference point in original coordinates (AsIngestedCoordinates in 3D) and normalized coordinates (Wgs84Coordinates as GeoJSON in 3D). The GeoJSON/GeoJSON-like structures are expected to contain one and only one AnyCrsFeature/Feature with a geometry type AnyCrsPoint/Point."
+        },
+        "Type": {
+          "type": "string",
+          "title": "Type",
+          "description": "The fixed type of reference point, ReferencePoint3D.",
+          "enum": [
+            "ReferencePoint3D"
+          ]
+        }
+      }
+    }
+  ]
+}
