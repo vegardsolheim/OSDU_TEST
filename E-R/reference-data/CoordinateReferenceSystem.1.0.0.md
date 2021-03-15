@@ -205,6 +205,7 @@ Status: Authoring
 | referred to by | [AbstractAnyCrsFeatureCollection.1.0.0](../abstract/AbstractAnyCrsFeatureCollection.1.0.0.md) | VerticalCoordinateReferenceSystemID | one |
 | referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalCRSID | one |
 | referred to by | [AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) | coordinateReferenceSystemID | one |
+| referred to by | [AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) | VerticalCoordinateReferenceSystemID | one |
 | referred to by | [CoordinateTransformation.1.0.0](CoordinateTransformation.1.0.0.md) | SourceCRSID | one |
 | referred to by | [CoordinateTransformation.1.0.0](CoordinateTransformation.1.0.0.md) | TargetCRSID | one |
 | referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | HorizontalCRSID | one |

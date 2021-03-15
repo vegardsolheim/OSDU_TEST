@@ -36,6 +36,7 @@ A geographic object which can be described by a set of points.
 |-----|-----|-----|-----|
 | included by | [AbstractBinGrid.1.0.0](AbstractBinGrid.1.0.0.md) | ABCDBinGridSpatialLocation | one |
 | included by | [AbstractMaster.1.0.0](AbstractMaster.1.0.0.md) | SpatialLocation | one |
+| included by | [AbstractReferencePoint.1.0.0](AbstractReferencePoint.1.0.0.md) | ReferencePoint | one |
 | included by | [AbstractWorkProductComponent.1.0.0](AbstractWorkProductComponent.1.0.0.md) | SpatialPoint | one |
 | included by | [AbstractWorkProductComponent.1.0.0](AbstractWorkProductComponent.1.0.0.md) | SpatialArea | one |
 | included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | SpatialPoint | one |

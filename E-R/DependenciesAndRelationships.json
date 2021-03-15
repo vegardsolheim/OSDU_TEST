@@ -172,6 +172,43 @@
       }
     ]
   },
+  "AbstractChainedReferencePoint.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractChainedReferencePoint",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractChainedReferencePoint:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "ReferencePointID",
+        "targetEntity": "ReferencePoint",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReferencePointID",
+        "targetEntity": "ChainedReferencePoint",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReferencePointID",
+        "targetEntity": "ReferencePoint",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReferencePointID",
+        "targetEntity": "ChainedReferencePoint",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractCommonResources.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractCommonResources",
@@ -880,6 +917,31 @@
     "kind": "osdu:wks:AbstractQualityMetric:1.0.0",
     "relations": []
   },
+  "AbstractReferencePoint.1.0.0": {
+    "dependencies": [
+      "AbstractSpatialLocation.1.0.0"
+    ],
+    "entity_name": "AbstractReferencePoint",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractReferencePoint:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "VerticalCoordinateReferenceSystemID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReferencePoint",
+        "targetEntity": "AbstractSpatialLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "AbstractReferenceType.1.0.0": {
     "dependencies": [
       "AbstractAliasNames.1.0.0"
@@ -1488,6 +1550,24 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "ChainedReferencePoint.1.0.0": {
+    "dependencies": [
+      "AbstractChainedReferencePoint.1.0.0"
+    ],
+    "entity_name": "ChainedReferencePoint",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--ChainedReferencePoint:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "Point",
+        "targetEntity": "AbstractChainedReferencePoint.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -4153,6 +4233,24 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "ReferencePoint.1.0.0": {
+    "dependencies": [
+      "AbstractReferencePoint.1.0.0"
+    ],
+    "entity_name": "ReferencePoint",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--ReferencePoint:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferencePoint.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
