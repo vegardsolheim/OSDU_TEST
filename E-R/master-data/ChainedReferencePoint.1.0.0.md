@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # ChainedReferencePoint [Status: Pending]
-Enter a meaningful description for ChainedReferencePoint.
+A vertical (optionally horizontal) offset to a reference point, which itself can be a ChainedReferencePoint. It is the expectation that the chain if references eventually ends in an absolute CoordinateReferenceSystem, a VerticalCRS or 2D or 3D CRS. During ingestion it may not be possible to resolve an absolute reference, which has the consequence that the data using the reference cannot be placed.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ChainedReferencePoint:1.0.0`
 * Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema ChainedReferencePoint.1.0.0](../../Authoring/master-data/ChainedReferencePoint.1.0.0.json)

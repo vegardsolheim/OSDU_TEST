@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--ChainedReferencePoint:1.0.0",
   "title": "ChainedReferencePoint",
-  "description": "Enter a meaningful description for ChainedReferencePoint.",
+  "description": "A vertical (optionally horizontal) offset to a reference point, which itself can be a ChainedReferencePoint. It is the expectation that the chain if references eventually ends in an absolute CoordinateReferenceSystem, a VerticalCRS or 2D or 3D CRS. During ingestion it may not be possible to resolve an absolute reference, which has the consequence that the data using the reference cannot be placed.",
   "type": "object",
   "properties": {
     "id": {
