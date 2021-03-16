@@ -56,5 +56,6 @@ Error: Cannot find {entity} source in Generated folder or invalid folder/group-t
 Error: no argument(s) supplied | At least the option -e must be declared.
 Error: Proposals do not support "oneOf" JSON keywords. Please edit JSON in Authoring manually. | Unsupported JSON keyword.
 Error: Proposal already exists {entity} | Already existing proposals are by default protected. Use `-overwrite` to turn the error into a warning. 
+Error: invalid semantic version number "{requested-version}"; expected: 2.3.1 | The semantic version number must be formatted as integer numbers in the format `{major-version}.{minor-version}.{patch}`. Letters are not permitted and exactly 3 numbers must be provided.
 Warning: overwrite existing {entity} | The proposal workbook already exists but `-overwrite` is active.
 Incorrect entity.version structure {entity.version} - it should be SomeEntity.2.3.4 | The -e option does not identify an entity as expected.
