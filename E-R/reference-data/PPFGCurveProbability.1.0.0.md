@@ -69,7 +69,7 @@ The PPFG Curve Family reflects the level of probability associated to the Curve 
 # Reference Values for PPFGCurveProbability.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|AttributionAuthority|

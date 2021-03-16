@@ -69,7 +69,7 @@ Used to describe the type of tubular umbilical.
 # Reference Values for TubularUmbilicalType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Code|

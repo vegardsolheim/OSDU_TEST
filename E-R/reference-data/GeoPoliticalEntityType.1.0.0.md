@@ -69,7 +69,7 @@ Used to describe the type of geopolitical entities.
 # Reference Values for GeoPoliticalEntityType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|

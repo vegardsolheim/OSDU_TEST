@@ -69,7 +69,7 @@ The algorithm to determine the positional coordinates along a wellbore path.
 # Reference Values for CalculationMethodType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|

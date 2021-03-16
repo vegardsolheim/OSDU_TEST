@@ -69,7 +69,7 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 # Reference Values for ProspectType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|AttributionPublication|

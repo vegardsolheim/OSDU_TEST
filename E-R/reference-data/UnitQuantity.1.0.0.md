@@ -74,7 +74,7 @@ A single unit quantity class representing a superclass of mutually comparable qu
 # Reference Values for UnitQuantity.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|ID|InactiveIndicator|Code|AttributionAuthority|AttributionPublication|AttributionRevision|BaseForConversion|MemberUnits[]|ParentUnitQuantity|PersistableReference|UnitDimension|

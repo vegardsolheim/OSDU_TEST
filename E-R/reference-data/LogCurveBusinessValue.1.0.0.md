@@ -69,7 +69,7 @@ Used to describe the log curve business values.
 # Reference Values for LogCurveBusinessValue.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|AttributionPublication|

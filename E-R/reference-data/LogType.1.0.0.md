@@ -69,7 +69,7 @@ Used to describe the type of logs.
 # Reference Values for LogType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|(COMPANY: insert comment)|

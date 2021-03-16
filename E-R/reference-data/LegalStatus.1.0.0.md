@@ -69,7 +69,7 @@ The status of a legal status evaluation. Typical values are "compliant" and "inc
 # Reference Values for LegalStatus.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|AttributionRevision|

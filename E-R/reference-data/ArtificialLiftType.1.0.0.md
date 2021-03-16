@@ -69,7 +69,7 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
 # Reference Values for ArtificialLiftType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|AliasNameTypeID|Description|Code|AttributionAuthority|

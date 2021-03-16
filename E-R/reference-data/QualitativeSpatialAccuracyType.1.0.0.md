@@ -69,7 +69,7 @@ The level of confidence that the spatial feature is correctly located.
 # Reference Values for QualitativeSpatialAccuracyType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|

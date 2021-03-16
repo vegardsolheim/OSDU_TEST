@@ -69,7 +69,7 @@ The name given to a body of rock having a consistent set of physical (litho-stra
 # Reference Values for GeologicalFormation.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|
