@@ -26,7 +26,7 @@
         "Code": "ISO",
         "AttributionAuthority": "OSDU",
         "ID": "ISO",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 3a2d6651."
       }
     },
     {
@@ -54,11 +54,11 @@
         "Code": "PPDM",
         "AttributionAuthority": "OSDU",
         "ID": "PPDM",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 3a2d6651."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ENERGISTICS",
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics",
       "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
       "acl": {
         "owners": [
@@ -79,10 +79,130 @@
       "data": {
         "Name": "Energistics",
         "Description": "Energistics an interprofessional standard-setting body composed of representatives from various Oil & Gas Producers and Services companies aiming to provide standardized format and protocols for Data Exchanges ",
-        "Code": "ENERGISTICS",
+        "Code": "Energistics",
         "AttributionAuthority": "OSDU",
-        "ID": "ENERGISTICS",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 38615b34."
+        "ID": "Energistics",
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 3a2d6651."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%201",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Energistics PWLS 1",
+        "Description": "Energistics Practical Well Log Standard version 1.0.1, February 27, 2001.",
+        "Code": "Energistics PWLS 1",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "http://w3.energistics.org/PWLS/pwls_10.htm",
+        "AttributionRevision": "1.0.1",
+        "ID": "Energistics%20PWLS%201",
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 3a2d6651."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%202",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Energistics PWLS 2",
+        "Description": "Energistics Practical Well Log Standard version 2.0, September 30, 2003.",
+        "Code": "Energistics PWLS 2",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "http://w3.energistics.org/PWLS/pwls_20.htm",
+        "AttributionRevision": "2.0",
+        "ID": "Energistics%20PWLS%202",
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 3a2d6651."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%203",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Energistics PWLS 3",
+        "Description": "Energistics Practical Well Log Standard version 3, February 25, 2021.",
+        "Code": "Energistics PWLS 3",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "https://www.energistics.org/practical-well-log-standard-v3/",
+        "AttributionRevision": "3.0",
+        "ID": "Energistics%20PWLS%203",
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 3a2d6651."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Energistics RESQML 201",
+        "Description": "Energistics RESQML Standard version 2.0.1, September 11, 2015.",
+        "Code": "Energistics RESQML 201",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "https://www.energistics.org/wp-content/uploads/2017/03/RESQML_TECHNICAL_REFERENCE_Guide_v201.pdf",
+        "AttributionRevision": "2.0.1",
+        "ID": "Energistics%20RESQML%20201",
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 3a2d6651."
       }
     },
     {
@@ -110,7 +230,7 @@
         "Code": "EPSG",
         "AttributionAuthority": "OSDU",
         "ID": "EPSG",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 3a2d6651."
       }
     },
     {
@@ -138,7 +258,7 @@
         "Code": "IOGP",
         "AttributionAuthority": "OSDU",
         "ID": "IOGP",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 3a2d6651."
       }
     },
     {
@@ -166,7 +286,7 @@
         "Code": "API",
         "AttributionAuthority": "OSDU",
         "ID": "API",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 3a2d6651."
       }
     },
     {
@@ -194,7 +314,7 @@
         "Code": "Industry",
         "AttributionAuthority": "OSDU",
         "ID": "Industry",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 3a2d6651."
       }
     },
     {
@@ -227,7 +347,190 @@
         "Code": "ASTM",
         "AttributionAuthority": "OSDU",
         "ID": "ASTM",
-        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 3a2d6651."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Baker Hughes Inteq",
+        "NameAlias": [
+          {
+            "AliasName": "15",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%203:"
+          }
+        ],
+        "Description": "Baker Hughes Inteq",
+        "Code": "BakerHughesInteq",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PWLS",
+        "AttributionRevision": "V3.0",
+        "ID": "BakerHughesInteq",
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 3a2d6651."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerAtlas",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Baker Atlas",
+        "NameAlias": [
+          {
+            "AliasName": "150",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%203:"
+          },
+          {
+            "AliasName": "Dresser Atlas",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%203:"
+          }
+        ],
+        "Description": "Baker Atlas (formerly Dresser Atlas)",
+        "Code": "BakerAtlas",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PWLS",
+        "AttributionRevision": "V3.0",
+        "ID": "BakerAtlas",
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 3a2d6651."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Halliburton",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Halliburton Logging",
+        "NameAlias": [
+          {
+            "AliasName": "280",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%203:"
+          }
+        ],
+        "Description": "Halliburton Logging",
+        "Code": "Halliburton",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PWLS",
+        "AttributionRevision": "V3.0",
+        "ID": "Halliburton",
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 3a2d6651."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Schlumberger",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Schlumberger",
+        "NameAlias": [
+          {
+            "AliasName": "440",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%203:"
+          }
+        ],
+        "Description": "Schlumberger",
+        "Code": "Schlumberger",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PWLS",
+        "AttributionRevision": "V3.0",
+        "ID": "Schlumberger",
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 3a2d6651."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Schlumberger:LIS",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Schlumberger:LIS",
+        "Description": "Schlumberger LIS Log Information Standard (1979)",
+        "Code": "Schlumberger:LIS",
+        "AttributionAuthority": "Schlumberger",
+        "AttributionPublication": "http://w3.energistics.org/LIS/lis-79.pdf",
+        "AttributionRevision": "1986",
+        "ID": "Schlumberger",
+        "Source": "Workbook Authoring/StandardsOrganisation.1.0.0.xlsx; commit SHA 3a2d6651."
       }
     }
   ]
