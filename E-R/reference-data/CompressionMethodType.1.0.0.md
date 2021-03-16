@@ -69,7 +69,7 @@ A scheme for packing data into a smaller digital space.
 # Reference Values for CompressionMethodType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|

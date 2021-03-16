@@ -142,7 +142,7 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 # Reference Values for CoordinateTransformation.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|ID|Code|Accuracy|CodeAsNumber|CodeSpace|ConcatenatedTransformations[].AuthorityCode.Authority|ConcatenatedTransformations[].AuthorityCode.Code|ConcatenatedTransformations[].Name|ConcatenatedTransformations[].TransformationID|CoordTfmVersion|Method.AuthorityCode.Authority|Method.AuthorityCode.Code|Method.Name|PersistableReference|PreferredUsage.AuthorityCode.Authority|PreferredUsage.AuthorityCode.Code|PreferredUsage.Extent.AuthorityCode.Authority|PreferredUsage.Extent.AuthorityCode.Code|PreferredUsage.Extent.BoundingBoxEastBoundLongitude|PreferredUsage.Extent.BoundingBoxNorthBoundLatitude|PreferredUsage.Extent.BoundingBoxSouthBoundLatitude|PreferredUsage.Extent.BoundingBoxWestBoundLongitude|PreferredUsage.Extent.Name|PreferredUsage.Name|PreferredUsage.Scope.AuthorityCode.Authority|PreferredUsage.Scope.AuthorityCode.Code|PreferredUsage.Scope.Name|RevisionDate|SourceCRS.AuthorityCode.Authority|SourceCRS.AuthorityCode.Code|SourceCRS.Name|SourceCRS.SourceCRSID|TargetCRS.AuthorityCode.Authority|TargetCRS.AuthorityCode.Code|TargetCRS.Name|TargetCRS.TargetCRSID|Usages[].AuthorityCode.Authority|Usages[].AuthorityCode.Code|Usages[].Extent.AuthorityCode.Authority|Usages[].Extent.AuthorityCode.Code|Usages[].Extent.BoundingBoxEastBoundLongitude|Usages[].Extent.BoundingBoxNorthBoundLatitude|Usages[].Extent.BoundingBoxSouthBoundLatitude|Usages[].Extent.BoundingBoxWestBoundLongitude|Usages[].Extent.Name|Usages[].Name|Usages[].Scope.AuthorityCode.Authority|Usages[].Scope.AuthorityCode.Code|Usages[].Scope.Name|Variant|

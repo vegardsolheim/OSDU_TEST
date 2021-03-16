@@ -69,7 +69,7 @@ Describes the physical dimension a curve index is defined from - can be Depth, T
 # Reference Values for CurveIndexDimensionType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|

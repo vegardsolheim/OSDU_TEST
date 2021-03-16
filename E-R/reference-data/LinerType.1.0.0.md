@@ -69,7 +69,7 @@ This reference table describes the type of liner used in the borehole. For examp
 # Reference Values for LinerType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|

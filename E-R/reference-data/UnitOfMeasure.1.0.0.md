@@ -78,7 +78,7 @@ Used to describe the unit of measures.
 # Reference Values for UnitOfMeasure.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|ID|InactiveIndicator|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|CoefficientA|CoefficientB|CoefficientC|CoefficientD|IsBaseUnit|PersistableReference|UnitDimensionCode|UnitDimensionName|UnitQuantityID|

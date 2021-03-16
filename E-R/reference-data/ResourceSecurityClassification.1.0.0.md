@@ -69,7 +69,7 @@ Used to describe the resource security classifications.
 # Reference Values for ResourceSecurityClassification.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|

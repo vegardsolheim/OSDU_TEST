@@ -69,7 +69,7 @@ Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.
 # Reference Values for TubularAssemblyStatusType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|Code|

@@ -69,7 +69,7 @@ Object that describes the actual planning status of an object - such as Tubular 
 # Reference Values for ActualIndicatorType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|
