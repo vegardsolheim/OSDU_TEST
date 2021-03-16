@@ -5,6 +5,7 @@ import openpyxl
 import re
 import pathlib
 import urllib
+from typing import Union
 from git import Repo
 # noinspection PyPackageRequirements
 from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
@@ -63,7 +64,7 @@ class Constants(object):
     UNIT = 'Unit'
     ID = 'ID'
     SYMBOLS = [',', ';', '[', ']', '{', '}', '(', ')', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
-               "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…']
+               "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '~']
     RX = '[' + re.escape(''.join(SYMBOLS)) + ']'
     KEEP_ORIGINAL_ID = True
     FANCY_ID = False
@@ -327,8 +328,11 @@ class ManifestGenerator(object):
 
     def __create_manifest_records(self, reader: WorkbookReader, file_path: str, sha: str):
         records = list()
+        n = 2
         for row in reader.table:
-            identity = self.__make_id(reader, row)
+            identity = self.__make_id(reader, row, n)
+            if identity is not None:
+                n += 1
             data = self.__create_data_block(row, identity)
             records.append(self.__create_manifest_record(reader.entity, identity, data, reader.path, sha))
         records = self.__swap_placeholders(records)
@@ -400,15 +404,16 @@ class ManifestGenerator(object):
         aliases = result.get(ManifestGenerator.NAME_ALIAS, list())
         values = ManifestGenerator.__extract_array_elements(value)
         for i, v in enumerate(values):
+            val = urllib.parse.quote(v, safe=':')
             if i + 1 > len(aliases):
                 aliases.append(dict())
             alias = aliases[i]
             if key == 'AliasNameTypeID':
                 alias[key] = '{}:reference-data{}AliasNameType:{}:'.format(Constants.SRN_NAMESPACE_PREFIX,
-                                                                           Constants.GROUP_TYPE_SEPARATOR, v)
+                                                                           Constants.GROUP_TYPE_SEPARATOR, val)
             elif key == 'DefinitionOrganisationID':
                 alias[key] = '{}:reference-data{}StandardsOrganisation:{}:'.format(Constants.SRN_NAMESPACE_PREFIX,
-                                                                                   Constants.GROUP_TYPE_SEPARATOR, v)
+                                                                                   Constants.GROUP_TYPE_SEPARATOR, val)
             else:
                 alias[key] = v
         return aliases
@@ -463,7 +468,7 @@ class ManifestGenerator(object):
         return manifest
 
     @staticmethod
-    def __make_id(reader: WorkbookReader, row: dict) -> str:
+    def __make_id(reader: WorkbookReader, row: dict, n: int) -> Union[str, None]:
         column = reader.DEFAULT_PRP[reader.ID]
         is_unit = Constants.UNIT in reader.entity
         id_candidate = row.get(column, row.get(column.lower()))
@@ -471,8 +476,8 @@ class ManifestGenerator(object):
             id_candidate = row.get(reader.DEFAULT_PRP[reader.CODE],  # priority Code
                                    row.get(reader.DEFAULT_PRP[reader.NAME], None))  # take Name
         if id_candidate is None:
-            print('Error: workbook row did not yield an id: {}'.format(reader.entity))
-            exit(-1)
+            print('Error: workbook # {} row did not yield an id: {}'.format(n, reader.entity))
+            return None
         else:
             proposed = id_candidate
             id_candidate = ManifestGenerator.__make_id_make_storage_compliant(id_candidate, is_unit,
