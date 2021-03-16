@@ -29,7 +29,7 @@
         "AttributionPublication": "The GeoJSON Format",
         "AttributionRevision": "https://tools.ietf.org/html/rfc7946",
         "ID": "Point",
-        "Source": "Workbook Authoring/SpatialGeometryType.1.0.0.xlsx; commit SHA d7c338d8."
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -60,7 +60,7 @@
         "AttributionPublication": "The GeoJSON Format",
         "AttributionRevision": "https://tools.ietf.org/html/rfc7946",
         "ID": "MultiPoint",
-        "Source": "Workbook Authoring/SpatialGeometryType.1.0.0.xlsx; commit SHA d7c338d8."
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -89,7 +89,7 @@
         "Code": "Line",
         "AttributionAuthority": "OSDU",
         "ID": "Line",
-        "Source": "Workbook Authoring/SpatialGeometryType.1.0.0.xlsx; commit SHA d7c338d8."
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -118,7 +118,7 @@
         "Code": "MultiLine",
         "AttributionAuthority": "OSDU",
         "ID": "MultiLine",
-        "Source": "Workbook Authoring/SpatialGeometryType.1.0.0.xlsx; commit SHA d7c338d8."
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -147,7 +147,7 @@
         "Code": "MultiLine Segment",
         "AttributionAuthority": "OSDU",
         "ID": "MultiLine%20Segment",
-        "Source": "Workbook Authoring/SpatialGeometryType.1.0.0.xlsx; commit SHA d7c338d8."
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -176,7 +176,7 @@
         "Code": "Ring",
         "AttributionAuthority": "OSDU",
         "ID": "Ring",
-        "Source": "Workbook Authoring/SpatialGeometryType.1.0.0.xlsx; commit SHA d7c338d8."
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -207,7 +207,7 @@
         "AttributionPublication": "The GeoJSON Format",
         "AttributionRevision": "https://tools.ietf.org/html/rfc7946, https://www.rfc-editor.org/errata/rfc7946",
         "ID": "Polygon",
-        "Source": "Workbook Authoring/SpatialGeometryType.1.0.0.xlsx; commit SHA d7c338d8."
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -238,7 +238,7 @@
         "AttributionPublication": "The GeoJSON Format",
         "AttributionRevision": "https://tools.ietf.org/html/rfc7946, https://www.rfc-editor.org/errata/rfc7946",
         "ID": "MultiPolygon",
-        "Source": "Workbook Authoring/SpatialGeometryType.1.0.0.xlsx; commit SHA d7c338d8."
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -269,7 +269,7 @@
         "AttributionPublication": "The GeoJSON Format",
         "AttributionRevision": "https://tools.ietf.org/html/rfc7946",
         "ID": "LineString",
-        "Source": "Workbook Authoring/SpatialGeometryType.1.0.0.xlsx; commit SHA d7c338d8."
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -300,7 +300,7 @@
         "AttributionPublication": "The GeoJSON Format",
         "AttributionRevision": "https://tools.ietf.org/html/rfc7946",
         "ID": "MultiLineString",
-        "Source": "Workbook Authoring/SpatialGeometryType.1.0.0.xlsx; commit SHA d7c338d8."
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]
