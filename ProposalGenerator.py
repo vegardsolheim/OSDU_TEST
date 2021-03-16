@@ -143,19 +143,29 @@ class ProposalGenerator(object):
                 schema = schema.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA, dict())
         prp = schema.get(Constants.PROPERTIES)
         if prp is None:
-            if 'oneOf' in schema:
-                Logger.error_abort('Error: Proposals do not support "oneOf" JSON keywords. '
-                                   'Please edit JSON in Authoring manually.')
+            if Constants.ONE_OF in schema:
+                for one in schema[Constants.ONE_OF]:
+                    start_idx = self.__add_one_of_definition(ws, one, start_idx=start_idx)
             elif Constants.D_REF in schema:
                 start_idx = self.__add_all_of_d_ref_record(ws, schema, start_idx)
-            for one_of in schema.get(Constants.ALL_OF, list()):
-                start_idx = self.__scan_properties(ws, one_of, start_idx=start_idx)
+            for one in schema.get(Constants.ALL_OF, list()):
+                start_idx = self.__scan_properties(ws, one, start_idx=start_idx)
         elif not self.__is_extension(schema):
             required = schema.get(Constants.REQUIRED, list())
             for k, p in prp.items():
                 record = self.__make_property_record(k, p, required)
                 self.workbook.add_record_to_sheet(ws, record, start_idx)
                 start_idx += 1
+        return start_idx
+
+    def __add_one_of_definition(self, ws: WS, schema: dict, start_idx: int) -> int:
+        prp_name = '{}[{}]'.format(Constants.ONE_OF, start_idx)
+        sheet_name = schema.get(Constants.TITLE, 'oneOf_{}'.format(start_idx))
+        record = self.__make_property_record(prp_name, schema, list())
+        self.workbook.add_record_to_sheet(ws, record, start_idx)
+        result = dict()
+        self.__set_up_nested_sheet(result, schema, sheet_name, prp_name, Constants.NESTED)
+        start_idx += 1
         return start_idx
 
     def __add_all_of_d_ref_record(self, ws: WS, schema: dict, start_idx: int) -> int:
@@ -181,9 +191,8 @@ class ProposalGenerator(object):
     def __make_property_record(self, name: str, prp: dict, required: list) -> dict:
         result = dict()
         result[self.REC_NAM] = name
-        if 'oneOf' in prp:
-            Logger.error_abort('Error: Proposals do not support "oneOf" JSON keywords. '
-                               'Please edit JSON in Authoring manually.')
+        if Constants.ONE_OF in prp:
+            Logger.error_abort('Error: Proposals do not support interleaved "oneOf" JSON keywords. ')
         else:
             result[self.REC_TIT] = prp.get(Constants.TITLE, '')
             result[self.REC_DSC] = prp.get(Constants.DESCRIPTION, '')
