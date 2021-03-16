@@ -7,8 +7,10 @@
   "type": "object",
   "allOf": [
     {
-      "title": "ObjectProperties",
-      "description": "The name of the reference point.",
+      "$ref": "../abstract/AbstractReferencePoint.1.0.0.json"
+    },
+    {
+      "type": "object",
       "properties": {
         "Name": {
           "type": "string",
@@ -22,13 +24,6 @@
           "description": "A description or remarks about this reference point."
         }
       }
-    },
-    {
-      "$ref": "../abstract/AbstractReferencePoint.1.0.0.json"
-    },
-    {
-      "type": "object",
-      "properties": {}
     }
   ]
 }
