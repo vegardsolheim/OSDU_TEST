@@ -25,7 +25,7 @@
         "Description": "Core analysis category Petrophysics.",
         "Code": "Petrophysics",
         "ID": "Petrophysics",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -52,7 +52,7 @@
         "Description": "Core analysis category Petrology.",
         "Code": "Petrology",
         "ID": "Petrology",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -79,7 +79,7 @@
         "Description": "Core analysis category Mineralogy.",
         "Code": "Mineralogy",
         "ID": "Mineralogy",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -106,7 +106,7 @@
         "Description": "Core analysis category Geomechanics.",
         "Code": "Geomechanics",
         "ID": "Geomechanics",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -133,7 +133,7 @@
         "Description": "Core analysis category Geochemistry.",
         "Code": "Geochemistry",
         "ID": "Geochemistry",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -160,7 +160,7 @@
         "Description": "Core analysis category Stratigraphy.",
         "Code": "Stratigraphy",
         "ID": "Stratigraphy",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -187,7 +187,7 @@
         "Description": "Core analysis category Geology.",
         "Code": "Geology",
         "ID": "Geology",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -214,7 +214,7 @@
         "Description": "Core analysis category Biostratigraphy.",
         "Code": "Biostratigraphy",
         "ID": "Biostratigraphy",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -241,7 +241,7 @@
         "Description": "Core analysis category RCA.",
         "Code": "RCA",
         "ID": "RCA",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -268,7 +268,7 @@
         "Description": "Core analysis category SCAL.",
         "Code": "SCAL",
         "ID": "SCAL",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -295,11 +295,11 @@
         "Description": "Core analysis category PVT.",
         "Code": "PVT",
         "ID": "PVT",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrophysicw:ElectricLog-CurveData",
+      "id": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrophysics:ElectricLog-CurveData",
       "kind": "osdu:wks:reference-data--CoreAnalysisType:1.0.0",
       "acl": {
         "owners": [
@@ -319,10 +319,10 @@
       },
       "data": {
         "Name": "Electric Log - Curve Data",
-        "Code": "Petrophysicw:ElectricLog-CurveData",
+        "Code": "Petrophysics:ElectricLog-CurveData",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrophysics:",
-        "ID": "Petrophysicw",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "ID": "Petrophysics",
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -349,7 +349,7 @@
         "Code": "Petrophysics:ElectricLog-PetrophysicalEvaluation",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrophysics:",
         "ID": "Petrophysics",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -376,7 +376,7 @@
         "Code": "Petrology:OrganicPetrographyAndUVFluorescence",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
         "ID": "Petrology",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -403,7 +403,7 @@
         "Code": "Petrology:ThinSection-PetrographicPointCount",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
         "ID": "Petrology",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -430,7 +430,7 @@
         "Code": "Petrology:ThinSection-PetrographicGrainSize",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
         "ID": "Petrology",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -457,7 +457,7 @@
         "Code": "Petrology:ThinSection-ClayCoat",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
         "ID": "Petrology",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -484,7 +484,7 @@
         "Code": "Petrology:ThinSection-PetrographicAnalysis",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
         "ID": "Petrology",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -511,7 +511,7 @@
         "Code": "Petrology:WholeThinSectionImage",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
         "ID": "Petrology",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -538,7 +538,7 @@
         "Code": "Petrology:RockCatalog-WholeThinSectionImage",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
         "ID": "Petrology",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -565,7 +565,7 @@
         "Code": "Petrology:ThinSection-ImagePlaneLight",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
         "ID": "Petrology",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -592,7 +592,7 @@
         "Code": "Petrology:ThinSection-ImageEpifluorescent",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
         "ID": "Petrology",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -619,7 +619,7 @@
         "Code": "Petrology:RockCatalog-ThinSectionImage",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
         "ID": "Petrology",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -646,7 +646,7 @@
         "Code": "Petrology:SEM-Image",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
         "ID": "Petrology",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -673,7 +673,7 @@
         "Code": "Petrology:RockCatalog-SEM image",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
         "ID": "Petrology",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -700,7 +700,7 @@
         "Code": "Petrology:RockCatalog-SEM-Image-PoreCast",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
         "ID": "Petrology",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -727,7 +727,7 @@
         "Code": "Mineralogy:X-RayDiffraction-QXRD",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:",
         "ID": "Mineralogy",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -754,7 +754,7 @@
         "Code": "Mineralogy:X-RayDiffraction-Bulk",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:",
         "ID": "Mineralogy",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -781,7 +781,7 @@
         "Code": "Mineralogy:X-RayDiffraction-Clay",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:",
         "ID": "Mineralogy",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -808,7 +808,7 @@
         "Code": "Mineralogy:MineralogicalAnalysis-Mineralog-FTIR",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:",
         "ID": "Mineralogy",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -835,7 +835,7 @@
         "Code": "Mineralogy:ElementalAnalysis-EDS",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:",
         "ID": "Mineralogy",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     },
     {
@@ -862,7 +862,7 @@
         "Code": "Mineralogy:CationExchangeCapacity-AmmoniumAcetate",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:",
         "ID": "Mineralogy",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b77d5e3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 5b52d59f."
       }
     }
   ]
