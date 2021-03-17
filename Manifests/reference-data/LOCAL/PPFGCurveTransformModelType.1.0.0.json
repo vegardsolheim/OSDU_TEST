@@ -26,7 +26,7 @@
         "Code": "Eaton",
         "AttributionAuthority": "OSDU",
         "ID": "Eaton",
-        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -54,7 +54,7 @@
         "Code": "Bowers",
         "AttributionAuthority": "OSDU",
         "ID": "Bowers",
-        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -82,7 +82,7 @@
         "Code": "EquivalentDepth",
         "AttributionAuthority": "OSDU",
         "ID": "EquivalentDepth",
-        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -110,7 +110,7 @@
         "Code": "Diagenetic",
         "AttributionAuthority": "OSDU",
         "ID": "Diagenetic",
-        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -138,7 +138,7 @@
         "Code": "EatonDaines",
         "AttributionAuthority": "OSDU",
         "ID": "EatonDaines",
-        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -166,7 +166,7 @@
         "Code": "ApparentPoissonsRatio",
         "AttributionAuthority": "OSDU",
         "ID": "ApparentPoissonsRatio",
-        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -194,7 +194,7 @@
         "Code": "StressPath",
         "AttributionAuthority": "OSDU",
         "ID": "StressPath",
-        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -222,7 +222,7 @@
         "Code": "K0",
         "AttributionAuthority": "OSDU",
         "ID": "K0",
-        "Source": "Workbook Authoring/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]

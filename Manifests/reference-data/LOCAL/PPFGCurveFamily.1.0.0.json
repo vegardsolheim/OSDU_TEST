@@ -31,7 +31,7 @@
         "Code": "TrueVerticalDepth",
         "AttributionAuthority": "OSDU",
         "ID": "TrueVerticalDepth",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -64,7 +64,7 @@
         "Code": "MeasuredDepth",
         "AttributionAuthority": "OSDU",
         "ID": "MeasuredDepth",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -97,7 +97,7 @@
         "Code": "TwoWayTime",
         "AttributionAuthority": "OSDU",
         "ID": "TwoWayTime",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -130,7 +130,7 @@
         "Code": "NormalHydrostaticPressure",
         "AttributionAuthority": "OSDU",
         "ID": "NormalHydrostaticPressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -163,7 +163,7 @@
         "Code": "PorePressure",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -196,7 +196,7 @@
         "Code": "PorePressureEstimatedFromLog",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureEstimatedFromLog",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -229,7 +229,7 @@
         "Code": "PorePressureEstimatedFromDrillingParameter",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureEstimatedFromDrillingParameter",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -262,7 +262,7 @@
         "Code": "PorePressureEstimatedFromConnectionGas",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureEstimatedFromConnectionGas",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -295,7 +295,7 @@
         "Code": "PorePressureEstimatedFromDrillGas",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureEstimatedFromDrillGas",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -328,7 +328,7 @@
         "Code": "PorePressureEstimatedFromSonic",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureEstimatedFromSonic",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -361,7 +361,7 @@
         "Code": "PorePressureEstimatedFromResistivity",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureEstimatedFromResistivity",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -394,7 +394,7 @@
         "Code": "PorePressureEstimatedFromDensity",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureEstimatedFromDensity",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -427,7 +427,7 @@
         "Code": "PorePressureEstimatedFromTotalPorosity",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureEstimatedFromTotalPorosity",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -460,7 +460,7 @@
         "Code": "PorePressureFromCorrectedDrillingExponent",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureFromCorrectedDrillingExponent",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -493,7 +493,7 @@
         "Code": "PorePressureFromMechanicalSpecificEnergy",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureFromMechanicalSpecificEnergy",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -526,7 +526,7 @@
         "Code": "PorePressureFromBasinModel",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureFromBasinModel",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -559,7 +559,7 @@
         "Code": "PorePressureEstimatedFromSeismicVelocity",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureEstimatedFromSeismicVelocity",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -592,7 +592,7 @@
         "Code": "StructurallyAdjustedPorePressure",
         "AttributionAuthority": "OSDU",
         "ID": "StructurallyAdjustedPorePressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -625,7 +625,7 @@
         "Code": "MeasuredFormationPressure",
         "AttributionAuthority": "OSDU",
         "ID": "MeasuredFormationPressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -658,7 +658,7 @@
         "Code": "FracturePressure",
         "AttributionAuthority": "OSDU",
         "ID": "FracturePressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -691,7 +691,7 @@
         "Code": "FractureInitiationPressure",
         "AttributionAuthority": "OSDU",
         "ID": "FractureInitiationPressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -724,7 +724,7 @@
         "Code": "FracturePropagationPressure",
         "AttributionAuthority": "OSDU",
         "ID": "FracturePropagationPressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -757,7 +757,7 @@
         "Code": "FractureBreakdownPressure",
         "AttributionAuthority": "OSDU",
         "ID": "FractureBreakdownPressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -790,7 +790,7 @@
         "Code": "FractureClosurePressure",
         "AttributionAuthority": "OSDU",
         "ID": "FractureClosurePressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -823,7 +823,7 @@
         "Code": "LeastPrincipleStress",
         "AttributionAuthority": "OSDU",
         "ID": "LeastPrincipleStress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -856,7 +856,7 @@
         "Code": "IntermediatePrincipleStress",
         "AttributionAuthority": "OSDU",
         "ID": "IntermediatePrincipleStress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -889,7 +889,7 @@
         "Code": "MaximumPrincipleStress",
         "AttributionAuthority": "OSDU",
         "ID": "MaximumPrincipleStress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -922,7 +922,7 @@
         "Code": "MaxHorizontalStress",
         "AttributionAuthority": "OSDU",
         "ID": "MaxHorizontalStress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -955,7 +955,7 @@
         "Code": "MinimumHorizontalStress",
         "AttributionAuthority": "OSDU",
         "ID": "MinimumHorizontalStress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -988,7 +988,7 @@
         "Code": "VerticalStress",
         "AttributionAuthority": "OSDU",
         "ID": "VerticalStress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1021,7 +1021,7 @@
         "Code": "MeanStress",
         "AttributionAuthority": "OSDU",
         "ID": "MeanStress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1054,7 +1054,7 @@
         "Code": "OverburdenPressure",
         "AttributionAuthority": "OSDU",
         "ID": "OverburdenPressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1087,7 +1087,7 @@
         "Code": "MaximumHorizontalStressAzimuth",
         "AttributionAuthority": "OSDU",
         "ID": "MaximumHorizontalStressAzimuth",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1120,7 +1120,7 @@
         "Code": "EffectiveStress",
         "AttributionAuthority": "OSDU",
         "ID": "EffectiveStress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1153,7 +1153,7 @@
         "Code": "NormalEffectiveStress",
         "AttributionAuthority": "OSDU",
         "ID": "NormalEffectiveStress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1186,7 +1186,7 @@
         "Code": "VerticalEffectiveStress",
         "AttributionAuthority": "OSDU",
         "ID": "VerticalEffectiveStress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1219,7 +1219,7 @@
         "Code": "MeanEffectiveStress",
         "AttributionAuthority": "OSDU",
         "ID": "MeanEffectiveStress",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1252,7 +1252,7 @@
         "Code": "Overpressure",
         "AttributionAuthority": "OSDU",
         "ID": "Overpressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1285,7 +1285,7 @@
         "Code": "SubnormalPressure",
         "AttributionAuthority": "OSDU",
         "ID": "SubnormalPressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1318,7 +1318,7 @@
         "Code": "BreakoutWidthInDegreesAngle",
         "AttributionAuthority": "OSDU",
         "ID": "BreakoutWidthInDegreesAngle",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1351,7 +1351,7 @@
         "Code": "ShearFailurePressureCollapsePressure",
         "AttributionAuthority": "OSDU",
         "ID": "ShearFailurePressureCollapsePressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1384,7 +1384,7 @@
         "Code": "ShearFailurePressureGradientCollapsePressureGradient",
         "AttributionAuthority": "OSDU",
         "ID": "ShearFailurePressureGradientCollapsePressureGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1417,7 +1417,7 @@
         "Code": "FrictionAngleFailureCriteria",
         "AttributionAuthority": "OSDU",
         "ID": "FrictionAngleFailureCriteria",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1450,7 +1450,7 @@
         "Code": "UnconfinedCompressiveStrength",
         "AttributionAuthority": "OSDU",
         "ID": "UnconfinedCompressiveStrength",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1483,7 +1483,7 @@
         "Code": "NormalHydrostaticPressureGradient",
         "AttributionAuthority": "OSDU",
         "ID": "NormalHydrostaticPressureGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1516,7 +1516,7 @@
         "Code": "PorePressureGradient",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1549,7 +1549,7 @@
         "Code": "PorePressureGradientEstimatedFromLog",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureGradientEstimatedFromLog",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1582,7 +1582,7 @@
         "Code": "PorePressureGradientEstimatedFromDrillingParameter",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureGradientEstimatedFromDrillingParameter",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1615,7 +1615,7 @@
         "Code": "PorePressureGradientEstimatedFromDrillGas",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureGradientEstimatedFromDrillGas",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1648,7 +1648,7 @@
         "Code": "PorePressureGradientEstimatedFromConnectionGas",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureGradientEstimatedFromConnectionGas",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1681,7 +1681,7 @@
         "Code": "PorePressureGradientEstimatedFromSonic",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureGradientEstimatedFromSonic",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1714,7 +1714,7 @@
         "Code": "PorePressureGradientEstimatedFromResistivity",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureGradientEstimatedFromResistivity",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1747,7 +1747,7 @@
         "Code": "PorePressureGradientEstimatedFromDensity",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureGradientEstimatedFromDensity",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1780,7 +1780,7 @@
         "Code": "PorePressureGradientEstimatedFromTotalPorosity",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureGradientEstimatedFromTotalPorosity",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1813,7 +1813,7 @@
         "Code": "PorePressureGradientFromCorrectedDrillingExponent",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureGradientFromCorrectedDrillingExponent",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1846,7 +1846,7 @@
         "Code": "PorePressureGradientFromMechanicalSpecificEnergy",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureGradientFromMechanicalSpecificEnergy",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1879,7 +1879,7 @@
         "Code": "PorePressureGradientEstimatedFromSeismicVelocity",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureGradientEstimatedFromSeismicVelocity",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1912,7 +1912,7 @@
         "Code": "PorePressureGradientFromBasinModel",
         "AttributionAuthority": "OSDU",
         "ID": "PorePressureGradientFromBasinModel",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1945,7 +1945,7 @@
         "Code": "StructurallyAdjustedPorePressureGradient",
         "AttributionAuthority": "OSDU",
         "ID": "StructurallyAdjustedPorePressureGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1978,7 +1978,7 @@
         "Code": "MeasuredFormationPressureGradient",
         "AttributionAuthority": "OSDU",
         "ID": "MeasuredFormationPressureGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2011,7 +2011,7 @@
         "Code": "FractureGradient",
         "AttributionAuthority": "OSDU",
         "ID": "FractureGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2044,7 +2044,7 @@
         "Code": "FractureInitiationPressureGradient",
         "AttributionAuthority": "OSDU",
         "ID": "FractureInitiationPressureGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2077,7 +2077,7 @@
         "Code": "FracturePropagationPressureGradient",
         "AttributionAuthority": "OSDU",
         "ID": "FracturePropagationPressureGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2110,7 +2110,7 @@
         "Code": "FractureBreakdownGradient",
         "AttributionAuthority": "OSDU",
         "ID": "FractureBreakdownGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2143,7 +2143,7 @@
         "Code": "FractureClosureGradient",
         "AttributionAuthority": "OSDU",
         "ID": "FractureClosureGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2176,7 +2176,7 @@
         "Code": "AchievableFractureGradient",
         "AttributionAuthority": "OSDU",
         "ID": "AchievableFractureGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2209,7 +2209,7 @@
         "Code": "StrengthenedFractureGradient",
         "AttributionAuthority": "OSDU",
         "ID": "StrengthenedFractureGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2242,7 +2242,7 @@
         "Code": "ModeledFractureGradient",
         "AttributionAuthority": "OSDU",
         "ID": "ModeledFractureGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2275,7 +2275,7 @@
         "Code": "LeastPrincipleStressGradient",
         "AttributionAuthority": "OSDU",
         "ID": "LeastPrincipleStressGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2308,7 +2308,7 @@
         "Code": "IntermediatePrincipleStressGradient",
         "AttributionAuthority": "OSDU",
         "ID": "IntermediatePrincipleStressGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2341,7 +2341,7 @@
         "Code": "MaximumPrincipleStressGradient",
         "AttributionAuthority": "OSDU",
         "ID": "MaximumPrincipleStressGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2374,7 +2374,7 @@
         "Code": "MaxHorizontalStressGradient",
         "AttributionAuthority": "OSDU",
         "ID": "MaxHorizontalStressGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2407,7 +2407,7 @@
         "Code": "MinimumHorizontalStressGradient",
         "AttributionAuthority": "OSDU",
         "ID": "MinimumHorizontalStressGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2440,7 +2440,7 @@
         "Code": "VerticalStressGradient",
         "AttributionAuthority": "OSDU",
         "ID": "VerticalStressGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2473,7 +2473,7 @@
         "Code": "MeanStressGradient",
         "AttributionAuthority": "OSDU",
         "ID": "MeanStressGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2506,7 +2506,7 @@
         "Code": "OverburdenGradient",
         "AttributionAuthority": "OSDU",
         "ID": "OverburdenGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2539,7 +2539,7 @@
         "Code": "EffectiveStressGradient",
         "AttributionAuthority": "OSDU",
         "ID": "EffectiveStressGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2572,7 +2572,7 @@
         "Code": "NormalEffectiveStressGradient",
         "AttributionAuthority": "OSDU",
         "ID": "NormalEffectiveStressGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2605,7 +2605,7 @@
         "Code": "VerticalEffectiveStressGradient",
         "AttributionAuthority": "OSDU",
         "ID": "VerticalEffectiveStressGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2638,7 +2638,7 @@
         "Code": "MeanEffectiveStressGradient",
         "AttributionAuthority": "OSDU",
         "ID": "MeanEffectiveStressGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2671,7 +2671,7 @@
         "Code": "OverpressureGradient",
         "AttributionAuthority": "OSDU",
         "ID": "OverpressureGradient",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2704,7 +2704,7 @@
         "Code": "NormalCompactionTrendline",
         "AttributionAuthority": "OSDU",
         "ID": "NormalCompactionTrendline",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2737,7 +2737,7 @@
         "Code": "NormalCompactionTrendlineSonic",
         "AttributionAuthority": "OSDU",
         "ID": "NormalCompactionTrendlineSonic",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2770,7 +2770,7 @@
         "Code": "NormalCompactionTrendlineResistivity",
         "AttributionAuthority": "OSDU",
         "ID": "NormalCompactionTrendlineResistivity",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2803,7 +2803,7 @@
         "Code": "NormalCompactionTrendlineDensity",
         "AttributionAuthority": "OSDU",
         "ID": "NormalCompactionTrendlineDensity",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2836,7 +2836,7 @@
         "Code": "NormalCompactionTrendlineCorrectedDrillingExponent",
         "AttributionAuthority": "OSDU",
         "ID": "NormalCompactionTrendlineCorrectedDrillingExponent",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2869,7 +2869,7 @@
         "Code": "NormalCompactionTrendlineMechanicalSpecificEnergy",
         "AttributionAuthority": "OSDU",
         "ID": "NormalCompactionTrendlineMechanicalSpecificEnergy",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2902,7 +2902,7 @@
         "Code": "NormalCompactionTrendlineTotalPorosity",
         "AttributionAuthority": "OSDU",
         "ID": "NormalCompactionTrendlineTotalPorosity",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2935,7 +2935,7 @@
         "Code": "PoreFracWindow",
         "AttributionAuthority": "OSDU",
         "ID": "PoreFracWindow",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2968,7 +2968,7 @@
         "Code": "Margin",
         "AttributionAuthority": "OSDU",
         "ID": "Margin",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3001,7 +3001,7 @@
         "Code": "SafeDrillingMargin",
         "AttributionAuthority": "OSDU",
         "ID": "SafeDrillingMargin",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3034,7 +3034,7 @@
         "Code": "MPDBackPressure",
         "AttributionAuthority": "OSDU",
         "ID": "MPDBackPressure",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3067,7 +3067,7 @@
         "Code": "TemperatureBHA",
         "AttributionAuthority": "OSDU",
         "ID": "TemperatureBHA",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3100,7 +3100,7 @@
         "Code": "TemperatureAnnular",
         "AttributionAuthority": "OSDU",
         "ID": "TemperatureAnnular",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3133,7 +3133,7 @@
         "Code": "FormationTemperature",
         "AttributionAuthority": "OSDU",
         "ID": "FormationTemperature",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3166,7 +3166,7 @@
         "Code": "CorrectedTemperature",
         "AttributionAuthority": "OSDU",
         "ID": "CorrectedTemperature",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3199,7 +3199,7 @@
         "Code": "SedimentationRate",
         "AttributionAuthority": "OSDU",
         "ID": "SedimentationRate",
-        "Source": "Workbook Authoring/PPFGCurveFamily.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]

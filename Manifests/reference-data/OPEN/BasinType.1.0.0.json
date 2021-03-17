@@ -32,7 +32,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "ArcWrenchOceanContinent",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -66,7 +66,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "ArcWrenchOceanOcean",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -100,7 +100,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "ForearcOceanContinent",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -134,7 +134,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "ForearcOceanOcean",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -168,7 +168,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "ForearcPiggybackOceanContinent",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -202,7 +202,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "ForearcPiggybackOceanOcean",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -235,7 +235,7 @@
         "Code": "ForelandBasin",
         "AttributionAuthority": "PPDM Members",
         "ID": "ForelandBasin",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -269,7 +269,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "IntracratonicPostwrenchSag",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -303,7 +303,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "IntracratonicSag",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -337,7 +337,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "IntracratonicWrench",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -371,7 +371,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "IntramontaneWrenchContinentContinent",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -405,7 +405,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "LatePostorogenicExtensionContinentContinent",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -439,7 +439,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "PassiveMargin",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -473,7 +473,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "MassiveMarginInversion",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -507,7 +507,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "PeripheralForelandContinentContinent",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -540,7 +540,7 @@
         "Code": "Piggyback",
         "AttributionAuthority": "PPDM Members",
         "ID": "Piggyback",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -574,7 +574,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "PostriftSag",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -608,7 +608,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "PostriftSagInversion",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -642,7 +642,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "RetroarcExtensionalOceanContinent",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -676,7 +676,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "RetroarcExtensionalOceanContinentInversion",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -710,7 +710,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "RetroarcExtensionalOceanOcean",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -744,7 +744,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "RetroarcForelandOceanContinent",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -778,7 +778,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "RetroarcForelandOceanOcean",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -812,7 +812,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "RetroarcPostextensionalSagOceanContinent",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -846,7 +846,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "RetroarcPostextensionalSagOceanContinentInversion",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -880,7 +880,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "RetroarcPostextensionalSagOceanOcean",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -914,7 +914,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "Rift",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -948,7 +948,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "SynorogenicExtensionalContinentContinent",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -982,7 +982,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "TrappedOceanicCrustalSagContinentContinent",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1016,7 +1016,7 @@
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
         "ID": "WrenchOceanContinent",
-        "Source": "Workbook Authoring/BasinType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]

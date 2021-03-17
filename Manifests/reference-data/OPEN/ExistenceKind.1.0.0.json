@@ -27,7 +27,7 @@
         "AttributionAuthority": "OSDU",
         "Comment": "Proposed for Tubular (Well Delivery Schema)",
         "ID": "Prototype",
-        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -56,7 +56,7 @@
         "AttributionAuthority": "OSDU",
         "Comment": "Proposed for Tubular (Well Delivery Schema)",
         "ID": "Planned",
-        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -85,7 +85,7 @@
         "AttributionAuthority": "OSDU",
         "Comment": "Proposed for Tubular (Well Delivery Schema)",
         "ID": "Actual",
-        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -113,7 +113,7 @@
         "Code": "Proposed",
         "AttributionAuthority": "OSDU",
         "ID": "Proposed",
-        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -141,7 +141,7 @@
         "Code": "Inactive",
         "AttributionAuthority": "OSDU",
         "ID": "Inactive",
-        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -169,7 +169,7 @@
         "Code": "MarkedForDisposal",
         "AttributionAuthority": "OSDU",
         "ID": "MarkedForDisposal",
-        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -197,7 +197,7 @@
         "Code": "Predicted",
         "AttributionAuthority": "OSDU",
         "ID": "Predicted",
-        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -225,7 +225,7 @@
         "Code": "Simulated",
         "AttributionAuthority": "OSDU",
         "ID": "Simulated",
-        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]
