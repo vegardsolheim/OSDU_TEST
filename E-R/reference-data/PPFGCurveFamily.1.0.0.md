@@ -69,7 +69,7 @@ The PPFG Curve Family reflects the 'Detailed' Geological Physical Quantity Measu
 # Reference Values for PPFGCurveFamily.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|Description|Code|AttributionAuthority|

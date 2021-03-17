@@ -69,7 +69,7 @@ Used to describe the vertical measurement paths.
 # Reference Values for VerticalMeasurementPath.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|

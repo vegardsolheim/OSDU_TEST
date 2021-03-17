@@ -69,7 +69,7 @@ LogCurveFamily is the detailed Geological Physical Quantity Measured - such as n
 # Reference Values for LogCurveFamily.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|AttributionAuthority|AttributionRevision|

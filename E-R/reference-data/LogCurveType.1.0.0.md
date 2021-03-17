@@ -69,7 +69,7 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 # Reference Values for LogCurveType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|AliasNameTypeID|DefinitionOrganisationID|Description|Code|AttributionAuthority|AttributionRevision|

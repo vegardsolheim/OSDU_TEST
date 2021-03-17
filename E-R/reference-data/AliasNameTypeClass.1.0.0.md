@@ -69,7 +69,7 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
 # Reference Values for AliasNameTypeClass.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|ID|Description|Code|AttributionAuthority|

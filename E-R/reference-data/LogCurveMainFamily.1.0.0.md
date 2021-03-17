@@ -69,7 +69,7 @@ LogCurveMainFamily is the Geological Physical Quantity Measured - such as porosi
 # Reference Values for LogCurveMainFamily.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|AttributionRevision|

@@ -77,7 +77,7 @@ Status: Authoring
 |-----|-----|-----|-----|
 |Biostratigraphy|Core analysis category Biostratigraphy.|Biostratigraphy|-|
 |Cation Exchange Capacity - Ammonium Acetate|-|Mineralogy:CationExchangeCapacity-AmmoniumAcetate|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
-|Electric Log - Curve Data|-|Petrophysicw:ElectricLog-CurveData|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrophysics:|
+|Electric Log - Curve Data|-|Petrophysics:ElectricLog-CurveData|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrophysics:|
 |Electric Log - Petrophysical Evaluation|-|Petrophysics:ElectricLog-PetrophysicalEvaluation|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrophysics:|
 |Elemental analysis - EDS|-|Mineralogy:ElementalAnalysis-EDS|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
 |Geochemistry|Core analysis category Geochemistry.|Geochemistry|-|

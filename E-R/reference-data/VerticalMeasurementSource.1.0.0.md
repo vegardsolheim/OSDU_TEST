@@ -69,7 +69,7 @@ Used to describe the type of vertical measurement sources.
 # Reference Values for VerticalMeasurementSource.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|

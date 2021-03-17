@@ -69,7 +69,7 @@ A piece of printed or electronic material containing communication or evidence t
 # Reference Values for DocumentType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|

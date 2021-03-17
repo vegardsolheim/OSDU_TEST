@@ -289,7 +289,7 @@
     "DateOfCollection": "Example DateOfCollection",
     "SampleType": "namespace:reference-data--CoreSampleType:Barrel:",
     "TypeOfPlug": "namespace:reference-data--CorePlugType:RSWC:",
-    "orientation": "Example Orientation",
+    "Orientation": "Example Orientation",
     "LabTest": "Example LabTest",
     "MeasuredDiameter": 12345.6,
     "MeasuredLength": 12345.6,

@@ -69,7 +69,7 @@ A number to express the proximity of a measurement to the true value. (Adapted f
 # Reference Values for QuantitativeAccuracyBand.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|Description|Code|AttributionAuthority|

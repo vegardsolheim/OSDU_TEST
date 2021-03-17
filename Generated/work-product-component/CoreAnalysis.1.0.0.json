@@ -189,7 +189,7 @@
                 }
               ]
             },
-            "orientation": {
+            "Orientation": {
               "type": "string",
               "title": "Orientation",
               "description": "Describes the Orientation. Example: Horizontal or Vertical"

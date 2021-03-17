@@ -69,7 +69,7 @@ Used to describe the type of tubular component connections.
 # Reference Values for TubularComponentConnectionType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|

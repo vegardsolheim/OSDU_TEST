@@ -69,7 +69,7 @@ The mnemonic of the PPFG Curve is the value as received either from Raw Provider
 # Reference Values for PPFGCurveMnemonic.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|

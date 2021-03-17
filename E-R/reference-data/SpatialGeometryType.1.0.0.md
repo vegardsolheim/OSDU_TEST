@@ -69,7 +69,7 @@ Used to describe the type of spatial geometries.
 # Reference Values for SpatialGeometryType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|InactiveIndicator|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Action|Comment (COMPANY: insert comment)|
