@@ -94,6 +94,8 @@ A CoreSample, which may be representing an entire core, sub-samples, plugs, cutt
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | CoreSampleID | one |
+| referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | Measurements.FirstSampleId | many (as array) |
+| referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | Measurements.LastSampleId | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

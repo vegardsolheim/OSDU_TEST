@@ -92,8 +92,6 @@ Status: Authoring
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | SampleType | one |
-| referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | Measurements.FirstSampleId | many (as array) |
-| referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | Measurements.LastSampleId | many (as array) |
 | referred to by | [CoreSample.1.0.0](../master-data/CoreSample.1.0.0.md) | CoreSampleTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

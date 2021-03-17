@@ -1736,15 +1736,15 @@
       {
         "cardinality": "*",
         "name": "Measurements.FirstSampleId",
-        "targetEntity": "CoreSampleType",
-        "targetGroup": "reference-data",
+        "targetEntity": "CoreSample",
+        "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
         "name": "Measurements.LastSampleId",
-        "targetEntity": "CoreSampleType",
-        "targetGroup": "reference-data",
+        "targetEntity": "CoreSample",
+        "targetGroup": "master-data",
         "type": "relation"
       }
     ]

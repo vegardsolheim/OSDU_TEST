@@ -171,6 +171,8 @@ class "CoreAnalysis" <<work-product-component>>
    "CoreSample" --> "1" "CoreInterval" : "CoreIntervalID"
    "CoreSample" --> "1" "CoreSample" : "ParentCoreSampleID"
    "CoreAnalysis" --> "1" "Organisation" : "ServiceCompanyID"
+   "CoreAnalysis" --> "*" "CoreSample" : "Measurements.FirstSampleId"
+   "CoreAnalysis" --> "*" "CoreSample" : "Measurements.LastSampleId"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

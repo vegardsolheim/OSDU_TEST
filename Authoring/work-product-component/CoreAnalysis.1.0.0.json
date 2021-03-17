@@ -163,13 +163,13 @@
                 "type": "string",
                 "title": "FirstSampleId",
                 "description": "First collected Sample Id or Sample Number",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoreSampleType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-CoreSample:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "LastSampleId": {
                 "type": "string",
                 "title": "LastSampleId",
                 "description": "Last collected Sample Id or Sample Number",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoreSampleType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-CoreSample:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "Min": {
                 "type": "number",
