@@ -82,6 +82,7 @@ Warning: VelocityModeling: UOM_via_property reference not same level for "{}" "{
 Error in derived property definition: entity {entity}, derived property {SourcePropertyPath}. | The property, which is declared as the source, could not be found.
 Error in derived property, mismatching value types: entity {entity}, derived property {PropertyNameAndPath} | The derived property and the source property use different JSON types.  
 Error: {workbook}.xlsx:{ReferencedObjectName} is not in the list of worksheets: {SheetName1, SheetName2} | A nested schema fragment reference (via pseudo group-type "nested") could not be resolved. A worksheet with that name does not exist. 
+Error: {workbook}: additional properties in a "oneOf" schema fragment are not permitted. | Schema fragments with a `"oneOf"` array can only contain the alternative definitions and not additional properties.
 
 # Schema Composition Sequence
 ![Successful sequence diagram for the script](OsduSchemaComposer.png) 
