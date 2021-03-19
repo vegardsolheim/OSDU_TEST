@@ -190,6 +190,8 @@ class "SeismicHorizon" <<work-product-component>>
    "SeismicTraceData" --> "1" "Seismic3DInterpretationSet" : "Preferred3DInterpretationSetID"
    "SeismicTraceData" --> "1" "Seismic2DInterpretationSet" : "Preferred2DInterpretationSetID"
    "SeismicTraceData" --> "1" "UnitOfMeasure" : "TraceDomainUOM"
+   class "SeismicTraceSortOrder" <<reference-data>>
+   "SeismicTraceData" --> "1" "SeismicTraceSortOrder" : "SortOrderID"
    "SeismicHorizon" --> "1" "SeismicBinGrid" : "BinGridID"
    "SeismicHorizon" --> "*" "SeismicLineGeometry" : "SeismicLineGeometryIDs"
 }
