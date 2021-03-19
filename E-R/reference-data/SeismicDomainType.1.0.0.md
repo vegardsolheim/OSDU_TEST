@@ -89,6 +89,7 @@ Status: Published
 | referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | SeismicDomainTypeID | one |
 | referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicDomainTypeID | one |
 | referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | SeismicDomainTypeID | one |
+| referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SeismicDomainTypeID | one |
 | referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | SeismicDomainTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

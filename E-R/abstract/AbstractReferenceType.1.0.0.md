@@ -125,6 +125,7 @@ Generic reference object containing the universal properties of reference data, 
 | included by | [SeismicProcessingStageType.1.0.0](../reference-data/SeismicProcessingStageType.1.0.0.md) | allOf | one |
 | included by | [SeismicStackingType.1.0.0](../reference-data/SeismicStackingType.1.0.0.md) | allOf | one |
 | included by | [SeismicTraceDataDimensionalityType.1.0.0](../reference-data/SeismicTraceDataDimensionalityType.1.0.0.md) | allOf | one |
+| included by | [SeismicTraceSortOrder.1.0.0](../reference-data/SeismicTraceSortOrder.1.0.0.md) | allOf | one |
 | included by | [SeismicWaveType.1.0.0](../reference-data/SeismicWaveType.1.0.0.md) | allOf | one |
 | included by | [SpatialGeometryType.1.0.0](../reference-data/SpatialGeometryType.1.0.0.md) | allOf | one |
 | included by | [SpatialParameterType.1.0.0](../reference-data/SpatialParameterType.1.0.0.md) | allOf | one |

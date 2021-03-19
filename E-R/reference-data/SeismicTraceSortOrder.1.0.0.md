@@ -65,6 +65,15 @@ The types of sorting orders for pre-stack seismic datasets. It describes the tra
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# SeismicTraceSortOrder.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SortOrderID | one |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram SeismicTraceSortOrder
  

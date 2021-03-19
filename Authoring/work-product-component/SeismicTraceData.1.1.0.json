@@ -370,13 +370,13 @@
                 "type": "number",
                 "title": "Minimum Length",
                 "description": "The minimum length value.",
-                "x-osdu-frame-of-reference": "UOM:plane angle"
+                "x-osdu-frame-of-reference": "UOM:length"
               },
               "Maximum": {
                 "type": "number",
                 "title": "Maximum Length",
                 "description": "The maximum length value.",
-                "x-osdu-frame-of-reference": "UOM:plane angle"
+                "x-osdu-frame-of-reference": "UOM:length"
               }
             }
           }

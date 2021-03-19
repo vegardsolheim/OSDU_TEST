@@ -104,6 +104,7 @@ Status: Published
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | ProcessingParameters.ProcessingParameterTypeID | many (as array) |
+| referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | ProcessingParameters.ProcessingParameterTypeID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

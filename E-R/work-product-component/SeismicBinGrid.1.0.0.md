@@ -150,6 +150,7 @@ A representation of the surface positions for each subsurface node in a set of p
 | referred to by | [Seismic3DInterpretationSet.1.0.0](../master-data/Seismic3DInterpretationSet.1.0.0.md) | SeismicBinGridID | one |
 | referred to by | [SeismicHorizon.1.0.0](SeismicHorizon.1.0.0.md) | BinGridID | one |
 | referred to by | [SeismicTraceData.1.0.0](SeismicTraceData.1.0.0.md) | BinGridID | one |
+| referred to by | [SeismicTraceData.1.1.0](SeismicTraceData.1.1.0.md) | BinGridID | one |
 | referred to by | [VelocityModeling.1.0.0](VelocityModeling.1.0.0.md) | BinGridID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

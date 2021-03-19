@@ -53,7 +53,9 @@
         "RangeAmplitudeMax",
         "RangeAmplitudeMin",
         "StackOffsetRangeMax",
-        "StackOffsetRangeMin"
+        "StackOffsetRangeMin",
+        "StackOffsetRanges[].Minimum",
+        "StackOffsetRanges[].Maximum"
       ]
     },
     {
@@ -69,9 +71,7 @@
         "StackAngleRanges[].Minimum",
         "StackAngleRanges[].Maximum",
         "StackAzimuthRanges[].Minimum",
-        "StackAzimuthRanges[].Maximum",
-        "StackOffsetRanges[].Minimum",
-        "StackOffsetRanges[].Maximum"
+        "StackAzimuthRanges[].Maximum"
       ]
     }
   ],
