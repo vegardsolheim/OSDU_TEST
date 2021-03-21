@@ -52,14 +52,14 @@
         "CableSpacingDistance",
         "MinOffsetDistance",
         "MaxOffsetDistance",
-        "SourceConfigurations[].CableLength",
-        "SourceConfigurations[].CableSpacingDistance",
-        "SourceConfigurations[].Cable Depth",
-        "SourceConfigurations[].ReceiverSpacingInterval",
-        "SourceConfigurations[].ReceiverGroupSpacingInterval",
-        "ReceiverConfigurations[].ShotpointIncrementDistance",
-        "ReceiverConfigurations[].SourceArraySeparationDistance",
-        "ReceiverConfigurations[].SourceArrayDepth"
+        "SourceConfigurations[].ShotpointIncrementDistance",
+        "SourceConfigurations[].SourceArraySeparationDistance",
+        "SourceConfigurations[].SourceArrayDepth",
+        "ReceiverConfigurations[].CableLength",
+        "ReceiverConfigurations[].CableSpacingDistance",
+        "ReceiverConfigurations[].CableDepth",
+        "ReceiverConfigurations[].ReceiverSpacingInterval",
+        "ReceiverConfigurations[].ReceiverGroupSpacingInterval"
       ]
     },
     {
@@ -69,7 +69,8 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:s:",
       "propertyNames": [
         "SampleInterval",
-        "RecordLength"
+        "RecordLength",
+        "SourceConfigurations[].SourceArraySweepLength"
       ]
     },
     {
@@ -248,7 +249,7 @@
       }
     ],
     "SeismicGeometryTypeID": "namespace:reference-data--SeismicGeometryType:Borehole:",
-    "AcquisitionTypeID": "namespace:reference-data--SeismicAcquisitionType:SomeUniqueSeismicAcquisitionTypeID:",
+    "AcquisitionTypeID": "namespace:reference-data--SeismicAcquisitionType:Conventional:",
     "OperatingEnvironmentID": "namespace:reference-data--OperatingEnvironment:Onshore:",
     "AreaCalculated": 12345.6,
     "AreaNominal": 12345.6,
@@ -270,28 +271,30 @@
     ],
     "SourceConfigurations": [
       {
-        "Vessel Name": "Example Vessel Name",
-        "CableCount": 2,
-        "CableLength": 12345.6,
-        "CableSpacingDistance": 12345.6,
-        "Cable Depth": 12345.6,
-        "ReceiverCount": 2,
-        "ReceiverSpacingInterval": 12345.6,
-        "ReceiverGroupSpacingInterval": 12345.6,
-        "Remarks": "Example Remarks"
-      }
-    ],
-    "ReceiverConfigurations": [
-      {
-        "Vessel Name": "Example Vessel Name",
+        "VesselName": "Example Vessel Name",
         "ShotpointIncrementDistance": 12345.6,
-        "EnergySourceTypeID": "Example EnergySourceTypeID",
+        "EnergySourceTypeID": "namespace:reference-data--SeismicEnergySourceType:Airgun:",
         "SourceArrayCount": 2,
         "SourceArraySeparationDistance": 12345.6,
         "SourceArrayDepth": 12345.6,
         "SourceArrayVolume": 12345.6,
         "SourceArraySweepFreqMin": 12345.6,
-        "SourceArraySweepFreqMax": 12345.6
+        "SourceArraySweepFreqMax": 12345.6,
+        "SourceArraySweepLength": 12345.6,
+        "Remarks": "Example Remarks"
+      }
+    ],
+    "ReceiverConfigurations": [
+      {
+        "VesselName": "Example Vessel Name",
+        "CableCount": 2,
+        "CableLength": 12345.6,
+        "CableSpacingDistance": 12345.6,
+        "CableDepth": 12345.6,
+        "ReceiverCount": 2,
+        "ReceiverSpacingInterval": 12345.6,
+        "ReceiverGroupSpacingInterval": 12345.6,
+        "Remarks": "Example Remarks"
       }
     ],
     "ExtensionProperties": {}

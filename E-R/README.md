@@ -160,6 +160,7 @@
 * [SeismicEnergySourceType.1.0.0](reference-data/SeismicEnergySourceType.1.0.0.md)
 * [SeismicFaultType.1.0.0](reference-data/SeismicFaultType.1.0.0.md)
 * [SeismicFilteringType.1.0.0](reference-data/SeismicFilteringType.1.0.0.md)
+* [SeismicGatherType.1.0.0](reference-data/SeismicGatherType.1.0.0.md)
 * [SeismicGeometryType.1.0.0](reference-data/SeismicGeometryType.1.0.0.md)
 * [SeismicHorizonType.1.0.0](reference-data/SeismicHorizonType.1.0.0.md)
 * [SeismicMigrationType.1.0.0](reference-data/SeismicMigrationType.1.0.0.md)

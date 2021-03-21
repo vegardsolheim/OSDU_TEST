@@ -112,12 +112,14 @@ Generic reference object containing the universal properties of reference data, 
 | included by | [ResourceSecurityClassification.1.0.0](../reference-data/ResourceSecurityClassification.1.0.0.md) | allOf | one |
 | included by | [SchemaFormatType.1.0.0](../reference-data/SchemaFormatType.1.0.0.md) | allOf | one |
 | included by | [SectionType.1.0.0](../reference-data/SectionType.1.0.0.md) | allOf | one |
+| included by | [SeismicAcquisitionType.1.0.0](../reference-data/SeismicAcquisitionType.1.0.0.md) | allOf | one |
 | included by | [SeismicAttributeType.1.0.0](../reference-data/SeismicAttributeType.1.0.0.md) | allOf | one |
 | included by | [SeismicBinGridType.1.0.0](../reference-data/SeismicBinGridType.1.0.0.md) | allOf | one |
 | included by | [SeismicDomainType.1.0.0](../reference-data/SeismicDomainType.1.0.0.md) | allOf | one |
 | included by | [SeismicEnergySourceType.1.0.0](../reference-data/SeismicEnergySourceType.1.0.0.md) | allOf | one |
 | included by | [SeismicFaultType.1.0.0](../reference-data/SeismicFaultType.1.0.0.md) | allOf | one |
 | included by | [SeismicFilteringType.1.0.0](../reference-data/SeismicFilteringType.1.0.0.md) | allOf | one |
+| included by | [SeismicGatherType.1.0.0](../reference-data/SeismicGatherType.1.0.0.md) | allOf | one |
 | included by | [SeismicGeometryType.1.0.0](../reference-data/SeismicGeometryType.1.0.0.md) | allOf | one |
 | included by | [SeismicHorizonType.1.0.0](../reference-data/SeismicHorizonType.1.0.0.md) | allOf | one |
 | included by | [SeismicMigrationType.1.0.0](../reference-data/SeismicMigrationType.1.0.0.md) | allOf | one |

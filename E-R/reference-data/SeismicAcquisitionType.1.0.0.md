@@ -66,11 +66,36 @@ The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for SeismicAcquisitionType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Code|
+|-----|-----|
+|Conventional|Conventional|
+|Multi-Azimuth|MultiAzimuth|
+|Wide Azimuth|WideAzimuth|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # SeismicAcquisitionType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | referred to by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | AcquisitionTypeID | one |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram SeismicAcquisitionType
+ 
+![SeismicAcquisitionType.1.0.0](../_diagrams/reference-data/SeismicAcquisitionType.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

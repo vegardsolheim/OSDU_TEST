@@ -383,9 +383,15 @@
         },
         "SortOrderID": {
           "type": "string",
-          "title": "Sort Order",
+          "title": "Sort Order ID",
           "description": "Pre-stack: Defines the sorting order of the trace data as stored in the file(s).",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SeismicTraceSortOrder:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "GatherTypeID": {
+          "type": "string",
+          "title": "Gather Type ID",
+          "description": "Pre-stack: the type of gathers in this dataset.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SeismicGatherType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }

@@ -66,6 +66,22 @@ The types of sorting orders for pre-stack seismic datasets. It describes the tra
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for SeismicTraceSortOrder.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Code|
+|-----|-----|
+|CMP/Offset/Azimuth|CMP.Offset.Azimuth|
+|CMP/Offset|CMP.Offset|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # SeismicTraceSortOrder.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
