@@ -1,0 +1,83 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicAcquisitionType:Conventional",
+      "kind": "osdu:wks:reference-data--SeismicAcquisitionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Conventional",
+        "Code": "Conventional",
+        "ID": "Conventional",
+        "Source": "Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 2893ae96."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicAcquisitionType:WideAzimuth",
+      "kind": "osdu:wks:reference-data--SeismicAcquisitionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wide Azimuth",
+        "Code": "WideAzimuth",
+        "ID": "WideAzimuth",
+        "Source": "Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 2893ae96."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicAcquisitionType:MultiAzimuth",
+      "kind": "osdu:wks:reference-data--SeismicAcquisitionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Multi-Azimuth",
+        "Code": "MultiAzimuth",
+        "ID": "MultiAzimuth",
+        "Source": "Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 2893ae96."
+      }
+    }
+  ]
+}

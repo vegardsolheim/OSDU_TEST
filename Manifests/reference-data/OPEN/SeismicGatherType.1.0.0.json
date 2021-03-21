@@ -1,0 +1,109 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicGatherType:Offset",
+      "kind": "osdu:wks:reference-data--SeismicGatherType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Offset",
+        "Code": "Offset",
+        "ID": "Offset",
+        "Source": "Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 2893ae96."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicGatherType:Angle",
+      "kind": "osdu:wks:reference-data--SeismicGatherType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Angle",
+        "Code": "Angle",
+        "ID": "Angle",
+        "Source": "Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 2893ae96."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicGatherType:Offset.Azimuth",
+      "kind": "osdu:wks:reference-data--SeismicGatherType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Offset/Azimuth",
+        "Code": "Offset.Azimuth",
+        "ID": "Offset.Azimuth",
+        "Source": "Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 2893ae96."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicGatherType:Angle.Azimuth",
+      "kind": "osdu:wks:reference-data--SeismicGatherType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Angle/Azimuth",
+        "Code": "Angle.Azimuth",
+        "ID": "Angle.Azimuth",
+        "Source": "Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 2893ae96."
+      }
+    }
+  ]
+}
