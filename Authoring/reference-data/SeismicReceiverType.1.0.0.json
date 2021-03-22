@@ -1,8 +1,8 @@
 {
   "x-osdu-review-status": "Pending",
-  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
-    "SomeAuthority"
+    "OSDU"
   ],
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/SeismicReceiverType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
