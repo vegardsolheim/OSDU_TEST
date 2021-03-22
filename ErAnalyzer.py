@@ -84,8 +84,9 @@ class ErAnalyzer(object):
 
     @staticmethod
     def __generate_plant_uml_png():
-        command = 'java -jar plantuml.jar -DPLANTUML_LIMIT_SIZE=8192 "{}/{}/*/*.puml"'.format(Constants.ER_FOLDER[0],
-                                                                                              Constants.DIAGRAMS_FOLDER)
+        j_path = os.path.join('_jar', 'plantuml.jar')
+        command = 'java -jar {} -DPLANTUML_LIMIT_SIZE=8192 "{}/{}/*/*.puml"'.format(j_path, Constants.ER_FOLDER[0],
+                                                                                    Constants.DIAGRAMS_FOLDER)
         print('Creating image files with command {}'.format(command))
         result = []
         process = subprocess.Popen(command,
@@ -94,12 +95,12 @@ class ErAnalyzer(object):
                                    stderr=subprocess.PIPE)
         errcode = process.returncode
         for line in process.stderr:
-            sys.stdout.write(line)
+            sys.stdout.write(line.decode('utf-8'))
             errcode = 'Something went wrong'
         sys.stdout.flush()
         for line in process.stdout:
-            sys.stdout.write(line)
-            result.append(line)
+            sys.stdout.write(line.decode('utf-8'))
+            result.append(line.decode('utf-8'))
         sys.stdout.flush()
 
         if errcode is not None:
@@ -423,7 +424,7 @@ class ReferenceValueWorkbookReader(object):
                 ref_records.append(self.COL_SEP + self.COL_SEP.join(elements) + self.COL_SEP)
                 n += 1
                 if n > 100:
-                    last = '\n**_This reference value type contains more than 100 entries and is therefore '\
+                    last = '\n**_This reference value type contains more than 100 entries and is therefore ' \
                            'truncated. See the reference-values repository for the complete list._**\n'
                     break
             lines.extend(sorted(ref_records))
@@ -463,7 +464,7 @@ class SupportedFormatsReport(object):
 
     def __init__(self):
         self.generated = sorted(Utility.find_files(self.GENERATED_WPC, Constants.SCHEMA_ROOT))
-        self.report_path =  self.SUPPORTED_FORMATS_REPORT_PATH
+        self.report_path = self.SUPPORTED_FORMATS_REPORT_PATH
         self.lines = ['# Supported Bulk Standards']
         self.__link_to_overview_md()
         self.lines.extend([
