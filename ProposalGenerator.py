@@ -575,7 +575,7 @@ class OsduTemplate(object):
 
     def __set_property_validations(self, ws: WS.Worksheet):
         col = self.__look_up_record_column_no('Type')
-        nr = 20
+        nr = 2 * self.ADDITIONAL_EMPTY_ROWS  # to be safe
         sr = 4
         ws.data_validation(sr, col, sr + nr, col, {'validate': 'list',
                                                    'input_title': 'Select a Property Type:',
