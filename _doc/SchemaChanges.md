@@ -48,7 +48,7 @@ Explicitly not permitted is changing
 It is permitted to declare existing properties as deprecated, preferable with 
 instructions how to migrate from the previous to the next version. The documentation 
 will automatically mark properties with ~~strike-through~~ if the description starts 
-with `"Deprecated: "`.
+with `"DEPRECATED: "`.
     
 ## Permitted Changes for MAJOR Version Increments
 
