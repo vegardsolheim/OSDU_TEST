@@ -4464,6 +4464,13 @@
         "targetEntity": "SeismicEnergySourceType",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ReceiverConfigurations.ReceiverTypeID",
+        "targetEntity": "SeismicReceiverType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },
@@ -5036,6 +5043,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--SeismicProcessingStageType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "SeismicReceiverType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SeismicReceiverType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SeismicReceiverType:1.0.0",
     "relations": [
       {
         "cardinality": "1",

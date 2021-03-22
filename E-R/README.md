@@ -166,6 +166,7 @@
 * [SeismicMigrationType.1.0.0](reference-data/SeismicMigrationType.1.0.0.md)
 * [SeismicPickingType.1.0.0](reference-data/SeismicPickingType.1.0.0.md)
 * [SeismicProcessingStageType.1.0.0](reference-data/SeismicProcessingStageType.1.0.0.md)
+* [SeismicReceiverType.1.0.0](reference-data/SeismicReceiverType.1.0.0.md)
 * [SeismicStackingType.1.0.0](reference-data/SeismicStackingType.1.0.0.md)
 * [SeismicTraceDataDimensionalityType.1.0.0](reference-data/SeismicTraceDataDimensionalityType.1.0.0.md)
 * [SeismicTraceSortOrder.1.0.0](reference-data/SeismicTraceSortOrder.1.0.0.md)

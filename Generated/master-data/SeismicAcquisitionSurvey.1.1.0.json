@@ -148,12 +148,12 @@
             },
             "ShotpointIncrementDistance": {
               "type": "number",
-              "description": "Deprecated: Use SourceConfigurations[].ShotpointIncrementDistance.  Horizontal distance between shotpoint locations",
+              "description": "Deprecated: Use SourceConfigurations[].ShotpointSpacing.  Horizontal distance between shotpoint locations.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "EnergySourceTypeID": {
               "type": "string",
-              "description": "Deprecated: Use SourceConfigurations[].EnergySourceTypeID.Seismic Source type. E.g.: Airgun, Vibroseis, Dynamite,Watergun",
+              "description": "Deprecated: Use SourceConfigurations[].EnergySourceTypeID.Seismic Source type. E.g.: Airgun, Vibroseis, Dynamite, Watergun.",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SeismicEnergySourceType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -164,21 +164,21 @@
             },
             "SourceArrayCount": {
               "type": "integer",
-              "description": "Deprecated: Use SourceConfigurations[].SourceArrayCount. Number of energy sources"
+              "description": "Deprecated: Use SourceConfigurations[].SourceArrayCount. Number of energy sources."
             },
             "SourceArraySeparationDistance": {
               "type": "number",
-              "description": "Deprecated: Use SourceConfigurations[].SourceArraySeparationDistance. Distance between energy Sources",
+              "description": "Deprecated: Use SourceConfigurations[].SourceArraySpacing. Distance between energy Sources.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "SampleInterval": {
               "type": "number",
-              "description": "Vertical sampling interval of data at time of acquisition",
+              "description": "Vertical sampling interval of data at time of acquisition.",
               "x-osdu-frame-of-reference": "UOM:time"
             },
             "RecordLength": {
               "type": "number",
-              "description": "Length of record at time of acquisition",
+              "description": "Length of record at time of acquisition.",
               "x-osdu-frame-of-reference": "UOM:time"
             },
             "ShootingAzimuthAngle": {
@@ -188,31 +188,31 @@
             },
             "CableCount": {
               "type": "integer",
-              "description": "Deprecated: Use ReceiverConfigurations[].CableCount. Number of receiver arrays (lines)"
+              "description": "Deprecated: Use ReceiverConfigurations[].CableCount. Number of receiver arrays (lines)."
             },
             "CableLength": {
               "type": "number",
-              "description": "Deprecated: Use ReceiverConfigurations[].CableLength. Total length of receiver array",
+              "description": "Deprecated: Use ReceiverConfigurations[].CableLength. Total length of receiver array.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "CableSpacingDistance": {
               "type": "number",
-              "description": "Deprecated: Use ReceiverConfigurations[].CableSpacingDistance. Horizontal distance between receiver arrays",
+              "description": "Deprecated: Use ReceiverConfigurations[].CableSpacing. Horizontal distance between receiver arrays.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "MinOffsetDistance": {
               "type": "number",
-              "description": "Horizontal distance between source and first receiver",
+              "description": "Horizontal distance between source and first receiver.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "MaxOffsetDistance": {
               "type": "number",
-              "description": "Horizontal distance between source and last receiver",
+              "description": "Horizontal distance between source and last receiver.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "FoldCount": {
               "type": "integer",
-              "description": "The number of times a point in the subsurface is sampled.  It measures of the redundancy of common midpoint seismic data"
+              "description": "The number of times a point in the subsurface is sampled.  It measures of the redundancy of common midpoint seismic data."
             },
             "VesselNames": {
               "type": "array",
@@ -234,7 +234,7 @@
                     "title": "Vessel Name",
                     "description": "Name of the source vessel (may be the same as the receiver)."
                   },
-                  "ShotpointIncrementDistance": {
+                  "ShotpointSpacing": {
                     "type": "number",
                     "title": "Shotpoint Spacing",
                     "description": "Horizontal distance between shotpoint locations.",
@@ -257,7 +257,7 @@
                     "title": "Source Array Count",
                     "description": "Number of energy sources."
                   },
-                  "SourceArraySeparationDistance": {
+                  "SourceArraySpacing": {
                     "type": "number",
                     "title": "Source Array Spacing",
                     "description": "Distance between energy sources.",
@@ -272,17 +272,20 @@
                   "SourceArrayVolume": {
                     "type": "number",
                     "title": "Source Array Volume",
-                    "description": "Volume of the energy source."
+                    "description": "Volume of the energy source.",
+                    "x-osdu-frame-of-reference": "UOM:volume"
                   },
                   "SourceArraySweepFreqMin": {
                     "type": "number",
                     "title": "Source Array Sweep Frequency Minimum",
-                    "description": "Minimum frequency of the vibroseis source."
+                    "description": "Minimum frequency of the vibroseis source.",
+                    "x-osdu-frame-of-reference": "UOM:frequency"
                   },
                   "SourceArraySweepFreqMax": {
                     "type": "number",
                     "title": "Source Array Sweep Frequency Maximum",
-                    "description": "Maximum frequency of the vibroseis source."
+                    "description": "Maximum frequency of the vibroseis source.",
+                    "x-osdu-frame-of-reference": "UOM:frequency"
                   },
                   "SourceArraySweepLength": {
                     "type": "number",
@@ -322,7 +325,7 @@
                     "description": "Total length of receiver array.",
                     "x-osdu-frame-of-reference": "UOM:length"
                   },
-                  "CableSpacingDistance": {
+                  "CableSpacing": {
                     "type": "number",
                     "title": "Cable Spacing",
                     "description": "Horizontal distance between receiver arrays.",
@@ -333,6 +336,18 @@
                     "title": "Cable Depth",
                     "description": "Marine seismic cable towing depth below sea surface  (Positive Down).",
                     "x-osdu-frame-of-reference": "UOM:length"
+                  },
+                  "ReceiverTypeID": {
+                    "type": "string",
+                    "title": "Receiver Type ID",
+                    "description": "The type of receivers, e.g. geophones, streamers, ocean bottom seismometers.",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SeismicReceiverType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "SeismicReceiverType"
+                      }
+                    ]
                   },
                   "ReceiverCount": {
                     "type": "integer",
@@ -345,7 +360,7 @@
                     "description": "Distance between receivers on same cable.",
                     "x-osdu-frame-of-reference": "UOM:length"
                   },
-                  "ReceiverGroupSpacingInterval": {
+                  "ReceiverGroupSpacing": {
                     "type": "number",
                     "title": "Receiver Group Spacing",
                     "description": "Distance between receiver groups on the same cable.",

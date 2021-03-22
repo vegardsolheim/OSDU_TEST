@@ -52,14 +52,16 @@
         "CableSpacingDistance",
         "MinOffsetDistance",
         "MaxOffsetDistance",
-        "SourceConfigurations[].ShotpointIncrementDistance",
-        "SourceConfigurations[].SourceArraySeparationDistance",
+        "SourceConfigurations[].ShotpointSpacing",
+        "SourceConfigurations[].SourceArraySpacing",
         "SourceConfigurations[].SourceArrayDepth",
+        "SourceConfigurations[].SourceArraySweepFreqMin",
+        "SourceConfigurations[].SourceArraySweepFreqMax",
         "ReceiverConfigurations[].CableLength",
-        "ReceiverConfigurations[].CableSpacingDistance",
+        "ReceiverConfigurations[].CableSpacing",
         "ReceiverConfigurations[].CableDepth",
         "ReceiverConfigurations[].ReceiverSpacingInterval",
-        "ReceiverConfigurations[].ReceiverGroupSpacingInterval"
+        "ReceiverConfigurations[].ReceiverGroupSpacing"
       ]
     },
     {
@@ -80,6 +82,15 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad:",
       "propertyNames": [
         "ShootingAzimuthAngle"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "bbl",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.158987294928,\"c\":1.0,\"d\":0.0},\"symbol\":\"bbl\",\"baseMeasurement\":{\"ancestry\":\"L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:bbl:",
+      "propertyNames": [
+        "SourceConfigurations[].SourceArrayVolume"
       ]
     }
   ],
@@ -272,10 +283,10 @@
     "SourceConfigurations": [
       {
         "VesselName": "Example Vessel Name",
-        "ShotpointIncrementDistance": 12345.6,
+        "ShotpointSpacing": 12345.6,
         "EnergySourceTypeID": "namespace:reference-data--SeismicEnergySourceType:Airgun:",
         "SourceArrayCount": 2,
-        "SourceArraySeparationDistance": 12345.6,
+        "SourceArraySpacing": 12345.6,
         "SourceArrayDepth": 12345.6,
         "SourceArrayVolume": 12345.6,
         "SourceArraySweepFreqMin": 12345.6,
@@ -289,11 +300,12 @@
         "VesselName": "Example Vessel Name",
         "CableCount": 2,
         "CableLength": 12345.6,
-        "CableSpacingDistance": 12345.6,
+        "CableSpacing": 12345.6,
         "CableDepth": 12345.6,
+        "ReceiverTypeID": "namespace:reference-data--SeismicReceiverType:SomeUniqueSeismicReceiverTypeID:",
         "ReceiverCount": 2,
         "ReceiverSpacingInterval": 12345.6,
-        "ReceiverGroupSpacingInterval": 12345.6,
+        "ReceiverGroupSpacing": 12345.6,
         "Remarks": "Example Remarks"
       }
     ],
