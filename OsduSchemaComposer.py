@@ -4,6 +4,8 @@ import copy
 import fnmatch
 import argparse
 import uuid
+import sys
+import subprocess
 import re
 import pathlib
 import openpyxl
@@ -1310,6 +1312,73 @@ class ProposalRecord(object):
         return False, None
 
 
+class SemanticVersionComparison(object):
+
+    def __init__(self, older_file: str, young_file: str):
+        self.older_entity, self.older_versions, self.older_versions_s = self.__splitter(os.path.basename(older_file))
+        self.young_entity, self.young_versions, self.young_versions_s = self.__splitter(os.path.basename(young_file))
+
+    def is_versioned(self):
+        return self.older_entity == self.young_entity
+
+    def report_context(self) -> str:
+        return '{}.{} -> {}'.format(self.older_entity, '.'.join(self.older_versions_s), '.'.join(self.young_versions_s))
+
+    @staticmethod
+    def __splitter(file_name: str) -> Tuple[str, list, list]:
+        parts = file_name.split('.')
+        if len(parts) < 5:
+            return '', [0, 0, 0], ['0', '0', '0']
+        versions = list()
+        versions_s = list()
+        for i in range(-4, -1):
+            versions_s.append(parts[i])
+            versions.append(int(parts[i]))
+        entity_name = '.'.join(parts[0:-4])
+        return entity_name, versions, versions_s
+
+
+class BreakingChangeDetection(object):
+
+    def __init__(self):
+        self.files = sorted(Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT))
+        self.__check_all()
+
+    def __check_all(self):
+        older = ''
+        for file in self.files:
+            comparer = SemanticVersionComparison(older, file)
+            if older != '' and comparer.is_versioned():
+                errors = self.__execute_comparison(older, file)
+                if len(errors) > 0:
+                    Logger.log_error_or_warning('Error: breaking change: {}'.format(comparer.report_context()))
+                    Logger.log_error_or_warning('\n'.join(errors))
+            older = file
+
+    @staticmethod
+    def __execute_comparison(older: str, young: str) -> list:
+        j_path = os.path.join('_jar', 'schema-validator.jar')
+        command = 'java -jar {} -p "{}" -c "{}"'.format(j_path, older, young)
+        # print('Checking breaking changes {}'.format(command))
+        result = []
+        process = subprocess.Popen(command,
+                                   shell=True,
+                                   stdout=subprocess.PIPE,
+                                   stderr=subprocess.PIPE)
+        for line in process.stderr:
+            sys.stdout.write(line.decode('utf-8'))
+            print('Something went seriously wrong')
+            exit(-1)
+        sys.stdout.flush()
+        for line in process.stdout:
+            response = line.decode('utf-8')
+            if not response.startswith('Success'):
+                sys.stdout.write(line.decode('utf-8'))
+                result.append(line.decode('utf-8'))
+        sys.stdout.flush()
+        return result
+
+
 class DerivedPropertiesAndRelationships(object):
     TARGET_PROPERTY = 'TargetPropertyName'
     EXPECTED_TYPE = 'ExpectedType'
@@ -1430,6 +1499,7 @@ class OsduSchemaComposer(object):
             print('{} {}'.format(status, Utility.get_relative_path(target)))
         self.__save_dependencies()
         self.__save_type_repo()
+        BreakingChangeDetection()
         Logger.report()
         self.spell.export()
 
