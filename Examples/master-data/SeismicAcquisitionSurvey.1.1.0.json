@@ -288,7 +288,7 @@
         "CableLength": 12345.6,
         "CableSpacing": 12345.6,
         "CableDepth": 12345.6,
-        "ReceiverTypeID": "namespace:reference-data--SeismicReceiverType:SomeUniqueSeismicReceiverTypeID:",
+        "ReceiverTypeID": "namespace:reference-data--SeismicReceiverType:MarineStreamer:",
         "ReceiverCount": 2,
         "ReceiverSpacingInterval": 12345.6,
         "ReceiverGroupSpacing": 12345.6,
