@@ -64,6 +64,9 @@ class ProposalGenerator(object):
         parser.add_argument('-g', type=str,
                             help='The group type or folder to create the new proposal for.',
                             default=None)
+        parser.add_argument('-v', type=str,
+                            help='The semantic version number for the new proposal; default "1.0.0".',
+                            default=None)
         parser.add_argument('-overwrite', action='store_true',
                             help='Overwrite the proposal file; default: fail on overwrite.',
                             default=False)
@@ -78,13 +81,14 @@ class ProposalGenerator(object):
         self.wb = None
         self.sheets = dict()
         self.nested_sheet_template = None
+        self.sem_version = arguments.v
 
         if isinstance(arguments.e, str):
             source = Utility.get_generated_path(arguments.e, False)
             if source is not None and os.path.isfile(source):
                 self.workbook_path = source
                 self.generated = Utility.load_json(source)
-                print('Generating proposal for {}.'.format(arguments.e))
+                print('Generating proposal based on {}.'.format(arguments.e))
                 self.__generate(source)
             elif arguments.g in self.GROUP_TYPES:
                 js = Utility.make_json_extension(arguments.e)
@@ -342,6 +346,7 @@ class ProposalGenerator(object):
         result[self.REC_CON] = constant
 
     def __create_workbook_path_and_check(self, source: str) -> str:
+        source = self.__adjust_sem_version_number_in_path(source)
         entity = os.path.basename(source).replace(Constants.JSON_EXTENSION, Constants.EXCEL_EXTENSION)
         folder = os.path.basename(os.path.dirname(source))
         wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, folder, entity)
@@ -376,8 +381,8 @@ class ProposalGenerator(object):
 
     def __extract_entity_properties(self) -> dict:
         result = dict()
-        kind = self.generated.get(Constants.X_SCHEMA_SOURCE, 'ns:wks:<Group Type>/NoObjectName:NoVersion')
-        result[self.HDR_VER] = kind.split(':')[-1]
+        kind = self.generated.get(Constants.X_SCHEMA_SOURCE, 'ns:wks:<Group Type>--NoObjectName:NoVersion')
+        result[self.HDR_VER] = self.__get_sem_version_number(kind)
         result[self.HDR_NAM] = kind.split(':')[-2].split(Constants.SEPARATOR_UNESCAPED)[-1]
         result[self.HDR_TIT] = self.generated.get(Constants.TITLE, 'No Title')
         result[self.HDR_DSC] = self.generated.get(Constants.DESCRIPTION, 'No Description')
@@ -398,6 +403,32 @@ class ProposalGenerator(object):
                 elif 'AbstractFacility' in d_ref:
                     result[self.HDR_GTY] = 'master-data/Facility'
         return result
+
+    def __get_sem_version_number(self, kind: str) -> str:
+        if self.sem_version is not None:
+            sm = self.sem_version
+        else:
+            sm = kind.split(':')[-1]
+        parts = sm.split('.')
+        if len(parts) == 3:
+            for v in parts:
+                try:
+                    int(v)
+                except ValueError:
+                    Logger.log_error_or_warning('Error: invalid semantic version number "{}"; '
+                                                'expected: 2.3.1'.format(sm))
+        else:
+            Logger.log_error_or_warning('Error: invalid semantic version number "{}"; expected: 2.3.1'.format(sm))
+        return sm
+
+    def __adjust_sem_version_number_in_path(self, path: str) -> str:
+        if self.sem_version is not None:
+            sm = self.sem_version.split('.')
+            ps = path.replace(Constants.JSON_EXTENSION, '').split('.')
+            for i in range(-3, 0):
+                ps[i] = sm[i]
+            path = '.'.join(ps) + Constants.JSON_EXTENSION
+        return path
 
     def __extract_nested_structure_info(self, schema: dict, name: str, group_type: str, parent_name='') -> dict:
         result = dict()
@@ -535,7 +566,7 @@ class OsduTemplate(object):
 
     def __set_property_validations(self, ws: WS.Worksheet):
         col = self.__look_up_record_column_no('Type')
-        nr = 20
+        nr = 2 * self.ADDITIONAL_EMPTY_ROWS  # to be safe
         sr = 4
         ws.data_validation(sr, col, sr + nr, col, {'validate': 'list',
                                                    'input_title': 'Select a Property Type:',

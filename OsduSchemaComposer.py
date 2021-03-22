@@ -23,6 +23,7 @@ class Constants(object):
     CONST = 'const'
     STRING = 'string'
     ALL_OF = 'allOf'
+    ONE_OF = 'oneOf'
     TYPE = 'type'
     OBJECT = 'object'
     ARRAY = 'array'
@@ -53,6 +54,7 @@ class Constants(object):
     RESOURCES = 'AbstractSystemProperties.1.0.0.json'
     COMMON_RESOURCES = {D_REF: '../abstract/AbstractCommonResources.1.0.0.json'}
     LICENSE_TEXT = 'License.txt'
+    SLIM_MASTER_TYPES = ['ReferencePoint', 'ChainedReferencePoint']
     LICENSE_KEY = 'x-osdu-license'
     SYS_ID = 'id'
     SYS_KIND = 'kind'
@@ -481,7 +483,8 @@ class EntityInfo(object):
 
 class OsduSpellChecker(object):
     SYMBOLS = [',', '.', ';', '[', ']', '{', '}', '(', ')', '-', '_', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
-               "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…']
+               "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '0', '1', '2', '3', '4', '5', '6', '7', '8',
+               '9']
 
     def __init__(self):
         self.context = ''
@@ -692,6 +695,10 @@ class ExcelProposalParser(object):
         self.__create_entity_schema_header()
         sheet_group_type = self.pps.header_obj_values.get(self.HDR_OBJ[self.HDR_GROUP_TYPE], 'None')
         if isinstance(sheet_group_type, str):
+            container = self.__find_one_of()
+            if container is not None:
+                self.schema[Constants.ONE_OF] = container
+                return True
             container, obj_prp = self.__create_group_type_common_schema(sheet_group_type)
             required = self.__add_properties(obj_prp)
             if len(required) > 0:
@@ -842,13 +849,13 @@ class ExcelProposalParser(object):
             self.schema[Constants.ALL_OF] = all_of
             return self.schema[Constants.ALL_OF][-1], self.schema[Constants.ALL_OF][-1][Constants.PROPERTIES]
 
-    @staticmethod
-    def __default_all_of(sheet_group_type: str):
+    def __default_all_of(self, sheet_group_type: str):
         group_type = sheet_group_type.split('/')[0]
         sub_type = sheet_group_type.split('/')[-1]
         all_of = list()
         if group_type == 'master-data':
-            all_of.append({Constants.D_REF: '../abstract/AbstractMaster.1.0.0.json'})
+            if self.__must_add_abstract_master(self.current_workbook):
+                all_of.append({Constants.D_REF: '../abstract/AbstractMaster.1.0.0.json'})
             if sub_type == 'Facility':
                 all_of.append({Constants.D_REF: '../abstract/AbstractFacility.1.0.0.json'})
             elif sub_type == 'Project':
@@ -867,21 +874,61 @@ class ExcelProposalParser(object):
 
         return all_of
 
+    @staticmethod
+    def __must_add_abstract_master(entity_name: str) -> bool:
+        for slim in Constants.SLIM_MASTER_TYPES:
+            if entity_name.startswith(slim):
+                return False
+        return True
+
     def __find_all_of(self):
         all_of = list()
         to_delete = list()
         for idx, value in enumerate(self.pps.properties):
             target = value.get(self.HDR_PRP[self.HDR_PRP_RFO], None)
+            g_type = value.get(self.HDR_PRP[self.HDR_PRP_GRP], None)
             is_set, version = ProposalRecord.is_defined(value, self.HDR_PRP_ROV)
-            if not is_set:
-                version = '1.0.0'
             if value.get(self.HDR_PRP[self.HDR_PRP_NAM], '') == Constants.ALL_OF and target and version:
                 one = {Constants.D_REF: '../abstract/{}.{}{}'.format(target, version, Constants.JSON_EXTENSION)}
+                all_of.append(one)
+                to_delete.append(value)
+            elif value.get(self.HDR_PRP[self.HDR_PRP_NAM], '').startswith(Constants.ALL_OF) and \
+                    g_type == Constants.NESTED:
+                one = dict()
+                self.import_from_sheet(one, target, False)
                 all_of.append(one)
                 to_delete.append(value)
         for record in to_delete:
             self.pps.properties.remove(record)
         return all_of
+
+    def __find_one_of(self) -> Union[list, None]:
+        one_of = list()
+        to_delete = list()
+        for idx, value in enumerate(self.pps.properties):
+            target = value.get(self.HDR_PRP[self.HDR_PRP_RFO], None)
+            g_type = value.get(self.HDR_PRP[self.HDR_PRP_GRP], None)
+            is_set, version = ProposalRecord.is_defined(value, self.HDR_PRP_ROV)
+            if value.get(self.HDR_PRP[self.HDR_PRP_NAM], '').startswith(Constants.ONE_OF) and \
+                    target == Constants.ABSTRACT and version:
+                one = {Constants.D_REF: '../abstract/{}.{}{}'.format(target, version, Constants.JSON_EXTENSION)}
+                one_of.append(one)
+                to_delete.append(value)
+            elif value.get(self.HDR_PRP[self.HDR_PRP_NAM], '').startswith(Constants.ONE_OF) and \
+                    g_type == Constants.NESTED:
+                one = dict()
+                self.import_from_sheet(one, target, False)
+                one_of.append(one)
+                to_delete.append(value)
+        for record in to_delete:
+            self.pps.properties.remove(record)
+        if len(one_of) == 0:
+            return None
+        if len(self.pps.properties) != 0:
+            Logger.log_error_or_warning(
+                'Error: {} additional properties in a "oneOf" schema fragment are not permitted.'.format(
+                    self.current_workbook))
+        return one_of
 
 
 class ProposalSheet(object):
