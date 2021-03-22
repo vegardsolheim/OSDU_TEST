@@ -42,30 +42,6 @@
     },
     {
       "kind": "Unit",
-      "name": "m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-      "propertyNames": [
-        "ShotpointIncrementDistance",
-        "SourceArraySeparationDistance",
-        "CableLength",
-        "CableSpacingDistance",
-        "MinOffsetDistance",
-        "MaxOffsetDistance",
-        "SourceConfigurations[].ShotpointSpacing",
-        "SourceConfigurations[].SourceArraySpacing",
-        "SourceConfigurations[].SourceArrayDepth",
-        "SourceConfigurations[].SourceArraySweepFreqMin",
-        "SourceConfigurations[].SourceArraySweepFreqMax",
-        "ReceiverConfigurations[].CableLength",
-        "ReceiverConfigurations[].CableSpacing",
-        "ReceiverConfigurations[].CableDepth",
-        "ReceiverConfigurations[].ReceiverSpacingInterval",
-        "ReceiverConfigurations[].ReceiverGroupSpacing"
-      ]
-    },
-    {
-      "kind": "Unit",
       "name": "s",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"s\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:s:",
@@ -82,6 +58,26 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad:",
       "propertyNames": [
         "ShootingAzimuthAngle"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "MinOffsetDistance",
+        "MaxOffsetDistance",
+        "SourceConfigurations[].ShotpointSpacing",
+        "SourceConfigurations[].SourceArraySpacing",
+        "SourceConfigurations[].SourceArrayDepth",
+        "SourceConfigurations[].SourceArraySweepFreqMin",
+        "SourceConfigurations[].SourceArraySweepFreqMax",
+        "ReceiverConfigurations[].CableLength",
+        "ReceiverConfigurations[].CableSpacing",
+        "ReceiverConfigurations[].CableDepth",
+        "ReceiverConfigurations[].ReceiverSpacingInterval",
+        "ReceiverConfigurations[].ReceiverGroupSpacing"
       ]
     },
     {
@@ -264,22 +260,12 @@
     "OperatingEnvironmentID": "namespace:reference-data--OperatingEnvironment:Onshore:",
     "AreaCalculated": 12345.6,
     "AreaNominal": 12345.6,
-    "ShotpointIncrementDistance": 12345.6,
-    "EnergySourceTypeID": "namespace:reference-data--SeismicEnergySourceType:Airgun:",
-    "SourceArrayCount": 2,
-    "SourceArraySeparationDistance": 12345.6,
     "SampleInterval": 12345.6,
     "RecordLength": 12345.6,
     "ShootingAzimuthAngle": 12345.6,
-    "CableCount": 2,
-    "CableLength": 12345.6,
-    "CableSpacingDistance": 12345.6,
     "MinOffsetDistance": 12345.6,
     "MaxOffsetDistance": 12345.6,
     "FoldCount": 2,
-    "VesselNames": [
-      "Example VesselNames"
-    ],
     "SourceConfigurations": [
       {
         "VesselName": "Example Vessel Name",

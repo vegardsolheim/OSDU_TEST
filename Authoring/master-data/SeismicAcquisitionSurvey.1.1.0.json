@@ -43,21 +43,21 @@
         },
         "ShotpointIncrementDistance": {
           "type": "number",
-          "description": "Deprecated: Use SourceConfigurations[].ShotpointSpacing.  Horizontal distance between shotpoint locations.",
+          "description": "DEPRECATED: Use SourceConfigurations[].ShotpointSpacing.  Horizontal distance between shotpoint locations.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "EnergySourceTypeID": {
           "type": "string",
-          "description": "Deprecated: Use SourceConfigurations[].EnergySourceTypeID.Seismic Source type. E.g.: Airgun, Vibroseis, Dynamite, Watergun.",
+          "description": "DEPRECATED: Use SourceConfigurations[].EnergySourceTypeID.Seismic Source type. E.g.: Airgun, Vibroseis, Dynamite, Watergun.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SeismicEnergySourceType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "SourceArrayCount": {
           "type": "integer",
-          "description": "Deprecated: Use SourceConfigurations[].SourceArrayCount. Number of energy sources."
+          "description": "DEPRECATED: Use SourceConfigurations[].SourceArrayCount. Number of energy sources."
         },
         "SourceArraySeparationDistance": {
           "type": "number",
-          "description": "Deprecated: Use SourceConfigurations[].SourceArraySpacing. Distance between energy Sources.",
+          "description": "DEPRECATED: Use SourceConfigurations[].SourceArraySpacing. Distance between energy Sources.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "SampleInterval": {
@@ -77,16 +77,16 @@
         },
         "CableCount": {
           "type": "integer",
-          "description": "Deprecated: Use ReceiverConfigurations[].CableCount. Number of receiver arrays (lines)."
+          "description": "DEPRECATED: Use ReceiverConfigurations[].CableCount. Number of receiver arrays (lines)."
         },
         "CableLength": {
           "type": "number",
-          "description": "Deprecated: Use ReceiverConfigurations[].CableLength. Total length of receiver array.",
+          "description": "DEPRECATED: Use ReceiverConfigurations[].CableLength. Total length of receiver array.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "CableSpacingDistance": {
           "type": "number",
-          "description": "Deprecated: Use ReceiverConfigurations[].CableSpacing. Horizontal distance between receiver arrays.",
+          "description": "DEPRECATED: Use ReceiverConfigurations[].CableSpacing. Horizontal distance between receiver arrays.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "MinOffsetDistance": {
@@ -105,7 +105,7 @@
         },
         "VesselNames": {
           "type": "array",
-          "description": "Deprecated: use VesselNames in SourceConfigurations and ReceiverConfigurations. List of names of the seismic acquisition (source and streamer) vessels used (marine environment only).",
+          "description": "DEPRECATED: use VesselNames in SourceConfigurations and ReceiverConfigurations. List of names of the seismic acquisition (source and streamer) vessels used (marine environment only).",
           "items": {
             "type": "string"
           }
