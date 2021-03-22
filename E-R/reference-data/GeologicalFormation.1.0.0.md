@@ -69,7 +69,7 @@ The name given to a body of rock having a consistent set of physical (litho-stra
 # Reference Values for GeologicalFormation.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|
@@ -99,6 +99,7 @@ Status: Authoring
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | TargetFormation | one |
+| referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | TargetFormation | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

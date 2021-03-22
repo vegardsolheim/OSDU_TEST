@@ -69,7 +69,7 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
 # Reference Values for StandardsOrganisation.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|AliasNameTypeID|DefinitionOrganisationID|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|

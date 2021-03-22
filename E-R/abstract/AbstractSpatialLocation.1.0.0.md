@@ -46,6 +46,8 @@ A geographic object which can be described by a set of points.
 | included by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | LiveTraceOutline | one |
 | included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | ProjectedBottomHoleLocation | one |
 | included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | GeographicBottomHoleLocation | one |
+| included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | ProjectedBottomHoleLocation | one |
+| included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | GeographicBottomHoleLocation | one |
 | included by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | SpatialPoint | one |
 | included by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | SpatialArea | one |
  

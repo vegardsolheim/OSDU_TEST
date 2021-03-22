@@ -69,7 +69,7 @@ Id of tubing grade - eg. the tensile strength of the tubing material. A system o
 # Reference Values for TubularComponentGrade.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|DefinitionOrganisationID|Description|Code|

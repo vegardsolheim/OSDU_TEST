@@ -1,0 +1,93 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/Wellbore.1.1.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Wellbore",
+  "description": "A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractFacility.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellID": {
+          "type": "string",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "SequenceNumber": {
+          "type": "integer",
+          "description": "A number that indicates the order in which wellbores were drilled."
+        },
+        "VerticalMeasurements": {
+          "type": "array",
+          "description": "List of all depths and elevations pertaining to the wellbore, like, plug back measured depth, total measured depth, KB elevation",
+          "items": {
+            "allOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "VerticalMeasurementID": {
+                    "type": "string",
+                    "description": "The ID for a distinct vertical measurement within the Wellbore VerticalMeasurements array so that it may be referenced by other vertical measurements if necessary."
+                  }
+                }
+              },
+              {
+                "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.1.0.json"
+              }
+            ]
+          }
+        },
+        "DrillingReasons": {
+          "type": "array",
+          "description": "The history of drilling reasons of the wellbore.",
+          "items": {
+            "$ref": "../abstract/AbstractWellboreDrillingReason.1.0.0.json"
+          }
+        },
+        "KickOffWellbore": {
+          "type": "string",
+          "description": "This is a pointer to the parent wellbore. The wellbore that starts from top has no parent.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "TrajectoryTypeID": {
+          "type": "string",
+          "description": "Describes the predominant shapes the wellbore path can follow if deviated from vertical. Sample Values: Horizontal, Vertical, Directional.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellboreTrajectoryType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "DefinitiveTrajectoryID": {
+          "type": "string",
+          "description": "SRN of Wellbore Trajectory which is considered the authoritative or preferred version.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellboreTrajectory:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "TargetFormation": {
+          "type": "string",
+          "description": "The Formation of interest for which the Wellbore is drilled to interact with. The Wellbore may terminate in a lower formation if the requirement is to drill through the entirety of the target formation, therefore this is not necessarily the Formation at TD.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GeologicalFormation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "PrimaryMaterialID": {
+          "type": "string",
+          "description": "The primary material injected/produced from the wellbore.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-MaterialType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "DefaultVerticalMeasurementID": {
+          "type": "string",
+          "description": "The default datum reference point, or zero depth point, used to determine other points vertically in a wellbore.  References an entry in the Vertical Measurements array of this wellbore."
+        },
+        "ProjectedBottomHoleLocation": {
+          "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json",
+          "description": "The bottom hole location of the wellbore denoted by a projected horizontal coordinate reference system (Horizontal CRS), such a UTM zone. 'Projected' in this property does not mean 'planned' or 'projected-to-bit'. If both GeographicBottomHoleLocation and ProjectedBottomHoleLocation properties are populated on this wellbore, they must identify the same point, just in different CRSs."
+        },
+        "GeographicBottomHoleLocation": {
+          "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json",
+          "description": "The bottom hole location of the wellbore denoted by a specified geographic horizontal coordinate reference system (Horizontal CRS), such as WGS84, NAD27, or ED50. If both GeographicBottomHoleLocation and ProjectedBottomHoleLocation properties are populated on this wellbore, they must identify the same point, just in different CRSs."
+        }
+      }
+    }
+  ]
+}

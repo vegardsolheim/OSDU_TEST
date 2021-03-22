@@ -31,6 +31,7 @@ Offset to a reference point.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| included by | [AbstractFacilityVerticalMeasurement.1.1.0](AbstractFacilityVerticalMeasurement.1.1.0.md) | ReferencePoint | one |
 | included by | [ChainedReferencePoint.1.0.0](../master-data/ChainedReferencePoint.1.0.0.md) | Point | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

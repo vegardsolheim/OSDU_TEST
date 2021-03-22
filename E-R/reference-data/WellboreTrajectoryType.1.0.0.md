@@ -88,6 +88,7 @@ Status: Published
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | TrajectoryTypeID | one |
+| referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | TrajectoryTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

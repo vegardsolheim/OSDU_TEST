@@ -86,6 +86,7 @@ Generic reference object containing the universal properties of a Work Product C
 | included by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | allOf | one |
 | included by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | allOf | one |
 | included by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | allOf | one |
+| included by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | allOf | one |
 | included by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | allOf | one |
 | included by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | allOf | one |
  

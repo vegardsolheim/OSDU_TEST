@@ -6,7 +6,6 @@
 # Wellbore 
 A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Wellbore:1.0.0`
-* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema Wellbore.1.0.0](../../Authoring/master-data/Wellbore.1.0.0.json)
 * Link to &rarr; [Generated Schema Wellbore.1.0.0](../../Generated/master-data/Wellbore.1.0.0.json)
 * Link to &rarr; [Example Record Wellbore.1.0.0](../../Examples/master-data/Wellbore.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -181,6 +180,8 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | ParentWellboreID | one |
 | referred to by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | ParentWellboreID | one |
 | referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | WellboreID | one |
+| referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | WellboreID | one |
+| referred to by | [Wellbore.1.1.0](Wellbore.1.1.0.md) | KickOffWellbore | one |
 | referred to by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | WellboreID | one |
 | referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | WellboreID | one |
  

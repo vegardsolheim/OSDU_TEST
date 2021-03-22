@@ -69,7 +69,7 @@ Used to describe the type of materials.
 # Reference Values for MaterialType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|Comment|
@@ -128,6 +128,7 @@ Status: Authoring
 |-----|-----|-----|-----|
 | referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentMaterialTypeID | one |
 | referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | PrimaryMaterialID | one |
+| referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | PrimaryMaterialID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

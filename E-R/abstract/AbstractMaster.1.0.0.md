@@ -70,6 +70,7 @@ Properties shared with all master-data schema instances.
 | included by | [SeismicProcessingProject.1.0.0](../master-data/SeismicProcessingProject.1.0.0.md) | allOf | one |
 | included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | allOf | one |
 | included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | allOf | one |
+| included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | allOf | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

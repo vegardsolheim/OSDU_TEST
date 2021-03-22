@@ -172,7 +172,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 # Reference Values for CoordinateReferenceSystem.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|ID|Description|Code|BaseCRS.AuthorityCode.Authority|BaseCRS.AuthorityCode.Code|BaseCRS.BaseCRSID|BaseCRS.Name|CodeAsNumber|CodeSpace|CoordinateReferenceSystemType|CoordinateSystem.AuthorityCode.Authority|CoordinateSystem.AuthorityCode.Code|CoordinateSystem.HorizontalAxisUnitID|CoordinateSystem.Name|CoordinateSystem.VerticalAxisUnitID|Datum.AuthorityCode.Authority|Datum.AuthorityCode.Code|Datum.Name|Kind|PersistableReference|PreferredUsage.AuthorityCode.Authority|PreferredUsage.AuthorityCode.Code|PreferredUsage.Extent.AuthorityCode.Authority|PreferredUsage.Extent.AuthorityCode.Code|PreferredUsage.Extent.BoundingBoxEastBoundLongitude|PreferredUsage.Extent.BoundingBoxNorthBoundLatitude|PreferredUsage.Extent.BoundingBoxSouthBoundLatitude|PreferredUsage.Extent.BoundingBoxWestBoundLongitude|PreferredUsage.Extent.Name|PreferredUsage.Name|PreferredUsage.Scope.AuthorityCode.Authority|PreferredUsage.Scope.AuthorityCode.Code|PreferredUsage.Scope.Name|Projection.AuthorityCode.Authority|Projection.AuthorityCode.Code|Projection.Name|RevisionDate|SourceCRS.AuthorityCode.Authority|SourceCRS.AuthorityCode.Code|SourceCRS.Name|SourceCRS.SourceCRSID|Transformation.AuthorityCode.Authority|Transformation.AuthorityCode.Code|Transformation.Name|Transformation.TransformationID|Usages[].AuthorityCode.Authority|Usages[].AuthorityCode.Code|Usages[].Extent.AuthorityCode.Authority|Usages[].Extent.AuthorityCode.Code|Usages[].Extent.BoundingBoxEastBoundLongitude|Usages[].Extent.BoundingBoxNorthBoundLatitude|Usages[].Extent.BoundingBoxSouthBoundLatitude|Usages[].Extent.BoundingBoxWestBoundLongitude|Usages[].Extent.Name|Usages[].Name|Usages[].Scope.AuthorityCode.Authority|Usages[].Scope.AuthorityCode.Code|Usages[].Scope.Name|
@@ -204,6 +204,7 @@ Status: Authoring
 | referred to by | [AbstractAnyCrsFeatureCollection.1.0.0](../abstract/AbstractAnyCrsFeatureCollection.1.0.0.md) | CoordinateReferenceSystemID | one |
 | referred to by | [AbstractAnyCrsFeatureCollection.1.0.0](../abstract/AbstractAnyCrsFeatureCollection.1.0.0.md) | VerticalCoordinateReferenceSystemID | one |
 | referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalCRSID | one |
+| referred to by | [AbstractFacilityVerticalMeasurement.1.1.0](../abstract/AbstractFacilityVerticalMeasurement.1.1.0.md) | VerticalCRSID | one |
 | referred to by | [AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) | coordinateReferenceSystemID | one |
 | referred to by | [AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) | VerticalCoordinateReferenceSystemID | one |
 | referred to by | [CoordinateTransformation.1.0.0](CoordinateTransformation.1.0.0.md) | SourceCRSID | one |

@@ -69,7 +69,7 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
 # Reference Values for PPFGContextType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|

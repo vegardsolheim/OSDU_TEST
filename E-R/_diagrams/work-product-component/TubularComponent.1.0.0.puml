@@ -149,6 +149,17 @@ class "TubularComponent" <<work-product-component>>
    "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   abstract class "AbstractChainedReferencePoint" <<abstract>>
+   "AbstractFacilityVerticalMeasurement" *-- "1" "AbstractChainedReferencePoint" : "ReferencePoint"
+   class "ReferencePoint" <<master-data>>
+   "AbstractChainedReferencePoint" --> "1" "ReferencePoint" : "ReferencePointID"
+   abstract class "AbstractReferencePoint" <<abstract>>
+   "ReferencePoint" *-- "1" "AbstractReferencePoint" : "allOf"
+   "AbstractReferencePoint" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
+   "AbstractReferencePoint" *-- "1" "AbstractSpatialLocation" : "ReferencePoint"
+   class "ChainedReferencePoint" <<master-data>>
+   "AbstractChainedReferencePoint" --> "1" "ChainedReferencePoint" : "ReferencePointID"
+   "ChainedReferencePoint" *-- "1" "AbstractChainedReferencePoint" : "Point"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons"
    "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"

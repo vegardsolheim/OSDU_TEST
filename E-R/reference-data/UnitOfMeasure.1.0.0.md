@@ -78,7 +78,7 @@ Used to describe the unit of measures.
 # Reference Values for UnitOfMeasure.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|ID|InactiveIndicator|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|CoefficientA|CoefficientB|CoefficientC|CoefficientD|IsBaseUnit|PersistableReference|UnitDimensionCode|UnitDimensionName|UnitQuantityID|
@@ -197,6 +197,7 @@ Status: Authoring
 |-----|-----|-----|-----|
 | referred to by | [AbstractFacilitySpecification.1.0.0](../abstract/AbstractFacilitySpecification.1.0.0.md) | UnitOfMeasureID | one |
 | referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalMeasurementUnitOfMeasureID | one |
+| referred to by | [AbstractFacilityVerticalMeasurement.1.1.0](../abstract/AbstractFacilityVerticalMeasurement.1.1.0.md) | VerticalMeasurementUnitOfMeasureID | one |
 | referred to by | [AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) | unitOfMeasureID | one |
 | referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | ProjectSpecifications.UnitOfMeasureID | many (as array) |
 | referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping.UoM | many (as array) |
@@ -218,6 +219,8 @@ Status: Authoring
 | referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | SeismicDomainUOM | one |
 | referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | Curves.DepthUnit | many (as array) |
 | referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | Curves.CurveUnit | many (as array) |
+| referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | Curves.DepthUnit | many (as array) |
+| referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | Curves.CurveUnit | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

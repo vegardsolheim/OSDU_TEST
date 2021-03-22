@@ -21,6 +21,7 @@
 * [AbstractFacilitySpecification.1.0.0](abstract/AbstractFacilitySpecification.1.0.0.md)
 * [AbstractFacilityState.1.0.0](abstract/AbstractFacilityState.1.0.0.md)
 * [AbstractFacilityVerticalMeasurement.1.0.0](abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)
+* [AbstractFacilityVerticalMeasurement.1.1.0](abstract/AbstractFacilityVerticalMeasurement.1.1.0.md)
 * [AbstractFeatureCollection.1.0.0](abstract/AbstractFeatureCollection.1.0.0.md)
 * [AbstractFile.1.0.0](abstract/AbstractFile.1.0.0.md)
 * [AbstractFileCollection.1.0.0](abstract/AbstractFileCollection.1.0.0.md)
@@ -79,6 +80,7 @@
 * [SeismicProcessingProject.1.0.0](master-data/SeismicProcessingProject.1.0.0.md)
 * [Well.1.0.0](master-data/Well.1.0.0.md)
 * [Wellbore.1.0.0](master-data/Wellbore.1.0.0.md)
+* [Wellbore.1.1.0](master-data/Wellbore.1.1.0.md)
 ## "reference-data" Schemas
 * [ActivityType.1.0.0](reference-data/ActivityType.1.0.0.md)
 * [ActualIndicatorType.1.0.0](reference-data/ActualIndicatorType.1.0.0.md)
@@ -211,6 +213,7 @@
 * [TubularUmbilical.1.0.0](work-product-component/TubularUmbilical.1.0.0.md)
 * [VelocityModeling.1.0.0](work-product-component/VelocityModeling.1.0.0.md)
 * [WellLog.1.0.0](work-product-component/WellLog.1.0.0.md)
+* [WellLog.1.1.0](work-product-component/WellLog.1.1.0.md)
 * [WellboreMarkerSet.1.0.0](work-product-component/WellboreMarkerSet.1.0.0.md)
 * [WellboreTrajectory.1.0.0](work-product-component/WellboreTrajectory.1.0.0.md)
 ## "work-product" Schemas

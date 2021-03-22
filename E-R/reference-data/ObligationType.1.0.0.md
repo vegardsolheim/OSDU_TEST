@@ -69,7 +69,7 @@ A kind of commitment or duty that in specific scenarios requires a particular co
 # Reference Values for ObligationType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|AttributionPublication|

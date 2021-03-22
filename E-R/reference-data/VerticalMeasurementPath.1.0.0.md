@@ -69,7 +69,7 @@ Used to describe the vertical measurement paths.
 # Reference Values for VerticalMeasurementPath.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|
@@ -88,6 +88,7 @@ Status: Authoring
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalMeasurementPathID | one |
+| referred to by | [AbstractFacilityVerticalMeasurement.1.1.0](../abstract/AbstractFacilityVerticalMeasurement.1.1.0.md) | VerticalMeasurementPathID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

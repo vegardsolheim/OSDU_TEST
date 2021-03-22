@@ -69,7 +69,7 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 # Reference Values for LogCurveType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|AliasNameTypeID|DefinitionOrganisationID|Description|Code|AttributionAuthority|AttributionRevision|
@@ -187,6 +187,7 @@ Status: Authoring
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | Curves.LogCurveTypeID | many (as array) |
+| referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | Curves.LogCurveTypeID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

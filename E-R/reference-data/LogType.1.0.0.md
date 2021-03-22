@@ -69,7 +69,7 @@ Used to describe the type of logs.
 # Reference Values for LogType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|(COMPANY: insert comment)|
@@ -90,6 +90,7 @@ Status: Authoring
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | WellLogTypeID | one |
+| referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | WellLogTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

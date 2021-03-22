@@ -69,7 +69,7 @@ Reflects the lithological unit a PPFG curve is representing
 # Reference Values for PPFGCurveLithoType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|

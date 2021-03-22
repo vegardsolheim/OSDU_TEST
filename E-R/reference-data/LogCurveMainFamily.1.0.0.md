@@ -69,7 +69,7 @@ LogCurveMainFamily is the Geological Physical Quantity Measured - such as porosi
 # Reference Values for LogCurveMainFamily.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|AttributionRevision|
@@ -137,6 +137,7 @@ Status: Authoring
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | Curves.LogCurveMainFamilyID | many (as array) |
+| referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | Curves.LogCurveMainFamilyID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

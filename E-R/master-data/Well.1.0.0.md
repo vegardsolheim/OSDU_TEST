@@ -144,6 +144,7 @@ The origin of a set of wellbores.
 |-----|-----|-----|-----|
 | referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | WellID | one |
 | referred to by | [Wellbore.1.0.0](Wellbore.1.0.0.md) | WellID | one |
+| referred to by | [Wellbore.1.1.0](Wellbore.1.1.0.md) | WellID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

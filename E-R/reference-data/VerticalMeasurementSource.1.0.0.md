@@ -69,7 +69,7 @@ Used to describe the type of vertical measurement sources.
 # Reference Values for VerticalMeasurementSource.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|
@@ -87,6 +87,7 @@ Status: Authoring
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalMeasurementSourceID | one |
+| referred to by | [AbstractFacilityVerticalMeasurement.1.1.0](../abstract/AbstractFacilityVerticalMeasurement.1.1.0.md) | VerticalMeasurementSourceID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
