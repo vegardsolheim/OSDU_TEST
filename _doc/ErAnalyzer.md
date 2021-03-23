@@ -8,7 +8,7 @@
   1. set up the environment variable GRAPHVIZ_DOT 
   1. try the following test command:
 ```shell script
-C:\ >java -jar plantuml.jar -testdot
+C:\ >java -jar _jar\plantuml.jar -testdot
 The environment variable GRAPHVIZ_DOT has been set to D:\Program Files\Graphviz\bin\dot.exe
 Dot executable is D:\Program Files\Graphviz\bin\dot.exe
 Dot version: dot - graphviz version 2.39.20160612.1140 (20090106.0545)
