@@ -69,7 +69,7 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
 # Reference Values for OSDUJsonExtensions.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|AttributionRevision|

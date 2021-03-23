@@ -69,7 +69,7 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 # Reference Values for ExistenceKind.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|Comment|

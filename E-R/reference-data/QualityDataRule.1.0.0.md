@@ -77,7 +77,7 @@ Generic reference object quality rule
 # Reference Values for QualityDataRule.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|AttributionAuthority|AttributionPublication|Action|DataRuleCreatedBy|DataRuleStatement|DataRuleStatus|ExternalRuleID|State|

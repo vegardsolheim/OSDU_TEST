@@ -69,7 +69,7 @@ Used to describe the type of materials.
 # Reference Values for MaterialType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|Comment|

@@ -69,19 +69,28 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
 # Reference Values for StandardsOrganisation.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
-|Name|AliasName|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|-----|
-|ASTM International|American Society for Testing and Materials|ASTM International, formerly known as American Society for Testing and Materials, is an international standards organization that develops and publishes voluntary consensus technical standards for a wide range of materials, products, systems, and services. |ASTM|OSDU|
-|Energistics|-|Energistics an interprofessional standard-setting body composed of representatives from various Oil &amp; Gas Producers and Services companies aiming to provide standardized format and protocols for Data Exchanges |ENERGISTICS|OSDU|
-|European Petroleum Survey Group|-|EPSG was a scientific organization with ties to the European petroleum industry consisting of specialists working in applied geodesy, surveying, and cartography related to oil exploration.|EPSG|OSDU|
-|Industry|-|Used for so-called industry standard aliases.|Industry|OSDU|
-|International Organization for Standardization|-|The International Organization for Standardization is an international standard-setting body composed of representatives from various national standards organizations.|ISO|OSDU|
-|PPDM|-|The Professional Petroleum Data Management  is an interprofessional standard-setting body composed of representatives from various Oil &amp; Gas Producers and Services companies aiming to provide a unified data model, reference value lists, and standardized data management practices for Oil &amp; Gas activities|PPDM|OSDU|
-|The American Petroleum Institute |-|The American Petroleum Institute (API) is the largest U.S. trade association for the oil and natural gas industry. Its mission is to promote safety across the industry globally and influence public policy in support of a strong, viable U.S. oil and natural gas industry.|API|OSDU|
-|The International Association of Oil &amp; Gas Producers|-|The International Association of Oil &amp; Gas Producers (IOGP) is the petroleum industry&#x27;s global forum in which members identify and share best practices to achieve improvements in health, safety, the environment, security, social responsibility, engineering and operations|IOGP|OSDU|
+|Name|AliasName|AliasNameTypeID|DefinitionOrganisationID|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|ASTM International|American Society for Testing and Materials|-|-|ASTM International, formerly known as American Society for Testing and Materials, is an international standards organization that develops and publishes voluntary consensus technical standards for a wide range of materials, products, systems, and services. |ASTM|OSDU|-|-|
+|Baker Atlas|150, Dresser Atlas|IndustryCode, IndustryCode|Energistics PWLS 3, Energistics PWLS 3|Baker Atlas (formerly Dresser Atlas)|BakerAtlas|Energistics|PWLS|V3.0|
+|Baker Hughes Inteq|15|IndustryCode|Energistics PWLS 3|Baker Hughes Inteq|BakerHughesInteq|Energistics|PWLS|V3.0|
+|Energistics PWLS 1|-|-|-|Energistics Practical Well Log Standard version 1.0.1, February 27, 2001.|Energistics PWLS 1|Energistics|http://w3.energistics.org/PWLS/pwls_10.htm|1.0.1|
+|Energistics PWLS 2|-|-|-|Energistics Practical Well Log Standard version 2.0, September 30, 2003.|Energistics PWLS 2|Energistics|http://w3.energistics.org/PWLS/pwls_20.htm|2.0|
+|Energistics PWLS 3|-|-|-|Energistics Practical Well Log Standard version 3, February 25, 2021.|Energistics PWLS 3|Energistics|https://www.energistics.org/practical-well-log-standard-v3/|3.0|
+|Energistics RESQML 201|-|-|-|Energistics RESQML Standard version 2.0.1, September 11, 2015.|Energistics RESQML 201|Energistics|https://www.energistics.org/wp-content/uploads/2017/03/RESQML_TECHNICAL_REFERENCE_Guide_v201.pdf|2.0.1|
+|Energistics|-|-|-|Energistics an interprofessional standard-setting body composed of representatives from various Oil &amp; Gas Producers and Services companies aiming to provide standardized format and protocols for Data Exchanges |Energistics|OSDU|-|-|
+|European Petroleum Survey Group|-|-|-|EPSG was a scientific organization with ties to the European petroleum industry consisting of specialists working in applied geodesy, surveying, and cartography related to oil exploration.|EPSG|OSDU|-|-|
+|Halliburton Logging|280|IndustryCode|Energistics PWLS 3|Halliburton Logging|Halliburton|Energistics|PWLS|V3.0|
+|Industry|-|-|-|Used for so-called industry standard aliases.|Industry|OSDU|-|-|
+|International Organization for Standardization|-|-|-|The International Organization for Standardization is an international standard-setting body composed of representatives from various national standards organizations.|ISO|OSDU|-|-|
+|PPDM|-|-|-|The Professional Petroleum Data Management  is an interprofessional standard-setting body composed of representatives from various Oil &amp; Gas Producers and Services companies aiming to provide a unified data model, reference value lists, and standardized data management practices for Oil &amp; Gas activities|PPDM|OSDU|-|-|
+|Schlumberger:LIS|-|-|-|Schlumberger LIS Log Information Standard (1979)|Schlumberger:LIS|Schlumberger|http://w3.energistics.org/LIS/lis-79.pdf|1986|
+|Schlumberger|440|IndustryCode|Energistics PWLS 3|Schlumberger|Schlumberger|Energistics|PWLS|V3.0|
+|The American Petroleum Institute |-|-|-|The American Petroleum Institute (API) is the largest U.S. trade association for the oil and natural gas industry. Its mission is to promote safety across the industry globally and influence public policy in support of a strong, viable U.S. oil and natural gas industry.|API|OSDU|-|-|
+|The International Association of Oil &amp; Gas Producers|-|-|-|The International Association of Oil &amp; Gas Producers (IOGP) is the petroleum industry&#x27;s global forum in which members identify and share best practices to achieve improvements in health, safety, the environment, security, social responsibility, engineering and operations|IOGP|OSDU|-|-|
 
 
  

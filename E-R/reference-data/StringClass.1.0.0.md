@@ -69,7 +69,7 @@ Used to describe the string classes.
 # Reference Values for StringClass.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Code|

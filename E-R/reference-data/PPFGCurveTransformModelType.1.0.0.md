@@ -69,7 +69,7 @@ Name of the empirical calibrated model used for pressure calculation from a petr
 # Reference Values for PPFGCurveTransformModelType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|

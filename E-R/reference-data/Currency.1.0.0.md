@@ -71,7 +71,7 @@ Used to describe the type of currencies.
 # Reference Values for Currency.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|CurrencyCodeNumericNumber|CurrencySymbolText|

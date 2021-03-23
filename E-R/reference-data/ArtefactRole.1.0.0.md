@@ -69,7 +69,7 @@ A representation of some or all of an original product adapted to a purpose.
 # Reference Values for ArtefactRole.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|Description|Code|AttributionAuthority|

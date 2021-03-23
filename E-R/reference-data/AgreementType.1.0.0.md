@@ -69,7 +69,7 @@ A kind of document, record or other publication containing the terms of an agree
 # Reference Values for AgreementType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|AliasNameTypeID|Description|Code|AttributionAuthority|AttributionPublication|

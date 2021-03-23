@@ -25,7 +25,7 @@ are excluded from GitLab.
 Usage:
 ```
 python Examples.py -h
-usage: Examples.py [-h] [-e E] [-v V] [-s]
+usage: Examples.py [-h] [-e E] [-v V] [-s] [-q]
 
 Given the generated schemas, create example records, or validate records.
 
@@ -37,6 +37,7 @@ optional arguments:
   -v V        Validate the given record. The record kind is used to determine
               the schema to validate against unless -e defines a schema.
   -s          Save self-contained schemas (default false)
+  -q          Quick, skip reference-value validation (default false)
 ```
 
 ## Example generation
