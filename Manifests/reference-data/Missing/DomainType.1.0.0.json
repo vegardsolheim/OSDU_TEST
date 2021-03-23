@@ -1,0 +1,92 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--DomainType:Time",
+      "kind": "osdu:wks:reference-data--DomainType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Time",
+        "Description": "Indicated that the interpretation contains representations in time domain",
+        "Code": "Time",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.2 Data Exchange format",
+        "ID": "Time",
+        "Source": "Workbook Authoring/DomainType.1.0.0.xlsx; commit SHA 952a6869."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DomainType:Depth",
+      "kind": "osdu:wks:reference-data--DomainType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Depth",
+        "Description": "Indicated that the interpretation contains representations in depth domain - the CRS will define whether data is defined in elevation or depth",
+        "Code": "Depth",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.2 Data Exchange format",
+        "ID": "Depth",
+        "Source": "Workbook Authoring/DomainType.1.0.0.xlsx; commit SHA 952a6869."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DomainType:Mixed",
+      "kind": "osdu:wks:reference-data--DomainType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mixed",
+        "Description": "Indicates that the interpretation can contain representations in both time and depth",
+        "Code": "Mixed",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.2 Data Exchange format",
+        "ID": "Mixed",
+        "Source": "Workbook Authoring/DomainType.1.0.0.xlsx; commit SHA 952a6869."
+      }
+    }
+  ]
+}
