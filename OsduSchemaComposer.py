@@ -1345,10 +1345,12 @@ class BreakingChangeDetection(object):
         self.__check_all()
 
     def __check_all(self):
+        print('\nScanning for breaking changes...')
         older = ''
         for file in self.files:
             comparer = SemanticVersionComparison(older, file)
             if older != '' and comparer.is_versioned():
+                print('Checking {}'.format(comparer.report_context()))
                 errors = self.__execute_comparison(older, file)
                 if len(errors) > 0:
                     Logger.log_error_or_warning('Error: breaking change: {}'.format(comparer.report_context()))
