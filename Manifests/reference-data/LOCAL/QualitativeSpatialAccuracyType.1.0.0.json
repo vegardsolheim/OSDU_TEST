@@ -26,7 +26,7 @@
         "Code": "Confirmed",
         "AttributionAuthority": "PPDM Members",
         "ID": "Confirmed",
-        "Source": "Workbook Authoring/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -54,7 +54,7 @@
         "Code": "Assumed",
         "AttributionAuthority": "PPDM Members",
         "ID": "Assumed",
-        "Source": "Workbook Authoring/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -82,7 +82,7 @@
         "Code": "Questioned",
         "AttributionAuthority": "PPDM Members",
         "ID": "Questioned",
-        "Source": "Workbook Authoring/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -110,7 +110,7 @@
         "Code": "Doubtful",
         "AttributionAuthority": "PPDM Members",
         "ID": "Doubtful",
-        "Source": "Workbook Authoring/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -138,7 +138,7 @@
         "Code": "Wrong",
         "AttributionAuthority": "PPDM Members",
         "ID": "Wrong",
-        "Source": "Workbook Authoring/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]

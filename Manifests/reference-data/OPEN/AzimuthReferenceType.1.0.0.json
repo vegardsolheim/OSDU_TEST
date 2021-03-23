@@ -35,7 +35,7 @@
         "Description": "True North (also called geodetic north) is the direction along Earth's surface towards the geographic North Pole or True North Pole.",
         "Code": "TrueNorth",
         "ID": "TrueNorth",
-        "Source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 063ca907."
+        "Source": "Workbook Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -72,7 +72,7 @@
         "Description": "Grid north (GN) is a navigational term referring to the direction northwards along the grid lines of a map projection.",
         "Code": "GridNorth",
         "ID": "GridNorth",
-        "Source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 063ca907."
+        "Source": "Workbook Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -109,7 +109,7 @@
         "Description": "Magnetic North depends on location and time. North is aligned with the direction in which the compass needle points.",
         "Code": "MagneticNorth",
         "ID": "MagneticNorth",
-        "Source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 063ca907."
+        "Source": "Workbook Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]

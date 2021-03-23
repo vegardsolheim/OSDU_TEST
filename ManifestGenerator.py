@@ -333,8 +333,8 @@ class ManifestGenerator(object):
             identity = self.__make_id(reader, row, n)
             if identity is not None:
                 n += 1
-                data = self.__create_data_block(row, identity)
-                records.append(self.__create_manifest_record(reader.entity, identity, data, reader.path, sha))
+            data = self.__create_data_block(row, identity)
+            records.append(self.__create_manifest_record(reader.entity, identity, data, reader.path, sha))
         records = self.__swap_placeholders(records)
         self.__save_json(file_path, {'kind': self.MANIFEST_KIND, 'ReferenceData': records})
 

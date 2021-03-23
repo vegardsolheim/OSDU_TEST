@@ -26,7 +26,7 @@
         "AttributionAuthority": "OSDU",
         "ID": "Most%20Likely",
         "Code": "Most Likely",
-        "Source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d."
+        "Source": "Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -54,7 +54,7 @@
         "AttributionAuthority": "OSDU",
         "ID": "Minimum",
         "Code": "Minimum",
-        "Source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d."
+        "Source": "Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -82,7 +82,7 @@
         "AttributionAuthority": "OSDU",
         "ID": "Maximum",
         "Code": "Maximum",
-        "Source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d."
+        "Source": "Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -110,7 +110,7 @@
         "AttributionAuthority": "OSDU",
         "ID": "P10",
         "Code": "P10",
-        "Source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d."
+        "Source": "Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -138,7 +138,7 @@
         "AttributionAuthority": "OSDU",
         "ID": "P50",
         "Code": "P50",
-        "Source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d."
+        "Source": "Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -166,7 +166,7 @@
         "AttributionAuthority": "OSDU",
         "ID": "P90",
         "Code": "P90",
-        "Source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d."
+        "Source": "Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -194,7 +194,7 @@
         "AttributionAuthority": "OSDU",
         "ID": "Mean",
         "Code": "Mean",
-        "Source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d."
+        "Source": "Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -222,7 +222,7 @@
         "AttributionAuthority": "OSDU",
         "ID": "Low",
         "Code": "Low",
-        "Source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d."
+        "Source": "Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -250,7 +250,7 @@
         "AttributionAuthority": "OSDU",
         "ID": "Mid",
         "Code": "Mid",
-        "Source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d."
+        "Source": "Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -278,7 +278,7 @@
         "AttributionAuthority": "OSDU",
         "ID": "High",
         "Code": "High",
-        "Source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d."
+        "Source": "Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]

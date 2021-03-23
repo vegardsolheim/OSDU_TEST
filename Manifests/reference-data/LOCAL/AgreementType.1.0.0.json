@@ -31,7 +31,7 @@
         "Code": "AgencyTrust",
         "AttributionAuthority": "PPDM Members",
         "ID": "AgencyTrust",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -64,7 +64,7 @@
         "Code": "AmendingWorkingInterestClarification",
         "AttributionAuthority": "PPDM Members",
         "ID": "AmendingWorkingInterestClarification",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -101,7 +101,7 @@
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "ID": "AssetSalePurchase",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -138,7 +138,7 @@
         "AttributionAuthority": "Wikipedia",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Purchase_and_sale_agreement",
         "ID": "PurchaseAndSale",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -175,7 +175,7 @@
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "ID": "AssignmentNovation",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -208,7 +208,7 @@
         "Code": "AssignmentNovationAmending",
         "AttributionAuthority": "PPDM Members",
         "ID": "AssignmentNovationAmending",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -242,7 +242,7 @@
         "AttributionAuthority": "PJVA",
         "AttributionPublication": "https://pjva.ca/agreements/summaries/commonstream.php",
         "ID": "CommonStreamOperating",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -276,7 +276,7 @@
         "AttributionAuthority": "Investopedia",
         "AttributionPublication": "https://www.investopedia.com/terms/c/concessionagreement.asp",
         "ID": "Concession",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -311,7 +311,7 @@
         "AttributionAuthority": "Wikipedia",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Non-disclosure_agreement",
         "ID": "ConfidentialDisclosure",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -345,7 +345,7 @@
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "ID": "Confidentiality",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -380,7 +380,7 @@
         "AttributionAuthority": "PJVA",
         "AttributionPublication": "https://pjva.ca/agreements/summaries/coo.php",
         "ID": "ConstructionOwnershipOperating",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -414,7 +414,7 @@
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "ID": "ConsultantBusinessDevelopment",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -447,7 +447,7 @@
         "Code": "ContractWellOperating",
         "AttributionAuthority": "PPDM Members",
         "ID": "ContractWellOperating",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -480,7 +480,7 @@
         "Code": "CrossconveyedPooling",
         "AttributionAuthority": "PPDM Members",
         "ID": "CrossconveyedPooling",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -514,7 +514,7 @@
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "ID": "DataExchange",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -554,7 +554,7 @@
         "AttributionAuthority": "CSEG",
         "AttributionPublication": "https://cseg.ca/resources/mla",
         "ID": "DataLicence",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -587,7 +587,7 @@
         "Code": "DataPurchase",
         "AttributionAuthority": "PPDM Members",
         "ID": "DataPurchase",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -620,7 +620,7 @@
         "Code": "DataRoom",
         "AttributionAuthority": "PPDM Members",
         "ID": "DataRoom",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -653,7 +653,7 @@
         "Code": "DataSubscription",
         "AttributionAuthority": "PPDM Members",
         "ID": "DataSubscription",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -689,7 +689,7 @@
         "Code": "DataTrade",
         "AttributionAuthority": "PPDM Members",
         "ID": "DataTrade",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -725,7 +725,7 @@
         "Code": "DataTransfer",
         "AttributionAuthority": "PPDM Members",
         "ID": "DataTransfer",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -761,7 +761,7 @@
         "Code": "DataUse",
         "AttributionAuthority": "PPDM Members",
         "ID": "DataUse",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -794,7 +794,7 @@
         "Code": "EmulsionWaterHandling",
         "AttributionAuthority": "PPDM Members",
         "ID": "EmulsionWaterHandling",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -830,7 +830,7 @@
         "Code": "ExplorationLicense",
         "AttributionAuthority": "PPDM Members",
         "ID": "ExplorationLicense",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -866,7 +866,7 @@
         "Code": "ExplorationPermit",
         "AttributionAuthority": "PPDM Members",
         "ID": "ExplorationPermit",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -903,7 +903,7 @@
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "ID": "Farmin",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -940,7 +940,7 @@
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "ID": "Farmout",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -973,7 +973,7 @@
         "Code": "GasHandling",
         "AttributionAuthority": "PPDM Members",
         "ID": "GasHandling",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1006,7 +1006,7 @@
         "Code": "GasProcessing",
         "AttributionAuthority": "PPDM Members",
         "ID": "GasProcessing",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1042,7 +1042,7 @@
         "Code": "GasSales",
         "AttributionAuthority": "PPDM Members",
         "ID": "GasSales",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1075,7 +1075,7 @@
         "Code": "GasStorage",
         "AttributionAuthority": "PPDM Members",
         "ID": "GasStorage",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1111,7 +1111,7 @@
         "Code": "GasTransportation",
         "AttributionAuthority": "PPDM Members",
         "ID": "GasTransportation",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1144,7 +1144,7 @@
         "Code": "HorizontalWellPooling",
         "AttributionAuthority": "PPDM Members",
         "ID": "HorizontalWellPooling",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1178,7 +1178,7 @@
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "ID": "InternationalDisputeResolution",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1215,7 +1215,7 @@
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "ID": "JointOperating",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1249,7 +1249,7 @@
         "AttributionAuthority": "PJVA",
         "AttributionPublication": "www.pjva.ca",
         "ID": "JointVentureBusiness",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1282,7 +1282,7 @@
         "Code": "LandLease",
         "AttributionAuthority": "PPDM Members",
         "ID": "LandLease",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1315,7 +1315,7 @@
         "Code": "LeaseSharing",
         "AttributionAuthority": "PPDM Members",
         "ID": "LeaseSharing",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1349,7 +1349,7 @@
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "ID": "Lifting",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1386,7 +1386,7 @@
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "ID": "LNGMasterSales",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1419,7 +1419,7 @@
         "Code": "MasterRoadUse",
         "AttributionAuthority": "PPDM Members",
         "ID": "MasterRoadUse",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1459,7 +1459,7 @@
         "AttributionAuthority": "Wikipedia",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Master_service_agreement",
         "ID": "MasterService",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1496,7 +1496,7 @@
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Memorandum_of_understanding",
         "ID": "MemorandumOfUnderstanding",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1530,7 +1530,7 @@
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "ID": "MineralLease",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1563,7 +1563,7 @@
         "Code": "NaturalGasLease",
         "AttributionAuthority": "PPDM Members",
         "ID": "NaturalGasLease",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1597,7 +1597,7 @@
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "ID": "NonCrossconveyedPoolingAgreement",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1634,7 +1634,7 @@
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Non-disclosure_agreement",
         "ID": "NonDisclosure",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1671,7 +1671,7 @@
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "ID": "NoticeOfAssignment",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1705,7 +1705,7 @@
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "ID": "Option",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1738,7 +1738,7 @@
         "Code": "PadSiteSharing",
         "AttributionAuthority": "PPDM Members",
         "ID": "PadSiteSharing",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1771,7 +1771,7 @@
         "Code": "PetroleumNaturalGasLease",
         "AttributionAuthority": "PPDM Members",
         "ID": "PetroleumNaturalGasLease",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1804,7 +1804,7 @@
         "Code": "Pooling",
         "AttributionAuthority": "PPDM Members",
         "ID": "Pooling",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1837,7 +1837,7 @@
         "Code": "ProductionAdministration",
         "AttributionAuthority": "PPDM Members",
         "ID": "ProductionAdministration",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1873,7 +1873,7 @@
         "Code": "ProductionSharing",
         "AttributionAuthority": "PPDM Members",
         "ID": "ProductionSharing",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1910,7 +1910,7 @@
         "AttributionAuthority": "Wikipedia",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Non-disclosure_agreement",
         "ID": "ProprietaryInformation",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1943,7 +1943,7 @@
         "Code": "RoyaltyAllocationLeaseAmending",
         "AttributionAuthority": "PPDM Members",
         "ID": "RoyaltyAllocationLeaseAmending",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1980,7 +1980,7 @@
         "AttributionAuthority": "Investopedia",
         "AttributionPublication": "https://www.investopedia.com/terms/s/salesandpurchase.asp",
         "ID": "SalesPurchase",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2014,7 +2014,7 @@
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "ID": "Secondment",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2047,7 +2047,7 @@
         "Code": "SeismicOption",
         "AttributionAuthority": "PPDM Members",
         "ID": "SeismicOption",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2080,7 +2080,7 @@
         "Code": "Service",
         "AttributionAuthority": "PPDM Members",
         "ID": "Service",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2113,7 +2113,7 @@
         "Code": "SharedRightWay",
         "AttributionAuthority": "PPDM Members",
         "ID": "SharedRightWay",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2146,7 +2146,7 @@
         "Code": "SiteSurfaceLease",
         "AttributionAuthority": "PPDM Members",
         "ID": "SiteSurfaceLease",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2179,7 +2179,7 @@
         "Code": "StandAloneRoadUse",
         "AttributionAuthority": "PPDM Members",
         "ID": "StandAloneRoadUse",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2213,7 +2213,7 @@
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "ID": "StudyBidGroup",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2250,7 +2250,7 @@
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/",
         "ID": "MasterRoadUse",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2284,7 +2284,7 @@
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/resources/resource-materials/contract",
         "ID": "TieIn",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2318,7 +2318,7 @@
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "ID": "TrustAgreement",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2352,7 +2352,7 @@
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "ID": "UnconventionalResourcesOperating",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2386,7 +2386,7 @@
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "ID": "UnitAccountingProcedure",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2423,7 +2423,7 @@
         "AttributionAuthority": "BSEE",
         "AttributionPublication": "https://www.bsee.gov/sites/bsee.gov/files/research-guidance-manuals-or-best-practices/safety/model-unit-agreement-for-exploration.pdf",
         "ID": "UnitOperating",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2460,7 +2460,7 @@
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "ID": "UnitizationUnitOperating",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2494,7 +2494,7 @@
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/",
         "ID": "WellboreLiability",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2531,7 +2531,7 @@
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/forms/store/ProductFormPublic/unitization-and-unit-operating-agreement-2006",
         "ID": "InternationalUnitizationUnitOperating",
-        "Source": "Workbook Authoring/AgreementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]
