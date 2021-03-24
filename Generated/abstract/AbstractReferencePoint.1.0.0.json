@@ -25,6 +25,13 @@
             }
           ]
         },
+        "Elevation": {
+          "type": "number",
+          "title": "Elevation",
+          "description": "The height above the reference surface defined by the VerticalCRS, positive upwards.",
+          "example": 0.0,
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
         "Type": {
           "type": "string",
           "title": "Type",
