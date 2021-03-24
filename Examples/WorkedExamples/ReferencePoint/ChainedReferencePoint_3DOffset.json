@@ -34,7 +34,7 @@
     "Name": "SW Template Corner",
     "Description": "Example Description",
     "Point": {
-      "ReferencePointID": "namespace:master-data--ReferencePoint:873aaec1-37bf-58cc-b298-955ddadcc961:",
+      "ReferencePointID": "namespace:master-data--ReferencePoint:ReferencePoint3D-873aaec1-37bf-58cc-b298-955ddadcc961:",
       "OffsetX": 100,
       "OffsetY": 100,
       "OffsetZ": 1903,
