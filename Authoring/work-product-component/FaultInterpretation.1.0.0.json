@@ -15,34 +15,23 @@
     {
       "type": "object",
       "properties": {
-        "FaultThrow": {
+        "FaultThrowDescriptions": {
           "type": "array",
-          "title": "FaultThrow",
-          "description": "Describes the fault throw - as the fault charatecristics might vary through time, fault throw is an array of fault thows with their own attributes",
+          "title": "FaultThrowDescriptions",
+          "description": "Describes the fault throw - as the fault characteristics might vary through time, fault throw is an array of fault throws with their own attributes",
           "items": {
-            "type": "object",
-            "title": "FaultThrow",
-            "description": "Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)",
-            "properties": {
-              "FaultThrowTypeID": {
-                "type": "string",
-                "title": "FaultThrow",
-                "description": "Specifies the fault throw type (reverse, normal etc\u2026)",
-                "format": "uri-reference",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FaultThrowType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-              }
-            }
+            "type": "object"
           }
         },
         "FaultIsListric": {
           "type": "boolean",
           "title": "FaultIsListric",
-          "description": "Sepcifies whether the fault is considered listric"
+          "description": "Specifies whether the fault is considered listric"
         },
         "MaximumFaultThrowValue": {
           "type": "number",
           "title": "MaximumFaultThrowValue",
-          "description": "Indicates the maximum fault throw value",
+          "description": "Indicates the maximum current fault throw value",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "MeanAzimuth": {
@@ -60,15 +49,13 @@
         "OlderPossibleAge": {
           "type": "integer",
           "title": "OlderPossibleAge",
-          "description": "Possible older age for the fault Interpretation, expressed in Geological Time",
-          "example": 152100000,
+          "description": "Older age means time when the fault was initiated in Geological Time (expressed in years)",
           "x-osdu-frame-of-reference": "UOM:geologic time"
         },
         "YoungerPossibleAge": {
           "type": "integer",
           "title": "YoungerPossibleAge",
-          "description": "Possible younger age for the fault Interpretation, expressed in Geological Time",
-          "example": 66000000,
+          "description": "Age of the last time the fault was known to be active (expressed in years)",
           "x-osdu-frame-of-reference": "UOM:geologic time"
         },
         "DomainTypeID": {
