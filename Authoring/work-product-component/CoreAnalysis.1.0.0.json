@@ -48,11 +48,6 @@
           "title": "MaxGeologicalAge",
           "description": "Maximum Geological Age. Example: Cretaceous, Early | Ecoene | Paleocene"
         },
-        "Sample": {
-          "type": "object",
-          "title": "Sample",
-          "description": "Details of the sample collected from a wellbore"
-        },
         "DateOfCollection": {
           "type": "string",
           "title": "DateOfCollection",
@@ -129,7 +124,7 @@
             "properties": {
               "LabTestName": {
                 "type": "string",
-                "title": "LabTestName",
+                "title": "Lab Test Name",
                 "description": "Describes the Name of the lab measurements RCA, LPSA, Core Gamma Ray etc.,"
               },
               "Mnemonic": {
@@ -152,24 +147,24 @@
               "DepthUnit": {
                 "type": "string",
                 "title": "DepthUnit",
-                "description": "Unit of Measure for Top and Base depth"
+                "description": "Unit of Measure for Top and Base depth",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "MeasurementUnit": {
                 "type": "string",
-                "title": "MeasurementUnit",
-                "description": "Unit of Measure for the Mnemonic md, % etc.,"
+                "title": "Measurement Unit",
+                "description": "Unit of Measure for the Mnemonic md, % etc.,",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
-              "FirstSampleId": {
+              "FirstSampleID": {
                 "type": "string",
-                "title": "FirstSampleId",
-                "description": "First collected Sample Id or Sample Number",
-                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-CoreSample:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                "title": "First Sample ID",
+                "description": "First collected Sample Id or Sample Number"
               },
-              "LastSampleId": {
+              "LastSampleID": {
                 "type": "string",
-                "title": "LastSampleId",
-                "description": "Last collected Sample Id or Sample Number",
-                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-CoreSample:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                "title": "Last Sample ID",
+                "description": "Last collected Sample Id or Sample Number"
               },
               "Min": {
                 "type": "number",
@@ -188,7 +183,7 @@
               },
               "MeasurementQualityIndex": {
                 "type": "string",
-                "title": "MeasurementQualityIndex",
+                "title": "Measurement Quality Index",
                 "description": "Quality index of the values collected"
               }
             }
