@@ -202,6 +202,8 @@ Status: Published
 | referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping.UoM | many (as array) |
 | referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | HorizontalAxisUnitID | one |
 | referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | VerticalAxisUnitID | one |
+| referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | Measurements.DepthUnit | many (as array) |
+| referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | Measurements.MeasurementUnit | many (as array) |
 | referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | SeismicDomainUOM | one |
 | referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | Faults.SeismicFaultLengthUOM | many (as array) |
 | referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | Faults.SeismicFaultSurfaceAreaUOM | many (as array) |
