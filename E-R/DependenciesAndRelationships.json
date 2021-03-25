@@ -5277,7 +5277,7 @@
       {
         "cardinality": "1",
         "name": "CementToolTubularComponentID",
-        "targetEntity": "TubularAssembly",
+        "targetEntity": "TubularComponent",
         "targetGroup": "work-product-component",
         "type": "relation"
       }
