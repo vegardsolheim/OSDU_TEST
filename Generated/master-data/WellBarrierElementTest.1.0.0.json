@@ -107,10 +107,10 @@
               "title": "Rig Utilization ID",
               "description": "The ID of the Rig on which the test will be performed",
               "x-osdu-skip-indexing": true,
-              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-RigUtilization:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-RigUtilization:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
-                  "GroupType": "work-product-component",
+                  "GroupType": "master-data",
                   "EntityType": "RigUtilization"
                 }
               ]
@@ -120,11 +120,11 @@
               "title": "Well ID",
               "description": "The ID of the Well on which the test will be performed",
               "x-osdu-skip-indexing": true,
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWell:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
-                  "EntityType": "Well"
+                  "EntityType": "WellPlanningWell"
                 }
               ]
             },
@@ -133,11 +133,11 @@
               "title": "Wellbore ID",
               "description": "The ID of the Wellbore on which the test will be performed",
               "x-osdu-skip-indexing": true,
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
-                  "EntityType": "Wellbore"
+                  "EntityType": "WellPlanningWellbore"
                 }
               ]
             },

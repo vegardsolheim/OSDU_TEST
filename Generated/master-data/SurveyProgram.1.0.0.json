@@ -106,11 +106,11 @@
               "type": "string",
               "title": "Well I D",
               "description": "Reference to the Well",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWell:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
-                  "EntityType": "Well"
+                  "EntityType": "WellPlanningWell"
                 }
               ]
             },
@@ -118,11 +118,11 @@
               "type": "string",
               "title": "Wellbore I D",
               "description": "Reference to the Wellbore",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
-                  "EntityType": "Wellbore"
+                  "EntityType": "WellPlanningWellbore"
                 }
               ]
             },

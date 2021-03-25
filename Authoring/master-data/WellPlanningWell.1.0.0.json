@@ -99,6 +99,16 @@
           "title": "Operator Percent Interest",
           "description": "Interest for Operator, Commonly in percent",
           "x-osdu-skip-indexing": true
+        },
+        "WellID": {
+          "type": "string",
+          "title": "Well ID",
+          "description": "Identifier of the parent well.",
+          "x-osdu-skip-indexing": true,
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }

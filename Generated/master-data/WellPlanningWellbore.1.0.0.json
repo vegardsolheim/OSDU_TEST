@@ -102,9 +102,9 @@
         {
           "type": "object",
           "properties": {
-            "WellID": {
+            "WellPlanningWellID": {
               "type": "string",
-              "title": "Well ID",
+              "title": "Well Planning Well ID",
               "description": "Identifier of the parent well.",
               "x-osdu-skip-indexing": true,
               "x-osdu-attribution-authority": "The Open Group",
@@ -336,6 +336,22 @@
                 {
                   "GroupType": "work-product-component",
                   "EntityType": "PPFGDataset"
+                }
+              ]
+            },
+            "WellboreID": {
+              "type": "string",
+              "title": "Wellbore ID",
+              "description": "Identifier of the parent wellbore.",
+              "x-osdu-skip-indexing": true,
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "Wellbore"
                 }
               ]
             }

@@ -16,13 +16,13 @@
           "type": "string",
           "title": "Well ID",
           "description": "A reference to the well that is the subject of this activity plan",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWell:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "WellboreID": {
           "type": "string",
           "title": "Wellbore ID",
           "description": "A reference to the wellbore that is the subject of this activity plan",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "HoleSections": {
           "type": "array",

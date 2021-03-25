@@ -16,7 +16,7 @@
           "type": "string",
           "title": "Well ID",
           "description": "Identifier of the Well",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWell:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "WellboreName": {
           "type": "string",

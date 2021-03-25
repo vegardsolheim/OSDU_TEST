@@ -15,9 +15,9 @@
     {
       "type": "object",
       "properties": {
-        "WellID": {
+        "WellPlanningWellID": {
           "type": "string",
-          "title": "Well ID",
+          "title": "Well Planning Well ID",
           "description": "Identifier of the parent well.",
           "x-osdu-skip-indexing": true,
           "x-osdu-attribution-authority": "The Open Group",
@@ -179,6 +179,16 @@
           "description": "A reference to the PPFGDataset that holds the information about the pore pressure associated with the definitive drilling program",
           "x-osdu-skip-indexing": true,
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PPFGDataset:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "WellboreID": {
+          "type": "string",
+          "title": "Wellbore ID",
+          "description": "Identifier of the parent wellbore.",
+          "x-osdu-skip-indexing": true,
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }

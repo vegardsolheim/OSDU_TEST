@@ -21,13 +21,13 @@
           "type": "string",
           "title": "Well ID",
           "description": "Reference to the Well",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWell:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "WellboreID": {
           "type": "string",
           "title": "Wellbore ID",
           "description": "Reference to the Wellbore",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "JobTypeID": {
           "type": "string",

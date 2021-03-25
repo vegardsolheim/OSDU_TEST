@@ -1257,14 +1257,14 @@
       {
         "cardinality": "1",
         "name": "WellID",
-        "targetEntity": "Well",
+        "targetEntity": "WellPlanningWell",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
         "name": "WellboreID",
-        "targetEntity": "Wellbore",
+        "targetEntity": "WellPlanningWellbore",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -1604,44 +1604,44 @@
   },
   "BHARun.1.0.0": {
     "dependencies": [
-      "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
+      "AbstractMaster.1.0.0",
+      "AbstractProject.1.0.0"
     ],
     "entity_name": "BHARun",
-    "group": "work-product-component",
+    "group": "master-data",
     "inherited_from": [
       {
-        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
-        "name": "WorkProductComponent"
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
       }
     ],
-    "kind": "osdu:wks:work-product-component--BHARun:1.0.0",
+    "kind": "osdu:wks:master-data--BHARun:1.0.0",
     "relations": [
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetEntity": "AbstractMaster.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetEntity": "AbstractProject.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
       {
         "cardinality": "1",
         "name": "WellID",
-        "targetEntity": "Well",
+        "targetEntity": "WellPlanningWell",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
         "name": "WellboreID",
-        "targetEntity": "Wellbore",
+        "targetEntity": "WellPlanningWellbore",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -2078,30 +2078,17 @@
   },
   "CasingDesign.1.0.0": {
     "dependencies": [
-      "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
+      "AbstractMaster.1.0.0"
     ],
     "entity_name": "CasingDesign",
-    "group": "work-product-component",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
-        "name": "WorkProductComponent"
-      }
-    ],
-    "kind": "osdu:wks:work-product-component--CasingDesign:1.0.0",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--CasingDesign:1.0.0",
     "relations": [
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractWPCGroupType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetEntity": "AbstractMaster.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -2791,30 +2778,30 @@
   },
   "EvaluationPlan.1.0.0": {
     "dependencies": [
-      "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
+      "AbstractMaster.1.0.0",
+      "AbstractProject.1.0.0"
     ],
     "entity_name": "EvaluationPlan",
-    "group": "work-product-component",
+    "group": "master-data",
     "inherited_from": [
       {
-        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
-        "name": "WorkProductComponent"
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
       }
     ],
-    "kind": "osdu:wks:work-product-component--EvaluationPlan:1.0.0",
+    "kind": "osdu:wks:master-data--EvaluationPlan:1.0.0",
     "relations": [
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetEntity": "AbstractMaster.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetEntity": "AbstractProject.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -3520,30 +3507,17 @@
   },
   "FluidsProgram.1.0.0": {
     "dependencies": [
-      "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
+      "AbstractMaster.1.0.0"
     ],
     "entity_name": "FluidsProgram",
-    "group": "work-product-component",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
-        "name": "WorkProductComponent"
-      }
-    ],
-    "kind": "osdu:wks:work-product-component--FluidsProgram:1.0.0",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--FluidsProgram:1.0.0",
     "relations": [
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractWPCGroupType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetEntity": "AbstractMaster.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -4039,7 +4013,7 @@
       {
         "cardinality": "1",
         "name": "WellID",
-        "targetEntity": "Well",
+        "targetEntity": "WellPlanningWell",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -5233,14 +5207,14 @@
       {
         "cardinality": "1",
         "name": "WellID",
-        "targetEntity": "Well",
+        "targetEntity": "WellPlanningWell",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
         "name": "WellboreID",
-        "targetEntity": "Wellbore",
+        "targetEntity": "WellPlanningWellbore",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -5341,14 +5315,14 @@
       {
         "cardinality": "1",
         "name": "WellID",
-        "targetEntity": "Well",
+        "targetEntity": "WellPlanningWell",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
         "name": "WellboreID",
-        "targetEntity": "Wellbore",
+        "targetEntity": "WellPlanningWellbore",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -5911,30 +5885,30 @@
   },
   "RigUtilization.1.0.0": {
     "dependencies": [
-      "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
+      "AbstractMaster.1.0.0",
+      "AbstractProject.1.0.0"
     ],
     "entity_name": "RigUtilization",
-    "group": "work-product-component",
+    "group": "master-data",
     "inherited_from": [
       {
-        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
-        "name": "WorkProductComponent"
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
       }
     ],
-    "kind": "osdu:wks:work-product-component--RigUtilization:1.0.0",
+    "kind": "osdu:wks:master-data--RigUtilization:1.0.0",
     "relations": [
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetEntity": "AbstractMaster.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetEntity": "AbstractProject.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -7322,14 +7296,14 @@
       {
         "cardinality": "1",
         "name": "WellID",
-        "targetEntity": "Well",
+        "targetEntity": "WellPlanningWell",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
         "name": "WellboreID",
-        "targetEntity": "Wellbore",
+        "targetEntity": "WellPlanningWellbore",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -8435,6 +8409,20 @@
       },
       {
         "cardinality": "*",
+        "name": "Phases.WellIDs",
+        "targetEntity": "WellPlanningWell",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Phases.WellboreIDs",
+        "targetEntity": "WellPlanningWellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
         "name": "Phases.RiskIDs",
         "targetEntity": "AbstractWellRisk.1.0.0",
         "targetGroup": "work-product-component",
@@ -8444,7 +8432,7 @@
         "cardinality": "*",
         "name": "Phases.BHARunIDs",
         "targetEntity": "BHARun",
-        "targetGroup": "work-product-component",
+        "targetGroup": "master-data",
         "type": "relation"
       },
       {
@@ -8465,7 +8453,7 @@
         "cardinality": "*",
         "name": "Phases.EvaluationPlanID",
         "targetEntity": "EvaluationPlan",
-        "targetGroup": "work-product-component",
+        "targetGroup": "master-data",
         "type": "relation"
       },
       {
@@ -8547,20 +8535,20 @@
         "cardinality": "1",
         "name": "RigUtilizationID",
         "targetEntity": "RigUtilization",
-        "targetGroup": "work-product-component",
+        "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
         "name": "WellID",
-        "targetEntity": "Well",
+        "targetEntity": "WellPlanningWell",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
         "name": "WellboreID",
-        "targetEntity": "Wellbore",
+        "targetEntity": "WellPlanningWellbore",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -8890,6 +8878,13 @@
         "targetEntity": "GeoPoliticalEntity",
         "targetGroup": "master-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
       }
     ]
   },
@@ -8922,7 +8917,7 @@
       },
       {
         "cardinality": "1",
-        "name": "WellID",
+        "name": "WellPlanningWellID",
         "targetEntity": "Well",
         "targetGroup": "master-data",
         "type": "relation"
@@ -9030,6 +9025,13 @@
         "name": "PPFGDatasetID",
         "targetEntity": "PPFGDataset",
         "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
         "type": "relation"
       }
     ]
@@ -9240,14 +9242,14 @@
       {
         "cardinality": "1",
         "name": "WellID",
-        "targetEntity": "Well",
+        "targetEntity": "WellPlanningWell",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
         "name": "WellboreID",
-        "targetEntity": "Wellbore",
+        "targetEntity": "WellPlanningWellbore",
         "targetGroup": "master-data",
         "type": "relation"
       },

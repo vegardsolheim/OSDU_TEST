@@ -1,8 +1,8 @@
 {
   "x-osdu-license": "Copyright 2021, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
-  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/BHARun.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/BHARun.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "x-osdu-schema-source": "osdu:wks:work-product-component--BHARun:1.0.0",
+  "x-osdu-schema-source": "osdu:wks:master-data--BHARun:1.0.0",
   "title": "BHARun",
   "description": "A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole.",
   "type": "object",
@@ -11,15 +11,15 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-BHARun:[\\w\\-\\.\\:\\%]+$",
-      "example": "namespace:work-product-component--BHARun:0260e996-daaf-5b2c-af65-b8ade75340e5"
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-BHARun:[\\w\\-\\.\\:\\%]+$",
+      "example": "namespace:master-data--BHARun:a828c845-101a-5ca0-a729-84fe19cf8841"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
       "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
-      "example": "osdu:wks:work-product-component--BHARun:1.0.0"
+      "example": "osdu:wks:master-data--BHARun:1.0.0"
     },
     "version": {
       "description": "The version number of this OSDU resource; set by the framework.",
@@ -94,10 +94,10 @@
           "$ref": "../abstract/AbstractCommonResources.1.0.0.json"
         },
         {
-          "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+          "$ref": "../abstract/AbstractMaster.1.0.0.json"
         },
         {
-          "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+          "$ref": "../abstract/AbstractProject.1.0.0.json"
         },
         {
           "type": "object",
@@ -110,11 +110,11 @@
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWell:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
-                  "EntityType": "Well"
+                  "EntityType": "WellPlanningWell"
                 }
               ]
             },
@@ -126,11 +126,11 @@
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
-                  "EntityType": "Wellbore"
+                  "EntityType": "WellPlanningWellbore"
                 }
               ]
             },
@@ -206,7 +206,7 @@
             "Dogleg": {
               "type": "number",
               "title": "Dogleg",
-              "description": "Planned dogleg severity.",
+              "description": "dogleg severity.",
               "x-osdu-skip-indexing": true,
               "x-osdu-frame-of-reference": "UOM:angle per length",
               "x-osdu-attribution-authority": "The Open Group",
@@ -2769,8 +2769,8 @@
   "x-osdu-review-status": "NOT APPROVED!",
   "x-osdu-inheriting-from-kind": [
     {
-      "name": "WorkProductComponent",
-      "kind": "osdu:wks:AbstractWPCGroupType:1.0.0"
+      "name": "Project",
+      "kind": "osdu:wks:AbstractProject:1.0.0"
     }
   ]
 }
