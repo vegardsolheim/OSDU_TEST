@@ -160,6 +160,21 @@
                     "title": "Measured Depth End",
                     "description": "The Measured depth at the base of the hole section",
                     "x-osdu-frame-of-reference": "UOM:length"
+                  },
+                  "BHARunIDs": {
+                    "type": "array",
+                    "title": "BHA Run IDs",
+                    "description": "The BHA Runs plans for this hole sections",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-BHARun:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "master-data",
+                          "EntityType": "BHARun"
+                        }
+                      ]
+                    }
                   }
                 },
                 "required": [

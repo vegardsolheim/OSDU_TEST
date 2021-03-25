@@ -9255,6 +9255,13 @@
       },
       {
         "cardinality": "*",
+        "name": "HoleSections.BHARunIDs",
+        "targetEntity": "BHARun",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
         "name": "InstalledTubulars.TubularAssemblyID",
         "targetEntity": "TubularAssembly",
         "targetGroup": "work-product-component",
