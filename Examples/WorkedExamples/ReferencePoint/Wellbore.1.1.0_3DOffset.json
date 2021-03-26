@@ -108,7 +108,7 @@
         "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
         "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:ft:",
-        "VerticalMeasurementDescription": "This is a horizontal and vertical",
+        "VerticalMeasurementDescription": "This is a reference point shifted horizontally and vertically.",
         "ReferencePoint": {
           "ReferencePointID": "namespace:master-data--ChainedReferencePoint:c67445ce-a6cf-5158-b932-58a7ad5598ae:",
           "OffsetX": 100.0,
