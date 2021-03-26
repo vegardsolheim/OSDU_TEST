@@ -45,7 +45,7 @@
     "Elevation": 1902.88,
     "Type": "VerticalReference",
     "Name": "North-Dakota, USA",
-    "Description": "A vertical reference plane representing the mean sea level.",
+    "Description": "A vertical reference plane representing 1902.88 ft above mean sea level.",
     "ExtensionProperties": {}
   }
 }
