@@ -31,11 +31,11 @@
   },
   "meta": [],
   "data": {
-    "Name": "1903 ft above mean sea level",
+    "Name": "20 ft above 1902.88 ft above MSL",
     "Description": "An example for a chained vertical reference, vertical offset 1903 ft (positive as elevation).",
     "Point": {
       "ReferencePointID": "namespace:master-data--ReferencePoint:VerticalReference-873aaec1-37bf-58cc-b298-955ddadcc961:",
-      "OffsetElevation": 1903,
+      "OffsetElevation": 20,
       "Type": "ChainedVerticalReference"
     },
     "ExtensionProperties": {}

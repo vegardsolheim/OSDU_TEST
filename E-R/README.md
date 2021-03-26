@@ -215,6 +215,7 @@
 * [WellLog.1.0.0](work-product-component/WellLog.1.0.0.md)
 * [WellLog.1.1.0](work-product-component/WellLog.1.1.0.md)
 * [WellboreMarkerSet.1.0.0](work-product-component/WellboreMarkerSet.1.0.0.md)
+* [WellboreMarkerSet.1.1.0](work-product-component/WellboreMarkerSet.1.1.0.md)
 * [WellboreTrajectory.1.0.0](work-product-component/WellboreTrajectory.1.0.0.md)
 ## "work-product" Schemas
 * [WorkProduct.1.0.0](work-product/WorkProduct.1.0.0.md)

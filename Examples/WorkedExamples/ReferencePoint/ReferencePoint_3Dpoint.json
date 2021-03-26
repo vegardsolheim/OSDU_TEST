@@ -47,7 +47,8 @@
               "type": "AnyCrsPoint",
               "coordinates": [
                 2127179.603689463,
-                121971.87981124787
+                121971.87981124787,
+                0.0
               ]
             }
           }
@@ -63,7 +64,8 @@
               "type": "Point",
               "coordinates": [
                 -100.0,
-                46.0
+                46.0,
+                0.0
               ]
             }
           }
@@ -76,8 +78,8 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "Type": "ReferencePoint3D",
-    "Name": "2222+22 Hague, North-Dakota, USA",
-    "Description": "An arbitrary point in North-Dakota, southern part.",
+    "Name": "2222+22 Hague, North-Dakota, USA, MSL",
+    "Description": "An arbitrary point in North-Dakota, southern part, Mean Sea Level.",
     "ExtensionProperties": {}
   }
 }
