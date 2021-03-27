@@ -72,6 +72,7 @@ class Constants(object):
         'nested',
         'nested-allOf'
     ]
+    SIDE_CAR = 'SideCar'
     NO_SYSTEM_PROPERTIES_GROUP_TYPES = ['abstract', 'manifest', 'data-collection']  # they are NOT group-types!
     GENERIC = 'Generic'
     REFERENCE_DATA_GROUP_TYPE = GROUP_TYPES[3]  # watch that reference-data stays
@@ -147,6 +148,7 @@ class Constants(object):
     X_SCHEMA_SOURCE = 'x-osdu-schema-source'
     X_INHERITING_FROM = 'x-osdu-inheriting-from-kind'
     X_SUPPORTED_FORMATS = 'x-osdu-supported-file-formats'
+    X_SIDE_CAR = 'x-osdu-side-car-type-to'
     ABSTRACTIONS = {'AbstractReferenceType': 'ReferenceType',
                     'AbstractWPCGroupType': 'WorkProductComponent',
                     'AbstractProject': 'Project',
@@ -582,6 +584,7 @@ class ExcelProposalParser(object):
         self.schema = dict()
         self.array_prp = None
         self.rework = dict()
+        self.is_side_car = False
         self.properties = None
         self.pps = None  # proposed property sheet, parsed
         all_files = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT, search_expression='*.xlsx')
@@ -611,6 +614,7 @@ class ExcelProposalParser(object):
 
     def __parse_one_proposal_file(self, file: str):
         self.current_workbook = os.path.basename(file)
+        self.is_side_car = False  # reset
         print('Working with {}'.format(self.current_workbook))
         self.group_type = os.path.basename(os.path.dirname(file))
         wb = openpyxl.load_workbook(filename=file, data_only=True)
@@ -703,10 +707,26 @@ class ExcelProposalParser(object):
             required = self.__add_properties(obj_prp)
             if len(required) > 0:
                 container[Constants.REQUIRED] = required
+            self.__check_side_car()
             ok = True
         else:
             ok = False
         return ok
+
+    def __check_side_car(self):
+        sc = None
+        if self.is_side_car:
+            for p in self.pps.properties:
+                rfo = p.get(self.HDR_PRP[self.HDR_PRP_RFO])
+                rov = p.get(self.HDR_PRP[self.HDR_PRP_ROV], '')
+                grp = p.get(self.HDR_PRP[self.HDR_PRP_GRP])
+                found = rfo is not None and grp is not None
+                if found:
+                    sc = '{}:{}:{}{}{}:{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
+                                                  grp, Constants.SEPARATOR_UNESCAPED, rfo, rov)
+                    break
+        if sc is not None:
+            self.schema[Constants.X_SIDE_CAR] = sc
 
     def __add_properties(self, prp):
         required = list()
@@ -854,9 +874,10 @@ class ExcelProposalParser(object):
     def __default_all_of(self, sheet_group_type: str):
         group_type = sheet_group_type.split('/')[0]
         sub_type = sheet_group_type.split('/')[-1]
+        self.is_side_car = sub_type == Constants.SIDE_CAR
         all_of = list()
         if group_type == 'master-data':
-            if self.__must_add_abstract_master(self.current_workbook):
+            if self.__must_add_abstract_master(self.current_workbook, sub_type):
                 all_of.append({Constants.D_REF: '../abstract/AbstractMaster.1.0.0.json'})
             if sub_type == 'Facility':
                 all_of.append({Constants.D_REF: '../abstract/AbstractFacility.1.0.0.json'})
@@ -877,7 +898,9 @@ class ExcelProposalParser(object):
         return all_of
 
     @staticmethod
-    def __must_add_abstract_master(entity_name: str) -> bool:
+    def __must_add_abstract_master(entity_name: str, sub_type: str) -> bool:
+        if sub_type == Constants.SIDE_CAR:
+            return False
         for slim in Constants.SLIM_MASTER_TYPES:
             if entity_name.startswith(slim):
                 return False

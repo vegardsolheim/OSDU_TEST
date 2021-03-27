@@ -576,6 +576,7 @@ class Report(object):
         lines.append('# {} {}'.format(title, schema_status))
         if 'description' in schema:
             lines.append(schema['description'])
+        self.__report_side_car_info(schema, lines)
         lines.append('* Source `kind` (`{}`): `{}`'.format(Constants.X_SCHEMA_SOURCE,
                                                            schema.get(Constants.X_SCHEMA_SOURCE, 'Not defined')))
         lines.extend(self.__report_type_meta(schema))
@@ -620,6 +621,15 @@ class Report(object):
 
     def __need_review_proposal(self) -> bool:
         return self.generate_review_proposal and self.generate_review_proposal in self.entity
+
+    def __report_side_car_info(self, schema: dict, lines: list):
+        side_car = schema.get(Constants.X_SIDE_CAR)
+        if isinstance(side_car, str) and side_car.count(':') >= 3:
+            other_entity = side_car.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+            md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(other_entity)
+            md_file = pathlib.Path(Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix()
+            lines.append('* **This is a side-car object**, which delivers bounded context for the domain, '
+                         'extending `{}` &rarr; [{}]({})'.format(side_car, other_entity, md_file))
 
     @staticmethod
     def __report_notes(lines: list):

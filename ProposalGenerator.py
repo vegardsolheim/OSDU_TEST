@@ -2,8 +2,10 @@ import os
 import argparse
 import json
 import xlsxwriter
+# noinspection PyPep8Naming
 import xlsxwriter.worksheet as WS
 import xlsxwriter.utility as xls_utility
+from typing import Union
 from OsduSchemaComposer import Utility, Constants, Logger, DerivedPropertiesAndRelationships
 
 
@@ -49,7 +51,7 @@ class ProposalGenerator(object):
     ABSTRACTIONS = ['abstract/AbstractFacility.', 'abstract/AbstractProject.', 'abstract/AbstractWorkProductComponent.',
                     'abstract/AbstractWPCGroupType.', 'abstract/AbstractReferenceType.',
                     'abstract/AbstractCommonResources']
-    GROUP_TYPES = ['master-data', 'master-data/Facility', 'master-data/Project',
+    GROUP_TYPES = ['master-data', 'master-data/Facility', 'master-data/Project', 'master-data/SideCar',
                    'reference-data', 'abstract', 'work-product', 'work-product-component',
                    'data-collection', 'dataset', 'dataset/File', 'dataset/FileCollection',
                    'type', 'nested', 'nested-allOf', '<Group Type>']
@@ -382,6 +384,7 @@ class ProposalGenerator(object):
     def __extract_entity_properties(self) -> dict:
         result = dict()
         kind = self.generated.get(Constants.X_SCHEMA_SOURCE, 'ns:wks:<Group Type>--NoObjectName:NoVersion')
+        side_car = self.generated.get(Constants.X_SIDE_CAR)
         result[self.HDR_VER] = self.__get_sem_version_number(kind)
         result[self.HDR_NAM] = kind.split(':')[-2].split(Constants.SEPARATOR_UNESCAPED)[-1]
         result[self.HDR_TIT] = self.generated.get(Constants.TITLE, 'No Title')
@@ -394,15 +397,21 @@ class ProposalGenerator(object):
             gty = os.path.basename(os.path.dirname(self.workbook_path))  # derive pseudo group-type from path
             result[self.HDR_GTY] = gty
         if result[self.HDR_GTY] == 'master-data':
-            prp = self.generated.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA, dict()).get(Constants.ALL_OF,
-                                                                                                       dict())
+            self.__set_master_sub_type(result, side_car)
+        return result
+
+    def __set_master_sub_type(self, result: dict, side_car: Union[str, None]):
+        if side_car is not None:
+            result[self.HDR_GTY] = 'master-data/SideCar'
+        else:
+            prp = self.generated.get(Constants.PROPERTIES,
+                                     dict()).get(Constants.SYS_DATA, dict()).get(Constants.ALL_OF, dict())
             for one in prp:
                 d_ref = one.get(Constants.D_REF, '')
                 if 'AbstractProject' in d_ref:
                     result[self.HDR_GTY] = 'master-data/Project'
                 elif 'AbstractFacility' in d_ref:
                     result[self.HDR_GTY] = 'master-data/Facility'
-        return result
 
     def __get_sem_version_number(self, kind: str) -> str:
         if self.sem_version is not None:
@@ -621,7 +630,8 @@ class OsduTemplate(object):
                                                                     'indicating the source property holding the '
                                                                     'which-relationID to the target object to extract '
                                                                     'the which-property name.',
-                                                   'error_message': 'N or Y:which-entity:which-property to derive from'})
+                                                   'error_message': 'N or Y:which-entity:which-property to derive from'}
+                           )
         col = self.__look_up_record_column_no('Is Indexed?')
         ws.data_validation(sr, col, sr + nr, col, {'validate': 'list',
                                                    'input_title': 'Is property indexed?',
