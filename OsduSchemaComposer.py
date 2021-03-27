@@ -654,6 +654,7 @@ class ExcelProposalParser(object):
         self.major = versions[0]
         self.minor = versions[1]
         self.patch = versions[2]
+        self.context = 'workbook {}; sheet {}'.format(self.current_workbook, self.pps.sheet.title)
         if self.__create_schema():
             Utility.save_json(self.schema, self.pps.authoring)
         else:
