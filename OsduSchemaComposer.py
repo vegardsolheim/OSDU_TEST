@@ -585,6 +585,7 @@ class ExcelProposalParser(object):
         self.array_prp = None
         self.rework = dict()
         self.is_side_car = False
+        self.context = ''
         self.properties = None
         self.pps = None  # proposed property sheet, parsed
         all_files = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT, search_expression='*.xlsx')
@@ -729,10 +730,9 @@ class ExcelProposalParser(object):
             self.schema[Constants.X_SIDE_CAR] = sc
 
     def __add_properties(self, prp):
-        context = 'workbook {}; sheet {}'.format(self.current_workbook, self.pps.sheet.title)
         required = list()
         for p in self.pps.properties:
-            proposal = ProposalRecord(p, self.__validate_inclusion, self.spell, context)
+            proposal = ProposalRecord(p, self.__validate_inclusion, self.spell, self.context)
             if proposal.is_valid() and p.get('State', 'n/a') != ProposalSheet.REJECTED:
                 schema = dict()
                 required.extend(proposal.set_record(self, schema))
@@ -741,6 +741,7 @@ class ExcelProposalParser(object):
 
     def import_from_sheet(self, prp_dict: dict, rfo: str, is_all_of: bool):
         if rfo in self.named_objects:
+            self.context = 'workbook {}; sheet {}'.format(self.current_workbook, rfo)
             pps = self.named_objects[rfo]
             title = pps.header_obj_values.get(self.HDR_OBJ[self.HDR_TITLE])
             if title and len(title) > 0 and Constants.TITLE not in prp_dict:
@@ -776,8 +777,7 @@ class ExcelProposalParser(object):
 
     def __add_nested_member(self, p, prp_dict):
         self.spell.context = self.current_workbook
-        context = 'workbook {}; sheet {}'.format(self.current_workbook, self.pps.sheet.title)
-        proposal = ProposalRecord(p, self.__validate_inclusion, self.spell, context)
+        proposal = ProposalRecord(p, self.__validate_inclusion, self.spell, self.context)
         properties = prp_dict.get(Constants.PROPERTIES, dict())
         if proposal.is_valid() and proposal.name:
             self.__create_nested_member(properties, proposal, prp_dict)
