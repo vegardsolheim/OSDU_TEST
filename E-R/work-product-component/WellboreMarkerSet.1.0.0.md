@@ -135,6 +135,17 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# WellboreMarkerSet.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| referred to by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | WellboreMarkerSetID | one |
+| referred to by | [WellPlanningWellbore.1.0.1](../master-data/WellPlanningWellbore.1.0.1.md) | WellboreMarkerSetID | one |
+| referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | WellboreMarkerSetID | one |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram WellboreMarkerSet
  

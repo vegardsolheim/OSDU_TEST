@@ -98,6 +98,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| referred to by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | TargetFormation | one |
 | referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | TargetFormation | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

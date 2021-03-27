@@ -40,9 +40,13 @@ A geographic object which can be described by a set of points.
 | included by | [AbstractWorkProductComponent.1.0.0](AbstractWorkProductComponent.1.0.0.md) | SpatialArea | one |
 | included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | SpatialPoint | one |
 | included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | SpatialArea | one |
+| included by | [GeometricTargetSet.1.0.0](../master-data/GeometricTargetSet.1.0.0.md) | Targets.Location | many (as array) |
+| included by | [GeometricTargetSet.1.0.0](../master-data/GeometricTargetSet.1.0.0.md) | Targets.Geometry.GeometrySections.Location | many (as array) |
 | included by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | FirstLocation | one |
 | included by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | LastLocation | one |
 | included by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | LiveTraceOutline | one |
+| included by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | ProjectedBottomHoleLocation | one |
+| included by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | GeographicBottomHoleLocation | one |
 | included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | ProjectedBottomHoleLocation | one |
 | included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | GeographicBottomHoleLocation | one |
 | included by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | SpatialPoint | one |

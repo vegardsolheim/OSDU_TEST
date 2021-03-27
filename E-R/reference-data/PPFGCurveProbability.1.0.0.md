@@ -94,6 +94,9 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| referred to by | [ActivityPlan.1.0.0](../master-data/ActivityPlan.1.0.0.md) | WellPlanningActivities.ProductiveTimeStatistics.ProbabilityTypeID | many (as array) |
+| referred to by | [ActivityPlan.1.0.0](../master-data/ActivityPlan.1.0.0.md) | WellPlanningActivities.NonProductiveTimeStatistics.ProbabilityTypeID | many (as array) |
+| referred to by | [ActivityPlan.1.0.0](../master-data/ActivityPlan.1.0.0.md) | WellPlanningActivities.RateOfPenetrationStatiscs.ProbabilityTypeID | many (as array) |
 | referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves.CurveProbabilityID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

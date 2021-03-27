@@ -143,7 +143,10 @@ Work Product Component describing an individual instance of a wellbore trajector
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | WellboreTVDTrajectoryID | one |
+| referred to by | [CasingDesign.1.0.0](../master-data/CasingDesign.1.0.0.md) | TrajectoryID | one |
 | referred to by | [PPFGDataset.1.0.0](PPFGDataset.1.0.0.md) | ReferenceWellTrajectoryID | one |
+| referred to by | [PlannedLithology.1.0.0](PlannedLithology.1.0.0.md) | GeologyIntervals.ReferenceWellboreTrajectoryID | many (as array) |
+| referred to by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | DefinitiveTrajectoryID | one |
 | referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | DefinitiveTrajectoryID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

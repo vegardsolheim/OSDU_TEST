@@ -212,6 +212,7 @@ Status: Published
 | referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | HorizontalCRSID | one |
 | referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | HorizontalCRSID | one |
 | referred to by | [Well.1.0.0](../master-data/Well.1.0.0.md) | DefaultVerticalCRSID | one |
+| referred to by | [WellPlanningWell.1.0.0](../master-data/WellPlanningWell.1.0.0.md) | DefaultVerticalCRSID | one |
 | referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | ProjectedCRSID | one |
 | referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | GeographicCRSID | one |
  

@@ -90,6 +90,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| referred to by | [SurveyProgram.1.0.0](../master-data/SurveyProgram.1.0.0.md) | SurveySections.SurveyCalculationTypeID | many (as array) |
 | referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | CalculationMethodType | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

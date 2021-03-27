@@ -142,6 +142,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | CementToolTubularComponentID | one |
 | referred to by | [TubularUmbilical.1.0.0](TubularUmbilical.1.0.0.md) | ConnectedTubularComponentID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

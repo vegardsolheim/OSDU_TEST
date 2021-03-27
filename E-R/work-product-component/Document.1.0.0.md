@@ -115,6 +115,16 @@ A document can be any document that is required to be stored in an electronic fo
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# Document.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| referred to by | [WellBarrierElementTest.1.0.0](../master-data/WellBarrierElementTest.1.0.0.md) | TestSteps.SchematicID | many (as array) |
+| referred to by | [WellBarrierElementTestPlan.1.0.0](../master-data/WellBarrierElementTestPlan.1.0.0.md) | TestSteps.SchematicID | many (as array) |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram Document
  

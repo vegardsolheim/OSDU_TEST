@@ -57,20 +57,40 @@ Properties shared with all master-data schema instances.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| included by | [ActivityPlan.1.0.0](../master-data/ActivityPlan.1.0.0.md) | allOf | one |
 | included by | [Agreement.1.0.0](../master-data/Agreement.1.0.0.md) | allOf | one |
+| included by | [BHARun.1.0.0](../master-data/BHARun.1.0.0.md) | allOf | one |
 | included by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | allOf | one |
+| included by | [CIT.1.0.0](../master-data/CIT.1.0.0.md) | allOf | one |
+| included by | [CasingDesign.1.0.0](../master-data/CasingDesign.1.0.0.md) | allOf | one |
 | included by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | allOf | one |
+| included by | [EvaluationPlan.1.0.0](../master-data/EvaluationPlan.1.0.0.md) | allOf | one |
 | included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | allOf | one |
+| included by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | allOf | one |
 | included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | allOf | one |
+| included by | [GeometricTargetSet.1.0.0](../master-data/GeometricTargetSet.1.0.0.md) | allOf | one |
+| included by | [LicenseAgreement.1.0.0](../master-data/LicenseAgreement.1.0.0.md) | allOf | one |
 | included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | allOf | one |
+| included by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | allOf | one |
 | included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | allOf | one |
 | included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | allOf | one |
+| included by | [Rig.1.0.0](../master-data/Rig.1.0.0.md) | allOf | one |
+| included by | [RigUtilization.1.0.0](../master-data/RigUtilization.1.0.0.md) | allOf | one |
+| included by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | allOf | one |
+| included by | [RunParameterPlan.1.0.0](../master-data/RunParameterPlan.1.0.0.md) | allOf | one |
 | included by | [Seismic2DInterpretationSet.1.0.0](../master-data/Seismic2DInterpretationSet.1.0.0.md) | allOf | one |
 | included by | [Seismic3DInterpretationSet.1.0.0](../master-data/Seismic3DInterpretationSet.1.0.0.md) | allOf | one |
 | included by | [SeismicAcquisitionSurvey.1.0.0](../master-data/SeismicAcquisitionSurvey.1.0.0.md) | allOf | one |
 | included by | [SeismicProcessingProject.1.0.0](../master-data/SeismicProcessingProject.1.0.0.md) | allOf | one |
+| included by | [SurveyProgram.1.0.0](../master-data/SurveyProgram.1.0.0.md) | allOf | one |
 | included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | allOf | one |
+| included by | [WellActivityProgram.1.0.0](../master-data/WellActivityProgram.1.0.0.md) | allOf | one |
+| included by | [WellBarrierElementTest.1.0.0](../master-data/WellBarrierElementTest.1.0.0.md) | allOf | one |
+| included by | [WellBarrierElementTestPlan.1.0.0](../master-data/WellBarrierElementTestPlan.1.0.0.md) | allOf | one |
+| included by | [WellPlanningWell.1.0.0](../master-data/WellPlanningWell.1.0.0.md) | allOf | one |
+| included by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | allOf | one |
 | included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | allOf | one |
+| included by | [WellboreArchitecture.1.0.0](../master-data/WellboreArchitecture.1.0.0.md) | allOf | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

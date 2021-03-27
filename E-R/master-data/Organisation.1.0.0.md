@@ -104,6 +104,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | referred to by | [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md) | DefinitionOrganisationID | one |
+| referred to by | [AbstractContact.1.0.0](../abstract/AbstractContact.1.0.0.md) | OrganisationID | one |
 | referred to by | [AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) | InitialOperatorID | one |
 | referred to by | [AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) | CurrentOperatorID | one |
 | referred to by | [AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) | DataSourceOrganisationID | one |
@@ -112,7 +113,12 @@ A legal or administrative body, institution, or company, or any of its divisions
 | referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Contractors.ContractorOrganisationID | many (as array) |
 | referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Personnel.CompanyOrganisationID | many (as array) |
 | referred to by | [Agreement.1.0.0](Agreement.1.0.0.md) | Counterparties | many (as array) |
+| referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | FluidsSupplierID | one |
 | referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | ServiceCompanyID | one |
+| referred to by | [PlannedCementJob.1.0.0](PlannedCementJob.1.0.0.md) | ContractorID | one |
+| referred to by | [Rig.1.0.0](Rig.1.0.0.md) | OwnerID | one |
+| referred to by | [Risk.1.0.0](Risk.1.0.0.md) | AffectedPersonnel | one |
+| referred to by | [SurveyProgram.1.0.0](SurveyProgram.1.0.0.md) | SurveySections.SurveyCompanyID | many (as array) |
 | referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | ManufacturerID | one |
 | referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | SupplierID | one |
 | referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | ServiceCompanyID | one |

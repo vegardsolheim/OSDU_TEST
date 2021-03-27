@@ -105,6 +105,8 @@ A named geographical area which is defined and administered by an official entit
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | referred to by | [AbstractGeoPoliticalContext.1.0.0](../abstract/AbstractGeoPoliticalContext.1.0.0.md) | GeoPoliticalEntityID | one |
+| referred to by | [WellPlanningWell.1.0.0](WellPlanningWell.1.0.0.md) | BlockID | one |
+| referred to by | [WellPlanningWell.1.0.1](WellPlanningWell.1.0.1.md) | BlockID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
