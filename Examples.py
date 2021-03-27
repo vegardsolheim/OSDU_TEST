@@ -223,7 +223,7 @@ class MainExampleGenerator(object):
                 MainExampleGenerator.__handle_surrogate_keys_list(key, item)
 
     @staticmethod
-    def __fix_surrogate_relationship(key: str, relation: str) ->  Union[str, None]:
+    def __fix_surrogate_relationship(key: str, relation: str) -> Union[str, None]:
         result = None
         if key == 'Datasets':
             et = 'dataset--AnyDataset'
@@ -498,8 +498,15 @@ class ExampleGenerator(object):
                 return p_example[0]
         elif p_type == 'number':
             if isinstance(p_example, list):
-                return float(p_example[0])
-            return float(p_example)
+                v = p_example[0]
+            else:
+                v = p_example
+            try:
+                v = float(v)
+            except ValueError as err:
+                print('Error converting example value: {}'.format(err))
+                v = -123.0
+            return v
         elif p_type == 'integer':
             return int(p_example)
         elif p_type == 'boolean':
@@ -931,6 +938,9 @@ class ExampleValidator(object):
             return True
         except jsonschema.ValidationError as err:
             print(err)
+            return False
+        except jsonschema.exceptions.SchemaError as err:
+            print('Schema error: {}'.format(err))
             return False
 
 

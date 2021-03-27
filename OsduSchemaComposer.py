@@ -729,9 +729,10 @@ class ExcelProposalParser(object):
             self.schema[Constants.X_SIDE_CAR] = sc
 
     def __add_properties(self, prp):
+        context = 'workbook {}; sheet {}'.format(self.current_workbook, self.pps.sheet.title)
         required = list()
         for p in self.pps.properties:
-            proposal = ProposalRecord(p, self.__validate_inclusion, self.spell)
+            proposal = ProposalRecord(p, self.__validate_inclusion, self.spell, context)
             if proposal.is_valid() and p.get('State', 'n/a') != ProposalSheet.REJECTED:
                 schema = dict()
                 required.extend(proposal.set_record(self, schema))
@@ -775,7 +776,8 @@ class ExcelProposalParser(object):
 
     def __add_nested_member(self, p, prp_dict):
         self.spell.context = self.current_workbook
-        proposal = ProposalRecord(p, self.__validate_inclusion, self.spell)
+        context = 'workbook {}; sheet {}'.format(self.current_workbook, self.pps.sheet.title)
+        proposal = ProposalRecord(p, self.__validate_inclusion, self.spell, context)
         properties = prp_dict.get(Constants.PROPERTIES, dict())
         if proposal.is_valid() and proposal.name:
             self.__create_nested_member(properties, proposal, prp_dict)
@@ -1114,7 +1116,7 @@ class ProposalSheet(object):
 
 
 class ProposalRecord(object):
-    def __init__(self, prp: dict, inclusion_validator, spell: OsduSpellChecker):
+    def __init__(self, prp: dict, inclusion_validator, spell: OsduSpellChecker, context: str):
         self.spell = spell
         self.inclusion_validator = inclusion_validator
         self.prp = prp
@@ -1126,6 +1128,8 @@ class ProposalRecord(object):
             else:
                 Logger.error_abort('Error: empty property name.')
         self.type = self.__set_string(ExcelProposalParser.HDR_PRP_TYP, 'none').lower()
+        if self.type == 'none':
+            Logger.log_error_or_warning('Error: {} missing type for property {}'.format(context, self.name))
         self.description = self.__set_string(ExcelProposalParser.HDR_PRP_DSC)
         self.example = self.__set_string(ExcelProposalParser.HDR_PRP_EXP)
         self.pattern = None
