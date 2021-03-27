@@ -69,7 +69,7 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 # Reference Values for PPFGCurveMainFamily.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|

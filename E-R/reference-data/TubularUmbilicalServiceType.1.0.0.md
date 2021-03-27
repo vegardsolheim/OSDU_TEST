@@ -69,7 +69,7 @@ Used to describe the service the umbilical is designed for (such as "Standard", 
 # Reference Values for TubularUmbilicalServiceType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Code|

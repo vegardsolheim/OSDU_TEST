@@ -69,7 +69,7 @@ Describes the level of processing each PPFG curve went through
 # Reference Values for PPFGCurveProcessingType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|

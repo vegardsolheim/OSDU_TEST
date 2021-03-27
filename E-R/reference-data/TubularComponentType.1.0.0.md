@@ -69,7 +69,7 @@ Specifies the types of components that can be used in a tubular string. These ar
 # Reference Values for TubularComponentType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Code|

@@ -69,7 +69,7 @@ Used to describe the type of tubular assemblies.
 # Reference Values for TubularAssemblyType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|Description|Code|

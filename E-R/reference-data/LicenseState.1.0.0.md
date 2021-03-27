@@ -69,7 +69,7 @@ The record's license state. Typical values are: "Proprietary", "Licensed", "Unli
 # Reference Values for LicenseState.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|

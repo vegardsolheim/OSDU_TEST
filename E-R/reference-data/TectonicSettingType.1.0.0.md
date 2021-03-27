@@ -69,7 +69,7 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
 # Reference Values for TectonicSettingType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|

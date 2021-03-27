@@ -69,7 +69,7 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 # Reference Values for DataRulePurposeType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|ID|Description|Code|

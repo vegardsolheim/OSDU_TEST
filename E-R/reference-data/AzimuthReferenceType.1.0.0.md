@@ -69,7 +69,7 @@ Used to describe the type of azimuth reference, e.g. 'True North', 'Grid North',
 # Reference Values for AzimuthReferenceType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|AliasNameTypeID|Description|Code|

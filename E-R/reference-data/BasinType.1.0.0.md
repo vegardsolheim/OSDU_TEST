@@ -69,7 +69,7 @@ A geologic region where an accumulation of deposited sediments has depressed or 
 # Reference Values for BasinType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|

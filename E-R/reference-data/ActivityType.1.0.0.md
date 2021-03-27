@@ -69,7 +69,7 @@ Used to describe the type of activity the data results - such as RunActivity, Pu
 # Reference Values for ActivityType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|

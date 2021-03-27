@@ -69,7 +69,7 @@ The type of collar used to couple the tubular with another tubing string.
 # Reference Values for TubularComponentPinBoxType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|

@@ -69,7 +69,7 @@ Used to describe the type of schema formats.
 # Reference Values for SchemaFormatType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|

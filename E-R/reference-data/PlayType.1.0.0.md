@@ -69,7 +69,7 @@ The focus or area conducive to hydrocarbon discovery and includes the related ac
 # Reference Values for PlayType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|

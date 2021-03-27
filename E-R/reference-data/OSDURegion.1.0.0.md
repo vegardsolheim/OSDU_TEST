@@ -69,7 +69,7 @@ Used to describe the OSDU regions.
 # Reference Values for OSDURegion.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|

@@ -69,7 +69,7 @@ A general classification of the functional capability of a constructed object at
 # Reference Values for FacilityStateType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Description|Code|AttributionAuthority|AttributionPublication|

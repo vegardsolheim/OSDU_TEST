@@ -69,7 +69,7 @@ Used to describe the type of sections.
 # Reference Values for SectionType.1.0.0
 
 
-Status: Authoring
+Status: Published
 
 
 |Name|Code|
