@@ -779,21 +779,26 @@ class Report(object):
             if 'properties' in schema:
                 self.__process_schema_properties(all_properties, cumulative_name, parent_type, schema)
             elif Constants.TYPE in schema or 'const' in schema:
-                self.description_in_context = schema.get(Constants.DESCRIPTION, '')
-                if 'DEPRECATED' in self.description_in_context:
-                    self.is_deprecated = cumulative_name
-                    self.is_deprecated_prefix = cumulative_name
-                self.is_deprecated = cumulative_name.startswith(self.is_deprecated_prefix)
+                self.__watch_deprecation(cumulative_name, schema)
                 self.__process_schema_type(all_properties, cumulative_name, parent_schema, parent_type, required,
                                            schema)
                 self.description_in_context = None  # reset
+                self.is_deprecated = False # reset
             elif 'allOf' in schema or 'oneOf' in schema or 'anyOf' in schema:
                 self.__process_schema_of(all_properties, cumulative_name, parent_type, required, schema)
             elif '$ref' in schema:
+                self.__watch_deprecation(cumulative_name, schema)
                 ref_schema = self.__get_referenced_schema(schema['$ref'])
                 if ref_schema is not None:
                     self.__process_referenced_schema_fragment(all_properties, cumulative_name, ref_schema,
                                                               parent_type, required, schema)
+
+    def __watch_deprecation(self, cumulative_name, schema):
+        self.description_in_context = schema.get(Constants.DESCRIPTION, '')
+        if 'DEPRECATED' in self.description_in_context:
+            self.is_deprecated = cumulative_name
+            self.is_deprecated_prefix = cumulative_name
+        self.is_deprecated = cumulative_name.startswith(self.is_deprecated_prefix)
 
     def __add_object_description(self, schema: dict, cumulative_name: str, all_properties: list, parent_type,
                                  parent_schema, required):
@@ -863,7 +868,8 @@ class Report(object):
             fmt = '~~' + fmt + '~~'
         if fmt != '{}':
             for key in info.keys():
-                info[key] = fmt.format(info[key])
+                if info[key] != ' ':
+                    info[key] = fmt.format(info[key])
         all_properties.append(info)
 
     def __process_schema_properties(self, all_properties, cumulative_name, parent_type, schema):
