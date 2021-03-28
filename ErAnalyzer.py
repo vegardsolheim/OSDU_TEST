@@ -1572,8 +1572,16 @@ class ReferenceValueRepoScanner(object):
         return ''
 
     def find_type_catalog_entry(self, kind: str) -> dict:
-        catalog_item = self.type_catalog.get(kind, dict())
-        return catalog_item
+        if kind == 'ns:wks:None:0.0.0':
+            return dict()
+        catalog_item = self.type_catalog.get(kind)
+        if catalog_item is not None:
+            return catalog_item
+        search = ':'.join(kind.split(':')[:3])
+        for k, item in self.type_catalog.items():
+            if k.startswith(search):
+                return item
+        return dict()
 
 
 if __name__ == '__main__':
