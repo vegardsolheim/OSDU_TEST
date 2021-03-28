@@ -239,6 +239,8 @@ class ErAnalyzer(object):
                 if self.skip_filter is not None and not self.__do_expand(target_entity):
                     continue  # give up
                 name = relationship['name']
+                if relationship.get(Constants.X_SIDE_CAR, False):
+                    name = '[Side-Car relationship via]\\n{}'.format(name)
                 cardinality = relationship['cardinality']
                 rel_type = relationship[Constants.TYPE]
                 class_def, class_name = self.__class_definition(target_entity, group_type=group_type)
@@ -760,7 +762,10 @@ class Report(object):
         if entity_version == target:
             how = 'included by'
         elif entity_name == target:
-            how = 'referred to by'
+            if dependency.get(Constants.X_SIDE_CAR, False):
+                how = 'Side-Car extension'
+            else:
+                how = 'referred to by'
         md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(other_entity)
         if how is not None and md_file is not None:
             rel_path = pathlib.Path(Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix()
