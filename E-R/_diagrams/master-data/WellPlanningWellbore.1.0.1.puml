@@ -20,7 +20,7 @@ package "WellPlanningWellbore.1.0.1 Entity" <<rectangle>>
 class "WellPlanningWellbore" <<master-data>>
    note top of "WellPlanningWellbore" : Class evaluated\nin this E-R diagram
    class "Wellbore" <<master-data>>
-   "WellPlanningWellbore" --> "1" "Wellbore" : "WellboreID"
+   "WellPlanningWellbore" --> "1" "Wellbore" : "[Side-Car relationship via]\nWellboreID"
    abstract class "AbstractMaster" <<abstract>>
    "Wellbore" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractAliasNames" <<abstract>>
@@ -174,7 +174,7 @@ class "WellPlanningWellbore" <<master-data>>
    "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecifications.UnitOfMeasureID"
    class "WellPlanningWell" <<master-data>>
    "SurveyProgram" --> "1" "WellPlanningWell" : "WellID"
-   "WellPlanningWell" --> "1" "Well" : "WellID"
+   "WellPlanningWell" --> "1" "Well" : "[Side-Car relationship via]\nWellID"
    class "LicenseAgreement" <<master-data>>
    "Well" --> "1" "LicenseAgreement" : "LicenseID"
    "LicenseAgreement" *-- "1" "AbstractMaster" : "allOf"

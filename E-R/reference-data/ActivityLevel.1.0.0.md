@@ -6,6 +6,8 @@
 # ActivityLevel [Status: NOT APPROVED!]
 Proposed reference values: L1, L2, L3, L4, L5, L6
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ActivityLevel:1.0.0`
+* Governance Authorities: osdu
+* Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema ActivityLevel.1.0.0](../../Authoring/reference-data/ActivityLevel.1.0.0.json)
 * Link to &rarr; [Generated Schema ActivityLevel.1.0.0](../../Generated/reference-data/ActivityLevel.1.0.0.json)
 * Link to &rarr; [Example Record ActivityLevel.1.0.0](../../Examples/reference-data/ActivityLevel.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

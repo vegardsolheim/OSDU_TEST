@@ -6,6 +6,7 @@
 # RigUtilization [Status: NOT APPROVED!]
 The utilization of a rig during the drilling phase of a section
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--RigUtilization:1.0.0`
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema RigUtilization.1.0.0](../../Authoring/master-data/RigUtilization.1.0.0.json)
 * Link to &rarr; [Generated Schema RigUtilization.1.0.0](../../Generated/master-data/RigUtilization.1.0.0.json)
 * Link to &rarr; [Example Record RigUtilization.1.0.0](../../Examples/master-data/RigUtilization.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

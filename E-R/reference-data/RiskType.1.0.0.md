@@ -6,6 +6,8 @@
 # RiskType [Status: NOT APPROVED!]
 Proposed reference values: risk, event, near miss, best practice, lessons learned, other, unknown
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskType:1.0.0`
+* Governance Authorities: osdu
+* Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema RiskType.1.0.0](../../Authoring/reference-data/RiskType.1.0.0.json)
 * Link to &rarr; [Generated Schema RiskType.1.0.0](../../Generated/reference-data/RiskType.1.0.0.json)
 * Link to &rarr; [Example Record RiskType.1.0.0](../../Examples/reference-data/RiskType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

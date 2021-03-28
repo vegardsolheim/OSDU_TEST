@@ -6,6 +6,8 @@
 # WellStatus [Status: NOT APPROVED!]
 The Status of the Well. Proposed reference values: Abandoned, Active, Active -- Injecting, Active -- Producing, Completed, Drilling, Partially Plugged, Permitted, Plugged and Abandoned, Proposed, Sold, Suspended, Temporarily Abandoned, Testing, Tight, Working Over, Unknown
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellStatus:1.0.0`
+* Governance Authorities: Energistics
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema WellStatus.1.0.0](../../Authoring/reference-data/WellStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema WellStatus.1.0.0](../../Generated/reference-data/WellStatus.1.0.0.json)
 * Link to &rarr; [Example Record WellStatus.1.0.0](../../Examples/reference-data/WellStatus.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

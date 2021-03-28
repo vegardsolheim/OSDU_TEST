@@ -8942,7 +8942,8 @@
         "name": "WellID",
         "targetEntity": "Well",
         "targetGroup": "master-data",
-        "type": "relation"
+        "type": "relation",
+        "x-osdu-side-car-type-to": true
       },
       {
         "cardinality": "1",
@@ -8951,7 +8952,8 @@
         "targetGroup": "master-data",
         "type": "relation"
       }
-    ]
+    ],
+    "x-osdu-side-car-type-to": "osdu:wks:master-data--Well:"
   },
   "WellPlanningWellbore.1.0.0": {
     "dependencies": [
@@ -9113,7 +9115,8 @@
         "name": "WellboreID",
         "targetEntity": "Wellbore",
         "targetGroup": "master-data",
-        "type": "relation"
+        "type": "relation",
+        "x-osdu-side-car-type-to": true
       },
       {
         "cardinality": "1",
@@ -9164,7 +9167,8 @@
         "targetGroup": "work-product-component",
         "type": "relation"
       }
-    ]
+    ],
+    "x-osdu-side-car-type-to": "osdu:wks:master-data--Wellbore:"
   },
   "WellPurpose.1.0.0": {
     "dependencies": [

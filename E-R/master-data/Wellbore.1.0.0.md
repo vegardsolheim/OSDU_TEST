@@ -188,7 +188,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | WellboreID | one |
 | referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | KickOffWellbore | one |
 | referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | WellboreID | one |
-| referred to by | [WellPlanningWellbore.1.0.1](WellPlanningWellbore.1.0.1.md) | WellboreID | one |
+| Side-Car extension | [WellPlanningWellbore.1.0.1](WellPlanningWellbore.1.0.1.md) | WellboreID | one |
 | referred to by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | WellboreID | one |
 | referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | WellboreID | one |
  

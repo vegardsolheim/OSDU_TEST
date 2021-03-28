@@ -6,6 +6,8 @@
 # ElevCodeEnum [Status: NOT APPROVED!]
 The type of local or permanent reference datum for vertical gravity based (i.e., elevation and vertical depth) and measured depth coordinates within the context of a well. This list includes local points (e.g., kelly bushing) used as a datum and vertical reference datums (e.g., mean sea level).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ElevCodeEnum:1.0.0`
+* Governance Authorities: osdu
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema ElevCodeEnum.1.0.0](../../Authoring/reference-data/ElevCodeEnum.1.0.0.json)
 * Link to &rarr; [Generated Schema ElevCodeEnum.1.0.0](../../Generated/reference-data/ElevCodeEnum.1.0.0.json)
 * Link to &rarr; [Example Record ElevCodeEnum.1.0.0](../../Examples/reference-data/ElevCodeEnum.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

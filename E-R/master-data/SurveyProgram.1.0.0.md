@@ -6,6 +6,7 @@
 # SurveyProgram [Status: Pending]
 Describes the non-contextual content of an OSDU Survey Program object.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--SurveyProgram:1.0.0`
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema SurveyProgram.1.0.0](../../Authoring/master-data/SurveyProgram.1.0.0.json)
 * Link to &rarr; [Generated Schema SurveyProgram.1.0.0](../../Generated/master-data/SurveyProgram.1.0.0.json)
 * Link to &rarr; [Example Record SurveyProgram.1.0.0](../../Examples/master-data/SurveyProgram.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

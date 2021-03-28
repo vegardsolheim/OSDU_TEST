@@ -204,7 +204,7 @@ class "WellActivityProgram" <<master-data>>
    class "WellPlanningWell" <<master-data>>
    "ActivityPlan" --> "1" "WellPlanningWell" : "WellID"
    class "Well" <<master-data>>
-   "WellPlanningWell" --> "1" "Well" : "WellID"
+   "WellPlanningWell" --> "1" "Well" : "[Side-Car relationship via]\nWellID"
    "Well" *-- "1" "AbstractMaster" : "allOf"
    "Well" *-- "1" "AbstractFacility" : "allOf"
    "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
@@ -249,7 +249,7 @@ class "WellActivityProgram" <<master-data>>
    "WellPlanningWell" --> "1" "GeoPoliticalEntity" : "BlockID"
    class "WellPlanningWellbore" <<master-data>>
    "SurveyProgram" --> "1" "WellPlanningWellbore" : "WellboreID"
-   "WellPlanningWellbore" --> "1" "Wellbore" : "WellboreID"
+   "WellPlanningWellbore" --> "1" "Wellbore" : "[Side-Car relationship via]\nWellboreID"
    class "GeometricTargetSet" <<master-data>>
    "Wellbore" --> "1" "GeometricTargetSet" : "TargetID"
    "GeometricTargetSet" *-- "1" "AbstractMaster" : "allOf"

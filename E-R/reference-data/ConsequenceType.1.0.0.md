@@ -6,6 +6,8 @@
 # ConsequenceType [Status: NOT APPROVED!]
 Missing description for ConsequenceType
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ConsequenceType:1.0.0`
+* Governance Authorities: Energistics
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema ConsequenceType.1.0.0](../../Authoring/reference-data/ConsequenceType.1.0.0.json)
 * Link to &rarr; [Generated Schema ConsequenceType.1.0.0](../../Generated/reference-data/ConsequenceType.1.0.0.json)
 * Link to &rarr; [Example Record ConsequenceType.1.0.0](../../Examples/reference-data/ConsequenceType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

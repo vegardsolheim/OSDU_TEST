@@ -6,6 +6,8 @@
 # TargetType [Status: NOT APPROVED!]
 Target Category such as geological target or driller target
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TargetType:1.0.0`
+* Governance Authorities: osdu
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema TargetType.1.0.0](../../Authoring/reference-data/TargetType.1.0.0.json)
 * Link to &rarr; [Generated Schema TargetType.1.0.0](../../Generated/reference-data/TargetType.1.0.0.json)
 * Link to &rarr; [Example Record TargetType.1.0.0](../../Examples/reference-data/TargetType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

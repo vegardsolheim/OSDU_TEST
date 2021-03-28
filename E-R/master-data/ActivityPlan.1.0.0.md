@@ -6,6 +6,7 @@
 # ActivityPlan [Status: Pending]
 Information about a series of planned activities.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ActivityPlan:1.0.0`
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema ActivityPlan.1.0.0](../../Authoring/master-data/ActivityPlan.1.0.0.json)
 * Link to &rarr; [Generated Schema ActivityPlan.1.0.0](../../Generated/master-data/ActivityPlan.1.0.0.json)
 * Link to &rarr; [Example Record ActivityPlan.1.0.0](../../Examples/master-data/ActivityPlan.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

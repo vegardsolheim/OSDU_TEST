@@ -6,6 +6,7 @@
 # FluidsProgram [Status: Pending]
 Description of the fluids program design
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--FluidsProgram:1.0.0`
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema FluidsProgram.1.0.0](../../Authoring/master-data/FluidsProgram.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidsProgram.1.0.0](../../Generated/master-data/FluidsProgram.1.0.0.json)
 * Link to &rarr; [Example Record FluidsProgram.1.0.0](../../Examples/master-data/FluidsProgram.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

@@ -145,7 +145,7 @@ Information about a single well. A well is a unique surface location from which 
 |-----|-----|-----|-----|
 | referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | WellID | one |
 | referred to by | [WellPlanningWell.1.0.0](WellPlanningWell.1.0.0.md) | WellID | one |
-| referred to by | [WellPlanningWell.1.0.1](WellPlanningWell.1.0.1.md) | WellID | one |
+| Side-Car extension | [WellPlanningWell.1.0.1](WellPlanningWell.1.0.1.md) | WellID | one |
 | referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | WellPlanningWellID | one |
 | referred to by | [Wellbore.1.0.0](Wellbore.1.0.0.md) | WellID | one |
  

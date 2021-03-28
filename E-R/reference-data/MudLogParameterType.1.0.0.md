@@ -6,6 +6,8 @@
 # MudLogParameterType [Status: NOT APPROVED!]
 The type of the mud log parameter. Possible Values: bit parameters, bit type comment, casing point comment, chromatograph comment, circulation system comment, core interval comment, cuttings gas, direct fracture pressure, direct pore pressure measurements, drilling data comment, fracture PG estimate most likely
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--MudLogParameterType:1.0.0`
+* Governance Authorities: osdu
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema MudLogParameterType.1.0.0](../../Authoring/reference-data/MudLogParameterType.1.0.0.json)
 * Link to &rarr; [Generated Schema MudLogParameterType.1.0.0](../../Generated/reference-data/MudLogParameterType.1.0.0.json)
 * Link to &rarr; [Example Record MudLogParameterType.1.0.0](../../Examples/reference-data/MudLogParameterType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

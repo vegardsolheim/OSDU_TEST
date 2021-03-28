@@ -6,6 +6,7 @@
 # EvaluationPlan [Status: NOT APPROVED!]
 A planned evaluation on a drilling operation
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--EvaluationPlan:1.0.0`
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema EvaluationPlan.1.0.0](../../Authoring/master-data/EvaluationPlan.1.0.0.json)
 * Link to &rarr; [Generated Schema EvaluationPlan.1.0.0](../../Generated/master-data/EvaluationPlan.1.0.0.json)
 * Link to &rarr; [Example Record EvaluationPlan.1.0.0](../../Examples/master-data/EvaluationPlan.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

@@ -64,9 +64,10 @@
           "description": "Offshore job? Values are \"true\" (or \"1\") and \"false\" (or \"0\")."
         },
         "WaterDepth": {
-          "type": "none",
+          "type": "number",
           "title": "Water Depth",
-          "description": "Water depth if offshore. The distance from mean sea level to water bottom."
+          "description": "Water depth if offshore. The distance from mean sea level to water bottom.",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "IsReturnsToSeabed": {
           "type": "boolean",
@@ -87,43 +88,43 @@
           "type": "number",
           "title": "Estimated Plugged Top Measured Depth",
           "description": "If Plug, estimated measured depth of top of plug.",
-          "x-osdu-frame-of-reference": "UOM:Depth"
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "EstimatedPluggedBaseMeasuredDepth": {
           "type": "number",
           "title": "Estimated Plugged Base Measured Depth",
           "description": "If Plug,  estimated measured depth of bottom of plug.",
-          "x-osdu-frame-of-reference": "UOM:Depth"
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "EstimatedHoleMeasuredDepth": {
           "type": "number",
           "title": "Estimated Hole Measured Depth",
           "description": "Estimated measured depth at bottom of hole.",
-          "x-osdu-frame-of-reference": "UOM:Depth"
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "EstimatedPreviousShoeMeasuredDepth": {
           "type": "number",
           "title": "Estimated Previous Shoe Measured Depth",
           "description": "Estimated measured depth of previous shoe.",
-          "x-osdu-frame-of-reference": "UOM:Depth"
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "EstimatedPreviousShoeTrueVerticalDepth": {
           "type": "number",
           "title": "Estimated Previous Shoe True Vertical Depth",
           "description": "Estimated True Vertical Depth of previous shoe.",
-          "x-osdu-frame-of-reference": "UOM:Depth"
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "EstimatedStringSetMeasuredDepth": {
           "type": "number",
           "title": "Estimated String Set Measured Depth",
           "description": "Estimated measured depth of cement string shoe.",
-          "x-osdu-frame-of-reference": "UOM:Depth"
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "EstimatedStringSetTrueVerticalDepth": {
           "type": "number",
           "title": "Estimated String Set True Vertical Depth",
           "description": "Estimated True vertical depth of cement string shoe.",
-          "x-osdu-frame-of-reference": "UOM:Depth"
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "CementStage": {
           "type": "array",
@@ -148,55 +149,55 @@
                 "type": "number",
                 "title": "Interval Top Measured Depth",
                 "description": "Measured depth at top of interval.",
-                "x-osdu-frame-of-reference": "UOM:Depth"
+                "x-osdu-frame-of-reference": "UOM:length"
               },
               "CementBaseMeasuredDepth": {
                 "type": "number",
                 "title": "Cement Base Measured Depth",
                 "description": "Measured depth of base of cement.",
-                "x-osdu-frame-of-reference": "UOM:Depth"
+                "x-osdu-frame-of-reference": "UOM:length"
               },
               "Excess Volume": {
                 "type": "number",
                 "title": "Excess Volume",
                 "description": "Excess volume.",
-                "x-osdu-frame-of-reference": "UOM:Volume"
+                "x-osdu-frame-of-reference": "UOM:volume"
               },
               "FlowrateDisplaceAv": {
                 "type": "number",
                 "title": "Flowrate Displace Av",
                 "description": "Average displacement rate.",
-                "x-osdu-frame-of-reference": "UOM:Flow Rate"
+                "x-osdu-frame-of-reference": "UOM:volume per time"
               },
               "FlowrateDisplaceMx": {
                 "type": "number",
                 "title": "Flowrate Displace Mx",
                 "description": "Maximum displacement rate.",
-                "x-osdu-frame-of-reference": "UOM:Flow Rate"
+                "x-osdu-frame-of-reference": "UOM:volume per time"
               },
               "PressureDisplace": {
                 "type": "number",
                 "title": "Pressure Displace",
                 "description": "Planned displacement pressure.",
-                "x-osdu-frame-of-reference": "UOM:Pressure"
+                "x-osdu-frame-of-reference": "UOM:pressure"
               },
               "FlowrateMudCirc": {
                 "type": "number",
                 "title": "Flowrate Mud Circ",
                 "description": "Rate mud circulated during stage.",
-                "x-osdu-frame-of-reference": "UOM:Flow Rate"
+                "x-osdu-frame-of-reference": "UOM:volume per time"
               },
               "PresMudCirc": {
                 "type": "number",
                 "title": "Pres Mud Circ",
                 "description": "Mud circulation pressure.",
-                "x-osdu-frame-of-reference": "UOM:Pressure"
+                "x-osdu-frame-of-reference": "UOM:pressure"
               },
               "FlowrateEnd": {
                 "type": "number",
                 "title": "Flowrate End",
                 "description": "Final displacement pump rate.",
-                "x-osdu-frame-of-reference": "UOM:Flow Rate"
+                "x-osdu-frame-of-reference": "UOM:volume per time"
               },
               "CementingFluid": {
                 "type": "object",
@@ -211,7 +212,7 @@
                   "FluidIndex": {
                     "type": "number",
                     "title": "Fluid Index",
-                    "description": "Fluid Index: 1: first fluid pumped (=original mud), \n\t\t\t\t\t(last-1)=Tail cement, last= displacement mud"
+                    "description": "Fluid Index: 1: first fluid pumped (=original mud), _x000D_\t\t\t\t\t(last-1)=Tail cement, last= displacement mud"
                   },
                   "DescFluid": {
                     "type": "string",
@@ -232,25 +233,25 @@
                     "type": "number",
                     "title": "Fluid Top Measured Depth",
                     "description": "Estimated Measured depth at top of slurry placement.",
-                    "x-osdu-frame-of-reference": "UOM:Depth"
+                    "x-osdu-frame-of-reference": "UOM:length"
                   },
                   "FluidBaseMeasuredDepth": {
                     "type": "number",
                     "title": "Fluid Base Measured Depth",
                     "description": "Measured depth at bottom of slurry placement.",
-                    "x-osdu-frame-of-reference": "UOM:Depth"
+                    "x-osdu-frame-of-reference": "UOM:length"
                   },
                   "WaterVolume": {
                     "type": "number",
                     "title": "Water Volume",
                     "description": "Water volume.",
-                    "x-osdu-frame-of-reference": "UOM:Volume"
+                    "x-osdu-frame-of-reference": "UOM:volume"
                   },
                   "CementVolume": {
                     "type": "number",
                     "title": "Cement Volume",
                     "description": "Volume of cement.",
-                    "x-osdu-frame-of-reference": "UOM:Volume"
+                    "x-osdu-frame-of-reference": "UOM:volume"
                   },
                   "RatioMixWater": {
                     "type": "number",
@@ -262,7 +263,7 @@
                     "type": "number",
                     "title": "Fluid Volume",
                     "description": "Fluid/Slurry Volume.",
-                    "x-osdu-frame-of-reference": "UOM:Volume"
+                    "x-osdu-frame-of-reference": "UOM:volume"
                   },
                   "CementPumpSchedule": {
                     "type": "object",
@@ -273,19 +274,19 @@
                         "type": "number",
                         "title": "Pump Rate",
                         "description": "Rate fluid is pumped. 0 means it is a pause.",
-                        "x-osdu-frame-of-reference": "UOM:Flow Rated"
+                        "x-osdu-frame-of-reference": "UOM:volume per time"
                       },
                       "PumpVolume": {
                         "type": "number",
                         "title": "Pump Volume",
                         "description": "Volume pumped = eTimPump * ratePump.",
-                        "x-osdu-frame-of-reference": "UOM:Volume"
+                        "x-osdu-frame-of-reference": "UOM:volume"
                       },
                       "BackPressure": {
                         "type": "number",
                         "title": "Back Pressure",
                         "description": "Back pressure applied during pumping stage.",
-                        "x-osdu-frame-of-reference": "UOM:Pressure"
+                        "x-osdu-frame-of-reference": "UOM:pressure"
                       },
                       "Comments": {
                         "type": "string",
@@ -295,7 +296,7 @@
                     }
                   },
                   "ExcessPercent": {
-                    "type": "none",
+                    "type": "number",
                     "title": "Excess Percent.",
                     "description": "Excess Percent."
                   },
@@ -303,25 +304,25 @@
                     "type": "number",
                     "title": "Yield Volume",
                     "description": "Slurry Yield.",
-                    "x-osdu-frame-of-reference": "UOM:Volume"
+                    "x-osdu-frame-of-reference": "UOM:volume"
                   },
                   "Density": {
                     "type": "number",
                     "title": "Density",
                     "description": "Fluid density.",
-                    "x-osdu-frame-of-reference": "UOM:Density"
+                    "x-osdu-frame-of-reference": "UOM:mass per volume"
                   },
                   "PumpedVolume": {
                     "type": "number",
                     "title": "Pumped Vol",
                     "description": "Volume Pumped.",
-                    "x-osdu-frame-of-reference": "UOM:Volume"
+                    "x-osdu-frame-of-reference": "UOM:volume"
                   },
                   "OtherVolume": {
                     "type": "number",
                     "title": "Other Volume",
                     "description": "Other Volume.",
-                    "x-osdu-frame-of-reference": "UOM:Volume"
+                    "x-osdu-frame-of-reference": "UOM:volume"
                   },
                   "FluidRheologicalModelID": {
                     "type": "string",
@@ -333,13 +334,13 @@
                     "type": "number",
                     "title": "Viscosity",
                     "description": "Viscosity (Newtonian) or Plastic Viscosity if Bingham.",
-                    "x-osdu-frame-of-reference": "UOM:Viscosity"
+                    "x-osdu-frame-of-reference": "UOM:permeability rock"
                   },
                   "YieldPoint": {
                     "type": "number",
                     "title": "Yield Point",
                     "description": "Yield point (Bingham and Herschel Bulkley models).",
-                    "x-osdu-frame-of-reference": "UOM:Pressure"
+                    "x-osdu-frame-of-reference": "UOM:pressure"
                   },
                   "N": {
                     "type": "number",
@@ -357,37 +358,37 @@
                     "type": "number",
                     "title": "Gel10 Sec Reading",
                     "description": "Gel reading after 10 seconds.",
-                    "x-osdu-frame-of-reference": "UOM:Pressure"
+                    "x-osdu-frame-of-reference": "UOM:pressure"
                   },
                   "Gel10SecStrength": {
                     "type": "number",
                     "title": "Gel10 Sec Strength",
                     "description": "Gel strength after 10 seconds.",
-                    "x-osdu-frame-of-reference": "UOM:Pressure"
+                    "x-osdu-frame-of-reference": "UOM:pressure"
                   },
                   "Gel1MinReading": {
                     "type": "number",
                     "title": "Gel1 Min Reading",
                     "description": "Gel reading after 1 minute.",
-                    "x-osdu-frame-of-reference": "UOM:Pressure"
+                    "x-osdu-frame-of-reference": "UOM:pressure"
                   },
                   "Gel1MinStrength": {
                     "type": "number",
                     "title": "Gel1 Min Strength",
                     "description": "Gel strength after 1 minute.",
-                    "x-osdu-frame-of-reference": "UOM:Pressure"
+                    "x-osdu-frame-of-reference": "UOM:pressure"
                   },
                   "Gel10MinReading": {
                     "type": "number",
                     "title": "Gel10 Min Reading",
                     "description": "Gel reading after 10 minutes.",
-                    "x-osdu-frame-of-reference": "UOM:Pressure"
+                    "x-osdu-frame-of-reference": "UOM:pressure"
                   },
                   "Gel10MinStrength": {
                     "type": "number",
                     "title": "Gel10 Min Strength",
                     "description": "Gel strength after 10 minutes.",
-                    "x-osdu-frame-of-reference": "UOM:Pressure"
+                    "x-osdu-frame-of-reference": "UOM:pressure"
                   },
                   "BaseFluidType": {
                     "type": "string",
@@ -398,7 +399,7 @@
                     "type": "number",
                     "title": "Base Fluid Density",
                     "description": "Density of base fluid.",
-                    "x-osdu-frame-of-reference": "UOM:Density"
+                    "x-osdu-frame-of-reference": "UOM:mass per volume"
                   },
                   "DryBlendName": {
                     "type": "string",
@@ -420,7 +421,7 @@
                     "type": "number",
                     "title": "Dry Blend Density",
                     "description": "Density of Dry blend.",
-                    "x-osdu-frame-of-reference": "UOM:Density"
+                    "x-osdu-frame-of-reference": "UOM:mass per volume"
                   },
                   "DryBlendMassSack": {
                     "type": "number",
@@ -457,13 +458,13 @@
                           "type": "number",
                           "title": "Additive Density",
                           "description": "Additive density.",
-                          "x-osdu-frame-of-reference": "UOM:Density"
+                          "x-osdu-frame-of-reference": "UOM:mass per volume"
                         },
                         "AdditiveAmount": {
                           "type": "number",
                           "title": "Additive Amount",
                           "description": "Additive Amount.",
-                          "x-osdu-frame-of-reference": "UOM:Mass"
+                          "x-osdu-frame-of-reference": "UOM:mass"
                         },
                         "TypeConc": {
                           "type": "string",
@@ -474,19 +475,19 @@
                           "type": "number",
                           "title": "Concentration",
                           "description": "Concentration Amount: unit type depends of typeConc.",
-                          "x-osdu-frame-of-reference": "UOM:Mass per mass"
+                          "x-osdu-frame-of-reference": "UOM:mass per mass"
                         },
                         "WtSack": {
                           "type": "number",
                           "title": "Wt Sack",
                           "description": "Concentration in terms of weight per sack.",
-                          "x-osdu-frame-of-reference": "UOM:Mass"
+                          "x-osdu-frame-of-reference": "UOM:mass"
                         },
                         "VolSack": {
                           "type": "number",
                           "title": "Vol Sack",
                           "description": "Concentration in terms of volume per sack.",
-                          "x-osdu-frame-of-reference": "UOM:Volume"
+                          "x-osdu-frame-of-reference": "UOM:volume"
                         }
                       },
                       "required": [
@@ -513,13 +514,13 @@
                     "type": "number",
                     "title": "Gas Foam Vol",
                     "description": "Volume of gas used for foam job.",
-                    "x-osdu-frame-of-reference": "UOM:Volume"
+                    "x-osdu-frame-of-reference": "UOM:volume"
                   },
                   "DensAtPres": {
                     "type": "number",
                     "title": "Density At Pressure",
                     "description": "Slurry density at pressure.",
-                    "x-osdu-frame-of-reference": "UOM:Density"
+                    "x-osdu-frame-of-reference": "UOM:mass per volume"
                   }
                 }
               },
@@ -533,34 +534,34 @@
                 "type": "number",
                 "title": "String Measured Depth",
                 "description": "Measured depth of string (multi-stage cement job).",
-                "x-osdu-frame-of-reference": "UOM:Depth"
+                "x-osdu-frame-of-reference": "UOM:length"
               },
               "ToolMeasuredDepth": {
                 "type": "number",
                 "title": "Tool Measured Depth",
                 "description": "Measured depth of tool (multi-stage cement job.",
-                "x-osdu-frame-of-reference": "UOM:Depth"
+                "x-osdu-frame-of-reference": "UOM:length"
               },
               "CoilTubingMeasuredDepth": {
                 "type": "number",
                 "title": "Coil Tubing Measured Depth",
                 "description": "Measured depth of CoilTubing (multi-stage cement job.",
-                "x-osdu-frame-of-reference": "UOM:Depth"
+                "x-osdu-frame-of-reference": "UOM:length"
               },
               "InsideCasingVolume": {
                 "type": "number",
                 "title": "Inside Casing Volume",
                 "description": "Estimated volume inside casing.",
-                "x-osdu-frame-of-reference": "UOM:Volume"
+                "x-osdu-frame-of-reference": "UOM:volume"
               },
               "OutsideCasingVolume": {
                 "type": "number",
                 "title": "Outside Casing Volume",
                 "description": "Estimated volume outside casing for this stage placement.",
-                "x-osdu-frame-of-reference": "UOM:Volume"
+                "x-osdu-frame-of-reference": "UOM:volume"
               },
               "TypeOriginalMud": {
-                "type": "none",
+                "type": "string",
                 "title": "Type Original Mud",
                 "description": "Type of mud in hole."
               },
@@ -568,41 +569,41 @@
                 "type": "number",
                 "title": "Wt Mud",
                 "description": "Mud density. (WEIGHT ???)",
-                "x-osdu-frame-of-reference": "UOM:Density"
+                "x-osdu-frame-of-reference": "UOM:mass per volume"
               },
               "ViscoFunnelMud": {
                 "type": "string",
                 "title": "Viscosity Funnel Mud",
                 "description": "Funnel viscosity in seconds (in hole at start of job).",
                 "format": "date-time",
-                "x-osdu-frame-of-reference": "UOM:Time"
+                "x-osdu-frame-of-reference": "UOM:time"
               },
               "PlasticViscoMud": {
                 "type": "number",
                 "title": "Plastic Viscosity Mud",
                 "description": "Plastic viscosity (in hole at start of job).",
-                "x-osdu-frame-of-reference": "UOM:Viscosity"
+                "x-osdu-frame-of-reference": "UOM:permeability rock"
               },
               "YieldPointMud": {
                 "type": "number",
                 "title": "Yield Point Mud",
                 "description": "Yield point (in hole at start of job).",
-                "x-osdu-frame-of-reference": "UOM:Pressure"
+                "x-osdu-frame-of-reference": "UOM:pressure"
               },
               "Gel10Sec": {
                 "type": "number",
                 "title": "Gel10 Sec",
                 "description": "Gels-10Sec (in hole at start of job).",
-                "x-osdu-frame-of-reference": "UOM:Pressure"
+                "x-osdu-frame-of-reference": "UOM:pressure"
               },
               "Gel10Min": {
                 "type": "number",
                 "title": "Gel10 Min",
                 "description": "Gels-10Min (in hole at start of job).",
-                "x-osdu-frame-of-reference": "UOM:Pressure"
+                "x-osdu-frame-of-reference": "UOM:pressure"
               },
               "FluidDisplace": {
-                "type": "none",
+                "type": "string",
                 "title": "Fluid Displace",
                 "description": "Displacement fluid name."
               },
@@ -610,13 +611,13 @@
                 "type": "number",
                 "title": "Density Displace Fluid",
                 "description": "Density of displacement fluid.",
-                "x-osdu-frame-of-reference": "UOM:Density"
+                "x-osdu-frame-of-reference": "UOM:mass per volume"
               },
               "VolDisplaceFluid": {
                 "type": "number",
                 "title": "Vol Displace Fluid",
                 "description": "Volume of displacement fluid.",
-                "x-osdu-frame-of-reference": "UOM:Volume"
+                "x-osdu-frame-of-reference": "UOM:volume"
               }
             },
             "required": [
@@ -640,7 +641,7 @@
           "type": "number",
           "title": "Squeeze Measured Depth",
           "description": "Measured depth of squeeze.",
-          "x-osdu-frame-of-reference": "UOM:Depth"
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "IsCoilTubing": {
           "type": "boolean",
@@ -663,7 +664,7 @@
           "type": "number",
           "title": "Estimated Cement Top Mesured Depth",
           "description": "The estimated Measured depth of the Top of Cement",
-          "x-osdu-frame-of-reference": "UOM:Depth"
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "CementToolTubularComponentID": {
           "type": "string",

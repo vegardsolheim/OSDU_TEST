@@ -6,6 +6,8 @@
 # WellPurpose [Status: NOT APPROVED!]
 The Purpose of the Well. Proposed reference values: appraisal, appraisal -- confirmation appraisal, appraisal -- exploratory appraisal, exploration, exploration -- deeper-pool wildcat, exploration -- new-field wildcat, exploration -- new-pool wildcat, exploration -- outpost wildcat, exploration -- shallower-pool wildcat, development, development -- infill development, development -- injector, development -- producer, fluid storage, fluid storage -- gas storage, general srvc, general srvc -- borehole re-acquisition, general srvc -- observation, general srvc -- relief, general srvc -- research, general srvc -- research -- drill test, general srvc -- research -- strat test, general srvc -- waste disposal, mineral
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellPurpose:1.0.0`
+* Governance Authorities: Energistics
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema WellPurpose.1.0.0](../../Authoring/reference-data/WellPurpose.1.0.0.json)
 * Link to &rarr; [Generated Schema WellPurpose.1.0.0](../../Generated/reference-data/WellPurpose.1.0.0.json)
 * Link to &rarr; [Example Record WellPurpose.1.0.0](../../Examples/reference-data/WellPurpose.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

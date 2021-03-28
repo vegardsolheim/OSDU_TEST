@@ -129,7 +129,7 @@ class "WellBarrierElementTest" <<master-data>>
    class "WellPlanningWell" <<master-data>>
    "WellboreArchitecture" --> "1" "WellPlanningWell" : "WellID"
    class "Well" <<master-data>>
-   "WellPlanningWell" --> "1" "Well" : "WellID"
+   "WellPlanningWell" --> "1" "Well" : "[Side-Car relationship via]\nWellID"
    "Well" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractFacility" <<abstract>>
    "Well" *-- "1" "AbstractFacility" : "allOf"
@@ -202,7 +202,7 @@ class "WellBarrierElementTest" <<master-data>>
    "WellPlanningWell" --> "1" "GeoPoliticalEntity" : "BlockID"
    class "WellPlanningWellbore" <<master-data>>
    "SurveyProgram" --> "1" "WellPlanningWellbore" : "WellboreID"
-   "WellPlanningWellbore" --> "1" "Wellbore" : "WellboreID"
+   "WellPlanningWellbore" --> "1" "Wellbore" : "[Side-Car relationship via]\nWellboreID"
    class "GeometricTargetSet" <<master-data>>
    "Wellbore" --> "1" "GeometricTargetSet" : "TargetID"
    "GeometricTargetSet" *-- "1" "AbstractMaster" : "allOf"

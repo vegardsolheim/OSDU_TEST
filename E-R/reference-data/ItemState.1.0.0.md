@@ -6,6 +6,8 @@
 # ItemState [Status: NOT APPROVED!]
 Item State enum. Possible values include: actual, model, plan, unknown
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ItemState:1.0.0`
+* Governance Authorities: osdu
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema ItemState.1.0.0](../../Authoring/reference-data/ItemState.1.0.0.json)
 * Link to &rarr; [Generated Schema ItemState.1.0.0](../../Generated/reference-data/ItemState.1.0.0.json)
 * Link to &rarr; [Example Record ItemState.1.0.0](../../Examples/reference-data/ItemState.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

@@ -6,6 +6,7 @@
 # WellboreArchitecture [Status: Pending]
 Describes the physical structures for a borehole
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellboreArchitecture:1.0.0`
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema WellboreArchitecture.1.0.0](../../Authoring/master-data/WellboreArchitecture.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreArchitecture.1.0.0](../../Generated/master-data/WellboreArchitecture.1.0.0.json)
 * Link to &rarr; [Example Record WellboreArchitecture.1.0.0](../../Examples/master-data/WellboreArchitecture.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

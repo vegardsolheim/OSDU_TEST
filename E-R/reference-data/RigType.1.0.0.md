@@ -6,6 +6,8 @@
 # RigType [Status: NOT APPROVED!]
 Types of Drilling Rigs. Possible reference values: Barge, Coiled Tubing, Floater, Jackup, Land, Platform, Semi_Submersile, Unknown
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RigType:1.0.0`
+* Governance Authorities: osdu
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema RigType.1.0.0](../../Authoring/reference-data/RigType.1.0.0.json)
 * Link to &rarr; [Generated Schema RigType.1.0.0](../../Generated/reference-data/RigType.1.0.0.json)
 * Link to &rarr; [Example Record RigType.1.0.0](../../Examples/reference-data/RigType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

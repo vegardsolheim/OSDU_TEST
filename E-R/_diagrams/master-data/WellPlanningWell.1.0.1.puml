@@ -20,7 +20,7 @@ package "WellPlanningWell.1.0.1 Entity" <<rectangle>>
 class "WellPlanningWell" <<master-data>>
    note top of "WellPlanningWell" : Class evaluated\nin this E-R diagram
    class "Well" <<master-data>>
-   "WellPlanningWell" --> "1" "Well" : "WellID"
+   "WellPlanningWell" --> "1" "Well" : "[Side-Car relationship via]\nWellID"
    abstract class "AbstractMaster" <<abstract>>
    "Well" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractAliasNames" <<abstract>>
@@ -180,7 +180,7 @@ class "WellPlanningWell" <<master-data>>
    "WellPlanningWell" --> "1" "GeoPoliticalEntity" : "BlockID"
    class "WellPlanningWellbore" <<master-data>>
    "SurveyProgram" --> "1" "WellPlanningWellbore" : "WellboreID"
-   "WellPlanningWellbore" --> "1" "Wellbore" : "WellboreID"
+   "WellPlanningWellbore" --> "1" "Wellbore" : "[Side-Car relationship via]\nWellboreID"
    class "GeometricTargetSet" <<master-data>>
    "Wellbore" --> "1" "GeometricTargetSet" : "TargetID"
    "GeometricTargetSet" *-- "1" "AbstractMaster" : "allOf"

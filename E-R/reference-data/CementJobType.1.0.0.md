@@ -6,6 +6,8 @@
 # CementJobType [Status: NOT APPROVED!]
 A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementJobType:1.0.0`
+* Governance Authorities: osdu
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema CementJobType.1.0.0](../../Authoring/reference-data/CementJobType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementJobType.1.0.0](../../Generated/reference-data/CementJobType.1.0.0.json)
 * Link to &rarr; [Example Record CementJobType.1.0.0](../../Examples/reference-data/CementJobType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
