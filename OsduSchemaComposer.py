@@ -1409,6 +1409,8 @@ class OsduSchemaComposer(object):
         self.example_matches = self.__get_fixed_example_matches()
         self.license_text = 'Error: License text not loaded'
         # load template and abstract resources
+        self.side_car_type = ''
+        self.side_car_gty = ''
         self.schema = dict()
         self.type_repo = dict()
         self.type_manifests = list()
@@ -1451,6 +1453,9 @@ class OsduSchemaComposer(object):
                 self.schema[Constants.X_INHERITING_FROM] = inherited
                 status = 'Generated'
                 Utility.save_json(self.schema, target)
+                sc = self.schema.get(Constants.X_SIDE_CAR)
+                if sc is not None:
+                    self.entity_dependencies[self.entity_info.entity_version()][Constants.X_SIDE_CAR] = sc
                 self.entity_dependencies[self.entity_info.entity_version()][Constants.SYS_KIND] = self.schema[
                     Constants.X_SCHEMA_SOURCE]
                 self.__register_type(target)
@@ -1689,6 +1694,7 @@ class OsduSchemaComposer(object):
             return True
         my_dependencies = list()
         my_relations = list()
+        self.__extract_side_car_info()
         self.__process(self.raw_schema, my_dependencies, my_relations, self.entity_info.entity_type)
         self.entity_dependencies[self.entity_info.entity_version()] = {'dependencies': my_dependencies,
                                                                        'inherited_from': self.inherited_from,
@@ -1701,6 +1707,14 @@ class OsduSchemaComposer(object):
                 Logger.log_error_or_warning('Error: referencing a non existing schema fragment: {}'.format(dep))
                 return False
         return True
+
+    def __extract_side_car_info(self):
+        self.side_car_gty = ''
+        self.side_car_type = ''
+        sc = self.raw_schema.get(Constants.X_SIDE_CAR)
+        if isinstance(sc, str) and sc.count(':') >= 3:
+            self.side_car_type = sc.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+            self.side_car_gty = sc.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
 
     def __process(self, raw, my_dependencies, my_relations, root='root', array=False):
         cardinality = '1'
@@ -1763,9 +1777,11 @@ class OsduSchemaComposer(object):
                 Logger.log_error_or_warning(
                     'Error on entity {}, property {}: target entity {} is not defined as schema.'.format(
                         self.entity_info.entity_type, root, entity))
-            my_relations.append(
-                {'name': root, 'targetGroup': group, 'targetEntity': entity, Constants.TYPE: 'relation',
-                 'cardinality': cardinality})
+            r = {'name': root, 'targetGroup': group, 'targetEntity': entity, Constants.TYPE: 'relation',
+                 'cardinality': cardinality}
+            if entity == self.side_car_type and group == self.side_car_gty:
+                r[Constants.X_SIDE_CAR] = True
+            my_relations.append(r)
 
     def __process_d_ref(self, cardinality, my_dependencies, my_relations, raw, root):
         value = raw[Constants.D_REF]
