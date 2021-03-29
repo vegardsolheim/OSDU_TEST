@@ -163,35 +163,29 @@
                     "title": "Sequence Number",
                     "description": "The order that these phases will be executed (is this needed?)"
                   },
-                  "WellIDs": {
-                    "type": "array",
-                    "title": "Well IDs",
+                  "WellID": {
+                    "type": "string",
+                    "title": "Well ID",
                     "description": "A reference to the object that holds the information about the well",
-                    "items": {
-                      "type": "string",
-                      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWell:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                      "x-osdu-relationship": [
-                        {
-                          "GroupType": "master-data",
-                          "EntityType": "WellPlanningWell"
-                        }
-                      ]
-                    }
+                    "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWell:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "master-data",
+                        "EntityType": "WellPlanningWell"
+                      }
+                    ]
                   },
-                  "WellboreIDs": {
-                    "type": "array",
-                    "title": "Wellbore IDs",
+                  "WellboreID": {
+                    "type": "string",
+                    "title": "Wellbore ID",
                     "description": "The wellbore to which this drilling program phase refers",
-                    "items": {
-                      "type": "string",
-                      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                      "x-osdu-relationship": [
-                        {
-                          "GroupType": "master-data",
-                          "EntityType": "WellPlanningWellbore"
-                        }
-                      ]
-                    }
+                    "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "master-data",
+                        "EntityType": "WellPlanningWellbore"
+                      }
+                    ]
                   },
                   "RiskIDs": {
                     "type": "array",
@@ -298,6 +292,17 @@
                         "EntityType": "WellBarrierElementTest"
                       }
                     ]
+                  },
+                  "HoleSectionName": {
+                    "type": "string",
+                    "title": "Hole Section Name",
+                    "description": "The name of the hole section within the WellboreArchitecture that this phase refers to"
+                  },
+                  "HoleSectionSize": {
+                    "type": "number",
+                    "title": "Hole Section Size",
+                    "description": "The Size of the hole section within the WellboreArchitecture that this phase refers to",
+                    "x-osdu-frame-of-reference": "UOM:length"
                   }
                 },
                 "required": [

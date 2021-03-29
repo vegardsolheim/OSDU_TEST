@@ -103,11 +103,11 @@
               "type": "string",
               "title": "Wellbore ID",
               "description": "Identifier of the planned Wellbore",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
-                  "EntityType": "Wellbore"
+                  "EntityType": "WellPlanningWellbore"
                 }
               ]
             },

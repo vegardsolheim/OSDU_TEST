@@ -2183,41 +2183,6 @@
         "targetEntity": "AbstractMaster.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "MemberIDs",
-        "targetEntity": "AnyObject",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "MemberIDs",
-        "targetEntity": "AnyObject",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "MemberIDs",
-        "targetEntity": "AnyObject",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "Purpose",
-        "targetEntity": "CollectionPurpose",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ParentCollectionID",
-        "targetEntity": "Collection",
-        "targetGroup": "master-data",
-        "type": "relation"
       }
     ]
   },
@@ -3559,7 +3524,7 @@
       {
         "cardinality": "1",
         "name": "WellboreID",
-        "targetEntity": "Wellbore",
+        "targetEntity": "WellPlanningWellbore",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -7355,13 +7320,6 @@
         "targetEntity": "SurveyToolType",
         "targetGroup": "reference-data",
         "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "SurveySections.SurveyCalculationTypeID",
-        "targetEntity": "CalculationMethodType",
-        "targetGroup": "reference-data",
-        "type": "relation"
       }
     ]
   },
@@ -8451,14 +8409,14 @@
       },
       {
         "cardinality": "*",
-        "name": "Phases.WellIDs",
+        "name": "Phases.WellID",
         "targetEntity": "WellPlanningWell",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "Phases.WellboreIDs",
+        "name": "Phases.WellboreID",
         "targetEntity": "WellPlanningWellbore",
         "targetGroup": "master-data",
         "type": "relation"
@@ -8936,24 +8894,7 @@
     "group": "master-data",
     "inherited_from": [],
     "kind": "osdu:wks:master-data--WellPlanningWell:1.0.1",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "WellID",
-        "targetEntity": "Well",
-        "targetGroup": "master-data",
-        "type": "relation",
-        "x-osdu-side-car-type-to": true
-      },
-      {
-        "cardinality": "1",
-        "name": "BlockID",
-        "targetEntity": "GeoPoliticalEntity",
-        "targetGroup": "master-data",
-        "type": "relation"
-      }
-    ],
-    "x-osdu-side-car-type-to": "osdu:wks:master-data--Well:"
+    "relations": []
   },
   "WellPlanningWellbore.1.0.0": {
     "dependencies": [
