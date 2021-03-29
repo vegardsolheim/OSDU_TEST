@@ -72,9 +72,14 @@ A catalog member defining a receiver type in seismic data acquisition.
 Status: Authoring
 
 
-|Name|Code|
-|-----|-----|
-|Towed Streamer|TowedStreamer|
+|Name|Description|Code|
+|-----|-----|-----|
+|3-Component Geophone|Three-component (three mutually orthogonal) geophone.|3-ComponentGeophone|
+|Land Streamer|A towable geophone configuration for use on land.|LandStreamer|
+|Marine Streamer|A marine cable incorporating pressure sensors designed for continuous towing through the water.|MarineStreamer|
+|Ocean Bottom Cable|A cable designed to be laid or dragged on the sea floor containing receivers for several stations, usually 3- or 4-component usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone)..|OBC|
+|Ocean Bottom Seismometer|A seismometer designed for planting on the sea floor, usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone).|OBS|
+|Vertical Component Geophone|A simple, single (vertical) component geophone.|VerticalComponentGeophone|
 
 
  
