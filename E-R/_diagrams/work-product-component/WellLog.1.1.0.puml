@@ -113,16 +113,12 @@ class "WellLog" <<work-product-component>>
    abstract class "AbstractReferencePoint" <<abstract>>
    "ReferencePoint" *-- "1" "AbstractReferencePoint" : "allOf"
    "AbstractReferencePoint" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
-   "AbstractReferencePoint" *-- "1" "AbstractSpatialLocation" : "ReferencePoint"
-   class "ChainedReferencePoint" <<master-data>>
-   "AbstractChainedReferencePoint" --> "1" "ChainedReferencePoint" : "ReferencePointID"
-   "ChainedReferencePoint" *-- "1" "AbstractChainedReferencePoint" : "Point"
    class "VerticalMeasurementPath" <<reference-data>>
-   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
+   "AbstractReferencePoint" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
    class "VerticalMeasurementSource" <<reference-data>>
-   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
+   "AbstractReferencePoint" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
    class "WellboreTrajectory" <<work-product-component>>
-   "AbstractFacilityVerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+   "AbstractReferencePoint" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
    "WellboreTrajectory" *-- "1" "AbstractWPCGroupType" : "allOf"
    "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
@@ -153,21 +149,29 @@ class "WellLog" <<work-product-component>>
    "Well" *-- "1" "AbstractFacility" : "allOf"
    "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
    "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
+   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
+   "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
    "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
    "AbstractFacilityVerticalMeasurement" *-- "1" "AbstractChainedReferencePoint" : "ReferencePoint"
+   class "ChainedReferencePoint" <<master-data>>
+   "AbstractChainedReferencePoint" --> "1" "ChainedReferencePoint" : "ReferencePointID"
+   "ChainedReferencePoint" *-- "1" "AbstractChainedReferencePoint" : "Point"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons"
    "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
    "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
-   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
-   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
-   "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    class "GeologicalFormation" <<reference-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   "AbstractReferencePoint" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
+   "AbstractReferencePoint" *-- "1" "AbstractSpatialLocation" : "ReferencePoint"
    "WellLog" *-- "1" "AbstractWPCGroupType" : "allOf"
    "WellLog" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "WellLog" --> "1" "Wellbore" : "WellboreID"

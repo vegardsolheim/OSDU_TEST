@@ -145,6 +145,14 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
+# E-R Diagram WellboreMarkerSet
+ 
+![WellboreMarkerSet.1.1.0](../_diagrams/work-product-component/WellboreMarkerSet.1.1.0.png)
+ 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
 # About the Report
  
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:

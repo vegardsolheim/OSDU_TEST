@@ -41,25 +41,12 @@ abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
-   abstract class "AbstractSpatialLocation" <<abstract>>
-   "AbstractReferencePoint" *-- "1" "AbstractSpatialLocation" : "ReferencePoint"
-   class "QuantitativeAccuracyBand" <<reference-data>>
-   "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
-   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
-   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "AsIngestedCoordinates"
-   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
-   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
-   abstract class "AbstractFeatureCollection" <<abstract>>
-   "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   class "ChainedReferencePoint" <<master-data>>
-   "AbstractChainedReferencePoint" --> "1" "ChainedReferencePoint" : "ReferencePointID"
-   "ChainedReferencePoint" *-- "1" "AbstractChainedReferencePoint" : "Point"
    class "VerticalMeasurementPath" <<reference-data>>
-   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
+   "AbstractReferencePoint" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
    class "VerticalMeasurementSource" <<reference-data>>
-   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
+   "AbstractReferencePoint" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
    class "WellboreTrajectory" <<work-product-component>>
-   "AbstractFacilityVerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+   "AbstractReferencePoint" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
    abstract class "AbstractWPCGroupType" <<abstract>>
    "WellboreTrajectory" *-- "1" "AbstractWPCGroupType" : "allOf"
    class "dataset/AnyObject" <<dataset>>
@@ -69,7 +56,16 @@ abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts.ResourceID"
    abstract class "AbstractWorkProductComponent" <<abstract>>
    "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   abstract class "AbstractSpatialLocation" <<abstract>>
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+   class "QuantitativeAccuracyBand" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "AsIngestedCoordinates"
+   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
+   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
+   abstract class "AbstractFeatureCollection" <<abstract>>
+   "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
    abstract class "AbstractGeoContext" <<abstract>>
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts"
@@ -147,21 +143,29 @@ abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
    abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
+   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
+   "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
    "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
    "AbstractFacilityVerticalMeasurement" *-- "1" "AbstractChainedReferencePoint" : "ReferencePoint"
+   class "ChainedReferencePoint" <<master-data>>
+   "AbstractChainedReferencePoint" --> "1" "ChainedReferencePoint" : "ReferencePointID"
+   "ChainedReferencePoint" *-- "1" "AbstractChainedReferencePoint" : "Point"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons"
    "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
    "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
-   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
-   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
-   "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    class "GeologicalFormation" <<reference-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   "AbstractReferencePoint" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
+   "AbstractReferencePoint" *-- "1" "AbstractSpatialLocation" : "ReferencePoint"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

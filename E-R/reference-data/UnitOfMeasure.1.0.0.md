@@ -200,6 +200,7 @@ Status: Published
 | referred to by | [AbstractFacilityVerticalMeasurement.1.1.0](../abstract/AbstractFacilityVerticalMeasurement.1.1.0.md) | VerticalMeasurementUnitOfMeasureID | one |
 | referred to by | [AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) | unitOfMeasureID | one |
 | referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | ProjectSpecifications.UnitOfMeasureID | many (as array) |
+| referred to by | [AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) | VerticalMeasurementUnitOfMeasureID | one |
 | referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping.UoM | many (as array) |
 | referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | HorizontalAxisUnitID | one |
 | referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | VerticalAxisUnitID | one |

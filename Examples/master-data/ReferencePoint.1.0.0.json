@@ -40,6 +40,7 @@
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "Type": "ReferencePoint3D",
     "ReferencePoint": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
       "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
@@ -129,7 +130,8 @@
       "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:Outline:",
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
-    "Type": "ReferencePoint3D",
+    "EffectiveDateTime": "Example Effective Date Time",
+    "TerminationDateTime": "Example Termination Date Time",
     "Name": "SW Template Corner",
     "Description": "Example Description",
     "ExtensionProperties": {}

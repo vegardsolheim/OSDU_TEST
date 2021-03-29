@@ -46,6 +46,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | included by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | allOf | one |
 | included by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | allOf | one |
 | included by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | allOf | one |
+| included by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | allOf | one |
 | included by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | allOf | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

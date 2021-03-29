@@ -10,20 +10,6 @@
       "title": "VerticalReference",
       "description": "A vertical reference point.",
       "properties": {
-        "VerticalCoordinateReferenceSystemID": {
-          "type": "string",
-          "title": "Vertical Coordinate Reference System ID",
-          "description": "The relationship to the vertical CRS defining the reference surface.",
-          "example": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS.EPSG.5714:",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
-        "Elevation": {
-          "type": "number",
-          "title": "Elevation",
-          "description": "The height above the reference surface defined by the VerticalCRS, positive upwards.",
-          "example": 0.0,
-          "x-osdu-frame-of-reference": "UOM:length"
-        },
         "Type": {
           "type": "string",
           "title": "Type",
@@ -31,6 +17,64 @@
           "enum": [
             "VerticalReference"
           ]
+        },
+        "Elevation": {
+          "type": "number",
+          "title": "Elevation",
+          "description": "The height above the reference surface defined by the VerticalCRS, positive upwards.",
+          "example": 0.0,
+          "x-osdu-frame-of-reference": "UOM_via_property:VerticalMeasurementUnitOfMeasureID"
+        },
+        "VerticalCoordinateReferenceSystemID": {
+          "type": "string",
+          "title": "Vertical Coordinate Reference System ID",
+          "description": "The relationship to the vertical CRS defining the reference surface.",
+          "example": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS.EPSG.5714:",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "EffectiveDateTime": {
+          "type": "string",
+          "title": "Effective Date Time",
+          "description": "The date and time at which a vertical measurement instance becomes effective.",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime"
+        },
+        "TerminationDateTime": {
+          "type": "string",
+          "title": "Termination Date Time",
+          "description": "The date and time at which a vertical measurement instance is no longer in effect.",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime"
+        },
+        "VerticalMeasurementTypeID": {
+          "type": "string",
+          "title": "Vertical Measurement Type ID",
+          "description": "Specifies the type of vertical measurement (TD, Plugback, Kickoff, Drill Floor, Rotary Table...).",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-VerticalMeasurementType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "VerticalMeasurementPathID": {
+          "type": "string",
+          "title": "Vertical Measurement Path ID",
+          "description": "Specifies Measured Depth, True Vertical Depth, or Elevation.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-VerticalMeasurementPath:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "VerticalMeasurementSourceID": {
+          "type": "string",
+          "title": "Vertical Measurement Source ID",
+          "description": "Specifies Driller vs Logger.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-VerticalMeasurementSource:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "WellboreTVDTrajectoryID": {
+          "type": "string",
+          "title": "Wellbore TVD Trajectory ID",
+          "description": "Only applicable for vertical references in the context of a Wellbore. Specifies what directional survey or wellpath was used to calculate the TVD.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellboreTrajectory:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "VerticalMeasurementUnitOfMeasureID": {
+          "type": "string",
+          "title": "Vertical Measurement UnitOfMeasure ID",
+          "description": "The unit of measure for the vertical measurement. If a unit of measure and a vertical CRS are provided, the unit of measure provided is taken over the unit of measure from the CRS.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     },
@@ -38,11 +82,6 @@
       "title": "ReferencePoint3D",
       "description": "A 3-dimensional reference point.",
       "properties": {
-        "ReferencePoint": {
-          "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json",
-          "title": "3D Reference Point",
-          "description": "The 3-dimensional reference point in original coordinates (AsIngestedCoordinates in 3D) and normalized coordinates (Wgs84Coordinates as GeoJSON in 3D). The GeoJSON/GeoJSON-like structures are expected to contain one and only one AnyCrsFeature/Feature with a geometry type AnyCrsPoint/Point."
-        },
         "Type": {
           "type": "string",
           "title": "Type",
@@ -50,6 +89,25 @@
           "enum": [
             "ReferencePoint3D"
           ]
+        },
+        "ReferencePoint": {
+          "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json",
+          "title": "3D Reference Point",
+          "description": "The 3-dimensional reference point in original coordinates (AsIngestedCoordinates in 3D) and normalized coordinates (Wgs84Coordinates as GeoJSON in 3D). The GeoJSON/GeoJSON-like structures are expected to contain one and only one AnyCrsFeature/Feature with a geometry type AnyCrsPoint/Point."
+        },
+        "EffectiveDateTime": {
+          "type": "string",
+          "title": "Effective Date Time",
+          "description": "The date and time at which a vertical measurement instance becomes effective.",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime"
+        },
+        "TerminationDateTime": {
+          "type": "string",
+          "title": "Termination Date Time",
+          "description": "The date and time at which a vertical measurement instance is no longer in effect.",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime"
         }
       }
     }

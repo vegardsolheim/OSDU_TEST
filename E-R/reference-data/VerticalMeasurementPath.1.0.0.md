@@ -89,6 +89,7 @@ Status: Published
 |-----|-----|-----|-----|
 | referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalMeasurementPathID | one |
 | referred to by | [AbstractFacilityVerticalMeasurement.1.1.0](../abstract/AbstractFacilityVerticalMeasurement.1.1.0.md) | VerticalMeasurementPathID | one |
+| referred to by | [AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) | VerticalMeasurementPathID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

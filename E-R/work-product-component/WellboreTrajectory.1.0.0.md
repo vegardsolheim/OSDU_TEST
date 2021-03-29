@@ -144,6 +144,7 @@ Work Product Component describing an individual instance of a wellbore trajector
 |-----|-----|-----|-----|
 | referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | WellboreTVDTrajectoryID | one |
 | referred to by | [AbstractFacilityVerticalMeasurement.1.1.0](../abstract/AbstractFacilityVerticalMeasurement.1.1.0.md) | WellboreTVDTrajectoryID | one |
+| referred to by | [AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) | WellboreTVDTrajectoryID | one |
 | referred to by | [PPFGDataset.1.0.0](PPFGDataset.1.0.0.md) | ReferenceWellTrajectoryID | one |
 | referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | DefinitiveTrajectoryID | one |
 | referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | DefinitiveTrajectoryID | one |
