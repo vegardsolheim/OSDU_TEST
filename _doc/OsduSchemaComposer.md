@@ -85,5 +85,5 @@ Error: {workbook}.xlsx:{ReferencedObjectName} is not in the list of worksheets: 
 Error: {workbook}: additional properties in a "oneOf" schema fragment are not permitted. | Schema fragments with a `"oneOf"` array can only contain the alternative definitions and not additional properties.
 Error: workbook {workbook}; sheet {sheet} missing type for property {property-name} | There is no property type defines, which leads to invalid schema definitions.
 # Schema Composition Sequence
-![Successful sequence diagram for the script](OsduSchemaComposer.png) 
+![Successful sequence diagram for the script](_illustrations/OsduSchemaComposer.png) 
  
