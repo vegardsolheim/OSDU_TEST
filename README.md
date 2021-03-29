@@ -2,7 +2,7 @@
 
 Used to maintain the OSDU resource type schemas. The sketch below describes
 the different stages:
-![Schema Generation Cycle](./_doc/SchemaDefinitionSequence.png)
+![Schema Generation Cycle](./_doc/_illustrations/SchemaDefinitionSequence.png)
 
 The sequence follows the typical workflow or activity sequence.
 
