@@ -773,7 +773,7 @@ class ExampleGenerator(object):
 
     def __generate_array(self, example: dict, key: str, schema_fragment):
         if Constants.PROPERTIES not in schema_fragment[Constants.ITEMS]:  # this is an empty object
-            self.__generate_simple_array(example, key, schema_fragment, dict())
+            self.__generate_simple_array(example, key, schema_fragment, [dict()])
             return
         for p_k, value in schema_fragment[Constants.ITEMS][Constants.PROPERTIES].items():
             v_type = self.__get_value_type_format(value)
