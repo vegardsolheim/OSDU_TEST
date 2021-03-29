@@ -741,6 +741,8 @@ class ExcelProposalParser(object):
 
     def __import_all_of_from_sheet(self, prp_dict, pps):
         d = {Constants.TYPE: Constants.OBJECT}
+        if Constants.ALL_OF not in prp_dict:
+            prp_dict[Constants.ALL_OF] = list()
         prp_dict[Constants.ALL_OF].append(d)
         for p in pps.properties:
             all_of = False
