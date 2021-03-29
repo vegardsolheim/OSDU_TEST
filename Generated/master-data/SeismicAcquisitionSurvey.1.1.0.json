@@ -340,7 +340,7 @@
                   "ReceiverTypeID": {
                     "type": "string",
                     "title": "Receiver Type ID",
-                    "description": "The type of receivers, e.g. geophones, streamers, ocean bottom seismometers.",
+                    "description": "The type of receivers, e.g. geophones, hydrophones, ocean bottom seismometers.",
                     "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SeismicReceiverType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
@@ -352,7 +352,7 @@
                   "ReceiverCount": {
                     "type": "integer",
                     "title": "Receiver Count",
-                    "description": "Number of hydrophones or geophones on a cable."
+                    "description": "Number of receivers on a cable."
                   },
                   "ReceiverSpacingInterval": {
                     "type": "number",
