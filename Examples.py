@@ -559,6 +559,8 @@ class ExampleGenerator(object):
                 if Constants.ENTITY_TYPE_LABEL in rel:
                     ty = rel.get(Constants.ENTITY_TYPE_LABEL)
                     ty = ty.replace('*', 'Any')
+                    if ty.count('Any') > 1 and ty.endswith('Any'):
+                        ty = ty[:-3]
             ty = ExampleGenerator.__improve_type_name(gt, ty)
         return gt, ty
 
@@ -763,6 +765,9 @@ class ExampleGenerator(object):
                 self.__generate_recursive(example, key + '.' + p_k, value)
 
     def __generate_array(self, example: dict, key: str, schema_fragment):
+        if Constants.PROPERTIES not in schema_fragment[Constants.ITEMS]:  # this is an empty object
+            self.__generate_simple_array(example, key, schema_fragment, [dict()])
+            return
         for p_k, value in schema_fragment[Constants.ITEMS][Constants.PROPERTIES].items():
             v_type = self.__get_value_type_format(value)
             k = '{}[].{}'.format(key, p_k)
