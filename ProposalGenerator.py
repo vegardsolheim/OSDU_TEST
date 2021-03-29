@@ -197,8 +197,10 @@ class ProposalGenerator(object):
             if Constants.CONST in prp:
                 self.__make_constant(prp, result)
             else:
-                t = prp.get(Constants.TYPE, '')
-                result[self.REC_TYP] = t
+                t = ''
+                if Constants.D_REF in prp:
+                    t = Constants.OBJECT  # default for $ref is object
+                result[self.REC_TYP] = prp.get(Constants.TYPE, t)
                 if t == Constants.ARRAY:
                     self.__make_array(prp, result, name)
                 else:
