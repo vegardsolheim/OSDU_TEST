@@ -177,13 +177,13 @@
                     "title": "Stratigraphic Unit IDs",
                     "description": "Array of references to the stratigraphic units contained in the interval",
                     "format": "uri-reference",
-                    "example": "namespace:work-product-component--StratigraphicUnit:85348741-3433-406B-9189-22B298C3E2D3:",
+                    "example": "namespace:master-data--StratigraphicUnit:85348741-3433-406B-9189-22B298C3E2D3:",
                     "items": {
                       "type": "string",
-                      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-StratigraphicUnit:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-StratigraphicUnit:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                       "x-osdu-relationship": [
                         {
-                          "GroupType": "work-product-component",
+                          "GroupType": "master-data",
                           "EntityType": "StratigraphicUnit"
                         }
                       ]
