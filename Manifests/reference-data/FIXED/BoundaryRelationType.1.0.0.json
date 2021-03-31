@@ -1,0 +1,57 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--BoundaryRelationType:Unconformable",
+      "kind": "osdu:wks:reference-data--BoundaryRelationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unconformable",
+        "Code": "Unconformable",
+        "ID": "Unconformable",
+        "Source": "Workbook Authoring/BoundaryRelationType.1.0.0.xlsx; commit SHA da34e22f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BoundaryRelationType:Conformable",
+      "kind": "osdu:wks:reference-data--BoundaryRelationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Conformable",
+        "Code": "Conformable",
+        "ID": "Conformable",
+        "Source": "Workbook Authoring/BoundaryRelationType.1.0.0.xlsx; commit SHA da34e22f."
+      }
+    }
+  ]
+}

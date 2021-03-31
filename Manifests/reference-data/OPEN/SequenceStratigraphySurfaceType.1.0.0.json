@@ -1,0 +1,109 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--SequenceStratigraphySurfaceType:Flooding",
+      "kind": "osdu:wks:reference-data--SequenceStratigraphySurfaceType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Flooding",
+        "Code": "Flooding",
+        "ID": "Flooding",
+        "Source": "Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SequenceStratigraphySurfaceType:Ravinement",
+      "kind": "osdu:wks:reference-data--SequenceStratigraphySurfaceType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ravinement",
+        "Code": "Ravinement",
+        "ID": "Ravinement",
+        "Source": "Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SequenceStratigraphySurfaceType:MaximumFlooding",
+      "kind": "osdu:wks:reference-data--SequenceStratigraphySurfaceType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Maximum Flooding",
+        "Code": "MaximumFlooding",
+        "ID": "MaximumFlooding",
+        "Source": "Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SequenceStratigraphySurfaceType:Transgressive",
+      "kind": "osdu:wks:reference-data--SequenceStratigraphySurfaceType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Transgressive",
+        "Code": "Transgressive",
+        "ID": "Transgressive",
+        "Source": "Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f."
+      }
+    }
+  ]
+}
