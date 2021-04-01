@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # BoundaryFeature [Status: Pending]
-Enter a meaningful description for BoundaryFeature.
+An interface between two geological objects, such as horizons and faults. It is a surface object.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--BoundaryFeature:1.0.0`
 * Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema BoundaryFeature.1.0.0](../../Authoring/master-data/BoundaryFeature.1.0.0.json)

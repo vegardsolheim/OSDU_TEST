@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--BoundaryFeature:1.0.0",
   "title": "BoundaryFeature",
-  "description": "Enter a meaningful description for BoundaryFeature.",
+  "description": "An interface between two geological objects, such as horizons and faults. It is a surface object.",
   "type": "object",
   "properties": {
     "id": {
