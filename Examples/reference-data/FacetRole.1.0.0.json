@@ -1,6 +1,6 @@
 {
-  "id": "namespace:reference-data/FacetRole:e129edf9-6236-5cdc-bcec-bfb5ee0ae776",
-  "kind": "osdu:wks:reference-data.FacetRole:1.0.0",
+  "id": "namespace:reference-data--FacetRole:85abee15-ce70-5de7-9bbe-5ac846ae601e",
+  "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -19,30 +19,33 @@
     ],
     "status": "compliant"
   },
-  "resourceHomeRegionID": "namespace:reference-data/OSDURegion:SomeUniqueOSDURegionID:",
-  "resourceHostRegionIDs": [
-    "namespace:reference-data/OSDURegion:SomeUniqueOSDURegionID:"
-  ],
+  "tags": {
+    "NameOfKey": "String value"
+  },
   "createTime": "2020-12-16T11:46:20.163Z",
   "createUser": "some-user@some-company-cloud.com",
   "modifyTime": "2020-12-16T11:52:24.477Z",
   "modifyUser": "some-user@some-company-cloud.com",
-  "resourceCurationStatus": "namespace:reference-data/ResourceCurationStatus:CREATED:",
-  "resourceLifecycleStatus": "namespace:reference-data/ResourceLifecycleStatus:LOADING:",
-  "resourceSecurityClassification": "namespace:reference-data/ResourceSecurityClassification:SomeUniqueResourceSecurityClassificationID:",
   "ancestry": {
     "parents": []
   },
   "meta": [],
-  "source": "Example Data Source",
-  "existenceKind": "namespace:reference-data/ExistenceKind:Prototype:",
   "data": {
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
+    "ResourceHostRegionIDs": [
+      "namespace:reference-data--OSDURegion:AWSEastUSA:"
+    ],
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "Source": "Example Data Source",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Name": "Example Name",
     "NameAlias": [
       {
         "AliasName": "Example AliasName",
-        "AliasNameTypeID": "namespace:reference-data/AliasNameType:Regulatory Identifier:",
-        "DefinitionOrganisationID": "namespace:master-data/Organisation:SomeUniqueOrganisationID:",
+        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
+        "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "TerminationDateTime": "2020-02-13T09:13:15.55Z"
       }
