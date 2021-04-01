@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--SequenceStratigraphySurfaceType:1.0.0",
   "title": "SequenceStratigraphySurfaceType",
-  "description": "Enter a meaningful description for SequenceStratigraphySurfaceType.",
+  "description": "Describes the horizon sequence stratigraphic information (flooding, ravinement, maximum flooding, transgressive).",
   "type": "object",
   "properties": {
     "id": {
@@ -118,9 +118,9 @@
   ],
   "additionalProperties": false,
   "x-osdu-review-status": "Pending",
-  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
-    "SomeAuthority"
+    "OSDU"
   ],
   "x-osdu-inheriting-from-kind": [
     {

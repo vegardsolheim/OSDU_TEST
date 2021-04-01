@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--HorizonStratigraphicRoleType:1.0.0",
   "title": "HorizonStratigraphicRoleType",
-  "description": "Enter a meaningful description for HorizonStratigraphicRoleType.",
+  "description": "Describes the horizon stratigraphic role (chronostratigraphic, lithostratigraphic, biostratigraphic).",
   "type": "object",
   "properties": {
     "id": {
@@ -118,9 +118,9 @@
   ],
   "additionalProperties": false,
   "x-osdu-review-status": "Pending",
-  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-governance-model": "FIXED",
   "x-osdu-governance-authorities": [
-    "SomeAuthority"
+    "OSDU"
   ],
   "x-osdu-inheriting-from-kind": [
     {

@@ -258,7 +258,7 @@
     "BoundaryRelationTypeID": "namespace:reference-data--BoundaryRelationType:SomeUniqueBoundaryRelationTypeID:",
     "OlderPossibleAge": 145000000,
     "YoungerPossibleAge": 129400000,
-    "DomainTypeID": "namespace:reference-data--DomainType:SomeUniqueDomainTypeID:",
+    "DomainTypeID": "namespace:reference-data--DomainType:Time:",
     "FeatureID": "namespace:master-data--RockVolumeFeature:SomeUniqueRockVolumeFeatureID:",
     "ExtensionProperties": {}
   }

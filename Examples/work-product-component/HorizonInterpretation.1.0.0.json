@@ -263,7 +263,7 @@
     "ChronoBottom": true,
     "OlderPossibleAge": 100000000,
     "YoungerPossibleAge": 80000000,
-    "DomainTypeID": "namespace:reference-data--DomainType:SomeUniqueDomainTypeID:",
+    "DomainTypeID": "namespace:reference-data--DomainType:Time:",
     "FeatureID": "namespace:master-data--BoundaryFeature:SomeUniqueBoundaryFeatureID:",
     "FeatureName": "Example FeatureName",
     "ExtensionProperties": {}

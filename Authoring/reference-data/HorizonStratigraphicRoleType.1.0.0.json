@@ -1,13 +1,13 @@
 {
   "x-osdu-review-status": "Pending",
-  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-governance-model": "FIXED",
   "x-osdu-governance-authorities": [
-    "SomeAuthority"
+    "OSDU"
   ],
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/HorizonStratigraphicRoleType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "HorizonStratigraphicRoleType",
-  "description": "Enter a meaningful description for HorizonStratigraphicRoleType.",
+  "description": "Describes the horizon stratigraphic role (chronostratigraphic, lithostratigraphic, biostratigraphic).",
   "type": "object",
   "allOf": [
     {

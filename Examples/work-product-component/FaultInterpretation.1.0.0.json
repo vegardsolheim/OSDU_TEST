@@ -277,7 +277,7 @@
     ],
     "FaultThrowDescriptions": [
       {
-        "FaultThrowTypeID": "namespace:reference-data--FaultThrowType:SomeUniqueFaultThrowTypeID:",
+        "FaultThrowTypeID": "namespace:reference-data--FaultThrowType:Reverse:",
         "MinimumAge": 2,
         "MaximumAge": 2
       }
