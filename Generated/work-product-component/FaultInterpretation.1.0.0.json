@@ -176,13 +176,27 @@
             },
             "DomainTypeID": {
               "type": "string",
-              "title": "FeatureID",
-              "description": "Reference to the Feature the Interpretation refers to",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-BoundaryFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "title": "DomainTypeID",
+              "description": "Describes the domain of the fault interpretation: Depth, Time, Mixed",
+              "format": "uri-reference",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DomainType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
-                  "GroupType": "master-data",
-                  "EntityType": "BoundaryFeature"
+                  "GroupType": "reference-data",
+                  "EntityType": "DomainType"
+                }
+              ]
+            },
+            "FeatureID": {
+              "type": "string",
+              "title": "FeatureID",
+              "description": "Reference to the Feature the Interpretation refers to",
+              "format": "uri-reference",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-BoundaryFeatureInModel:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "work-product-component",
+                  "EntityType": "BoundaryFeatureInModel"
                 }
               ]
             }

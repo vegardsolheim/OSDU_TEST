@@ -89,9 +89,7 @@ An interface between two geological objects, such as horizons and faults. It is 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [FaultInterpretation.1.0.0](../work-product-component/FaultInterpretation.1.0.0.md) | DomainTypeID | one |
-| referred to by | [FluidBoundaryInterpretation.1.0.0](../work-product-component/FluidBoundaryInterpretation.1.0.0.md) | FeatureID | one |
-| referred to by | [HorizonInterpretation.1.0.0](../work-product-component/HorizonInterpretation.1.0.0.md) | FeatureID | one |
+| referred to by | [BoundaryFeatureInModel.1.0.0](../work-product-component/BoundaryFeatureInModel.1.0.0.md) | BoundaryFeatureID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

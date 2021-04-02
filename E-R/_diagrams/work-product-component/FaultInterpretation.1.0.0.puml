@@ -108,8 +108,12 @@ class "FaultInterpretation" <<work-product-component>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
    "FaultInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "FaultInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "BoundaryFeatureInModel" <<work-product-component>>
+   "FaultInterpretation" --> "1" "BoundaryFeatureInModel" : "FeatureID"
+   "BoundaryFeatureInModel" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "BoundaryFeatureInModel" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "BoundaryFeature" <<master-data>>
-   "FaultInterpretation" --> "1" "BoundaryFeature" : "DomainTypeID"
+   "BoundaryFeatureInModel" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
    "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

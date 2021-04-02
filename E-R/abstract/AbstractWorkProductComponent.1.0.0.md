@@ -73,6 +73,7 @@ Generic reference object containing the universal properties of a Work Product C
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | included by | [AbstractProperty.1.0.0](../work-product-component/AbstractProperty.1.0.0.md) | allOf | one |
+| included by | [BoundaryFeatureInModel.1.0.0](../work-product-component/BoundaryFeatureInModel.1.0.0.md) | allOf | one |
 | included by | [ClassificationTable.1.0.0](../work-product-component/ClassificationTable.1.0.0.md) | allOf | one |
 | included by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | allOf | one |
 | included by | [Document.1.0.0](../work-product-component/Document.1.0.0.md) | allOf | one |
@@ -81,8 +82,10 @@ Generic reference object containing the universal properties of a Work Product C
 | included by | [FluidBoundaryInterpretation.1.0.0](../work-product-component/FluidBoundaryInterpretation.1.0.0.md) | allOf | one |
 | included by | [GeobodyBoundaryInterpretation.1.0.0](../work-product-component/GeobodyBoundaryInterpretation.1.0.0.md) | allOf | one |
 | included by | [HorizonInterpretation.1.0.0](../work-product-component/HorizonInterpretation.1.0.0.md) | allOf | one |
+| included by | [ModelFeature.1.0.0](../work-product-component/ModelFeature.1.0.0.md) | allOf | one |
 | included by | [NotionalSeismicLine.1.0.0](../work-product-component/NotionalSeismicLine.1.0.0.md) | allOf | one |
 | included by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | allOf | one |
+| included by | [RockVolumeFeatureInModel.1.0.0](../work-product-component/RockVolumeFeatureInModel.1.0.0.md) | allOf | one |
 | included by | [SeismicBinGrid.1.0.0](../work-product-component/SeismicBinGrid.1.0.0.md) | allOf | one |
 | included by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | allOf | one |
 | included by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | allOf | one |

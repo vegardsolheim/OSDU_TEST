@@ -108,8 +108,12 @@ class "FluidBoundaryInterpretation" <<work-product-component>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
    "FluidBoundaryInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "FluidBoundaryInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "BoundaryFeatureInModel" <<work-product-component>>
+   "FluidBoundaryInterpretation" --> "1" "BoundaryFeatureInModel" : "FeatureID"
+   "BoundaryFeatureInModel" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "BoundaryFeatureInModel" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "BoundaryFeature" <<master-data>>
-   "FluidBoundaryInterpretation" --> "1" "BoundaryFeature" : "FeatureID"
+   "BoundaryFeatureInModel" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
    "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

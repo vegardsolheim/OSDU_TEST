@@ -62,7 +62,6 @@ Properties shared with all master-data schema instances.
 | included by | [BoundaryFeature.1.0.0](../master-data/BoundaryFeature.1.0.0.md) | allOf | one |
 | included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | allOf | one |
 | included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | allOf | one |
-| included by | [ModelFeature.1.0.0](../master-data/ModelFeature.1.0.0.md) | allOf | one |
 | included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | allOf | one |
 | included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | allOf | one |
 | included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | allOf | one |

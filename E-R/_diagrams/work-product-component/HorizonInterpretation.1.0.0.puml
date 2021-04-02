@@ -108,8 +108,12 @@ class "HorizonInterpretation" <<work-product-component>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
    "HorizonInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "HorizonInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "BoundaryFeatureInModel" <<work-product-component>>
+   "HorizonInterpretation" --> "1" "BoundaryFeatureInModel" : "FeatureID"
+   "BoundaryFeatureInModel" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "BoundaryFeatureInModel" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "BoundaryFeature" <<master-data>>
-   "HorizonInterpretation" --> "1" "BoundaryFeature" : "FeatureID"
+   "BoundaryFeatureInModel" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
    "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

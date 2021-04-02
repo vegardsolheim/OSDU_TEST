@@ -47,7 +47,7 @@
           "type": "string",
           "title": "FeatureID",
           "description": "Reference to the Feature the Interpretation refers to",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-RockVolumeFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-RockVolumeFeatureInModel:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }

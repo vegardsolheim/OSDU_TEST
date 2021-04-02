@@ -1,25 +1,25 @@
 {
   "x-osdu-license": "Copyright 2021, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
-  "$id": "https://schema.osdu.opengroup.org/json/master-data/ModelFeature.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/BoundaryFeatureInModel.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "x-osdu-schema-source": "osdu:wks:master-data--ModelFeature:1.0.0",
-  "title": "ModelFeature",
-  "description": "Enter a meaningful description for ModelFeature.",
+  "x-osdu-schema-source": "osdu:wks:work-product-component--BoundaryFeatureInModel:1.0.0",
+  "title": "BoundaryFeatureInModel",
+  "description": "An interface between two geological objects, such as horizons and faults in the scope of a model. It is a surface object. The scope can be widened by establishing a relationship to a master-data--BoundaryFeature instance.",
   "type": "object",
   "properties": {
     "id": {
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-ModelFeature:[\\w\\-\\.\\:\\%]+$",
-      "example": "namespace:master-data--ModelFeature:78f04b8d-052d-547f-9dad-1c645f617e9f"
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-BoundaryFeatureInModel:[\\w\\-\\.\\:\\%]+$",
+      "example": "namespace:work-product-component--BoundaryFeatureInModel:bd52023c-af5e-59e1-860d-d2f99b44f08e"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
       "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
-      "example": "osdu:wks:master-data--ModelFeature:1.0.0"
+      "example": "osdu:wks:work-product-component--BoundaryFeatureInModel:1.0.0"
     },
     "version": {
       "description": "The version number of this OSDU resource; set by the framework.",
@@ -94,11 +94,27 @@
           "$ref": "../abstract/AbstractCommonResources.1.0.0.json"
         },
         {
-          "$ref": "../abstract/AbstractMaster.1.0.0.json"
+          "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+        },
+        {
+          "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
         },
         {
           "type": "object",
-          "properties": {}
+          "properties": {
+            "BoundaryFeatureID": {
+              "type": "string",
+              "title": "Boundary Feature ID",
+              "description": "When populated, the boundary feature has a wider scope and allows boundary feature correlations across models.",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-BoundaryFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "BoundaryFeature"
+                }
+              ]
+            }
+          }
         },
         {
           "type": "object",
@@ -118,5 +134,10 @@
   ],
   "additionalProperties": false,
   "x-osdu-review-status": "Pending",
-  "x-osdu-inheriting-from-kind": []
+  "x-osdu-inheriting-from-kind": [
+    {
+      "name": "WorkProductComponent",
+      "kind": "osdu:wks:AbstractWPCGroupType:1.0.0"
+    }
+  ]
 }

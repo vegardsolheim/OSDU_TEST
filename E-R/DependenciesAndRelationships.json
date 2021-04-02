@@ -1600,6 +1600,44 @@
       }
     ]
   },
+  "BoundaryFeatureInModel.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0"
+    ],
+    "entity_name": "BoundaryFeatureInModel",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--BoundaryFeatureInModel:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "BoundaryFeatureID",
+        "targetEntity": "BoundaryFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
   "BoundaryRelationType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -2359,8 +2397,15 @@
       {
         "cardinality": "1",
         "name": "DomainTypeID",
-        "targetEntity": "BoundaryFeature",
-        "targetGroup": "master-data",
+        "targetEntity": "DomainType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "BoundaryFeatureInModel",
+        "targetGroup": "work-product-component",
         "type": "relation"
       }
     ]
@@ -2888,8 +2933,8 @@
       {
         "cardinality": "1",
         "name": "FeatureID",
-        "targetEntity": "BoundaryFeature",
-        "targetGroup": "master-data",
+        "targetEntity": "BoundaryFeatureInModel",
+        "targetGroup": "work-product-component",
         "type": "relation"
       }
     ]
@@ -3326,8 +3371,8 @@
       {
         "cardinality": "1",
         "name": "FeatureID",
-        "targetEntity": "RockVolumeFeature",
-        "targetGroup": "master-data",
+        "targetEntity": "RockVolumeFeatureInModel",
+        "targetGroup": "work-product-component",
         "type": "relation"
       }
     ]
@@ -3431,8 +3476,8 @@
       {
         "cardinality": "1",
         "name": "FeatureID",
-        "targetEntity": "BoundaryFeature",
-        "targetGroup": "master-data",
+        "targetEntity": "BoundaryFeatureInModel",
+        "targetGroup": "work-product-component",
         "type": "relation"
       }
     ]
@@ -3834,17 +3879,30 @@
   },
   "ModelFeature.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0"
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0"
     ],
     "entity_name": "ModelFeature",
-    "group": "master-data",
-    "inherited_from": [],
-    "kind": "osdu:wks:master-data--ModelFeature:1.0.0",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--ModelFeature:1.0.0",
     "relations": [
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -4926,6 +4984,44 @@
         "targetEntity": "AbstractMaster.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      }
+    ]
+  },
+  "RockVolumeFeatureInModel.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0"
+    ],
+    "entity_name": "RockVolumeFeatureInModel",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--RockVolumeFeatureInModel:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "RockVolumeFeatureID",
+        "targetEntity": "RockVolumeFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
       }
     ]
   },

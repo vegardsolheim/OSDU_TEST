@@ -288,7 +288,8 @@
     "MeanDip": 12345.6,
     "OlderPossibleAge": 2,
     "YoungerPossibleAge": 2,
-    "DomainTypeID": "namespace:master-data--BoundaryFeature:SomeUniqueBoundaryFeatureID:",
+    "DomainTypeID": "namespace:reference-data--DomainType:Time:",
+    "FeatureID": "namespace:work-product-component--BoundaryFeatureInModel:BoundaryFeatureInModel-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ExtensionProperties": {}
   }
 }

@@ -89,7 +89,7 @@ Enter a meaningful description for RockVolumeFeature.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [GeobodyBoundaryInterpretation.1.0.0](../work-product-component/GeobodyBoundaryInterpretation.1.0.0.md) | FeatureID | one |
+| referred to by | [RockVolumeFeatureInModel.1.0.0](../work-product-component/RockVolumeFeatureInModel.1.0.0.md) | RockVolumeFeatureID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
