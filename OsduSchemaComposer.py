@@ -526,6 +526,7 @@ class ChangeReport(object):
     TBL_FMT = '|{}|{}|'
     JSON_KEYS = ['description', 'title', 'pattern', 'example']
     SKIP = ['schema-namespace:source-context:entity-type:0.0.0']
+    FIXED = '`{}`'
 
     def __init__(self):
         self.COMMUNITY = os.getenv('COMMUNITY_SCHEMA_REPO')
@@ -568,10 +569,11 @@ class ChangeReport(object):
                 self.lines.extend(['', '# {}'.format(gty), '',
                                    self.TBL_FMT.format('Kind', 'Status'), self.TBL_FMT.format('----', '----')])
                 last_gty = gty
+            fixed_kind = self.FIXED.format(kind)
             if kind in self.baseline_schemas:
-                self.lines.append(self.TBL_FMT.format(kind, self.__analyse(kind, schema) + sem_version_report))
+                self.lines.append(self.TBL_FMT.format(fixed_kind, self.__analyse(kind, schema) + sem_version_report))
             else:
-                self.lines.append(self.TBL_FMT.format(kind, '**New schema**' + sem_version_report))
+                self.lines.append(self.TBL_FMT.format(fixed_kind, '**New schema**' + sem_version_report))
 
     @staticmethod
     def __check_semantic_version(older: str, younger:str)->str:
