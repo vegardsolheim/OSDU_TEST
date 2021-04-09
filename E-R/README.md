@@ -211,5 +211,8 @@
 * [WellboreTrajectory.1.0.0](work-product-component/WellboreTrajectory.1.0.0.md)
 ## "work-product" Schemas
 * [WorkProduct.1.0.0](work-product/WorkProduct.1.0.0.md)
-## Supported File Formats
+# Supported File Formats
 * [Table of `work-product-component` types with supported bulk file formats](work-product-component/README.md)
+# Change Report
+Changes versus OSDU community master:
+* [ChangeReport](ChangeReport.md)
