@@ -574,6 +574,8 @@ class ChangeReport(object):
         last_gty = ''
         older = ''
         for file in sorted(all_files):
+            if os.path.basename(os.path.dirname(file)) == Constants.GENERATED_FOLDER[0]:
+                continue
             schema = Utility.load_json(file)
             kind = schema.get(Constants.X_SCHEMA_SOURCE)
             if kind is not None and kind not in self.schema_status:

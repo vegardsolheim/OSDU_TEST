@@ -12,12 +12,6 @@
 
 
 
-# `Generated` schemas
-
-|Kind|Status|Status Local|Status Community|
-|----|----|----|----|
-|`None`|**New schema**|DEVELOPMENT|-|
-
 # `abstract` schemas
 
 |Kind|Status|Status Local|Status Community|
