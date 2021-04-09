@@ -11,7 +11,7 @@ import copy
 import parse
 import openpyxl
 from openpyxl.styles import NamedStyle, Font, Border, Side
-from OsduSchemaComposer import Constants, Utility, Logger
+from OsduSchemaComposer import Constants, Utility, Logger, ChangeReport
 
 
 class ErAnalyzer(object):
@@ -76,7 +76,7 @@ class ErAnalyzer(object):
     def __create_reports(self, entities):
         workbook_reader = ReferenceValueWorkbookReader(self.pub_proposed_priority)
         for entity in entities:
-            if not entity.startswith(Constants.SKIP_THIS):
+            if not Constants.skip_this(entity):
                 print('Working on markdown for {}'.format(entity))
                 dependencies = self.entity_dependencies.get(entity, None)
                 Report(entity, dependencies, workbook_reader, self.generate_review_proposal, self.suppressed_items)
@@ -123,11 +123,12 @@ class ErAnalyzer(object):
         entities = list()
         for path in paths:
             entity = os.path.basename(path).replace(Constants.JSON_EXTENSION, '')
-            entities.append(entity)
+            if not Constants.skip_this(entity):
+                entities.append(entity)
         return sorted(entities)
 
     def __create_single_e_r(self, entity):
-        if entity.startswith(Constants.SKIP_THIS):
+        if Constants.skip_this(entity):
             return
         if entity not in self.entity_dependencies:
             exit('Entity {} not found in {}'.format(entity, Utility.get_relative_path(self.dependency_file)))
@@ -783,7 +784,7 @@ class Report(object):
                 self.__process_schema_type(all_properties, cumulative_name, parent_schema, parent_type, required,
                                            schema)
                 self.description_in_context = None  # reset
-                self.is_deprecated = False # reset
+                self.is_deprecated = False  # reset
             elif 'allOf' in schema or 'oneOf' in schema or 'anyOf' in schema:
                 self.__process_schema_of(all_properties, cumulative_name, parent_type, required, schema)
             elif '$ref' in schema:
@@ -794,8 +795,9 @@ class Report(object):
                                                               parent_type, required, schema)
 
     def __watch_deprecation(self, cumulative_name, schema):
-        self.description_in_context = schema.get(Constants.DESCRIPTION, '')
-        if 'DEPRECATED' in self.description_in_context:
+        description = schema.get(Constants.DESCRIPTION, '')
+        if 'DEPRECATED' in description or \
+                (self.description_in_context is not None and 'DEPRECATED' in self.description_in_context):
             self.is_deprecated = cumulative_name
             self.is_deprecated_prefix = cumulative_name
         self.is_deprecated = cumulative_name.startswith(self.is_deprecated_prefix)
@@ -874,6 +876,7 @@ class Report(object):
 
     def __process_schema_properties(self, all_properties, cumulative_name, parent_type, schema):
         required = schema.get('required', None)
+        self.description_in_context = None  # reset, this is a new object
         for key, value in schema['properties'].items():
             p_name = self.__make_cumulative_name(cumulative_name, key)
             self.__process_schema(value, p_name, all_properties, parent_type, required=required)
@@ -1273,25 +1276,30 @@ class Report(object):
 
     @staticmethod
     def create_e_r_readme():
+        bullet = '* [{}]({})'
         files = Utility.find_files(Constants.ER_FOLDER, Constants.SCHEMA_ROOT, '*.md')
         path = Report.get_overview_readme_path()
         dir_path = os.path.dirname(path)
         lines = ['### Table of Contents', ' ', '[[_TOC_]]', ' ', '# List of Documented Entities', ' ']
         group = ''
         for file in sorted(files):
-            if os.path.basename(file) != os.path.basename(path):  # ignore the README.md
+            if os.path.basename(file) != os.path.basename(path) \
+                    and os.path.basename(os.path.dirname(file)) != Constants.ER_FOLDER[0]:  # ignore .md top-level
                 ref = pathlib.Path(os.path.relpath(file, dir_path)).as_posix()
                 entity = os.path.basename(os.path.splitext(file)[0])
                 new_group = os.path.basename(os.path.dirname(file))
                 if new_group != group:
                     lines.append('## "{}" Schemas'.format(new_group))
                     group = new_group
-                lines.append('* [{}]({})'.format(entity, ref))
-        lines.append('## Supported File Formats')
+                lines.append(bullet.format(entity, ref))
+        lines.append('# Supported File Formats')
         ref = pathlib.Path(os.path.relpath(SupportedFormatsReport.SUPPORTED_FORMATS_REPORT_PATH, dir_path)).as_posix()
-        lines.append('* [{}]({})'.format('Table of `work-product-component` types with supported bulk file formats',
+        lines.append(bullet.format('Table of `work-product-component` types with supported bulk file formats',
                                          ref))
-
+        lines.append('# Change Report')
+        lines.append('Changes versus OSDU community master:')
+        ref = pathlib.Path(os.path.relpath(ChangeReport.get_change_report_path(), dir_path)).as_posix()
+        lines.append(bullet.format(os.path.basename(ref).replace('.md', ''), ref))
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding='utf-8') as text_file:
             text_file.writelines('\n'.join(lines))
@@ -1561,7 +1569,7 @@ class ReferenceValueRepoScanner(object):
             for item in raw_catalog.get(Constants.MANIFEST_REF_DATA):
                 data = item.get(Constants.SYS_DATA, dict())
                 name = data.get('Name', '')
-                if name.startswith(Constants.SKIP_THIS):
+                if Constants.skip_this(name):
                     continue
                 key = data.get('SchemaKind', None)
                 if key:

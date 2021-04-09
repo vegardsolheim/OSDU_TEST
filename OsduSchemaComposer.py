@@ -158,9 +158,16 @@ class Constants(object):
                     'AbstractFile': 'File',
                     'AbstractFileCollection': 'FileCollection'}  # they don't necessarily exist as type
     WORKBOOK_ARRAY_SEPARATOR = '|'
-    SKIP_THIS = 'ProposalTest'
     PROPOSAL_SPECULATIVE_PROPERTY_CREATION = False  # this is not a constant, set by OsduSchemaComposer arguments
     MANIFEST_REF_DATA = 'ReferenceData'
+    SCHEMA_STATUS_PUBLISHED = 'PUBLISHED'
+    SCHEMA_STATUS_DEVELOPMENT = 'DEVELOPMENT'
+
+    @staticmethod
+    def skip_this(entity: str) -> bool:
+        if entity.startswith('ProposalTest') or entity == 'SchemaStatus':
+            return True
+        return False
 
     @staticmethod
     def create_pattern(group_type: str, entity_type: str) -> str:
@@ -522,17 +529,25 @@ class ChangeReport(object):
     LOAD_PATH = ['SchemaRegistrationResources', 'shared-schemas', 'osdu']
     LOAD_SEQUENCE = 'load_sequence.1.0.0.json'
     AUTHORITY_VARIABLE = '{{schema-authority}}'
-    REPORT_PATH = [Constants.ER_FOLDER[0], 'ChangeReport.md']
-    TBL_FMT = '|{}|{}|'
+    SCHEMA_STATUS_PATH = [Constants.GENERATED_FOLDER[0], 'SchemaStatus.json']
+    TBL_HEADERS = ['Kind', 'Status', 'Status Local', 'Status Community']
+    TBL_SEP = ['----', '----', '----', '----']
+    TBL_FMT = '|{}|{}|{}|{}|'
     JSON_KEYS = ['description', 'title', 'pattern', 'example']
     SKIP = ['schema-namespace:source-context:entity-type:0.0.0']
     FIXED = '`{}`'
+    
+    @staticmethod
+    def get_change_report_path() -> str:
+        path_parts = [Constants.ER_FOLDER[0], 'ChangeReport.md']
+        return os.path.join(Constants.SCHEMA_ROOT, *path_parts)
 
     def __init__(self):
         self.COMMUNITY = os.getenv('COMMUNITY_SCHEMA_REPO')
         self.__count = 0
         self.__parent_key = ''
-        self.baseline_schemas = dict()
+        self.baseline_schemas = self.__load_schema_status()
+        self.schema_status = dict()
         self.local_schemas = dict()
         self.lines = ['[[_TOC_]]', '', '# Change Report']
         if self.COMMUNITY is not None:
@@ -543,6 +558,7 @@ class ChangeReport(object):
             self.__load_reference_schema_paths()
             self.__load_local_schema_paths()
             self.__save_report()
+            self.__save_schema_status()
 
     def __load_reference_schema_paths(self):
         path = os.path.join(self.COMMUNITY, *self.LOAD_PATH, self.LOAD_SEQUENCE)
@@ -560,23 +576,38 @@ class ChangeReport(object):
         for file in sorted(all_files):
             schema = Utility.load_json(file)
             kind = schema.get(Constants.X_SCHEMA_SOURCE)
+            if kind is not None and kind not in self.schema_status:
+                self.schema_status[kind] = Constants.SCHEMA_STATUS_DEVELOPMENT  # default; status is set manually
+            status_loc = self.schema_status.get(kind, Constants.SCHEMA_STATUS_DEVELOPMENT)
             if kind in self.SKIP:
                 continue
             sem_version_report = self.__check_semantic_version(older, file)
             older = file
             gty = os.path.basename(os.path.dirname(file))
             if gty != last_gty:
-                self.lines.extend(['', '# {}'.format(gty), '',
-                                   self.TBL_FMT.format('Kind', 'Status'), self.TBL_FMT.format('----', '----')])
+                self.lines.extend(['', '# `{}` schemas'.format(gty), '',
+                                   self.TBL_FMT.format(*self.TBL_HEADERS), self.TBL_FMT.format(*self.TBL_SEP)])
                 last_gty = gty
             fixed_kind = self.FIXED.format(kind)
             if kind in self.baseline_schemas:
-                self.lines.append(self.TBL_FMT.format(fixed_kind, self.__analyse(kind, schema) + sem_version_report))
+                status_cty = self.__get_community_status(kind)
+                self.lines.append(self.TBL_FMT.format(fixed_kind, self.__analyse(kind, schema) + sem_version_report,
+                                                      status_loc, status_cty))
             else:
-                self.lines.append(self.TBL_FMT.format(fixed_kind, '**New schema**' + sem_version_report))
+                status_cty = '-'
+                self.lines.append(self.TBL_FMT.format(fixed_kind, '**New schema**' + sem_version_report,
+                                                      status_loc, status_cty))
+
+    def __get_community_status(self, kind: str) -> str:
+        status = 'Error'
+        if kind in self.baseline_schemas:
+            bls = Utility.load_json(self.baseline_schemas[kind])
+            if isinstance(bls, dict):
+                status = bls.get('schemaInfo', dict()).get('status', status)
+        return status
 
     @staticmethod
-    def __check_semantic_version(older: str, younger:str)->str:
+    def __check_semantic_version(older: str, younger: str) -> str:
         result = ''
         comparer = SemanticVersionComparison(older, younger)
         if older != '' and comparer.is_versioned():
@@ -593,9 +624,20 @@ class ChangeReport(object):
         return result
 
     def __save_report(self):
-        path = os.path.join(Constants.SCHEMA_ROOT, *self.REPORT_PATH)
+        path = self.get_change_report_path()
         with open(path, "w", encoding='utf-8') as text_file:
             text_file.writelines('\n'.join(self.lines))
+
+    def __load_schema_status(self) -> dict:
+        path = os.path.join(Constants.SCHEMA_ROOT, *self.SCHEMA_STATUS_PATH)
+        if os.path.exists(path):
+            return Utility.load_json(path)
+        else:
+            return dict()
+
+    def __save_schema_status(self):
+        path = os.path.join(Constants.SCHEMA_ROOT, *self.SCHEMA_STATUS_PATH)
+        Utility.save_json(self.schema_status, path, sort_keys=True)
 
     def __analyse(self, kind: str, schema: dict) -> str:
         b_schema = Utility.load_json(self.baseline_schemas[kind])
@@ -1729,7 +1771,7 @@ class OsduSchemaComposer(object):
         if len(type_version) == 0:
             Logger.error_abort('Error: no Type schema found.')
         for entity, path in self.type_repo.items():
-            if entity.startswith(Constants.SKIP_THIS):
+            if Constants.skip_this(entity):
                 continue
             schema = Utility.load_json(path)
             description = schema.get('description', 'No description provided.')
@@ -1909,7 +1951,7 @@ class OsduSchemaComposer(object):
                                              'group': Constants.ABSTRACT}
 
     def __chase_dependencies(self) -> bool:
-        if self.entity_info.entity_version().startswith(Constants.SKIP_THIS):
+        if Constants.skip_this(self.entity_info.entity_version()):
             return True
         my_dependencies = list()
         my_relations = list()
