@@ -23,6 +23,7 @@
 |`osdu:wks:AbstractBusinessRule:1.0.0`|No Changes|
 |`osdu:wks:AbstractCommonResources:1.0.0`|No Changes|
 |`osdu:wks:AbstractCompressionInfo:1.0.0`|No Changes|
+|`osdu:wks:AbstractContact:1.0.0`|**New schema**|
 |`osdu:wks:AbstractCoordinates:1.0.0`|No Changes|
 |`osdu:wks:AbstractDataset:1.0.0`|No Changes|
 |`osdu:wks:AbstractFacility:1.0.0`|No Changes|
@@ -65,6 +66,7 @@
 
 |Kind|Status|
 |----|----|
+|`osdu:wks:dataset--ConnectedSource.Generic:1.0.0`|**New schema**|
 |`osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0`|No Changes|
 |`osdu:wks:dataset--File.Generic:1.0.0`|No Changes|
 |`osdu:wks:dataset--File.WITSML:1.0.0`|No Changes|
@@ -90,6 +92,8 @@
 |----|----|
 |`osdu:wks:master-data--Agreement:1.0.0`|No Changes|
 |`osdu:wks:master-data--Basin:1.0.0`|No Changes|
+|`osdu:wks:master-data--ConnectedSourceDataJob:1.0.0`|**New schema**|
+|`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0`|**New schema**|
 |`osdu:wks:master-data--Field:1.0.0`|No Changes|
 |`osdu:wks:master-data--GeoPoliticalEntity:1.0.0`|No Changes|
 |`osdu:wks:master-data--Organisation:1.0.0`|No Changes|
@@ -114,11 +118,14 @@
 |`osdu:wks:reference-data--AnisotropyType:1.0.0`|No Changes|
 |`osdu:wks:reference-data--ArtefactRole:1.0.0`|No Changes|
 |`osdu:wks:reference-data--ArtificialLiftType:1.0.0`|No Changes|
+|`osdu:wks:reference-data--AuthorizationType:1.0.0`|**New schema**|
 |`osdu:wks:reference-data--AzimuthReferenceType:1.0.0`|No Changes|
 |`osdu:wks:reference-data--BasinType:1.0.0`|No Changes|
 |`osdu:wks:reference-data--BinGridDefinitionMethodType:1.0.0`|No Changes|
 |`osdu:wks:reference-data--CalculationMethodType:1.0.0`|No Changes|
 |`osdu:wks:reference-data--CompressionMethodType:1.0.0`|No Changes|
+|`osdu:wks:reference-data--ConnectedDataSourceType:1.0.0`|**New schema**|
+|`osdu:wks:reference-data--ContactRoleType:1.0.0`|**New schema**|
 |`osdu:wks:reference-data--ContractorType:1.0.0`|No Changes|
 |`osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0`|No Changes|
 |`osdu:wks:reference-data--CoordinateTransformation:1.0.0`|No Changes|
