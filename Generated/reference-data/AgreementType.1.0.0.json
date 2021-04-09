@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--AgreementType:1.0.0",
   "title": "AgreementType",
-  "description": "Used to describe the type of agreements.",
+  "description": "A kind of document, record or other publication containing the terms of an agreed understanding, undertaking, contract or mutual consent between two or more parties.",
   "type": "object",
   "properties": {
     "id": {

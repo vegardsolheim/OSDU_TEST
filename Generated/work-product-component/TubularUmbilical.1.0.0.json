@@ -210,6 +210,10 @@
   ],
   "additionalProperties": false,
   "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-supported-file-formats": [
+    "WITSML",
+    "csv"
+  ],
   "x-osdu-inheriting-from-kind": [
     {
       "name": "WorkProductComponent",

@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
   "title": "ProcessingParameterType",
-  "description": "Parameter type of property or characteristic.",
+  "description": "A variable that can be changed independently and often arbitrarily between calculations but which remains constant during any calculation. (SEG)",
   "type": "object",
   "properties": {
     "id": {

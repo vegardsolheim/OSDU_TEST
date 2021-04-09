@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
   "title": "CompressionMethodType",
-  "description": "The reference type for compression method.",
+  "description": "A scheme for packing data into a smaller digital space.",
   "type": "object",
   "properties": {
     "id": {

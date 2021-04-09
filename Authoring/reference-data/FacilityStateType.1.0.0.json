@@ -2,7 +2,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/FacilityStateType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "FacilityStateType",
-  "description": "Used to describe the type of facility states.",
+  "description": "A general classification of the functional capability of a constructed object at a point in time.",
   "x-osdu-governance-authorities": [
     "None"
   ],

@@ -50,6 +50,8 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
  
+DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
+ 
 Arrays are indicated in "Cumulative Name" by `[]`.
  
 In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.

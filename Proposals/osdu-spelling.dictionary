@@ -20,6 +20,7 @@ binning
 bioevent
 biostratigraphy
 bipm
+bluware
 boolean
 bushing
 c
@@ -32,6 +33,7 @@ cmpx
 cmpy
 codifies
 concatenated
+concatenating
 coord
 coring
 corings
@@ -54,6 +56,7 @@ ddmmyyyy
 ddms
 deconvolution
 depositional
+deprecated
 discoverability
 discretisation
 discretised
@@ -90,6 +93,7 @@ grav
 greencyn
 grouptype
 gyroscopic
+h
 h2s
 hh
 hh24
@@ -183,6 +187,7 @@ prestack
 proj
 projjson
 prototyped
+raster
 regex
 reprojected
 resistivity
@@ -195,6 +200,7 @@ rulebase
 ruleset
 s
 schemas
+schlumberger
 segy
 seismic2d
 seismic3d
@@ -202,6 +208,7 @@ seismicdomaintype
 semver
 serialized
 shotpoint
+slb
 southing
 sp
 spacings
@@ -246,7 +253,9 @@ uso
 utc
 utils
 utm
+v
 v0
+vds
 versioning
 vertexes
 vibroseis
@@ -276,4 +285,5 @@ xline
 z
 z0
 za
+zgy
 θ

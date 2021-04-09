@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--QualityDataRuleSet:1.0.0",
   "title": "QualityDataRuleSet",
-  "description": "Generic reference object QualityDataRuleSet.",
+  "description": "A set of data quality rules to assess a specific aspect in the trustworthiness of data.",
   "type": "object",
   "properties": {
     "id": {

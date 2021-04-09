@@ -108,7 +108,7 @@
               "type": "string"
             },
             "BasinNameAliases": {
-              "description": "Alternative names, including historical, by which this basin is/has been known.",
+              "description": "DEPRECATED: please use data.NameAliases. Alternative names, including historical, by which this basin is/has been known.",
               "type": "array",
               "items": {
                 "$ref": "../abstract/AbstractAliasNames.1.0.0.json"

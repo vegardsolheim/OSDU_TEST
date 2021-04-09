@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--GeologicalFormation:1.0.0",
   "title": "GeologicalFormation",
-  "description": "Used to describe the type of geological formations.",
+  "description": "The name given to a body of rock having a consistent set of physical (litho-stratigraphic), temporal (chrono-stratigraphic) or fossil (bio-stratigraphic) characteristics that distinguishes it from adjacent bodies of rock, and which occupies a particular position in the layers of rock in a geographical region.",
   "type": "object",
   "properties": {
     "id": {

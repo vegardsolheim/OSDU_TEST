@@ -15,7 +15,7 @@
       "type": "string"
     },
     "ProjectNames": {
-      "description": "The history of Project names, codes, and other business identifiers.",
+      "description": "DEPRECATED: please use data.NameAliases. The history of Project names, codes, and other business identifiers.",
       "type": "array",
       "items": {
         "$ref": "AbstractAliasNames.1.0.0.json"

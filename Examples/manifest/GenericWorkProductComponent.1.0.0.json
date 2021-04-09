@@ -45,7 +45,7 @@
     ],
     "Artefacts": [
       {
-        "RoleID": "namespace:reference-data--ArtefactRole:SomeUniqueArtefactRoleID:",
+        "RoleID": "namespace:reference-data--ArtefactRole:ConvertedContent:",
         "ResourceKind": "namespace:source_name:group_type--IndividualType:0.0.0",
         "ResourceID": "surrogate-key:.+"
       }
