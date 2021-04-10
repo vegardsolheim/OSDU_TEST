@@ -491,6 +491,24 @@ class EntityInfo(object):
                self.title is not None
 
 
+class LocalRepo(object):
+    def __init__(self):
+        self.repo = Repo()
+
+    def find_puml_to_update(self, extension: str) -> list:
+        result = list()
+        for item in self.repo.untracked_files:  # new files
+            if item.endswith(extension):
+                result.append(item)
+        for item in self.repo.index.diff(None):  # inplace changes, normal edits
+            if item.b_path.endswith(extension):
+                result.append(item.b_path)
+        for item in self.repo.index.diff('HEAD'):  # renames
+            if item.b_path.endswith(extension):
+                result.append(item.b_path)
+        return result
+
+
 class CommunityRepo(object):
     def __init__(self):
         self.ok = False
@@ -812,7 +830,12 @@ class ExcelProposalParser(object):
         self.rework = dict()
         self.properties = None
         self.pps = None  # proposed property sheet, parsed
-        all_files = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT, search_expression='*.xlsx')
+        if self.parse_all:
+            all_files = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT,
+                                           search_expression='*.xlsx')
+        else:
+            repo = LocalRepo()
+            all_files = repo.find_puml_to_update('.xlsx')
         for file in all_files:
             if self.__parse_this_workbook(file):
                 self.__parse_one_proposal_file(file)
@@ -820,21 +843,7 @@ class ExcelProposalParser(object):
         self.spell.export()
 
     def __parse_this_workbook(self, file: str) -> bool:
-        """This is a simplistic optimisation: compare the last modified timestamps, if workbook is younger, re-parse"""
-        parse_it = False
-        if not os.path.basename(file).startswith('~') and self.PROPOSAL_TEMPLATE not in file:
-            base_name = os.path.basename(file).replace(Constants.EXCEL_EXTENSION, Constants.JSON_EXTENSION)
-            target = Utility.get_authoring_path(base_name, False)
-            if self.parse_all:
-                parse_it = True
-            elif target is not None and os.path.isfile(target):
-                lm_js = os.path.getmtime(target)
-                lm_wb = os.path.getmtime(file)
-                parse_it = lm_wb > lm_js
-                if not parse_it:
-                    print('Skipped {} (up to date)'.format(os.path.basename(file)))
-            else:
-                parse_it = True
+        parse_it = not os.path.basename(file).startswith('~') and self.PROPOSAL_TEMPLATE not in file
         return parse_it
 
     def __parse_one_proposal_file(self, file: str):
