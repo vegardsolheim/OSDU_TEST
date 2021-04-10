@@ -52,7 +52,8 @@ class ProposalGenerator(object):
                     'abstract/AbstractWPCGroupType.', 'abstract/AbstractReferenceType.',
                     'abstract/AbstractCommonResources']
     GROUP_TYPES = ['master-data', 'master-data/Facility', 'master-data/Project', 'master-data/SideCar',
-                   'reference-data', 'abstract', 'work-product', 'work-product-component',
+                   'reference-data', 'abstract', 'work-product',
+                   'work-product-component', 'work-product-component/SideCar'
                    'data-collection', 'dataset', 'dataset/File', 'dataset/FileCollection',
                    'type', 'nested', 'nested-allOf', '<Group Type>']
 
@@ -400,9 +401,11 @@ class ProposalGenerator(object):
             result[self.HDR_GTY] = gty
         if result[self.HDR_GTY] == 'master-data':
             self.__set_master_sub_type(result, side_car)
+        elif result[self.HDR_GTY] == 'work-product-component':
+            self.__set_wpc_sub_type(result, side_car)
         return result
 
-    def __set_master_sub_type(self, result: dict, side_car: Union[str, None]):
+    def __set_master_sub_type(self, result: dict, side_car: Union[list, None]):
         if side_car is not None:
             result[self.HDR_GTY] = 'master-data/SideCar'
         else:
@@ -414,6 +417,12 @@ class ProposalGenerator(object):
                     result[self.HDR_GTY] = 'master-data/Project'
                 elif 'AbstractFacility' in d_ref:
                     result[self.HDR_GTY] = 'master-data/Facility'
+
+    def __set_wpc_sub_type(self, result: dict, side_car: Union[list, None]):
+        if side_car is not None:
+            result[self.HDR_GTY] = 'work-product-component/SideCar'
+        else:
+            result[self.HDR_GTY] = 'work-product-component'
 
     def __get_sem_version_number(self, kind: str) -> str:
         if self.sem_version is not None:
@@ -730,7 +739,8 @@ class OsduTemplate(object):
                                    'relative-json-pointer', 'regex'], 'column': 11},
             'ROGroupType': {'options': ['nested', 'abstract', 'master-data', 'reference-data',
                                         'work-product-component', 'nested-allOf', 'reference-data|master-data',
-                                        'master-data|work-product-component', '*'],
+                                        'master-data|work-product-component',
+                                        'master-data|work-product|work-product-component', '*'],
                             'column': 13},
             'FoR': {'options': ['UOM', 'UOM:<UnitQuantity>', 'UOM_via_property:<PropertyName>', 'CRS', 'DateTime',
                                 'AzimuthReference'], 'column': 15},
