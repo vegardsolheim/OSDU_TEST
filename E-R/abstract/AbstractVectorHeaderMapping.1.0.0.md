@@ -31,8 +31,8 @@ Array of objects which define the meaning and format of a tabular structure used
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| included by | [File.CompressedVectorHeaders.1.0.0](../dataset/File.CompressedVectorHeaders.1.0.0.md) | allOf | one |
-| included by | [FileCollection.SEGY.1.0.0](../dataset/FileCollection.SEGY.1.0.0.md) | allOf | one |
+| Included by | [File.CompressedVectorHeaders.1.0.0](../dataset/File.CompressedVectorHeaders.1.0.0.md) | allOf | one |
+| Included by | [FileCollection.SEGY.1.0.0](../dataset/FileCollection.SEGY.1.0.0.md) | allOf | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

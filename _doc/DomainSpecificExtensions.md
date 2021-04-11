@@ -8,7 +8,6 @@ It is our goal to keep the shared context
 * relevant to everybody (=domain independent)
 * unambiguous
 
-
 ## Goal 2: "Agile Domains"
 
 Domains must be empowered to promote change for the benefit of the domain without impacting 
@@ -40,12 +39,12 @@ the DDMSs can return the combination of the bounded and shared contexts on queri
 
 Side-car entities are declared in the **Group Type** selector. 
 
-![img.png](_illustrations/ProposalWorkbookSideCar.png)
+![ProposalWorkbookSideCar.png](_illustrations/ProposalWorkbookSideCar.png)
 
 This marks the schema as a side-car type and takes the first property holding a 
 relationship to mean the entity this side-car is extending.
 
-![img.png](_illustrations/ProposalWorkbookRelationship1.png)
+![ProposalWorkbookRelationship1.png](_illustrations/ProposalWorkbookRelationship1.png)
 
 ## Documentation/Visualization
 The schema definition following the example above will then contain the following
@@ -53,17 +52,37 @@ extra extension-tag:
 
 ```json
 {
-  "x-osdu-side-car-type-to": "osdu:wks:master-data--Wellbore:"
+  "x-osdu-side-car-type-to": [
+    {
+      "GroupType": "master-data",
+      "EntityType": "Well"
+    }
+  ]
 }
 ```
 
-The side-car entity documentation will then contain the following text:
-![E-R Side-car Documentation](_illustrations/E-R-SideCarDocumentation.png)
+Some side-car relationships may identify many target types - `work-product-component--DataQuality`
+is one example. Therefore, the `"x-osdu-side-car-type-to"` tag value is an array. The 
+schema for the value of `"x-osdu-side-car-type-to"` is identical to the `"x-osdu-relationship"` 
+value.
 
-In the Usage section of the shared entity, the side-car entities will be reported like this:
-![img.png](_illustrations/UsageSideCarReport.png)
+The side-car entity documentation for entity types associated to a specific 
+entity type will then contain the following text:
+
+![SideCarReport1.png](_illustrations/SideCarReport1.png)
+
+Below another side-car example, which extends a number of different target
+entity types, in this case the DataQuality side-car type:
+
+![SideCarReport2.png](_illustrations/SideCarReport2.png)
+
+In the Usage section of the shared entity, the side-car entities will be 
+reported like this:
+
+![SideCarUsageReport.png](_illustrations/SideCarUsageReport.png)
 
 The side-car relationships are annotated with
+
 ```text
 [Side-Car relationship via]
       <PropertyName>

@@ -164,7 +164,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | TransformationID | one |
+| Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | TransformationID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -720,15 +720,19 @@ class ExcelProposalParser(object):
         if self.is_side_car:
             for p in self.pps.properties:
                 rfo = p.get(self.HDR_PRP[self.HDR_PRP_RFO])
-                rov = p.get(self.HDR_PRP[self.HDR_PRP_ROV], '')
                 grp = p.get(self.HDR_PRP[self.HDR_PRP_GRP])
                 found = rfo is not None and grp is not None
                 if found:
-                    sc = '{}:{}:{}{}{}:{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
-                                                  grp, Constants.SEPARATOR_UNESCAPED, rfo, rov)
+                    sc = self.__side_car_from_gty_rfo(grp, rfo)
                     break
         if sc is not None:
             self.schema[Constants.X_SIDE_CAR] = sc
+
+    @staticmethod
+    def __side_car_from_gty_rfo(group_type: str, entity_type: str) -> Union[list, None]:
+        pattern = Constants.create_pattern(group_type, entity_type)
+        result = OsduSchemaComposer.create_relationship_decoration(pattern)
+        return result
 
     def __add_properties(self, prp):
         required = list()
@@ -1409,6 +1413,7 @@ class OsduSchemaComposer(object):
         self.example_matches = self.__get_fixed_example_matches()
         self.license_text = 'Error: License text not loaded'
         # load template and abstract resources
+        self.side_car_targets = None
         self.side_car_type = ''
         self.side_car_gty = ''
         self.schema = dict()
@@ -1711,10 +1716,23 @@ class OsduSchemaComposer(object):
     def __extract_side_car_info(self):
         self.side_car_gty = ''
         self.side_car_type = ''
+        self.side_car_targets = None
         sc = self.raw_schema.get(Constants.X_SIDE_CAR)
-        if isinstance(sc, str) and sc.count(':') >= 3:
-            self.side_car_type = sc.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
-            self.side_car_gty = sc.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+        if isinstance(sc, list):
+            self.side_car_targets = sc
+            for sci in self.side_car_targets:
+                if Constants.GROUP_TYPE_LABEL not in sci:
+                    sci[Constants.GROUP_TYPE_LABEL] = Constants.ANY_GROUP
+                if Constants.ENTITY_TYPE_LABEL not in sci:
+                    sci[Constants.ENTITY_TYPE_LABEL] = Constants.ANY_OBJECT
+        elif isinstance(sc, str) and sc.count(':') >= 3:
+            side_car_type = sc.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+            side_car_gty = sc.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+            element = dict()
+            element[Constants.GROUP_TYPE_LABEL] = side_car_gty
+            if side_car_type != Constants.ANY_OBJECT:
+                element[Constants.ENTITY_TYPE_LABEL] = side_car_type
+            self.side_car_targets = [element]
 
     def __process(self, raw, my_dependencies, my_relations, root='root', array=False):
         cardinality = '1'
@@ -1779,9 +1797,15 @@ class OsduSchemaComposer(object):
                         self.entity_info.entity_type, root, entity))
             r = {'name': root, 'targetGroup': group, 'targetEntity': entity, Constants.TYPE: 'relation',
                  'cardinality': cardinality}
-            if entity == self.side_car_type and group == self.side_car_gty:
-                r[Constants.X_SIDE_CAR] = True
+            self.__set_side_car_relation_flag(entity, group, r)
             my_relations.append(r)
+
+    def __set_side_car_relation_flag(self, entity: str, group_type: str, r: dict):
+        if isinstance(self.side_car_targets, list):
+            for sc in self.side_car_targets:
+                if sc.get(Constants.GROUP_TYPE_LABEL, '') == group_type and \
+                        sc.get(Constants.ENTITY_TYPE_LABEL, '') == entity:
+                    r[Constants.X_SIDE_CAR] = True
 
     def __process_d_ref(self, cardinality, my_dependencies, my_relations, raw, root):
         value = raw[Constants.D_REF]
@@ -2230,7 +2254,7 @@ class OsduSchemaComposer(object):
         return (isinstance(value, dict) and key != Constants.SYS_ID) and Constants.PATTERN in value
 
     @staticmethod
-    def __create_relationship_decoration(pattern: str):
+    def __create_relationship_decoration(pattern: str) -> Union[list, None]:
         decoration = None
         groups, entities = Constants.unpack_pattern(pattern)
         if len(groups) > 0 and len(entities) > 0:
@@ -2245,6 +2269,10 @@ class OsduSchemaComposer(object):
                 if len(element) > 0:
                     decoration.append(copy.deepcopy(element))
         return decoration
+
+    @staticmethod
+    def create_relationship_decoration(pattern: str) -> Union[list, None]:
+        return OsduSchemaComposer.__create_relationship_decoration(pattern)
 
     def __create_authoring_manifest_records(self):
         group_type_names = ['master-data', 'reference-data', 'dataset', 'work-product', 'work-product-component']

@@ -191,8 +191,8 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [ParameterType.1.0.0](ParameterType.1.0.0.md) | QuantityTypeID | one |
-| referred to by | [UnitOfMeasure.1.0.0](UnitOfMeasure.1.0.0.md) | UnitQuantityID | one |
+| Referred to by | [ParameterType.1.0.0](ParameterType.1.0.0.md) | QuantityTypeID | one |
+| Referred to by | [UnitOfMeasure.1.0.0](UnitOfMeasure.1.0.0.md) | UnitQuantityID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

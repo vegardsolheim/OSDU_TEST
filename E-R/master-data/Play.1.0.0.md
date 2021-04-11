@@ -101,7 +101,9 @@ A named area that likely contains a combination of certain geological factors ma
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [AbstractGeoPlayContext.1.0.0](../abstract/AbstractGeoPlayContext.1.0.0.md) | PlayID | one |
+| Referred to by | [AbstractGeoPlayContext.1.0.0](../abstract/AbstractGeoPlayContext.1.0.0.md) | PlayID | one |
+| Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Side-Car extension | [DataQuality.1.0.1](../work-product-component/DataQuality.1.0.1.md) | EvaluatedRecordID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

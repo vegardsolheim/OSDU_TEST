@@ -87,7 +87,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | AzimuthReferenceType | one |
+| Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | AzimuthReferenceType | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

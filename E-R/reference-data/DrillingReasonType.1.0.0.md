@@ -92,7 +92,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [AbstractWellboreDrillingReason.1.0.0](../abstract/AbstractWellboreDrillingReason.1.0.0.md) | DrillingReasonTypeID | one |
+| Referred to by | [AbstractWellboreDrillingReason.1.0.0](../abstract/AbstractWellboreDrillingReason.1.0.0.md) | DrillingReasonTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

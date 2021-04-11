@@ -89,7 +89,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [AbstractFacilityState.1.0.0](../abstract/AbstractFacilityState.1.0.0.md) | FacilityStateTypeID | one |
+| Referred to by | [AbstractFacilityState.1.0.0](../abstract/AbstractFacilityState.1.0.0.md) | FacilityStateTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

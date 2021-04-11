@@ -88,7 +88,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentBoxPinConfigID | one |
+| Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentBoxPinConfigID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

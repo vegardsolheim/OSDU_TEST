@@ -80,7 +80,7 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| included by | [AbstractSpatialLocation.1.0.0](AbstractSpatialLocation.1.0.0.md) | Wgs84Coordinates | one |
+| Included by | [AbstractSpatialLocation.1.0.0](AbstractSpatialLocation.1.0.0.md) | Wgs84Coordinates | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

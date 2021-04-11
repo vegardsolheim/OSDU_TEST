@@ -31,13 +31,13 @@ Schema fragment holding properties common for all datasets.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| included by | [File.CompressedVectorHeaders.1.0.0](../dataset/File.CompressedVectorHeaders.1.0.0.md) | allOf | one |
-| included by | [File.Generic.1.0.0](../dataset/File.Generic.1.0.0.md) | allOf | one |
-| included by | [File.WITSML.1.0.0](../dataset/File.WITSML.1.0.0.md) | allOf | one |
-| included by | [FileCollection.Bluware.OpenVDS.1.0.0](../dataset/FileCollection.Bluware.OpenVDS.1.0.0.md) | allOf | one |
-| included by | [FileCollection.Generic.1.0.0](../dataset/FileCollection.Generic.1.0.0.md) | allOf | one |
-| included by | [FileCollection.SEGY.1.0.0](../dataset/FileCollection.SEGY.1.0.0.md) | allOf | one |
-| included by | [FileCollection.Slb.OpenZGY.1.0.0](../dataset/FileCollection.Slb.OpenZGY.1.0.0.md) | allOf | one |
+| Included by | [File.CompressedVectorHeaders.1.0.0](../dataset/File.CompressedVectorHeaders.1.0.0.md) | allOf | one |
+| Included by | [File.Generic.1.0.0](../dataset/File.Generic.1.0.0.md) | allOf | one |
+| Included by | [File.WITSML.1.0.0](../dataset/File.WITSML.1.0.0.md) | allOf | one |
+| Included by | [FileCollection.Bluware.OpenVDS.1.0.0](../dataset/FileCollection.Bluware.OpenVDS.1.0.0.md) | allOf | one |
+| Included by | [FileCollection.Generic.1.0.0](../dataset/FileCollection.Generic.1.0.0.md) | allOf | one |
+| Included by | [FileCollection.SEGY.1.0.0](../dataset/FileCollection.SEGY.1.0.0.md) | allOf | one |
+| Included by | [FileCollection.Slb.OpenZGY.1.0.0](../dataset/FileCollection.Slb.OpenZGY.1.0.0.md) | allOf | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

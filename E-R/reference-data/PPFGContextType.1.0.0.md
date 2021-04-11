@@ -92,7 +92,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | ContextTypeID | one |
+| Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | ContextTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

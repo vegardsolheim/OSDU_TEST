@@ -141,7 +141,10 @@ An earth model describing seismic velocities.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [SeismicHorizon.1.0.0](SeismicHorizon.1.0.0.md) | SeismicVelocityModelID | one |
+| Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Side-Car extension | [DataQuality.1.0.1](DataQuality.1.0.1.md) | EvaluatedRecordID | one |
+| Referred to by | [SeismicHorizon.1.0.0](SeismicHorizon.1.0.0.md) | SeismicVelocityModelID | one |
+| Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -142,9 +142,12 @@ Work Product Component describing an individual instance of a wellbore trajector
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | WellboreTVDTrajectoryID | one |
-| referred to by | [PPFGDataset.1.0.0](PPFGDataset.1.0.0.md) | ReferenceWellTrajectoryID | one |
-| referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | DefinitiveTrajectoryID | one |
+| Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | WellboreTVDTrajectoryID | one |
+| Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Side-Car extension | [DataQuality.1.0.1](DataQuality.1.0.1.md) | EvaluatedRecordID | one |
+| Referred to by | [PPFGDataset.1.0.0](PPFGDataset.1.0.0.md) | ReferenceWellTrajectoryID | one |
+| Referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | DefinitiveTrajectoryID | one |
+| Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

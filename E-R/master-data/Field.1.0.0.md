@@ -100,7 +100,9 @@ A mineral deposit that has been exploited for commercial purposes.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [AbstractGeoFieldContext.1.0.0](../abstract/AbstractGeoFieldContext.1.0.0.md) | FieldID | one |
+| Referred to by | [AbstractGeoFieldContext.1.0.0](../abstract/AbstractGeoFieldContext.1.0.0.md) | FieldID | one |
+| Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Side-Car extension | [DataQuality.1.0.1](../work-product-component/DataQuality.1.0.1.md) | EvaluatedRecordID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

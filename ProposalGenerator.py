@@ -53,7 +53,7 @@ class ProposalGenerator(object):
                     'abstract/AbstractCommonResources']
     GROUP_TYPES = ['master-data', 'master-data/Facility', 'master-data/Project', 'master-data/SideCar',
                    'reference-data', 'abstract', 'work-product',
-                   'work-product-component', 'work-product-component/SideCar'
+                   'work-product-component', 'work-product-component/SideCar',
                    'data-collection', 'dataset', 'dataset/File', 'dataset/FileCollection',
                    'type', 'nested', 'nested-allOf', '<Group Type>']
 

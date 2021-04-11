@@ -157,7 +157,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [Agreement.1.0.0](../master-data/Agreement.1.0.0.md) | AgreementTypeID | one |
+| Referred to by | [Agreement.1.0.0](../master-data/Agreement.1.0.0.md) | AgreementTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

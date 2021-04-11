@@ -142,7 +142,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | StatusTypeID | one |
+| Referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | StatusTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

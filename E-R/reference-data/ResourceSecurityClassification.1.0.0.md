@@ -92,7 +92,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) | ResourceSecurityClassification | one |
+| Referred to by | [AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) | ResourceSecurityClassification | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -87,6 +87,16 @@ A collection of work product components such as might be produced by a business 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# WorkProduct.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Side-Car extension | [DataQuality.1.0.1](../work-product-component/DataQuality.1.0.1.md) | EvaluatedRecordID | one |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram WorkProduct
  

@@ -89,7 +89,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [SeismicAcquisitionSurvey.1.0.0](../master-data/SeismicAcquisitionSurvey.1.0.0.md) | SeismicGeometryTypeID | one |
+| Referred to by | [SeismicAcquisitionSurvey.1.0.0](../master-data/SeismicAcquisitionSurvey.1.0.0.md) | SeismicGeometryTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

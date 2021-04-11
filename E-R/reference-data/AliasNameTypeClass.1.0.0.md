@@ -88,7 +88,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [AliasNameType.1.0.0](AliasNameType.1.0.0.md) | AliasNameTypeClassID | one |
+| Referred to by | [AliasNameType.1.0.0](AliasNameType.1.0.0.md) | AliasNameTypeClassID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

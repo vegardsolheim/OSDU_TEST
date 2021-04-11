@@ -144,6 +144,17 @@ Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predict
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# PPFGDataset.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Side-Car extension | [DataQuality.1.0.1](DataQuality.1.0.1.md) | EvaluatedRecordID | one |
+| Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components | many (as array) |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram PPFGDataset
  

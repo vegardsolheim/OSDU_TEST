@@ -59,7 +59,7 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [AbstractBusinessRule.1.0.0](../abstract/AbstractBusinessRule.1.0.0.md) | DataRuleSets.DataRuleSetID | many (as array) |
+| Referred to by | [AbstractBusinessRule.1.0.0](../abstract/AbstractBusinessRule.1.0.0.md) | DataRuleSets.DataRuleSetID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -101,7 +101,9 @@ A named area or location, likely containing commercial deposits of a mineral, th
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md) | ProspectID | one |
+| Referred to by | [AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md) | ProspectID | one |
+| Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Side-Car extension | [DataQuality.1.0.1](../work-product-component/DataQuality.1.0.1.md) | EvaluatedRecordID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

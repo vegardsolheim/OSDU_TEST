@@ -104,7 +104,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [Agreement.1.0.0](../master-data/Agreement.1.0.0.md) | Terms.ObligationTypeID | many (as array) |
+| Referred to by | [Agreement.1.0.0](../master-data/Agreement.1.0.0.md) | Terms.ObligationTypeID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

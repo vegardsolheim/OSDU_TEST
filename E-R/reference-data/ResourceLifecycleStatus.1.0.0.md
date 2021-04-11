@@ -88,7 +88,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) | ResourceLifecycleStatus | one |
+| Referred to by | [AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) | ResourceLifecycleStatus | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

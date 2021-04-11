@@ -90,8 +90,8 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [AbstractDataset.1.0.0](../abstract/AbstractDataset.1.0.0.md) | SchemaFormatTypeID | one |
-| referred to by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | SchemaFormatTypeID | one |
+| Referred to by | [AbstractDataset.1.0.0](../abstract/AbstractDataset.1.0.0.md) | SchemaFormatTypeID | one |
+| Referred to by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | SchemaFormatTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

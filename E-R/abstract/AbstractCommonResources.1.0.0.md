@@ -30,11 +30,11 @@ Common resources to be injected at root 'data' level for every entity, which is 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| included by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | allOf | one |
-| included by | [GenericMasterData.1.0.0](../manifest/GenericMasterData.1.0.0.md) | allOf | one |
-| included by | [GenericReferenceData.1.0.0](../manifest/GenericReferenceData.1.0.0.md) | allOf | one |
-| included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | allOf | one |
-| included by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | allOf | one |
+| Included by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | allOf | one |
+| Included by | [GenericMasterData.1.0.0](../manifest/GenericMasterData.1.0.0.md) | allOf | one |
+| Included by | [GenericReferenceData.1.0.0](../manifest/GenericReferenceData.1.0.0.md) | allOf | one |
+| Included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | allOf | one |
+| Included by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | allOf | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

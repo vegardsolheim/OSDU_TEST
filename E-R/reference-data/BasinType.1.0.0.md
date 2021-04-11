@@ -114,8 +114,8 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [AbstractGeoBasinContext.1.0.0](../abstract/AbstractGeoBasinContext.1.0.0.md) | GeoTypeID | one |
-| referred to by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | BasinTypeID | one |
+| Referred to by | [AbstractGeoBasinContext.1.0.0](../abstract/AbstractGeoBasinContext.1.0.0.md) | GeoTypeID | one |
+| Referred to by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | BasinTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

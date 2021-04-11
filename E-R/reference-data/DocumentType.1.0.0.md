@@ -111,7 +111,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [Document.1.0.0](../work-product-component/Document.1.0.0.md) | DocumentTypeID | one |
+| Referred to by | [Document.1.0.0](../work-product-component/Document.1.0.0.md) | DocumentTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

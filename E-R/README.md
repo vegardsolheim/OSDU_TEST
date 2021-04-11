@@ -194,6 +194,7 @@
 * [Type.1.0.0](type/Type.1.0.0.md)
 ## "work-product-component" Schemas
 * [DataQuality.1.0.0](work-product-component/DataQuality.1.0.0.md)
+* [DataQuality.1.0.1](work-product-component/DataQuality.1.0.1.md)
 * [Document.1.0.0](work-product-component/Document.1.0.0.md)
 * [FaultSystem.1.0.0](work-product-component/FaultSystem.1.0.0.md)
 * [NotionalSeismicLine.1.0.0](work-product-component/NotionalSeismicLine.1.0.0.md)

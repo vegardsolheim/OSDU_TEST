@@ -130,8 +130,10 @@ A seismic 3D interpretation survey is a collection of trace datasets with a comm
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | Seismic3DInterpretationSetID | one |
-| referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | Preferred3DInterpretationSetID | one |
+| Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Side-Car extension | [DataQuality.1.0.1](../work-product-component/DataQuality.1.0.1.md) | EvaluatedRecordID | one |
+| Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | Seismic3DInterpretationSetID | one |
+| Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | Preferred3DInterpretationSetID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

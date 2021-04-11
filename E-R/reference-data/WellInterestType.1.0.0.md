@@ -87,7 +87,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [Well.1.0.0](../master-data/Well.1.0.0.md) | InterestTypeID | one |
+| Referred to by | [Well.1.0.0](../master-data/Well.1.0.0.md) | InterestTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

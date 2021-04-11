@@ -92,7 +92,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | ProjectStates.ProjectStateTypeID | many (as array) |
+| Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | ProjectStates.ProjectStateTypeID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -341,7 +341,8 @@ class EntityDependencies(object):
             if not os.path.exists(path):
                 exit('Error dependency and relationship resource not found: {}'.format(path))
             self.ENTITY_DEPENDENCIES_PATH = path
-            self.ENTITY_DEPENDENCIES = Utility.load_json(path)
+            raw = Utility.load_json(path)
+            self.ENTITY_DEPENDENCIES = dict(sorted(raw.items()))  # order by schema names, alphabetically
 
     @staticmethod
     def dependency_file():
@@ -425,7 +426,7 @@ class ReferenceValueWorkbookReader(object):
                 ref_records.append(self.COL_SEP + self.COL_SEP.join(elements) + self.COL_SEP)
                 n += 1
                 if n > 100:
-                    last = '\n**_This reference value type contains more than 100 entries and is therefore '\
+                    last = '\n**_This reference value type contains more than 100 entries and is therefore ' \
                            'truncated. See the reference-values repository for the complete list._**\n'
                     break
             lines.extend(sorted(ref_records))
@@ -465,7 +466,7 @@ class SupportedFormatsReport(object):
 
     def __init__(self):
         self.generated = sorted(Utility.find_files(self.GENERATED_WPC, Constants.SCHEMA_ROOT))
-        self.report_path =  self.SUPPORTED_FORMATS_REPORT_PATH
+        self.report_path = self.SUPPORTED_FORMATS_REPORT_PATH
         self.lines = ['# Supported Bulk Standards']
         self.__link_to_overview_md()
         self.lines.extend([
@@ -533,6 +534,7 @@ class Report(object):
 
     def __init__(self, entity: str, dependencies: dict, workbook_reader: ReferenceValueWorkbookReader,
                  generate_review_proposal: str, suppressed_items: list):
+        self.group_type = ''
         self.generate_review_proposal = generate_review_proposal
         self.workbook_reader = workbook_reader
         self.dependencies = dependencies
@@ -570,6 +572,7 @@ class Report(object):
 
     def __create_report(self, entity, schema, all_properties, path):
         md_path = Report.make_md_path(path)
+        self.group_type = os.path.basename(os.path.dirname(path))
         lines = list()
         parts = entity.split('.')
         version = '.'.join(parts[1:])
@@ -626,12 +629,24 @@ class Report(object):
 
     def __report_side_car_info(self, schema: dict, lines: list):
         side_car = schema.get(Constants.X_SIDE_CAR)
-        if isinstance(side_car, str) and side_car.count(':') >= 3:
-            other_entity = side_car.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
-            md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(other_entity)
-            md_file = pathlib.Path(Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix()
-            lines.append('* **This is a side-car object**, which delivers bounded context for the domain, '
-                         'extending `{}` &rarr; [{}]({})'.format(side_car, other_entity, md_file))
+        if isinstance(side_car, list):
+            lines.append('* **This is a side-car object**, which delivers bounded context for the domain, extending:')
+            for sc in side_car:
+                entity = sc.get(Constants.ENTITY_TYPE_LABEL, Constants.ANY_OBJECT)
+                group_type = sc.get(Constants.GROUP_TYPE_LABEL, Constants.ANY_GROUP)
+                sc_name = '{}:{}:{}{}{}:*.*.*'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS, group_type,
+                                                      Constants.SEPARATOR_UNESCAPED, entity)
+                if entity != Constants.ANY_OBJECT:
+                    md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(entity)
+                    md_file = pathlib.Path(Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix()
+                    lines.append('   * `{}` &rarr; [{}]({})'.format(sc_name, entity, md_file))
+                else:
+                    lines.append('   * `{}`'.format(sc_name))
+            if len(side_car) == 0:  # to any type
+                sc_name = '{}:{}:{}{}{}:*.*.*'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
+                                                      Constants.ANY_GROUP,
+                                                      Constants.SEPARATOR_UNESCAPED, Constants.ANY_OBJECT)
+                lines.append('   * `{}`'.format(sc_name))
 
     @staticmethod
     def __report_notes(lines: list):
@@ -756,16 +771,17 @@ class Report(object):
     def __used_by_records(self, other_entity: str, entity_version: str, entity_name: str, dependency: dict,
                           lines: list):
         target = dependency.get('targetEntity', '')
+        target_group = dependency.get('targetGroup', '')
         cardinality = dependency.get('cardinality', '')
         name = dependency.get('name', '')
         how = None
         if entity_version == target:
-            how = 'included by'
-        elif entity_name == target:
+            how = 'Included by'
+        elif entity_name == target or (target == Constants.ANY_OBJECT and target_group == self.group_type):
             if dependency.get(Constants.X_SIDE_CAR, False):
                 how = 'Side-Car extension'
             else:
-                how = 'referred to by'
+                how = 'Referred to by'
         md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(other_entity)
         if how is not None and md_file is not None:
             rel_path = pathlib.Path(Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix()

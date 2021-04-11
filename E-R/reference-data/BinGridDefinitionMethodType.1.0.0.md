@@ -86,7 +86,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [AbstractBinGrid.1.0.0](../abstract/AbstractBinGrid.1.0.0.md) | BinGridDefinitionMethodTypeID | one |
+| Referred to by | [AbstractBinGrid.1.0.0](../abstract/AbstractBinGrid.1.0.0.md) | BinGridDefinitionMethodTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -6,7 +6,6 @@
 # DataQuality 
 This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--DataQuality:1.0.0`
-* Governance Authorities: OSDU
 * Supported formats: `csv`
 * Link to &rarr; [Authoring Schema DataQuality.1.0.0](../../Authoring/work-product-component/DataQuality.1.0.0.json)
 * Link to &rarr; [Generated Schema DataQuality.1.0.0](../../Generated/work-product-component/DataQuality.1.0.0.json)
@@ -125,6 +124,16 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 |data.QualityMetric.MetadataCountAdditionalProperty|[AbstractQualityMetric.1.0.0](../abstract/AbstractQualityMetric.1.0.0.md)|number|optional|Metadata Count Additional Property|Total number of additional properties.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.QualityMetric.MetadataAdditionalPropertiesTrue|[AbstractQualityMetric.1.0.0](../abstract/AbstractQualityMetric.1.0.0.md)|number|optional|Metadata Additional Properties True|The count of total number of additional properties that are not populated.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# DataQuality.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| Side-Car extension | [DataQuality.1.0.1](DataQuality.1.0.1.md) | EvaluatedRecordID | one |
+| Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -88,7 +88,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md) | SpatialParameterTypeID | one |
+| Referred to by | [AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md) | SpatialParameterTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
