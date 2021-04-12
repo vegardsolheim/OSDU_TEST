@@ -328,9 +328,14 @@ class ManifestGenerator(object):
 
     def __create_manifest_records(self, reader: WorkbookReader, file_path: str, sha: str):
         records = list()
+        ids = list()
         n = 2
         for row in reader.table:
             identity = self.__make_id(reader, row, n)
+            if identity in ids:
+                Logger.log_error_or_warning('Error: duplicate id: {}'.format(identity))
+            else:
+                ids.append(identity)
             if identity is not None:
                 n += 1
             if identity is not None:
