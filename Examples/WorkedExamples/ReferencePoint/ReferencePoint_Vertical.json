@@ -36,13 +36,13 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.3048,\"c\":1.0,\"d\":0.0},\"symbol\":\"ft\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:ft:",
       "propertyNames": [
-        "Elevation"
+        "Height"
       ]
     }
   ],
   "data": {
     "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS.EPSG.5773:",
-    "Elevation": 1902.88,
+    "Height": 1902.88,
     "Type": "VerticalReference",
     "Name": "North-Dakota, USA",
     "Description": "A vertical reference plane representing 1902.88 ft above mean sea level.",
