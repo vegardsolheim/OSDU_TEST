@@ -28,10 +28,10 @@
             }
           ]
         },
-        "OffsetElevation": {
+        "OffsetHeight": {
           "type": "number",
-          "title": "Offset Elevation",
-          "description": "The vertical offset as elevation, positive upwards.",
+          "title": "Offset Height",
+          "description": "The vertical offset as hight above the ReferencePoint given by ReferencePointID, positive upwards.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "Type": {

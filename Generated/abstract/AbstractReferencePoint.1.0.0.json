@@ -20,9 +20,9 @@
             "VerticalReference"
           ]
         },
-        "Elevation": {
+        "Height": {
           "type": "number",
-          "title": "Elevation",
+          "title": "Height",
           "description": "The height above the reference surface defined by the VerticalCRS, positive upwards.",
           "example": 0.0,
           "x-osdu-frame-of-reference": "UOM_via_property:VerticalMeasurementUnitOfMeasureID"
