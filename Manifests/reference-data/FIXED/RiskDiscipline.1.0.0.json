@@ -1,0 +1,341 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskDiscipline:FLUD",
+      "kind": "osdu:wks:reference-data--RiskDiscipline:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drilling Fluids",
+        "Description": "Discpline with specific expertise in the fluids used during wellbore construction and interventions",
+        "Code": "FLUD",
+        "AttributionAuthority": "OSDU",
+        "ID": "FLUD",
+        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskDiscipline:CEM",
+      "kind": "osdu:wks:reference-data--RiskDiscipline:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cementing",
+        "Description": "Discpline with specific expertise in wellbore cement and cementing operations",
+        "Code": "CEM",
+        "AttributionAuthority": "OSDU",
+        "ID": "CEM",
+        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskDiscipline:DIRLWD",
+      "kind": "osdu:wks:reference-data--RiskDiscipline:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Well Placement",
+        "Description": "Discpline with specific expertise in placement of the wellbore in 3d space and formation measurement/logging while drilling",
+        "Code": "DIRLWD",
+        "AttributionAuthority": "OSDU",
+        "ID": "DIRLWD",
+        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskDiscipline:MLOG",
+      "kind": "osdu:wks:reference-data--RiskDiscipline:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mud Logging",
+        "Description": "Discpline with specific expertise in surface data logging and rock cuttings sample analysis",
+        "Code": "MLOG",
+        "AttributionAuthority": "OSDU",
+        "ID": "MLOG",
+        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskDiscipline:GEOMECH",
+      "kind": "osdu:wks:reference-data--RiskDiscipline:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Geomechanics",
+        "Description": "Discpline with specific expertise in wellbore stability and geomechnics",
+        "Code": "GEOMECH",
+        "AttributionAuthority": "OSDU",
+        "ID": "GEOMECH",
+        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskDiscipline:PP",
+      "kind": "osdu:wks:reference-data--RiskDiscipline:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pore Pressure",
+        "Description": "Discpline with specific expertise in formation pressures and their management",
+        "Code": "PP",
+        "AttributionAuthority": "OSDU",
+        "ID": "PP",
+        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskDiscipline:GEOL",
+      "kind": "osdu:wks:reference-data--RiskDiscipline:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Geology",
+        "Description": "Discpline with specific expertise in wellbore geology",
+        "Code": "GEOL",
+        "AttributionAuthority": "OSDU",
+        "ID": "GEOL",
+        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskDiscipline:EVAL",
+      "kind": "osdu:wks:reference-data--RiskDiscipline:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Formation Evaluation",
+        "Description": "Discipline with specific expertise in downhole formation measurement, samling and evaluation",
+        "Code": "EVAL",
+        "AttributionAuthority": "OSDU",
+        "ID": "EVAL",
+        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskDiscipline:GEOMAT",
+      "kind": "osdu:wks:reference-data--RiskDiscipline:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Geomatics",
+        "Description": "Discpline with specific expertise in geomatics",
+        "Code": "GEOMAT",
+        "AttributionAuthority": "OSDU",
+        "ID": "GEOMAT",
+        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskDiscipline:SCHAIN",
+      "kind": "osdu:wks:reference-data--RiskDiscipline:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Supply Chain",
+        "Description": "Discpline with specific expertise in supply chain",
+        "Code": "SCHAIN",
+        "AttributionAuthority": "OSDU",
+        "ID": "SCHAIN",
+        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskDiscipline:LOGIST",
+      "kind": "osdu:wks:reference-data--RiskDiscipline:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Logistics",
+        "Description": "Discpline with specific expertise in logistsis",
+        "Code": "LOGIST",
+        "AttributionAuthority": "OSDU",
+        "ID": "LOGIST",
+        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskDiscipline:LEGAL",
+      "kind": "osdu:wks:reference-data--RiskDiscipline:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Legal",
+        "Description": "Discpline with specific expertise in lagal matters",
+        "Code": "LEGAL",
+        "AttributionAuthority": "OSDU",
+        "ID": "LEGAL",
+        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
+      }
+    }
+  ]
+}
