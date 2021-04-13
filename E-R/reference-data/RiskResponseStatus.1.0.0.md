@@ -66,6 +66,26 @@ Missing description for RiskResponseStatus
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for RiskResponseStatus.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|AttributionAuthority|
+|-----|-----|-----|
+|Cancelled|Cancelled|OSDU|
+|Closed|Closed|OSDU|
+|Deferred|Deferred|OSDU|
+|In Progress|In Progress|OSDU|
+|Not Started|Not Started|OSDU|
+|On Hold|On Hold|OSDU|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # RiskResponseStatus.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

@@ -66,6 +66,25 @@ Proposed reference values: risk, event, near miss, best practice, lessons learne
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for RiskType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|Best Practice|For use when using the Risk object to record or summarise a Best Practice|BP|WITSML|
+|Event|Use when reporting an actual event occuring on a wellbore|EVENT|WITSML|
+|Lesson Learned|For use when using the Risk object to record or summarise a Lesson Learned|LL|WITSML|
+|Observation|For use when using the Risk object to record an Observation|OBS|WITSML|
+|Risk|Use when the Risk entry relates to the possibility the something unwanted will occur|RISK|WITSML|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # RiskType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

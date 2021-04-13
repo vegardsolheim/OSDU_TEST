@@ -66,6 +66,22 @@ Missing description for WellActivityProgramType
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for WellActivityProgramType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|AliasName|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|-----|
+|Contingency|Backup|Secondary or Backup program|CONT|OSDU|
+|Primary|-|Primary or Principal program|PRIM|OSDU|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # WellActivityProgramType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
