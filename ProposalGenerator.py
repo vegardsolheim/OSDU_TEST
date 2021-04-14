@@ -144,6 +144,8 @@ class ProposalGenerator(object):
             schema = self.generated
             if self.entity_prp[self.HDR_GTY] not in ['abstract', 'data-collection', 'manifest']:
                 schema = schema.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA, dict())
+                if len(schema) == 0:  # try SDU
+                    schema = self.generated.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA.title(), dict())
         prp = schema.get(Constants.PROPERTIES)
         if prp is None:
             if 'oneOf' in schema:
@@ -178,7 +180,8 @@ class ProposalGenerator(object):
         if isinstance(schema, dict):
             properties = schema.get(Constants.PROPERTIES, dict())
             e_prp = properties.get('ExtensionProperties', dict())
-            result = schema.get(Constants.TYPE) == Constants.OBJECT and e_prp.get(Constants.TYPE) == Constants.OBJECT
+            result = len(properties) == 1 and \
+                     schema.get(Constants.TYPE) == Constants.OBJECT and e_prp.get(Constants.TYPE) == Constants.OBJECT
         return result
 
     def __make_property_record(self, name: str, prp: dict, required: list) -> dict:
@@ -262,8 +265,12 @@ class ProposalGenerator(object):
         if Constants.D_REF in item:
             self.__make_d_ref(item, result)
 
-    def __set_up_nested_sheet(self, result: dict, item: dict, sheet_name: str, prp_name: str, group_type: str):
-        name = self.__singularise(sheet_name)
+    def __set_up_nested_sheet(self, result: dict, item: dict, sheet_name: str, prp_name: str, group_type: str,
+                              array=True):
+        if array:
+            name = self.__singularise(sheet_name)
+        else:
+            name = sheet_name
         result[self.REC_RFO] = name
         result[self.REC_RGT] = group_type
         info = self.__extract_nested_structure_info(item, name, group_type, prp_name)
@@ -296,7 +303,7 @@ class ProposalGenerator(object):
         prp_name = result.get(self.REC_NAM)
         sheet_name = self.__create_sheet_name(result)
         if Constants.PROPERTIES in prp:
-            self.__set_up_nested_sheet(result, prp, sheet_name, prp_name, Constants.NESTED)
+            self.__set_up_nested_sheet(result, prp, sheet_name, prp_name, Constants.NESTED, False)
         elif Constants.ALL_OF in prp:
             self.__set_up_nested_sheet(result, prp, sheet_name, prp_name, Constants.NESTED_ALL_OF)
 
@@ -446,8 +453,11 @@ class ProposalGenerator(object):
         if self.sem_version is not None:
             sm = self.sem_version.split('.')
             ps = path.replace(Constants.JSON_EXTENSION, '').split('.')
-            for i in range(-3, 0):
-                ps[i] = sm[i]
+            if len(ps) >= 3:
+                for i in range(-3, 0):
+                    ps[i] = sm[i]
+            else:
+                ps.extend(sm)
             path = '.'.join(ps) + Constants.JSON_EXTENSION
         return path
 
