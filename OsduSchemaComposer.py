@@ -136,7 +136,7 @@ class Constants(object):
     OSDU_FOR_TAG = 'x-osdu-frame-of-reference'
     OSDU_RELATIONSHIP = 'x-osdu-relationship'
     OSDU_DERIVED_TAG = 'x-osdu-is-derived'
-    OSDU_SKIP_INDEXING_TAG = 'x-osdu-skip-indexing'
+    OSDU_SKIP_INDEXING_TAG = 'x-osdu-indexing'
     OSDU_REVIEW_STATUS = 'x-osdu-review-status'
     OSDU_ATTRIBUTION_AUTHORITY = 'x-osdu-attribution-authority'
     OSDU_ATTRIBUTION_PUBLICATION = 'x-osdu-attribution-publication'

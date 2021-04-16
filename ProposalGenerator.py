@@ -245,10 +245,15 @@ class ProposalGenerator(object):
             result[self.REC_IRQ] = 'Y'
         else:
             result[self.REC_IRQ] = 'N'
-        if not prp.get(Constants.OSDU_SKIP_INDEXING_TAG, False):
-            result[self.REC_IDX] = 'Y'
+        index_hint = prp.get(Constants.OSDU_SKIP_INDEXING_TAG, 'Y')
+        if isinstance(index_hint, dict):
+            if 'type' in index_hint:
+                hint = '{"type":"' + index_hint['type'] + '"}'
+            else:
+                hint = json.dumps(index_hint, sort_keys=True, separators=(',', ':'))
         else:
-            result[self.REC_IDX] = 'N'
+            hint = str(index_hint)
+        result[self.REC_IDX] = hint
         derived = prp.get(Constants.OSDU_DERIVED_TAG)
         result[self.REC_IDR] = DerivedPropertiesAndRelationships.json_schema_to_proposal_cell(derived)
 
@@ -654,12 +659,15 @@ class OsduTemplate(object):
                                                                     'the which-property name.',
                                                    'error_message': 'N or Y:which-entity:which-property to derive from'}
                            )
-        col = self.__look_up_record_column_no('Is Indexed?')
-        ws.data_validation(sr, col, sr + nr, col, {'validate': 'list',
-                                                   'input_title': 'Is property indexed?',
-                                                   'source': ['Y', 'N'],
-                                                   'error_title': self.INVALID_CHOICE,
-                                                   'error_message': self.SELECT_Y_N})
+        for i in range(sr, sr + nr + 1):
+            formula = '=IF(E{}="array",IndexerHints,YesNo)'.format(i + 1)
+            cell = 'S{}'.format(i + 1)
+            ws.data_validation(cell, {'validate': 'list',
+                                      'input_title': 'Is property indexed?',
+                                      'source': formula,
+                                      'error_type': 'warning',
+                                      'error_title': 'Unexpected, please check',
+                                      'error_message': 'Unexpected choice'})
         for i in range(sr, sr + nr + 1):
             formula = '=IF(E{}="string",Format,IF(E{}="array",Type,))'.format(i + 1, i + 1)
             cell = 'F{}'.format(i + 1)
@@ -755,7 +763,10 @@ class OsduTemplate(object):
                             'column': 13},
             'FoR': {'options': ['UOM', 'UOM:<UnitQuantity>', 'UOM_via_property:<PropertyName>', 'CRS', 'DateTime',
                                 'AzimuthReference'], 'column': 15},
-            'Governance': {'options': ['Fixed', 'Open', 'Local'], 'column': 17}
+            'Governance': {'options': ['Fixed', 'Open', 'Local'], 'column': 17},
+            'IndexerHints': {'options': ['Y', 'N', '{"type":"object"}', '{"type":"nested"}', '{"type":"flattened"}'],
+                             'column': 19},
+            'YesNo': {'options': ['Y', 'N'], 'column': 21}
         }
         for name, definition in named_ranges.items():
             col = definition.get('column', 0)
