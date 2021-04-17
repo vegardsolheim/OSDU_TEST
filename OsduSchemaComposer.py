@@ -137,6 +137,7 @@ class Constants(object):
     OSDU_RELATIONSHIP = 'x-osdu-relationship'
     OSDU_DERIVED_TAG = 'x-osdu-is-derived'
     OSDU_SKIP_INDEXING_TAG = 'x-osdu-indexing'
+    INDEXER_DEFAULT_HINT = '{"type":"object"}'
     OSDU_REVIEW_STATUS = 'x-osdu-review-status'
     OSDU_ATTRIBUTION_AUTHORITY = 'x-osdu-attribution-authority'
     OSDU_ATTRIBUTION_PUBLICATION = 'x-osdu-attribution-publication'
@@ -577,7 +578,8 @@ class ExcelProposalParser(object):
     VALIDATION_SHEET = 'Validation'
     PROPOSAL_TEMPLATE = Constants.PROPOSAL_TEMPLATE
 
-    def __init__(self, spell_checker: OsduSpellChecker, parse_all=False):
+    def __init__(self, spell_checker: OsduSpellChecker, parse_all=False, proposal_template=False):
+        self.do_template = proposal_template
         self.spell = spell_checker
         self.parse_all = parse_all
         self.current_workbook = ''
@@ -588,7 +590,10 @@ class ExcelProposalParser(object):
         self.context = ''
         self.properties = None
         self.pps = None  # proposed property sheet, parsed
-        all_files = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT, search_expression='*.xlsx')
+        search = '*.xlsx'
+        if self.do_template:
+            search = '*' + Constants.PROPOSAL_TEMPLATE
+        all_files = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT, search_expression=search)
         for file in all_files:
             if self.__parse_this_workbook(file):
                 self.__parse_one_proposal_file(file)
@@ -598,7 +603,10 @@ class ExcelProposalParser(object):
     def __parse_this_workbook(self, file: str) -> bool:
         """This is a simplistic optimisation: compare the last modified timestamps, if workbook is younger, re-parse"""
         parse_it = False
-        if not os.path.basename(file).startswith('~') and self.PROPOSAL_TEMPLATE not in file:
+        do_not_want_this = self.PROPOSAL_TEMPLATE
+        if self.do_template:
+            do_not_want_this = 'ThisWillNeverBeATypeName'
+        if not os.path.basename(file).startswith('~') and do_not_want_this not in file:
             base_name = os.path.basename(file).replace(Constants.EXCEL_EXTENSION, Constants.JSON_EXTENSION)
             target = Utility.get_authoring_path(base_name, False)
             if self.parse_all:
@@ -1148,7 +1156,7 @@ class ProposalRecord(object):
         self.constant = self.__set_string(ExcelProposalParser.HDR_PRP_CON)
         self.is_derived = self.__set_string(ExcelProposalParser.HDR_PRP_DRV)
         self.format = self.__set_string(ExcelProposalParser.HDR_PRP_FMT)
-        self.is_indexed = self.__set_boolean(ExcelProposalParser.HDR_PRP_IDX, True)
+        self.indexer_hint = self.__set_string(ExcelProposalParser.HDR_PRP_IDX, Constants.INDEXER_DEFAULT_HINT)
         self.frame_of_reference = self.__set_string(ExcelProposalParser.HDR_PRP_FOR)
         self.attribution_authority = self.__set_string(ExcelProposalParser.HDR_PRP_ATA)
         self.attribution_publication = self.__set_string(ExcelProposalParser.HDR_PRP_ATP)
@@ -1274,8 +1282,12 @@ class ProposalRecord(object):
         derived = self.__is_derived_value_for_schema_definition()
         if derived is not None:
             prp_dict[Constants.OSDU_DERIVED_TAG] = derived
-        if not self.is_indexed:
-            prp_dict[Constants.OSDU_SKIP_INDEXING_TAG] = True
+        if  self.indexer_hint != Constants.INDEXER_DEFAULT_HINT:
+            try:
+                js = json.loads(self.indexer_hint)
+                prp_dict[Constants.OSDU_SKIP_INDEXING_TAG] = js
+            except Exception:
+                pass
         if self.frame_of_reference:
             prp_dict[Constants.OSDU_FOR_TAG] = self.frame_of_reference
         if self.attribution_authority:
@@ -1403,11 +1415,15 @@ class OsduSchemaComposer(object):
         parser.add_argument('-force', action='store_true',
                             help='Force the re-parsing of all proposal workbooks, independent of timestamps.',
                             default=False)
+        parser.add_argument('-proposal_template', action='store_true',
+                            help='Force the creation of a dummy schema from the Template_Proposal.xlsx. '
+                                 '(Internal use only!)',
+                            default=False)
         arguments = parser.parse_args()
         # create schema properties independent of review state?
         Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION = arguments.speculative
         self.spell = OsduSpellChecker()
-        ExcelProposalParser(self.spell, arguments.force)
+        ExcelProposalParser(self.spell, arguments.force, arguments.proposal_template)
         self.assert_file_name_uniqueness()
         self.entity_dependencies = dict()
         self.example_matches = self.__get_fixed_example_matches()
@@ -1458,12 +1474,15 @@ class OsduSchemaComposer(object):
                 self.schema[Constants.X_INHERITING_FROM] = inherited
                 status = 'Generated'
                 Utility.save_json(self.schema, target)
+                dep_entry = self.entity_dependencies.get(self.entity_info.entity_version(), dict())
+                register = len(dep_entry) > 0
                 sc = self.schema.get(Constants.X_SIDE_CAR)
                 if sc is not None:
-                    self.entity_dependencies[self.entity_info.entity_version()][Constants.X_SIDE_CAR] = sc
-                self.entity_dependencies[self.entity_info.entity_version()][Constants.SYS_KIND] = self.schema[
+                    dep_entry[Constants.X_SIDE_CAR] = sc
+                dep_entry[Constants.SYS_KIND] = self.schema[
                     Constants.X_SCHEMA_SOURCE]
-                self.__register_type(target)
+                if register:
+                    self.__register_type(target)
             else:
                 status = 'Failed:  '
                 Logger.log_error_or_warning('{} {}'.format(status, Utility.get_relative_path(target)))
@@ -1695,7 +1714,8 @@ class OsduSchemaComposer(object):
                                              'group': Constants.ABSTRACT}
 
     def __chase_dependencies(self) -> bool:
-        if self.entity_info.entity_version().startswith(Constants.SKIP_THIS):
+        if self.entity_info.entity_version().startswith(Constants.SKIP_THIS) or \
+                self.entity_info.entity_type.startswith(Constants.PROPOSAL_TEMPLATE.split('.')[0]):
             return True
         my_dependencies = list()
         my_relations = list()

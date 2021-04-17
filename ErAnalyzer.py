@@ -126,7 +126,7 @@ class ErAnalyzer(object):
         return sorted(entities)
 
     def __create_single_e_r(self, entity):
-        if entity.startswith(Constants.SKIP_THIS):
+        if entity.startswith(Constants.SKIP_THIS) or entity.startswith((Constants.PROPOSAL_TEMPLATE.split('.')[0])):
             return
         if entity not in self.entity_dependencies:
             exit('Entity {} not found in {}'.format(entity, Utility.get_relative_path(self.dependency_file)))
@@ -524,7 +524,7 @@ class Report(object):
                Constants.X_NATURAL_KEY, Constants.EXAMPLE]
     COLUMN_HS = ['Cumulative Name', 'Parent Type', 'Value Type', 'Required?', 'Title', 'Description',
                  'Pattern',
-                 'Format', 'Frame of Reference', 'Skipped for Indexing', 'Derived', 'Natural key', 'Example']
+                 'Format', 'Frame of Reference', 'Indexing hint', 'Derived', 'Natural key', 'Example']
     RIGHT_ARROW_SEPARATOR = ' &rarr; '
     RELATIONSHIP = '{}' + RIGHT_ARROW_SEPARATOR + '[{}]({})'
     RV_COLUMNS = ['Name', 'Code', 'Description', 'Authority', 'Publication']
@@ -809,21 +809,27 @@ class Report(object):
             if 'properties' in schema:
                 self.__process_schema_properties(all_properties, cumulative_name, parent_type, schema)
             elif Constants.TYPE in schema or 'const' in schema:
-                self.description_in_context = schema.get(Constants.DESCRIPTION, '')
-                if 'DEPRECATED' in self.description_in_context:
-                    self.is_deprecated = cumulative_name
-                    self.is_deprecated_prefix = cumulative_name
-                self.is_deprecated = cumulative_name.startswith(self.is_deprecated_prefix)
+                self.__watch_deprecation(cumulative_name, schema)
                 self.__process_schema_type(all_properties, cumulative_name, parent_schema, parent_type, required,
                                            schema)
                 self.description_in_context = None  # reset
+                self.is_deprecated = False  # reset
             elif 'allOf' in schema or 'oneOf' in schema or 'anyOf' in schema:
                 self.__process_schema_of(all_properties, cumulative_name, parent_type, required, schema)
             elif '$ref' in schema:
+                self.__watch_deprecation(cumulative_name, schema)
                 ref_schema = self.__get_referenced_schema(schema['$ref'])
                 if ref_schema is not None:
                     self.__process_referenced_schema_fragment(all_properties, cumulative_name, ref_schema,
                                                               parent_type, required, schema)
+
+    def __watch_deprecation(self, cumulative_name, schema):
+        description = schema.get(Constants.DESCRIPTION, '')
+        if 'DEPRECATED' in description or \
+                (self.description_in_context is not None and 'DEPRECATED' in self.description_in_context):
+            self.is_deprecated = cumulative_name
+            self.is_deprecated_prefix = cumulative_name
+        self.is_deprecated = cumulative_name.startswith(self.is_deprecated_prefix)
 
     def __add_object_description(self, schema: dict, cumulative_name: str, all_properties: list, parent_type,
                                  parent_schema, required):
@@ -893,11 +899,13 @@ class Report(object):
             fmt = '~~' + fmt + '~~'
         if fmt != '{}':
             for key in info.keys():
-                info[key] = fmt.format(info[key])
+                if info[key] != ' ':
+                  info[key] = fmt.format(info[key])
         all_properties.append(info)
 
     def __process_schema_properties(self, all_properties, cumulative_name, parent_type, schema):
         required = schema.get('required', None)
+        self.description_in_context = None  # reset, this is a new object
         for key, value in schema['properties'].items():
             p_name = self.__make_cumulative_name(cumulative_name, key)
             self.__process_schema(value, p_name, all_properties, parent_type, required=required)
@@ -1034,7 +1042,7 @@ class Report(object):
     @staticmethod
     def __there_is_nothing_here(pp: str, i: int) -> str:
         t = ''
-        if pp == Constants.OSDU_DERIVED_TAG or pp == Constants.OSDU_SKIP_INDEXING_TAG:
+        if pp == Constants.OSDU_DERIVED_TAG:
             t = 't'
         elif pp == Constants.TYPE:
             return Constants.OBJECT  # this kicks in for suppressed items having oneOf, ...
@@ -1045,7 +1053,7 @@ class Report(object):
             info[pp] = ' '
         if i == self.PATTERN:
             info[pp] = self.__set_info_pattern_link(info, pp)
-        elif i == self.EXAMPLE:
+        elif i == self.EXAMPLE or i == self.SKIP_IDX:
             info[pp] = html.escape(info[pp]).replace('&quot;', '\\"')
         info[pp] = info[pp].replace('\n', ' ').replace('\t', ' ').replace('|', '&#124;')
 
@@ -1303,6 +1311,8 @@ class Report(object):
         lines = ['### Table of Contents', ' ', '[[_TOC_]]', ' ', '# List of Documented Entities', ' ']
         group = ''
         for file in sorted(files):
+            if Constants.PROPOSAL_TEMPLATE.split('.')[0] in file:
+                continue
             if os.path.basename(file) != os.path.basename(path):  # ignore the README.md
                 ref = pathlib.Path(os.path.relpath(file, dir_path)).as_posix()
                 entity = os.path.basename(os.path.splitext(file)[0])

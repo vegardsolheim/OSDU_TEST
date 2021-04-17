@@ -367,7 +367,10 @@ class ProposalGenerator(object):
         source = self.__adjust_sem_version_number_in_path(source)
         entity = os.path.basename(source).replace(Constants.JSON_EXTENSION, Constants.EXCEL_EXTENSION)
         folder = os.path.basename(os.path.dirname(source))
-        wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, folder, entity)
+        if entity.startswith(Constants.PROPOSAL_TEMPLATE.split('.')[0]):
+            wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, entity)
+        else:
+            wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, folder, entity)
         if os.path.isfile(wb_path):
             if self.overwrite:
                 print('Warning: overwrite existing {}'.format(wb_path))
@@ -412,6 +415,8 @@ class ProposalGenerator(object):
         if result[self.HDR_GTY] == result[self.HDR_NAM]:  # this is not a real group-type
             gty = os.path.basename(os.path.dirname(self.workbook_path))  # derive pseudo group-type from path
             result[self.HDR_GTY] = gty
+        elif result[self.HDR_GTY] == 'Proposals':
+            result[self.HDR_GTY] = '<Group Type>'
         if result[self.HDR_GTY] == 'master-data':
             self.__set_master_sub_type(result, side_car)
         elif result[self.HDR_GTY] == 'work-product-component':
@@ -764,9 +769,9 @@ class OsduTemplate(object):
             'FoR': {'options': ['UOM', 'UOM:<UnitQuantity>', 'UOM_via_property:<PropertyName>', 'CRS', 'DateTime',
                                 'AzimuthReference'], 'column': 15},
             'Governance': {'options': ['Fixed', 'Open', 'Local'], 'column': 17},
-            'IndexerHints': {'options': ['Y', 'N', '{"type":"object"}', '{"type":"nested"}', '{"type":"flattened"}'],
+            'IndexerHints': {'options': ['Y', '{"type":"object"}', '{"type":"nested"}', '{"type":"flattened"}'],
                              'column': 19},
-            'YesNo': {'options': ['Y', 'N'], 'column': 21}
+            'YesNo': {'options': ['Y'], 'column': 21}
         }
         for name, definition in named_ranges.items():
             col = definition.get('column', 0)
