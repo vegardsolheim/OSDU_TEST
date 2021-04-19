@@ -664,14 +664,20 @@ class ChangeReport(object):
 
     def __analyse(self, kind: str, schema: dict) -> str:
         b_schema = Utility.load_json(self.baseline_schemas[kind])
+        a_as_str = json.dumps(schema)
         b_as_str = json.dumps(b_schema)
         b_as_str = b_as_str.replace(self.AUTHORITY_VARIABLE, Constants.DEFAULT_KIND_AUTHORITY)
         b_schema = json.loads(b_as_str).get('schema')
+        b_as_str = json.dumps(b_schema)
+        str_equal = a_as_str == b_as_str
         report = list()
         self.__count = 0
         self.__recursively_compare(schema, b_schema, report)
-        if len(report) > 0:
-            result = 'Changes: ' + '; <br />'.join(report)
+        if len(report) > 0 or not str_equal:
+            prefix = 'Changes: '
+            if not str_equal:
+                prefix += 'Differences in schema '
+            result = prefix + '; <br />'.join(report)
         else:
             result = 'No Changes'
         return result

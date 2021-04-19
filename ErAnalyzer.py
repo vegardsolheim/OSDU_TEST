@@ -908,14 +908,6 @@ class Report(object):
             self.is_deprecated_prefix = cumulative_name
         self.is_deprecated = cumulative_name.startswith(self.is_deprecated_prefix)
 
-    def __watch_deprecation(self, cumulative_name, schema):
-        description = schema.get(Constants.DESCRIPTION, '')
-        if 'DEPRECATED' in description or \
-                (self.description_in_context is not None and 'DEPRECATED' in self.description_in_context):
-            self.is_deprecated = cumulative_name
-            self.is_deprecated_prefix = cumulative_name
-        self.is_deprecated = cumulative_name.startswith(self.is_deprecated_prefix)
-
     def __add_object_description(self, schema: dict, cumulative_name: str, all_properties: list, parent_type,
                                  parent_schema, required):
         typ = schema.get(Constants.TYPE, 'None')
@@ -1416,6 +1408,10 @@ class Report(object):
         lines.append('## Indexer Hints Summary')
         ref = pathlib.Path(os.path.relpath(IndexerHintsReport.path(), dir_path)).as_posix()
         lines.append(fmt.format('Table of schemas with arrays of objects and hints for the indexer',
+                                ref))
+        lines.append('## Changes compared to Community Mirror Site')
+        ref = pathlib.Path(os.path.relpath(ChangeReport.get_change_report_path(), dir_path)).as_posix()
+        lines.append(fmt.format('Table of changes/additions of objects',
                                 ref))
 
         os.makedirs(os.path.dirname(path), exist_ok=True)
