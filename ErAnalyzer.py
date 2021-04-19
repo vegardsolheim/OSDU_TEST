@@ -80,6 +80,7 @@ class ErAnalyzer(object):
                 print('Working on markdown for {}'.format(entity))
                 dependencies = self.entity_dependencies.get(entity, None)
                 Report(entity, dependencies, workbook_reader, self.generate_review_proposal, self.suppressed_items)
+        IndexerHintsReport.save()
         Report.create_e_r_readme()
 
     @staticmethod
@@ -503,6 +504,75 @@ class SupportedFormatsReport(object):
         self.lines.append(' ')
 
 
+class IndexerHintsReport(object):
+    __FMT = '|{}|'
+    HINTS = dict()
+
+    def __init__(self):
+        pass  # all static
+
+    @staticmethod
+    def add_indexer_hint(kind: str, ck: str, indexer_hint: Union[dict, None]):
+        if ck.endswith('meta[]'):
+            return
+        if indexer_hint is None:
+            ih = 'object (default)'
+        else:
+            ih = indexer_hint.get(Constants.TYPE, 'Incorrect indexer hint')
+        record = IndexerHintsReport.__FMT.format('|'.join([kind, ck, ih]))
+        if kind not in IndexerHintsReport.HINTS:
+            IndexerHintsReport.HINTS[kind] = list()
+        IndexerHintsReport.HINTS[kind].append(record)
+
+    @staticmethod
+    def __header() -> list:
+        return [IndexerHintsReport.__FMT.format('|'.join(['Kind', 'Cumulative Name', 'Indexer Hint'])),
+                IndexerHintsReport.__FMT.format('|'.join(['----', '----', '----']))]
+
+    @staticmethod
+    def report() -> list:
+        lines = ['### Table of Contents', ' ', '[[_TOC_]]', ' ', '# Indexer Hints per Kind', ' ']
+        last_gt = ''
+        et_to_md = Report.ENTITY_TYPE_TO_MD
+        report_path = IndexerHintsReport.path()
+
+        for k in sorted(IndexerHintsReport.HINTS.keys()):
+            gt_it = k.split(':')[2]
+            et = gt_it.split(Constants.SEPARATOR_UNESCAPED)[-1] + '.' + k.split(':')[-1]
+            md = et_to_md.find_markdown_for_entity(et)
+            if Constants.SEPARATOR_UNESCAPED in k:
+                gt = gt_it.split(Constants.SEPARATOR_UNESCAPED)[0]
+            else:
+                if 'Abstract' in k:
+                    gt = 'abstract'
+                elif gt_it == 'Manifest':
+                    gt = gt_it
+                else:
+                    gt = 'unknown group-type'
+            if gt != last_gt:
+                lines.append('\n')
+                lines.append('## {}'.format(gt))
+                last_gt = gt
+                lines.extend(IndexerHintsReport.__header())
+            ref = pathlib.Path(os.path.relpath(report_path, md)).as_posix()
+            link = '&rarr; [{}]({})'.format(k, ref)
+            for r in IndexerHintsReport.HINTS[k]:
+                r = r.replace(k, link)
+                lines.append(r)
+        return lines
+
+    @staticmethod
+    def path() -> str:
+        return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, 'IndexerHintsReport.md')
+
+    @staticmethod
+    def save():
+        path = IndexerHintsReport.path()
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding='utf-8') as text_file:
+            text_file.writelines('\n'.join(IndexerHintsReport.report()))
+
+
 class Report(object):
     ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
     BASE_TYPES = ['string', 'integer', 'number', 'boolean']
@@ -554,8 +624,7 @@ class Report(object):
         self.CONTEXT = entity
         self.all_structures_as_sheets = {entity: []}
         self.current_structure = entity
-        self.kind = schema.get(Constants.PROPERTIES, dict()).get(Constants.SYS_KIND, dict()).get(
-            Constants.EXAMPLE, 'ns:wks:None:0.0.0')
+        self.kind = schema.get(Constants.X_SCHEMA_SOURCE, 'ns:wks:None:0.0.0')
         cumulative_name = ' '
         self.definitions = schema.get('definitions')
         self.__process_schema(schema, cumulative_name, all_properties, ' ')
@@ -807,6 +876,7 @@ class Report(object):
         if isinstance(schema, dict):
             self.__add_object_description(schema, cumulative_name, all_properties, parent_type, parent_schema, required)
             if 'properties' in schema:
+                self.__record_indexer_hints(cumulative_name, parent_schema)
                 self.__process_schema_properties(all_properties, cumulative_name, parent_type, schema)
             elif Constants.TYPE in schema or 'const' in schema:
                 self.__watch_deprecation(cumulative_name, schema)
@@ -817,11 +887,17 @@ class Report(object):
             elif 'allOf' in schema or 'oneOf' in schema or 'anyOf' in schema:
                 self.__process_schema_of(all_properties, cumulative_name, parent_type, required, schema)
             elif '$ref' in schema:
+                self.__record_indexer_hints(cumulative_name, parent_schema)
                 self.__watch_deprecation(cumulative_name, schema)
                 ref_schema = self.__get_referenced_schema(schema['$ref'])
                 if ref_schema is not None:
                     self.__process_referenced_schema_fragment(all_properties, cumulative_name, ref_schema,
                                                               parent_type, required, schema)
+
+    def __record_indexer_hints(self, cumulative_name: str, parent_schema):
+        if isinstance(parent_schema, dict) and parent_schema.get(Constants.TYPE, '') == Constants.ARRAY:
+            hint = parent_schema.get(Constants.OSDU_SKIP_INDEXING_TAG)
+            IndexerHintsReport.add_indexer_hint(self.kind, cumulative_name, hint)
 
     def __watch_deprecation(self, cumulative_name, schema):
         description = schema.get(Constants.DESCRIPTION, '')
@@ -900,7 +976,7 @@ class Report(object):
         if fmt != '{}':
             for key in info.keys():
                 if info[key] != ' ':
-                  info[key] = fmt.format(info[key])
+                    info[key] = fmt.format(info[key])
         all_properties.append(info)
 
     def __process_schema_properties(self, all_properties, cumulative_name, parent_type, schema):
@@ -1305,26 +1381,33 @@ class Report(object):
 
     @staticmethod
     def create_e_r_readme():
+        fmt = '* [{}]({})'
         files = Utility.find_files(Constants.ER_FOLDER, Constants.SCHEMA_ROOT, '*.md')
         path = Report.get_overview_readme_path()
         dir_path = os.path.dirname(path)
+        e_r = os.path.basename(dir_path)
         lines = ['### Table of Contents', ' ', '[[_TOC_]]', ' ', '# List of Documented Entities', ' ']
         group = ''
         for file in sorted(files):
             if Constants.PROPOSAL_TEMPLATE.split('.')[0] in file:
                 continue
-            if os.path.basename(file) != os.path.basename(path):  # ignore the README.md
+            if os.path.basename(os.path.dirname(file)) != e_r and \
+                    os.path.basename(file) != os.path.basename(path):  # ignore the README.md and siblings
                 ref = pathlib.Path(os.path.relpath(file, dir_path)).as_posix()
                 entity = os.path.basename(os.path.splitext(file)[0])
                 new_group = os.path.basename(os.path.dirname(file))
                 if new_group != group:
                     lines.append('## "{}" Schemas'.format(new_group))
                     group = new_group
-                lines.append('* [{}]({})'.format(entity, ref))
+                lines.append(fmt.format(entity, ref))
         lines.append('## Supported File Formats')
         ref = pathlib.Path(os.path.relpath(SupportedFormatsReport.SUPPORTED_FORMATS_REPORT_PATH, dir_path)).as_posix()
-        lines.append('* [{}]({})'.format('Table of `work-product-component` types with supported bulk file formats',
-                                         ref))
+        lines.append(fmt.format('Table of `work-product-component` types with supported bulk file formats',
+                                ref))
+        lines.append('## Indexer Hints Summary')
+        ref = pathlib.Path(os.path.relpath(IndexerHintsReport.path(), dir_path)).as_posix()
+        lines.append(fmt.format('Table of schemas with arrays of objects and hints for the indexer',
+                                ref))
 
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding='utf-8') as text_file:
