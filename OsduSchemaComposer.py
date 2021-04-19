@@ -552,7 +552,7 @@ class ChangeReport(object):
     TBL_SEP = ['----', '----', '----', '----']
     TBL_FMT = '|{}|{}|{}|{}|'
     JSON_KEYS = ['description', 'title', 'pattern', 'example']
-    SKIP = ['schema-namespace:source-context:entity-type:0.0.0']
+    SKIP = ['schema-namespace:source-context:entity-type:0.0.0', 'osdu:wks:Proposals--Proposals_Template:1.0.0']
     FIXED = '`{}`'
     
     @staticmethod
@@ -564,8 +564,8 @@ class ChangeReport(object):
         self.COMMUNITY = os.getenv('COMMUNITY_SCHEMA_REPO')
         self.__count = 0
         self.__parent_key = ''
-        self.baseline_schemas = self.__load_schema_status()
-        self.schema_status = dict()
+        self.baseline_schemas = dict()
+        self.schema_status = self.__load_schema_status()
         self.local_schemas = dict()
         self.lines = ['[[_TOC_]]', '', '# Change Report']
         if self.COMMUNITY is not None:
@@ -596,11 +596,11 @@ class ChangeReport(object):
                 continue
             schema = Utility.load_json(file)
             kind = schema.get(Constants.X_SCHEMA_SOURCE)
+            if kind in self.SKIP:
+                continue
             if kind is not None and kind not in self.schema_status:
                 self.schema_status[kind] = Constants.SCHEMA_STATUS_DEVELOPMENT  # default; status is set manually
             status_loc = self.schema_status.get(kind, Constants.SCHEMA_STATUS_DEVELOPMENT)
-            if kind in self.SKIP:
-                continue
             sem_version_report = self.__check_semantic_version(older, file)
             older = file
             gty = os.path.basename(os.path.dirname(file))
