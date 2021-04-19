@@ -534,8 +534,7 @@ class IndexerHintsReport(object):
         lines = ['### Table of Contents', ' ', '[[_TOC_]]', ' ', '# Indexer Hints per Kind', ' ']
         last_gt = ''
         et_to_md = Report.ENTITY_TYPE_TO_MD
-        report_path = IndexerHintsReport.path()
-
+        e_r_path = os.path.dirname(IndexerHintsReport.path())
         for k in sorted(IndexerHintsReport.HINTS.keys()):
             gt_it = k.split(':')[2]
             et = gt_it.split(Constants.SEPARATOR_UNESCAPED)[-1] + '.' + k.split(':')[-1]
@@ -554,7 +553,7 @@ class IndexerHintsReport(object):
                 lines.append('## {}'.format(gt))
                 last_gt = gt
                 lines.extend(IndexerHintsReport.__header())
-            ref = pathlib.Path(os.path.relpath(report_path, md)).as_posix()
+            ref = pathlib.Path(os.path.relpath(md, e_r_path)).as_posix()
             link = '&rarr; [{}]({})'.format(k, ref)
             for r in IndexerHintsReport.HINTS[k]:
                 r = r.replace(k, link)
