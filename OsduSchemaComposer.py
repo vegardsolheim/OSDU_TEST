@@ -4,10 +4,13 @@ import copy
 import fnmatch
 import argparse
 import uuid
+import sys
+import subprocess
 import re
 import pathlib
 import openpyxl
 import datetime
+from git import Repo, IndexFile, Remote
 from typing import Union, Tuple, Any
 # noinspection PyPackageRequirements
 from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
@@ -158,9 +161,16 @@ class Constants(object):
                     'AbstractFile': 'File',
                     'AbstractFileCollection': 'FileCollection'}  # they don't necessarily exist as type
     WORKBOOK_ARRAY_SEPARATOR = '|'
-    SKIP_THIS = 'ProposalTest'
     PROPOSAL_SPECULATIVE_PROPERTY_CREATION = False  # this is not a constant, set by OsduSchemaComposer arguments
     MANIFEST_REF_DATA = 'ReferenceData'
+    SCHEMA_STATUS_PUBLISHED = 'PUBLISHED'
+    SCHEMA_STATUS_DEVELOPMENT = 'DEVELOPMENT'
+
+    @staticmethod
+    def skip_this(entity: str) -> bool:
+        if entity.startswith('ProposalTest') or entity == 'SchemaStatus':
+            return True
+        return False
 
     @staticmethod
     def create_pattern(group_type: str, entity_type: str) -> str:
@@ -484,6 +494,242 @@ class EntityInfo(object):
                self.title is not None
 
 
+class LocalRepo(object):
+    def __init__(self):
+        self.repo = Repo()
+
+    def find_puml_to_update(self, extension: str) -> list:
+        result = list()
+        for item in self.repo.untracked_files:  # new files
+            if item.endswith(extension):
+                result.append(item)
+        for item in self.repo.index.diff(None):  # inplace changes, normal edits
+            if item.b_path.endswith(extension):
+                result.append(item.b_path)
+        for item in self.repo.index.diff('HEAD'):  # renames
+            if item.b_path.endswith(extension):
+                result.append(item.b_path)
+        return result
+
+
+class CommunityRepo(object):
+    def __init__(self):
+        self.ok = False
+        path = os.getenv('COMMUNITY_SCHEMA_REPO')
+        if path is not None:
+            self.community_repo = Repo(path)
+            self.master = self.community_repo.heads.master
+            self.index = IndexFile(self.community_repo)
+            self.master.checkout(force=True)
+            self.remote = Remote(self.community_repo, 'origin')
+            print('Pull from community schema repo')
+            self.remote.pull()
+            self.commit = self.master.object
+            for item in self.remote.urls:
+                self.url = item.replace('.git', '')
+                break
+            self.ok = True
+
+    def report(self) -> list:
+        fmt = '|{}|{}|'
+        lines = list()
+        if self.ok:
+            lines.append('\n')
+            lines.append(fmt.format('Reference Information', 'Value'))
+            lines.append(fmt.format('----', '----'))
+            lines.append(fmt.format('Community Repository URL', '[{}]({})'.format(self.url, self.url)))
+            lines.append(fmt.format('Last updated', str(self.commit.committed_datetime)))
+            lines.append(fmt.format('Last changed by', self.commit.author.name))
+            lines.append(fmt.format('Commit SHA', self.commit.hexsha))
+            lines.append('\n')
+        return lines
+
+
+class ChangeReport(object):
+    COMMUNITY = ''
+    LOAD_PATH = ['SchemaRegistrationResources', 'shared-schemas', 'osdu']
+    LOAD_SEQUENCE = 'load_sequence.1.0.0.json'
+    AUTHORITY_VARIABLE = '{{schema-authority}}'
+    SCHEMA_STATUS_PATH = [Constants.GENERATED_FOLDER[0], 'SchemaStatus.json']
+    TBL_HEADERS = ['Kind', 'Status', 'Status Local', 'Status Community']
+    TBL_SEP = ['----', '----', '----', '----']
+    TBL_FMT = '|{}|{}|{}|{}|'
+    JSON_KEYS = ['description', 'title', 'pattern', 'example']
+    SKIP = ['schema-namespace:source-context:entity-type:0.0.0', 'osdu:wks:Proposals--Proposals_Template:1.0.0']
+    FIXED = '`{}`'
+
+    @staticmethod
+    def get_change_report_path() -> str:
+        path_parts = [Constants.ER_FOLDER[0], 'ChangeReport.md']
+        return os.path.join(Constants.SCHEMA_ROOT, *path_parts)
+
+    def __init__(self):
+        self.COMMUNITY = os.getenv('COMMUNITY_SCHEMA_REPO')
+        self.__count = 0
+        self.__parent_key = ''
+        self.baseline_schemas = dict()
+        self.schema_status = self.__load_schema_status()
+        self.local_schemas = dict()
+        self.lines = ['[[_TOC_]]', '', '# Change Report']
+        if self.COMMUNITY is not None:
+            print('\nPreparing Change Report...')
+            community_repo = CommunityRepo()
+            if community_repo.ok:
+                self.lines.extend(community_repo.report())
+            self.__load_reference_schema_paths()
+            self.__load_local_schema_paths()
+            self.__save_report()
+            self.__save_schema_status()
+
+    def __load_reference_schema_paths(self):
+        path = os.path.join(self.COMMUNITY, *self.LOAD_PATH, self.LOAD_SEQUENCE)
+        load_seq = Utility.load_json(path)
+        for item in load_seq:
+            kind = item.get(Constants.SYS_KIND).replace(self.AUTHORITY_VARIABLE, Constants.DEFAULT_KIND_AUTHORITY)
+            path = os.path.join(self.COMMUNITY, self.LOAD_PATH[0], item.get('relativePath'))
+            if os.path.isfile(path):
+                self.baseline_schemas[kind] = path
+
+    def __load_local_schema_paths(self):
+        all_files = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT)
+        last_gty = ''
+        older = ''
+        for file in sorted(all_files):
+            if os.path.basename(os.path.dirname(file)) == Constants.GENERATED_FOLDER[0]:
+                continue
+            schema = Utility.load_json(file)
+            kind = schema.get(Constants.X_SCHEMA_SOURCE)
+            if kind in self.SKIP:
+                continue
+            if kind is not None and kind not in self.schema_status:
+                self.schema_status[kind] = Constants.SCHEMA_STATUS_DEVELOPMENT  # default; status is set manually
+            status_loc = self.schema_status.get(kind, Constants.SCHEMA_STATUS_DEVELOPMENT)
+            sem_version_report = self.__check_semantic_version(older, file)
+            older = file
+            gty = os.path.basename(os.path.dirname(file))
+            if gty != last_gty:
+                self.lines.extend(['', '# `{}` schemas'.format(gty), '',
+                                   self.TBL_FMT.format(*self.TBL_HEADERS), self.TBL_FMT.format(*self.TBL_SEP)])
+                last_gty = gty
+            fixed_kind = self.FIXED.format(kind)
+            if kind in self.baseline_schemas:
+                status_cty = self.__get_community_status(kind)
+                self.lines.append(self.TBL_FMT.format(fixed_kind, self.__analyse(kind, schema) + sem_version_report,
+                                                      status_loc, status_cty))
+            else:
+                status_cty = '-'
+                self.lines.append(self.TBL_FMT.format(fixed_kind, '**New schema**' + sem_version_report,
+                                                      status_loc, status_cty))
+
+    def __get_community_status(self, kind: str) -> str:
+        status = 'Error'
+        if kind in self.baseline_schemas:
+            bls = Utility.load_json(self.baseline_schemas[kind])
+            if isinstance(bls, dict):
+                status = bls.get('schemaInfo', dict()).get('status', status)
+        return status
+
+    @staticmethod
+    def __check_semantic_version(older: str, younger: str) -> str:
+        result = ''
+        comparer = SemanticVersionComparison(older, younger)
+        if older != '' and comparer.is_versioned():
+            print('Checking {}'.format(comparer.report_context()))
+            errors = BreakingChangeDetection.execute_comparison(older, younger)
+            if len(errors) > 0:
+                result = 'Error: breaking change: {}'.format(comparer.report_context())
+                Logger.log_error_or_warning(result)
+                all_errors = '\n'.join(errors)
+                Logger.log_error_or_warning(all_errors)
+                result = '; {}<br />{}'.format(result.replace('->', '&rarr;'), all_errors.replace('\n', '<br />'))
+            else:
+                result = '; Conformal with semantic versioning'
+        return result
+
+    def __save_report(self):
+        path = self.get_change_report_path()
+        with open(path, "w", encoding='utf-8') as text_file:
+            text_file.writelines('\n'.join(self.lines))
+
+    def __load_schema_status(self) -> dict:
+        path = os.path.join(Constants.SCHEMA_ROOT, *self.SCHEMA_STATUS_PATH)
+        if os.path.exists(path):
+            return Utility.load_json(path)
+        else:
+            return dict()
+
+    def __save_schema_status(self):
+        path = os.path.join(Constants.SCHEMA_ROOT, *self.SCHEMA_STATUS_PATH)
+        Utility.save_json(self.schema_status, path, sort_keys=True)
+
+    def __analyse(self, kind: str, schema: dict) -> str:
+        b_schema = Utility.load_json(self.baseline_schemas[kind])
+        b_as_str = json.dumps(b_schema)
+        b_as_str = b_as_str.replace(self.AUTHORITY_VARIABLE, Constants.DEFAULT_KIND_AUTHORITY)
+        b_schema = json.loads(b_as_str).get('schema')
+        report = list()
+        self.__count = 0
+        self.__recursively_compare(schema, b_schema, report)
+        if len(report) > 0:
+            result = 'Changes: ' + '; <br />'.join(report)
+        else:
+            result = 'No Changes'
+        return result
+
+    def __recursively_compare(self, c_schema: Union[dict, list], b_schema: Union[dict, list], report: list):
+        if isinstance(b_schema, dict):
+            keys = self.__merge_keys(c_schema, b_schema)
+            for key in keys:
+                if key not in c_schema or key not in b_schema:
+                    if not key.startswith('x-osdu'):
+                        if key not in c_schema:
+                            which = 'current'
+                            what = 'removed from'
+                        else:
+                            which = 'baseline'
+                            what = 'added to'
+                        if key in self.JSON_KEYS:
+                            report.append('{}.{} {} {} schema'.format(self.__parent_key, key, what, which))
+                        else:
+                            report.append('{} {} {} schema'.format(key, what, which))
+                else:
+                    c = c_schema[key]
+                    b = b_schema[key]
+                    if key == Constants.D_REF and not b.startswith('#'):
+                        b = '.'.join(b.split(':')[2:]) + Constants.JSON_EXTENSION
+                        b = b.split('--')[-1]  # Manifests have group-type
+                        c = c.split('/')[-1]  # current uses relative file path
+                    if isinstance(b, dict) or isinstance(b, list):
+                        self.__parent_key = key
+                        self.__recursively_compare(c, b, report)
+                    elif c != b:
+                        report.append('Different values for {}.{}'.format(self.__parent_key, key))
+                    else:
+                        self.__count += 1
+        elif isinstance(b_schema, list):
+            l_b = len(b_schema)
+            l_c = len(c_schema)
+            if l_c != l_b:
+                report.append('Different array length; current schema {}, baseline {}'.format(l_c, l_b))
+            for i in range(0, min(l_c, l_b)):
+                c = c_schema[i]
+                b = b_schema[i]
+                if isinstance(c, dict) or isinstance(c, list):
+                    self.__recursively_compare(c, b, report)
+                elif c != b:
+                    report.append('Different values for index {}: current "{}" versus baseline "{}"'.format(i, c, b))
+                else:
+                    self.__count += 1
+
+    @staticmethod
+    def __merge_keys(c_schema: dict, b_schema: dict) -> list:
+        keys = list(c_schema.keys())
+        for key in b_schema.keys():
+            if key not in keys:
+                keys.append(key)
+        return keys
+
+
 class OsduSpellChecker(object):
     SYMBOLS = [',', '.', ';', '[', ']', '{', '}', '(', ')', '-', '_', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
                "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '0', '1', '2', '3', '4', '5', '6', '7', '8',
@@ -590,10 +836,12 @@ class ExcelProposalParser(object):
         self.context = ''
         self.properties = None
         self.pps = None  # proposed property sheet, parsed
-        search = '*.xlsx'
-        if self.do_template:
-            search = '*' + Constants.PROPOSAL_TEMPLATE
-        all_files = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT, search_expression=search)
+        if self.parse_all:
+            all_files = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT,
+                                           search_expression='*.xlsx')
+        else:
+            repo = LocalRepo()
+            all_files = repo.find_puml_to_update('.xlsx')
         for file in all_files:
             if self.__parse_this_workbook(file):
                 self.__parse_one_proposal_file(file)
@@ -601,24 +849,7 @@ class ExcelProposalParser(object):
         self.spell.export()
 
     def __parse_this_workbook(self, file: str) -> bool:
-        """This is a simplistic optimisation: compare the last modified timestamps, if workbook is younger, re-parse"""
-        parse_it = False
-        do_not_want_this = self.PROPOSAL_TEMPLATE
-        if self.do_template:
-            do_not_want_this = 'ThisWillNeverBeATypeName'
-        if not os.path.basename(file).startswith('~') and do_not_want_this not in file:
-            base_name = os.path.basename(file).replace(Constants.EXCEL_EXTENSION, Constants.JSON_EXTENSION)
-            target = Utility.get_authoring_path(base_name, False)
-            if self.parse_all:
-                parse_it = True
-            elif target is not None and os.path.isfile(target):
-                lm_js = os.path.getmtime(target)
-                lm_wb = os.path.getmtime(file)
-                parse_it = lm_wb > lm_js
-                if not parse_it:
-                    print('Skipped {} (up to date)'.format(os.path.basename(file)))
-            else:
-                parse_it = True
+        parse_it = not os.path.basename(file).startswith('~') and self.PROPOSAL_TEMPLATE not in file
         return parse_it
 
     def __parse_one_proposal_file(self, file: str):
@@ -1282,7 +1513,7 @@ class ProposalRecord(object):
         derived = self.__is_derived_value_for_schema_definition()
         if derived is not None:
             prp_dict[Constants.OSDU_DERIVED_TAG] = derived
-        if  self.indexer_hint != Constants.INDEXER_DEFAULT_HINT:
+        if self.indexer_hint != Constants.INDEXER_DEFAULT_HINT:
             try:
                 js = json.loads(self.indexer_hint)
                 prp_dict[Constants.OSDU_SKIP_INDEXING_TAG] = js
@@ -1354,6 +1585,75 @@ class ProposalRecord(object):
         if value is not None and str(value).lower() != 'n/a':
             return True, value
         return False, None
+
+
+class SemanticVersionComparison(object):
+
+    def __init__(self, older_file: str, young_file: str):
+        self.older_entity, self.older_versions, self.older_versions_s = self.__splitter(os.path.basename(older_file))
+        self.young_entity, self.young_versions, self.young_versions_s = self.__splitter(os.path.basename(young_file))
+
+    def is_versioned(self):
+        return self.older_entity == self.young_entity
+
+    def report_context(self) -> str:
+        return '{}.{} -> {}'.format(self.older_entity, '.'.join(self.older_versions_s), '.'.join(self.young_versions_s))
+
+    @staticmethod
+    def __splitter(file_name: str) -> Tuple[str, list, list]:
+        parts = file_name.split('.')
+        if len(parts) < 5:
+            return '', [0, 0, 0], ['0', '0', '0']
+        versions = list()
+        versions_s = list()
+        for i in range(-4, -1):
+            versions_s.append(parts[i])
+            versions.append(int(parts[i]))
+        entity_name = '.'.join(parts[0:-4])
+        return entity_name, versions, versions_s
+
+
+class BreakingChangeDetection(object):
+
+    def __init__(self):
+        self.files = sorted(Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT))
+        self.__check_all()
+
+    def __check_all(self):
+        print('\nScanning for breaking changes...')
+        older = ''
+        for file in self.files:
+            comparer = SemanticVersionComparison(older, file)
+            if older != '' and comparer.is_versioned():
+                print('Checking {}'.format(comparer.report_context()))
+                errors = self.execute_comparison(older, file)
+                if len(errors) > 0:
+                    Logger.log_error_or_warning('Error: breaking change: {}'.format(comparer.report_context()))
+                    Logger.log_error_or_warning('\n'.join(errors))
+            older = file
+
+    @staticmethod
+    def execute_comparison(older: str, young: str) -> list:
+        j_path = os.path.join('_jar', 'schema-validator.jar')
+        command = 'java -jar {} -p "{}" -c "{}"'.format(j_path, older, young)
+        # print('Checking breaking changes {}'.format(command))
+        result = []
+        process = subprocess.Popen(command,
+                                   shell=True,
+                                   stdout=subprocess.PIPE,
+                                   stderr=subprocess.PIPE)
+        for line in process.stderr:
+            sys.stdout.write(line.decode('utf-8'))
+            print('Something went seriously wrong')
+            exit(-1)
+        sys.stdout.flush()
+        for line in process.stdout:
+            response = line.decode('utf-8')
+            if not response.startswith('Success'):
+                sys.stdout.write(line.decode('utf-8'))
+                result.append(line.decode('utf-8'))
+        sys.stdout.flush()
+        return result
 
 
 class DerivedPropertiesAndRelationships(object):
@@ -1489,6 +1789,7 @@ class OsduSchemaComposer(object):
             print('{} {}'.format(status, Utility.get_relative_path(target)))
         self.__save_dependencies()
         self.__save_type_repo()
+        ChangeReport()
         Logger.report()
         self.spell.export()
 
@@ -1534,7 +1835,7 @@ class OsduSchemaComposer(object):
         if len(type_version) == 0:
             Logger.error_abort('Error: no Type schema found.')
         for entity, path in self.type_repo.items():
-            if entity.startswith(Constants.SKIP_THIS):
+            if Constants.skip_this(entity):
                 continue
             schema = Utility.load_json(path)
             description = schema.get('description', 'No description provided.')
@@ -1714,7 +2015,7 @@ class OsduSchemaComposer(object):
                                              'group': Constants.ABSTRACT}
 
     def __chase_dependencies(self) -> bool:
-        if self.entity_info.entity_version().startswith(Constants.SKIP_THIS) or \
+        if Constants.skip_this(self.entity_info.entity_version()) or \
                 self.entity_info.entity_type.startswith(Constants.PROPOSAL_TEMPLATE.split('.')[0]):
             return True
         my_dependencies = list()

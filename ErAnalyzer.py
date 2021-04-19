@@ -11,7 +11,7 @@ import copy
 import parse
 import openpyxl
 from openpyxl.styles import NamedStyle, Font, Border, Side
-from OsduSchemaComposer import Constants, Utility, Logger
+from OsduSchemaComposer import Constants, Utility, Logger, ChangeReport
 
 
 class ErAnalyzer(object):
@@ -76,7 +76,7 @@ class ErAnalyzer(object):
     def __create_reports(self, entities):
         workbook_reader = ReferenceValueWorkbookReader(self.pub_proposed_priority)
         for entity in entities:
-            if not entity.startswith(Constants.SKIP_THIS):
+            if not Constants.skip_this(entity):
                 print('Working on markdown for {}'.format(entity))
                 dependencies = self.entity_dependencies.get(entity, None)
                 Report(entity, dependencies, workbook_reader, self.generate_review_proposal, self.suppressed_items)
@@ -85,8 +85,9 @@ class ErAnalyzer(object):
 
     @staticmethod
     def __generate_plant_uml_png():
-        command = 'java -jar plantuml.jar -DPLANTUML_LIMIT_SIZE=8192 "{}/{}/*/*.puml"'.format(Constants.ER_FOLDER[0],
-                                                                                              Constants.DIAGRAMS_FOLDER)
+        j_path = os.path.join('_jar', 'plantuml.jar')
+        command = 'java -jar {} -DPLANTUML_LIMIT_SIZE=8192 "{}/{}/*/*.puml"'.format(j_path, Constants.ER_FOLDER[0],
+                                                                                    Constants.DIAGRAMS_FOLDER)
         print('Creating image files with command {}'.format(command))
         result = []
         process = subprocess.Popen(command,
@@ -95,12 +96,12 @@ class ErAnalyzer(object):
                                    stderr=subprocess.PIPE)
         errcode = process.returncode
         for line in process.stderr:
-            sys.stdout.write(line)
+            sys.stdout.write(line.decode('utf-8'))
             errcode = 'Something went wrong'
         sys.stdout.flush()
         for line in process.stdout:
-            sys.stdout.write(line)
-            result.append(line)
+            sys.stdout.write(line.decode('utf-8'))
+            result.append(line.decode('utf-8'))
         sys.stdout.flush()
 
         if errcode is not None:
@@ -123,11 +124,12 @@ class ErAnalyzer(object):
         entities = list()
         for path in paths:
             entity = os.path.basename(path).replace(Constants.JSON_EXTENSION, '')
-            entities.append(entity)
+            if not Constants.skip_this(entity):
+                entities.append(entity)
         return sorted(entities)
 
     def __create_single_e_r(self, entity):
-        if entity.startswith(Constants.SKIP_THIS) or entity.startswith((Constants.PROPOSAL_TEMPLATE.split('.')[0])):
+        if Constants.skip_this(entity) or entity.startswith((Constants.PROPOSAL_TEMPLATE.split('.')[0])):
             return
         if entity not in self.entity_dependencies:
             exit('Entity {} not found in {}'.format(entity, Utility.get_relative_path(self.dependency_file)))
@@ -897,6 +899,14 @@ class Report(object):
         if isinstance(parent_schema, dict) and parent_schema.get(Constants.TYPE, '') == Constants.ARRAY:
             hint = parent_schema.get(Constants.OSDU_SKIP_INDEXING_TAG)
             IndexerHintsReport.add_indexer_hint(self.kind, cumulative_name, hint)
+
+    def __watch_deprecation(self, cumulative_name, schema):
+        description = schema.get(Constants.DESCRIPTION, '')
+        if 'DEPRECATED' in description or \
+                (self.description_in_context is not None and 'DEPRECATED' in self.description_in_context):
+            self.is_deprecated = cumulative_name
+            self.is_deprecated_prefix = cumulative_name
+        self.is_deprecated = cumulative_name.startswith(self.is_deprecated_prefix)
 
     def __watch_deprecation(self, cumulative_name, schema):
         description = schema.get(Constants.DESCRIPTION, '')
@@ -1677,7 +1687,7 @@ class ReferenceValueRepoScanner(object):
             for item in raw_catalog.get(Constants.MANIFEST_REF_DATA):
                 data = item.get(Constants.SYS_DATA, dict())
                 name = data.get('Name', '')
-                if name.startswith(Constants.SKIP_THIS):
+                if Constants.skip_this(name):
                     continue
                 key = data.get('SchemaKind', None)
                 if key:
@@ -1694,8 +1704,16 @@ class ReferenceValueRepoScanner(object):
         return ''
 
     def find_type_catalog_entry(self, kind: str) -> dict:
-        catalog_item = self.type_catalog.get(kind, dict())
-        return catalog_item
+        if kind == 'ns:wks:None:0.0.0':
+            return dict()
+        catalog_item = self.type_catalog.get(kind)
+        if catalog_item is not None:
+            return catalog_item
+        search = ':'.join(kind.split(':')[:3])
+        for k, item in self.type_catalog.items():
+            if k.startswith(search):
+                return item
+        return dict()
 
 
 if __name__ == '__main__':
