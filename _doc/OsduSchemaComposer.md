@@ -54,6 +54,12 @@ optional arguments:
                       Template_Proposal.xlsx. (Internal use only!)
 ```
 
+# Environment Variables
+
+Environment Variable Name | Description
+------------|-----------
+COMMUNITY_SCHEMA_REPO | path to a local copy of the [OSDU Community Schema GitLab Repository](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master). 
+
 ### Error messages
 Error message| reason
 -------------|-------
