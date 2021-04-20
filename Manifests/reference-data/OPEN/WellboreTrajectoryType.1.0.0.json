@@ -26,7 +26,7 @@
         "Code": "Vertical",
         "AttributionAuthority": "PPDM",
         "ID": "Vertical",
-        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 4ae299b9."
+        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -54,7 +54,7 @@
         "Code": "Directional",
         "AttributionAuthority": "PPDM",
         "ID": "Directional",
-        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 4ae299b9."
+        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -82,7 +82,7 @@
         "Code": "Horizontal",
         "AttributionAuthority": "PPDM",
         "ID": "Horizontal",
-        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 4ae299b9."
+        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

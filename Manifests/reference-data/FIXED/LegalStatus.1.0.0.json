@@ -27,7 +27,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "R3",
         "ID": "compliant",
-        "Source": "Workbook Authoring/LegalStatus.1.0.0.xlsx; commit SHA 247e7c93."
+        "Source": "Workbook Authoring/LegalStatus.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -56,7 +56,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "R3",
         "ID": "incompliant",
-        "Source": "Workbook Authoring/LegalStatus.1.0.0.xlsx; commit SHA 247e7c93."
+        "Source": "Workbook Authoring/LegalStatus.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

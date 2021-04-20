@@ -25,7 +25,7 @@
         "Description": "Outline",
         "Code": "Outline",
         "ID": "Outline",
-        "Source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 0053e9b6."
+        "Source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -52,7 +52,7 @@
         "Description": "Onshore Outline",
         "Code": "OnshoreOutline",
         "ID": "OnshoreOutline",
-        "Source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 0053e9b6."
+        "Source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -79,7 +79,7 @@
         "Description": "State Offshore Outline",
         "Code": "StateOffshoreOutline",
         "ID": "StateOffshoreOutline",
-        "Source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 0053e9b6."
+        "Source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -106,7 +106,7 @@
         "Description": "Federal Offshore Outline",
         "Code": "FederalOffshoreOutline",
         "ID": "FederalOffshoreOutline",
-        "Source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 0053e9b6."
+        "Source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

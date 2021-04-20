@@ -26,7 +26,7 @@
         "Code": "Base",
         "AttributionAuthority": "OSDU",
         "ID": "Base",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -54,7 +54,7 @@
         "Code": "Top",
         "AttributionAuthority": "OSDU",
         "ID": "Top",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -82,7 +82,7 @@
         "Code": "Fault",
         "AttributionAuthority": "OSDU",
         "ID": "Fault",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -110,7 +110,7 @@
         "Code": "Seafloor",
         "AttributionAuthority": "OSDU",
         "ID": "Seafloor",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -138,7 +138,7 @@
         "Code": "OilWaterContact",
         "AttributionAuthority": "OSDU",
         "ID": "OilWaterContact",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -166,7 +166,7 @@
         "Code": "GasWaterContact",
         "AttributionAuthority": "OSDU",
         "ID": "GasWaterContact",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -194,7 +194,7 @@
         "Code": "GasOilContact",
         "AttributionAuthority": "OSDU",
         "ID": "GasOilContact",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

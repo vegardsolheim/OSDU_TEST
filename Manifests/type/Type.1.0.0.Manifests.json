@@ -322,6 +322,38 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:FileCollection.Bluware.OpenVDS",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FileCollection.Bluware.OpenVDS",
+        "Description": "The dataset representation for optimized seismic access using the OpenVDS (Open Volume Data Store) framework.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Bluware.OpenVDS.1.0.0.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0",
+        "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "Bluware"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:FileCollection.Generic",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -382,6 +414,38 @@
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
           "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FileCollection.Slb.OpenZGY",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FileCollection.Slb.OpenZGY",
+        "Description": "The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Slb.OpenZGY.1.0.0.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0",
+        "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "Schlumberger"
         ]
       }
     },
@@ -1391,7 +1455,7 @@
         "Name": "CoordinateTransformation",
         "Description": "Used to describe a coordinate operation between two geodetic CRSs. The type is identified by CoordinateTransformationType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data--CoordinateTransformation.1.0.0.json",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CoordinateTransformation.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--CoordinateTransformation:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,

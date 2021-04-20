@@ -26,7 +26,7 @@
         "Code": "SlotName",
         "AttributionAuthority": "OSDU",
         "ID": "SlotName",
-        "Source": "Workbook Published/ParameterType.1.0.0.xlsx; commit SHA da223f48."
+        "Source": "Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -54,7 +54,7 @@
         "Code": "PermitNumber",
         "AttributionAuthority": "OSDU",
         "ID": "PermitNumber",
-        "Source": "Workbook Published/ParameterType.1.0.0.xlsx; commit SHA da223f48."
+        "Source": "Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

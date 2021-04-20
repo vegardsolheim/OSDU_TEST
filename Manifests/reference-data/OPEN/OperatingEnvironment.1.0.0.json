@@ -26,7 +26,7 @@
         "Code": "Onshore",
         "AttributionAuthority": "OSDU",
         "ID": "Onshore",
-        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 4ae299b9."
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -54,7 +54,7 @@
         "Code": "Midshore",
         "AttributionAuthority": "OSDU",
         "ID": "Midshore",
-        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 4ae299b9."
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -82,7 +82,7 @@
         "Code": "Offshore",
         "AttributionAuthority": "OSDU",
         "ID": "Offshore",
-        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 4ae299b9."
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

@@ -27,7 +27,7 @@
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "https://whatisawell.ppdm.org/components",
         "ID": "Well",
-        "Source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -56,7 +56,7 @@
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "https://whatisawell.ppdm.org/components",
         "ID": "Wellbore",
-        "Source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 08187e7d."
+        "Source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

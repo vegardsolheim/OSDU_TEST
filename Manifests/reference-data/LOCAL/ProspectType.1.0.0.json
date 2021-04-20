@@ -26,7 +26,7 @@
         "Code": "Stratigraphic.Reef",
         "AttributionAuthority": "PPDM Members",
         "ID": "Stratigraphic.Reef",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -54,7 +54,7 @@
         "Code": "Stratigraphic.ReefMargin",
         "AttributionAuthority": "PPDM Members",
         "ID": "Stratigraphic.ReefMargin",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -83,7 +83,7 @@
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://project.geo.msu.edu/geogmich/pinnacle_reefs_II.html",
         "ID": "Stratigraphic.PinnacleReef",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -111,7 +111,7 @@
         "Code": "Stratigraphic.Backreef",
         "AttributionAuthority": "PPDM Members",
         "ID": "Stratigraphic.Backreef",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -139,7 +139,7 @@
         "Code": "Stratigraphic.Channel",
         "AttributionAuthority": "PPDM Members",
         "ID": "Stratigraphic.Channel",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -167,7 +167,7 @@
         "Code": "Stratigraphic.SandBar",
         "AttributionAuthority": "PPDM Members",
         "ID": "Stratigraphic.SandBar",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -195,7 +195,7 @@
         "Code": "Stratigraphic.Beach",
         "AttributionAuthority": "PPDM Members",
         "ID": "Stratigraphic.Beach",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -223,7 +223,7 @@
         "Code": "Stratigraphic.Pinchout",
         "AttributionAuthority": "PPDM Members",
         "ID": "Stratigraphic.Pinchout",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -252,7 +252,7 @@
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Petroleum_trap#Stratigraphic_trap",
         "ID": "Stratigraphic.Unconformity",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -280,7 +280,7 @@
         "Code": "Structural.Anticline",
         "AttributionAuthority": "PPDM Members",
         "ID": "Structural.Anticline",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -308,7 +308,7 @@
         "Code": "Structural.FaultPlane",
         "AttributionAuthority": "PPDM Members",
         "ID": "Structural.FaultPlane",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -337,7 +337,7 @@
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Petroleum_trap#Salt_dome_trap",
         "ID": "Structural.SaltDome",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -365,7 +365,7 @@
         "Code": "Structural.Subsalt",
         "AttributionAuthority": "PPDM Members",
         "ID": "Structural.Subsalt",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -393,7 +393,7 @@
         "Code": "Stratigraphic.StackedPay",
         "AttributionAuthority": "PPDM Members",
         "ID": "Stratigraphic.StackedPay",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -421,7 +421,7 @@
         "Code": "Stratigraphic.DeltaSand",
         "AttributionAuthority": "PPDM Members",
         "ID": "Stratigraphic.DeltaSand",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -449,7 +449,7 @@
         "Code": "Stratigraphic.TurbiditeSand",
         "AttributionAuthority": "PPDM Members",
         "ID": "Stratigraphic.TurbiditeSand",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -477,7 +477,7 @@
         "Code": "Unconventional.TightSand",
         "AttributionAuthority": "PPDM Members",
         "ID": "Unconventional.TightSand",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -505,7 +505,7 @@
         "Code": "Unconventional.Shale",
         "AttributionAuthority": "PPDM Members",
         "ID": "Unconventional.Shale",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -533,7 +533,7 @@
         "Code": "Unconventional.Hydrodynamic",
         "AttributionAuthority": "PPDM Members",
         "ID": "Unconventional.Hydrodynamic",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -560,7 +560,7 @@
         "Code": "StructuralStratigraphic.Hybrid",
         "AttributionAuthority": "PPDM Members",
         "ID": "StructuralStratigraphic.Hybrid",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -587,7 +587,7 @@
         "AttributionAuthority": "PPDM Members",
         "ID": "StructuralStratigraphic.FaultImbricate",
         "Name": "StructuralStratigraphic.FaultImbricate",
-        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 3bb12520."
+        "Source": "Workbook Authoring/ProspectType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]
