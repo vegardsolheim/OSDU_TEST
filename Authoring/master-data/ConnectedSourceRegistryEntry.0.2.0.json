@@ -1,6 +1,6 @@
 {
   "x-osdu-review-status": "Accepted",
-  "$id": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceRegistryEntry.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceRegistryEntry.0.2.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Connected Source Registry Entry",
   "description": "System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework.",
