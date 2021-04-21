@@ -8,12 +8,17 @@
   1. set up the environment variable GRAPHVIZ_DOT 
   1. try the following test command:
 ```shell script
-C:\ >java -jar plantuml.jar -testdot
+C:\ >java -jar _jar\plantuml.jar -testdot
 The environment variable GRAPHVIZ_DOT has been set to D:\Program Files\Graphviz\bin\dot.exe
 Dot executable is D:\Program Files\Graphviz\bin\dot.exe
 Dot version: dot - graphviz version 2.39.20160612.1140 (20090106.0545)
 Installation seems OK. File generation OK
 ``` 
+# Environment Variables
+
+Environment Variable Name | Description
+------------|-----------
+REFERENCE_VALUES_REPO | path to a local copy of the [OSDU reference value repo](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values). 
 
 # `ErAnalyzer.py`
 With the output of the [OsduSchemaComposer](OsduSchemaComposer.md)'s 
