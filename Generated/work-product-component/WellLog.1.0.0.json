@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:work-product-component--WellLog:1.0.0",
   "title": "WellLog",
-  "description": "",
+  "description": "A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called \"curves\") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases.",
   "type": "object",
   "properties": {
     "id": {
@@ -360,6 +360,14 @@
     "legal"
   ],
   "additionalProperties": false,
+  "x-osdu-supported-file-formats": [
+    "WITSML",
+    "DLIS",
+    "LIS",
+    "LAS2",
+    "LAS3",
+    "csv"
+  ],
   "x-osdu-inheriting-from-kind": [
     {
       "name": "WorkProductComponent",

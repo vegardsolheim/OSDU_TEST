@@ -25,6 +25,8 @@ class MainExampleGenerator(object):
                             default=None)
         parser.add_argument('-s', action='store_true', help='Save self-contained schemas (default false)',
                             default=False)
+        parser.add_argument('-q', action='store_true', help='Quick, skip reference-value validation (default false)',
+                            default=False)
         arguments = parser.parse_args()
         self.fragments = dict()
         if arguments.e is None:
@@ -51,11 +53,11 @@ class MainExampleGenerator(object):
                 is_ok = validator.validate()
                 if not is_ok:
                     print(MainExampleGenerator.VAL_ERROR.format(entity))
-                self.__validate_reference_manifests(entity, schema)
-                self.__validate_spatial_catalogs(entity, schema)
+                self.__validate_reference_manifests(entity, schema, arguments)
+                self.__validate_spatial_catalogs(entity, schema, arguments)
 
     @staticmethod
-    def __validate(arguments):
+    def __validate(arguments: argparse.Namespace):
         records = MainExampleGenerator.__extract_records(arguments)
         for record in records:
             kind = record.get(Constants.SYS_KIND)
@@ -73,7 +75,7 @@ class MainExampleGenerator(object):
                 print('Error: invalid kind format, must be {namespace}:{context}:{entity}:{semantic-version}')
 
     @staticmethod
-    def __extract_records(arguments) -> list:
+    def __extract_records(arguments: argparse.Namespace) -> list:
         if not os.path.isfile(arguments.v):
             print('Error: invalid record path.')
             exit(-1)
@@ -148,7 +150,9 @@ class MainExampleGenerator(object):
             entity = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
         return entity
 
-    def __validate_reference_manifests(self, entity, schema):
+    def __validate_reference_manifests(self, entity, schema, arguments: argparse.Namespace):
+        if arguments.q:
+            return  # skip, quick option
         if Constants.REFERENCE_VALUES_REPO is not None:
             p = os.path.join(Constants.REFERENCE_VALUES_REPO, 'Manifests', 'reference-data')
             search_expression = os.path.basename(entity)
@@ -157,7 +161,9 @@ class MainExampleGenerator(object):
                     manifest = os.path.join(root, one_file)
                     self.__validate_a_manifest(manifest, entity, schema)
 
-    def __validate_spatial_catalogs(self, entity, schema):
+    def __validate_spatial_catalogs(self, entity, schema, arguments: argparse.Namespace):
+        if arguments.q:
+            return  # skip, quick option
         if Constants.REFERENCE_VALUES_REPO is not None and 'Coordinate' in os.path.basename(entity):
             els = 'Resources/IOGP/Manifests/reference-data'.split(Constants.SEPARATOR_UNESCAPED)
             els.append(os.path.basename(entity))
@@ -322,7 +328,8 @@ class SelfContainedSchema(object):
     def __clean(schema: dict, is_main=False) -> dict:
         scratch = schema
         for key in SelfContainedSchema.TO_BE_CLEANED:
-            del scratch[key]
+            if key in scratch:
+                del scratch[key]
         if not is_main:
             del scratch['$schema']
         return scratch
@@ -337,6 +344,7 @@ class SelfContainedSchema(object):
 
 
 class ReferenceValueExamples(object):
+    INITIALIZED = False
     EXAMPLE = dict()
     UOM = dict()
 
@@ -345,12 +353,13 @@ class ReferenceValueExamples(object):
 
     @staticmethod
     def initialize():
-        if Constants.REFERENCE_VALUES_REPO:
+        if not ReferenceValueExamples.INITIALIZED and Constants.REFERENCE_VALUES_REPO:
             folder = 'Manifests/reference-data'.split('/')
             path = os.path.join(Constants.REFERENCE_VALUES_REPO, *folder)
             files = Utility.find_files(directory_parts=None, root=path, search_expression='*.json')
             for file in files:
                 ReferenceValueExamples.__parse_one_file(file)
+        ReferenceValueExamples.INITIALIZED = True
 
     @staticmethod
     def __parse_one_file(file: str):
@@ -489,8 +498,15 @@ class ExampleGenerator(object):
                 return p_example[0]
         elif p_type == 'number':
             if isinstance(p_example, list):
-                return float(p_example[0])
-            return float(p_example)
+                v = p_example[0]
+            else:
+                v = p_example
+            try:
+                v = float(v)
+            except ValueError as err:
+                print('Error converting example value: {}'.format(err))
+                v = -123.0
+            return v
         elif p_type == 'integer':
             return int(p_example)
         elif p_type == 'boolean':
@@ -550,6 +566,8 @@ class ExampleGenerator(object):
                 if Constants.ENTITY_TYPE_LABEL in rel:
                     ty = rel.get(Constants.ENTITY_TYPE_LABEL)
                     ty = ty.replace('*', 'Any')
+                    if ty.count('Any') > 1 and ty.endswith('Any'):
+                        ty = ty[:-3]
             ty = ExampleGenerator.__improve_type_name(gt, ty)
         return gt, ty
 
@@ -678,7 +696,17 @@ class ExampleGenerator(object):
                 return
             self.__generate_recursive_example(example, key, schema_fragment, val)
 
+    @staticmethod
+    def __is_deprecated(schema_fragment) -> bool:
+        if isinstance(schema_fragment, dict):
+            description = schema_fragment.get(Constants.DESCRIPTION)
+            if description is not None and description.startswith('DEPRECATED'):
+                return True
+        return False
+
     def __generate_recursive_example(self, example: dict, key: str, schema_fragment, val):
+        if self.__is_deprecated(schema_fragment):
+            return
         if 'allOf' in schema_fragment or 'oneOf' in schema_fragment or 'anyOf' in schema_fragment:
             self.__generate_all_any_one_of(example, key, schema_fragment)
         elif 'const' in schema_fragment:
@@ -744,6 +772,9 @@ class ExampleGenerator(object):
                 self.__generate_recursive(example, key + '.' + p_k, value)
 
     def __generate_array(self, example: dict, key: str, schema_fragment):
+        if Constants.PROPERTIES not in schema_fragment[Constants.ITEMS]:  # this is an empty object
+            self.__generate_simple_array(example, key, schema_fragment, [dict()])
+            return
         for p_k, value in schema_fragment[Constants.ITEMS][Constants.PROPERTIES].items():
             v_type = self.__get_value_type_format(value)
             k = '{}[].{}'.format(key, p_k)
@@ -751,6 +782,9 @@ class ExampleGenerator(object):
                 self.__generate_recursive(example, key + '.' + p_k, value)
             elif v_type == Constants.OBJECT:
                 self.__generate_recursive(example, k, value)
+            elif v_type == Constants.ARRAY and \
+                    value.get(Constants.ITEMS, dict()).get(Constants.TYPE, '') == Constants.OBJECT:
+                self.__generate_array(example, k, value)
             else:
                 val = self.__auto_generate_simple_property(schema_fragment[Constants.ITEMS][Constants.PROPERTIES][p_k],
                                                            k)
@@ -909,6 +943,9 @@ class ExampleValidator(object):
             return True
         except jsonschema.ValidationError as err:
             print(err)
+            return False
+        except jsonschema.exceptions.SchemaError as err:
+            print('Schema error: {}'.format(err))
             return False
 
 

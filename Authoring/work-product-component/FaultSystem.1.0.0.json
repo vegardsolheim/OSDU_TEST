@@ -4,6 +4,10 @@
   "title": "FaultSystem",
   "description": "A set of picked faults.",
   "type": "object",
+  "x-osdu-supported-file-formats": [
+    "RESQML",
+    "csv"
+  ],
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"

@@ -52,13 +52,13 @@
     "GeoContexts": [
       {
         "BasinID": "namespace:master-data--Basin:SomeUniqueBasinID:",
-        "GeoTypeID": "namespace:reference-data--BasinType:SomeUniqueBasinTypeID:"
+        "GeoTypeID": "namespace:reference-data--BasinType:ArcWrenchOceanContinent:"
       }
     ],
     "SpatialLocation": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:%3C1%20m:",
-      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:SomeUniqueQualitativeSpatialAccuracyTypeID:",
+      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
+      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
       "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
       "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
       "CoordinateQualityCheckRemarks": [
@@ -160,20 +160,11 @@
     "DataSourceOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "OperatingEnvironmentID": "namespace:reference-data--OperatingEnvironment:Onshore:",
     "FacilityName": "Example FacilityName",
-    "FacilityNameAliases": [
-      {
-        "AliasName": "Example AliasName",
-        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
-        "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
-      }
-    ],
     "FacilityStates": [
       {
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-        "FacilityStateTypeID": "namespace:reference-data--FacilityStateType:SomeUniqueFacilityStateTypeID:"
+        "FacilityStateTypeID": "namespace:reference-data--FacilityStateType:Planning:"
       }
     ],
     "FacilityEvents": [
@@ -192,7 +183,7 @@
         "FacilitySpecificationIndicator": true,
         "FacilitySpecificationText": "Example FacilitySpecificationText",
         "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-        "ParameterTypeID": "namespace:reference-data--ParameterType:Slot%20Name:"
+        "ParameterTypeID": "namespace:reference-data--ParameterType:SlotName:"
       }
     ],
     "DefaultVerticalMeasurementID": "Example DefaultVerticalMeasurementID",
@@ -203,7 +194,7 @@
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "VerticalMeasurement": 12345.6,
         "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-        "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:Plug%20Back%20depth:",
+        "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
         "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
         "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
         "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",

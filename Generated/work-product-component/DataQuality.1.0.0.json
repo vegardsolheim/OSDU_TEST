@@ -145,6 +145,9 @@
     "legal"
   ],
   "additionalProperties": false,
+  "x-osdu-supported-file-formats": [
+    "csv"
+  ],
   "x-osdu-inheriting-from-kind": [
     {
       "name": "WorkProductComponent",

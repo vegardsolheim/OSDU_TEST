@@ -119,6 +119,10 @@
     "legal"
   ],
   "additionalProperties": false,
+  "x-osdu-supported-file-formats": [
+    "P6/11",
+    "csv"
+  ],
   "x-osdu-inheriting-from-kind": [
     {
       "name": "WorkProductComponent",

@@ -24,7 +24,7 @@ Transient collection of object references used e.g. to exchange context between 
 |AuthorIDs[]| |string|optional|Author I Ds|Array of Author IDs|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |OwnerID| |string|required|Owner Id|ID of the User who owns the Collection|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |WorkSpaceID| |string|optional|Work Space Id|Collection Workspace|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
-|_FilterSpecification_|_ _|_object_|_optional_|_Filter Specification_|_Collection Filter Specification_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(Not skipped for indexing)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_FilterSpecification_| |_object_|_optional_|_Filter Specification_|_Collection Filter Specification_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(Not skipped for indexing)_|_(Not derived)_|_(No natural key)_|_(No example)_|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -49,6 +49,8 @@ The report presents the un-wrapped schema, i.e. any schema fragment inclusions a
 ```
 This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
 The documentation of the `PropertyBlock` object will appear in _italic_.
+ 
+DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
  
 Arrays are indicated in "Cumulative Name" by `[]`.
  

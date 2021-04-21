@@ -23,7 +23,7 @@
         },
         "ProspectNameAliases": {
           "type": "array",
-          "description": "Set of alternative names for a Prospect.",
+          "description": "DEPRECATED: please use data.NameAliases. Set of alternative names for a Prospect.",
           "items": {
             "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
           }

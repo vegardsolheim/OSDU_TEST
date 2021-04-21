@@ -4,6 +4,8 @@
  
 # List of Documented Entities
  
+## "E-R" Schemas
+* [ChangeReport](ChangeReport.md)
 ## "abstract" Schemas
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md)
 * [AbstractAliasNames.1.0.0](abstract/AbstractAliasNames.1.0.0.md)
@@ -52,8 +54,10 @@
 * [File.CompressedVectorHeaders.1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md)
 * [File.Generic.1.0.0](dataset/File.Generic.1.0.0.md)
 * [File.WITSML.1.0.0](dataset/File.WITSML.1.0.0.md)
+* [FileCollection.Bluware.OpenVDS.1.0.0](dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)
 * [FileCollection.Generic.1.0.0](dataset/FileCollection.Generic.1.0.0.md)
 * [FileCollection.SEGY.1.0.0](dataset/FileCollection.SEGY.1.0.0.md)
+* [FileCollection.Slb.OpenZGY.1.0.0](dataset/FileCollection.Slb.OpenZGY.1.0.0.md)
 ## "manifest" Schemas
 * [GenericDataset.1.0.0](manifest/GenericDataset.1.0.0.md)
 * [GenericMasterData.1.0.0](manifest/GenericMasterData.1.0.0.md)
@@ -150,6 +154,7 @@
 * [ProspectType.1.0.0](reference-data/ProspectType.1.0.0.md)
 * [QualitativeSpatialAccuracyType.1.0.0](reference-data/QualitativeSpatialAccuracyType.1.0.0.md)
 * [QualityDataRule.1.0.0](reference-data/QualityDataRule.1.0.0.md)
+* [QualityDataRule.1.1.0](reference-data/QualityDataRule.1.1.0.md)
 * [QualityDataRuleSet.1.0.0](reference-data/QualityDataRuleSet.1.0.0.md)
 * [QuantitativeAccuracyBand.1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md)
 * [ResourceCurationStatus.1.0.0](reference-data/ResourceCurationStatus.1.0.0.md)
@@ -216,3 +221,5 @@
 * [WellboreTrajectory.1.0.0](work-product-component/WellboreTrajectory.1.0.0.md)
 ## "work-product" Schemas
 * [WorkProduct.1.0.0](work-product/WorkProduct.1.0.0.md)
+## Supported File Formats
+* [Table of `work-product-component` types with supported bulk file formats](work-product-component/README.md)

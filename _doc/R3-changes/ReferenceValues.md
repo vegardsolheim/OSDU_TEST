@@ -44,7 +44,7 @@ declare the governance model. There are three defined governance models:
 * `FIXED` - The list of reference values cannot be extended or changed, except 
    by the governing authority/authorities itself.
 * `OPEN` - An initial list of reference values is delivered by OSDU; values provided 
-   by OSDU cannot be changed but the list of reference values can be extended by the 
+   by OSDU cannot be changed, but the list of reference values can be extended by the 
    operators.
 * `LOCAL` - An initial list of reference values *may* by delivered by OSDU; values can 
    be changed, the list of values can be extended or entirely replaced by the 
@@ -53,7 +53,7 @@ declare the governance model. There are three defined governance models:
 The governance model is declared in the schema via the `x-osdu-governance-model`. Values are
 either `FIXED`, `OPEN` or `LOCAL`.
 
-The governance authority i declared in the schema via `x-osdu-governance-authorities`.
+The governance authority is declared in the schema via `x-osdu-governance-authorities`.
 Values are provided as a list, default is OSDU , e.g.:
 ```json
 {
