@@ -126,17 +126,6 @@
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "Evergreen"
             },
-            "Contacts": {
-              "type": "array",
-              "title": "List of Contacts",
-              "description": "List of internal or external contacts related to the connected data source.  Contacts should not contain personally identifiable information.",
-              "x-osdu-attribution-authority": "The Open Group",
-              "x-osdu-attribution-publication": "The OSDU Data Platform",
-              "x-osdu-attribution-revision": "Evergreen",
-              "items": {
-                "$ref": "../abstract/AbstractContact.1.0.0.json"
-              }
-            },
             "AgreementIDs": {
               "type": "array",
               "title": "Agreement IDs",

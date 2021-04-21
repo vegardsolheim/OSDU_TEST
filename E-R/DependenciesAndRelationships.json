@@ -1608,7 +1608,7 @@
       },
       {
         "cardinality": "1",
-        "name": "ConnectedSourceRegistryEntityID",
+        "name": "ConnectedSourceRegistryEntryID",
         "targetEntity": "ConnectedSourceRegistryEntry",
         "targetGroup": "master-data",
         "type": "relation"
@@ -1672,8 +1672,7 @@
   },
   "ConnectedSourceRegistryEntry.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0",
-      "AbstractContact.1.0.0"
+      "AbstractMaster.1.0.0"
     ],
     "entity_name": "ConnectedSourceRegistryEntry",
     "group": "master-data",
@@ -1684,13 +1683,6 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "Contacts",
-        "targetEntity": "AbstractContact.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },

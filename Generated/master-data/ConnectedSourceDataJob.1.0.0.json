@@ -152,11 +152,29 @@
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "Evergreen"
             },
+            "ExternalPartitionID": {
+              "type": "string",
+              "title": "External Partition ID",
+              "description": "ID of the external partition containing the desired data",
+              "example": "osdu",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "Evergreen"
+            },
             "ScheduleUTC": {
               "type": "string",
               "title": "Job schedule (CRON)",
               "description": "Schedule this job should run on, in CRON format",
               "example": "0 13 * * 1",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "Evergreen"
+            },
+            "OnIngestionPartitionId": {
+              "type": "string",
+              "title": "Partition ID",
+              "description": "Consumer partition the incoming data will be placed in.",
+              "example": "osdu",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "Evergreen"
@@ -341,7 +359,9 @@
             "ActiveIndicator",
             "FetchKind",
             "Filter",
-            "ScheduleUTC"
+            "ExternalPartitionID",
+            "ScheduleUTC",
+            "OnIngestionPartitionId"
           ]
         },
         {
