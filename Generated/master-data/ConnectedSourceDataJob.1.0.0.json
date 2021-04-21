@@ -170,7 +170,7 @@
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "Evergreen"
             },
-            "OnIngestionPartitionId": {
+            "OnIngestionPartitionID": {
               "type": "string",
               "title": "Partition ID",
               "description": "Consumer partition the incoming data will be placed in.",
@@ -361,7 +361,7 @@
             "Filter",
             "ExternalPartitionID",
             "ScheduleUTC",
-            "OnIngestionPartitionId"
+            "OnIngestionPartitionID"
           ]
         },
         {
