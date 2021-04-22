@@ -29,18 +29,7 @@
   "ancestry": {
     "parents": []
   },
-  "meta": [
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-      "propertyNames": [
-        "WellboreIntervals[].FeatureEntryMD",
-        "WellboreIntervals[].FeatureExitMD"
-      ]
-    }
-  ],
+  "meta": [],
   "data": {
     "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
@@ -267,22 +256,39 @@
       }
     ],
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "VerticalMeasurementID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "WellboreIntervalSetType": "Example WellboreIntervalType",
-    "WellboreIntervals": [
+    "OrganizationID": "srn:opendes:work-product-component/StratigraphicColumnRank:85348741-3433-406B-9189-22B298C3E2D1",
+    "IntervalKind": "stratigraphic",
+    "Intervals": [
       {
-        "SequenceNumber": 2,
-        "FeatureName": "Example Feature Name",
-        "AssociatedWellComponent": [
+        "MarkerSetID": "namespace:work-product-component--WellboreMarkerSet:85348741-3433-406B-9189-22B298C3E2D2:",
+        "TopMarkerName": "TopKimmeridgian",
+        "TopMarkerIndex": 1,
+        "BaseMarkerName": "TopOxfordian",
+        "BaseMarkerIndex": 2,
+        "StratigraphicUnitIDs": "namespace:work-product-component--StratigraphicUnit:85348741-3433-406B-9189-22B298C3E2D3:",
+        "AssociatedWellComponents": [
           {
             "WellComponentType": "Example Well Component Type",
-            "WellComponentID": "namespace:master-data--WellheadStream:SomeUniqueWellheadStreamID:"
+            "WellComponentID": "Example Well Component ID"
           }
-        ],
-        "FeatureEntryMD": 12345.6,
-        "FeatureExitMD": 12345.6,
-        "TopMarkerName": "Example Marker",
-        "BottomMarkerName": "Example Marker"
+        ]
+      }
+    ],
+    "StratigraphicIntervalBoundaries": [
+      {
+        "MarkerName": "TopBrent",
+        "MarkerSetID": "namespace:work-product-component--WellboreMarkerSet:85348741-3433-406B-9189-22B298C3E2D2",
+        "MarkerIndex": "namespace:work-product-component--WellboreMarker:85348741-3433-406B-9189-22B298C3E2D3",
+        "HorizonInterpretationID": "namespace:work-product-component--HorizonInterpretation:85348741-3433-406B-9189-22B298C3E2D2:"
+      }
+    ],
+    "FluidIntervalBoundaries": [
+      {
+        "MarkerName": "TopBrent",
+        "MarkerSetID": "namespace:work-product-component--WellboreMarkerSet:85348741-3433-406B-9189-22B298C3E2D2:",
+        "MarkerIndex": 7,
+        "FluidBoundaryInterpretationID": "namespace:work-product-component--FluidBoundaryInterpretation:85348741-3433-406B-9189-22B298C3E2D2:",
+        "Qualifier": "Example Qualifier"
       }
     ],
     "ExtensionProperties": {}
