@@ -44,8 +44,8 @@
     "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS.EPSG.5773:",
     "Height": 1902.88,
     "Type": "VerticalReference",
-    "Name": "North-Dakota, USA",
-    "Description": "A vertical reference plane representing 1902.88 ft above mean sea level.",
+    "Name": "Site reference point ground level, North-Dakota, USA",
+    "Description": "A vertical reference plane for site reference point at 1902.88 ft above mean sea level.",
     "ExtensionProperties": {}
   }
 }

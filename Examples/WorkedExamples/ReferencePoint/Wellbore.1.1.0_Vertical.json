@@ -90,7 +90,7 @@
     "SequenceNumber": 2,
     "VerticalMeasurements": [
       {
-        "VerticalMeasurementID": "Ground Level",
+        "VerticalMeasurementID": "Kelly Bushing",
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "TerminationDateTime": "2020-02-13T09:13:15.55Z",
         "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:KB:",
@@ -98,7 +98,7 @@
         "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
         "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:ft:",
-        "VerticalMeasurementDescription": "This is a reference point shifted vertically by 12 ft above 20 ft above 1902.88 ft above MSL.",
+        "VerticalMeasurementDescription": "This is a reference point shifted vertically by 12 ft above 5 ft (pad) above 1902.88 ft above MSL.",
         "ReferencePoint": {
           "ReferencePointID": "namespace:master-data--ChainedReferencePoint:Vertical-12212300-13e0-415d-8a6f-a4472f1ff70d:",
           "OffsetElevation": 12.0,
