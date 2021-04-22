@@ -295,7 +295,7 @@ class ProposalGenerator(object):
 
     @staticmethod
     def __singularise(name: str) -> str:
-        if name.endswith('s'):
+        if name.endswith('s') and not name.endswith('Properties'):  # R2 style schemas
             name = name[:-1]
         return name
 
