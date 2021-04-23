@@ -2795,6 +2795,7 @@ depa
 depassivation
 depc
 depint
+deprecated
 deps
 depthl
 depthlog
@@ -3712,6 +3713,7 @@ ekoc
 ekod
 ekofisk
 elanmodels
+elasticsearch
 elec
 electrofacies
 electromotive
