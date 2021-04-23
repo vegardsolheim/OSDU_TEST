@@ -14,7 +14,7 @@
 |&rarr; [osdu:wks:AbstractBusinessRule:1.0.0](abstract/AbstractBusinessRule.1.0.0.md)|DataRuleSets[]|object (default)|
 |&rarr; [osdu:wks:AbstractBusinessRule:1.0.0](abstract/AbstractBusinessRule.1.0.0.md)|DataRules[]|object (default)|
 |&rarr; [osdu:wks:AbstractFacility:1.0.0](abstract/AbstractFacility.1.0.0.md)|FacilityOperators[]|nested|
-|&rarr; [osdu:wks:AbstractFacility:1.0.0](abstract/AbstractFacility.1.0.0.md)|FacilityNameAliases[]|flattened|
+|&rarr; [osdu:wks:AbstractFacility:1.0.0](abstract/AbstractFacility.1.0.0.md)|FacilityNameAliases[]|object (default)|
 |&rarr; [osdu:wks:AbstractFacility:1.0.0](abstract/AbstractFacility.1.0.0.md)|FacilityStates[]|flattened|
 |&rarr; [osdu:wks:AbstractFacility:1.0.0](abstract/AbstractFacility.1.0.0.md)|FacilityEvents[]|flattened|
 |&rarr; [osdu:wks:AbstractFacility:1.0.0](abstract/AbstractFacility.1.0.0.md)|FacilitySpecifications[]|flattened|
@@ -25,7 +25,7 @@
 |&rarr; [osdu:wks:AbstractPersistableReference:1.0.0](abstract/AbstractPersistableReference.1.0.0.md)|compoundCT.cts[]|object (default)|
 |&rarr; [osdu:wks:AbstractPersistableReference:1.0.0](abstract/AbstractPersistableReference.1.0.0.md)|horzEarlyBoundCRS.compoundCT.cts[]|object (default)|
 |&rarr; [osdu:wks:AbstractPersistableReference:1.0.0](abstract/AbstractPersistableReference.1.0.0.md)|vertEarlyBoundCRS.compoundCT.cts[]|object (default)|
-|&rarr; [osdu:wks:AbstractProject:1.0.0](abstract/AbstractProject.1.0.0.md)|ProjectNames[]|flattened|
+|&rarr; [osdu:wks:AbstractProject:1.0.0](abstract/AbstractProject.1.0.0.md)|ProjectNames[]|object (default)|
 |&rarr; [osdu:wks:AbstractProject:1.0.0](abstract/AbstractProject.1.0.0.md)|FundsAuthorizations[]|nested|
 |&rarr; [osdu:wks:AbstractProject:1.0.0](abstract/AbstractProject.1.0.0.md)|Contractors[]|flattened|
 |&rarr; [osdu:wks:AbstractProject:1.0.0](abstract/AbstractProject.1.0.0.md)|Personnel[]|flattened|
@@ -87,7 +87,7 @@
 |&rarr; [osdu:wks:master-data--Prospect:1.0.0](master-data/Prospect.1.0.0.md)|data.ProspectNameAliases[]|object (default)|
 |&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)|data.NameAliases[]|flattened|
 |&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)|data.GeoContexts[]|flattened|
-|&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)|data.ProjectNames[]|flattened|
+|&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)|data.ProjectNames[]|object (default)|
 |&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)|data.FundsAuthorizations[]|nested|
 |&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)|data.Contractors[]|flattened|
 |&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)|data.Personnel[]|flattened|
@@ -96,7 +96,7 @@
 |&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)|data.SeismicLineGeometries[]|flattened|
 |&rarr; [osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0](master-data/Seismic3DInterpretationSet.1.0.0.md)|data.NameAliases[]|flattened|
 |&rarr; [osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0](master-data/Seismic3DInterpretationSet.1.0.0.md)|data.GeoContexts[]|flattened|
-|&rarr; [osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0](master-data/Seismic3DInterpretationSet.1.0.0.md)|data.ProjectNames[]|flattened|
+|&rarr; [osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0](master-data/Seismic3DInterpretationSet.1.0.0.md)|data.ProjectNames[]|object (default)|
 |&rarr; [osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0](master-data/Seismic3DInterpretationSet.1.0.0.md)|data.FundsAuthorizations[]|nested|
 |&rarr; [osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0](master-data/Seismic3DInterpretationSet.1.0.0.md)|data.Contractors[]|flattened|
 |&rarr; [osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0](master-data/Seismic3DInterpretationSet.1.0.0.md)|data.Personnel[]|flattened|
@@ -104,7 +104,7 @@
 |&rarr; [osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0](master-data/Seismic3DInterpretationSet.1.0.0.md)|data.ProjectStates[]|flattened|
 |&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0](master-data/SeismicAcquisitionSurvey.1.0.0.md)|data.NameAliases[]|flattened|
 |&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0](master-data/SeismicAcquisitionSurvey.1.0.0.md)|data.GeoContexts[]|flattened|
-|&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0](master-data/SeismicAcquisitionSurvey.1.0.0.md)|data.ProjectNames[]|flattened|
+|&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0](master-data/SeismicAcquisitionSurvey.1.0.0.md)|data.ProjectNames[]|object (default)|
 |&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0](master-data/SeismicAcquisitionSurvey.1.0.0.md)|data.FundsAuthorizations[]|nested|
 |&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0](master-data/SeismicAcquisitionSurvey.1.0.0.md)|data.Contractors[]|flattened|
 |&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0](master-data/SeismicAcquisitionSurvey.1.0.0.md)|data.Personnel[]|flattened|
@@ -112,7 +112,7 @@
 |&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0](master-data/SeismicAcquisitionSurvey.1.0.0.md)|data.ProjectStates[]|flattened|
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.0.0](master-data/SeismicProcessingProject.1.0.0.md)|data.NameAliases[]|flattened|
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.0.0](master-data/SeismicProcessingProject.1.0.0.md)|data.GeoContexts[]|flattened|
-|&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.0.0](master-data/SeismicProcessingProject.1.0.0.md)|data.ProjectNames[]|flattened|
+|&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.0.0](master-data/SeismicProcessingProject.1.0.0.md)|data.ProjectNames[]|object (default)|
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.0.0](master-data/SeismicProcessingProject.1.0.0.md)|data.FundsAuthorizations[]|nested|
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.0.0](master-data/SeismicProcessingProject.1.0.0.md)|data.Contractors[]|flattened|
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.0.0](master-data/SeismicProcessingProject.1.0.0.md)|data.Personnel[]|flattened|
@@ -121,14 +121,14 @@
 |&rarr; [osdu:wks:master-data--Well:1.0.0](master-data/Well.1.0.0.md)|data.NameAliases[]|flattened|
 |&rarr; [osdu:wks:master-data--Well:1.0.0](master-data/Well.1.0.0.md)|data.GeoContexts[]|flattened|
 |&rarr; [osdu:wks:master-data--Well:1.0.0](master-data/Well.1.0.0.md)|data.FacilityOperators[]|nested|
-|&rarr; [osdu:wks:master-data--Well:1.0.0](master-data/Well.1.0.0.md)|data.FacilityNameAliases[]|flattened|
+|&rarr; [osdu:wks:master-data--Well:1.0.0](master-data/Well.1.0.0.md)|data.FacilityNameAliases[]|object (default)|
 |&rarr; [osdu:wks:master-data--Well:1.0.0](master-data/Well.1.0.0.md)|data.FacilityStates[]|flattened|
 |&rarr; [osdu:wks:master-data--Well:1.0.0](master-data/Well.1.0.0.md)|data.FacilityEvents[]|flattened|
 |&rarr; [osdu:wks:master-data--Well:1.0.0](master-data/Well.1.0.0.md)|data.FacilitySpecifications[]|flattened|
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.NameAliases[]|flattened|
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.GeoContexts[]|flattened|
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.FacilityOperators[]|nested|
-|&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.FacilityNameAliases[]|flattened|
+|&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.FacilityNameAliases[]|object (default)|
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.FacilityStates[]|flattened|
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.FacilityEvents[]|flattened|
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.FacilitySpecifications[]|flattened|
