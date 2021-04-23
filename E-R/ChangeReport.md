@@ -34,7 +34,7 @@
 |`osdu:wks:AbstractFeatureCollection:1.0.0`|No Changes|DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:AbstractFile:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:AbstractFileCollection:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
-|`osdu:wks:AbstractFileSourceInfo:1.0.0`|No Changes|DEVELOPMENT|DEVELOPMENT|
+|`osdu:wks:AbstractFileSourceInfo:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:AbstractGeoBasinContext:1.0.0`|No Changes|DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:AbstractGeoContext:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:AbstractGeoFieldContext:1.0.0`|No Changes|DEVELOPMENT|DEVELOPMENT|
