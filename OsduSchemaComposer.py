@@ -1001,9 +1001,12 @@ class ExcelProposalParser(object):
                 prp_dict[Constants.DESCRIPTION] = description
             if is_all_of:
                 self.__import_all_of_from_sheet(prp_dict, pps)
-            else:
+            elif len(pps.properties) > 0:
                 for p in pps.properties:
                     self.__add_nested_member(p, prp_dict)
+            else:
+                Logger.log_error_or_warning(
+                    'Error: workbook {}; forgot to set review State in sheet {}?'.format(self.current_workbook, rfo))
         else:
             Logger.log_error_or_warning(
                 'Error: {}:{} is not in the list of worksheets: {}'.format(self.current_workbook, rfo,
