@@ -2,7 +2,7 @@
 
 Used to maintain the OSDU resource type schemas. The sketch below describes
 the different stages:
-![Schema Generation Cycle](./_doc/SchemaDefinitionSequence.png)
+![Schema Generation Cycle](./_doc/_illustrations/SchemaDefinitionSequence.png)
 
 The sequence follows the typical workflow or activity sequence.
 
@@ -20,6 +20,8 @@ The sequence follows the typical workflow or activity sequence.
       The sub-folder structure follows [Authoring](./Authoring) and [Generated](./Generated).
    1. **[Examples](./Examples)** contains auto-generated examples. Note that the examples 
       do not necessarily contain meaningful values but values for each schema property defined.
+      * Complicated models are often supported by [WorkedExamples](./Examples/WorkedExamples). These 
+        records are hand-crafted.
    1. [_doc](./_doc) contains illustrations [script documentation](./_doc/README.md)
 1. External consumption
    1. Bootstrapping: Snapshots of schema versions converted into individual payload files, 
@@ -35,12 +37,24 @@ The sequence follows the typical workflow or activity sequence.
 1. [ProposalGenerator.py](./_doc/ProposalGenerator.md) to create new entity schemas 
    proposal workbooks for the base types.
 1. [OsduSchemaComposer.py](./_doc/OsduSchemaComposer.md) processed the authored schema fragments 
-   to final consumable schemas in the [Generated](./Generated) folder. It also produces a 
-   record of the internal dependencies and relationships in
-   [DependenciesAndRelationships](E-R/DependenciesAndRelationships.json).
+   to final consumable schemas in the [Generated](./Generated) folder. It also produces 
+   * a record of the internal dependencies and relationships in
+     [DependenciesAndRelationships](E-R/DependenciesAndRelationships.json).
+   * a [Change Report](E-R/ChangeReport.md), provided there is a local git clone of the [Community 
+     schema repository](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master) 
+     acting as the reference for the 'current production version'. The environment 
+     `COMMUNITY_SCHEMA_REPO` must refer to this local path for the Change Report to be generated.
+1. [Examples.py](./_doc/Examples.md) creates auto-generated example records. 
+   If the environment `REFERENCE_VALUES_REPO` points to a local git clone of the [reference value 
+   repository](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/tree/master) 
+   reference values defined in the manifests will be used (typically the first record `id`).
+   the example records, as well as the reference value manifests are subjected to schema validation.
 1. [ErAnalyzer.py](./_doc/ErAnalyzer.md) generates E-R diagrams and human-readable documentation 
    (markdown) based on the [DependenciesAndRelationships](E-R/DependenciesAndRelationships.json) 
    and on the generated schemas. The table of [documented entities is here](./E-R/README.md).
+   If the environment `REFERENCE_VALUES_REPO` points to a local git clone of the [reference value 
+   repository](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/tree/master) 
+   the values are reported (up to 100 items) with the reference data.
  
  ## Documentation
  The list of all known entities can be found in this [README](./E-R/README.md).

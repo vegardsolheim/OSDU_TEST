@@ -14,6 +14,11 @@ Dot executable is D:\Program Files\Graphviz\bin\dot.exe
 Dot version: dot - graphviz version 2.39.20160612.1140 (20090106.0545)
 Installation seems OK. File generation OK
 ``` 
+# Environment Variables
+
+Environment Variable Name | Description
+------------|-----------
+REFERENCE_VALUES_REPO | path to a local copy of the [OSDU reference value repo](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values). 
 
 # `ErAnalyzer.py`
 With the output of the [OsduSchemaComposer](OsduSchemaComposer.md)'s 
