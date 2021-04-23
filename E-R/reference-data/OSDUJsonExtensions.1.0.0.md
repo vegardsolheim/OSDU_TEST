@@ -89,7 +89,7 @@ Status: Published
 |x-osdu-relationship|-|-|This custom JSON tag declares the expected target entity types by an array of optional GroupType and EntityType names. The values must be conforming to the parallel regex pattern property for the relationship. Scope: Property.|x-osdu-relationship|OSDU|R3|
 |x-osdu-review-status|-|-|This custom JSON tag indicates the schema review status during development time. Scope: Schema.|x-osdu-review-status|OSDU|R3|
 |x-osdu-schema-source|-|-|This custom JSON tag identifies the original OSDU kind as defined by OSDU Data Definitions. The value is a string carrying the kind described by the schema. Scope: Schema.|x-osdu-schema-source|OSDU|R3|
-|x-osdu-skip-indexing|2021-04-19 00:00:00|True|DEPRECATED: Replaced by x-osdu-indexing. This custom JSON tag indicates that a property can be skipped by the indexer. Scope: Property.|x-osdu-skip-indexing|OSDU|R3|
+|x-osdu-skip-indexing|2021-04-19|True|DEPRECATED: Replaced by x-osdu-indexing. This custom JSON tag indicates that a property can be skipped by the indexer. Scope: Property.|x-osdu-skip-indexing|OSDU|R3|
 |x-osdu-supported-file-formats|-|-|This custom JSON tag identifies supported/intended file formats for associated datasets.|x-osdu-supported-file-formats|OSDU|R3|
 
 

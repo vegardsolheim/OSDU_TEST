@@ -514,22 +514,22 @@ class IndexerHintsReport(object):
         pass  # all static
 
     @staticmethod
-    def add_indexer_hint(kind: str, ck: str, indexer_hint: Union[dict, None]):
+    def add_indexer_hint(kind: str, ck: str, indexer_hint: Union[dict, None], comment: str):
         if ck.endswith('meta[]'):
             return
         if indexer_hint is None:
             ih = 'object (default)'
         else:
             ih = indexer_hint.get(Constants.TYPE, 'Incorrect indexer hint')
-        record = IndexerHintsReport.__FMT.format('|'.join([kind, ck, ih]))
+        record = IndexerHintsReport.__FMT.format('|'.join([kind, ck, ih, comment]))
         if kind not in IndexerHintsReport.HINTS:
             IndexerHintsReport.HINTS[kind] = list()
         IndexerHintsReport.HINTS[kind].append(record)
 
     @staticmethod
     def __header() -> list:
-        return [IndexerHintsReport.__FMT.format('|'.join(['Kind', 'Cumulative Name', 'Indexer Hint'])),
-                IndexerHintsReport.__FMT.format('|'.join(['----', '----', '----']))]
+        return [IndexerHintsReport.__FMT.format('|'.join(['Kind', 'Cumulative Name', 'Indexer Hint', 'Comment'])),
+                IndexerHintsReport.__FMT.format('|'.join(['----', '----', '----', '----']))]
 
     @staticmethod
     def report() -> list:
@@ -898,7 +898,12 @@ class Report(object):
     def __record_indexer_hints(self, cumulative_name: str, parent_schema):
         if isinstance(parent_schema, dict) and parent_schema.get(Constants.TYPE, '') == Constants.ARRAY:
             hint = parent_schema.get(Constants.OSDU_SKIP_INDEXING_TAG)
-            IndexerHintsReport.add_indexer_hint(self.kind, cumulative_name, hint)
+            comments = list()
+            if self.is_deprecated:
+                comments.append('Deprecated')
+            if 'FeatureCollection' in self.entity:
+                comments.append('FeatureCollection-like structure indexed as GeoJSON')
+            IndexerHintsReport.add_indexer_hint(self.kind, cumulative_name, hint, ', '.join(comments))
 
     def __watch_deprecation(self, cumulative_name, schema):
         description = schema.get(Constants.DESCRIPTION, '')
