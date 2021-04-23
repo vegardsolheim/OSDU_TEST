@@ -521,6 +521,8 @@ class IndexerHintsReport(object):
             ih = 'object (default)'
         else:
             ih = indexer_hint.get(Constants.TYPE, 'Incorrect indexer hint')
+        if len(comment) == 0:
+            comment = '-'
         record = IndexerHintsReport.__FMT.format('|'.join([kind, ck, ih, comment]))
         if kind not in IndexerHintsReport.HINTS:
             IndexerHintsReport.HINTS[kind] = list()
@@ -903,6 +905,8 @@ class Report(object):
                 comments.append('Deprecated')
             if 'FeatureCollection' in self.entity:
                 comments.append('FeatureCollection-like structure indexed as GeoJSON')
+            if 'Manifest' in self.entity:
+                comments.append('Not persisted, thus not indexed')
             IndexerHintsReport.add_indexer_hint(self.kind, cumulative_name, hint, ', '.join(comments))
 
     def __watch_deprecation(self, cumulative_name, schema):
