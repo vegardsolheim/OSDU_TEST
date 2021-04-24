@@ -67,14 +67,7 @@
           "type": "string",
           "title": "FeatureID",
           "description": "Reference to the Feature the Interpretation refers to",
-          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Feature:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
-        "FeatureTypeID": {
-          "type": "string",
-          "title": "FeatureTypeID",
-          "description": "References to the Feature type the Interpretation refers to",
-          "format": "uri-reference",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FeatureType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-LocalBoundaryFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "FeatureName": {
           "type": "string",

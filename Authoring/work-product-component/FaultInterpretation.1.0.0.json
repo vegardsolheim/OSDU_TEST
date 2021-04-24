@@ -20,7 +20,30 @@
           "title": "FaultThrowDescriptions",
           "description": "Describes the fault throw - as the fault characteristics might vary through time, fault throw is an array of fault throws with their own attributes",
           "items": {
-            "type": "object"
+            "type": "object",
+            "title": "FaultThrowDescription",
+            "description": "A structure carrying descriptions of fault throw characteristics.",
+            "properties": {
+              "FaultThrowTypeID": {
+                "type": "string",
+                "title": "FaultThrowTypeID",
+                "description": "Specifies the fault throw type (reverse, normal etc\u2026)",
+                "format": "uri-reference",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FaultThrowType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "MinimumAge": {
+                "type": "integer",
+                "title": "MinimumAge",
+                "description": "Time interval Minimum age the fault throw was active - if the link to horizon is defined, we can derive the link to horizons through geologic age",
+                "x-osdu-frame-of-reference": "UOM:geologic time"
+              },
+              "MaximumAge": {
+                "type": "integer",
+                "title": "MaximumAge",
+                "description": "Time interval Maximal age the fault throw was active - if the link to horizon is defined, we can derive the link to horizons through geologic age",
+                "x-osdu-frame-of-reference": "UOM:geologic time"
+              }
+            }
           }
         },
         "FaultIsListric": {
@@ -69,14 +92,8 @@
           "type": "string",
           "title": "FeatureID",
           "description": "Reference to the Feature the Interpretation refers to",
-          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Feature:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
-        "FeatureTypeID": {
-          "type": "string",
-          "title": "FeatureTypeID",
-          "description": "References to the Feature type the Interpretation refers to",
           "format": "uri-reference",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FeatureType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-LocalBoundaryFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }

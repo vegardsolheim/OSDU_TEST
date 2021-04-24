@@ -78,10 +78,13 @@
                 "title": "Stratigraphic Unit IDs",
                 "description": "Array of references to the stratigraphic units contained in the interval",
                 "format": "uri-reference",
-                "example": "namespace:work-product-component--StratigraphicUnit:85348741-3433-406B-9189-22B298C3E2D3:",
+                "example": [
+                  "namespace:master-data--StratigraphicUnit:ICC.Kimmeridgian:",
+                  "namespace:master-data--StratigraphicUnit:ICC.Oxfordian:"
+                ],
                 "items": {
                   "type": "string",
-                  "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-StratigraphicUnit:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                  "pattern": "^[\\w\\-\\.]+:master-data\\-\\-StratigraphicUnit:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                 }
               },
               "AssociatedWellComponents": {
@@ -145,15 +148,14 @@
                 "title": "Wellbore Marker Set ID",
                 "description": "Reference to the WellboreMarkerSet containing the marker",
                 "format": "uri-reference",
-                "example": "namespace:work-product-component--WellboreMarkerSet:85348741-3433-406B-9189-22B298C3E2D2",
+                "example": "namespace:work-product-component--WellboreMarkerSet:85348741-3433-406B-9189-22B298C3E2D2:",
                 "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellboreMarkerSet:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "MarkerIndex": {
-                "type": "string",
+                "type": "integer",
                 "title": "Marker Index",
                 "description": "Index  to the marker in the WellboreMarkerSet Markers array.",
-                "format": "uri-reference",
-                "example": "namespace:work-product-component--WellboreMarker:85348741-3433-406B-9189-22B298C3E2D3"
+                "example": 4
               },
               "HorizonInterpretationID": {
                 "type": "string",

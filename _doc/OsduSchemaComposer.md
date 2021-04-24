@@ -95,6 +95,7 @@ Error in derived property, mismatching value types: entity {entity}, derived pro
 Error: {workbook}.xlsx:{ReferencedObjectName} is not in the list of worksheets: {SheetName1, SheetName2} | A nested schema fragment reference (via pseudo group-type "nested") could not be resolved. A worksheet with that name does not exist. 
 Error: {workbook}: additional properties in a "oneOf" schema fragment are not permitted. | Schema fragments with a `"oneOf"` array can only contain the alternative definitions and not additional properties.
 Error: workbook {workbook}; sheet {sheet} missing type for property {property-name} | There is no property type defines, which leads to invalid schema definitions.
+Error: workbook {workbook}; forgot to set review State in sheet {sheet}? | A sheet did not produce any object properties leading to an empty object. This may be due to missing review state settings. 
 
 # Schema Composition Sequence
 ![Successful sequence diagram for the script](_illustrations/OsduSchemaComposer.png) 

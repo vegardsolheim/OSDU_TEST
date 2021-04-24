@@ -107,11 +107,11 @@
               "title": "BoundaryRelationTypeID",
               "description": "Describes the geobody boundary relation with surrounding stratigraphic units: unconformable, conformable",
               "format": "uri-reference",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BoudaryRelationType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BoundaryRelationType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",
-                  "EntityType": "BoudaryRelationType"
+                  "EntityType": "BoundaryRelationType"
                 }
               ]
             },
@@ -146,24 +146,11 @@
               "type": "string",
               "title": "FeatureID",
               "description": "Reference to the Feature the Interpretation refers to",
-              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Feature:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-LocalRockVolumeFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "work-product-component",
-                  "EntityType": "Feature"
-                }
-              ]
-            },
-            "FeatureTypeID": {
-              "type": "string",
-              "title": "FeatureTypeID",
-              "description": "References to the Feature type the Interpretation refers to",
-              "format": "uri-reference",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FeatureType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "reference-data",
-                  "EntityType": "FeatureType"
+                  "EntityType": "LocalRockVolumeFeature"
                 }
               ]
             }
