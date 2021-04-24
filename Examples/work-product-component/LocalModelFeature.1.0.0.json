@@ -1,6 +1,6 @@
 {
-  "id": "namespace:work-product-component--RockVolumeFeatureInModel:f0c680bf-cfb1-5753-9a25-728678989a42",
-  "kind": "osdu:wks:work-product-component--RockVolumeFeatureInModel:1.0.0",
+  "id": "namespace:work-product-component--LocalModelFeature:9f425234-e84c-5d80-939e-f6a20e382179",
+  "kind": "osdu:wks:work-product-component--LocalModelFeature:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -255,7 +255,7 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "RockVolumeFeatureID": "namespace:master-data--RockVolumeFeature:SomeUniqueRockVolumeFeatureID:",
+    "ModelFeatureID": "namespace:master-data--ModelFeature:SomeUniqueModelFeatureID:",
     "ExtensionProperties": {}
   }
 }

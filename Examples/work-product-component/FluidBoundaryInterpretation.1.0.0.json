@@ -259,7 +259,7 @@
     "OlderPossibleAge": 100500000,
     "YoungerPossibleAge": 89800000,
     "DomainTypeID": "namespace:reference-data--DomainType:Time:",
-    "FeatureID": "namespace:work-product-component--BoundaryFeatureInModel:BoundaryFeatureInModel-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "FeatureID": "namespace:work-product-component--LocalBoundaryFeature:LocalBoundaryFeature-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ExtensionProperties": {}
   }
 }

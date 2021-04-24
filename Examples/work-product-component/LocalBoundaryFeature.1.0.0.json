@@ -1,6 +1,6 @@
 {
-  "id": "namespace:work-product-component--ModelFeature:94b7193e-05a0-5a0c-bd95-5adab31f96db",
-  "kind": "osdu:wks:work-product-component--ModelFeature:1.0.0",
+  "id": "namespace:work-product-component--LocalBoundaryFeature:539b749f-f071-576c-969d-1e86a4b2c7b5",
+  "kind": "osdu:wks:work-product-component--LocalBoundaryFeature:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -255,6 +255,7 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
+    "BoundaryFeatureID": "namespace:master-data--BoundaryFeature:SomeUniqueBoundaryFeatureID:",
     "ExtensionProperties": {}
   }
 }
