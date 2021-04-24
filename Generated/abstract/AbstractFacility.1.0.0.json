@@ -25,6 +25,9 @@
     "FacilityOperators": {
       "description": "The history of operator organizations of the facility.",
       "type": "array",
+      "x-osdu-indexing": {
+        "type": "nested"
+      },
       "items": {
         "$ref": "AbstractFacilityOperator.1.0.0.json"
       }
@@ -89,6 +92,9 @@
     "FacilityStates": {
       "description": "The history of life cycle states the facility has been through.",
       "type": "array",
+      "x-osdu-indexing": {
+        "type": "flattened"
+      },
       "items": {
         "$ref": "AbstractFacilityState.1.0.0.json"
       }
@@ -96,6 +102,9 @@
     "FacilityEvents": {
       "description": "A list of key facility events.",
       "type": "array",
+      "x-osdu-indexing": {
+        "type": "flattened"
+      },
       "items": {
         "$ref": "AbstractFacilityEvent.1.0.0.json"
       }
@@ -103,6 +112,9 @@
     "FacilitySpecifications": {
       "description": "facilitySpecification maintains the specification like slot name, wellbore drilling permit number, rig name etc.",
       "type": "array",
+      "x-osdu-indexing": {
+        "type": "flattened"
+      },
       "items": {
         "$ref": "AbstractFacilitySpecification.1.0.0.json"
       }
