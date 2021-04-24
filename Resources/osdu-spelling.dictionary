@@ -2908,6 +2908,7 @@ depassivation
 depc
 depint
 depositional
+deprecated
 deps
 depthl
 depthlog
@@ -3855,6 +3856,7 @@ ekoc
 ekod
 ekofisk
 elanmodels
+elasticsearch
 elec
 electomagnetc
 electrofacies
