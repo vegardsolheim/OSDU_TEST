@@ -497,8 +497,12 @@ class EntityInfo(object):
 class LocalRepo(object):
     def __init__(self):
         self.repo = Repo()
+        self.branch_name = self.repo.active_branch.name
+        for remote in self.repo.remotes:
+            for url in remote.urls:
+                self.remote_url = url.replace('.git', '')
 
-    def find_puml_to_update(self, extension: str) -> list:
+    def find_files_to_update(self, extension: str) -> list:
         result = list()
         for item in self.repo.untracked_files:  # new files
             if item.endswith(extension):
@@ -531,16 +535,21 @@ class CommunityRepo(object):
             self.ok = True
 
     def report(self) -> list:
-        fmt = '|{}|{}|'
         lines = list()
         if self.ok:
+            upd = '_To be updated manually when publishing to the community repository._'
+            fmt = '|{}|{}|{}|'
+            link = '[{}]({})'
             lines.append('\n')
-            lines.append(fmt.format('Reference Information', 'Value'))
-            lines.append(fmt.format('----', '----'))
-            lines.append(fmt.format('Community Repository URL', '[{}]({})'.format(self.url, self.url)))
-            lines.append(fmt.format('Last updated', str(self.commit.committed_datetime)))
-            lines.append(fmt.format('Last changed by', self.commit.author.name))
-            lines.append(fmt.format('Commit SHA', self.commit.hexsha))
+            dd_url = LocalRepo().remote_url
+            community = 'url: {}'.format(link.format(self.url, self.url))
+            local = 'Data Definitions : {}</br>url: {}'.format(LocalRepo().branch_name, link.format(dd_url, dd_url))
+            lines.append(fmt.format('Reference Information', 'Community Repository', 'Branch'))
+            lines.append(fmt.format('----', '----', '----'))
+            lines.append(fmt.format('Repository', community, local))
+            lines.append(fmt.format('Last updated', str(self.commit.committed_datetime), upd))
+            lines.append(fmt.format('Last changed by', self.commit.author.name, upd))
+            lines.append(fmt.format('Commit SHA', self.commit.hexsha, upd))
             lines.append('\n')
         return lines
 
@@ -847,7 +856,7 @@ class ExcelProposalParser(object):
                                            search_expression='*.xlsx')
         else:
             repo = LocalRepo()
-            all_files = repo.find_puml_to_update('.xlsx')
+            all_files = repo.find_files_to_update('.xlsx')
         for file in all_files:
             if self.__parse_this_workbook(file):
                 self.__parse_one_proposal_file(file)

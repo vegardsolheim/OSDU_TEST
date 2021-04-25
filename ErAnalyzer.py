@@ -35,10 +35,10 @@ class ErAnalyzer(object):
         parser.add_argument('-review_template', type=str, help='create a property list for review proposal workbooks. '
                                                                'The value is an entity name.',
                             default=None)
+        suppress = 'AbstractCommonResources,AbstractFeatureCollection,AbstractAnyCrsFeatureCollection,AbstractMetaItem'
         parser.add_argument('-suppress', type=str,
-                            help='suppress property expansion for this comma-separated type list. Default: '
-                                 'AbstractFeatureCollection,AbstractAnyCrsFeatureCollection,AbstractMetaItem',
-                            default='AbstractCommonResources,AbstractFeatureCollection,AbstractAnyCrsFeatureCollection,AbstractMetaItem')
+                            help='suppress property expansion for this comma-separated type list. Default: ' + suppress,
+                            default=suppress)
         arguments = parser.parse_args()
         self.entity_dependencies = EntityDependencies().ENTITY_DEPENDENCIES
         self.dependency_file = EntityDependencies().ENTITY_DEPENDENCIES_PATH
