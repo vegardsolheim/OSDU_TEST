@@ -3,12 +3,12 @@
 # Change Report
 
 
-|Reference Information|Value|
-|----|----|
-|Community Repository URL|[https://community.opengroup.org/osdu/data/data-definitions](https://community.opengroup.org/osdu/data/data-definitions)|
-|Last updated|2021-04-19 14:38:59+02:00|
-|Last changed by|Thomas Gehrmann|
-|Commit SHA|d85ab877101c007e33cc579e4bd679751d38e6c1|
+|Reference Information|Community Repository|Branch|
+|----|----|----|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions](https://community.opengroup.org/osdu/data/data-definitions)|Data Definitions : 209-indexer-hints</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema)|
+|Last updated|2021-04-19 14:38:59+02:00|_To be updated manually when publishing to the community repository._|
+|Last changed by|Thomas Gehrmann|_To be updated manually when publishing to the community repository._|
+|Commit SHA|d85ab877101c007e33cc579e4bd679751d38e6c1|_To be updated manually when publishing to the community repository._|
 
 
 
