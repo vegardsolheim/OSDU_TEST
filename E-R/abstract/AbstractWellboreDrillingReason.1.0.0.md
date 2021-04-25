@@ -13,11 +13,11 @@ Purpose for drilling a wellbore, which often is an indication of the level of ri
  
 ## Table of AbstractWellboreDrillingReason Properties (Version 1.0.0)
  
-|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example|
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|DrillingReasonTypeID &rarr; [DrillingReasonType](../reference-data/DrillingReasonType.1.0.0.md)| |string|optional|Drilling Reason Type Id|Identifier of the drilling reason type for the corresponding time period.|<code>^[\w\-\.]+:reference-data\-\-DrillingReasonType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DrillingReasonType](../reference-data/DrillingReasonType.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
-|EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the event becomes effective.|(No pattern)|date-time|DateTime|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
-|TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the event is no longer in effect.|(No pattern)|date-time|DateTime|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|DrillingReasonTypeID &rarr; [DrillingReasonType](../reference-data/DrillingReasonType.1.0.0.md)| |string|optional|Drilling Reason Type Id|Identifier of the drilling reason type for the corresponding time period.|<code>^[\w\-\.]+:reference-data\-\-DrillingReasonType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DrillingReasonType](../reference-data/DrillingReasonType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the event becomes effective.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the event is no longer in effect.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -26,8 +26,8 @@ Purpose for drilling a wellbore, which often is an indication of the level of ri
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | DrillingReasons | many (as array) |
-| included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | DrillingReasons | many (as array) |
+| Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | DrillingReasons | many (as array) |
+| Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | DrillingReasons | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
