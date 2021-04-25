@@ -21,11 +21,17 @@ osdu-spelling-error-report.txt
 # ProposalTest not to be added to git at all
 Proposals/*/ProposalTest.xlsx
 /*/*/ProposalTest*.*
+# Proposal_Template exceptions
+/*/*/Proposals_Template.1.0.0.json
+/*/*/Proposals_Template.1.0.0.puml
+/*/*/Proposals_Template.1.0.0.png
+/*/*/Proposals_Template.1.0.0.md
+/Proposals/Proposals_Template.1.0.0.xlsx
+
 
 # SelfContainedSchemas folders not to be uploaded
 /SelfContainedSchemas/
 # Schema Service bootstrap loading files not to be uploaded
 /SchemaServiceBootstrap/
-
 
 .DS_Store
