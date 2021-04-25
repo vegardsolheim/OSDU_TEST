@@ -11,7 +11,7 @@ import copy
 import parse
 import openpyxl
 from openpyxl.styles import NamedStyle, Font, Border, Side
-from OsduSchemaComposer import Constants, Utility, Logger, ChangeReport
+from OsduSchemaComposer import Constants, Utility, Logger, ChangeReport, EntityTypeToMarkdown
 
 
 class ErAnalyzer(object):
@@ -350,20 +350,6 @@ class EntityDependencies(object):
     @staticmethod
     def dependency_file():
         return EntityDependencies.ENTITY_DEPENDENCIES_PATH
-
-
-class EntityTypeToMarkdown(object):
-    def __init__(self):
-        self.entity_md = dict()
-        for md_file in Utility.find_files(Constants.ER_FOLDER, Constants.SCHEMA_ROOT, '*.md'):
-            name = os.path.basename(md_file).split('.')[0]
-            entity_version = os.path.basename(os.path.splitext(md_file)[0])
-            self.entity_md[entity_version] = md_file
-            if self.entity_md.get(name, md_file) >= md_file:
-                self.entity_md[name] = md_file
-
-    def find_markdown_for_entity(self, entity):
-        return self.entity_md.get(entity, None)
 
 
 class ReferenceValueWorkbookReader(object):
