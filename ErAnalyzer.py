@@ -557,11 +557,14 @@ class IndexerHintsReport(object):
                 lines.append('## {}'.format(gt))
                 last_gt = gt
                 lines.extend(IndexerHintsReport.__header())
-            ref = pathlib.Path(os.path.relpath(md, e_r_path)).as_posix()
-            link = '&rarr; [{}]({})'.format(k, ref)
-            for r in IndexerHintsReport.HINTS[k]:
-                r = r.replace(k, link)
-                lines.append(r)
+            if md is not None:
+                ref = pathlib.Path(os.path.relpath(md, e_r_path)).as_posix()
+                link = '&rarr; [{}]({})'.format(k, ref)
+                for r in IndexerHintsReport.HINTS[k]:
+                    r = r.replace(k, link)
+                    lines.append(r)
+            else:
+                Logger.log_error_or_warning('Warning: md-file for {} does not yet exist. Re-run.'.format(k))
         return lines
 
     @staticmethod
