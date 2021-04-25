@@ -91,15 +91,19 @@
 |----|----|----|----|
 |`osdu:wks:master-data--Agreement:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:master-data--Basin:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|`osdu:wks:master-data--BoundaryFeature:1.0.0`|**New schema**|DEVELOPMENT|-|
 |`osdu:wks:master-data--Field:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:master-data--GeoPoliticalEntity:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|`osdu:wks:master-data--ModelFeature:1.0.0`|**New schema**|DEVELOPMENT|-|
 |`osdu:wks:master-data--Organisation:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:master-data--Play:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:master-data--Prospect:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|`osdu:wks:master-data--RockVolumeFeature:1.0.0`|**New schema**|DEVELOPMENT|-|
 |`osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:master-data--SeismicProcessingProject:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|`osdu:wks:master-data--StratigraphicUnit:1.0.0`|**New schema**|DEVELOPMENT|-|
 |`osdu:wks:master-data--Well:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:master-data--WellReportingStream:1.0.0`|**New schema**|DEVELOPMENT|-|
 |`osdu:wks:master-data--Wellbore:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
@@ -122,6 +126,7 @@
 |`osdu:wks:reference-data--AzimuthReferenceType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:reference-data--BasinType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:reference-data--BinGridDefinitionMethodType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|`osdu:wks:reference-data--BoundaryRelationType:1.0.0`|**New schema**|DEVELOPMENT|-|
 |`osdu:wks:reference-data--CalculationMethodType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:reference-data--CompressionMethodType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:reference-data--ContractorType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
@@ -137,6 +142,8 @@
 |`osdu:wks:reference-data--DrillingReasonType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:reference-data--EncodingFormatType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:reference-data--ExistenceKind:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|`osdu:wks:reference-data--FacetRole:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:reference-data--FacetType:1.0.0`|**New schema**|DEVELOPMENT|-|
 |`osdu:wks:reference-data--FacilityEventType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:reference-data--FacilityStateType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:reference-data--FacilityType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
@@ -146,6 +153,8 @@
 |`osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:reference-data--GeologicalFormation:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:reference-data--HeaderKeyName:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|`osdu:wks:reference-data--HorizonStratigraphicRoleType:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:reference-data--IndexableElement:1.0.0`|**New schema**|DEVELOPMENT|-|
 |`osdu:wks:reference-data--InterpolationMethod:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:reference-data--InterpretationType:1.0.0`|**New schema**|DEVELOPMENT|-|
 |`osdu:wks:reference-data--LegalStatus:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
@@ -179,8 +188,11 @@
 |`osdu:wks:reference-data--ProcessingParameterType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:reference-data--ProjectRole:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:reference-data--ProjectStateType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|`osdu:wks:reference-data--PropertyCategory:1.0.0`|**New schema**|DEVELOPMENT|-|
 |`osdu:wks:reference-data--PropertyFieldRepresentationType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:reference-data--PropertyNameType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|`osdu:wks:reference-data--PropertyTableLookupType:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:reference-data--PropertyType:1.0.0`|**New schema**|DEVELOPMENT|-|
 |`osdu:wks:reference-data--ProspectType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:reference-data--QualityDataRule:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
@@ -205,6 +217,7 @@
 |`osdu:wks:reference-data--SeismicStackingType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:reference-data--SeismicWaveType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|`osdu:wks:reference-data--SequenceStratigraphySurfaceType:1.0.0`|**New schema**|DEVELOPMENT|-|
 |`osdu:wks:reference-data--SpatialGeometryType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:reference-data--SpatialParameterType:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:reference-data--StandardsOrganisation:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
@@ -240,6 +253,8 @@
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
+|`osdu:wks:work-product-component--AbstractProperty:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:work-product-component--ClassificationTable:1.0.0`|**New schema**|DEVELOPMENT|-|
 |`osdu:wks:work-product-component--DataQuality:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:work-product-component--Document:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:work-product-component--FaultInterpretation:1.0.0`|**New schema**|DEVELOPMENT|-|
@@ -247,12 +262,16 @@
 |`osdu:wks:work-product-component--FluidBoundaryInterpretation:1.0.0`|**New schema**|DEVELOPMENT|-|
 |`osdu:wks:work-product-component--GeobodyBoundaryInterpretation:1.0.0`|**New schema**|DEVELOPMENT|-|
 |`osdu:wks:work-product-component--HorizonInterpretation:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:work-product-component--LocalBoundaryFeature:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:work-product-component--LocalModelFeature:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:work-product-component--LocalRockVolumeFeature:1.0.0`|**New schema**|DEVELOPMENT|-|
 |`osdu:wks:work-product-component--NotionalSeismicLine:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:work-product-component--PPFGDataset:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:work-product-component--SeismicBinGrid:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:work-product-component--SeismicHorizon:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:work-product-component--SeismicLineGeometry:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:work-product-component--SeismicTraceData:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|`osdu:wks:work-product-component--TimeSeries:1.0.0`|**New schema**|DEVELOPMENT|-|
 |`osdu:wks:work-product-component--TubularAssembly:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:work-product-component--TubularComponent:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |`osdu:wks:work-product-component--TubularUmbilical:1.0.0`|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|

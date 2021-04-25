@@ -174,19 +174,19 @@ class "WellboreIntervalSet" <<work-product-component>>
    "WellboreIntervalSet" --> "*" "HorizonInterpretation" : "StratigraphicIntervalBoundaries.HorizonInterpretationID"
    "HorizonInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "HorizonInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "BoundaryFeatureInModel" <<work-product-component>>
-   "HorizonInterpretation" --> "1" "BoundaryFeatureInModel" : "FeatureID"
-   "BoundaryFeatureInModel" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "BoundaryFeatureInModel" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "LocalBoundaryFeature" <<work-product-component>>
+   "HorizonInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
+   "LocalBoundaryFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalBoundaryFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "BoundaryFeature" <<master-data>>
-   "BoundaryFeatureInModel" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
+   "LocalBoundaryFeature" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
    "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
    "WellboreIntervalSet" --> "*" "WellboreMarkerSet" : "FluidIntervalBoundaries.MarkerSetID"
    class "FluidBoundaryInterpretation" <<work-product-component>>
    "WellboreIntervalSet" --> "*" "FluidBoundaryInterpretation" : "FluidIntervalBoundaries.FluidBoundaryInterpretationID"
    "FluidBoundaryInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "FluidBoundaryInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   "FluidBoundaryInterpretation" --> "1" "BoundaryFeatureInModel" : "FeatureID"
+   "FluidBoundaryInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

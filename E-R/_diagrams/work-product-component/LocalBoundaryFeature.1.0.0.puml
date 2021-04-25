@@ -15,12 +15,12 @@ skinparam class {
     BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
-package "BoundaryFeatureInModel.1.0.0 Entity" <<rectangle>>
+package "LocalBoundaryFeature.1.0.0 Entity" <<rectangle>>
 {
 abstract class "Abstraction of WorkProductComponent" <<WorkProductComponent>>
-"Abstraction of WorkProductComponent" <|-- "BoundaryFeatureInModel"
-class "BoundaryFeatureInModel" <<work-product-component>>
-   note top of "BoundaryFeatureInModel" : Class evaluated\nin this E-R diagram
+"Abstraction of WorkProductComponent" <|-- "LocalBoundaryFeature"
+class "LocalBoundaryFeature" <<work-product-component>>
+   note top of "LocalBoundaryFeature" : Class evaluated\nin this E-R diagram
    abstract class "AbstractWPCGroupType" <<abstract>>
    class "dataset/AnyObject" <<dataset>>
    "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets"
@@ -106,10 +106,10 @@ class "BoundaryFeatureInModel" <<work-product-component>>
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts"
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
-   "BoundaryFeatureInModel" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "BoundaryFeatureInModel" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "LocalBoundaryFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalBoundaryFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "BoundaryFeature" <<master-data>>
-   "BoundaryFeatureInModel" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
+   "LocalBoundaryFeature" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
    "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

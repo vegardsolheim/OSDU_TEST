@@ -15,12 +15,12 @@ skinparam class {
     BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
-package "ModelFeature.1.0.0 Entity" <<rectangle>>
+package "LocalModelFeature.1.0.0 Entity" <<rectangle>>
 {
 abstract class "Abstraction of WorkProductComponent" <<WorkProductComponent>>
-"Abstraction of WorkProductComponent" <|-- "ModelFeature"
-class "ModelFeature" <<work-product-component>>
-   note top of "ModelFeature" : Class evaluated\nin this E-R diagram
+"Abstraction of WorkProductComponent" <|-- "LocalModelFeature"
+class "LocalModelFeature" <<work-product-component>>
+   note top of "LocalModelFeature" : Class evaluated\nin this E-R diagram
    abstract class "AbstractWPCGroupType" <<abstract>>
    class "dataset/AnyObject" <<dataset>>
    "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets"
@@ -106,8 +106,11 @@ class "ModelFeature" <<work-product-component>>
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts"
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
-   "ModelFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "ModelFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "LocalModelFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalModelFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "ModelFeature" <<master-data>>
+   "LocalModelFeature" --> "1" "ModelFeature" : "ModelFeatureID"
+   "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>
