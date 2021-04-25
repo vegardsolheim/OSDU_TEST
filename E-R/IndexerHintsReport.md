@@ -334,6 +334,7 @@
 |&rarr; [osdu:wks:work-product-component--FaultInterpretation:1.0.0](work-product-component/FaultInterpretation.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--FaultInterpretation:1.0.0](work-product-component/FaultInterpretation.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--FaultInterpretation:1.0.0](work-product-component/FaultInterpretation.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--FaultInterpretation:1.0.0](work-product-component/FaultInterpretation.1.0.0.md)|data.FaultThrowDescriptions[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--FaultSystem:1.0.0](work-product-component/FaultSystem.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--FaultSystem:1.0.0](work-product-component/FaultSystem.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--FaultSystem:1.0.0](work-product-component/FaultSystem.1.0.0.md)|data.LineageAssertions[]|flattened|-|

@@ -114,6 +114,7 @@ An interface between two geological objects, such as horizons and faults in the 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Referred to by | [FaultInterpretation.1.0.0](FaultInterpretation.1.0.0.md) | FeatureID | one |
 | Referred to by | [FluidBoundaryInterpretation.1.0.0](FluidBoundaryInterpretation.1.0.0.md) | FeatureID | one |
 | Referred to by | [HorizonInterpretation.1.0.0](HorizonInterpretation.1.0.0.md) | FeatureID | one |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components | many (as array) |
