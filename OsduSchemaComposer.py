@@ -859,6 +859,8 @@ class ExcelProposalParser(object):
         return parse_it
 
     def __parse_one_proposal_file(self, file: str):
+        if not os.path.isfile(file):  # moved file
+            return
         self.current_workbook = os.path.basename(file)
         self.is_side_car = False  # reset
         print('Working with {}'.format(self.current_workbook))
