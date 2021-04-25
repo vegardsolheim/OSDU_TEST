@@ -463,6 +463,27 @@ class Logger(object):
         exit(-1)
 
 
+class EntityTypeToMarkdown(object):
+    def __init__(self):
+        self.entity_md = dict()
+        for md_file in Utility.find_files(Constants.ER_FOLDER, Constants.SCHEMA_ROOT, '*.md'):
+            name = os.path.basename(md_file).split('.')[0]
+            entity_version = os.path.basename(os.path.splitext(md_file)[0])
+            self.entity_md[entity_version] = md_file
+            if self.entity_md.get(name, md_file) >= md_file:
+                self.entity_md[name] = md_file
+
+    def find_markdown_for_entity(self, entity:str) -> Union[str, None]:
+        return self.entity_md.get(entity)
+
+    def find_markdown_for_kind(self, kind: str) -> Union[str, None]:
+        if isinstance(kind, str) and len(kind.split(':')) == 4:
+            entity_version = kind.split(':')[-2]+'.'+kind.split(':')[-1]
+            entity_version = entity_version.split(Constants.SEPARATOR_UNESCAPED)[-1]
+            return self.entity_md.get(entity_version)
+        return None
+
+
 class EntityInfo(object):
     def __init__(self):
         self.group_type_folder = None
@@ -574,6 +595,7 @@ class ChangeReport(object):
 
     def __init__(self):
         self.COMMUNITY = os.getenv('COMMUNITY_SCHEMA_REPO')
+        self.report_dir = os.path.dirname(self.get_change_report_path())
         self.__count = 0
         self.__parent_key = ''
         self.baseline_schemas = dict()
@@ -601,8 +623,10 @@ class ChangeReport(object):
 
     def __load_local_schema_paths(self):
         all_files = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT)
+        e_to_md = EntityTypeToMarkdown()
         last_gty = ''
         older = ''
+        summary_new = list()
         for file in sorted(all_files):
             if os.path.basename(os.path.dirname(file)) == Constants.GENERATED_FOLDER[0]:
                 continue
@@ -617,18 +641,32 @@ class ChangeReport(object):
             older = file
             gty = os.path.basename(os.path.dirname(file))
             if gty != last_gty:
-                self.lines.extend(['', '# `{}` schemas'.format(gty), '',
+                self.lines.extend(['', '# `{}` Schemas'.format(gty), '',
                                    self.TBL_FMT.format(*self.TBL_HEADERS), self.TBL_FMT.format(*self.TBL_SEP)])
                 last_gty = gty
-            fixed_kind = self.FIXED.format(kind)
+            fixed_kind = self.__hyperlinked_kind(e_to_md, kind)
             if kind in self.baseline_schemas:
                 status_cty = self.__get_community_status(kind)
                 self.lines.append(self.TBL_FMT.format(fixed_kind, self.__analyse(kind, schema) + sem_version_report,
                                                       status_loc, status_cty))
             else:
                 status_cty = '-'
-                self.lines.append(self.TBL_FMT.format(fixed_kind, '**New schema**' + sem_version_report,
-                                                      status_loc, status_cty))
+                new_schema = self.TBL_FMT.format(fixed_kind, '**New schema**' + sem_version_report,
+                                                 status_loc, status_cty)
+                self.lines.append(new_schema)
+                summary_new.append(new_schema)
+        if len(summary_new) > 0:
+            self.lines.extend([' ', '# Summary of New Schemas ({})'.format(len(summary_new)), ' ',
+                               self.TBL_FMT.format(*self.TBL_HEADERS), self.TBL_FMT.format(*self.TBL_SEP)])
+            self.lines.extend(summary_new)
+
+    def __hyperlinked_kind(self, e_to_md: EntityTypeToMarkdown, kind: str) -> str:
+        fixed_kind = self.FIXED.format(kind)
+        md = e_to_md.find_markdown_for_kind(kind)
+        if md is not None:
+            relative_md = pathlib.Path(os.path.relpath(md, self.report_dir)).as_posix()
+            fixed_kind = '&rarr; [{}]({})'.format(fixed_kind, relative_md)
+        return fixed_kind
 
     def __get_community_status(self, kind: str) -> str:
         status = 'Error'
