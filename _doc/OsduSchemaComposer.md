@@ -1,4 +1,5 @@
 # OSDU Schema Composition
+
 OSDU standard records require a number of top-level properties, which are mandated by OSDU. 
 At the same time it is desirable to restrict the addition of additional properties at the 
 top level. The JSON schema does not allow a central definition and their re-use in 
@@ -8,7 +9,7 @@ Goals:
 * Parse OSDU review workbooks and extract an `Authoring` schema, see 
   [Proposal](../Proposals) sub-folder structure. This will also parse and process
   not yet approved schemas under development. **Make sure that those are not merged 
-  into the master branch.**
+  into the master branch - unless approved.**
 * Avoid the repeated definition of standard properties in every concrete schema.
 * Enable a standardized schema structure via a template.
 * Let the schema author focus on the core properties of the domain object in question.
@@ -20,6 +21,8 @@ Goals:
   [located here: `osdu-spelling.dictionary`](../Proposals/osdu-spelling.dictionary).
   All suspected spelling mistakes are 
   [located here: `osdu-spelling.new.dictionary`](../Proposals/osdu-spelling.new.dictionary).
+* Change report (provided the environment to a local git clone of the community schema 
+  mirror is set up) The variable to set is:`COMMUNITY_SCHEMA_REPO`
 
 These goals are achieved by running the [OsduSchemaComposer.py](../OsduSchemaComposer.py) 
 script. 
@@ -40,14 +43,22 @@ usage: OsduSchemaComposer.py [-h] [-e E]
 Compose a complete OSDU compliant production schema(s).
 
 optional arguments:
-  -h, --help  show this help message and exit
-  -e E          The entity name to compose (must match a file name with the
-                same name); no argument: __scan_schema all schemas
-  -speculative  Create speculative schema definitions from proposals,
-                independent of review status.
-  -force        Force the re-parsing of all proposal workbooks, independent of
-                timestamps.
+  -h, --help          show this help message and exit
+  -e E                The entity name to compose (must match a file name with
+                      the same name); no argument: generate all schemas
+  -speculative        Create speculative schema definitions from proposals,
+                      independent of review status.
+  -force              Force the re-parsing of all proposal workbooks,
+                      independent of timestamps.
+  -proposal_template  Force the creation of a dummy schema from the
+                      Template_Proposal.xlsx. (Internal use only!)
 ```
+
+# Environment Variables
+
+Environment Variable Name | Description
+------------|-----------
+COMMUNITY_SCHEMA_REPO | path to a local copy of the [OSDU Community Schema GitLab Repository](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master). 
 
 ### Error messages
 Error message| reason
@@ -84,6 +95,8 @@ Error in derived property, mismatching value types: entity {entity}, derived pro
 Error: {workbook}.xlsx:{ReferencedObjectName} is not in the list of worksheets: {SheetName1, SheetName2} | A nested schema fragment reference (via pseudo group-type "nested") could not be resolved. A worksheet with that name does not exist. 
 Error: {workbook}: additional properties in a "oneOf" schema fragment are not permitted. | Schema fragments with a `"oneOf"` array can only contain the alternative definitions and not additional properties.
 Error: workbook {workbook}; sheet {sheet} missing type for property {property-name} | There is no property type defines, which leads to invalid schema definitions.
+Error: workbook {workbook}; forgot to set review State in sheet {sheet}? | A sheet did not produce any object properties leading to an empty object. This may be due to missing review state settings. 
+
 # Schema Composition Sequence
-![Successful sequence diagram for the script](OsduSchemaComposer.png) 
+![Successful sequence diagram for the script](_illustrations/OsduSchemaComposer.png) 
  

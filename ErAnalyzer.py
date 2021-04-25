@@ -11,7 +11,7 @@ import copy
 import parse
 import openpyxl
 from openpyxl.styles import NamedStyle, Font, Border, Side
-from OsduSchemaComposer import Constants, Utility, Logger
+from OsduSchemaComposer import Constants, Utility, Logger, ChangeReport, EntityTypeToMarkdown
 
 
 class ErAnalyzer(object):
@@ -35,10 +35,10 @@ class ErAnalyzer(object):
         parser.add_argument('-review_template', type=str, help='create a property list for review proposal workbooks. '
                                                                'The value is an entity name.',
                             default=None)
+        suppress = 'AbstractCommonResources,AbstractFeatureCollection,AbstractAnyCrsFeatureCollection,AbstractMetaItem'
         parser.add_argument('-suppress', type=str,
-                            help='suppress property expansion for this comma-separated type list. Default: '
-                                 'AbstractFeatureCollection,AbstractAnyCrsFeatureCollection,AbstractMetaItem',
-                            default='AbstractCommonResources,AbstractFeatureCollection,AbstractAnyCrsFeatureCollection,AbstractMetaItem')
+                            help='suppress property expansion for this comma-separated type list. Default: ' + suppress,
+                            default=suppress)
         arguments = parser.parse_args()
         self.entity_dependencies = EntityDependencies().ENTITY_DEPENDENCIES
         self.dependency_file = EntityDependencies().ENTITY_DEPENDENCIES_PATH
@@ -76,16 +76,18 @@ class ErAnalyzer(object):
     def __create_reports(self, entities):
         workbook_reader = ReferenceValueWorkbookReader(self.pub_proposed_priority)
         for entity in entities:
-            if not entity.startswith(Constants.SKIP_THIS):
+            if not Constants.skip_this(entity):
                 print('Working on markdown for {}'.format(entity))
                 dependencies = self.entity_dependencies.get(entity, None)
                 Report(entity, dependencies, workbook_reader, self.generate_review_proposal, self.suppressed_items)
+        IndexerHintsReport.save()
         Report.create_e_r_readme()
 
     @staticmethod
     def __generate_plant_uml_png():
-        command = 'java -jar plantuml.jar -DPLANTUML_LIMIT_SIZE=8192 "{}/{}/*/*.puml"'.format(Constants.ER_FOLDER[0],
-                                                                                              Constants.DIAGRAMS_FOLDER)
+        j_path = os.path.join('_jar', 'plantuml.jar')
+        command = 'java -jar {} -DPLANTUML_LIMIT_SIZE=8192 "{}/{}/*/*.puml"'.format(j_path, Constants.ER_FOLDER[0],
+                                                                                    Constants.DIAGRAMS_FOLDER)
         print('Creating image files with command {}'.format(command))
         result = []
         process = subprocess.Popen(command,
@@ -94,12 +96,12 @@ class ErAnalyzer(object):
                                    stderr=subprocess.PIPE)
         errcode = process.returncode
         for line in process.stderr:
-            sys.stdout.write(line)
+            sys.stdout.write(line.decode('utf-8'))
             errcode = 'Something went wrong'
         sys.stdout.flush()
         for line in process.stdout:
-            sys.stdout.write(line)
-            result.append(line)
+            sys.stdout.write(line.decode('utf-8'))
+            result.append(line.decode('utf-8'))
         sys.stdout.flush()
 
         if errcode is not None:
@@ -122,11 +124,12 @@ class ErAnalyzer(object):
         entities = list()
         for path in paths:
             entity = os.path.basename(path).replace(Constants.JSON_EXTENSION, '')
-            entities.append(entity)
+            if not Constants.skip_this(entity):
+                entities.append(entity)
         return sorted(entities)
 
     def __create_single_e_r(self, entity):
-        if entity.startswith(Constants.SKIP_THIS):
+        if Constants.skip_this(entity) or entity.startswith((Constants.PROPOSAL_TEMPLATE.split('.')[0])):
             return
         if entity not in self.entity_dependencies:
             exit('Entity {} not found in {}'.format(entity, Utility.get_relative_path(self.dependency_file)))
@@ -341,25 +344,12 @@ class EntityDependencies(object):
             if not os.path.exists(path):
                 exit('Error dependency and relationship resource not found: {}'.format(path))
             self.ENTITY_DEPENDENCIES_PATH = path
-            self.ENTITY_DEPENDENCIES = Utility.load_json(path)
+            raw = Utility.load_json(path)
+            self.ENTITY_DEPENDENCIES = dict(sorted(raw.items()))  # order by schema names, alphabetically
 
     @staticmethod
     def dependency_file():
         return EntityDependencies.ENTITY_DEPENDENCIES_PATH
-
-
-class EntityTypeToMarkdown(object):
-    def __init__(self):
-        self.entity_md = dict()
-        for md_file in Utility.find_files(Constants.ER_FOLDER, Constants.SCHEMA_ROOT, '*.md'):
-            name = os.path.basename(md_file).split('.')[0]
-            entity_version = os.path.basename(os.path.splitext(md_file)[0])
-            self.entity_md[entity_version] = md_file
-            if self.entity_md.get(name, md_file) >= md_file:
-                self.entity_md[name] = md_file
-
-    def find_markdown_for_entity(self, entity):
-        return self.entity_md.get(entity, None)
 
 
 class ReferenceValueWorkbookReader(object):
@@ -425,7 +415,7 @@ class ReferenceValueWorkbookReader(object):
                 ref_records.append(self.COL_SEP + self.COL_SEP.join(elements) + self.COL_SEP)
                 n += 1
                 if n > 100:
-                    last = '\n**_This reference value type contains more than 100 entries and is therefore '\
+                    last = '\n**_This reference value type contains more than 100 entries and is therefore ' \
                            'truncated. See the reference-values repository for the complete list._**\n'
                     break
             lines.extend(sorted(ref_records))
@@ -465,7 +455,7 @@ class SupportedFormatsReport(object):
 
     def __init__(self):
         self.generated = sorted(Utility.find_files(self.GENERATED_WPC, Constants.SCHEMA_ROOT))
-        self.report_path =  self.SUPPORTED_FORMATS_REPORT_PATH
+        self.report_path = self.SUPPORTED_FORMATS_REPORT_PATH
         self.lines = ['# Supported Bulk Standards']
         self.__link_to_overview_md()
         self.lines.extend([
@@ -502,6 +492,79 @@ class SupportedFormatsReport(object):
         self.lines.append(' ')
 
 
+class IndexerHintsReport(object):
+    __FMT = '|{}|'
+    HINTS = dict()
+
+    def __init__(self):
+        pass  # all static
+
+    @staticmethod
+    def add_indexer_hint(kind: str, ck: str, indexer_hint: Union[dict, None], comment: str):
+        if ck.endswith('meta[]'):
+            return
+        if indexer_hint is None:
+            ih = 'object (default)'
+        else:
+            ih = indexer_hint.get(Constants.TYPE, 'Incorrect indexer hint')
+        if len(comment) == 0:
+            comment = '-'
+        record = IndexerHintsReport.__FMT.format('|'.join([kind, ck, ih, comment]))
+        if kind not in IndexerHintsReport.HINTS:
+            IndexerHintsReport.HINTS[kind] = list()
+        IndexerHintsReport.HINTS[kind].append(record)
+
+    @staticmethod
+    def __header() -> list:
+        return [IndexerHintsReport.__FMT.format('|'.join(['Kind', 'Cumulative Name', 'Indexer Hint', 'Comment'])),
+                IndexerHintsReport.__FMT.format('|'.join(['----', '----', '----', '----']))]
+
+    @staticmethod
+    def report() -> list:
+        lines = ['### Table of Contents', ' ', '[[_TOC_]]', ' ', '# Indexer Hints per Kind', ' ']
+        last_gt = ''
+        et_to_md = Report.ENTITY_TYPE_TO_MD
+        e_r_path = os.path.dirname(IndexerHintsReport.path())
+        for k in sorted(IndexerHintsReport.HINTS.keys()):
+            gt_it = k.split(':')[2]
+            et = gt_it.split(Constants.SEPARATOR_UNESCAPED)[-1] + '.' + k.split(':')[-1]
+            md = et_to_md.find_markdown_for_entity(et)
+            if Constants.SEPARATOR_UNESCAPED in k:
+                gt = gt_it.split(Constants.SEPARATOR_UNESCAPED)[0]
+            else:
+                if 'Abstract' in k:
+                    gt = 'abstract'
+                elif gt_it == 'Manifest':
+                    gt = gt_it
+                else:
+                    gt = 'unknown group-type'
+            if gt != last_gt:
+                lines.append('\n')
+                lines.append('## {}'.format(gt))
+                last_gt = gt
+                lines.extend(IndexerHintsReport.__header())
+            if md is not None:
+                ref = pathlib.Path(os.path.relpath(md, e_r_path)).as_posix()
+                link = '&rarr; [{}]({})'.format(k, ref)
+                for r in IndexerHintsReport.HINTS[k]:
+                    r = r.replace(k, link)
+                    lines.append(r)
+            else:
+                Logger.log_error_or_warning('Warning: md-file for {} does not yet exist. Re-run.'.format(k))
+        return lines
+
+    @staticmethod
+    def path() -> str:
+        return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, 'IndexerHintsReport.md')
+
+    @staticmethod
+    def save():
+        path = IndexerHintsReport.path()
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding='utf-8') as text_file:
+            text_file.writelines('\n'.join(IndexerHintsReport.report()))
+
+
 class Report(object):
     ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
     BASE_TYPES = ['string', 'integer', 'number', 'boolean']
@@ -523,7 +586,7 @@ class Report(object):
                Constants.X_NATURAL_KEY, Constants.EXAMPLE]
     COLUMN_HS = ['Cumulative Name', 'Parent Type', 'Value Type', 'Required?', 'Title', 'Description',
                  'Pattern',
-                 'Format', 'Frame of Reference', 'Skipped for Indexing', 'Derived', 'Natural key', 'Example']
+                 'Format', 'Frame of Reference', 'Indexing hint', 'Derived', 'Natural key', 'Example']
     RIGHT_ARROW_SEPARATOR = ' &rarr; '
     RELATIONSHIP = '{}' + RIGHT_ARROW_SEPARATOR + '[{}]({})'
     RV_COLUMNS = ['Name', 'Code', 'Description', 'Authority', 'Publication']
@@ -533,6 +596,7 @@ class Report(object):
 
     def __init__(self, entity: str, dependencies: dict, workbook_reader: ReferenceValueWorkbookReader,
                  generate_review_proposal: str, suppressed_items: list):
+        self.group_type = ''
         self.generate_review_proposal = generate_review_proposal
         self.workbook_reader = workbook_reader
         self.dependencies = dependencies
@@ -552,8 +616,7 @@ class Report(object):
         self.CONTEXT = entity
         self.all_structures_as_sheets = {entity: []}
         self.current_structure = entity
-        self.kind = schema.get(Constants.PROPERTIES, dict()).get(Constants.SYS_KIND, dict()).get(
-            Constants.EXAMPLE, 'ns:wks:None:0.0.0')
+        self.kind = schema.get(Constants.X_SCHEMA_SOURCE, 'ns:wks:None:0.0.0')
         cumulative_name = ' '
         self.definitions = schema.get('definitions')
         self.__process_schema(schema, cumulative_name, all_properties, ' ')
@@ -570,6 +633,7 @@ class Report(object):
 
     def __create_report(self, entity, schema, all_properties, path):
         md_path = Report.make_md_path(path)
+        self.group_type = os.path.basename(os.path.dirname(path))
         lines = list()
         parts = entity.split('.')
         version = '.'.join(parts[1:])
@@ -626,12 +690,24 @@ class Report(object):
 
     def __report_side_car_info(self, schema: dict, lines: list):
         side_car = schema.get(Constants.X_SIDE_CAR)
-        if isinstance(side_car, str) and side_car.count(':') >= 3:
-            other_entity = side_car.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
-            md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(other_entity)
-            md_file = pathlib.Path(Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix()
-            lines.append('* **This is a side-car object**, which delivers bounded context for the domain, '
-                         'extending `{}` &rarr; [{}]({})'.format(side_car, other_entity, md_file))
+        if isinstance(side_car, list):
+            lines.append('* **This is a side-car object**, which delivers bounded context for the domain, extending:')
+            for sc in side_car:
+                entity = sc.get(Constants.ENTITY_TYPE_LABEL, Constants.ANY_OBJECT)
+                group_type = sc.get(Constants.GROUP_TYPE_LABEL, Constants.ANY_GROUP)
+                sc_name = '{}:{}:{}{}{}:*.*.*'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS, group_type,
+                                                      Constants.SEPARATOR_UNESCAPED, entity)
+                if entity != Constants.ANY_OBJECT:
+                    md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(entity)
+                    md_file = pathlib.Path(Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix()
+                    lines.append('   * `{}` &rarr; [{}]({})'.format(sc_name, entity, md_file))
+                else:
+                    lines.append('   * `{}`'.format(sc_name))
+            if len(side_car) == 0:  # to any type
+                sc_name = '{}:{}:{}{}{}:*.*.*'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
+                                                      Constants.ANY_GROUP,
+                                                      Constants.SEPARATOR_UNESCAPED, Constants.ANY_OBJECT)
+                lines.append('   * `{}`'.format(sc_name))
 
     @staticmethod
     def __report_notes(lines: list):
@@ -756,16 +832,17 @@ class Report(object):
     def __used_by_records(self, other_entity: str, entity_version: str, entity_name: str, dependency: dict,
                           lines: list):
         target = dependency.get('targetEntity', '')
+        target_group = dependency.get('targetGroup', '')
         cardinality = dependency.get('cardinality', '')
         name = dependency.get('name', '')
         how = None
         if entity_version == target:
-            how = 'included by'
-        elif entity_name == target:
+            how = 'Included by'
+        elif entity_name == target or (target == Constants.ANY_OBJECT and target_group == self.group_type):
             if dependency.get(Constants.X_SIDE_CAR, False):
                 how = 'Side-Car extension'
             else:
-                how = 'referred to by'
+                how = 'Referred to by'
         md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(other_entity)
         if how is not None and md_file is not None:
             rel_path = pathlib.Path(Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix()
@@ -791,23 +868,43 @@ class Report(object):
         if isinstance(schema, dict):
             self.__add_object_description(schema, cumulative_name, all_properties, parent_type, parent_schema, required)
             if 'properties' in schema:
+                self.__record_indexer_hints(cumulative_name, parent_schema)
                 self.__process_schema_properties(all_properties, cumulative_name, parent_type, schema)
             elif Constants.TYPE in schema or 'const' in schema:
-                self.description_in_context = schema.get(Constants.DESCRIPTION, '')
-                if 'DEPRECATED' in self.description_in_context:
-                    self.is_deprecated = cumulative_name
-                    self.is_deprecated_prefix = cumulative_name
-                self.is_deprecated = cumulative_name.startswith(self.is_deprecated_prefix)
+                self.__watch_deprecation(cumulative_name, schema)
                 self.__process_schema_type(all_properties, cumulative_name, parent_schema, parent_type, required,
                                            schema)
                 self.description_in_context = None  # reset
+                self.is_deprecated = False  # reset
             elif 'allOf' in schema or 'oneOf' in schema or 'anyOf' in schema:
                 self.__process_schema_of(all_properties, cumulative_name, parent_type, required, schema)
             elif '$ref' in schema:
+                self.__record_indexer_hints(cumulative_name, parent_schema)
+                self.__watch_deprecation(cumulative_name, schema)
                 ref_schema = self.__get_referenced_schema(schema['$ref'])
                 if ref_schema is not None:
                     self.__process_referenced_schema_fragment(all_properties, cumulative_name, ref_schema,
                                                               parent_type, required, schema)
+
+    def __record_indexer_hints(self, cumulative_name: str, parent_schema):
+        if isinstance(parent_schema, dict) and parent_schema.get(Constants.TYPE, '') == Constants.ARRAY:
+            hint = parent_schema.get(Constants.OSDU_SKIP_INDEXING_TAG)
+            comments = list()
+            if self.is_deprecated:
+                comments.append('Deprecated')
+            if 'FeatureCollection' in self.entity:
+                comments.append('FeatureCollection-like structure indexed as GeoJSON')
+            if 'Manifest' in self.entity:
+                comments.append('Not persisted, thus not indexed')
+            IndexerHintsReport.add_indexer_hint(self.kind, cumulative_name, hint, ', '.join(comments))
+
+    def __watch_deprecation(self, cumulative_name, schema):
+        description = schema.get(Constants.DESCRIPTION, '')
+        if 'DEPRECATED' in description or \
+                (self.description_in_context is not None and 'DEPRECATED' in self.description_in_context):
+            self.is_deprecated = cumulative_name
+            self.is_deprecated_prefix = cumulative_name
+        self.is_deprecated = cumulative_name.startswith(self.is_deprecated_prefix)
 
     def __add_object_description(self, schema: dict, cumulative_name: str, all_properties: list, parent_type,
                                  parent_schema, required):
@@ -877,11 +974,13 @@ class Report(object):
             fmt = '~~' + fmt + '~~'
         if fmt != '{}':
             for key in info.keys():
-                info[key] = fmt.format(info[key])
+                if info[key] != ' ':
+                    info[key] = fmt.format(info[key])
         all_properties.append(info)
 
     def __process_schema_properties(self, all_properties, cumulative_name, parent_type, schema):
         required = schema.get('required', None)
+        self.description_in_context = None  # reset, this is a new object
         for key, value in schema['properties'].items():
             p_name = self.__make_cumulative_name(cumulative_name, key)
             self.__process_schema(value, p_name, all_properties, parent_type, required=required)
@@ -1018,7 +1117,7 @@ class Report(object):
     @staticmethod
     def __there_is_nothing_here(pp: str, i: int) -> str:
         t = ''
-        if pp == Constants.OSDU_DERIVED_TAG or pp == Constants.OSDU_SKIP_INDEXING_TAG:
+        if pp == Constants.OSDU_DERIVED_TAG:
             t = 't'
         elif pp == Constants.TYPE:
             return Constants.OBJECT  # this kicks in for suppressed items having oneOf, ...
@@ -1029,7 +1128,7 @@ class Report(object):
             info[pp] = ' '
         if i == self.PATTERN:
             info[pp] = self.__set_info_pattern_link(info, pp)
-        elif i == self.EXAMPLE:
+        elif i == self.EXAMPLE or i == self.SKIP_IDX:
             info[pp] = html.escape(info[pp]).replace('&quot;', '\\"')
         info[pp] = info[pp].replace('\n', ' ').replace('\t', ' ').replace('|', '&#124;')
 
@@ -1281,24 +1380,37 @@ class Report(object):
 
     @staticmethod
     def create_e_r_readme():
+        fmt = '* [{}]({})'
         files = Utility.find_files(Constants.ER_FOLDER, Constants.SCHEMA_ROOT, '*.md')
         path = Report.get_overview_readme_path()
         dir_path = os.path.dirname(path)
+        e_r = os.path.basename(dir_path)
         lines = ['### Table of Contents', ' ', '[[_TOC_]]', ' ', '# List of Documented Entities', ' ']
         group = ''
         for file in sorted(files):
-            if os.path.basename(file) != os.path.basename(path):  # ignore the README.md
+            if Constants.PROPOSAL_TEMPLATE.split('.')[0] in file:
+                continue
+            if os.path.basename(os.path.dirname(file)) != e_r and \
+                    os.path.basename(file) != os.path.basename(path):  # ignore the README.md and siblings
                 ref = pathlib.Path(os.path.relpath(file, dir_path)).as_posix()
                 entity = os.path.basename(os.path.splitext(file)[0])
                 new_group = os.path.basename(os.path.dirname(file))
                 if new_group != group:
                     lines.append('## "{}" Schemas'.format(new_group))
                     group = new_group
-                lines.append('* [{}]({})'.format(entity, ref))
+                lines.append(fmt.format(entity, ref))
         lines.append('## Supported File Formats')
         ref = pathlib.Path(os.path.relpath(SupportedFormatsReport.SUPPORTED_FORMATS_REPORT_PATH, dir_path)).as_posix()
-        lines.append('* [{}]({})'.format('Table of `work-product-component` types with supported bulk file formats',
-                                         ref))
+        lines.append(fmt.format('Table of `work-product-component` types with supported bulk file formats',
+                                ref))
+        lines.append('## Indexer Hints Summary')
+        ref = pathlib.Path(os.path.relpath(IndexerHintsReport.path(), dir_path)).as_posix()
+        lines.append(fmt.format('Table of schemas with arrays of objects and hints for the indexer',
+                                ref))
+        lines.append('## Changes compared to Community Mirror Site')
+        ref = pathlib.Path(os.path.relpath(ChangeReport.get_change_report_path(), dir_path)).as_posix()
+        lines.append(fmt.format('Table of changes/additions of objects',
+                                ref))
 
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding='utf-8') as text_file:
@@ -1569,7 +1681,7 @@ class ReferenceValueRepoScanner(object):
             for item in raw_catalog.get(Constants.MANIFEST_REF_DATA):
                 data = item.get(Constants.SYS_DATA, dict())
                 name = data.get('Name', '')
-                if name.startswith(Constants.SKIP_THIS):
+                if Constants.skip_this(name):
                     continue
                 key = data.get('SchemaKind', None)
                 if key:
@@ -1586,8 +1698,16 @@ class ReferenceValueRepoScanner(object):
         return ''
 
     def find_type_catalog_entry(self, kind: str) -> dict:
-        catalog_item = self.type_catalog.get(kind, dict())
-        return catalog_item
+        if kind == 'ns:wks:None:0.0.0':
+            return dict()
+        catalog_item = self.type_catalog.get(kind)
+        if catalog_item is not None:
+            return catalog_item
+        search = ':'.join(kind.split(':')[:3])
+        for k, item in self.type_catalog.items():
+            if k.startswith(search):
+                return item
+        return dict()
 
 
 if __name__ == '__main__':

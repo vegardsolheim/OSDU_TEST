@@ -566,6 +566,8 @@ class ExampleGenerator(object):
                 if Constants.ENTITY_TYPE_LABEL in rel:
                     ty = rel.get(Constants.ENTITY_TYPE_LABEL)
                     ty = ty.replace('*', 'Any')
+                    if ty.count('Any') > 1 and ty.endswith('Any'):
+                        ty = ty[:-3]
             ty = ExampleGenerator.__improve_type_name(gt, ty)
         return gt, ty
 
@@ -660,7 +662,11 @@ class ExampleGenerator(object):
                 schema_fragment[Constants.TYPE] == Constants.ARRAY and \
                 Constants.TYPE in schema_fragment[Constants.ITEMS] and \
                 schema_fragment[Constants.ITEMS][Constants.TYPE] == 'object':
-            return isinstance(schema_fragment[Constants.ITEMS][Constants.PROPERTIES], dict)
+            if Constants.PROPERTIES in schema_fragment[Constants.ITEMS]:
+                return isinstance(schema_fragment[Constants.ITEMS][Constants.PROPERTIES], dict)
+            else:
+                print('Error: missing array item object properties {}'.format(schema_fragment.get(Constants.TITLE,
+                                                                                                  'Untitled property')))
         return False
 
     @staticmethod
@@ -770,6 +776,9 @@ class ExampleGenerator(object):
                 self.__generate_recursive(example, key + '.' + p_k, value)
 
     def __generate_array(self, example: dict, key: str, schema_fragment):
+        if Constants.PROPERTIES not in schema_fragment[Constants.ITEMS]:  # this is an empty object
+            self.__generate_simple_array(example, key, schema_fragment, [dict()])
+            return
         for p_k, value in schema_fragment[Constants.ITEMS][Constants.PROPERTIES].items():
             v_type = self.__get_value_type_format(value)
             k = '{}[].{}'.format(key, p_k)
